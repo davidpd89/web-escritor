@@ -37,7 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_author_links as third_party_links  # noqa: E402
-from author_names import photo_credit_name  # noqa: E402
+from author_names import nombre_de_lugar, photo_credit_name  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from reading_author_wikipedia import WikipediaSummaries, fill_bios_by_qid  # noqa: E402
@@ -346,7 +346,7 @@ def place_labels(qids) -> dict:
                              'languages': PLACE_LANGS})
         for qid, entity in data.get('entities', {}).items():
             labels = entity.get('labels') or {}
-            name = re.sub(r'\s+', ' ', (labels.get('es') or labels.get('mul') or {}).get('value', '')).strip()
+            name = nombre_de_lugar(re.sub(r'\s+', ' ', (labels.get('es') or labels.get('mul') or {}).get('value', '')).strip())
             if 2 <= len(name) <= 80 and not re.fullmatch(r'Q\d+', name):
                 out[qid] = name
         time.sleep(PAUSE)

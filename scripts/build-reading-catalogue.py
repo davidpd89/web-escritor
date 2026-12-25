@@ -32,7 +32,7 @@ from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publi
 from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
-from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, photo_credit_name, work_key
+from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
 import edicion_especial
@@ -2262,7 +2262,7 @@ def author_countries(b, authors=None):
     by_name = author_index(author_records() if authors is None else authors)
     seen = []
     for name in b['autores']:
-        country = (by_name.get(name) or {}).get('pais')
+        country = nombre_de_lugar((by_name.get(name) or {}).get('pais') or '')
         if country and country not in seen:
             seen.append(country)
     return seen

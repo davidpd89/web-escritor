@@ -78,6 +78,13 @@ class RestauradosReparados(unittest.TestCase):
         fuente = inspect.getsource(q.apply)
         self.assertLess(fuente.index('isolate('), fuente.index('repair_restored('))
 
+    def test_el_senalado_por_un_contrato_vuelve_tal_cual_se_publico(self):
+        # 25/12, run 51759032633: restaurar y volver a reparar repetía el fallo en cada vuelta y tumbaba la carga.
+        clean = {'libros': [dict(CHERRY)]}
+        with mock.patch.object(q, 'validar_sin_presentar'):
+            self.assertEqual(q.repair_restored(clean, [apartado(CHERRY)], {'libros': [CHERRY]}, ROOT, 'x', {CHERRY['id']: 'contrato'}), [])
+        self.assertEqual(clean['libros'], [CHERRY])
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -690,14 +690,16 @@ def preflagged(books, published):
     return out
 
 
-def repair_restored(clean, out, published, root, today):
+def repair_restored(clean, out, published, root, today, flagged=()):
     """Lo que isolate() devuelve a su versión publicada vuelve sin pasar por REPAIRS: «Cherry Baby (Spanish Edition)»
     (isbn-9786073872300) seguía así noche tras noche porque la versión nueva se apartaba y la vieja no se reparaba
-    (19/12). Se reparan también los restaurados; si el resultado no valida, se quedan como estaban (nunca tumba el lote)."""
+    (19/12). Se reparan también los restaurados; si el resultado no valida, se quedan como estaban (nunca tumba el lote).
+    Los señalados por un contrato (`flagged`) vuelven tal cual se publicaron: repararlos otra vez devolvía el mismo fallo en
+    cada vuelta y se perdía la carga entera por cinco libros que ya estaban bien en la web (25/12, run 51759032633)."""
     good = {b.get('id'): b for b in (published or {}).get('libros', []) if isinstance(b, dict)}
     apartados = {h['libro']['id'] for h in out if isinstance(h.get('libro'), dict)}
     sitios = [i for i, b in enumerate(clean['libros'])
-              if b.get('id') in apartados and good.get(b.get('id')) == b and b.get('estado') == 'publicado']
+              if b.get('id') in apartados and b.get('id') not in (flagged or ()) and good.get(b.get('id')) == b and b.get('estado') == 'publicado']
     if not sitios:
         return []
     candidato = json.loads(json.dumps(clean))
@@ -747,7 +749,7 @@ def apply(root=ROOT, today=None, flagged=None):
     # isolate() puede devolver la versión publicada anterior de un libro vetado (vuelve sin pasar por las
     # reparaciones): el veto se aplica también a lo restaurado para que no siga en la web (Codex, #1719).
     repair_retire_vetados(clean['libros'], root, today)
-    repair_restored(clean, out, published, root, today)
+    repair_restored(clean, out, published, root, today, flagged)
     LAST['alert'] = rate_alert(out, entering, published)
     if clean != original:  # mismo formato que el último escritor del catálogo (precios), sin reordenar claves
         catalogue_store.save(path, clean)

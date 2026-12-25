@@ -44,7 +44,7 @@ El lector abre cada categoría de Libros de amazon.es, en español y por fecha.
 | «Más vendido» y su categoría | Distintivo de la tarjeta |
 | Categoría recorrida | Género y subgénero |
 | Edad | Infantil y juvenil |
-| Incluido en Kindle Unlimited o Audible | Va al libro (`formatos_en_suscripcion`). Falta pintarlo en tarjeta, ficha y filtro |
+| Incluido en Kindle Unlimited o Audible | Ficha («Incluido en Kindle Unlimited», con el enlace de prueba) y filtro. En la tarjeta no (David, 25/12). Si en 45 días no se vuelve a ver, se quita |
 | Segunda mano desde | No se enseña (David, 25/12) |
 
 No se guarda: entrega, Prime, cuotas, promociones y anuncios.
@@ -56,7 +56,7 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 | Dato de la página | Dónde se ve en la web |
 |---|---|
 | Título, autores, traductor e ilustrador | Tarjeta, ficha y «Más datos de la edición» |
-| Sinopsis | Ficha. Si falta, se busca en todostuslibros por ISBN |
+| Sinopsis | Ficha, tal cual la da la editorial. Si falta, la busca aparte el trabajo «Sinopsis pendientes» (ver abajo) |
 | Editorial, fecha y páginas | Ficha |
 | Idioma e ISBN | «Más datos de la edición» |
 | Peso y medidas | «Más datos de la edición» |
@@ -71,9 +71,13 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 | Biografía del autor | Material para que la IA escriba su texto; no se copia |
 | Reseñas y «Los clientes dicen» | Material para la IA; no se copian |
 | Reparto de estrellas (5 a 1) | No se enseña (David, 25/12): bastan la nota y el número de opiniones |
-| La misma obra en otros idiomas | Va al libro (`otros_idiomas`). Falta pintarlo: banderas, filtro y ediciones dentro de la ficha |
+| La misma obra en otros idiomas | Banderas en la portada (3 como mucho y «+N»), filtro «Traducido a» y ediciones dentro de la ficha. Orden: catalán, gallego, euskera, inglés, francés, italiano y el resto (`scripts/idiomas_libro.py`) |
 | Imágenes interiores, láminas de la editorial y vídeos | No se enseñan: pesan y no ayudan a posicionar. El texto de las láminas sirve a la IA |
-| Otros libros del autor | Falta pintarlo: carrusel en la ficha y lista en la página del autor |
+| Otros libros del autor | Carrusel en la ficha y lista en la página del autor |
+
+**Ritmo:** 3 de cada 4 turnos del lector son para los libros que faltan; el resto, para autores y actualizaciones. No se sube más porque Amazon lo frena.
+
+**Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). Se colocan todas de golpe en la siguiente actualización.
 
 No se guarda: patrocinados, historial de navegación, entrega y garantías.
 
@@ -88,6 +92,8 @@ De los libros relacionados solo se enlazan los que están en la web. Se añaden 
 3. Un libro que falla se aparta con su motivo y no para a los demás.
 4. Se abre la PR, se prueba una sola vez, se fusiona y se despliega.
 
+Si hay una carga esperando, los trabajos de autores y precios guardan lo suyo y le ceden el turno.
+
 Si el PC lleva más de 3 días sin subir fichas, la carga avisa y busca como antes.
 
 ## Fase 4. Actualizar
@@ -98,14 +104,15 @@ El listado del día se compara con el anterior. Si en un libro publicado cambia 
 
 La IA recibe la ficha guardada y escribe «para quién es» y el resto del texto propio. Un libro se publica sin esperar a su texto.
 
+La sinopsis de la editorial no se reescribe: se deja entera y se añade texto propio. Medido con Search Console (24/11 a 21/12, libros comparables de la web): con texto propio, 950 clics por mil fichas frente a 711; con la sinopsis entera, 30 impresiones por ficha frente a 20 sin ella. Son comparaciones, no un experimento.
+
 ## Pendiente
 
 1. Ver la fase 3 en una carga real y comprobar los libros en la web.
 2. La carga que acabe sin publicar habiendo libros listos termina en rojo.
-3. Otros idiomas de un libro en español (aprobado por David): filtro «Idioma», banderas pequeñas y las ediciones traducidas dentro de su ficha. Nunca una ficha aparte en el catálogo.
-4. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
-5. Fase 4 dato a dato y fase 5 con la ficha guardada.
-6. Pintar Kindle Unlimited y Audible (tarjeta, ficha y filtro) y el carrusel «Otros libros de…» (aprobado por David, 25/12).
+3. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
+4. Fase 4 dato a dato y fase 5 con la ficha guardada.
+5. Otra fuente para las sinopsis que todostuslibros no tenga.
 
 ## Dónde está cada cosa
 
