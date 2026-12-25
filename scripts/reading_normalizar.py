@@ -141,13 +141,15 @@ def _sin_punto_suelto_final(texto):
     return sin if sin and sin != cuerpo else texto
 
 
+NUMERO_PERDIDO = re.compile(r'\bn\? ?(?=\d)')  # «Hajime no Ippo n? 17»: la fuente perdió la «º» (24 fichas)
 DOS_PUNTOS_REPETIDOS = re.compile(r':{2,}')  # «Errancias:: Prácticas artístico-pedagógicas» (25/12/2026, 14 fichas)
 
 
 def signos_sueltos(texto):
     """Quita el subtítulo vacío, los «::», el espacio antes de «,» «;» o del punto final y la coma o el guion que quedan
     colgando al final. Idempotente."""
-    texto = _sin_subtitulo_vacio(_sin_cola_suelta(DOS_PUNTOS_REPETIDOS.sub(':', texto)))
+    texto = DOS_PUNTOS_REPETIDOS.sub(':', NUMERO_PERDIDO.sub('nº ', texto))
+    texto = _sin_subtitulo_vacio(_sin_cola_suelta(texto))
     texto = ESPACIO_ANTES_COMA.sub('', texto)
     texto = _sin_cola_suelta(texto)
     return _sin_punto_suelto_final(texto).strip() or texto

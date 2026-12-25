@@ -35,6 +35,7 @@ class TituloLimpio(unittest.TestCase):
                               ('20 poemas para ser leídos en el tranvía;', '20 poemas para ser leídos en el tranvía'),
                               ('Tratado de Electrónica Libro II -', 'Tratado de Electrónica Libro II'),
                               ('86 -eighty six- Vol. 2: -', '86 -eighty six- Vol. 2'),
+                              ('Hajime no Ippo n? 17 (Manga Shonen)', 'Hajime no Ippo nº 17 (Manga Shonen)'),
                               ('Con la mirada: -Poemas-', 'Con la mirada: -Poemas-'),
                               ('Unos poemas después…', 'Unos poemas después…')):
             self.assertEqual(n.signos_sueltos(sucio), limpio)
