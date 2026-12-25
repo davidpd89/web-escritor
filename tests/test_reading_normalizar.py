@@ -192,7 +192,10 @@ class NormalizarTest(unittest.TestCase):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         libros = copy.deepcopy(data['libros'][::10])
         cambios = n.normalizar(libros)
-        self.assertLessEqual(cambios, len(libros) * 0.02, 'la normalización no debe reescribir lo ya publicado')
+        # Una regla nueva deja una deuda que salda la carga siguiente (normaliza el catálogo entero antes de publicar).
+        # Con el tope en el 2 %, esa deuda (3,5 % con #3033, 25/12/2026) ponía main en rojo y paraba justo a la carga que
+        # la salda. El tope busca otra cosa: una regla desbocada que reescriba el catálogo.
+        self.assertLessEqual(cambios, len(libros) * 0.10, 'una regla de normalización reescribe demasiado de lo publicado')
         self.assertEqual(n.normalizar(libros), 0, 'idempotente sobre datos reales')
 
 

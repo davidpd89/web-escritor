@@ -728,6 +728,9 @@
         li.classList.toggle('is-open', willOpen);
         setSubmenuDismissed(li, !willOpen);
         trigger.setAttribute('aria-expanded', String(willOpen));
+        // Safari y Firefox en Mac no dan el foco al botón al hacer clic: sin esto
+        // Escape (keydown en el <li>) nunca llega y el submenú abierto con ratón no se cierra.
+        if (willOpen) trigger.focus({ preventScroll: true });
         if (willOpen) emit('masthead_submenu_open', { territory: key, position: position + 1 });
       });
       li.addEventListener('mouseenter', () => setSubmenuDismissed(li, false));
