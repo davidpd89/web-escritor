@@ -140,7 +140,7 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertNotIn('duo', {s['slug'] for s in sagas})
         self.assertFalse([e for e in builder.saga_registry_entries(sagas) if 'duo' in e['url']])
         duo = [b for b in books if b['saga_amazon']['nombre'] == 'Dúo']
-        self.assertTrue(all(builder.saga_link(data, b) == '' for b in duo))
+        self.assertTrue(all('href="#saga-libros"' in builder.saga_link(data, b) for b in duo), 'sin página: a las portadas de su ficha')
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             for saga in sagas:

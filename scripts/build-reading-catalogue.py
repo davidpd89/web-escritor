@@ -20,6 +20,7 @@ import os
 import re
 import unicodedata
 import sys
+import types
 import time
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -4546,7 +4547,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else (),libro=b)
     compare,compare_faq,faq=edition_compare(b,anchor)
-    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
+    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+saga_carousel(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
     main+='<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a>'+'</div></main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
@@ -4977,6 +4978,43 @@ def author_carousel_books(data, book):
         if len(out) == AUTHOR_CAROUSEL[1]:
             break
     return out if len(out) >= AUTHOR_CAROUSEL[0] else []
+
+
+SAGA_CAROUSEL = 16  # portadas de la saga en la ficha; el resto está en la ficha de cada una
+
+
+def saga_of(data, b):
+    """(nombre, [(número o None, ediciones)], puesto de esta ficha) de la saga de este libro, o None. Es el mismo orden que
+    el «Siguiente» del pie (orden_sagas): texto del autor, serie de Amazon y número del título. Cada idioma, su saga."""
+    def index():
+        por_idioma, out = {}, {}
+        for x in published_books(data):
+            por_idioma.setdefault(x.get('idioma'), []).append(x)
+        propio = types.SimpleNamespace(edition_key=edition_key, saga_position=saga_position, COLLECTIVE_AUTHORS=COLLECTIVE_AUTHORS)
+        for libros in por_idioma.values():
+            for nombre, entregas in orden_sagas.con_nombre(libros, author_records(), AUTHOR_TEXTS, propio):
+                for i, (_, ediciones) in enumerate(entregas):
+                    for x in ediciones:
+                        out.setdefault(x['id'], (nombre, entregas, i))
+        return out
+    return cached(data, 'saga_of', index).get(b['id'])
+
+
+def saga_carousel(data, b):
+    """«Saga …» en la ficha (David, 25/12): el anterior y el siguiente delante, y detrás las demás entregas en orden."""
+    if not (saga := saga_of(data, b)):
+        return ''
+    nombre, entregas, mio = saga
+    hoy = data_anchor(published_books(data))
+    orden = [i for i in (mio - 1, mio + 1) if 0 <= i < len(entregas)]
+    orden += [i for i in range(len(entregas)) if i != mio and i not in orden]
+    filas = []
+    for i in orden[:SAGA_CAROUSEL]:
+        numero, ediciones = entregas[i]
+        salidas = [x for x in ediciones if is_released(x, hoy)]
+        papel = {mio - 1: 'Anterior', mio + 1: 'Siguiente'}.get(i)
+        filas.append(((salidas or ediciones)[-1 if salidas else 0], ' · '.join(x for x in (papel, f'Libro {numero}' if numero else '') if x)))
+    return carousel('saga-libros', 'Saga ' + nombre, 'Libros de la saga', 'de la saga', filas, authors=False)
 
 
 def author_carousel(data, book):
@@ -6093,11 +6131,13 @@ def saga_number_of(saga, b):
 
 
 def saga_link(data, b):
-    """Enlace de la ficha a la página de su saga, con la clase del enlace «Más del autor» (sin diseño nuevo)."""
-    saga = saga_page_of(data, b)
-    if not saga:
+    """«Libro 3 de la saga «…»»: enlace a la página de la saga o, si no tiene, a sus portadas en esta ficha, con la clase del enlace «Más del autor» (sin diseño nuevo)."""
+    page, saga = saga_page_of(data, b), saga_of(data, b)
+    if not page and not saga:
         return ''
-    return '<p class="catalogue-more-author"><a href="' + saga_url(saga) + '">Orden de lectura de la saga «' + esc(saga['nombre']) + '»</a></p>'
+    numero = saga_number_of(page, b) if page else saga[1][saga[2]][0]
+    return ('<p class="catalogue-more-author"><a href="' + (saga_url(page) if page else '#saga-libros') + '">'
+            + (f'Libro {numero} de la saga' if numero else 'Pertenece a la saga') + ' «' + esc(page['nombre'] if page else saga[0]) + '»</a></p>')
 
 
 def saga_missing_numbers(saga):
