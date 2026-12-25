@@ -77,7 +77,7 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 
 **Ritmo:** 3 de cada 4 turnos del lector son para los libros que faltan; el resto, para autores y actualizaciones. No se sube más porque Amazon lo frena.
 
-**Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). Se colocan todas de golpe en la siguiente actualización.
+**Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). La carga siguiente las coloca todas de golpe, también en los libros nuevos.
 
 No se guarda: patrocinados, historial de navegación, entrega y garantías.
 

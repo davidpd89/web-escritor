@@ -248,13 +248,14 @@ class RepasosDespuesDePublicar(unittest.TestCase):
         refresh = self.refresh
         llamadas = []
         with patch.object(refresh, 'fichas_de_autor_y_sello', lambda: llamadas.append('fichas') or []), \
+                patch.object(refresh, 'sinopsis_guardadas', lambda: 0), \
                 patch.object(refresh, 'assemble', lambda report, **k: llamadas.append('assemble') or 'ok'):
             refresh.publicar_recuperado({'new_books': ['isbn-1'], 'updated_books': [], 'stats': {}})
             refresh.publicar_recuperado({'new_books': [], 'updated_books': [], 'stats': {}})
         self.assertEqual(llamadas, ['assemble', 'fichas', 'assemble'])
 
     def test_las_sinopsis_van_en_el_job_de_autores(self):
-        self.assertIn('fichas_de_autor_y_sello() + sinopsis_del_job(config)', self.fuente)
+        self.assertIn('sinopsis_del_job(config) + fichas_de_autor_y_sello()', self.fuente)
         refresh = self.refresh
         with patch.object(refresh.git_estado, 'foto', lambda *a: {}), \
                 patch.object(refresh.git_estado, 'restaurar', lambda *a: None), \

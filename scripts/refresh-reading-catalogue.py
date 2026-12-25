@@ -742,6 +742,8 @@ def refresh(*, publish=False):
         if amazon:
             sinopsis_refresh(config, publish=False)
         return
+    if amazon and urgente:
+        sinopsis_guardadas()
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     # Las altas, a salvo antes de precios y sinopsis (r29): esas fases tardan y, si el runner muere o el job agota su
     # tiempo en medio, antes se perdía la noche entera. Mejor esfuerzo: el guardado final, tras ellas, es el que cuenta.
@@ -921,7 +923,11 @@ def publicar_recuperado(report, **kwargs):
     """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después.
 
     Con libros esperando, ningún repaso va por delante de publicarlos (24/12): autores y sellos quedan para su job."""
-    caidas = [] if report.get('new_books') else fichas_de_autor_y_sello()
+    if report.get('new_books'):
+        sinopsis_guardadas()
+        caidas = []
+    else:
+        caidas = fichas_de_autor_y_sello()
     result = assemble(report, changed=True, amplia=True, **kwargs)
     for fase, exc in caidas:
         degrade(fase, exc, 'el resto de la carga siguió')
@@ -1092,6 +1098,39 @@ def sellos_refresh():
     return changed
 
 
+def sinopsis_guardadas():
+    """Coloca las sinopsis ya recogidas por «Sinopsis pendientes» en los libros que no la tienen: sin red, en segundos.
+
+    25/12: con libros esperando la carga no busca sinopsis, y las recogidas (5.058 ese día) quedaban para otro job con su
+    propia ronda de comprobaciones de más de una hora. Las que traen los libros nuevos también sirven ya a los textos.
+    Si falla, se deshace solo lo suyo y la carga sigue. Devuelve cuántas puso."""
+    path = ROOT / 'data/reading-catalogue.json'
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        if catalogue_store.largest_file_bytes(path) >= CATALOGO_MAXIMO:
+            return 0
+        books = catalogue_store.load(path)
+        sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
+        puestas = sinopsis_almacen.aplicar(books, sinopsis_almacen.abrir())
+        if puestas:
+            ordenar_prosa(sin)
+            catalogue_store.save(path, books)
+        print(f'Sinopsis ya recogidas colocadas en la carga: {puestas}', flush=True)
+        return puestas
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::warning::Sinopsis recogidas sin colocar ({type(exc).__name__}: {exc}); la carga sigue', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+        return 0
+
+
+def ordenar_prosa(sin):
+    """Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro."""
+    for book in sin:
+        for field in ('sinopsis_breve', 'sinopsis_completa'):
+            if book.get(field):
+                book[field] = tidy_prose(book[field])
+
+
 def sinopsis_refresh(config, *, publish):
     """Sinopsis de las fichas que no la tienen (todostuslibros y Google Books). Devuelve si cambió algún libro o el
     registro de intentos. En prueba consulta unas pocas y no escribe: el ensayo comprueba la fase de verdad."""
@@ -1116,11 +1155,7 @@ def sinopsis_refresh(config, *, publish):
                              limite - time.monotonic() < MIN_TRASLADO
                              or (time.monotonic() - inicio >= SINOPSIS_MINIMO
                                  and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])))
-    # Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro.
-    for book in sin:
-        for field in ('sinopsis_breve', 'sinopsis_completa'):
-            if book.get(field):
-                book[field] = tidy_prose(book[field])
+    ordenar_prosa(sin)
     print('Sinopsis: ' + json.dumps(stats, ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/sinopsis-report.json', stats)
     if not publish:
