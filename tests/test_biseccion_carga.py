@@ -379,6 +379,15 @@ class AssembleTest(unittest.TestCase):
         self.assertEqual(calls['flagged'], [{}])  # solo la cuarentena inicial: nada apartado
         self.assertEqual(len(calls['published']), 1)
 
+    def test_codigo_roto_que_cita_libros_de_ejemplo_no_repite_vueltas_ni_para_la_carga(self):
+        """25/12 (run 51782841457): citaba un ISBN de ejemplo y repetía 30 min de contratos por vuelta."""
+        libros = [{'id': 'isbn-9791388493003', 'slug': 'magic-1-9791388493003', 'isbn13': '9791388493003'}]
+        roto = [{'test': 'test_x.T.test_ejemplo', 'tipo': 'fallo', 'texto': 'falta 9791388493003'}]
+        calls = self.run_assemble([], [roto, roto, roto], [], libros=libros)
+        # entera; luego lo que falló, lo primero; y la entera otra vez, ya sin contarlo
+        self.assertEqual(calls['codigo'], [None, ['test_x.T.test_ejemplo'], None])
+        self.assertEqual(len(calls['published']), 1)
+
     def test_un_contrato_de_datos_sin_libro_se_atribuye_por_biseccion(self):
         calls = self.run_assemble([self.SIN_LIBRO], [], {'isbn-2': 'bisección'})
         self.assertEqual(calls['flagged'][-1], {'isbn-2': 'bisección'})

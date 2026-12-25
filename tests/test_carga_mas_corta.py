@@ -206,10 +206,10 @@ class Montaje(unittest.TestCase):
         bucle = self.cuerpo('assemble')
         bucle = bucle[bucle.index('    while True:'):]
         solo = bucle.index("data_contract_failures('--solo', ','.join(repetir)) if repetir else []")
-        entera = bucle.index('if not failures:\n            failures = data_contract_failures(*(')
+        entera = bucle.index('failures = data_contract_failures(*(')
         self.assertLess(solo, entera, 'si lo que falló ya pasa, corre la pasada entera: ningún contrato se salta')
         self.assertIn("repetir = [f['test'] for f in failures]", bucle)
-        self.assertLess(bucle.index("repetir = [f['test'] for f in failures]"), bucle.index('code_contract_failures(wide)'))
+        self.assertLess(bucle.index("repetir = [f['test'] for f in failures]"), bucle.index('de_codigo(None)'))
 
     def test_aparta_antes_de_construir_lo_que_nombran(self):
         refresh = self.refresh
