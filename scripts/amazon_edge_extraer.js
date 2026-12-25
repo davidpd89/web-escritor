@@ -62,6 +62,43 @@
     return { titulo: T(c.querySelector('.a-carousel-heading, h2')?.innerText), nombre: (o.match(/"name"\s*:\s*"([^"]+)"/) || [])[1] || '',
       asins: [...new Set(ids.length ? ids : dom)] };
   }).filter(c => c.titulo && c.asins.length);
+  // Lo que Amazon pinta al bajar por la página (fase 2 de docs/PROCESO-CARGA-LIBROS.md): solo está si la ficha se leyó
+  // entera (amazon_edge.Lector con `entera`). El bloque completo se guarda por libro fuera de git.
+  const todos = s => [...document.querySelectorAll(s)];
+  const propio = (location.href.match(/\/dp\/([A-Z0-9]{10})/) || [])[1] || null;
+  const asinDe = href => ((href || '').match(/\/dp\/([A-Z0-9]{10})/) || [])[1] || null;
+  const idImagen = src => ((src || '').match(/\/images\/I\/([^._]+)/) || [])[1] || null;
+  const unicos = lista => [...new Set(lista.filter(Boolean))];
+  // «Comprados juntos habitualmente»: el botón de comprar todo lleva los ASIN del lote, con este libro el primero.
+  const juntos = unicos(todos('[id^="sims-productBundle"] [data-asins]')
+    .flatMap(e => (e.getAttribute('data-asins') || '').match(/[A-Z0-9]{10}/g) || [])).filter(a => a !== propio);
+  // Opiniones: ni nombre ni perfil de quien las escribe.
+  const vistas = new Set();
+  const opiniones = todos('[data-hook="review"]').map(r => {
+    const cuerpo = r.querySelector('[data-hook="reviewRichContentContainer"], [data-hook="review-body"], [data-hook="reviewText"]');
+    const cuando = T(r.querySelector('[data-hook="review-date"]')?.innerText).match(/Reseñado en (.+?) el (.+)$/) || [];
+    return {
+      texto: T(cuerpo?.innerText), titulo: T(r.querySelector('[data-hook="reviewTitle"], [data-hook="review-title"]')?.innerText) || null,
+      estrellas: Number((T(r.querySelector('[data-hook="review-star-rating"], [data-hook="cmps-review-star-rating"]')?.innerText).match(/(\d)(?:[.,]\d)?\s*de\s*5/) || [])[1]) || null,
+      pais: (cuando[1] || '').replace(/^(el|los|las|la) /i, ''), fecha: cuando[2] || null, verificada: !!r.querySelector('[data-hook="avp-badge"]'),
+      util: T(r.querySelector('[data-hook="helpful-vote-statement"]')?.innerText) || null,
+    };
+  }).filter(o => o.texto.length >= 20 && !vistas.has(o.texto) && vistas.add(o.texto));
+  // Textos de la editorial («Contraportada», «Biografía del autor», «Críticas»…), cada uno con su título.
+  const editorial = todos('#editorialReviews_feature_div h3, #editorialReviews_feature_div h4')
+    .map(h => ({ titulo: T(h.innerText), texto: T(h.nextElementSibling?.innerText) })).filter(e => e.titulo && e.texto);
+  // «Más información del producto»: láminas de la editorial y tabla de otros libros del autor.
+  const aplus = {
+    texto: T(q('#aplus_feature_div')?.innerText).replace(/^Más información del producto\s*/i, '').slice(0, 6000),
+    imagenes: unicos(todos('#aplus_feature_div img').map(i => i.getAttribute('data-src') || i.getAttribute('src'))).filter(u => /aplus-media/.test(u)),
+    asins: unicos(todos('#aplus_feature_div a').map(a => asinDe(a.getAttribute('href')))).filter(a => a !== propio),
+  };
+  const videos = todos('[data-video-url]').map(v => ({ titulo: T(v.getAttribute('data-title')), url: v.getAttribute('data-video-url'),
+    asin: v.getAttribute('data-product-asin'), de: T(v.getAttribute('data-vendor-name')) || null }))
+    .filter((v, i, a) => v.url && a.findIndex(w => w.url === v.url) === i);
+  // Otros idiomas de la misma obra: «1,8410256355» es la posición y el ASIN de esa edición.
+  const idiomas_obra = todos('option[id^="native_media_language_"]').map(o => ({ idioma: T(o.innerText),
+    asin: ((o.getAttribute('value') || '').match(/,([A-Z0-9]{10})$/) || [])[1] || null })).filter(o => o.idioma && o.asin);
   return JSON.stringify({
     url: location.href, titulo_pagina: pagina, titulo: T(q('#productTitle')?.innerText),
     no_encontrada: /no encontrada|Page Not Found|perro/i.test(pagina) && !q('#productTitle'),
@@ -71,8 +108,8 @@
     disponibilidad: T(q('#availability')?.innerText) || null,
     // Histograma 5★…1★: una fila por estrella con su porcentaje (aria-label o texto). Carga diferida (ADR 0011): solo
     // está si la ficha ya lo pintó; reading_amazon_market.ficha_histograma lo interpreta.
-    histograma: [...document.querySelectorAll('#histogramTable tr, #histogramTable li, #cm_cr_dp_d_rating_histogram li')]
-      .map(f => T(f.querySelector('[aria-label]')?.getAttribute('aria-label') || f.innerText)).filter(Boolean),
+    histograma: [...document.querySelectorAll('#histogramTable tr, #histogramTable li, #cm_cr_dp_d_rating_histogram li, [data-testid="ratings-histogram-rows"] a')]
+      .map(f => T(f.getAttribute('aria-label') || f.querySelector('[aria-label]')?.getAttribute('aria-label') || f.innerText)).filter(Boolean),
     // «Nuevo y de segunda mano desde…» / «Segunda mano desde…» (otros vendedores): lo interpreta ficha_segunda_mano.
     segunda_mano: [...document.querySelectorAll('#olpLinkWidget_feature_div, #usedAccordionRow, #usedBuySection')]
       .map(e => T(e.innerText)).filter(Boolean).join(' | ') || null,
@@ -82,5 +119,16 @@
     precios_audible: [...document.querySelectorAll('.adbl_bb_pay_price .a-offscreen')].map(e => T(e.textContent)).filter(Boolean),
     // Id de la imagen principal de esta ficha (papel, Kindle o Audible): la portada propia de su formato.
     portada: ((q('#landingImage, #ebooksImgBlkFront, #imgBlkFront, #main-image')?.getAttribute('src') || '').match(/\/images\/I\/([^._]+)/) || [])[1] || null,
+    comprados_juntos: juntos, opiniones, editorial, aplus, videos, idiomas_obra,
+    // «Los clientes dicen»: resumen que Amazon hace con IA. Solo sirve de apoyo a nuestros textos; no se publica.
+    resumen_opiniones: T(q('[data-testid="overall-summary"]')?.innerText) || null,
+    descripcion: T(q('#bookDescription_feature_div')?.innerText).replace(/\s*Leer (?:más|menos)$/i, '') || null,
+    valoracion: T(q('#acrPopover')?.getAttribute('title')) || null, valoraciones: T(q('#acrCustomerReviewText')?.innerText) || null,
+    descuento: T(q('#corePriceDisplay_desktop_feature_div .savingsPercentage')?.innerText) || null,
+    comprados_mes: T(q('#socialProofingAsinFaceout_feature_div')?.innerText) || null,
+    numero_uno: T(q('#zeitgeistBadge_feature_div .cat-link')?.innerText).replace(/^en /, '') || null,
+    serie_texto: T(q('#seriesBulletWidget_feature_div')?.innerText) || null,
+    imagenes: unicos(todos('#altImages li').filter(l => !/video/i.test(l.className)).map(l => idImagen(l.querySelector('img')?.getAttribute('src')))),
+    muestra: !!q('#pbooksReadSampleButton, #ebooksReadSampleButton, #litb-read-frame, [id*="ReadSampleButton"]'),
   });
 })()

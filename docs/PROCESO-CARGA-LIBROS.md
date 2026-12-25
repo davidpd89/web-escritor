@@ -6,8 +6,8 @@ Documento maestro, acordado con David el 25/12/2026. Si el código y este docume
 
 | Fase | Qué hace | Resultado | Estado (25/12/2026) |
 |---|---|---|---|
-| 1. Listado | Recorre Amazon cada día, por categoría y fecha | Documento maestro con todos los libros | Funciona; se amplía con los datos que se perdían |
-| 2. Ficha | Abre uno a uno los libros que faltan en la web | Ficha completa guardada | El lector existe, pero solo abre libros ya publicados |
+| 1. Listado | Recorre Amazon cada día, por categoría y fecha | Documento maestro con todos los libros | Hecha |
+| 2. Ficha | Abre uno a uno los libros que faltan en la web | Ficha completa guardada | Hecha: abre primero los libros que faltan |
 | 3. Publicar | Sube los libros leídos | Libro en la web | Por conectar con las fases 1 y 2 |
 | 4. Actualizar | Cambia solo el dato que ha cambiado | Precio, valoración, etc. al día | Por conectar |
 | 5. Textos | La IA escribe «para quién es» y lo demás con la ficha guardada | Texto propio | Funciona aparte |
@@ -46,11 +46,26 @@ No se guarda, porque depende del día o de quien mira: entrega, Prime, cuotas, c
 
 La tarjeta no dice quién es autor y quién traductor: el papel de cada uno sale de la ficha (fase 2). Tampoco trae editorial, páginas ni sinopsis.
 
-Cada libro del maestro tiene un estado: `nuevo`, `leído`, `publicado` o `descartado` con su motivo.
+Cada libro del maestro tiene un estado:
+
+| Estado | Qué significa | Dónde consta |
+|---|---|---|
+| nuevo | Está en el maestro, no en la web, y su ficha no se ha leído | No está en `nuevos.json` |
+| leído | Ficha completa guardada; listo para publicar | `nuevos.json` |
+| espera | A la ficha le falta el título, el autor, la fecha o el ISBN; se relee cada día | `nuevos.json`, con el motivo |
+| descartado | La ficha es de otro ISBN o está en otro idioma | `nuevos.json`, con el motivo |
+| error | Amazon no la mostró; se reintenta al día siguiente | `nuevos.json`, con el motivo |
+| publicado | Está en la web | Catálogo de la web |
 
 ## Fase 2. Ficha del libro
 
-Entran los libros del maestro que salen de hoy en adelante, o salieron en los 7 últimos días, y no están en la web. El lector abre cada uno, **baja hasta el final** (parte de la página solo carga al bajar) y la guarda entera.
+Entran los libros del maestro que salen de hoy en adelante, o salieron en los 7 últimos días, y no están en la web. El lector abre cada uno, espera a que Amazon pinte también los bloques que solo cargan al bajar, y la guarda entera.
+
+- Código: `scripts/amazon_fichas_completas.py` (cola, estados y almacén), `scripts/amazon_edge.py` (navegador) y `scripts/amazon_edge_extraer.js` (qué se copia de la página).
+- Datos: un fichero por libro en `completas/` y el estado en `nuevos.json`, dentro de `%LOCALAPPDATA%\amazon-fichas-estado\reading-amazon-audit` en el PC de David. No se suben a git: llevan opiniones y textos ajenos.
+- Orden: primero las editoriales de España (ISBN 978-84 y 979-13), por cercanía de la fecha; después las ediciones extranjeras y los autopublicados.
+- Turnos: uno de cada dos es para un libro que falta; el resto, listados y autores.
+- Los libros ya publicados se releen sin navegador. Esa lectura trae todo menos «también compraron», el precio de cada formato y los vídeos, y no borra los que ya se tenían.
 
 Lo que trae una ficha (revisado el 25/12/2026 en 8 libros: superventas, preventa, infantil, manga, traducido, bolsillo, autopublicado y clásico):
 
@@ -65,16 +80,16 @@ Lo que trae una ficha (revisado el 25/12/2026 en 8 libros: superventas, preventa
 | Edad de lectura | sí | Infantil y juvenil |
 | Formatos, precios y quién lo vende | sí | Compra |
 | Biografía y foto del autor | sí | Material para la ficha de autor |
-| **Comprados juntos habitualmente** | **no** | Bloque en la ficha |
-| **También compraron** | casi nunca: carga al bajar | «También te puede interesar» |
-| **También vieron** | casi nunca: carga al bajar | «También te puede interesar» |
-| **Reparto de estrellas (5 a 1)** | casi nunca: carga al bajar | Ficha |
-| **«Los clientes dicen»** | **no** | Material para el texto de la IA |
-| **Reseñas destacadas** | en otro proceso, con otro navegador | Material para nuestras reseñas, en la misma visita |
-| **Otros idiomas de la obra** | **no** | Ediciones |
-| **Tabla de otros libros del autor, con sinopsis** | **no** | Ficha de autor y relacionados |
-| **Títulos populares del autor** | **no** | Ficha de autor |
-| **Imágenes interiores y vídeos de la editorial** | **no** | Por decidir |
+| Comprados juntos habitualmente | nuevo | Los primeros de «También te puede interesar» |
+| También compraron | casi nunca; ahora sí | «También te puede interesar» |
+| También vieron | sí | «También te puede interesar» |
+| Reparto de estrellas (5 a 1) | no: Amazon cambió su forma; ahora sí | Ficha (diseño por decidir) |
+| «Los clientes dicen» | nuevo | Material para el texto de la IA |
+| Reseñas destacadas (hasta 14) | en otro proceso; ahora también en esta visita | Material para nuestras reseñas, en la misma visita |
+| Otros idiomas de la obra | nuevo | Ediciones (diseño por decidir) |
+| Otros libros del autor en el bloque de la editorial | nuevo | Ficha de autor y relacionados |
+| Títulos populares del autor | nuevo | Ficha de autor |
+| Imágenes interiores, láminas y vídeos de la editorial | nuevo | Ficha (diseño por decidir) |
 
 No se guarda: patrocinados, historial de navegación, entrega y garantías.
 
@@ -82,7 +97,7 @@ Si falta un dato en Amazon:
 
 | Falta | Qué se hace |
 |---|---|
-| Título, autor, fecha o ISBN | Espera con su motivo y se relee al día siguiente |
+| Título, autor, fecha o ISBN | Queda en `espera` con su motivo y se relee al día siguiente |
 | Portada | Entra con la provisional y se relee cada 3 días |
 | Sinopsis | Se busca en todostuslibros por ISBN; si tampoco está, entra sin ella |
 
