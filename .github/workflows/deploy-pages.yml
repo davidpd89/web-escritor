@@ -1,17 +1,16 @@
 name: Deploy Pages
 
 on:
-  # 23/12 (David): sin despliegue por push (58 pushes/día). Cada 30 min, y solo si main cambió desde el
-  # último despliegue en verde (job `dia`); a mano, siempre. Minutos 17 y 47, no */30 (23/12): en :00 y :30 GitHub
-  # va saturado y pierde schedules (de 11:30 a 13:40 no saltó ni uno). Red de seguridad: scripts/pulso.py
-  # (comprobación relanzar_despliegue) lo despacha si main lleva más de 45 min sin desplegar.
+  # 23/12 (David): sin despliegue por push (58 pushes/día). 26/12: el cron 17,47 se perdía (mediana de 50 min
+  # y máximo de 5 h de fusión a despliegue en 7 días); ahora lo despacha despliegue-pendiente.yml en cada push a
+  # main y cada 10 min, solo si main va por delante de lo desplegado y no hay un despliegue de esa punta en vuelo
+  # (scripts/despliegue_pendiente.py). Red de seguridad: scripts/pulso.py (relanzar_despliegue, 45 min).
   # Cambio de día (D1, R4-4): a las 00:05 de Madrid se vuelve a publicar con la fecha nueva aunque no haya
   # commits (novedades, próximos, ofertas). GitHub usa UTC: 22:05 en verano y 23:05 en invierno; el job «dia»
   # descarta la que cae a las 23 de Madrid (aún el día anterior). Un retraso de GitHub no la pierde.
   schedule:
     - cron: '5 22 * * *'
     - cron: '5 23 * * *'
-    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       before_sha:
@@ -44,14 +43,12 @@ jobs:
     outputs:
       hoy: ${{ steps.dia.outputs.hoy }}
       seguir: ${{ steps.dia.outputs.seguir }}
-      antes: ${{ steps.dia.outputs.antes }}
     steps:
       - name: Día del despliegue (Madrid)
         id: dia
         env:
           EVENT_NAME: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
-          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -60,14 +57,7 @@ jobs:
           if [ "$EVENT_NAME" = schedule ]; then
             # +0200 verano: vale el de las 22 UTC; +0100 invierno: el de las 23 UTC.
             if [ "$(TZ=Europe/Madrid date +%z)" = +0200 ]; then propio='5 22 * * *'; else propio='5 23 * * *'; fi
-            if [ "$CRON" = '17,47 * * * *' ]; then
-              # Cada 30 min (17,47): publica solo si main cambió desde el último despliegue en verde.
-              antes=$(gh run list -R "$GITHUB_REPOSITORY" --workflow deploy-pages.yml --branch main --status success -L 1 --json headSha -q '.[0].headSha' || true)
-              echo "antes=$antes" >> "$GITHUB_OUTPUT"
-              [ "$antes" != "$GITHUB_SHA" ] || seguir=false
-            else
-              [ "$CRON" = "$propio" ] || seguir=false
-            fi
+            [ "$CRON" = "$propio" ] || seguir=false
           fi
           echo "seguir=$seguir" >> "$GITHUB_OUTPUT"
       # Un disparo descartado acababa en «success» sin desplegar nada: los workflow_run de Deploy Pages con
@@ -261,7 +251,7 @@ jobs:
   # Nunca tumba el run: sin derivar, lista vacía y aviso; indexnow-after-deploy.yml la recoge al acabar.
   # Mismo entorno que el build (Python, requisitos, Node y lockfile): el árbol «antes» se materializa igual.
   indexnow:
-    needs: [dia, build]  # `dia` da «antes» (último despliegue en verde) en el disparo de cada 30 min
+    needs: [dia, build]  # «antes» (último despliegue en verde) llega como before_sha de despliegue-pendiente.yml
     # Sin esto heredaría el «skipped» de `dia` (omitido en push) a través de `build`.
     if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
@@ -329,7 +319,7 @@ jobs:
       # vivo, el paso siguiente reconstruye como antes.
       - name: Web anterior desde el último despliegue
         id: anterior
-        if: github.event_name == 'push' || needs.dia.outputs.antes != ''
+        if: github.event_name == 'push' || inputs.before_sha != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/indexnow_anterior.py
@@ -337,7 +327,7 @@ jobs:
       - name: Derive changed public URLs for IndexNow
         env:
           EVENT_NAME: ${{ github.event_name }}
-          BEFORE_SHA: ${{ github.event.before || inputs.before_sha || needs.dia.outputs.antes }}
+          BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
           ANTERIOR_HAY: ${{ steps.anterior.outputs.hay }}
           ANTERIOR_DIR: ${{ steps.anterior.outputs.dir }}
         shell: bash
