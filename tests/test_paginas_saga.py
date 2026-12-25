@@ -212,6 +212,20 @@ class PaginasSagaTest(unittest.TestCase):
                          {1: ['Diario 1'], 2: ['Diario 2: días de perros'], 3: ['Diario 3'], 5: ['Diario 5']})
         self.assertEqual([x['numero'] for x in sagas['oscuridad']['entregas']], [1, 2, 3])
 
+    def test_ficha_del_hueco_por_titulo_se_pinta_sin_saga_amazon(self):
+        """25/12/2026 (run 51735412949): la ficha del tomo que llena un hueco por el título no tiene `saga_amazon` y
+        render_book / _start_saga_item leían b['saga_amazon'] → KeyError y 17 fichas sin pintar en la carga."""
+        hueco = self.book('Diario 2: días de perros', 'x', 0)
+        hueco.pop('saga_amazon')
+        books = [self.book('Diario 1', 'Diario', 1), self.book('Diario 3', 'Diario', 3), self.book('Diario 5', 'Diario', 5), hueco]
+        data = self.data(books)
+        self.assertEqual(builder.saga_page_of(data, hueco)['slug'], 'diario')
+        item = builder._start_saga_item(data, hueco, [])
+        self.assertIsNotNone(item)
+        self.assertIn('este es el libro 2.', item[1])
+        html = builder.render_book(data, hueco, self.template)
+        self.assertIn('href="/recomendaciones/sagas/diario/"', html)
+
 
 if __name__ == '__main__':
     unittest.main()
