@@ -52,7 +52,7 @@ class GateEsperaTests(unittest.TestCase):
                 # 23/12 (David): en la PR solo construir + artefacto; lo pesado corre de noche y a mano.
                 self.assertEqual(JOBS[job]['if'], "${{ github.event_name != 'pull_request' }}", job)
             else:
-                self.assertNotIn('if', JOBS[job])
+                self.assertEqual(JOBS[job]['if'], '${{ always() }}')
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {
             'CONTRATOS_1': '${{ needs.contratos-1.result }}', 'CONTRATOS_2': '${{ needs.contratos-2.result }}',
@@ -92,6 +92,14 @@ class GateEsperaTests(unittest.TestCase):
         # El artefacto público se construye una sola vez, en su propio job de la puerta (#1872).
         self.assertNotIn('Build final public artifact', nombres)
         self.assertIn('Build final public artifact', [s.get('name') for s in JOBS['public-artifact-contract']['steps']])
+
+    def test_el_obligatorio_no_se_salta_si_falla_la_construccion(self):
+        """GitHub aprueba un check obligatorio saltado (25/12, #3136): tiene que correr siempre y empezar exigiéndola."""
+        job = JOBS['public-artifact-contract']
+        self.assertEqual(job['if'], '${{ always() }}')
+        primero = job['steps'][0]
+        self.assertEqual(primero['env'], {'CONSTRUIR': '${{ needs.construir.result }}'})
+        self.assertEqual(primero['run'], 'test "$CONSTRUIR" = success')
 
     def test_si_la_previa_no_acaba_bien_la_puerta_cae(self):
         pasos = [s for s in JOBS['required-merge-gate']['steps'] if 'run' in s]
