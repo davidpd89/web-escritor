@@ -122,6 +122,7 @@ TRACKED_ASSETS = {
     "noveris.css": "1",
     "v1-cuaderno-topics.css": "1",
     "v1-atlas.css": "4",
+    "atlas-base.css": "1",
     "atlas-catalogue.js": "3",
     "v1-community.css": "4",
     "v1-catalogue-community.css": "3",

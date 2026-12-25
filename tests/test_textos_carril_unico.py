@@ -1,4 +1,4 @@
-"""24/12/2026 (David): una sola IA a la vez escribiendo fichas, con relevo cuando se queda sin cupo, y lo próximo antes."""
+"""Carriles de textos: cada IA en su proceso, todas a la vez si hay memoria (25/12/2026, David), y lo próximo antes."""
 import importlib.util
 import sys
 import types
@@ -21,6 +21,57 @@ def cargar(nombre, rel):
 
 
 rt = cargar('rt_carril_unico', 'scripts/reading-texts.py')
+
+
+@pytest.fixture(autouse=True)
+def con_memoria(monkeypatch):
+    monkeypatch.setattr(cu.servir, '__defaults__', (*cu.servir.__defaults__[:-1], lambda: 8000))
+
+
+class Hijo:
+    def __init__(self, cmd):
+        self.ia = next(x for x in cmd if x.startswith('--ia=')).split('=')[1]
+        self.fin, self.pid = None, 0
+
+    def poll(self):
+        return self.fin
+
+    def wait(self, timeout=None):
+        self.fin = 0
+        return 0
+
+
+def test_todas_las_ia_a_la_vez_y_la_que_cae_se_relanza(tmp_path):
+    reloj, lanzados, vivos = [0.0], [], []
+
+    def dormir(s):
+        reloj[0] += s
+        vivos.append(sum(h.poll() is None for h in lanzados))
+        if 300 < reloj[0] < 320:
+            lanzados[1].fin = 1
+    cu.supervisar(types.SimpleNamespace(hasta=0.5, out=tmp_path), lanzar=lambda cmd, **k: lanzados.append(Hijo(cmd)) or lanzados[-1],
+                  reloj=lambda: reloj[0], dormir=dormir)
+    assert max(vivos) == len(cu.IAS) == 4
+    assert [h.ia for h in lanzados] == nombres(cu.IAS) + [cu.IAS[1].nombre]
+
+
+def test_sin_memoria_no_se_abre_otro_turno_y_al_haberla_si(tmp_path, monkeypatch):
+    monkeypatch.setattr(cu, 'LOCAL', tmp_path)
+    monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
+    reloj, visto = [0.0], []
+
+    def turno(ia, out, horas):
+        visto.append(reloj[0])
+        reloj[0] += 3600
+        return 0
+    cu.servir(types.SimpleNamespace(hasta=1, out=tmp_path), ias=cu.IAS[1:2], turno=turno, reloj=lambda: reloj[0],
+              dormir=lambda s: reloj.__setitem__(0, reloj[0] + s), memoria=lambda: 300 if reloj[0] < 600 else 2000)
+    assert visto == [600]
+
+
+def test_memoria_libre_se_puede_leer():
+    libre = cu.memoria_libre_mb()
+    assert libre is None or libre > 0
 
 
 def nombres(ias):
@@ -52,7 +103,7 @@ def test_los_fallos_repetidos_descansan_cada_vez_mas_y_un_turno_bueno_lo_borra()
     assert cu.anotar(ia, 0, pausas, 0) == 0 and not pausas
 
 
-def test_nunca_hay_dos_ia_a_la_vez_y_si_todas_descansan_espera(tmp_path, monkeypatch):
+def test_un_carril_con_varias_ia_las_turna_y_si_todas_descansan_espera(tmp_path, monkeypatch):
     monkeypatch.setattr(cu, 'LOCAL', tmp_path)
     monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
     reloj, visto, activos = [0.0], [], []

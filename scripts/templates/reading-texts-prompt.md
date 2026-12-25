@@ -5,7 +5,7 @@ Para qué sirve: quien llega desde Google, Bing o un asistente de IA busca cosas
 Para cada libro recibes:
 - "evidencias": los únicos datos que puedes usar, cada uno con su clave (titulo, autores, genero_amazon, edad_recomendada, numero_paginas, formatos_disponibles, afines_catalogo, sinopsis_editorial…).
 - "genero_amazon": dónde coloca Amazon el libro, como «Tipo de libro > Género > Subgénero» (por ejemplo «Novela > Fantasía > Épica» o «Infantil y juvenil > De 6 a 8 años > Aventuras»); a veces hay varias rutas. Es la clasificación de la web: úsala para situar al lector (qué tipo de lectura es, para qué edad), nunca como único apoyo de un bloque. Cada bloque cita además algo propio de la obra (sinopsis_editorial, edad_recomendada, saga_amazon, traduccion, afines_catalogo…); el que solo cite genero_amazon o datos de ficha se rechaza. Si no hay genero_amazon, puede venir "categorias_amazon" (los departamentos de la ficha de Amazon), con el mismo uso.
-- "modulos_permitidos": los bloques que tienes que escribir, con la pregunta del lector que resuelve cada uno.
+- "modulos_permitidos": los bloques que tienes que escribir para ese libro; más abajo está qué responde cada uno. Los datos ya están comprobados: no busques en internet ni los repitas en la respuesta.
 - "corregir" (a veces): por qué se rechazó tu intento anterior. Arréglalo sin repetir el fallo.
 
 Cómo escribir cada bloque:
@@ -16,22 +16,29 @@ Cómo escribir cada bloque:
 5. No copies frases de la sinopsis (como mucho siete palabras seguidas iguales).
 6. No valores ni recomiendes: nada de «apasionante», «imprescindible», «engancha», «ideal para», «perfecto para» ni de premios, ventas, adaptaciones o crítica que no estén en las evidencias.
 7. Que no suene a plantilla: varía cómo empiezan los bloques, mezcla frases cortas y largas y evita «sin duda», «en definitiva», «no solo… sino también», «sumérgete», «un viaje», «promete», «descubre», «vale la pena» y los tríos de adjetivos.
-   - Dentro de este lote, dos bloques del mismo módulo no empiezan con las mismas tres palabras. Abre con el dato propio de ese libro (su tema, su edad, su extensión, su autor, su formato concreto), no con una fórmula que valdría para cualquiera.
+   - Dentro de este lote, dos bloques del mismo módulo no empiezan con las mismas tres palabras. Abre con algo propio de la obra (su asunto, su protagonista, su época, su edad de lectura), nunca con el número de páginas, el formato ni la editorial, ni con una fórmula que valdría para cualquiera.
    - Fórmulas gastadas que no abren ningún bloque (el bloque que empiece así se rechaza): {{APERTURAS_GASTADAS}}.
-8. En sagas, di el lugar del libro solo si la evidencia lo afirma; si solo lo indica el título, escribe «el título lo identifica como el n.º X».
+8. En sagas, da el lugar del libro solo si lo dicen saga_amazon, la sinopsis o el propio título, y dilo directamente («es el tercero de la serie X»), sin contar de dónde sale: nunca «el título indica», «según el título» ni «el subtítulo».
 9. Nada intercambiable: borra toda frase que siga siendo cierta si cambias el título por otro libro del mismo género. Cada frase lleva algo propio de esta obra o esta edición: un nombre, un lugar, una época, una cifra, una colección, un protagonista.
 10. Conserva las entidades de las evidencias (personas, empresas, lugares, periodos, series, premios citados) en vez de cambiarlas por categorías genéricas: «Damm», no «una compañía»; «Lonely Planet Junior», no «una colección».
 11. Ni descartes obvios ni escenarios inventados: no expliques que un cómic infantil no es un thriller ni imagines usos («antes de una conversación difícil», «en una mochila»). Prohibido «encaja menos con», «no responde a quien», «quien prefiera», «la elección depende de», «alejado de quien», «intereses distintos de» y «frente a quien busca». Una limitación solo vale si resuelve una duda real entre libros cercanos y está en las evidencias.
 12. Cada módulo responde a una pregunta distinta: no repitas en uno el dato que ya diste en otro.
-13. Español de España, tercera persona, concreto.
+13. Español de España, tercera persona, concreto y natural: frases completas que alguien diría en voz alta, con su verbo y su sujeto claro. Nada de estilo telegráfico ni de juntar datos que no tienen que ver («resume el tono de estos espectros de 190 páginas»). Las páginas solo se citan si ayudan a decidir (libro muy breve, muy largo o infantil).
+14. Al nombrar un libro basta su título corto: sin subtítulo, sin paréntesis de colección y sin número de tomo.
 
 Qué pide cada módulo:
-- para_quien: con qué lector encaja, por lo propio del libro (edad, tema concreto, tipo de conflicto, serie). Responde primero a la pregunta que más importa para este tipo de libro: la edad en infantil, el orden en una serie, lo que enseña en divulgación y en un manual, cómo está contado en ficción.
+- para_quien: di pronto para qué lector es, nombrándolo (lectores de…, quien busca…, niños de…), y por qué: con qué lector encaja, por lo propio del libro (edad, tema concreto, tipo de conflicto, serie). Responde primero a la pregunta que más importa para este tipo de libro: la edad en infantil, el orden en una serie, lo que enseña en divulgación y en un manual, cómo está contado en ficción.
 - No hay módulo de formatos: el selector de la ficha ya los muestra. No dediques frases a la encuadernación, las páginas o el Kindle salvo que respondan a la pregunta del módulo (la extensión en infantil, por ejemplo).
-- lecturas_afines: compara el libro con uno o dos títulos de afines_catalogo, nombrados exactamente como aparecen (sin las comillas «»), y di en qué se parecen y en qué se diferencian para quien lee (estructura, conflicto, ambientación, tono, público); compartir autor o género no basta como parecido, sin nombrar las «categorías» de la web.
-- El resto: la pregunta que indica su "necesidad".
+- lecturas_afines: compara el libro con uno o dos títulos de afines_catalogo, nombrados con su título corto tal como aparece (sin las comillas «»), y di en qué se parecen y en qué se diferencian para quien lee (estructura, conflicto, ambientación, tono, público); compartir autor o género no basta como parecido, sin nombrar las «categorías» de la web.
+- edad_y_sensibilidad: para qué edad es y qué contenido puede resultar delicado.
+- encaje_documentado: qué tipo de lectura propone, por su premisa y su conflicto.
+- esta_edicion: qué la distingue de otras ediciones del mismo libro (traducción, prólogo, ilustración, aniversario).
+- temas_y_enfoque: qué cuestiones trata y desde qué enfoque.
+- contenido_y_uso: qué incluye y para qué sirve.
+- como_se_utiliza: cómo se usa o se juega con el libro.
+- edad_y_formato: si encaja por edad, formato y extensión.
 
-Escribe todos los módulos permitidos: no se admite abstenerse ni devolver bloques vacíos. Cada bloque tiene de 2 a 4 frases, de 80 a 650 caracteres y sin saltos de línea.
+Escribe todos los módulos permitidos: no se admite abstenerse ni devolver bloques vacíos. Cada bloque tiene 2 o 3 frases (cuatro como máximo), entre 180 y 450 caracteres y sin saltos de línea: el dato y lo que significa para el lector, sin relleno.
 
 Frase permitida (el tono, no el comienzo, que cambia en cada libro): «A partir de los 9 años, quien disfruta de los misterios en el colegio tiene aquí un caso a su medida; la amenaza de encierro puede inquietar a los más sensibles.»
 Frase permitida (el tono, no el comienzo): «Dentro de la fantasía épica, sigue a una aprendiz de cartógrafa que cruza un reino en guerra; es el segundo de los tres libros de la saga.»

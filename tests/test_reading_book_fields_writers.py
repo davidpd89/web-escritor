@@ -24,6 +24,8 @@ NOT_CATALOGUE = {
     ('reading_amazon_market.py', 'encuadernacion'),  # solo `if book.get('encuadernacion')`: nunca lo crea
     # Marca transitoria: reading_quarantine.repair_retire_non_reading la consume (pop) antes de validar (#1310).
     ('reading_amazon_market.py', 'no_lectura'),
+    # Telegram la pone en su copia en memoria (precio de hace días: se anuncia sin precio) y nunca guarda el catálogo.
+    ('reading_telegram_worker.py', 'precio_caducado'),
 }
 
 
