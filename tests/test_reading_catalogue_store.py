@@ -185,5 +185,13 @@ class RealCatalogueTests(unittest.TestCase):
         self.assertLess(store.largest_file_bytes(path), GITHUB_LIMIT // 4)
 
 
+class OrdenDeEtiquetas(unittest.TestCase):
+    def test_por_libro_y_sin_mover_las_de_cada_uno(self):
+        """25/12/2026, #3054: añadidas al final, las etiquetas de main y las de la carga chocaban siempre."""
+        rel = [{'libro_id': 'b', 'categoria_id': 'z'}, {'libro_id': 'a', 'categoria_id': 'x'}, {'libro_id': 'b', 'categoria_id': 'c'}]
+        guardado = json.loads(store.split({'libros': [], 'libro_categorias': rel})[store.RELATIONS])
+        self.assertEqual([(r['libro_id'], r['categoria_id']) for r in guardado], [('a', 'x'), ('b', 'z'), ('b', 'c')])
+
+
 if __name__ == '__main__':
     unittest.main()

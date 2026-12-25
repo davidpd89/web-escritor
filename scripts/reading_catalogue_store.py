@@ -115,7 +115,9 @@ def split(data):
     meta['troceado'] = {'formato': FORMAT, 'claves': list(data), 'orden': order}
     files = {META: dumps(meta)}
     if 'libro_categorias' in data:
-        files[RELATIONS] = dumps(data['libro_categorias'])
+        # Por libro (y en el orden de cada libro): si se añaden al final, cualquier etiqueta nueva en main choca con las de
+        # la carga y su PR nace en conflicto (25/12/2026, #3054: tres etiquetas de #3036 contra 415 de la noche).
+        files[RELATIONS] = dumps(sorted(data['libro_categorias'], key=lambda r: str(r.get('libro_id', ''))))
     for name, books in shards.items():
         files[f'{BOOKS}/{name}'] = dumps(books)
     return files
