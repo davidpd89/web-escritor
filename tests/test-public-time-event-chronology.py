@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -24,10 +25,9 @@ with tempfile.TemporaryDirectory() as directory:
     (root / 'data').mkdir()
 
     # Se conserva el checker de producción y solo se fija el reloj.
-    checker = CHECKER.read_text(encoding='utf-8')
-    clock = 'TODAY = date.today()'
-    assert checker.count(clock) == 1
-    checker = checker.replace(clock, 'TODAY = date(2026, 10, 23)')
+    checker, n = re.subn(r'^TODAY = .*$', 'TODAY = date(2026, 10, 23)', CHECKER.read_text(encoding='utf-8'),
+                         flags=re.M)
+    assert n == 1
     target = root / 'scripts/check-public-time-semantics.py'
     target.write_text(checker, encoding='utf-8')
 
