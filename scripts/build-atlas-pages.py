@@ -44,10 +44,9 @@ SITE = _topics.SITE
 ATLAS_URL = f"{SITE}/atlas-literario/"
 CSS_OLD = '<link rel="stylesheet" href="/assets/v1-cuaderno-topics.css?v=1"><link rel="stylesheet" href="/assets/cuaderno-index.css?v=1">'
 CSS_PAGE = '<link rel="stylesheet" href="/assets/v1-atlas.css?v=4">'
-CSS_HUB = (
-    '<link rel="stylesheet" href="/assets/v1-tools.css?v=7"><link rel="stylesheet" href="/assets/v1-recommendations.css?v=6">'
-    '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=118"><link rel="stylesheet" href="/assets/v1-atlas.css?v=4">'
-)
+# 25/12/2026 (David): el Atlas no depende del catálogo. Cargaba reading-catalogue.css y cada cambio de versión de esa hoja
+# obligaba a regenerar esta página; ahora tiene su propia copia de las reglas que usa.
+CSS_HUB = '<link rel="stylesheet" href="/assets/atlas-base.css?v=1"><link rel="stylesheet" href="/assets/v1-atlas.css?v=4">'
 HUB_SCRIPT = '<script defer src="/assets/atlas-catalogue.js?v=3"></script>'
 LABELS = ("hecho", "tradicion", "atribucion", "ficcion")
 
