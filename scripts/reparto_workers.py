@@ -57,6 +57,7 @@ NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler
 # Probado con wrangler dev el 07/12 (matriz en docs/workers-cupo-protocolo.md). tests/test_reparto_workers.py falla si
 # un wrangler.jsonc vuelve a llevar `main`.
 MAX_REGLAS_ESTATICAS = 2000  # límite de `_redirects` de Workers Static Assets
+MAX_REGLAS_DINAMICAS = 100   # ídem, con comodín o marcador (`*`, `:slug`)
 CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x (rutas_publicas), /x.html -> /x 301 y generos retirados.\n'
 
 
@@ -138,6 +139,30 @@ def reglas_autores(todos, retiradas=None):
             destino = '/recomendaciones/autores/'
         reglas += [f'{origen}/ {destino} 301', f'{origen} {destino} 301']
     return reglas
+
+
+def es_dinamica(regla):
+    """Con comodín (`*`) o marcador (`/:slug`) en el origen."""
+    origen = regla.split()[0]
+    return '*' in origen or '/:' in origen
+
+
+def ordenar_reglas(reglas):
+    """Las fijas delante y las de comodín al final: Cloudflare cuenta como dinámica toda regla que va detrás de la
+    primera con comodín. El 25/12/2026 las 132 de autores iban tras `/recomendaciones/generos/*` y pasaban de 100:
+    wrangler rechazó el núcleo (código 100324) y la web estuvo dos horas sin poder desplegarse."""
+    return sorted(reglas, key=es_dinamica)
+
+
+def errores_de_reglas(worker, reglas):
+    """Los dos límites de Cloudflare, contados como él, para fallar en la PR y no al desplegar."""
+    primera = next((i for i, r in enumerate(reglas) if es_dinamica(r)), len(reglas))
+    errores = []
+    if primera > MAX_REGLAS_ESTATICAS:
+        errores.append(f'{worker}: {primera} reglas en _redirects (máximo {MAX_REGLAS_ESTATICAS})')
+    if len(reglas) - primera > MAX_REGLAS_DINAMICAS:
+        errores.append(f'{worker}: {len(reglas) - primera} reglas dinámicas en _redirects (máximo {MAX_REGLAS_DINAMICAS})')
+    return errores
 
 
 def leer_plan(path=PLAN):
@@ -350,9 +375,10 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
         if cabeceras.strip():
             destino.mkdir(parents=True, exist_ok=True)
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
-        reglas = reglas_redirects(rels, todos) + (reglas_generos(todos) + reglas_autores(todos) if w == plan['nucleo'] else [])
-        if len(reglas) > MAX_REGLAS_ESTATICAS:
-            return asignacion, [f'{w}: {len(reglas)} reglas en _redirects (máximo {MAX_REGLAS_ESTATICAS})'], avisos
+        reglas = ordenar_reglas(reglas_redirects(rels, todos)
+                                + (reglas_generos(todos) + reglas_autores(todos) if w == plan['nucleo'] else []))
+        if excesos := errores_de_reglas(w, reglas):
+            return asignacion, excesos, avisos
         (destino / '_redirects').write_text(CABECERA_REDIRECTS + ''.join(r + '\n' for r in reglas), encoding='utf-8')
         (out / w / 'wrangler.jsonc').write_text(json.dumps(wrangler_config(plan, w), indent=2), encoding='utf-8')
     rutas = {f'{plan["host"]}/{p}*': f['worker'] for f in plan.get('fragmentos', []) for p in f['prefijos']}
