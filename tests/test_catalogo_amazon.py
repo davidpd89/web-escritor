@@ -842,6 +842,39 @@ class SemillasAutores(unittest.TestCase):
         self.assertEqual([c[0] for c in prov.calls], ['Ana Ruiz', 'Nuevo Autor', 'Benito Pérez Galdós'])
         self.assertIn('n-' + ca.key('Nuevo Autor'), state['autores'])
 
+    def test_best_selling_authors_without_books_are_searched_after_new_releases(self):
+        # 25/12: Jojo Moyes, Donna Leon… sin ningún libro no tenían ficha, novedad ni alta y nadie los pedía por autor.
+        with tempfile.TemporaryDirectory() as tmp:
+            lista = Path(tmp) / 'vendidos.json'
+            lista.write_text(json.dumps({'autores': ['Jojo Moyes', 'Ana Ruiz', 'Jojo  Moyes', 'Varios autores']}),
+                             encoding='utf-8')
+            vendidos = ca.autores_vendidos(self.AUTHORS, lista)
+        self.assertEqual(vendidos, [{'slug': 'n-' + ca.key('Jojo Moyes'), 'nombre': 'Jojo Moyes'},
+                                    {'slug': 'ana-ruiz', 'nombre': 'Ana Ruiz'}])   # con ficha, su slug
+        first = ca.autores_de_novedades([{'fecha_publicacion': '2026-12-20', 'autores': ['Nuevo Autor']}], self.AUTHORS,
+                                        '2026-12-13')
+        good = isbn('978841000011')
+        prov = self.Prov({('Jojo Moyes', 1): [item(ean=good, authors=(('Moyes, Jojo', 'Autor'),)),
+                                              item(ean=isbn('978841000012'), authors=(('Moyes, Jojo', 'Autor'),),
+                                                   lang='Inglés')]})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS, max_requests=10, first=first,
+                                vendidos=vendidos, cobertura={ca.key('Benito Pérez Galdós'): 0, ca.key('Ana Ruiz'): 5})
+            state = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))
+        # Novedades primero; luego los muy vendidos (aunque tengan más libros que otro autor con ficha); luego el resto.
+        self.assertEqual([c[0] for c in prov.calls], ['Nuevo Autor', 'Jojo Moyes', 'Ana Ruiz', 'Benito Pérez Galdós'])
+        self.assertEqual(sorted(state['cola']), [good])   # solo castellano
+        self.assertEqual(state['cola'][good]['escalon'], 1)   # detrás de las semillas con fecha y de autores de novedades
+        self.assertIn('n-' + ca.key('Jojo Moyes'), state['autores'])   # turno guardado: vuelve a los 60 días
+
+    def test_best_selling_list_is_valid(self):
+        data = json.loads((ca.ROOT / 'data/reading-autores-vendidos.json').read_text(encoding='utf-8'))
+        names = data['autores']
+        self.assertGreaterEqual(len(names), 200)
+        self.assertEqual(len({ca.key(ca.person(n)) for n in names}), len(names))
+        self.assertTrue(all(isinstance(n, str) and n.strip() == n and n for n in names))
+
     def test_a_prolific_author_continues_where_it_stopped_until_exhausted(self):
         def page(n):
             return [item(ean=isbn('9788%04d%04d' % (n, i)), asin='%d-%d' % (n, i), authors=(('Ruiz, Ana', 'Autor'),))
