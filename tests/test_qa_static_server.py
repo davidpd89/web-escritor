@@ -232,5 +232,28 @@ class Workflows(unittest.TestCase):
         self.assertEqual(bad, [], 'usar scripts/qa_static_server.py: sin él las portadas del almacén dan 404')
 
 
+class CopiaPorEncima(unittest.TestCase):
+    """QA_ENCIMA: la copia minificada se sirve en lugar del original, y lo que no está en ella sale del árbol."""
+
+    def test_la_copia_tapa_al_original_y_lo_demas_sale_del_arbol(self):
+        import os
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        import qa_static_server as qa
+        with tempfile.TemporaryDirectory() as raiz, tempfile.TemporaryDirectory() as copia:
+            for base, texto in ((raiz, 'largo'), (copia, 'corto')):
+                (Path(base) / 'assets').mkdir()
+                (Path(base) / 'assets/a.js').write_text(texto, encoding='utf-8')
+            (Path(raiz) / 'assets/b.js').write_text('b', encoding='utf-8')
+            h = qa.Handler.__new__(qa.Handler)
+            h.directory = raiz
+            with mock.patch.dict(os.environ, {'QA_ENCIMA': copia}):
+                self.assertEqual(Path(h.translate_path('/assets/a.js?v=1')).read_text(encoding='utf-8'), 'corto')
+                self.assertEqual(Path(h.translate_path('/assets/b.js')).read_text(encoding='utf-8'), 'b')
+            with mock.patch.dict(os.environ, {'QA_ENCIMA': ''}):
+                self.assertEqual(Path(h.translate_path('/assets/a.js')).read_text(encoding='utf-8'), 'largo')
+
+
 if __name__ == '__main__':
     unittest.main()

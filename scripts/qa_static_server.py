@@ -139,6 +139,11 @@ class Handler(SimpleHTTPRequestHandler):
         if found:
             return str(found)
         local = super().translate_path(path)
+        encima = os.environ.get('QA_ENCIMA')  # copia minificada de los JS/CSS (scripts/minificar_assets.py --copia)
+        if encima:
+            tapa = Path(encima) / Path(local).relative_to(self.directory)
+            if tapa.is_file():
+                return str(tapa)
         if not Path(local).exists():
             # URL pública sin `.html` (`/autor` → `autor.html`), como la sirve Workers: mismo resolutor que los
             # verificadores, para que la QA local no dé 404 en rutas que en producción existen.
