@@ -153,12 +153,16 @@ def pendientes(ids, almacen, hoy, revisar_dias=REVISAR_DIAS):
     return nuevos + vencidos
 
 
-def ids_de_autores(texto):
-    """IDs de Amazon de data/reading-authors.json (texto JSON), sin repetir y en el orden del fichero."""
+def ids_de_autores(texto, libros_por_autor=None):
+    """IDs de Amazon de data/reading-authors.json (texto JSON), sin repetir. En el orden del fichero o, si se pasa
+    `libros_por_autor` ({nombre: nº de libros en el catálogo}), primero los de más libros (25/12: 120 autores con 5 o
+    más libros seguían sin leer porque el fichero va por orden alfabético y la cola sigue el orden dado)."""
     try:
         autores = (json.loads(texto) or {}).get('autores') or []
     except ValueError:
         return []
+    if libros_por_autor:
+        autores = sorted(autores, key=lambda a: -libros_por_autor.get(a.get('nombre'), 0))
     vistos = []
     for a in autores:
         i = str(a.get('amazon_autor_id') or '')

@@ -83,6 +83,15 @@ class Homonimos(unittest.TestCase):
             with self.subTest(texto):
                 self.assertEqual(enrich.es_homonimo(autor, texto), esperado)
 
+    def test_el_nombre_principal_gana_al_alias_entre_escritores(self):
+        """25/12: Emily Brontë (14 libros) salía «ambiguo (2)» porque Charlotte la llevaba de alias."""
+        emily, charlotte = human('Q80137', 'Emily Brontë'), human('Q127332', 'Charlotte Brontë')
+        charlotte['aliases'] = {'es': [{'value': 'Emily Brontë'}]}
+        self.assertEqual(enrich.choose('Emily Brontë', {'Q127332': charlotte, 'Q80137': emily}), ('Q80137', 'escritor'))
+        # Si los dos se llaman igual en su etiqueta, sigue siendo ambiguo.
+        otro = human('Q2', 'Emily Brontë')
+        self.assertEqual(enrich.choose('Emily Brontë', {'Q80137': emily, 'Q2': otro})[0], None)
+
     def test_una_palabra_no_casa_por_alias(self):
         ent = human('Q1993', 'Masashi Kishimoto')
         ent['aliases'] = {'es': [{'value': 'Kishimoto'}, {'value': 'Masashi K'}]}

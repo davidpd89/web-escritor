@@ -120,3 +120,36 @@ class FechasTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class AutoresRetiradosTest(unittest.TestCase):
+    """Las fichas de autor retiradas (#2983, #2989) daban 404: cada una redirige con un 301 a su ficha buena."""
+    RETIRADAS = json.loads((ROOT / 'data/reading-author-retirements.json').read_text(encoding='utf-8'))['retiradas']
+
+    def publicadas(self):
+        herederas = {h for r in self.RETIRADAS for h in r['sustituidaPor']}
+        return ['recomendaciones/autores/index.html', *(h.strip('/') + '/index.html' for h in herederas)]
+
+    def test_each_retired_author_goes_to_a_published_page_in_one_hop(self):
+        todos = self.publicadas()
+        reglas = tabla(rw.reglas_autores(todos))
+        for r in self.RETIRADAS:
+            destino = reglas[r['url']]
+            self.assertIn(destino, [h for h in r['sustituidaPor']], r['url'])
+            self.assertIn(destino.strip('/') + '/index.html', todos)
+            self.assertNotIn(destino, reglas, 'sin cadenas: ' + r['url'])
+            self.assertEqual(reglas[r['url'].rstrip('/')], destino)
+
+    def test_split_signature_goes_to_the_closest_slug(self):
+        reglas = tabla(rw.reglas_autores(self.publicadas()))
+        self.assertEqual(reglas['/recomendaciones/autores/homer/'], '/recomendaciones/autores/homero/')
+        self.assertEqual(reglas['/recomendaciones/autores/ana-oncina-tortosa/'], '/recomendaciones/autores/ana-oncina/')
+
+    def test_unpublished_heirs_fall_back_to_the_author_index_and_live_pages_are_kept(self):
+        retiradas = [{'url': '/recomendaciones/autores/a/', 'sustituidaPor': ['/recomendaciones/autores/b/']},
+                     {'url': '/recomendaciones/autores/c/', 'sustituidaPor': ['/recomendaciones/autores/b/']}]
+        todos = ['recomendaciones/autores/index.html', 'recomendaciones/autores/c/index.html']
+        reglas = tabla(rw.reglas_autores(todos, retiradas))
+        self.assertEqual(reglas['/recomendaciones/autores/a/'], '/recomendaciones/autores/')
+        self.assertNotIn('/recomendaciones/autores/c/', reglas)
+        self.assertEqual(rw.reglas_autores([], retiradas), [])

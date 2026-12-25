@@ -265,6 +265,11 @@ def choose(name: str, found: dict) -> tuple[str | None, str]:
         return writers[0]['id'], 'escritor'
     if not writers:
         return None, f'sin oficio de escritura ({len(people)})'
+    # Un alias no iguala a un nombre principal (25/12: «Emily Brontë» salía ambiguo porque Charlotte Brontë la lleva de
+    # alias y 14 libros se quedaban sin ficha): si solo uno de los escritores se llama así en su etiqueta, es ese.
+    propios = [e for e in writers if wanted in names_of(e, alias=False)]
+    if len(propios) == 1 and len(wanted.split()) > 1:
+        return propios[0]['id'], 'escritor'
     # Homónimos escritores: gana el claramente más conocido (el doble de Wikipedias que el siguiente, y al menos 10).
     ranked = sorted(writers, key=lambda e: len(e.get('sitelinks', {})), reverse=True)
     top, second = (len(e.get('sitelinks', {})) for e in ranked[:2])
