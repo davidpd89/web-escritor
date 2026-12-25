@@ -492,6 +492,11 @@ def sin_campana_en_titulo(titulo):
 ERROR_DE_HOJA = re.compile(r'\s*:?\s*#\s*[¡?�]?\s*(?:REF|N/A|VALUE|NAME|DIV/0|NUM|NULL)\s*[!?]?')
 VALOR_NULO_FINAL = re.compile(r'\s*:\s*(?:null|NULL|undefined|NaN)\s*$')
 AUTOR_NULO_FINAL = re.compile(r'(?<=\S)\s+(?:null|NULL|undefined|NaN)\s*$')
+# Etiquetas internas de la editorial o de la tienda que un lector ve en el h1 (25/12/2026, auditoría de datos: 59
+# «(Nuevo pvp)», 2 «(Nuevo isbn)» y 11 títulos acabados en « - 9788490660690»). «(Nueva edición)» sí es de la obra.
+# Solo la usa el reparador de entrada, NO el contrato de datos: con 72 fichas ya publicadas, un contrato nuevo pondría
+# main en rojo y pararía la carga, que es quien las repara.
+ETIQUETA_DE_TIENDA = re.compile(r'\s*\(\s*nuevo\s+(?:pvp|isbn)\s*\)|\s+[-–]\s*97[89]\d{10}\s*$', re.I)
 
 
 def basura_de_fuente(texto, autor=False):
@@ -512,3 +517,16 @@ def sin_basura_de_fuente(texto, autor=False):
         limpio = ERROR_DE_HOJA.sub('', limpio)
     limpio = re.sub(r'\s{2,}', ' ', limpio).strip(' :')
     return limpio or texto
+
+
+def etiqueta_de_tienda(titulo):
+    """La etiqueta de editorial/tienda («(Nuevo pvp)», « - 978…») que lleva el título, o None."""
+    hallado = ETIQUETA_DE_TIENDA.search(titulo) if isinstance(titulo, str) else None
+    return hallado.group(0).strip() if hallado else None
+
+
+def sin_etiqueta_de_tienda(titulo):
+    """El título sin la etiqueta; si quedara vacío, el original."""
+    if not etiqueta_de_tienda(titulo):
+        return titulo
+    return re.sub(r'\s{2,}', ' ', ETIQUETA_DE_TIENDA.sub('', titulo)).strip() or titulo

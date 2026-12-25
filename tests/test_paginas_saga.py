@@ -98,6 +98,25 @@ class PaginasSagaTest(unittest.TestCase):
         late = {**faro, 'entregas': faro['entregas'][1:]}  # sin el libro 1: no se invita a «empezar por el principio»
         self.assertNotIn('Para empezar por el principio', builder.render_saga(late, data, self.template))
 
+    def test_meta_description_is_a_whole_sentence_and_no_double_period(self):
+        """QA de muestra 25/12: las 32 sagas publicadas cortaban la meta a media frase («…») y «Mar M. G.» salía con «..»."""
+        books, data = self.catalogue()
+        for saga in builder.amazon_sagas(data):
+            html = builder.render_saga(saga, data, self.template)
+            meta = re.search(r'<meta name="description" content="([^"]*)"', html).group(1)
+            self.assertLessEqual(len(meta), 160, saga['slug'])
+            self.assertTrue(meta.endswith('.'), (saga['slug'], meta))
+            self.assertIn('orden de lectura', meta)
+        for name in ('Una saga con un nombre larguísimo que no cabe junto a tres autores en la meta', 'Corta'):
+            text = builder.saga_meta_description(name, ['Mar M. G.', 'Otra Autora Con Nombre Largo', 'Y Un Tercero Más'], 12)
+            self.assertLessEqual(len(text), 160)
+            self.assertTrue(text.endswith('.'), text)
+        saga = next(s for s in builder.amazon_sagas(data) if s['slug'] == 'el-faro')
+        abbreviated = {**saga, 'autores': ['Mar M. G.']}
+        html = builder.render_saga(abbreviated, data, self.template)
+        self.assertIn('Saga de Mar M. G. La numeración', re.sub(r'<[^>]+>', '', html))
+        self.assertNotIn('..', re.sub(r'<[^>]+>', '', html).replace('...', ''))
+
     def item_list(self, html):
         graphs = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)]
         return next(n for g in graphs for n in g.get('@graph', [g]) if n.get('@type') == 'ItemList')

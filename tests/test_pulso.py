@@ -321,6 +321,48 @@ class MainRojo(unittest.TestCase):
         self.assertIsNone(pulso.chequear_main_rojo({'main_rojo': True}, T, caido)[0])
 
 
+class VeredictoMain(unittest.TestCase):
+    """25/12 (#3009): contratos amplios rojos horas en main sin aviso. Un rojo de main-contratos o de la puerta
+    nocturna avisa aunque sea de workflow_dispatch y aunque la ventana común de runs de main no llegue a él."""
+
+    @staticmethod
+    def r(conclusion, hora, event='schedule'):
+        return {'conclusion': conclusion, 'createdAt': f'2026-12-24T{hora}:00Z', 'event': event,
+                'url': f'https://x/{hora}'}
+
+    def chequear(self, por_wf):
+        c = {'veredicto_main': list(por_wf)}
+        return pulso.chequear_veredicto_main(c, T, lambda wf, repo, n: por_wf[wf])
+
+    def test_un_solo_rojo_de_dispatch_avisa_con_enlace(self):
+        bien, texto = self.chequear({'main-contratos.yml': [self.r('success', '10'),
+                                                            self.r('failure', '15', 'workflow_dispatch')],
+                                     'required-merge-gate.yml': [self.r('success', '07')]})
+        self.assertFalse(bien)
+        self.assertIn('main-contratos.yml', texto)
+        self.assertIn('https://x/15', texto)
+        self.assertNotIn('required-merge-gate.yml', texto)
+
+    def test_cancelado_no_tapa_el_rojo_y_verde_posterior_lo_cierra(self):
+        self.assertFalse(self.chequear({'a.yml': [self.r('failure', '10'), self.r('cancelled', '12')]})[0])
+        self.assertTrue(self.chequear({'a.yml': [self.r('failure', '10'), self.r('success', '12')]})[0])
+
+    def test_sin_runs_no_avisa_y_gh_caido_no_cuenta(self):
+        self.assertTrue(self.chequear({'a.yml': []})[0])
+
+        def caido(*_):
+            raise RuntimeError('HTTP 502')
+        self.assertIsNone(pulso.chequear_veredicto_main({'veredicto_main': ['a.yml']}, T, caido)[0])
+
+    def test_va_en_actions_y_vigila_los_dos_flujos_de_contratos(self):
+        self.assertIn('veredicto_main', pulso.CLAVES_ACTIONS)
+        config = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        vigilados = {wf for c in config['comprobaciones'] for wf in c.get('veredicto_main', [])}
+        self.assertLessEqual({'main-contratos.yml', 'required-merge-gate.yml'}, vigilados)
+        for wf in vigilados:
+            self.assertTrue((ROOT / '.github/workflows' / wf).is_file(), wf)
+
+
 class Workflows(unittest.TestCase):
     def test_exito_viejo_avisa_y_gh_caido_no_cuenta(self):
         c = {'workflow': 'radar.yml', 'max_horas': 30}
@@ -552,7 +594,7 @@ class Comprobar(unittest.TestCase):
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
                                                 'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco',
                                                 'frescura', 'relanzar_despliegue', 'carga_publicada',
-                                                'hueco_novedades')), 1, c)
+                                                'hueco_novedades', 'veredicto_main')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)

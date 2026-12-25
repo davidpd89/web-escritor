@@ -5924,6 +5924,16 @@ def _spanish_list(items):
     return items[0] if len(items) == 1 else ', '.join(items[:-1]) + ' y ' + items[-1]
 
 
+def saga_meta_description(name, authors, count):
+    """Meta description de una saga: entera y de 160 caracteres como mucho (visible_meta la cortaba a media frase)."""
+    tail = ' ' + str(count) + ' libros en orden de lectura, con edición, fecha y precio.'
+    for by in ((' de ' + _spanish_list(authors)) if authors else '', ''):
+        text = 'Saga «' + name + '»' + by + ':' + tail
+        if len(text) <= 160:
+            return text
+    return clip_words('Saga «' + name + '»:' + tail, 160).rstrip('…') + '.'
+
+
 def render_saga(saga, data, template):
     """Página de una saga: orden de lectura con la tarjeta de las listas del catálogo (list_book) y una nota «Libro N»
     por entrega; el ItemList repite la lista del HTML en el mismo orden, con posiciones 1..N sin huecos."""
@@ -5940,11 +5950,13 @@ def render_saga(saga, data, template):
     title = name + ': orden de lectura de la saga'
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
                'por el número que les da Amazon, con edición, fecha y precio de cada uno.')
+    meta_summary = saga_meta_description(name, authors, count)
     missing = saga_missing_numbers(saga)
     notes = {x['libro']['id']: 'Libro ' + str(x['numero']) + ' de la saga'
              + (' · ' + str(len(x['ediciones'])) + ' ediciones en el catálogo' if len(x['ediciones']) > 1 else '') for x in saga['entregas']}
     author_html = _spanish_list(['<a href="' + author_url(profiles[a]) + '">' + esc(a) + '</a>' if a in profiles else esc(a) for a in authors]) if authors else ''
-    facts = '<p>Saga' + ((' de ' + author_html) if author_html else '') + '. La numeración es la de Amazon.'
+    # Un autor abreviado («Mar M. G.») ya acaba en punto: no se duplica (QA de muestra 25/12).
+    facts = '<p>Saga' + ((' de ' + author_html) if author_html else '') + ('' if authors and authors[-1].endswith('.') else '.') + ' La numeración es la de Amazon.'
     if missing:
         facts += ' No están en el catálogo los libros ' + esc(_spanish_list(missing)) + ' de esa numeración.'
     facts += '</p>'
@@ -5966,7 +5978,7 @@ def render_saga(saga, data, template):
          'dateModified': max(b['fecha_actualizacion'] for b in shown), 'mainEntity': {'@id': canonical + '#orden'}},
         item_list,
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (name, saga_url(saga))])]}
-    return render_detail_page(template, main, canonical, title, summary, schema, shown[0])
+    return render_detail_page(template, main, canonical, title, meta_summary, schema, shown[0])
 
 
 def saga_registry_entries(sagas):
@@ -6764,8 +6776,11 @@ def photo_credit(a):
     foto = a['foto']
     licence = ('<a href="' + esc(foto['licencia_url']) + '" target="_blank" rel="noopener noreferrer license">' + esc(foto['licencia']) + NEW_TAB + '</a>'
                if foto.get('licencia_url') else esc(foto['licencia']))
-    return ('<li id="' + esc(a['slug']) + '"><a href="' + author_url(a) + '">' + esc(a['nombre']) + '</a>: foto de <a href="' + esc(foto['fuente_url'])
-            + '" target="_blank" rel="noopener noreferrer">' + esc(foto['autor']) + NEW_TAB + '</a> · ' + licence + '</li>')
+    fuente, rel = foto['fuente_url'], 'noopener noreferrer'
+    if '//www.amazon.es/' in fuente:  # foto de su página de autor en Amazon: con la etiqueta, como todo enlace a Amazon
+        fuente, rel = amazon_es(fuente + '?tag=' + AUTHOR_TAG), 'sponsored nofollow noopener noreferrer'
+    return ('<li id="' + esc(a['slug']) + '"><a href="' + author_url(a) + '">' + esc(a['nombre']) + '</a>: foto de <a href="' + esc(fuente)
+            + '" target="_blank" rel="' + rel + '">' + esc(foto['autor']) + NEW_TAB + '</a> · ' + licence + '</li>')
 
 
 def render_photo_credits(authors, template):

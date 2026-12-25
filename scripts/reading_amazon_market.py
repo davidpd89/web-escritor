@@ -1536,7 +1536,8 @@ def nombres_narradores(texto):
     out=[]
     for n in re.split(r'\s*[;,]\s*|\s+y\s+',re.sub(r'^\s*narrad[oa]s?\s+por\s*:?\s*','',texto if isinstance(texto,str) else '',flags=re.I)):
         n=' '.join(n.split())
-        if n and n not in out and len(n)<=80:
+        # «Esther Cordero, ver todo» (B0FPT6MW4G, 25/12): el enlace a la lista completa no es una persona.
+        if n and n not in out and len(n)<=80 and not re.fullmatch(r'ver (?:todos?|más)',n,re.I):
             out.append(n)
     return out
 
@@ -1991,6 +1992,49 @@ def item_audience(book,payload):
     return 'infantil' if 'infantil' in seen else 'otro' if 'otro' in seen else None
 
 
+def item_routes(book,payload):
+    """Rutas de categorías de Amazon de la edición impresa de este libro (amazon_listados_aplicar.rutas_de_nodos)."""
+    from amazon_listados_aplicar import rutas_de_nodos, unir_rutas
+    printed={a for a,f in price_asins(book).items() if not f or f in PRINT_FORMATS}
+    payload=amazon_dict(payload)
+    container=next((value for field in ('searchResult','itemsResult','itemResults')
+                    if isinstance((value:=payload.get(field)),dict)),{})
+    return unir_rutas(*(rutas_de_nodos(item) for item in amazon_list(container.get('items'))
+                        if isinstance(item,dict) and item.get('asin') in printed))
+
+
+PERSON_ROLES={'translator':'traductores','illustrator':'ilustradores'}
+COMPANY=re.compile(r"\b(?:s\.? ?[al]\.?(?: ?u\.?)?|grupo|editorial|ediciones|estudios?|studio|agencia|traducciones|servicios|equipo|varios|inc|ltd|gmbh)(?=$|[\s,.])",re.I)
+
+
+def item_people(book,payload,day):
+    """Traductores e ilustradores de la edición impresa que da la API ({campo: (nombres, fuente)}). Solo nombres con forma
+    de persona («Chatterton, Chris»): Amazon pone a veces a la editorial de traductora (25/12/2026). La cuenta de
+    libros con traductor era de 45 porque solo salían de la ficha leída con navegador."""
+    printed={a for a,f in price_asins(book).items() if not f or f in PRINT_FORMATS}
+    payload=amazon_dict(payload)
+    container=next((value for field in ('searchResult','itemsResult','itemResults')
+                    if isinstance((value:=payload.get(field)),dict)),{})
+    authors={key(a) for a in book.get('autores') or []}
+    found={}
+    for item in amazon_list(container.get('items')):
+        item=amazon_dict(item)
+        if item.get('asin') not in printed:
+            continue
+        for person in amazon_list(amazon_dict(amazon_dict(item.get('itemInfo')).get('byLineInfo')).get('contributors')):
+            person=amazon_dict(person)
+            field,name=PERSON_ROLES.get(person.get('roleType')),' '.join(str(person.get('name') or '').split())
+            if not field or not re.fullmatch(r"[^\W\d_][^,\d]+, [^\W\d_][^,\d]*",name) or COMPANY.search(name) or name.isupper():
+                continue
+            clean=' '.join(reversed(name.split(', ')))  # split_authors parte los apellidos compuestos
+            if key(clean) in authors:
+                continue
+            names,_=found.setdefault(field,([],{'origen':'amazon_api','url':f"https://www.amazon.es/dp/{item['asin']}",'fecha':day}))
+            if clean not in names:
+                names.append(clean)
+    return found
+
+
 def item_sales_rank(book,payload):
     """Mejor puesto en Libros de Amazon.es de la edición impresa de este libro, o None. Kindle y Audible
     tienen su propia lista y su número no se compara con el de papel."""
@@ -2161,6 +2205,17 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
             kids.add(book['id'])
         elif audience=='otro' and book['id'] not in kids:
             book.pop('publico_amazon',None)
+        if rutas:=item_routes(book,payload):
+            from amazon_listados_aplicar import unir_rutas
+            if (juntas:=unir_rutas(book.get('categorias_amazon'),rutas))!=book.get('categorias_amazon'):
+                book['categorias_amazon']=juntas
+                stats['con_categorias_nuevas']=stats.get('con_categorias_nuevas',0)+1
+        for field,(names,source) in item_people(book,payload,day).items():
+            if not book.get(field):  # lo que ya dijo la ficha no se pisa
+                book[field],book[field+'_fuente']=names,source
+                if field=='ilustradores' and not book.get('otros_papeles'):  # la ficha visible los pinta de aquí
+                    book['otros_papeles']=[{'nombre':n,'papel':'Ilustrador'} for n in names]
+                stats['con_'+field+'_nuevos']=stats.get('con_'+field+'_nuevos',0)+1
         rank=item_sales_rank(book,payload)
         if rank and (book['id'] not in ranks or rank<ranks[book['id']]):
             ranks[book['id']]=rank

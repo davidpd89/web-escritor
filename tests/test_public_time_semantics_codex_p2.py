@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -18,10 +19,11 @@ CHECKER = ROOT / 'scripts/check-public-time-semantics.py'
 def correr(tmp: Path, paginas: dict[str, str], registro: list[str]) -> subprocess.CompletedProcess:
     (tmp / 'scripts').mkdir(exist_ok=True)
     (tmp / 'data').mkdir(exist_ok=True)
-    checker = CHECKER.read_text(encoding='utf-8')
-    assert checker.count('TODAY = date.today()') == 1
-    (tmp / 'scripts/check-public-time-semantics.py').write_text(
-        checker.replace('TODAY = date.today()', 'TODAY = date(2026, 10, 23)'), encoding='utf-8')
+    # Se fija el reloj sustituyendo la única línea `TODAY = ...` (sea date.today() o el día de Madrid).
+    checker, n = re.subn(r'^TODAY = .*$', 'TODAY = date(2026, 10, 23)', CHECKER.read_text(encoding='utf-8'),
+                         flags=re.M)
+    assert n == 1
+    (tmp / 'scripts/check-public-time-semantics.py').write_text(checker, encoding='utf-8')
     for nombre, html in paginas.items():
         (tmp / nombre).write_text(html, encoding='utf-8')
     (tmp / 'data/content-registry.json').write_text(json.dumps(

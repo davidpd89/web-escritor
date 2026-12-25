@@ -323,6 +323,11 @@ class BasuraDeLaFuente(unittest.TestCase):
          'Cerrar sesión (La otra h)', ['Bach'], 'Cerrar sesión (La otra h), de Bach. Edición de La Otra H.'),
     )
 
+    def test_una_edicion_nueva_o_un_titulo_con_isbn_en_medio_no_se_tocan(self):
+        for titulo in ('Poemas (Nueva edición)', 'La carta 9788490660690 del tiempo'):
+            libro = {'titulo': titulo, 'autores': ['Ana Pérez'], 'descripcion_breve': f'{titulo}, de Ana Pérez. Edición de X.'}
+            self.assertIsNone(origen.REGLAS['etiqueta_de_tienda'].detecta(libro), titulo)
+
     def test_se_quita_la_basura_con_el_mismo_detector_del_contrato(self):
         for libro, titulo, autores, breve in self.CASOS:
             self.assertTrue(origen.detecta_basura_fuente(libro), libro['titulo'])
@@ -426,3 +431,54 @@ class Aprendizaje(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class PaginasDeEstuche(unittest.TestCase):
+    """25/12/2026: 28 fichas publicadas decían «Consta de 1 página» (tarots, estuches, bolsas, packs)."""
+
+    @staticmethod
+    def libro(paginas):
+        return {'id': 'isbn-9788445000000', 'isbn13': '9788445000000', 'titulo': 'Tarot X', 'autores': ['a'], 'numero_paginas': paginas,
+                'descripcion_breve': f'Tarot X, de a. Edición de Minotauro en castellano. Consta de {paginas} página. Publicación editorial: 2026-01-01.'}
+
+    def test_una_o_dos_paginas_se_retiran_con_la_frase_que_las_repite(self):
+        for paginas in (1, 2):
+            libro = self.libro(paginas)
+            self.assertTrue(origen.REGLAS['paginas_de_estuche'].detecta(libro))
+            self.assertEqual(origen.reparar_uno_a_uno([libro]).get('paginas_de_estuche'), 1)
+            self.assertNotIn('numero_paginas', libro)
+            self.assertNotIn('Consta de', libro['descripcion_breve'])
+            self.assertIn('Publicación editorial', libro['descripcion_breve'])
+            self.assertNotIn('paginas_de_estuche', origen.reparar_uno_a_uno([libro]))
+            self.assertEqual(origen.reparar([self.libro(paginas)]), {})
+
+    def test_un_libro_de_tela_de_tres_paginas_o_uno_normal_no_se_tocan(self):
+        for paginas in (3, 320, None):
+            libro = self.libro(paginas)
+            copia = json.loads(json.dumps(libro))
+            self.assertIsNone(origen.REGLAS['paginas_de_estuche'].detecta(libro))
+            origen.reparar([libro])
+            self.assertEqual(libro, copia)
+
+
+class EtiquetaDeTienda(unittest.TestCase):
+    """25/12/2026: 72 fichas publicadas con «(Nuevo pvp)», «(Nuevo isbn)» o « - ISBN» en el título."""
+    CASOS = (
+        ({'titulo': 'Death note historias cortas (Nuevo pvp): 1', 'autores': ['Tsugumi Ohba'],
+          'descripcion_breve': 'Death note historias cortas (Nuevo pvp): 1, de Tsugumi Ohba. Edición de Norma.'},
+         'Death note historias cortas: 1', ['Tsugumi Ohba'], 'Death note historias cortas: 1, de Tsugumi Ohba. Edición de Norma.'),
+        ({'titulo': 'Gachiakuta 12 (Nuevo isbn)', 'autores': ['Kei Urana'],
+          'descripcion_breve': 'Gachiakuta 12 (Nuevo isbn), de Kei Urana. Edición de Norma.'},
+         'Gachiakuta 12', ['Kei Urana'], 'Gachiakuta 12, de Kei Urana. Edición de Norma.'),
+        ({'titulo': 'Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación) - 9788490660690', 'autores': ['Douglas R. Hofstadter'],
+          'descripcion_breve': 'Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación) - 9788490660690, de Douglas R. Hofstadter. Edición de Tusquets.'},
+         'Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación)', ['Douglas R. Hofstadter'],
+         'Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación), de Douglas R. Hofstadter. Edición de Tusquets.'),
+    )
+
+    def test_se_quita_la_etiqueta_y_la_descripcion_que_la_repite(self):
+        for libro, titulo, autores, breve in self.CASOS:
+            self.assertTrue(origen.REGLAS['etiqueta_de_tienda'].detecta(libro), libro['titulo'])
+            self.assertEqual(origen.reparar([libro]).get('etiqueta_de_tienda'), 1)
+            self.assertEqual((libro['titulo'], libro['descripcion_breve']), (titulo, breve))
+            self.assertNotIn('etiqueta_de_tienda', origen.reparar([libro]))

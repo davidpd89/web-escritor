@@ -272,6 +272,8 @@ jobs:
                     continue
                 for script in re.findall(r"\b(?:node|python3?)\s+((?:qa|tests|scripts)/[\w./-]+\.(?:mjs|js|py))", job):
                     path = ROOT / script
+                    if script == 'tests/test-radar-publication.py':
+                        continue  # solo busca el texto «pagefind/» en un workflow; no lee el índice
                     if path.is_file() and re.search(r'pagefind(?:\\?/|\.js)', path.read_text(encoding='utf-8', errors='replace')):
                         sin_pagefind.append(f"{f.name}:{job.split(':')[0]} -> {script}")
         self.assertEqual(sin_pagefind, [])

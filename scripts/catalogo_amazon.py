@@ -728,8 +728,28 @@ def autores_de_altas(books, intake, day, days=14):
     return [{'slug': None, 'clave': k, 'nombre': v['nombre']} for k, v in sorted(found.items())]
 
 
+VENDIDOS = ROOT / 'data/reading-autores-vendidos.json'   # autores muy vendidos en España: semilla de búsqueda por autor
+
+
+def autores_vendidos(authors, path=None):
+    """Autores muy vendidos en España (data/reading-autores-vendidos.json) en el formato de `autores_de_novedades`:
+    con ficha, su slug; sin ficha, `n-<clave>`. Sin ningún libro en el catálogo un autor no tiene ficha ni novedad ni
+    alta, y la búsqueda por autor no lo pedía nunca (medido el 25/12: Jojo Moyes, Donna Leon, Sapkowski… a cero).
+    La lista solo abre la búsqueda: lo que se encuentre entra por las semillas de siempre (castellano y papel)."""
+    data = read_json(path or VENDIDOS, {}) or {}
+    slugs = {key(person(a.get('nombre') or '')): a.get('slug') for a in authors if a.get('slug')}
+    out, seen = [], set()
+    for name in data.get('autores') or []:
+        clave = key(person(name)) if isinstance(name, str) else ''
+        if not clave or clave in seen or person(name) in {'Varios autores', 'Anónimo'}:
+            continue
+        seen.add(clave)
+        out.append({'slug': slugs.get(clave) or 'n-' + clave, 'nombre': name})
+    return out
+
+
 def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=AUTHOR_MAX_PAGE, days=60, first=(), altas=(),
-                     cobertura=None):
+                     cobertura=None, vendidos=()):
     """Libros en Amazon de los autores que ya tienen ficha → cola de semillas (`fuente: autor`). La ficha del autor
     no crea nada: lo que falte entra por el camino normal (cuarentena, contrato) como cualquier otra semilla.
     Por turnos: primero los nunca buscados, luego los buscados hace más de `days` días, del más antiguo al más
@@ -737,7 +757,9 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=AUT
     `first`: autores de las novedades y futuros (con o sin ficha) que pasan delante de todos: su obra completa
     es la segunda prioridad tras las novedades.
     `cobertura`: libros del catálogo por autor (clave del normalizador) → entre los que tocan, los menos cubiertos
-    primero (15/12): la ficha con 1-2 libros se completa antes que la que ya tiene veinte. Sin tope propio: el
+    primero (15/12): la ficha con 1-2 libros se completa antes que la que ya tiene veinte.
+    `vendidos`: autores muy vendidos (`autores_vendidos`) que van justo detrás de los de novedades y delante del resto
+    cuando les toca (cada `days` días): sin libro en el catálogo nadie más los pediría (25/12). Sin tope propio: el
     cupo es el de la noche y el 429/Retry-After lo gestiona el cliente (`errors`)."""
     cobertura = cobertura or {}
     state = read_json(seeds_path(), {})
@@ -747,14 +769,17 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=AUT
     cutoff = (date.fromisoformat(day) - timedelta(days=days)).isoformat()
     recent = (date.fromisoformat(day) - timedelta(days=URGENT_DAYS)).isoformat()   # una novedad reabre al autor antes
     urgent = {a['slug'] for a in first}
-    authors = list(first) + [a for a in authors if a.get('slug') not in urgent]
+    vendidos = [a for a in vendidos if a.get('slug') and a['slug'] not in urgent]
+    pinned = urgent | {a['slug'] for a in vendidos}
+    authors = list(first) + vendidos + [a for a in authors if a.get('slug') not in pinned]
     have = {key(person(a.get('nombre') or '')) for a in authors}
     recent_authors = {'n-' + a['clave'] for a in altas if a['clave'] not in have}   # autores nuevos vistos en altas recientes
     authors += [{'slug': 'n-' + a['clave'], 'nombre': a['nombre']} for a in altas if a['clave'] not in have]
     place = {a['slug']: n for n, a in enumerate(first)}  # las novedades más cercanas, primero
+    place |= {a['slug']: len(first) for a in vendidos}  # luego los muy vendidos; el resto, detrás (len(first) + 1)
     # Autor activo (13/12): tras las novedades, el que quedó a medias va delante del resto aunque su última búsqueda
     # sea reciente: un autor prolífico se termina antes de abrir otro y no se pierde si cambia el cupo.
-    turn = sorted((place.get(a['slug'], len(place)), a['slug'] not in resume, a['slug'] in recent_authors,
+    turn = sorted((place.get(a['slug'], len(first) + 1), a['slug'] not in resume, a['slug'] in recent_authors,
                    cobertura.get(key(person(a.get('nombre') or '')), 0), searched.get(a['slug'], ''), a['slug'], a['nombre'])
                   for a in authors
                   if a.get('slug') and a.get('nombre')
@@ -1680,7 +1705,7 @@ def to_record(entry, day, proper=None):
         'encuadernacion': binding_text[:1].upper() + binding_text[1:], 'formato_edicion': fmt,
         'materias': record_subjects(item, materias), 'palabras_clave': [], 'nodos': nodes[:12],
         'fecha_publicacion_edicion': published[:10], 'precision_fecha': 'dia',
-        'numero_paginas': pages if isinstance(pages, int) and 0 < pages < 10000 else None,
+        'numero_paginas': pages if isinstance(pages, int) and 2 < pages < 10000 else None,
         'portada_fuente_url': f'https://www.amazon.es/dp/{asin}', 'cover_use_basis': COVER_BASIS,
         'fuente_bibliografica_url': f'https://www.amazon.es/dp/{asin}',
         'item': item,
@@ -2414,7 +2439,7 @@ def main(argv=None):
                                                           by_author.get('paginas', AUTHOR_MAX_PAGE), by_author.get('dias', 60),
                                                           first=autores_de_novedades(books, authors, args.dia),
                                                           altas=autores_de_altas(books, read_json(ROOT / 'data/reading-intake-state.json', {}), args.dia),
-                                                          cobertura=covered)
+                                                          cobertura=covered, vendidos=autores_vendidos(authors))
             budget -= report['semillas_autores']['peticiones']
             paso = fase('autores con ficha (Creators)', paso, report['semillas_autores'])
         with raw.open('a', encoding='utf-8') as out:
@@ -2443,7 +2468,8 @@ def main(argv=None):
             pool = read_json(WORK / f'candidatos-{args.dia}.json')
             previous = result['resueltos']
             candidates, deferred = priorizar(pool, args.dia, limit, {a: r.get('primera', args.dia) for a, r in previous.items()},
-                                            [a['nombre'] for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])],
+                                            [a['nombre'] for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])]
+                                            + [a['nombre'] for a in autores_vendidos([])],   # su fondo, con los de ficha
                                             {a['nombre']: a['distancia'] for a in autores_de_novedades(catalogue['libros'], [], args.dia)})
             paso = fase('priorizar', paso, f'candidatos {len(candidates)}, aplazados {len(deferred)}')
             report['aplicar'] = aplicar(args.dia, tag, candidates, result['fallos']) | {'aplazados': len(deferred)}
