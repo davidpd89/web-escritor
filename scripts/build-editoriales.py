@@ -264,7 +264,7 @@ SHARE_IMAGE_HEIGHT = 909
 SHARE_IMAGE_ALT = "David Porto Díaz, autor de Samuel entre mundos y Las manecillas del recuerdo"
 
 
-def page_shell(*, title: str, description: str, canonical: str, main_html: str, jsonld: dict, js: bool = False, extra_css: str = "") -> str:
+def page_shell(*, title: str, description: str, canonical: str, main_html: str, jsonld: dict, js: bool = False, extra_css: str = "", html_attrs: str = "") -> str:
         # El shell (cabecera, Explorar y pie) no se escribe aqui: lo genera
         # scripts/build-site-shell.py desde data/navigation.json, igual que en las
         # 59 paginas escritas a mano. Las cadenas literales que habia debajo eran
@@ -272,8 +272,10 @@ def page_shell(*, title: str, description: str, canonical: str, main_html: str, 
         # generarse. Ver scripts/site_shell.py.
         script = '<script src="/assets/editoriales.js?v=5" defer></script>' if js else ""
         jsonld_text = json.dumps(jsonld, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+        # html_attrs: marca fija de página (data-editoriales-page,
+        # data-metodologia-page) que usa editoriales.css en lugar de html:has().
         return f'''<!DOCTYPE html>
-<html lang="es" class="v1">
+<html lang="es" class="v1"{html_attrs}>
 <head>
     <meta charset="UTF-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
@@ -444,7 +446,7 @@ def render_index(site: str, records: list[dict], today: date) -> str:
             breadcrumb_jsonld(site, [("Inicio", f"{site}/"), ("Editoriales", canonical)]),
         ],
     }
-    return page_shell(title="Editoriales que aceptan manuscritos | David Porto Díaz", description=description, canonical=canonical, main_html=main, jsonld=jsonld, js=True)
+    return page_shell(title="Editoriales que aceptan manuscritos | David Porto Díaz", description=description, canonical=canonical, main_html=main, jsonld=jsonld, js=True, html_attrs=" data-editoriales-page")
 
 
 def source_link(record: dict, url: str, label: str, css_class: str = "") -> str:
@@ -680,6 +682,7 @@ def render_methodology(site: str, records: list[dict], today: date) -> str:
         canonical=canonical,
         main_html=main_html,
         jsonld=jsonld,
+        html_attrs=" data-metodologia-page",
     )
 
 

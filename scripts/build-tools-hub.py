@@ -145,8 +145,10 @@ def render(data, tools, directories):
     # cualquier contenido real de aqui se descarta sin llegar nunca a escribirse
     # a disco. Mantenerlos vacios evita otra copia a mano de cabecera/Explorar/
     # pie -- ver scripts/site_shell.py.
+    # data-herramientas-page: marca fija que usa herramientas-index.css en lugar
+    # de html:has(main[data-family="tools-hub"]) (21 ms por escritura del DOM).
     return f'''<!DOCTYPE html>
-<html lang="es" class="v1">
+<html lang="es" class="v1" data-herramientas-page>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />

@@ -6,7 +6,8 @@ revisar el documento entero cada vez que cambia cualquier nodo: en
 en un móvil medio y la carga sumaba 505 ms de bloqueo (medido el 25/12/2026 con
 scripts/medir-movil.mjs). Se cambió por el atributo fijo <html data-radar-page>.
 
-- radar-convocatorias.css y v1-identity.css no pueden volver a usarlos.
+- radar-convocatorias.css, v1-identity.css y las hojas de MARCAS no pueden
+  volver a usarlos.
 - El resto del CSS no puede tener más de los que había (trinquete: bájalo al
   quitar alguno, no lo subas).
 """
@@ -18,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 # Cuántos quedaban tras quitar los del radar (25/12/2026). Solo puede bajar.
-TOPE_HAS_RAIZ = 437  # 25/12: -105 de v1-identity.css (/autor)
+TOPE_HAS_RAIZ = 9  # 25/12: -105 de v1-identity.css (/autor); -428 de editoriales, noveris, v1-shell, herramientas-index y clubes-samuel
 
 COMENTARIO = re.compile(r"/\*.*?\*/", re.S)
 SUJETO_RAIZ = re.compile(r"^\s*(?:html[^\s>+~]*\s+)?(?:html|body)[^\s>+~,]*:has\(")
@@ -68,6 +69,31 @@ def test_autor_sin_has_raiz():
     assert "[data-autor-page]:is(html[data-autor-page])" in css
     etiqueta = re.search(r"<html\b[^>]*>", (ROOT / "autor.html").read_text(encoding="utf-8")).group(0)
     assert "data-autor-page" in etiqueta
+
+
+# Hoja -> (marca de <html>, páginas con la marca, generador que la escribe o None si la página es estática).
+MARCAS = {
+    "editoriales.css": [("data-editoriales-page", None, ("scripts/build-editoriales.py", 'html_attrs=" data-editoriales-page"')),
+                        ("data-metodologia-page", "metodologia-editorial/index.html", ("scripts/build-editoriales.py", 'html_attrs=" data-metodologia-page"'))],
+    "noveris.css": [("data-noveris-page", "universo/noveris/index.html", None)],
+    "v1-shell.css": [("data-noveris-page", "universo/noveris/index.html", None)],
+    "herramientas-index.css": [("data-herramientas-page", "herramientas/index.html", ("scripts/build-tools-hub.py", '<html lang="es" class="v1" data-herramientas-page>'))],
+    "clubes-samuel.css": [("data-clubes-samuel-page", "clubes-de-lectura/samuel-entre-mundos/index.html", None)],
+}
+
+
+def test_familias_sin_has_raiz():
+    """editoriales 175+48 ms, Noveris 34+6, herramientas 21, clubes 20 por escritura del DOM (25/12)."""
+    for hoja, marcas in MARCAS.items():
+        css = (ASSETS / hoja).read_text(encoding="utf-8")
+        assert has_raiz(css) == [], hoja
+        for marca, pagina, generador in marcas:
+            assert f"[{marca}]:is(html" in css, (hoja, marca)
+            if pagina:
+                etiqueta = re.search(r"<html\b[^>]*>", (ROOT / pagina).read_text(encoding="utf-8")).group(0)
+                assert marca in etiqueta, (pagina, marca)
+            if generador:
+                assert generador[1] in (ROOT / generador[0]).read_text(encoding="utf-8"), generador
 
 
 def test_trinquete_has_raiz():
