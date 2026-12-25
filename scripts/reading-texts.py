@@ -953,10 +953,19 @@ def build_prompt(payloads, state=None):
         'al menos un título de su propio afines_catalogo y cita la evidencia afines_catalogo. '
         'No traslades módulos ni títulos afines entre libros del lote.\n\n'
         if len(payloads) > 5 else '')
+    # Detrás de los libros, que es lo último que se lee: las reglas ya están arriba, pero en 134 lotes estos tres motivos
+    # sumaron 1.000 bloques devueltos (25/12) y cada corrección es otra vuelta del único navegador.
+    repaso_lote = (
+        '\n\nAntes de responder, repasa cada bloque de cada libro:\n'
+        f'- ¿Repite {COPY_WORDS} o más palabras seguidas de su sinopsis_editorial? Cuéntalo con tus palabras, en otro orden.\n'
+        '- ¿Sus evidencias son solo título, autoría, editorial, páginas, formato o clasificación? Cita también algo propio '
+        'de la obra (sinopsis_editorial, edad, saga, traducción o afines_catalogo).\n'
+        '- ¿Nombra a una persona, un lugar o una obra que no está en las evidencias que cita? Quítalo o cita la que lo trae.'
+        if len(payloads) > 5 else '')
     return control_lote + worn_section() + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
             .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt())
             .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
-            .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False)))
+            .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False))) + repaso_lote
 
 
 def words(text):
