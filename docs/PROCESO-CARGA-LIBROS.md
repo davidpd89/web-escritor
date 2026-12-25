@@ -20,8 +20,9 @@ Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estad
 |---|---|---|
 | En español, con editorial y con portada | `leido` | Se publica, tenga el ISBN del país que tenga |
 | Amazon pone la imagen gris de «no disponible» | `sin_portada` | No se publica. Se vuelve a abrir cuando el listado diario ya traiga portada |
-| Sin editorial, o de una plataforma de autopublicación (KDP, Lulu, Círculo Rojo…) | `autopublicado` | No se publica |
-| En otro idioma | `otro_idioma` | No se publica hasta que exista el filtro de idiomas |
+| Autopublicado: lo dice su editorial (KDP, Lulu, Círculo Rojo…, o el propio autor) o su ISBN (978-84-09) | `autopublicado` | No se publica |
+| Amazon no dice la editorial | `espera` | No se publica todavía. Se relee cada 7 días y entra si aparece |
+| Sin edición en español | `otro_idioma` | No se publica. Se guarda para un futuro catálogo aparte en ese idioma |
 | No es un libro de lectura (agendas, cuadernos, colorear), o la ficha es de otro ISBN | `descartado` | No se publica |
 | Falta título, autor, fecha o ISBN | `espera` | Se relee al día siguiente |
 | Amazon no mostró la página | `error` | Se reintenta al día siguiente |
@@ -68,8 +69,8 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 | «También vieron» y relacionados | Completan «También te puede interesar» |
 | Biografía del autor | Material para que la IA escriba su texto; no se copia |
 | Reseñas y «Los clientes dicen» | Material para la IA; no se copian |
-| Reparto de estrellas (5 a 1) | Guardado; no se ve |
-| Versiones en otros idiomas | Guardado; no se ve. Aprobado: dentro de cada libro |
+| Reparto de estrellas (5 a 1) | No se enseña (David, 25/12): bastan la nota y el número de opiniones |
+| La misma obra en otros idiomas | Va al libro (`otros_idiomas`). Falta pintarlo: banderas, filtro y ediciones dentro de la ficha |
 | Imágenes interiores, láminas y vídeos | Guardado; no se ve |
 | Otros libros del autor | Guardado; no se ve |
 
@@ -98,9 +99,10 @@ La IA recibe la ficha guardada y escribe «para quién es» y el resto del texto
 
 1. Ver la fase 3 en una carga real y comprobar los libros en la web.
 2. La carga que acabe sin publicar habiendo libros listos termina en rojo.
-3. Otros idiomas (aprobado por David): recorrer también sus listados, publicar esos libros y añadir el filtro «Idioma», con los que haya.
-4. Fase 4 dato a dato y fase 5 con la ficha guardada.
-5. Decidir con David cómo se ve lo que ahora solo se guarda.
+3. Otros idiomas de un libro en español (aprobado por David): filtro «Idioma», banderas pequeñas y las ediciones traducidas dentro de su ficha. Nunca una ficha aparte en el catálogo.
+4. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
+5. Fase 4 dato a dato y fase 5 con la ficha guardada.
+6. Decidir con David si se enseñan las láminas, los vídeos y los otros libros del autor.
 
 ## Dónde está cada cosa
 
@@ -112,4 +114,5 @@ La IA recibe la ficha guardada y escribe «para quién es» y el resto del texto
 
 - 25/12/2026, fase 1: 73 tarjetas de 4 listados. Faltan en la web 1.380 libros, contando desde el 18/12.
 - 25/12/2026, fase 2: 30 libros de los que faltan. Los 30 con título, editorial, fecha, páginas y categorías; 29 con autor, 28 con sinopsis, 28 con precio y 22 con portada. Con las reglas de entrada: 5 se publican, 16 autopublicados, 7 sin portada, 1 en espera y 1 descartado.
+- 25/12/2026, inventario: 321 bloques distintos en 8 páginas enteras de libros muy diferentes. Todo lo que habla del libro se guarda, menos las fotos y vídeos que suben los clientes y la muestra de audio.
 - 25/12/2026, fase 3, sin publicar: 12 fichas. 2 completas, 4 sin portada, 3 agendas o métodos de idiomas, 2 libros de texto y 1 sin género claro.

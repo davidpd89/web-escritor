@@ -580,6 +580,10 @@ def apply_ficha_completa(book, record, ficha, asins):
         if not book.get('peso_g') and type(peso) is int and 10 <= peso <= 10000:
             book['peso_g'] = peso
             puestos.append('peso')
+    idiomas = ficha.get('otros_idiomas')
+    if idiomas and idiomas != book.get('otros_idiomas'):  # una lectura sin el selector no borra lo que ya había
+        book['otros_idiomas'] = idiomas
+        puestos.append('otros_idiomas')
     for campo, claves in (('tambien_compraron', ('comprados_juntos', 'tambien_compraron')), ('tambien_vieron', ('tambien_vieron', 'relacionados'))):
         if not any(k in ficha for k in claves):
             continue  # la ficha no trajo el carrusel (lectura parcial): se queda lo que había

@@ -4,6 +4,8 @@ La ingesta (reading_intake_pipeline) y la importación de la hoja (import-readin
 libro y el builder los admite y valida: una sola lista para los tres sitios, sin dependencias, para que la importen
 todos sin arrastrar el lector de Amazon.
 """
+import re
+import unicodedata
 
 CAMPOS_LIBRO_FICHA = (
     'mas_vendidos_amazon',  # {fecha, puestos: [{puesto, categoria}]}: «nº 2 en Novela negra» en «Más datos de la edición»
@@ -18,8 +20,28 @@ CAMPOS_LIBRO_FICHA = (
     'tambien_vieron',       # [id de libro del catálogo]: «… vieron este producto también» y «Libros relacionados»
     'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro (no se pinta aún: diseño con David)
     'duracion_audiolibro_min',  # minutos de la ficha del audiolibro (idem)
+    'otros_idiomas',        # [{idioma, asin}]: la misma obra traducida (selector «Idioma» de la ficha), sin el castellano
     'formatos_solo_terceros',  # {fecha, formatos: [formato]}: Amazon no los vende (solo otros vendedores): no se enlazan
 )
+
+
+# Nombre de cada lengua en el selector «Idioma» de amazon.es -> código BCP 47. Una que no esté sale en `campos_nuevos`.
+LENGUAS = {
+    'espanol': 'es', 'castellano': 'es', 'ingles': 'en', 'frances': 'fr', 'aleman': 'de', 'italiano': 'it', 'portugues': 'pt',
+    'catalan': 'ca', 'valenciano': 'ca', 'gallego': 'gl', 'euskera': 'eu', 'vasco': 'eu', 'holandes': 'nl', 'neerlandes': 'nl',
+    'polaco': 'pl', 'ruso': 'ru', 'checo': 'cs', 'eslovaco': 'sk', 'chino': 'zh', 'chino mandarin': 'zh', 'chino simplificado': 'zh',
+    'chino tradicional': 'zh', 'japones': 'ja', 'coreano': 'ko', 'turco': 'tr', 'danes': 'da', 'sueco': 'sv', 'noruego': 'no',
+    'finlandes': 'fi', 'fines': 'fi', 'griego': 'el', 'griego antiguo': 'grc', 'hungaro': 'hu', 'rumano': 'ro', 'bulgaro': 'bg', 'croata': 'hr', 'serbio': 'sr',
+    'esloveno': 'sl', 'ucraniano': 'uk', 'arabe': 'ar', 'hebreo': 'he', 'hindi': 'hi', 'persa': 'fa', 'vietnamita': 'vi',
+    'tailandes': 'th', 'indonesio': 'id', 'estonio': 'et', 'leton': 'lv', 'lituano': 'lt', 'islandes': 'is', 'latin': 'la'}
+_ASIN = re.compile(r'[A-Z0-9]{10}')
+
+
+def codigo_idioma(nombre):
+    """'Inglés' -> 'en'; None si el nombre no está en LENGUAS."""
+    plano = ''.join(c for c in unicodedata.normalize('NFKD', str(nombre or '').casefold()) if not unicodedata.combining(c))
+    plano = ' '.join(plano.split())
+    return LENGUAS.get(plano) or LENGUAS.get(plano.split(' ')[0])  # «Portugués brasileño»
 
 
 # Personas de la edición que pueden ir al JSON-LD (`translator`, `illustrator`) y el campo de su fuente.
@@ -100,6 +122,11 @@ def campos_invalidos(libro):
     du = libro.get('duracion_audiolibro_min')
     if du is not None and not (type(du) is int and 1 <= du <= 6000):
         out.append('duracion_audiolibro_min inválido')
+    oi = libro.get('otros_idiomas')
+    if oi is not None and not (isinstance(oi, list) and oi and all(isinstance(x, dict) and set(x) == {'idioma', 'asin'} and x['idioma'] != 'es'
+                               and x['idioma'] in LENGUAS.values() and isinstance(x['asin'], str) and _ASIN.fullmatch(x['asin']) for x in oi)
+                               and len({x['idioma'] for x in oi}) == len(oi)):
+        out.append('otros_idiomas inválido')
     st = libro.get('formatos_solo_terceros')
     if st is not None and not (isinstance(st, dict) and set(st) == {'fecha', 'formatos'} and _texto(st['fecha'])
                                and isinstance(st['formatos'], list) and st['formatos'] and all(_texto(x) for x in st['formatos'])
