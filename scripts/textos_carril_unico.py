@@ -35,6 +35,7 @@ from zoneinfo import ZoneInfo
 
 import meta_web
 from meta_control import Control, atomic_json, file_lock
+import edge_memoria
 from textos_web_bucle import esperar_hijo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -356,6 +357,7 @@ def supervisar(args, ias=IAS, lanzar=subprocess.Popen, reloj=time.time, dormir=t
     """Mantiene un proceso por IA hasta la hora de fin y no deja ninguno al salir."""
     fin = reloj() + args.hasta * 3600
     hijos, toca = {}, {ia.nombre: reloj() + i * ESCALON_S for i, ia in enumerate(ias)}
+    mirar_edge = reloj() + edge_memoria.CADA_S
     try:
         while (quedan := fin - reloj()) > 600:
             for ia in ias:
@@ -370,6 +372,9 @@ def supervisar(args, ias=IAS, lanzar=subprocess.Popen, reloj=time.time, dormir=t
                         cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                         creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
                     aviso(f'carril de {ia.nombre} lanzado')
+            if reloj() >= mirar_edge:
+                edge_memoria.renovar(avisar=aviso)
+                mirar_edge = reloj() + edge_memoria.CADA_S
             dormir(15)
         for hijo in hijos.values():  # acaban solos: su plazo es el mismo
             if hijo is not None:

@@ -180,7 +180,8 @@ FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que l
                     'religion-y-espiritualidad', 'viajes', 'arte-y-diseno'}),
 )
 EDITION = re.compile(r'traduc|prólogo|epílogo|introducción de|edición (especial|ilustrada|conmemorativa|limitada|revisada|anotada|definitiva|aniversario)|'
-                     r'ilustrad[oa] por|ilustraciones de|cantos|notas de|apéndice|texto íntegro|edición bilingüe', re.I)
+                     r'ilustrad[oa] por|ilustraciones de|cantos (?:pintad|tintad|decorad|impres|dorad)|notas (?:del?|de la) (?:traduc|edit|autor)|'
+                     r'apéndice|texto íntegro|edición bilingüe', re.I)  # 25/12: «notas de nevera» pedía este bloque
 INTERACTIVE = re.compile(r'solapa|rueda|cartón|pegatina|texturas|pop-up|desplegable|sonido|actividades|colorear|juego|busca y encuentra|troquel', re.I)
 CONTENTS = re.compile(r'recetas|ejercicios|índice|secciones|apartados|capítulos|pasos|técnicas|menús|planes', re.I)
 ALL = {'narrativa', 'no_ficcion', 'practico', 'infantil', 'residual'}

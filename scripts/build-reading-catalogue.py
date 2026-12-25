@@ -14,6 +14,8 @@ import importlib.util
 import json
 import heapq
 import math
+import zlib
+import zlib
 import os
 import re
 import unicodedata
@@ -4580,8 +4582,12 @@ def related_pool(data):
             by_cat.setdefault(c, []).append(n)
         for name in x['autores']:
             by_author.setdefault(name, []).append(n)
-    # Desempate (título sin mayúsculas, id) calculado una vez por libro y no en cada comparación de cada ficha.
-    pool.update(by_cat=by_cat, by_author=by_author, ties=[(x['titulo'].casefold(), x['id']) for x in books])
+    # Desempate calculado una vez por libro y no en cada comparación de cada ficha: antes los más leídos (órdenes de
+    # magnitud de valoraciones en Amazon) y, a igualdad, un reparto fijo. 25/12: era el título, y un libro de humor
+    # recomendaba «100% Jaimito», «101 maneras…», «111 cosas…» y «15 consejos…».
+    votos = audit_ratings()
+    pool.update(by_cat=by_cat, by_author=by_author, palabras=related_words(books), ties=[
+        (-len(str((votos.get(x['id']) or (0, 0))[1])), zlib.crc32(x['id'].encode()), x['id']) for x in books])
     if indexed:
         _RELATED_POOL.clear()
         _RELATED_POOL.update(pool, index=CATEGORY_INDEX)
@@ -4610,11 +4616,39 @@ RELATED_LIMIT = 6        # huecos del carrusel
 RELATED_RECIPROCAL = 5   # huecos como maximo que un libro cede a otros que lo tienen entre sus afines (de los 6)
 RELATED_WEAK = 2         # solo se refuerza a libros con 2 entrantes o menos
 RELATED_ROUNDS = 5       # pasadas de reparto: cada una cuenta con el reparto de la anterior
-RELATED_SHARED_TOP = 64  # filas ajenas guardadas por clave compartida (si no bastan, se calcula la ficha entera)
+RELATED_HEAD = 48        # candidatos de cada ficha entre los que se elige por parecido
+RELATED_SHARED_TOP = 72  # filas ajenas guardadas por clave compartida (si no bastan, se calcula la ficha entera)
+RELATED_WORD = re.compile(r'[a-z0-9]{5,}')
+
+
+def related_words(books):
+    """Por libro, {palabra: rareza} de su título y su sinopsis real: de qué va, para elegir entre los que empatan a
+    categorías. Fuera las que lleva más de un 2 % del catálogo («historia», «mundo») y las que solo lleva uno."""
+    sets = [frozenset(RELATED_WORD.findall(_plain(f"{x['titulo']} {(x.get('sinopsis_completa') or x.get('sinopsis_breve') or '')[:900] if has_real_synopsis(x) else ''}")))
+            for x in books]
+    df = {}
+    for words in sets:
+        for w in words:
+            df[w] = df.get(w, 0) + 1
+    top = max(20, len(books) // 50)
+    peso = {w: round(math.log(len(books) / n), 3) for w, n in df.items() if 1 < n <= top}
+    return [{w: peso[w] for w in sorted(words) if w in peso} for words in sets]
+
+
+def related_by_words(pool, book, head):
+    """`head` con los empates a (autor, categorías) ordenados por lo que comparten sus sinopsis, y luego por ties."""
+    if 'at' not in pool:
+        pool['at'] = {x['id']: n for n, x in enumerate(pool['books'])}
+    at = pool['at'].get(book['id'])
+    own = pool['palabras'][at] if at is not None else related_words([book, book])[0]
+    def parecido(n):
+        theirs = pool['palabras'][n]
+        return round(sum(p for w, p in own.items() if w in theirs), 3)
+    return sorted(head, key=lambda r: (r[0], r[1], -parecido(r[3]), r[2]))
 
 
 def _related_shared_head(pool, shared, book, wanted, own_public, age, authors, weight):
-    """Las RELATED_LIMIT*4 primeras filas del orden de _related_base, con la puntuación compartida entre libros.
+    """Las RELATED_HEAD primeras filas del orden de _related_base, con la puntuación compartida entre libros.
 
     Dentro del pool, la puntuación de un candidato ajeno y el filtro de público y edad solo dependen de (categorías
     buscadas, público, edad mínima): 26.125 libros comparten 1.996 claves (16/12/2026) y puntuar cada ficha por
@@ -4653,15 +4687,15 @@ def _related_shared_head(pool, shared, book, wanted, own_public, age, authors, w
                 s=s+weight[c]
         head.append((-1,-round(s,9),ties[n],n))
     head.sort()
-    del head[RELATED_LIMIT*4:]
+    del head[RELATED_HEAD:]
     top,truncated=rows
     for row in top:
-        if len(head)>=RELATED_LIMIT*4:
+        if len(head)>=RELATED_HEAD:
             return head
         candidate=books_[row[3]]
         if candidate['id']!=book['id'] and authors.isdisjoint(candidate['autores']):
             head.append(row)
-    return head if len(head)>=RELATED_LIMIT*4 or not truncated else None
+    return head if len(head)>=RELATED_HEAD or not truncated else None
 
 
 def _related_base(data, book, wider=None, shared=None):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
@@ -4679,6 +4713,7 @@ def _related_base(data, book, wider=None, shared=None):  # skipcq: PY-R1000 (ord
     head=_related_shared_head(pool,shared,book,wanted,own_public,age,authors,weight) if shared is not None and inside else None
     if head is None:
         head=_related_head(pool,book,wanted,own_public,age,authors,weight)
+    head=related_by_words(pool,book,head)
     # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
     # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
     # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
@@ -4703,7 +4738,7 @@ def _related_base(data, book, wider=None, shared=None):  # skipcq: PY-R1000 (ord
 
 
 def _related_head(pool, book, wanted, own_public, age, authors, weight):
-    """Las RELATED_LIMIT*4 primeras filas (autor propio primero, más puntuación, título, id) de una ficha, sin compartir."""
+    """Las RELATED_HEAD primeras filas (autor propio primero, más puntuación, título, id) de una ficha, sin compartir."""
     # Puntuación acumulada por categoría en orden fijo: cada candidato suma sus categorías compartidas en el mismo
     # orden que sum(weight[c] for c in sorted(shared)), así que da los mismos floats sin intersecar un conjunto por
     # candidato (las categorías comunes traen miles: 308 s del build con 17.290 libros, 04/12/2026). Orden fijo y
@@ -4730,7 +4765,7 @@ def _related_head(pool, book, wanted, own_public, age, authors, weight):
                 continue
         # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
         ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
-    return heapq.nsmallest(RELATED_LIMIT*4,ranked)
+    return heapq.nsmallest(RELATED_HEAD,ranked)
 
 
 def related_work(b):
