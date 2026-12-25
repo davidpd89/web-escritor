@@ -1144,7 +1144,9 @@ def validate_block(p, x, legado=False):
     # Las comprobaciones de vocabulario miran el texto sin los títulos: «…música, retórica y ritmo en la poesía…» es
     # el nombre de un afín, no una valoración, y ninguna corrección puede quitarlo (la ficha se perdía tras tres turnos).
     plain = sin_titulos(p, text)
-    errors = ['más de cuatro frases'] if len(re.findall(r'[.!?](?:\s|$)', plain.strip())) > 4 else []
+    # «J. Rodríguez», «EE. UU.»: el punto de una inicial o abreviatura no cierra frase (25/12, isbn-9785010151386).
+    frases = re.findall(r'(?<!\b[A-ZÁÉÍÓÚÑ])(?<!\b[A-ZÁÉÍÓÚÑ][A-Z])(?<!\b(?:n|p|c)\.º)[.!?](?:\s|$)', plain.strip())
+    errors = ['más de cuatro frases'] if len(frases) > 4 else []
     if meta := META.search(plain):
         errors.append('habla de las fuentes en vez de informar: ' + meta.group(0).lower())
     if tell := AI_TELLS.search(plain):
@@ -1183,7 +1185,9 @@ def validate_block(p, x, legado=False):
     # Mayúscula a mitad de frase = nombre propio: tiene que venir de las evidencias citadas.
     names = {m.group(0) for m in re.finditer(r'[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+', text)
              if (before := text[:m.start()].rstrip()) and before[-1] not in '.!?¿¡«"(:\n'}
-    unknown = sorted(n for n in names if n.lower() not in known | GENERIC_NAMES)
+    iniciales = ''.join(w[0] for w in re.findall(r'[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+', cited))  # «FMI» por «Fondo Monetario Internacional»
+    unknown = sorted(n for n in names if n.lower() not in known | GENERIC_NAMES
+                     and not (n.isupper() and 3 <= len(n) <= 6 and n in iniciales))
     if unknown and not afines_de_entonces:
         errors.append('nombres sin respaldo: ' + ', '.join(unknown[:5]))
     return errors
@@ -1256,6 +1260,34 @@ def formas_naturales(title):
     return {f for f in (f.strip(' .,;') for f in formas) if len(f) >= 4 and not f.isdigit()}
 
 
+def errores_del_bloque(p, x):
+    """Todo lo que se le exige a un bloque por sí solo, sin mirar los demás de su ficha."""
+    problems = validate_block(p, x)
+    if not problems and (gastada := APERTURA_GASTADA.match(x['texto'].strip())):
+        problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
+    if not problems and x['modulo'] == 'para_quien' and not NOMBRA_LECTOR.search(x['texto']):
+        problems = ['no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama']
+    if not problems and x['modulo'] != 'edad_y_formato' and abre_con_paginas(x['texto']):
+        problems = ['abre con el número de páginas: empieza por lo que cuenta o enseña el libro']
+    # Un cuento sobre el transporte, o con una mochila en la trama, sí puede decirlo.
+    if (not problems and (comodin := INTERCAMBIABLE.search(x['texto']))
+            and comodin.group(0).lower() not in p['evidencias'].get('sinopsis_editorial', '').lower()):
+        problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
+    if not problems and (ficha := FICHA_FUENTE.search(sin_titulos(p, x['texto'])) or FECHA_ISO.search(x['texto'])
+                         or MOVIL_PLANTILLA.search(x['texto'])):
+        problems = [f'«{ficha.group(0)}» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe '
+                    'el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha']
+    if not problems and (inferida := inferencia(sin_titulos(p, x['texto']))):
+        problems = [f'{inferida[0]}: «{inferida[1]}» deduce del título o del formato, o atribuye opiniones o lecturas '
+                    'sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío']
+    # Contrato de calidad (23/12): un bloque que solo se apoya en la ficha (título, páginas, formato) o en la
+    # clasificación de Amazon vale para cualquier libro del mismo género; tiene que citar algo propio de la obra.
+    if not problems and not set(x['evidencias']) - BASIC - LABEL_EVIDENCE:
+        problems = ['solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra '
+                    '(sinopsis_editorial, edad, saga, traducción o afines)']
+    return problems
+
+
 def validate_text(p, t):
     """Devuelve (bloques aceptados, errores). Un bloque malo se descarta y su motivo vuelve al prompt para repararlo."""
     if not isinstance(t, dict) or t.get('id') != p['id']:
@@ -1267,29 +1299,7 @@ def validate_text(p, t):
         return [], ['sin bloques: no se admite abstenerse, escribe los módulos permitidos con lo que sí dicen las evidencias']
     accepted, errors = [], []
     for x in map(cleaned, blocks):
-        problems = validate_block(p, x)
-        if not problems and (gastada := APERTURA_GASTADA.match(x['texto'].strip())):
-            problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
-        if not problems and x['modulo'] == 'para_quien' and not NOMBRA_LECTOR.search(x['texto']):
-            problems = ['no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama']
-        if not problems and x['modulo'] != 'edad_y_formato' and abre_con_paginas(x['texto']):
-            problems = ['abre con el número de páginas: empieza por lo que cuenta o enseña el libro']
-        # Un cuento sobre el transporte, o con una mochila en la trama, sí puede decirlo.
-        if (not problems and (comodin := INTERCAMBIABLE.search(x['texto']))
-                and comodin.group(0).lower() not in p['evidencias'].get('sinopsis_editorial', '').lower()):
-            problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
-        if not problems and (ficha := FICHA_FUENTE.search(sin_titulos(p, x['texto'])) or FECHA_ISO.search(x['texto'])
-                             or MOVIL_PLANTILLA.search(x['texto'])):
-            problems = [f'«{ficha.group(0)}» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe '
-                        'el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha']
-        if not problems and (inferida := inferencia(sin_titulos(p, x['texto']))):
-            problems = [f'{inferida[0]}: «{inferida[1]}» deduce del título o del formato, o atribuye opiniones o lecturas '
-                        'sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío']
-        # Contrato de calidad (23/12): un bloque que solo se apoya en la ficha (título, páginas, formato) o en la
-        # clasificación de Amazon vale para cualquier libro del mismo género; tiene que citar algo propio de la obra.
-        if not problems and not set(x['evidencias']) - BASIC - LABEL_EVIDENCE:
-            problems = ['solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra '
-                        '(sinopsis_editorial, edad, saga, traducción o afines)']
+        problems = errores_del_bloque(p, x)
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']
         mine = set(words(x['texto'])) if not problems else set()
@@ -1576,6 +1586,24 @@ def absorb(payloads, fichas, rows, improving=False):
                 blocks[i] = x
 
 
+def apuntar_rechazos(p, ficha, carpeta=None):
+    """Guarda los bloques que se devuelven, con su motivo: con ellos se mide una regla antes de cambiarla
+    (scripts/banco_reglas_textos.py). Solo donde corre el bucle, y un fallo de disco no para la consulta."""
+    carpeta = carpeta or OUT.parent / 'rechazos'
+    if not carpeta.parent.is_dir() or not isinstance(ficha, dict):
+        return
+    filas = [{'id': p['id'], 'motivo': '; '.join(e), 'bloque': x} for x in ficha.get('bloques') or []
+             if isinstance(x, dict) and isinstance(x.get('texto'), str) and (e := errores_del_bloque(p, cleaned(x)))]
+    if not filas:
+        return
+    try:
+        carpeta.mkdir(exist_ok=True)
+        with open(carpeta / f'{datetime.now():%Y-%m-%d}.jsonl', 'a', encoding='utf-8') as f:
+            f.write(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in filas))
+    except OSError as exc:
+        print(f'  rechazos sin apuntar: {exc}', flush=True)
+
+
 def repair_message(payloads, fichas):
     """Mensaje de corrección en el mismo chat con los motivos de cada ficha, o None si todas pasan."""
     lines, hints = [], []
@@ -1584,6 +1612,7 @@ def repair_message(payloads, fichas):
             lines.append(f"- {p['id']}: falta la ficha completa")
             continue
         _, errors = validate_text(p, fichas[p['id']])
+        apuntar_rechazos(p, fichas[p['id']])
         if 'módulo no permitido' in ' '.join(errors):
             errors.append('módulos permitidos: ' + ', '.join(m['modulo'] for m in p['modulos_permitidos']))
         lines += [f"- {p['id']}: {e}" for e in (motivos_utiles(errors) if errors else ())]
