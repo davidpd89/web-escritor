@@ -7,3 +7,4 @@
 - 21:16 · min 46 · Vuelta de montaje en 29 min: 1 fallos de datos: test_reading_editorial_shouting.PublishedCatalogueTests.test_no_meta_description_or_card_opens_with_a_shouted_tagline
 - 21:21 · min 51 · Páginas y buscador
 - 21:32 · min 61 · Contratos
+- 21:50 · min 80 · Vuelta de montaje en 29 min: sin fallos
