@@ -86,7 +86,7 @@ MV_GUARDAR = 9  # días que dura un distintivo sin volver a verlo (como BESTSELL
 IMPRESO = re.compile(r'\b(tapa|r[uú]stica|bolsillo|cart[oó]n[eé]?|encuadernaci[oó]n)\b', re.I)
 # Claves de cada tarjeta que devuelve amazon_listados_extraer.js.
 CAMPOS_TARJETA = ('asin', 'patrocinado', 'titulo', 'autores', 'fecha', 'formatos', 'valoracion', 'opiniones',
-                  'insignia', 'insignia_tipo', 'insignia_en', 'opciones', 'imagen')
+                  'insignia', 'insignia_tipo', 'insignia_en', 'edad', 'otras_ofertas', 'opciones', 'imagen')
 # Cada campo de una fila del listado/fondo: ('usa', 'módulo') si un consumidor lo lee (el test busca 'campo' en su
 # fuente), ('pendiente', 'fase') si lo usará una fase anotada en .ci/PENDIENTES.md, ('descartado', 'motivo').
 CAMPOS_FILA = {
@@ -109,6 +109,8 @@ CAMPOS_FILA = {
     'insignia_en': ('usa', 'amazon_listados_aplicar'),
     'insignia_visto': ('usa', 'amazon_listados_aplicar'),  # día en que se vio el distintivo (filas_locales)
     'otras_ediciones': ('usa', 'catalogo_amazon'),  # otra edición de un libro del catálogo: no gasta altas
+    'edad': ('pendiente', 'fase 3 de docs/PROCESO-CARGA-LIBROS.md: edad del público'),
+    'segunda_mano_centimos': ('pendiente', 'fase 3 de docs/PROCESO-CARGA-LIBROS.md: segunda mano desde'),
     'opciones': ('descartado', 'el extractor casi nunca lo encuentra y formatos ya trae cada edición'),
     'edicion': ('descartado', 'sale del título, que la ficha ya tiene entero'),
 }
@@ -173,6 +175,12 @@ def impreso_b0(formatos):
                  and IMPRESO.search(f.get('nombre') or '')), None)
 
 
+def segunda_mano(texto):
+    """«20,66 €(12+ ofertas usadas y nuevas)» -> 2066: desde cuánto se vende por otros vendedores, si alguno es usado."""
+    m = re.match(r'([\d.]+,\d{2})\s*€\s*\(.*usad', str(texto or ''))
+    return centimos(m.group(1)) if m else None
+
+
 def libros(datos, nodo, hoy, impresos=None):
     """Tarjetas de una página -> {isbn13: fila}; con el recuento de lo que no se pudo usar. Patrocinadas fuera: no
     siguen el orden por fecha ni son del trozo. Un impreso con ASIN B0… (sin ISBN en la tarjeta) no cuenta como
@@ -196,13 +204,15 @@ def libros(datos, nodo, hoy, impresos=None):
                 'autores': [{k: v for k, v in a.items() if v} for a in t.get('autores') or [] if a.get('nombre')]}
         # Todos los formatos de la tarjeta (tapa, Kindle, audiolibro) con su ASIN, precio y PVP en céntimos.
         todos = [{k: v for k, v in (('asin', f.get('asin')), ('nombre', f.get('nombre')),
-                                    ('precio_centimos', centimos(f.get('precio'))), ('pvp_centimos', centimos(f.get('pvp'))))
+                                    ('precio_centimos', centimos(f.get('precio'))), ('pvp_centimos', centimos(f.get('pvp'))),
+                                    ('suscripcion', bool(f.get('suscripcion'))), ('tachado_centimos', centimos(f.get('tachado'))))
                   if v} for f in formatos if f.get('asin')]
         edicion = EDICION.search(t.get('titulo') or '')
         for clave, valor in (('formato', formato.get('nombre')), ('precio_centimos', centimos(formato.get('precio'))),
                              ('pvp_centimos', centimos(formato.get('pvp'))), ('valoracion', t.get('valoracion')),
                              ('opiniones', opiniones(t.get('opiniones'))), ('insignia', t.get('insignia')),
                              ('insignia_tipo', t.get('insignia_tipo')), ('insignia_en', t.get('insignia_en')),
+                             ('edad', t.get('edad')), ('segunda_mano_centimos', segunda_mano(t.get('otras_ofertas'))),
                              ('opciones', t.get('opciones')), ('edicion', edicion.group(1).lower() if edicion else None),
                              ('formatos', todos if len(todos) > 1 else None), ('imagen', t.get('imagen'))):
             if valor:
