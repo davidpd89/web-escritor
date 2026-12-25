@@ -2484,6 +2484,11 @@
         "url": "https://www.goodreads.com/search?q=9788409928705"
       }
     ],
+    "saga_amazon": {
+      "nombre": "ROSALVIA",
+      "numero": 1,
+      "total": 2
+    },
     "slug": "rosalvia-el-hilo-que-cambio-de-camino-9788409928705",
     "titulo": "Rosalvia: El hilo que cambió de camino"
   },
@@ -21906,6 +21911,9 @@
       "Carmen de Burgos"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Ficción clásica"
+    ],
     "descripcion_breve": "Quiero vivir mi vida, de Carmen de Burgos. Edición de Editorial Balduque S.l. en castellano, en tapa blanda. Consta de 296 páginas. La editorial la incluye en clásicos, narrativa contemporánea. Publicación editorial: 7 de enero de 2027.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Editorial Balduque S.l.",
@@ -21932,12 +21940,23 @@
         "url": "https://www.amazon.es/dp/B07LC4J37Q?tag=davidporto-21"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HVKC1BCP",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HVKC1BCP",
     "id": "isbn-9791399337631",
     "idioma": "es",
     "isbn13": "9791399337631",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Ficción clásica",
+          "puesto": 14244
+        }
+      ]
+    },
     "numero_paginas": 296,
+    "peso_g": 505,
     "portada_alto": 500,
     "portada_ancho": 354,
     "portada_edicion_verificada": true,
@@ -21946,6 +21965,16 @@
     "portada_local": "/assets/reading-covers/isbn-9791399337631-v6b31e868.webp",
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-12-18",
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1066,
+        "ancho": 800,
+        "asin": "B07LC4J37Q",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/81DzXDIQU-L.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9791399337631-ebook-vbce1f1ca.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-18",
     "resenas": [
       {
@@ -24955,7 +24984,7 @@
         "url": "https://www.amazon.es/dp/B0H6SQ4V4G?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-25",
+    "formatos_pagina_buscados": "2026-12-23",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/1647436664",
     "fuente_publicacion_url": "https://www.amazon.es/dp/1647436664",
     "id": "isbn-9781647436667",
@@ -25268,7 +25297,7 @@
         "url": "https://www.amazon.es/dp/B0HV9DW8L8?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-25",
+    "formatos_pagina_buscados": "2026-12-23",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/9930016058",
     "fuente_publicacion_url": "https://www.amazon.es/dp/9930016058",
     "id": "isbn-9789930016053",
@@ -26142,7 +26171,7 @@
     "editorial": "Linkgua Ediciones",
     "editorial_catalogo_slug": "linkgua-ediciones",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-24",
+    "fecha_actualizacion": "2026-12-25",
     "fecha_publicacion": "2005-01-01",
     "fecha_verificacion": "2026-12-24",
     "formato_edicion": "tapa-dura",
