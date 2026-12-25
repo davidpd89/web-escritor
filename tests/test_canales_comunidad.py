@@ -205,6 +205,14 @@ class Formatos(unittest.TestCase):
         self.assertEqual(cc.anuncios(comunidades, HOY), [], 'sin enlace no se anuncia un canal')
 
 
+class TituloProvisional(unittest.TestCase):
+    def test_solo_el_titulo_de_trabajo_se_queda_sin_anunciar(self):
+        for t in ('Untitledja4687', 'Untitled Sl6101'):
+            self.assertTrue(cc.TITULO_PROVISIONAL.fullmatch(t), t)
+        for t in ('Untitled', 'Sin título', '1984', 'Untitled: una historia'):
+            self.assertFalse(cc.TITULO_PROVISIONAL.fullmatch(t), t)
+
+
 class NombresSinMarcas(unittest.TestCase):
     """Políticas de Amazon Afiliados, Requisitos de Participación 1(g): ninguna marca suya en el nombre de un canal."""
 

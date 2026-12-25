@@ -23,6 +23,8 @@ from pruebas_amazon import KINDLE_UNLIMITED_TRIAL, audible_trial_url
 
 INFANTIL = 'infantil-y-juvenil'
 ASIN = re.compile(r'[A-Z0-9]{10}')
+# Título de trabajo que la editorial deja en Amazon hasta decidir el bueno («Untitledja4687», 25/12/2026).
+TITULO_PROVISIONAL = re.compile(r'untitled[\s_-]*[a-z]{0,6}[\s_-]*\d{3,}', re.I)
 FORMATOS = ('kindle', 'audiolibros')
 
 # Audiolibros: el de un libro reciente suele aparecer en Amazon días o semanas después del papel.
