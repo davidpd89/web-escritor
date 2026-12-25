@@ -20,6 +20,17 @@ _rt = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_rt)
 extract_json = _rt.extract_json
 
+
+def test_un_json_mal_cerrado_no_pierde_el_lote():
+    a, b = ({'id': i, 'clasificacion': {'genero': 'Ensayo'}, 'bloques': [{'texto': 'con {llaves}', 'evidencias': ['x']}]} for i in 'ab')
+    bueno = json.dumps({'fichas': [a, b]})
+    assert _rt.rescatar_fichas(bueno) == [a, b]
+    assert extract_json(bueno[:-2] + '}]}') is None  # el cierre de Meta del 26/12, con una llave de más
+    assert _rt.rescatar_fichas('JSON' + bueno[:-2] + '}]}') == [a, b]
+    assert _rt.rescatar_fichas(bueno[:-30]) == [a]  # cortado: la entera se queda
+    assert _rt.rescatar_fichas(bueno.replace('"genero": "Ensayo"', '"genero" "Ensayo"', 1)) == [b]  # rota la primera
+    assert _rt.rescatar_fichas('lo siento') is None
+
 FICHAS = {'fichas': [{'id': 'x1', 'bloques': [{'modulo': 'a', 'texto': 'hola'}]}]}
 CRUDO = json.dumps(FICHAS, ensure_ascii=False)
 

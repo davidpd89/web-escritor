@@ -1369,6 +1369,31 @@ def extract_json(answer):
     return None
 
 
+def rescatar_fichas(answer):
+    """Las fichas enteras de una respuesta cuyo JSON no abre: una llave de más o un corte solo pierden lo dañado.
+
+    26/12: Meta cerraba las 20 fichas con una llave de más («]}]}}]}») y el lote se tiraba entero, tres veces por lote,
+    seis lotes seguidos. Solo para respuestas terminadas: `answer_label` sigue exigiendo el JSON completo."""
+    inicio = re.search(r'"fichas"\s*:\s*\[', answer)
+    if not inicio:
+        return None
+    rows, pos, abrir = [], inicio.end(), json.JSONDecoder()
+    while (pos := answer.find('{', pos)) >= 0:
+        try:
+            value, fin = abrir.raw_decode(answer, pos)
+        except ValueError:
+            # Ficha rota: se salta a la siguiente que empiece por su id.
+            otra = re.compile(r'\{\s*"id"\s*:').search(answer, pos + 1)
+            if not otra:
+                break
+            pos = otra.start()
+            continue
+        if isinstance(value, dict) and value.get('id'):
+            rows.append(value)
+        pos = fin
+    return rows or None
+
+
 def answer_label(ids):
     def label(answer):
         rows = extract_json(answer or '')
@@ -1719,6 +1744,8 @@ def converse(payloads, state, port, wait_min, send=chat, siguiente=None):
 
     def del_lote(answer, n):
         rows = extract_json(answer or '')
+        if rows is None and (rows := rescatar_fichas(answer or '')):
+            print(f'  JSON mal cerrado: {len(rows)} fichas rescatadas', flush=True)
         if rows is None:
             return None if n > REPAIR_TURNS else (
                 'Devuelve otra vez la respuesta completa: un único bloque ```json con {"fichas": [...]} y estos id: ' + ', '.join(by_id))
