@@ -206,6 +206,49 @@ OPEN_TAIL = re.compile(r'\([^()]*$')
 LOWER_START = re.compile(r'^([a-záéíóúñü])(?![A-ZÁÉÍÓÚÑÜ])')
 
 
+# Título al estilo inglés («Harry Potter Y La Piedra Filosofal», «La Tragedia Del Cristo»): 1.079 publicados el
+# 25/12/2026. Solo se bajan las palabras de enlace, que nunca son nombre propio; las demás mayúsculas no se tocan, porque
+# desde el título no se distingue «Cristo» de «Tragedia».
+ENLACES = frozenset('de del y en con por para al que sin sobre desde entre hasta según'.split())
+ARTICULOS = frozenset('el la los las un una unos unas su sus'.split())
+# Lugares y nombres con artículo propio, y apellidos con «De»: tras estos pares la mayúscula es suya.
+CON_ARTICULO = frozenset('habana haya rioja mancha coruña paz plata palma palmas gomera meca pampa vegas ángeles angeles '
+                         'cairo salvador escorial cid greco bierzo bosco hierro ejido niño corán'.split())
+CON_DE = frozenset('niro gaulle vito sica quincey palma rey toro vinci beers bono'.split())
+TRAMO_DE_TITULO = re.compile(r'([:.(\[/|¡!¿?«»"“”]| [-–—] )')
+SIGNOS_DE_PALABRA = ',;)]…\'’*-–—'
+
+
+def _tramo_con_enlaces_en_minuscula(tramo):
+    palabras = tramo.strip().split(' ')
+    nucleo = [p.strip(SIGNOS_DE_PALABRA) for p in palabras]
+    dentro = range(1, len(palabras) - 1)  # ni la primera ni la última: «Generación Y», «Plan B»
+    plenas = [n for n in nucleo if n[:1].isalpha() and n.lower() not in ENLACES | ARTICULOS]
+    if not plenas or not all(n[:1].isupper() for n in plenas if len(n) > 3):
+        return tramo  # no es de estilo inglés: «El joven que soñaba con ser El Cid Campeador»
+    if sum(len(n) > 1 and n.isupper() for n in plenas) * 2 >= len(plenas):
+        return tramo  # gritado: lo resuelve is_shouting, y «LUA Y KAEL» se queda como está
+    if not any(nucleo[i].istitle() and nucleo[i].lower() in ENLACES for i in dentro):
+        return tramo
+    for i in dentro:
+        n, sigue = nucleo[i], nucleo[i + 1].lower()
+        if n != palabras[i] or not n.istitle():
+            continue
+        baja = n.lower()
+        if (baja in ENLACES and not (baja in {'de', 'del'} and sigue in CON_DE)) or (
+                baja in ARTICULOS and sigue not in CON_ARTICULO):
+            palabras[i] = baja
+    return tramo.replace(tramo.strip(), ' '.join(palabras))
+
+
+def enlaces_en_minuscula(titulo):
+    """El título con «de», «y», «la»… en minúscula dentro de cada tramo escrito Con Cada Palabra En Mayúscula. Idempotente."""
+    if not isinstance(titulo, str):
+        return titulo
+    trozos = TRAMO_DE_TITULO.split(titulo)
+    return ''.join(t if i % 2 else _tramo_con_enlaces_en_minuscula(t) for i, t in enumerate(trozos))
+
+
 def tidy_title(title, proper=None):
     """Título entero (o casi) en mayúsculas → mayúscula inicial (norma del español), con los nombres propios
     que el catálogo ya conoce y los numerales romanos; el artículo pospuesto de catálogo («MUNDO, EL») vuelve
@@ -251,7 +294,7 @@ def tidy_title(title, proper=None):
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
     title = articulo_delante(title, proper)
-    title = mayuscula_tras_punto(SUBTITULO_NULO.sub('', title).rstrip() or title)
+    title = enlaces_en_minuscula(mayuscula_tras_punto(SUBTITULO_NULO.sub('', title).rstrip() or title))
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
 
 
