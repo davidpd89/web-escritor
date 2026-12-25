@@ -54,7 +54,7 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 # solo escribe data/) contaba como «main cambió entradas» y el radar abortaba con StaleMerge tras 75 min de CI.
 # tests/test_materializar_generados.py recalcula el cierre y falla si un builder importa algo que no está aquí.
 FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/campos_ficha_amazon.py', 'scripts/check-copy-tildes.py',
-           'scripts/genre_families.py', 'scripts/generos_jerarquia.py', 'config/generos-jerarquia.json', 'config/generos-a-amazon.json', 'config/categorias-amazon-seo.json', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/orden_sagas.py', 'scripts/huella_assets.py', 'scripts/minificar_assets.py', 'scripts/reading_author_links.py',
+           'scripts/genre_families.py', 'scripts/generos_jerarquia.py', 'config/generos-jerarquia.json', 'config/generos-a-amazon.json', 'config/categorias-amazon-seo.json', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/orden_sagas.py', 'scripts/huella_assets.py', 'scripts/minificar_assets.py', 'scripts/reading_author_links.py', 'scripts/idiomas_libro.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
            'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/cerrojo_build_pesado.py','scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
            'scripts/editoriales_wikidata.py', 'scripts/reading_taxonomy.py', 'scripts/edicion_especial.py', 'scripts/amazon_rutas_catalogo.py', 'scripts/canales_comunidad.py', 'scripts/pruebas_amazon.py', 'scripts/reading_titles.py', 'scripts/reading_evidence.py', 'scripts/seo_grupos.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
@@ -75,6 +75,10 @@ A_MANO = (
 # reading-* del registro (atlas y soporte añaden las suyas) y el bloque de fichas del mapa del sitio. Se versionan,
 # pero un conflicto en ellos se resuelve con main y se regenera.
 REGENERADOS_VERSIONADOS = ('data/content-registry.json', 'mapa-del-sitio/index.html')
+# Páginas versionadas que un builder secundario reescribe enteras (rebase-regenerando.SECUNDARIOS las rehace tras el
+# rebase). 25/12, #3055: la PR diaria del directorio del Atlas chocaba con main en atlas-literario/index.html (nuevo
+# ?v= del CSS) y regenerar-pr abortaba con «Conflictos que no son generados», sin nada que mirar a mano.
+REGENERADAS_POR_SECUNDARIOS = ('atlas-literario/index.html', 'atlas-literario/*/index.html')
 
 
 def generado(path: str) -> bool:
@@ -84,7 +88,8 @@ def generado(path: str) -> bool:
 
 def regenerable(path: str) -> bool:
     """Un conflicto aquí se resuelve con la versión de main y se reconstruye, no lo mira una persona."""
-    return generado(path) or path in REGENERADOS_VERSIONADOS
+    return (generado(path) or path in REGENERADOS_VERSIONADOS
+            or any(fnmatch.fnmatch(path, patron) for patron in REGENERADAS_POR_SECUNDARIOS))
 
 
 def entrada(path: str) -> bool:
