@@ -141,7 +141,7 @@ def check(kind,url):
     if dup:f.append(('ids repetidos',','.join(dup[:5])))
     # saga
     if kind=='libro':
-        m=re.search(r'<p class="catalogue-more-author"><a href="([^"]*)">Orden de lectura de la saga',h)
+        m=re.search(r'<p class="catalogue-more-author"><a href="(/[^"]*)">(?:Libro \d+ de|Pertenece a) la saga',h)
         if m:f+=saga(url,urllib.parse.urljoin(url,m[1]))
     return f
 sc={}

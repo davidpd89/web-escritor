@@ -57,15 +57,31 @@ def nombre_serie(texto):
     return t if len(t) >= 3 else ''
 
 
-def del_titulo(titulo):
-    """(clave de la serie, número) que dice el título, o None. Manda el paréntesis: es la serie, no el nombre del tomo."""
+def nombre_visible(texto):
+    """El nombre de la serie como se enseña: sin «Serie», «Libro», «vol.» ni la puntuación de alrededor."""
+    t = re.sub(r'^\s*(?:serie|saga|colecci[oó]n)\s+(?=\S)', '', texto.strip(), flags=re.I)
+    t = re.sub(r'[\s,.:;#-]*(?<!\w)(?:libro|tomo|vol(?:umen?|\.)?|volume|n[uú]m(?:ero)?|n\.?\s*[º°o?]|n|parte)\.?\s*$', '', t, flags=re.I)
+    t = t.strip(' ,.:;#-–—(["«')
+    if t.isupper() and len(t) > 6:  # «HERO ORGANIZATION»; «MAD» o «GOAT» se quedan
+        t = t.lower()
+    return t[:1].upper() + t[1:]
+
+
+def _dice(titulo):
+    """(clave de la serie, número, nombre como está escrito) que dice el título, o None."""
     for patron in (PARENTESIS, TOMO):
         for m in patron.finditer(titulo):
             if patron is PARENTESIS and NO_ENTREGA.search(titulo[m.start(1):m.start(2)].lower()):
                 continue
             if nombre := nombre_serie(m.group(1)):
-                return nombre, int(m.group(2))
+                return nombre, int(m.group(2)), m.group(1)
     return None
+
+
+def del_titulo(titulo):
+    """(clave de la serie, número) que dice el título, o None. Manda el paréntesis: es la serie, no el nombre del tomo."""
+    dicho = _dice(titulo)
+    return dicho and dicho[:2]
 
 
 def es_pack(titulo):
@@ -134,13 +150,19 @@ def _claves_del_texto(saga, nombre, explicitos, edition_key):
 
 
 def sagas(libros, autores, textos):
-    """Listas de entregas en orden de lectura; cada entrega es la lista de sus ediciones (la primera publicada, delante).
+    """Listas de entregas (con_nombre, sin nombres ni números)."""
+    return [[ediciones for _, ediciones in entregas] for _, entregas in con_nombre(libros, autores, textos)]
+
+
+def con_nombre(libros, autores, textos, b=None):
+    """[(nombre de la saga, [(número o None, ediciones)])]: listas de entregas en orden de lectura; cada entrega es la lista de sus ediciones (la primera publicada, delante).
 
     Una saga es del mismo primer autor y tiene al menos dos entregas distintas. El primer libro, que casi nunca lleva
     número («La asistenta»), entra como el 1 si se titula como la serie. Un mismo número es una sola entrega: sus
     ediciones («Rey de la gula (Pecados 6)» y «Pecados 6. Rey de la gula. Edición especial») comparten vecinos, en vez
-    de que «Siguiente» lleve de una edición a la otra. Los estuches y packs no son entregas."""
-    b = catalogo()
+    de que «Siguiente» lleve de una edición a la otra. Los estuches y packs no son entregas.
+    `b`: lo que se usa de build-reading-catalogue.py, para que él mismo pueda llamar sin cargarse otra vez."""
+    b = b or catalogo()
     slug_de = {}
     for a in autores:
         slug_de.setdefault(a['nombre'], a.get('slug'))
@@ -153,30 +175,50 @@ def sagas(libros, autores, textos):
         candidatos.append((autor, obra, dicho, libro))
         if dicho:
             explicitos.setdefault(autor, {}).setdefault((obra, dicho[0]), dicho[1])
-    grupos, sueltos, claves_texto = {}, {}, {}
+    grupos, sueltos, claves_texto, nombres = {}, {}, {}, {}
     for autor, obra, explicito, libro in candidatos:
-        dicho = None
+        dicho, del_texto = None, ''
         for i, s in enumerate((textos.get(slug_de.get(autor)) or {}).get('sagas', [])):
             if any(b.edition_key(x) == obra for x in s['libros']) and (nombre := nombre_serie(s['nombre'])):
                 if (autor, i) not in claves_texto:
                     claves_texto[autor, i] = _claves_del_texto(s, nombre, explicitos.get(autor, {}), b.edition_key)
                 dicho = nombre, claves_texto[autor, i][b.saga_position(s, libro['titulo'])]
+                del_texto = s['nombre']
                 break
         if not dicho and explicito:
             dicho = explicito[0], (explicito[1], 0)
         if dicho:
             grupos.setdefault((autor, dicho[0]), {}).setdefault(dicho[1], []).append(libro)
+            votos = nombres.setdefault((autor, dicho[0]), {})
+            amazon, titulo = (libro.get('saga_amazon') or {}).get('nombre') or '', _dice(libro['titulo'])
+            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_visible(amazon), 10),
+                                 (nombre_visible(titulo[2]) if titulo else '', 1)):
+                if nombre and nombre_serie(nombre) == dicho[0]:
+                    votos[nombre] = votos.get(nombre, 0) + peso
         else:
             sueltos.setdefault((autor, nombre_serie(re.sub(r'\([^()]*\)', ' ', libro['titulo']))), []).append(libro)
     salida = []
     for clave, entregas in sorted(grupos.items()):
         primera = min(entregas)  # (n, 0) numerada; (0, k) k-ésima del texto antes de cualquier número
-        if primera[0] > 1 or (primera[0] == 0 and primera[1] > 1):
+        # El título sin número es el primero si lo que falta es el principio; «Meditaciones: 103 (Los pequeños libros
+        # de la sabiduría)» lleva el número de su colección, no es la entrega 103 de «Meditaciones».
+        if 1 < primera[0] <= 3 or (primera[0] == 0 and primera[1] > 1):
             for libro in sueltos.get(clave, ()):
                 entregas.setdefault((0, 0), []).append(libro)
         if len(entregas) >= 2:
-            salida.append([sorted(entregas[k], key=lambda x: (x.get('fecha_publicacion') or '9999', x['slug']))
-                           for k in sorted(entregas)])
+            votos = nombres.get(clave) or {}
+            orden = sorted(entregas)
+            # Sin ningún número declarado vale el puesto en la lista; con alguno, lo que va entre dos («La boda de la
+            # asistenta») no lo lleva. Si lo primero numerado es el 2, el que va justo delante es el 1.
+            numeros = [k[0] or None if not k[1] else None for k in orden]
+            primero = next((i for i, n in enumerate(numeros) if n), 0)
+            if primero and numeros[primero] <= 3 and 1 not in numeros:
+                numeros[primero - 1] = 1
+            if not any(numeros):
+                numeros = range(1, len(orden) + 1)
+            salida.append((max(votos, key=lambda n: (votos[n], n)) if votos else clave[1].capitalize(),
+                           [(n, sorted(entregas[k], key=lambda x: (x.get('fecha_publicacion') or '9999', x['slug'])))
+                            for n, k in zip(numeros, orden)]))
     return salida
 
 
