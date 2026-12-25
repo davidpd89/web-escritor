@@ -37,7 +37,13 @@ class EntregaDelTitulo(unittest.TestCase):
 
     def test_un_numero_que_no_es_de_entrega_no_cuenta(self):
         for titulo in ('Los 7 hábitos de la gente eficaz', '1984', 'El 16 de marzo y el 2 de mayo', 'Estío (13/20)',
-                       'Historia de 2024', 'Novela (3)'):
+                       'Historia de 2024', 'Novela (3)',
+                       # Revisión de sagas (25/12/2026): edad o fecha de una colección editorial, decimales, intervalos.
+                       'La lectora de mentes (TUCÁN +10)', 'Mio Cid y otras leyendas (Cuatrovientos +12)',
+                       'La desaparición de Paco (Español Somos8)', 'Poeta en Nueva York (Centenario Generación del 27)',
+                       'ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento',
+                       'IV Congreso Internacional (Santa Cruz de La Palma, 5-7 de noviembre)',
+                       'Libro De Lectura No. 1-[3], Volume 2', 'Eureka Math Grade 1 Learn Workbook #4 (Module 6)'):
             with self.subTest(titulo):
                 self.assertIsNone(orden_sagas.del_titulo(titulo))
 
@@ -66,6 +72,46 @@ class Sagas(unittest.TestCase):
                   libro('Duna', autor='B', saga_amazon={'nombre': 'Sur', 'numero': 1})]
         self.assertEqual(titulos(orden_sagas.sagas(libros, [{'nombre': 'Autora Uno', 'slug': 'autora'}], textos)),
                          [[['Zarza'], ['Abeto']], [['Duna'], ['Cala']]])
+
+
+class RevisionDeSagas(unittest.TestCase):
+    """Clases de fallo de la revisión de sagas del 25/12/2026 (.ci/sagas-revision-2026-12-25.md)."""
+
+    def test_dos_ediciones_con_el_mismo_numero_son_una_entrega_aunque_el_titulo_cambie(self):
+        libros = [libro('Rey de la ira (Pecados 1)'), libro('Rey de la gula (Pecados 6)', slug='gula'),
+                  libro('Pecados 6. Rey de la gula. Edición especial', slug='gula-especial', fecha='2025-01-01')]
+        self.assertEqual([[x['slug'] for x in e] for e in orden_sagas.sagas(libros, [], {})[0]],
+                         [['rey-de-la-ira-(pecados-1)'], ['gula', 'gula-especial']])
+
+    def test_el_numero_declarado_manda_sobre_la_posicion_en_la_lista_del_texto(self):
+        # La lista del texto mete la novela corta entre el 2 y el 3: contar posiciones daba el 3 como 4.º.
+        textos = {'autora': {'sagas': [{'nombre': 'La asistenta', 'libros': [
+            'La asistenta', 'El secreto de la asistenta', 'La boda de la asistenta', 'La asistenta te vigila']}]}}
+        libros = [libro('La asistenta te vigila (La asistenta 3)'), libro('La asistenta 4', slug='cuarto'),
+                  libro('La boda de la asistenta'), libro('El secreto de la asistenta (La asistenta 2)'), libro('La asistenta')]
+        self.assertEqual(titulos(orden_sagas.sagas(libros, [{'nombre': 'Autora Uno', 'slug': 'autora'}], textos)),
+                         [[['La asistenta'], ['El secreto de la asistenta (La asistenta 2)'], ['La boda de la asistenta'],
+                           ['La asistenta te vigila (La asistenta 3)'], ['La asistenta 4']]])
+
+    def test_estuches_y_packs_no_son_entregas(self):
+        libros = [libro('Divergente 1 - Divergente'), libro('Divergente 2 - Insurgente'),
+                  libro('Divergente (estuche con: Divergente | Insurgente | Leal)', saga_amazon={'nombre': 'Divergente', 'numero': 1}),
+                  libro('Pack Wistoria: volumen 1 y 2', autor='B'), libro('Wistoria 3', autor='B')]
+        self.assertEqual(titulos(orden_sagas.sagas(libros, [], {})),
+                         [[['Divergente 1 - Divergente'], ['Divergente 2 - Insurgente']]])
+
+    def test_la_subserie_que_amazon_numera_como_la_serie_va_aparte(self):
+        amazon = {'nombre': 'Magic Animals'}
+        libros = [libro('Magic Animals 1. El amuleto', saga_amazon={**amazon, 'numero': 1}),
+                  libro('Magic Animals 2. Las ranas', saga_amazon={**amazon, 'numero': 2}),
+                  libro('Magic Animals. Misiones especiales 1. Volcanes', saga_amazon={**amazon, 'numero': 1}),
+                  libro('Magic Animals. Misiones especiales 2. El templo', saga_amazon={**amazon, 'numero': 2}),
+                  libro('Criaturas imposibles: Gran fenómeno: 1', autor='B', saga_amazon={'nombre': 'Criaturas imposibles', 'numero': 1}),
+                  libro('Criaturas imposibles 2', autor='B', saga_amazon={'nombre': 'Criaturas imposibles', 'numero': 2})]
+        self.assertEqual(titulos(orden_sagas.sagas(libros, [], {})), [
+            [['Magic Animals 1. El amuleto'], ['Magic Animals 2. Las ranas']],
+            [['Magic Animals. Misiones especiales 1. Volcanes'], ['Magic Animals. Misiones especiales 2. El templo']],
+            [['Criaturas imposibles: Gran fenómeno: 1'], ['Criaturas imposibles 2']]])
 
 
 class PieDeLaFicha(unittest.TestCase):

@@ -42,6 +42,7 @@ import reading_author_links as third_party_links
 import site_clock
 import amazon_rutas_catalogo
 import generos_jerarquia
+import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from editoriales_wikidata import wikidata_url  # noqa: E402
 
@@ -5815,7 +5816,9 @@ def render_feed(title, link, description, selected, anchor, self_path):
 # Páginas de saga (plan D4 de posicionamiento, tarea 6; tests/test_paginas_saga.py). Salen de `saga_amazon`, la serie
 # y el número que Amazon declara en la ficha del libro o en la página del autor (ADR 0011, fases 2 y 4), nunca de una
 # deducción por el título. Una URL por saga con SAGA_MIN_ENTRIES o más entregas en castellano publicadas; con menos
-# no hay página (ni sitemap ni enlace). La numeración es la de Amazon: si faltan números se dice cuáles, y nunca se
+# no hay página (ni sitemap ni enlace). Una vez la saga tiene página por Amazon, un libro del mismo autor cuyo título
+# dice la serie y un número que Amazon no tiene («Diario de Greg 4: días de perros») ocupa ese hueco (25/12/2026); el
+# título nunca crea una saga ni cambia un número de Amazon. La numeración es la de Amazon: si faltan números se dice cuáles, y nunca se
 # afirma que la saga esté completa (el «total» de Amazon cambia cuando sale otro tomo y no se pinta).
 SAGAS_BASE = '/recomendaciones/sagas/'
 SAGA_MIN_ENTRIES = 3
@@ -5835,13 +5838,20 @@ def build_amazon_sagas(books, anchor):
     Se agrupan por el nombre de la serie (sin tildes ni mayúsculas) y, dentro, por autoría compartida: dos series
     homónimas de autores distintos son dos sagas. Cada número es una entrega; sus varias ediciones (tapa dura,
     bolsillo…) van juntas y la tarjeta es la publicada más reciente (o, si ninguna ha salido, la primera en salir)."""
-    groups = {}
+    groups, sub = {}, orden_sagas.subseries(books)
     for b in books:
         s = b.get('saga_amazon')
         if b.get('estado') != 'publicado' or b.get('idioma') != 'es' or not isinstance(s, dict) or type(s.get('numero')) is not int:
             continue
-        if key := _saga_name_key(s.get('nombre') or ''):
+        key = orden_sagas.nombre_serie(s.get('nombre') or '') or _saga_name_key(s.get('nombre') or '')
+        if key and id(b) not in sub and not orden_sagas.es_pack(b['titulo']):
             groups.setdefault(key, []).append(b)
+    by_title = {}
+    for b in books:
+        s = b.get('saga_amazon')
+        if (b.get('estado') == 'publicado' and b.get('idioma') == 'es' and not (isinstance(s, dict) and type(s.get('numero')) is int)
+                and not orden_sagas.es_pack(b['titulo']) and (t := orden_sagas.del_titulo(b['titulo']))):
+            by_title.setdefault(t[0], []).append((t[1], b))
     sagas = []
     for key in sorted(groups):
         members = sorted(groups[key], key=lambda b: b['id'])
@@ -5870,6 +5880,12 @@ def build_amazon_sagas(books, anchor):
                 by_number.setdefault(b['saga_amazon']['numero'], []).append(b)
             if len(by_number) < SAGA_MIN_ENTRIES:
                 continue
+            people = {a for b in comp for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
+            gaps = {}
+            for number, b in by_title.get(key, ()):
+                if number not in by_number and people & set(b['autores']):
+                    gaps.setdefault(number, []).append(b)
+            by_number.update(gaps)  # nombre y autoría de la página siguen saliendo solo de Amazon
             entries = []
             for number in sorted(by_number):
                 released = sorted((b for b in by_number[number] if is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '', b['id']), reverse=True)

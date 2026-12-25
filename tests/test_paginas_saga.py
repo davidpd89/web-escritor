@@ -192,6 +192,26 @@ class PaginasSagaTest(unittest.TestCase):
         refresh.loader.exec_module(publisher)
         self.assertTrue(publisher.allowed_path('recomendaciones/sagas/el-faro/index.html'))
 
+    def test_revision_25_12_hueco_por_titulo_subserie_pack_y_grafia(self):
+        """Revisión de sagas (25/12/2026): un tomo del catálogo sin serie de Amazon cuyo título dice la serie y un
+        número que falta ocupa el hueco; la subserie que Amazon numera igual que la serie, los estuches y otra autoría
+        no; «Bilogía Oscuridad» y «Oscuridad» son una sola saga."""
+        sin_amazon = self.book('Diario 2: días de perros', 'x', 0)
+        sin_amazon.pop('saga_amazon')
+        ajeno = self.book('Diario 4 de otra persona', 'x', 0, authors=('Otra Persona',))
+        ajeno.pop('saga_amazon')
+        no_llena = self.book('Diario 1: edición especial', 'x', 0)
+        no_llena.pop('saga_amazon')
+        books = [self.book('Diario 1', 'Diario', 1), self.book('Diario 3', 'Diario', 3), self.book('Diario 5', 'Diario', 5),
+                 self.book('Diario. Misiones especiales 1', 'Diario', 1), self.book('Estuche Diario 1 a 3', 'Diario', 6),
+                 sin_amazon, ajeno, no_llena,
+                 self.book('Sombra', 'Bilogía Oscuridad', 1), self.book('Luz', 'Oscuridad', 2), self.book('Gris', 'Oscuridad', 3)]
+        sagas = {s['slug']: s for s in builder.build_amazon_sagas(books, '2026-12-25')}
+        self.assertEqual(set(sagas), {'diario', 'oscuridad'})
+        self.assertEqual({x['numero']: [b['titulo'] for b in x['ediciones']] for x in sagas['diario']['entregas']},
+                         {1: ['Diario 1'], 2: ['Diario 2: días de perros'], 3: ['Diario 3'], 5: ['Diario 5']})
+        self.assertEqual([x['numero'] for x in sagas['oscuridad']['entregas']], [1, 2, 3])
+
 
 if __name__ == '__main__':
     unittest.main()
