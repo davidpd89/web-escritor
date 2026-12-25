@@ -89,7 +89,7 @@ De los libros relacionados solo se enlazan los que están en la web. Se añaden 
 
 1. El lector sube cada hora los libros en estado `leido` a `amazon-fichas.json` (rama `catalogo-estado`), sin opiniones ni biografías porque la rama es pública.
 2. La carga los pasa al formato de la web con las reglas de títulos, autores, categorías y obras repetidas.
-3. Un libro que falla se aparta con su motivo y no para a los demás.
+3. Un libro que falla se aparta con su motivo y no para a los demás. Si lo que falla es una prueba del código y no un libro, se avisa y la carga sigue.
 4. Se abre la PR, se prueba una sola vez, se fusiona y se despliega.
 
 Una carga que se corta deja sus libros guardados en una rama `automation/reading-datos-*`. La siguiente recoge todas las que haya, las junta en una y las publica en un solo viaje: comprobar el catálogo cuesta más de una hora, con 60 libros o con 700. Si un libro está en varias, vale el dato más reciente.
@@ -104,9 +104,18 @@ El listado del día se compara con el anterior. Si en un libro publicado cambia 
 
 ## Fase 5. Textos
 
-La IA recibe la ficha guardada y escribe «para quién es» y el resto del texto propio. Un libro se publica sin esperar a su texto.
+La IA escribe «Para quién es» y el resto del texto propio a partir de la sinopsis. Un libro se publica sin esperar a su texto, y entra en la cola de la IA cuando tiene sinopsis: sin ella no se le pide texto, porque solo podría repetir el título y las páginas.
 
-Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos y varios lotes por conversación. Primero los próximos lanzamientos, después lo ya publicado. Si el PC tiene menos de 1.300 MB libres, la IA espera. Los textos se publican a las 8, 14 y 21 h.
+En la misma respuesta la IA da también:
+
+| Dato | Para qué |
+|---|---|
+| Género, público y temporada | Segunda opinión sobre la clasificación de Amazon |
+| Tono (uno o dos de 12) y temas (de dos a cuatro) | Juntar libros parecidos. Se guardan y no se enseñan |
+
+La primera frase de «Para quién es» es la descripción que sale en Google. Solo en los textos escritos desde el 25/12/2026; el resto conserva la anterior hasta que se renueve.
+
+Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos y varios lotes por conversación. Primero los próximos lanzamientos, después lo ya publicado. Ritmo medido el 25/12: unos 800 libros por hora. Un Edge de la IA o del lector que pasa de 400 MB en su proceso gráfico se renueva solo (`scripts/edge_memoria.py`). Si el PC tiene menos de 1.300 MB libres, la IA espera. Los textos se publican a las 8, 14 y 21 h.
 
 La sinopsis de la editorial no se reescribe: se deja entera y se añade texto propio. Medido con Search Console (24/11 a 21/12, libros comparables de la web): con texto propio, 950 clics por mil fichas frente a 711; con la sinopsis entera, 30 impresiones por ficha frente a 20 sin ella. Son comparaciones, no un experimento.
 
@@ -115,8 +124,8 @@ La sinopsis de la editorial no se reescribe: se deja entera y se añade texto pr
 1. Ver la fase 3 en una carga real y comprobar los libros en la web.
 2. La carga que acabe sin publicar habiendo libros listos termina en rojo.
 3. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
-4. Fase 4 dato a dato y fase 5 con la ficha guardada.
-5. Otra fuente para las sinopsis que todostuslibros no tenga.
+4. Fase 4 dato a dato y fase 5 con la ficha guardada entera (opiniones, biografía), no solo con la sinopsis.
+5. Sinopsis que todostuslibros no tiene (4.979 el 25/12): las trae el lector de Amazon, que va por ellas empezando por los libros más cercanos.
 
 ## Dónde está cada cosa
 

@@ -56,7 +56,7 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/campos_ficha_amazon.py', 'scripts/check-copy-tildes.py',
            'scripts/genre_families.py', 'scripts/generos_jerarquia.py', 'config/generos-jerarquia.json', 'config/generos-a-amazon.json', 'config/categorias-amazon-seo.json', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/orden_sagas.py', 'scripts/huella_assets.py', 'scripts/minificar_assets.py', 'scripts/reading_author_links.py', 'scripts/idiomas_libro.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
-           'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/cerrojo_build_pesado.py','scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
+           'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/cerrojo_build_pesado.py','scripts/fecha_es.py', 'scripts/idiomas_libro.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
            'scripts/editoriales_wikidata.py', 'scripts/reading_taxonomy.py', 'scripts/edicion_especial.py', 'scripts/amazon_rutas_catalogo.py', 'scripts/canales_comunidad.py', 'scripts/pruebas_amazon.py', 'scripts/reading_titles.py', 'scripts/reading_evidence.py', 'scripts/seo_grupos.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
            'scripts/templates/**', 'assets/reading-market.json',  # puestos de venta: portada de cada género (P10-3)
            '**/*.html.tmpl', '**/*.html')

@@ -264,11 +264,17 @@ class Resenas:
     el del carril; David pidió un solo explorador. Un fallo aquí nunca para las fichas."""
 
     def __init__(self, ruta, lanzar=lanzar_resenas, reloj=time.time):
-        self.ruta, self.lanzar, self.reloj, self.ultima = Path(ruta), lanzar, reloj, None
+        self.ruta, self.lanzar, self.reloj = Path(ruta), lanzar, reloj
         try:
-            self.publicado = json.loads(self.ruta.read_text(encoding='utf-8')).get('publicado', '')
+            guardado = json.loads(self.ruta.read_text(encoding='utf-8'))
         except (OSError, ValueError):
-            self.publicado = ''
+            guardado = {}
+        # 25/12: la hora del último lote solo vivía en memoria y cada relanzamiento del carril volvía a contar una hora:
+        # de 14 a 17 h, con cuatro relanzamientos, no hubo ningún lote de reseñas.
+        self.publicado, self.ultima = guardado.get('publicado', ''), guardado.get('ultima')
+
+    def guardar(self):
+        atomic_json(self.ruta, {'publicado': self.publicado, 'ultima': self.ultima})
 
     def paso(self, quedan):
         """Hace el lote que toca; devuelve las órdenes que lanzó con su código."""
@@ -276,6 +282,7 @@ class Resenas:
         if (self.ultima is not None and ahora - self.ultima < RESENAS_CADA_S) or quedan < RESENAS_PLAZO_S:
             return []
         self.ultima, hecho = ahora, []
+        self.guardar()
         fecha = datetime.fromtimestamp(ahora, ZoneInfo('Europe/Madrid'))
         dia = fecha.date().isoformat()
         acciones = ['escanear', 'transformar'] + (['publicar'] if fecha.hour >= RESENAS_PUBLICAR and dia != self.publicado else [])
@@ -284,7 +291,7 @@ class Resenas:
             hecho.append((accion, codigo))
             if accion == 'publicar' and codigo == 0:
                 self.publicado = dia
-                atomic_json(self.ruta, {'publicado': dia})
+                self.guardar()
         return hecho
 
 
@@ -346,7 +353,8 @@ def carril(ia, args):
             resenas = None
             if ia.nombre == 'chatgpt':
                 resenas = Resenas(LOCAL / 'carril-resenas.json')
-                resenas.ultima = time.time()  # primero un turno de fichas: al arrancar pasaba 40 min con reseñas
+                if resenas.ultima is None:
+                    resenas.ultima = time.time()  # primero un turno de fichas: al arrancar pasaba 40 min con reseñas
             return servir(args, ias=(ia,), resenas=resenas)
     except BlockingIOError:
         aviso(f'ya hay un carril de {ia.nombre} en marcha')
