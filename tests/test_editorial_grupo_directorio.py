@@ -1,0 +1,37 @@
+"""Sellos del directorio: el grupo es el grupo, no la ruta «Sello · Grupo» (auditoría como lector, 25/12)."""
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+spec = importlib.util.spec_from_file_location('brc_grupo_directorio', ROOT / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+
+
+class GrupoDelDirectorio(unittest.TestCase):
+    def registros(self, *publishers):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'data').mkdir()
+            (Path(tmp) / 'data/editoriales.json').write_text(json.dumps({'publishers': list(publishers)}), encoding='utf-8')
+            return {r['slug']: r for r in builder.directory_publisher_records(Path(tmp))}
+
+    def test_ruta_sello_grupo_se_queda_en_el_grupo(self):
+        rows = self.registros(
+            {'slug': 'alfaguara', 'name': 'Alfaguara', 'group': 'Alfaguara · Penguin Random House Grupo Editorial', 'publish': True},
+            {'slug': 'runas', 'name': 'Runas', 'group': 'Alianza Editorial · Grupo Anaya', 'publish': True},
+            {'slug': 'acantilado', 'name': 'Acantilado', 'group': 'Independiente', 'publish': True},
+            {'slug': 'sin-grupo', 'name': 'Sin Grupo', 'publish': True})
+        self.assertEqual(rows['alfaguara']['grupo'], 'Penguin Random House Grupo Editorial')
+        self.assertEqual(rows['runas']['grupo'], 'Grupo Anaya')
+        self.assertFalse(builder.publisher_is_independent(rows['alfaguara']))
+        self.assertTrue(builder.publisher_is_independent(rows['acantilado']))
+        self.assertTrue(builder.publisher_is_independent(rows['sin-grupo']))
+
+
+if __name__ == '__main__':
+    unittest.main()

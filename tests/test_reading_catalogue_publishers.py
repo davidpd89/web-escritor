@@ -163,6 +163,24 @@ class CataloguePublisherTests(unittest.TestCase):
         self.assertIn('PUBLISHER_NAME_MAX', source)
         self.assertNotIn("len(p['nombre']) <= 60", source)
 
+    def test_siglas_con_ampersand_o_puntos_conservan_mayusculas(self):
+        self.assertEqual(display_name('A&V PUBLISHING'), 'A&V Publishing')
+        self.assertEqual(display_name('EDITORIAL ULTRAMARINA C&D'), 'Editorial Ultramarina C&D')
+        self.assertEqual(display_name('J.M. BOSCH EDITOR'), 'J.M. Bosch Editor')
+        self.assertEqual(display_name('LIBERLIBRO.COM'), 'Liberlibro.com')
+        self.assertEqual(display_name('PLAZA & JANÉS'), 'Plaza & Janés')
+
+    def test_nombre_solo_de_oficio_o_de_autoedicion_no_crea_ficha(self):
+        # 25/12 (auditoría como lector de editoriales): «Autoedición» tenía ficha con libros de autores distintos.
+        for name in ('Ediciones', 'EDITORES', 'Publishing', 'Libros', 'Autoedición', 'Edición de autor',
+                     'Independently Published', 'Self-published'):
+            with self.subTest(name=name), self.assertRaises(PublisherError):
+                make(name)
+        # Las empresas de autoedición y los sellos con una palabra propia siguen entrando.
+        for name in ('Letrame', 'Ediciones B', 'Libros del Asteroide', 'Hoaki Books'):
+            with self.subTest(name=name):
+                self.assertTrue(make(name)[0]['slug'])
+
 
 if __name__ == '__main__':
     unittest.main()
