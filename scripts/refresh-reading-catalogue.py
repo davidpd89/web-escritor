@@ -1829,6 +1829,10 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
     # la retira). Solo para si, además de repetirse, la cuarentena no mueve nada (como hacía antes de verificar).
     vuelta = 0.0
     repetir = []  # contratos de datos que fallaron en la vuelta anterior
+    ajenos = set()  # tests de código que siguen fallando igual tras apartar los libros que nombran: no son un dato
+
+    def de_codigo(ids):
+        return [f for f in code_contract_failures(ids) if f['test'] not in ajenos]
     while True:
         exigir_tiempo(guardado, vuelta)  # también en la primera: construir las páginas y los feeds ya gastó tiempo
         inicio = time.monotonic()
@@ -1839,22 +1843,25 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         # Tras apartar libros, primero solo los contratos que fallaron (segundos): si siguen fallando, la vuelta se
         # resuelve sin pagar la pasada entera (12 a 22 min en el run 51485895680); si pasan, va la entera, porque
         # apartar libros cambia el catálogo. Ningún contrato se salta.
-        failures = data_contract_failures('--solo', ','.join(repetir)) if repetir else []
-        if not failures:
-            failures = data_contract_failures(*(['--con-paginas'] if previos and huella_catalogo() == previos else []))
-        previos = None
-        stage = 'datos'
-        repetir = [f['test'] for f in failures]
-        if not failures and wide != []:
-            # Con los datos en verde, una vez los tests de código que leen el catálogo real (28/11: usaban el primer
-            # libro como ejemplo y la PR salía roja sin nombrar ninguno). Luego solo lo que falló.
-            targeted = bool(wide)
-            failures, stage = code_contract_failures(wide), 'código'
+        # 25/12 (run 51782841457): una prueba de código rota en main citaba dos ISBN de ejemplo; por ella la carga apartó
+        # esos libros y repitió tres veces los 301 contratos de datos (19 min cada vez) antes de volver a mirarla, que son
+        # segundos. Lo de código que falló se mira lo primero.
+        failures, stage = (de_codigo(wide) if wide else []), 'código'
+        datos_en_verde = False  # en esta vuelta: sin eso no se da el lote por bueno
+        if failures:
             wide = biseccion_carga.ids_solo(failures)
-            if not failures and targeted:
-                # Lo que falló ya pasa, pero apartar libros cambia el catálogo (otro «primer libro»): la pasada amplia
-                # entera se repite antes de dar el lote por bueno (CodeRabbit en #1634).
-                failures = code_contract_failures(None)
+        else:
+            failures, stage = (data_contract_failures('--solo', ','.join(repetir)) if repetir else []), 'datos'
+            if not failures:
+                failures = data_contract_failures(*(['--con-paginas'] if previos and huella_catalogo() == previos else []))
+            previos = None
+            repetir = [f['test'] for f in failures]
+            datos_en_verde = not failures
+            if not failures and wide != []:
+                # Con los datos en verde, los tests de código que leen el catálogo real (28/11: usaban el primer libro como
+                # ejemplo y la PR salía roja sin nombrar ninguno). Entera también tras apartar libros: el catálogo cambia
+                # (otro «primer libro») y lo que falló ya pasa (CodeRabbit en #1634).
+                failures, stage = de_codigo(None), 'código'
                 wide = biseccion_carga.ids_solo(failures)
         vuelta = time.monotonic() - inicio
         if not failures:
@@ -1865,7 +1872,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
             print('::warning::Comprobaciones del artefacto que fallan sin nombrar libros (las decide la QA de la PR): '
                   + '; '.join(f['test'] for f in del_artefacto)[:600], flush=True)
             if not named and not unattributed:
-                break
+                if datos_en_verde:
+                    break
+                ajenos.update(f['test'] for f in del_artefacto)
+                wide = None
+                continue
         if not named:
             # Sin libro nombrado: se busca por bisección entre los libros de esta noche el que lo provoca.
             named = bisect_unattributed(unattributed)
@@ -1875,7 +1886,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
             # QA de la PR decide con la batería completa (antes de esta pasada era igual).
             print('::warning::Tests de código que fallan también sin los libros de la carga: '
                   + '; '.join(f['test'] for f in unattributed)[:600], flush=True)
-            break
+            if datos_en_verde:
+                break
+            ajenos.update(f['test'] for f in unattributed)
+            wide = None
+            continue
         if not named and not sin_ajenos(unattributed):
             continue  # la bisección ha probado que fallan sin los libros de la carga: otra vuelta sin contarlos
         if not named:
@@ -1894,6 +1909,13 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         # igual en la vuelta anterior, nada cambió y la siguiente vuelta sería idéntica hasta el timeout del job
         # (R3-08 GPT, 25/11). Solo es avance que cambie la entrada de algún repetido (revertido → retirado, 16/11).
         if repeated and entradas(quarantined, named) == antes:
+            if stage == 'código':
+                # Apartar los libros que cita no lo arregla: el fallo está en el código de main. Lo decide la QA de la PR.
+                ajenos.update(f['test'] for f in failures)
+                wide = None
+                print('::warning::Tests de código que fallan igual sin los libros que nombran: '
+                      + '; '.join(sorted(ajenos))[:600], flush=True)
+                continue
             raise ReglaRota('regla: contratos sin resolver', 'check-reading-data falló en contratos que no se resuelven apartando libros: '
                                + '; '.join(f['test'] for f in failures)[:600])
         released = held_before - {h['libro']['id'] for h in quarantined}
