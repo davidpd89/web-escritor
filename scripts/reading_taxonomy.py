@@ -1153,6 +1153,43 @@ def apply_verdicts(catalogue: dict, by_book: dict, verdicts: dict | None = None)
     return repaired
 
 
+# Obras de teatro de una colección «(Teatro)» (revisión lectora de 300 libros, 25/12): Linkgua publica el teatro del
+# Siglo de Oro con la materia de Amazon «Universitarios > Humanidades > Historia», así que «El sitio de Breda: 42
+# (Teatro)» o «El truhán del cielo y loco santo: 400 (Teatro)» salían como Historia. La colección dice qué es la
+# obra: gana Teatro, y la historia o el ensayo que solo venían de esa materia sobran. Un título que habla de
+# historia («Historia del teatro (Teatro)») los conserva; un libro con veredicto no se toca.
+THEATRE_COLLECTION = re.compile(r'\(([^()]*\|)?\s*teatro\s*(\|[^()]*)?\)')
+THEATRE_DROPS = {'historia', 'ensayo'}
+
+
+def theatre_collection(book: dict) -> bool:
+    return bool(THEATRE_COLLECTION.search((book.get('titulo') or '').casefold()))
+
+
+def repair_theatre_collection(catalogue: dict, by_book: dict) -> list:
+    """Libros de una colección «(Teatro)»: género Teatro; sin la historia ni el ensayo de la materia."""
+    books = [b for b in catalogue['libros'] if theatre_collection(b) and not reviewed(b)]
+    if books and not any(c['id'] == 'teatro' for c in catalogue['categorias']):
+        name, desc, order = NEW_GENRES['teatro']
+        catalogue['categorias'].append({'id': 'teatro', 'slug': 'teatro', 'nombre': name, 'tipo': 'genero',
+                                        'descripcion': desc, 'orden': order, 'activa': True})
+    repaired = []
+    edits = RelEdits()
+    for book in books:
+        assigned = by_book.get(book['id'], set())
+        drop = set() if re.search(r'\bhistori', normalize_text(book.get('titulo') or '')) else assigned & THEATRE_DROPS
+        if 'teatro' in assigned and not drop:
+            continue
+        if drop:
+            edits.remove(book['id'], drop)
+        if 'teatro' not in assigned:
+            edits.append(book['id'], 'teatro')
+        by_book[book['id']] = (assigned - drop) | {'teatro'}
+        repaired.append(book['id'])
+    edits.apply(catalogue)
+    return repaired
+
+
 def repair_classification(catalogue, today=None):
     """Repara la clasificación automática: consulta→ensayo, etiquetas de nodos de Amazon y libros sin género.
     Idempotente; corre en cada carga (cuarentena) y en cada alta (apply_derived)."""
@@ -1198,6 +1235,7 @@ def repair_classification(catalogue, today=None):
     touched |= set(repair_children_genres(catalogue, by_book))  # los repasos anteriores no devuelven lo de adultos
     # Quitar etiquetas de nodo puede dejar «narrativa-juvenil» sola con la no ficción: el público se repara otra vez.
     touched |= set(repair_juvenile_audience(catalogue, by_book)) | set(ensure_genre(catalogue, by_book, fallback))
+    touched |= set(repair_theatre_collection(catalogue, by_book))
     touched |= set(apply_verdicts(catalogue, by_book))
     # Un repaso que quita algo y el veredicto que lo devuelve mueven filas: el orden de entrada se conserva
     # (las nuevas, al final) para que una segunda pasada no cambie nada.

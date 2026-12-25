@@ -3756,8 +3756,16 @@ NONFICTION_GENRES = {'ensayo', 'biografias-y-memorias', 'divulgacion-cientifica'
 
 # «Nutrición y bienestar» sale de palabras clave editoriales como «salud», que también aparecen en cuentos
 # infantiles y novelas: sin «cocina», no saca de su tipo a un libro de ficción, infantil o poesía.
+# Tampoco a uno de autoayuda, psicología, religión u ocio cuyo título no hable de comer (revisión lectora de 300
+# libros, 25/12: yin yoga, longevidad con ejercicios o aromaterapia salían en «Cocina y alimentación»). Con comida en
+# el título («Alimentación vegetariana en la infancia», «Comer puede ser maravilloso») sigue en Cocina.
 WEAK_COOKING = 'nutricion-y-bienestar'
 OVER_WEAK_COOKING = ('novela', 'infantil', 'juvenil', 'poesia')
+OVER_WEAK_COOKING_NO_FOOD = ('crecimiento', 'psicologia', 'religion', 'ocio')
+FOOD_TITLE = re.compile(r'\b(aliment\w*|nutri\w*|diet\w*|recetas?|comidas?|cocin\w*|comer|come|ayun\w*|microbiota|'
+                        r'intestin\w*|digest\w*|keto|vegan\w*|vegetarian\w*|gluten|desayun\w*|men[uú]s?|platos?|'
+                        r'az[uú]car\w*|prote[ií]nas?|calor[ií]as?|adelgaz\w*|obesidad|suplement\w*|vitaminas?|'
+                        r'superalimentos?|fibra|antiinflamatori\w*|gastr\w*|bebidas?|zumos?|gluc\w*)\b', re.I)
 # Grupos de no ficción a los que la ficción gana (ver FICTION_GENRES): antes solo «ensayo», que los englobaba a todos.
 NONFICTION_GROUPS = ('crecimiento', 'psicologia', 'religion', 'ocio', 'manuales', 'historia', 'ensayo')
 # Casillas «Solo mostrar» de arriba (David, 21/12), en este orden. Antes (20/12) estos grupos se ocultaban por
@@ -3823,6 +3831,10 @@ def book_group(cats, book=None):
     if WEAK_COOKING in ids and 'cocina' not in ids:
         other = next((gid for gid, _label, members in BOOK_GROUPS if gid != 'cocina' and ids & members), None)
         if other in OVER_WEAK_COOKING:
+            return other
+        # Ocio solo con el género (yoga, entrenamiento): el tema «ocio y tiempo libre» suelto es demasiado débil.
+        if (other in OVER_WEAK_COOKING_NO_FOOD and (other != 'ocio' or 'ocio-y-aficiones' in ids)
+                and book and not FOOD_TITLE.search(book.get('titulo') or '')):
             return other
     # Sin cajón «Otros»: lo que no encaja en ningún tipo es no ficción (crónica, actualidad, religión…).
     group = next((gid for gid, _label, members in BOOK_GROUPS if ids & members), 'ensayo')
