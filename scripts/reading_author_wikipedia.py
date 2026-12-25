@@ -33,6 +33,7 @@ MIN_CHARS = 60
 
 def clean_extract(text: str) -> str:
     text = re.sub(r'\s*\[[0-9a-z ]{1,4}\]', '', ' '.join(str(text).split()))
+    text = re.sub(r'(?<=[^\W_]) (?=[,;.](?:\s|$))', '', text)  # el nombre en japonés que quita la API deja « ,»
     if len(text) <= MAX_CHARS:
         return text
     cut = text[:MAX_CHARS]

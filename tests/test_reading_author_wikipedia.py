@@ -73,5 +73,12 @@ class WikipediaBioTests(unittest.TestCase):
         self.assertIsNone(client('Roald Dahl'))
 
 
+class EspaciosTest(unittest.TestCase):
+    def test_sin_hueco_antes_de_la_coma(self):
+        from reading_author_wikipedia import clean_extract
+        self.assertEqual(clean_extract('Osamu Dazai , nacido como Shūji Tsushima , fue un novelista .'),
+                         'Osamu Dazai, nacido como Shūji Tsushima, fue un novelista.')
+
+
 if __name__ == '__main__':
     unittest.main()
