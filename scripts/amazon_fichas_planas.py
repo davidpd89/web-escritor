@@ -19,6 +19,8 @@ ESPERA = (30 * 60, 4 * 3600)  # primera espera tras un freno de Amazon, y la may
 # Segundos de más entre fichas al arrancar, y el máximo; cada freno lo dobla y no se vuelve atrás. Antes se arrancaba a 0
 # y se aprendía con el primer freno, pero cada reinicio lo olvidaba: tres arranques el 25/12, tres frenos de 30 min.
 RITMO = (15, 240)
+# Con LectorLigero (Edge sin ejecutar la página): ~6 s por ficha. Un freno de Amazon lo dobla igual.
+RITMO_LIGERO = (1, 240)
 SIN_COLA = 60
 FRENOS = ('http_429', 'http_503')
 RESUMEN = ('fecha', 'estado', 'asin', 'sinopsis_v', 'precios_v', 'ficha_v')

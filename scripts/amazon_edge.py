@@ -14,6 +14,7 @@ import os
 import random
 import socket
 import subprocess
+import threading
 import sys
 import time
 from pathlib import Path
@@ -108,7 +109,15 @@ def _arranque_sin_foco():
     return info
 
 
+_LANZANDO = threading.Lock()  # dos pestañas en dos hilos no lanzan dos Edge con el mismo perfil
+
+
 def lanzar_edge():
+    with _LANZANDO:
+        _lanzar_edge()
+
+
+def _lanzar_edge():
     """Levanta el Edge de PUERTO/PERFIL si no está, sin matar uno que solo está ocupado.
 
     23/12: con 4 pestañas cargando, /json/version tardaba más de 10 s; edge_vivo() lo daba por muerto,
@@ -366,6 +375,35 @@ class Lector:
             raise HTTPError(url, 404, 'Ficha no encontrada', None, None)
         bloque = json.dumps(datos, ensure_ascii=False).replace('</', '<\\/')
         return f'{documento}\n<script type="application/json" id="edge-extract">{bloque}</script>'
+
+
+class LectorLigero(Lector):
+    """Ficha servida al Edge sin ejecutar la página ni bajar imágenes; el bloque lo saca amazon_plano del HTML.
+
+    25/12: el barrido de categorías lleva meses navegando así, a unas 2.000 páginas por hora y sin un control de Amazon,
+    mientras las peticiones sueltas de fichas (amazon_plano.fetch) se frenan por encima de ~200. Trae lo mismo que ellas."""
+
+    def abrir(self):
+        super().abrir()
+        from amazon_barrido import IMAGENES
+        self.send('Emulation.setScriptExecutionDisabled', {'value': True})
+        self.send('Network.enable')
+        self.send('Network.setBlockedURLs', {'urls': IMAGENES})
+
+    def fetch(self, url, entera=False):
+        import amazon_plano
+        if self.ws is None:
+            self.abrir()
+        try:
+            self.cargar(url)
+            documento = self.evaluar('document.documentElement.outerHTML') or ''
+        except (OSError, ValueError):
+            self.cerrar()
+            raise
+        except Exception as exc:  # websocket cerrado a mitad
+            self.cerrar()
+            raise OSError(f'Edge lector: {exc!r}') from exc
+        return amazon_plano.con_bloque(documento, url)
 
 
 _LECTOR = None
