@@ -87,7 +87,10 @@ PATRONES = {
     'textos': r'[1-9]\d* guardados|^\s+autor guardado',
     'fichas': r'^\s+guardado',
     'expertos': r'fin \(0\)',
-    'amazon': r'^\S+: ok amazon=',  # bucle de reading-amazon-audit.py con el lector Edge
+    # Fichas que lee el lector Edge del bucle de reading-amazon-audit.py: las del catálogo («ok amazon=») y las que
+    # tienen prioridad sobre ellas (libros nuevos del maestro, autores, impresos B0). 25/12: con solo la primera, el
+    # pulso avisó de «7 h sin progreso» mientras el lector leía cientos de libros nuevos.
+    'amazon': r'^\S+: ok amazon=|^Nuevo \d+ \([^)]*\): leido|^Autor \S+: leido|^Impreso B0 \S+: (?:isbn|sin_isbn)',
     'listados': r'^Listado.* p\d+: (partido|sigue|fin)',  # segundo Edge, solo listados (--sin-fichas)
     'barrido': r'^\d\d:\d\d:\d\d páginas \d+ vuelta',  # barrido rápido continuo: solo escribe esta línea si avanza
     # importar_barrido dentro del bucle (cada 3 h y antes de la carga): solo cuenta si leyó tarjetas nuevas

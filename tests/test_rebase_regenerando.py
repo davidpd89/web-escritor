@@ -149,8 +149,10 @@ if __name__ == '__main__':
 
 
 class SoloVersionesTest(_RepoGit):
-    """06/12 (#1844): subir ?v= en miles de páginas chocaba con el atlas que main reescribe; no es conflicto real."""
-    PAGINA = 'atlas-literario/index.html'
+    """06/12 (#1844): subir ?v= en miles de páginas chocaba con el atlas que main reescribe; no es conflicto real.
+
+    25/12: el atlas ya es regenerable entero (#3055); el caso sigue valiendo para una página escrita a mano."""
+    PAGINA = 'index.html'
 
     def pagina(self, cuerpo, version):
         return f'<link href="/assets/reading-catalogue.css?v={version}"><main>{cuerpo}</main>\n'
