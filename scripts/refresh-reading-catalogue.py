@@ -30,6 +30,7 @@ import sinopsis_almacen
 import materializar_generados as materializar
 from reading_intake_pipeline import ingest, sinopsis_de_respaldo, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
+from carga_avance import anotar
 from reading_ratings_refresh import refresh as refresh_ratings, google_response, hardcover_response, write_changed
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
@@ -392,6 +393,19 @@ def reconcile_pending(pending, root=ROOT):
     return newest
 
 
+def pr_en_rojo(branch):
+    """¿Falló la PR sus propias pruebas? Solo entonces su traslado paga la pasada amplia, que busca el libro culpable.
+
+    25/12 (run 51810439755): la PR #3119 no había fallado, main se le adelantó; trasladarla pagó 44 min de pasada amplia
+    sobre libros que ya habían pasado los contratos. Ante la duda (red, API) se corre."""
+    gh = publisher.publication.gh
+    try:
+        repo = gh('repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner')
+        return bool(publisher.failed_checks(repo, json.loads(gh('pr', 'view', branch, '--json', 'headRefOid'))['headRefOid']))
+    except Exception:  # noqa: BLE001
+        return True
+
+
 STUCK_PREFIX = 'automation/reading-atascado-'
 
 
@@ -658,7 +672,7 @@ def refresh(*, publish=False):
             if sin_tiempo_para_trasladar(current):
                 return
             replaced = json.loads(publisher.publication.gh('pr', 'view', current, '--json', 'number'))['number']
-            skipped = []
+            skipped, roja = [], pr_en_rojo(current)
             try:
                 carried = carry(current, skipped=skipped)
             except Exception as exc:  # noqa: BLE001
@@ -671,9 +685,9 @@ def refresh(*, publish=False):
                 if not motivo:
                     chain_report(len(carried), trasladada_de=current, new_books=carried)
                     return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}},
-                                               replaced=replaced, source=current)
+                                               replaced=replaced, source=current, amplia=roja)
                 # Reanudar evita repetir trabajo del mismo día, no dejar los precios en el de ayer (13→17/12).
-                heredado = {'new_books': carried, 'replaced': replaced, 'source': current}
+                heredado = {'new_books': carried, 'replaced': replaced, 'source': current, 'amplia': roja}
                 anunciar_consulta(current, motivo)
             elif replaced is not None:
                 publisher.close_proposal(replaced, 'Sus datos fuente ya están en main (o main ganó en los mismos libros). Se conserva '
@@ -715,6 +729,7 @@ def refresh(*, publish=False):
         # SystemExit también: catalogo_amazon sale así sin credenciales o con una respuesta ilegible (R2-04 GPT, 26/11).
         antes_altas = git_estado.foto(ROOT, *SOURCE_PATHS) if heredado else None
         try:
+            anotar('Altas')
             report = amazon_intake(config, publish)
         except (Exception, SystemExit) as exc:  # noqa: BLE001
             failure = exc
@@ -832,8 +847,8 @@ def refresh(*, publish=False):
         estado.guardar(f'Estado de la ingesta {day}: {len(report["new_books"])} altas')
     aplazada = None
     try:
-        result = assemble(report, changed=changed, checkpoint=saved, amplia=bool(heredado), **{k: v for k, v in (heredado or {}).items()
-                                                                         if k in ('replaced', 'source')})
+        result = assemble(report, changed=changed, checkpoint=saved, **{k: v for k, v in (heredado or {}).items()
+                                                                         if k in ('replaced', 'source', 'amplia')})
         drop_checkpoint((heredado or {}).get('consumed'))  # sus datos ya viajan en este lote
     except publisher.publication.PrAbierta as exc:
         # La PR queda para la siguiente carga, pero los avisos de fallo y el rojo con las dos fases caídas siguen
@@ -928,7 +943,7 @@ def publicar_recuperado(report, **kwargs):
         caidas = []
     else:
         caidas = fichas_de_autor_y_sello()
-    result = assemble(report, changed=True, amplia=True, **kwargs)
+    result = assemble(report, changed=True, **kwargs)
     for fase, exc in caidas:
         degrade(fase, exc, 'el resto de la carga siguió')
     return result
@@ -1768,16 +1783,29 @@ def construir_paginas(quarantined):
                 os.environ.pop(reading_quarantine.build.FALLOS_ENV, None)
 
 
+def calentar_paginas():
+    """Lee cada página una vez para todos los contratos (scripts/html_eventos.py), como run-python-contracts.sh.
+
+    25/12: aquí faltaba y cada contrato volvía a leer las ~30.000 páginas (1.507 s por vuelta). La clave es el contenido:
+    en la vuelta siguiente solo se leen las que cambiaron."""
+    if not os.environ.get('HTML_EVENTOS_DIR'):
+        if not os.environ.get('RUNNER_TEMP'):
+            return
+        os.environ['HTML_EVENTOS_DIR'] = str(Path(os.environ['RUNNER_TEMP']) / 'html-eventos')
+    if subprocess.run([sys.executable, 'scripts/html_eventos.py', '--calentar', '-j', '4'], cwd=ROOT).returncode:
+        print('::warning::html_eventos: sin caché previa; cada contrato lee las páginas', flush=True)
+
+
 def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, amplia=False):
     """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido.
 
-    `amplia`: correr también los tests de código y los comprobadores del artefacto que leen el catálogo. Tardan 21 min por
-    lote (run 51650634121, 24/12: dos lotes, ningún fallo) y la puerta de la PR los repite enteros. Un lote recién
-    consultado no los corre: si su PR sale en rojo, los datos vuelven por `carry` o por el punto de guardado y ese segundo
-    montaje sí los corre, para apartar los libros culpables."""
+    `amplia`: correr también los tests de código y los comprobadores del artefacto que leen el catálogo (21 a 44 min). Solo
+    para el lote cuya PR salió en rojo (`pr_en_rojo`), para apartar los libros culpables; a los demás los comprueba
+    main-contratos tras fusionar."""
     changed_ratings = changed
     guardado = checkpoint or source
     exigir_tiempo(guardado)
+    anotar(f'Montaje: {len(report["new_books"])} altas, {len(report["updated_books"])} actualizados')
     # Un libro que incumple el contrato sale del lote (o vuelve a su versión publicada) en vez de pararlo.
     held_path = ROOT / reading_quarantine.QUARANTINE
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
@@ -1842,7 +1870,10 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         exigir_tiempo(guardado, vuelta)  # también en la primera: construir las páginas y los feeds ya gastó tiempo
         inicio = time.monotonic()
         # Misma cadena que rebase-regenerando y merge-main (scripts/materializar_generados.py).
+        anotar('Páginas y buscador')
         materializar.construir(ROOT, antes_de_indexar=registrar)
+        calentar_paginas()
+        anotar('Contratos')
         # Solo los contratos de datos: el código ya lo probó la batería completa del Required merge gate en main.
         # Los de solo datos ya pasaron antes de construir: si el catálogo no cambió desde entonces, no se repiten.
         # Tras apartar libros, primero solo los contratos que fallaron (segundos): si siguen fallando, la vuelta se
@@ -1869,6 +1900,8 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
                 failures, stage = de_codigo(None), 'código'
                 wide = biseccion_carga.ids_solo(failures)
         vuelta = time.monotonic() - inicio
+        anotar(f'Vuelta de montaje en {vuelta / 60:.0f} min: ' + ('sin fallos' if not failures else
+               f'{len(failures)} fallos de {stage}: ' + '; '.join(f['test'] for f in failures)[:400]))
         if not failures:
             break
         named, unattributed = reading_quarantine.split_flagged(failures, catalogue_store.load(ROOT / reading_quarantine.CATALOGUE))
@@ -1955,6 +1988,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
     # Las portadas nuevas deben estar en el almacén antes de que la PR pueda fusionarse (sin almacén activo: no-op).
     print(f'Portadas subidas al almacén: {cover_store.flush("Portadas de la carga " + day)}', flush=True)
     push('HEAD:refs/heads/' + branch)
+    anotar(f'Datos listos en {branch}: PR, sus pruebas y fusión')
     if replaced:
         # Antes de abrir la nueva: nunca quedan dos cargas abiertas. Si algo falla después, las dos ramas siguen en origin.
         publisher.close_proposal(replaced, f'main avanzó durante su CI. Sus datos fuente (libros, pendientes, precios y cuarentena) '

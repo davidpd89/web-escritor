@@ -1739,7 +1739,7 @@ CAMPOS_FICHA={
 # Etiquetas de «Detalles del producto» con destino (o descarte) conocido; cualquier otra sale en campos_nuevos.
 DETALLES_CONOCIDOS=(r'Editorial',r'Fecha de publicación',r'Edición',r'Idioma',r'Longitud de impresión',
                     r'Número de páginas',r'ISBN-10',r'ISBN-13',r'ASIN',r'Peso del producto',r'Dimensiones',
-                    r'Libro \d+ de \d+',r'Parte de la serie',r'Clasificación en los más vendidos de Amazon',
+                    r'Libro \d+ de \d+',r'Parte de(?: la serie|:.*)?',r'nº[\d.]+ en .*',r'Clasificación en los más vendidos de Amazon',
                     r'Opiniones de los clientes',r'(?i).*edad.*',r'(?i)Nivel de lectura',r'(?i)Tapa (blanda|dura)',
                     r'(?i)Libro de bolsillo',r'(?i)Encuadernación.*',
                     # Curso escolar (la edad ya dice lo mismo) y prestaciones del archivo Kindle: sin uso en la web.
@@ -1826,7 +1826,9 @@ def ficha_edicion(details):
         gramos=round(float(m.group(1).replace(',','.'))*(1000 if m.group(2).lower()=='kg' else 1))
         if 10<=gramos<=10000:
             out['peso_g']=gramos
-    if (serie:=(details.get('Parte de la serie') or '').strip()):
+    # Cómics e infantil: «Parte de: Gato gafe» en vez de «Parte de la serie» (8 de 3.551 fichas, 25/12).
+    parte=(details.get('Parte de') or '').split(' : ')[0]  # llega repetido: «Gato gafe : Gato gafe»
+    if (serie:=(details.get('Parte de la serie') or parte).strip()):
         out['serie']=serie
     return out
 
