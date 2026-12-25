@@ -574,11 +574,11 @@ function topicAfter(query, formula) {
 
 // Palabras que no dicen qué libro se busca. Lo que quede tras quitarlas (y los filtros) es lo que hay que buscar aparte.
 const READER_FILLER = new Set(("a al algo alguna alguno algun algunas algunos años anos busco buscar buena buenas bueno buenos con cual cuales cualquier "
-  + "de del el en es estilo euros gustaria hay hasta juvenil la las le leer leo lectura lecturas libro libros lo los maximo mas me mejor mejores menos "
+  + "de del el en es estilo euros gustaria hay hasta hija hijo juvenil la las le leer leo lectura lecturas libro libros lo los maximo mas me mejor mejores menos "
   + "mi mis muy necesito novela novelas o para parecida parecidas parecido parecidos por que quiero quisiera recomendada recomendadas recomendado "
-  + "recomendados recomiendame recomiendas regalar regalo saga sagas ser similar similares sobre son su tenga tengan tienen tienes tipo un una unas "
+  + "recomendados recomiendame recomiendas regalar regalo saga sagas ser similar similares sobre son su teneis tenga tengan tengo tienen tienes tipo un una unas "
   + "unos ver y").split(" "));
-const READER_FILTER_WORDS = [/\b\d{1,3}\b/gu, /\b(proxim\w+|futuros?|novedades|lanzamientos|nuev[oa]s|recien|ultim[oa]s|salir|van|barat\w+|vendid[oa]s?|valorad\w+|best ?sellers?)\b/gu,
+const READER_FILTER_WORDS = [/\b\d{1,3}\b/gu, /\b(proxim\w+|futuros?|novedades|lanzamientos|nuev[oa]s|recien|ultim[oa]s|salir|salen?|van|barat\w+|vendid[oa]s?|valorad\w+|best ?sellers?)\b/gu,
   /\b(infantil(?:es)?|ninos?|ninas?|bebes?|adolescentes?|juveniles|cuentos?)\b/gu];
 
 // ¿Dice algo la pregunta que los filtros no recojan? «novela histórica ambientada en Roma» sí; «libros de fantasía», no.
@@ -598,14 +598,14 @@ export function resolveReaderQuery(query) {
   const q = foldQuery(query).replace(/[¿?¡!«»".,;:]/gu, " ").replace(/\s+/gu, " ").trim();
   if (!q || NOT_A_READER_QUESTION.test(q)) return null;
 
-  const order = topicAfter(query, /\b(?:en que orden|cual es el orden|orden de (?:lectura|publicacion)|orden para leer)\b(?: (?:se|debo|hay que|puedo|tengo que))*(?: (?:leo|lee|leen|leer|leerlos|van))?(?: de(?= (?:los|las|la)\b))?(?: (?:los libros|las novelas|la saga|la serie))?(?: del?\b)?/u);
+  const order = topicAfter(query, /\b(?:en que orden|cual es el orden|orden de (?:lectura|publicacion)|orden para leer)\b(?: (?:se|debo|hay que|puedo|tengo que))*(?: (?:leo|leen|leerlos|leer|lee|van))?(?: de(?= (?:los|las|la)\b))?(?: (?:los libros|las novelas|la saga|la serie))?(?: del?\b)?/u);
   if (order.length > 2) {
     return { intent: "reader-order", search: order, prefer: ["/recomendaciones/sagas/", "/recomendaciones/autores/", "/recomendaciones/libros/"],
       answer: `Esto es lo que hay de «${order}». En la ficha de cada libro de una saga, «Siguiente» lleva al tomo que toca después.`,
       links: [catalogueLink({ q: order }, `«${order}» en el catálogo`, "Todos sus libros, con fecha, formato y precio.")] };
   }
 
-  const similar = topicAfter(query, /\b(?:parecid\w+|similar(?:es)?|del estilo|al estilo) (?:a|de) (?:los libros de |la saga )?/u);
+  const similar = topicAfter(query, /\b(?:parecid\w+|similar(?:es)?|del estilo|al estilo) (?:a|de) (?:los libros de |los de |las novelas de |las de |la saga )?/u);
   // «Parecidas a la fantasía juvenil» nombra un género, no un libro: sigue hacia los filtros.
   if (similar.length > 2 && readerLeftover(foldQuery(similar))) {
     return { intent: "reader-similar", search: similar, prefer: ["/recomendaciones/parecidos/", "/recomendaciones/libros/", "/recomendaciones/autores/"],
@@ -613,16 +613,18 @@ export function resolveReaderQuery(query) {
       links: [catalogueLink({ q: similar }, `«${similar}» en el catálogo`, "Sus ediciones y los libros relacionados.")] };
   }
 
-  if (!READER_WORDS.test(q) && !/\b(novedades|lanzamientos)\b/u.test(q)) return null;
+  // «Quiero algo de terror» o «¿qué sale hoy?» no dicen «libro», pero en esta web solo pueden pedir eso.
+  const genre = READER_GENRES.find(([pattern]) => pattern.test(q));
+  if (!genre && !READER_WORDS.test(q) && !/\b(novedades|lanzamientos|mas vendid[oa]s?)\b/u.test(q) && !/\bque (?:sale|salen)\b/u.test(q)) return null;
 
-  if (/\besta semana\b/u.test(q)) {
+  if (/\besta semana\b/u.test(q) && !/\bvendid/u.test(q) || /\b(?:sale|salen)\b.*\b(?:hoy|manana)\b/u.test(q)) {
     return { intent: "reader-week", search: "", prefer: [], answer: "Aquí están los libros que salen esta semana en España, día por día.",
       links: [{ id: "novedades-semana", url: "/recomendaciones/novedades-de-la-semana/", title: "Libros que salen esta semana", excerpt: "Por día de salida, con editorial y edición.", action: "Ver la semana" },
         catalogueLink({ estado: "proximos" }, "Próximos lanzamientos", "Lo que llega después, por fecha.")] };
   }
 
   const filters = {}, used = [];
-  const age = readerAge(q), genre = READER_GENRES.find(([pattern]) => pattern.test(q));
+  const age = readerAge(q);
   if (age) {
     Object.assign(filters, { grande: "infantil-y-juvenil", tipo: age[1] });
     used.push(age[2]);
@@ -636,9 +638,9 @@ export function resolveReaderQuery(query) {
   const price = q.match(/\b(?:menos de|hasta|por debajo de|maximo(?: de)?|no mas de|por) (\d{1,3})\s*(?:€|euros?)/u);
   const limit = price ? Number(price[1]) : /\bbarat\w+\b/u.test(q) ? 10 : 0;
   if (limit) { filters.precio_max = String(limit); used.push(`hasta ${limit} €`); }
-  if (/\b(proximos?|proximamente|proximas?|van a salir|por salir|futuros?)\b/u.test(q)) { filters.estado = "proximos"; used.push("próximos lanzamientos"); }
+  if (/\b(proximos?|proximamente|proximas?|van a salir|por salir|salen en|salen el|futuros?)\b/u.test(q)) { filters.estado = "proximos"; used.push("próximos lanzamientos"); }
   else if (/\b(novedades|nuevos|nuevas|recien|ultimos|ultimas)\b/u.test(q)) { filters.estado = "novedades"; used.push("novedades"); }
-  if (/\b(mas vendidos?|mas vendidas?|best ?sellers?)\b/u.test(q)) { filters.orden = "ventas"; used.push("los más vendidos primero"); }
+  if (/\b(mas vendid[oa]s?|best ?sellers?)\b/u.test(q)) { filters.orden = "ventas"; used.push("los más vendidos primero"); }
   else if (/\b(mejor valorad\w+|mejores)\b/u.test(q)) { filters.orden = "valoracion_desc"; used.push("los mejor valorados primero"); }
   if (!used.length) return null;
 

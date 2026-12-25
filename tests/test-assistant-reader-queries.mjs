@@ -19,6 +19,13 @@ const cases = [
   ["Busco lecturas parecidas a la fantasía juvenil", "/recomendaciones/#grande=infantil-y-juvenil&tipo=edad-juvenil&q=fantasía"],
   ["algo parecido a la novela negra", "/recomendaciones/#grande=novela&tipo=misterio-y-thriller"],
   ["novelas de misterio para niños de 10 años", "/recomendaciones/#grande=infantil-y-juvenil&tipo=edad-9-12&q=misterio"],
+  ["en qué orden se leen los libros de Geronimo Stilton", "/recomendaciones/#q=Geronimo+Stilton"],
+  ["libros parecidos a los de Stephen King", "/recomendaciones/#q=Stephen+King"],
+  ["quiero algo de terror", "/recomendaciones/#grande=novela&tipo=terror"],
+  ["recomiéndame un thriller", "/recomendaciones/#grande=novela&tipo=misterio-y-thriller"],
+  ["¿Qué sale hoy?", "/recomendaciones/novedades-de-la-semana/"],
+  ["qué libros salen en enero", "/recomendaciones/#estado=proximos"],
+  ["el más vendido de esta semana", "/recomendaciones/#orden=ventas"],
   ["un libro parecido a Año de sequía 100%", "/recomendaciones/#q=Año+de+sequía+100"],
 ];
 for (const [query, expected] of cases) {
