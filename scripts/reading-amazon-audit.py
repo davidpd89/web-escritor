@@ -45,6 +45,12 @@ TREE = ROOT / '.local/reading-amazon-audit-main'
 PUBLISHED = 'data/reading-amazon-audit.json'
 AUDIT_AFTER = timedelta(days=7)  # un libro auditado bien se repasa cada semana
 RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche), sin ficha o error: al día siguiente
+# Portada provisional cerca de su salida (25/12, .ci/portadas-provisionales-clases-2026-12-25.md): de 2039 libros sin
+# cubierta, el 96 % tenía en Amazon «Imagen no disponible» y la recibe días después (3423 portadas llegaron así tras el
+# alta). Pero esperaban la cola general: 1274 sin leer nunca, tras ~23 000 libros, y los leídos sin imagen, una semana.
+# Los que salen de hoy a COVER_AHEAD o salieron hace menos de COVER_BEHIND van primero y se releen cada COVER_AFTER.
+COVER_AFTER = timedelta(days=3)
+COVER_AHEAD, COVER_BEHIND = 92, 60
 # Segundos entre páginas, además de la navegación humana del lector Edge (carga, mirar, ratón). Eran 15 fijos: con unas
 # 800 páginas sin un solo captcha (21-22/12) la pausa era el 40 % del tiempo por ficha. Si Amazon pide captcha, la
 # espera creciente del bucle sigue frenando.
@@ -92,20 +98,38 @@ def releer(book, record):
             or (sin_precio(book) and record.get('precios_v') != PRECIOS_V))
 
 
+def portada_por_llegar(book, today):
+    """¿Portada provisional y salida entre hace COVER_BEHIND días y dentro de COVER_AHEAD? (fecha parcial: su día más cercano)."""
+    if cover_kind(book) != 'generada':
+        return False
+    tramo, dias = cercania(book, today)
+    return tramo in (0, 1) and dias <= COVER_AHEAD or tramo == 2 and dias <= COVER_BEHIND
+
+
 def due(data, records, now):
     """Libros publicados por auditar, los que llevan más tiempo sin mirar primero.
-    Antes que nada, los que no tienen sinopsis o precio y cuya ficha aún no se leyó con el extractor que los saca (los
-    más cercanos a hoy primero): la API de Amazon no da la descripción y a menudo tampoco el precio; la ficha sí."""
-    def last(b):
+    Lo primero, los de portada provisional cerca de su salida (portada_por_llegar), de la fecha más cercana a la más
+    lejana, cada COVER_AFTER. Luego los que no tienen sinopsis o precio y cuya ficha aún no se leyó con el extractor que
+    los saca (los más cercanos a hoy primero): la API de Amazon no da la descripción y a menudo tampoco el precio; la ficha sí."""
+    today = now.date()
+
+    def last(b, cubierta):
         r = records.get(b['id'])
         if not r or releer(b, r):
             return ''
-        wait = AUDIT_AFTER if r.get('estado') in ('ok', 'otra_obra') else RETRY_AFTER
+        if cubierta and r.get('estado') == 'ok':
+            wait = COVER_AFTER
+        else:
+            wait = AUDIT_AFTER if r.get('estado') in ('ok', 'otra_obra') else RETRY_AFTER
         return None if r['fecha'] > (now - wait).date().isoformat() else r['fecha']  # auditado hace poco: aún no
-    books = [(last(b), b) for b in data['libros'] if b.get('estado') == 'publicado']
-    today = now.date()
-    return [b for when, b in sorted(((w, b) for w, b in books if w is not None),
-                                    key=lambda x: (x[0], (not sin_sinopsis(x[1]), cercania(x[1], today)) if x[0] == '' else (0, (0, 0))))]
+
+    def orden(x):
+        when, cubierta, b = x
+        if cubierta:
+            return (0, cercania(b, today), when)
+        return (1, when, (not sin_sinopsis(b), cercania(b, today)) if when == '' else (0, (0, 0)))
+    books = [(last(b, c), c, b) for b in data['libros'] if b.get('estado') == 'publicado' for c in [portada_por_llegar(b, today)]]
+    return [b for _, _, b in sorted((x for x in books if x[0] is not None), key=orden)]
 
 
 def apply_synopsis(book, record):

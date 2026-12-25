@@ -43,6 +43,7 @@ CODIGO = {
     'test_reading_amazon_audit.AmazonAuditTests.test_cover_cap_goes_to_the_books_closest_to_today',
     'test_reading_amazon_audit.AmazonAuditTests.test_books_without_synopsis_not_yet_read_for_it_go_first_closest_first',
     'test_reading_amazon_audit.AmazonAuditTests.test_sin_registro_van_antes_los_libros_sin_sinopsis_aunque_sean_mas_lejanos',
+    'test_reading_amazon_audit.AmazonAuditTests.test_portada_provisional_cerca_de_su_salida_va_primero_y_se_relee_cada_tres_dias',
     'test_reading_amazon_audit.AmazonAuditTests.test_published_book_without_price_read_with_an_old_extractor_goes_back_first',
     'test_reading_enrichment.EnrichmentTests.test_editorial_outage_preserves_catalogue_and_allows_independent_refresh',
     'test_reading_intake_multibook_contract.MultiBookContractTests.test_three_independent_pages_one_hub_and_categories',

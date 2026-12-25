@@ -231,6 +231,33 @@ class AmazonAuditTests(unittest.TestCase):
         record = audit_book({**BOOK}, lambda url: PAGE, '2026-12-22')
         self.assertEqual(record['precios_v'], audit.PRECIOS_V)  # lo leído ahora no vuelve a la cola
 
+    def test_portada_provisional_cerca_de_su_salida_va_primero_y_se_relee_cada_tres_dias(self):
+        # 25/12: 1274 libros con portada provisional sin leer nunca (tras ~23 000) y los leídos sin imagen, una semana.
+        now = datetime(2026, 12, 25, 12, tzinfo=ZoneInfo('Europe/Madrid'))
+        prov = {'portada_fuente_url': 'https://www.amazon.es/dp/B0HTKC6Q97', 'autorizacion_o_base_uso': 'Portada tipográfica propia'}
+        books = [{'id': 'sin-sinopsis', 'estado': 'publicado', 'fecha_publicacion': '2026-12-25'},
+                 {'id': 'prov-lejana', 'estado': 'publicado', 'fecha_publicacion': '2024-01-01', 'sinopsis_breve': 'x', **prov},
+                 {'id': 'prov-pasada', 'estado': 'publicado', 'fecha_publicacion': '2026-11-20', 'sinopsis_breve': 'x', **prov},
+                 {'id': 'prov-enero', 'estado': 'publicado', 'fecha_publicacion': '2027-01-30', 'sinopsis_breve': 'x', **prov},
+                 {'id': 'prov-leida-ayer', 'estado': 'publicado', 'fecha_publicacion': '2026-12-26', **prov},
+                 {'id': 'prov-leida-hace-3', 'estado': 'publicado', 'fecha_publicacion': '2027-03-20', **prov},
+                 {'id': 'real-leida-hace-3', 'estado': 'publicado', 'fecha_publicacion': '2026-12-26', 'sinopsis_breve': 'x',
+                  'portada_sustituida': True, **prov}]
+        leida = {'estado': 'ok', 'portada_amazon': None, 'sinopsis_v': audit.SINOPSIS_V, 'precios_v': audit.PRECIOS_V}
+        records = {'prov-leida-ayer': {**leida, 'fecha': '2026-12-24'}, 'prov-leida-hace-3': {**leida, 'fecha': '2026-12-22'},
+                   'real-leida-hace-3': {**leida, 'fecha': '2026-12-22'}}
+        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)],
+                         ['prov-enero', 'prov-leida-hace-3', 'prov-pasada', 'sin-sinopsis', 'prov-lejana'])
+
+    def test_libro_979_sin_formatos_se_audita_en_la_ficha_de_la_que_salio(self):
+        from reading_amazon_market import audit_asin
+        book = {**BOOK, 'isbn13': '9791388306181', 'fuente_publicacion_url': 'https://www.amazon.es/dp/B0HW7VQGKC'}
+        self.assertEqual(audit_asin(book), 'B0HW7VQGKC')
+        urls = []
+        audit_book(book, lambda url: urls.append(url) or PAGE, '2026-12-25')
+        self.assertEqual(urls[0], 'https://www.amazon.es/dp/B0HW7VQGKC')
+        self.assertIsNone(audit_asin({**BOOK, 'isbn13': '9791388306181', 'fuente_publicacion_url': 'https://editorial.example/x'}))
+
     def test_sin_registro_van_antes_los_libros_sin_sinopsis_aunque_sean_mas_lejanos(self):
         now = datetime(2026, 11, 16, 12, tzinfo=ZoneInfo('Europe/Madrid'))
         books = [{'id': 'cerca-con', 'estado': 'publicado', 'sinopsis_breve': 'x', 'fecha_publicacion': '2026-11-16'},
