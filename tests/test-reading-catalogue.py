@@ -59,8 +59,12 @@ with tempfile.TemporaryDirectory() as tmp:
     from portada_provisional import en_la_web  # noqa: E402
     assert len(m.validate(original, ROOT)) == sum(en_la_web(b) for b in original['libros'])
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
-    m.load_texts(ROOT, original)  # como render_outputs: las tarjetas sin sinopsis usan los textos propios (#2648)
-    assert m.render_hub(original, m.validate(original, ROOT), template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
+    assert 'tag=davidporto-21' in m.fuente_enlazada('https://www.amazon.es/dp/1439138737', 'Ficha')  # editoriales, 25/12
+    assert 'sponsored' in m.fuente_enlazada('https://www.amazon.es/dp/1439138737', 'Ficha')
+    assert 'tag=' not in m.fuente_enlazada('https://www.icariaeditorial.com/', 'Web')
+    publicados = m.validate(original, ROOT)
+    m.preparar_estado(ROOT, original, publicados)  # lo mismo que hace render_outputs antes de pintar
+    assert m.render_hub(original, publicados, template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
     b = data['libros'][0]
     for field, value in [
         ('portada_edicion_verificada', False), ('descripcion_original_confirmada', False),

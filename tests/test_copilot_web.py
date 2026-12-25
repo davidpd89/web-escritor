@@ -423,6 +423,6 @@ class EspaciarTest(unittest.TestCase):
             control = SimpleNamespace(root=Path(d))
             esperas, ahora = [], [1000.0]
             copilot_web.espaciar(control, sleep=esperas.append, clock=lambda: ahora[0])
-            ahora[0] += 10
+            ahora[0] += 1
             copilot_web.espaciar(control, sleep=esperas.append, clock=lambda: ahora[0])
-        self.assertEqual(esperas, [copilot_web.ESPACIO_ENVIOS_S - 10])
+        self.assertEqual(esperas, [copilot_web.ESPACIO_ENVIOS_S - 1])
