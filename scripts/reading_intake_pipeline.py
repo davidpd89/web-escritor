@@ -357,6 +357,8 @@ def update_authors(payload, catalogue, new_books, today):
                 continue  # Una firma colectiva no es una persona: sin ficha (como en alta_autores).
             if name in known and known[name].get('tipo') != 'bibliografico':
                 continue  # Manual biography and birth date are pinned.
+            if not index.get(name):
+                continue  # Solo firma libros en borrador: una ficha sin fuentes no se construye (#3148, 25/12).
             old = known.get(name)
             key = old['slug'] if old else _new_author_slug(name, used)
             record = author_record(name, key, index.get(name, []), today)
