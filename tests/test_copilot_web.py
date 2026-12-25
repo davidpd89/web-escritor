@@ -104,7 +104,9 @@ class Chat:
 
     def locator(self, selector):
         assert selector == copilot_web.PREGUNTA, selector
-        return SimpleNamespace(count=lambda: self.preguntas)
+        # En pantalla solo quedan las 3 últimas; el orden de llegada (chat_envio.RESPUESTAS_JS) sigue subiendo.
+        return SimpleNamespace(count=lambda: min(3, self.preguntas),
+                               evaluate_all=lambda _js: {'n': self.preguntas, 'text': ''})
 
 
 class Editor:
@@ -133,6 +135,13 @@ class MandarTest(unittest.TestCase):
             self.assertEqual(copilot_web.mandar(page, Editor(page), 'corrige', espera_ms=1000), 1)
         self.assertEqual(page.enviados, ['corrige', 'corrige'])
         self.assertEqual(page.preguntas, 1)
+
+    def test_a_long_chat_that_only_shows_the_last_questions_still_counts_the_new_one(self):
+        page = Chat()
+        with mock.patch.object(copilot_web, 'enviar', self.enviar):
+            for _ in range(6):
+                self.assertEqual(copilot_web.mandar(page, Editor(page), 'otro lote', espera_ms=1000), 0)
+        self.assertEqual(len(page.enviados), 6)  # cada mensaje, una sola vez
 
     def test_a_message_that_never_arrives_fails_instead_of_waiting_for_an_answer(self):
         page = Chat(pierde=9)
