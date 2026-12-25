@@ -1169,6 +1169,7 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Libros universitarios y de estudios superiores > Humanidades > Historia > Europa",
+      "Policíaca, negra y suspense > Thriller y suspense > Espías y política > Políticos",
       "Literatura y ficción > Ficción histórica > Thrillers",
       "Policíaca, negra y suspense > Thriller y suspense > Legal",
       "Historia > Historia del siglo XX y XXI",
@@ -1246,6 +1247,7 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
+      "Política > Ideologías políticas > Democracia",
       "Biografías, diarios y hechos reales > Biografías y autobiografías",
       "Política > Estructuras y procesos políticos",
       "Política > Teoría política"
@@ -1278,7 +1280,7 @@
         "url": "https://www.amazon.es/dp/B0HS72VY6Y?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8467085045",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8467085045",
     "id": "isbn-9788467085044",
@@ -1433,6 +1435,8 @@
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-11-09",
     "precios_amazon_revision": "2026-12-18",
+    "pvp_centimos": 2237,
+    "pvp_fecha_verificacion": "2026-12-23",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-06",
@@ -1539,7 +1543,7 @@
         "url": "https://www.amazon.es/dp/8448874277?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8448874277",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8448874277",
     "id": "isbn-9788448874278",
@@ -1839,7 +1843,7 @@
     "idioma": "es",
     "isbn13": "9788448049614",
     "mas_vendidos_amazon": {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-25",
       "puestos": [
         {
           "categoria": "Cocina vegana",
@@ -3494,7 +3498,10 @@
         "url": "https://www.amazon.es/dp/B0HM5B2TM9?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_en_suscripcion": {
+      "ebook": "2026-12-25"
+    },
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8409916460",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8409916460",
     "id": "isbn-9788409916467",
@@ -5352,8 +5359,17 @@
       "Carlo Zen"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Ficción por género > Terror > Fantasía oscura"
+    ],
     "descripcion_breve": "Diario de Guerra - Saga of Tanya the Evil Núm. 24, de Carlo Zen. Edición de Devir en castellano, en tapa blanda. Consta de 216 páginas. La editorial la incluye en cómic y novela gráfica, aventuras, fantasía. Publicación editorial: 2026-12-16.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      18.0,
+      12.8,
+      18.0
+    ],
+    "edad_recomendada": "A partir de 16 años",
     "edicion": "Tapa blanda · Devir",
     "editorial": "Devir",
     "estado": "publicado",
@@ -5372,12 +5388,50 @@
         "url": "https://www.amazon.es/dp/B0HQ7CJ5VC?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HQ7CJ5VC",
+    "fuente_edad_url": "https://www.amazon.es/dp/B0HQ7CJ5VC",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HQ7CJ5VC",
     "id": "isbn-9791370520472",
     "idioma": "es",
+    "ilustradores": [
+      "Chika Tojo"
+    ],
+    "ilustradores_fuente": {
+      "fecha": "2026-12-25",
+      "origen": "amazon_ficha_firma",
+      "url": "https://www.amazon.es/dp/B0HQ7CJ5VC"
+    },
     "isbn13": "9791370520472",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 82155
+        },
+        {
+          "categoria": "Manga de acción y aventuras",
+          "puesto": 178
+        },
+        {
+          "categoria": "Antologías de fantasía",
+          "puesto": 340
+        },
+        {
+          "categoria": "Acción bélica y militar",
+          "puesto": 366
+        }
+      ]
+    },
     "numero_paginas": 216,
+    "otros_papeles": [
+      {
+        "nombre": "Chika Tojo",
+        "papel": "Ilustrador"
+      }
+    ],
+    "peso_g": 505,
     "portada_alto": 686,
     "portada_ancho": 471,
     "portada_edicion_verificada": true,
@@ -5393,12 +5447,25 @@
         "url": "https://www.goodreads.com/search?q=9791370520472"
       }
     ],
+    "saga_amazon": {
+      "nombre": "Diario de guerra - Saga of Tanya the evil",
+      "numero": 24,
+      "total": 24
+    },
     "sinopsis_breve": "Tras haber descabezado al Consejo de Defensa y haberse hecho con el control de las tropas del continente meridional, el general De Lugo da…",
     "sinopsis_completa": "Tras haber descabezado al Consejo de Defensa y haberse hecho con el control de las tropas del continente meridional, el general De Lugo da inicioa un contraataque, siempre con el apoyo del Reino Unido de Albion y losEstados Unificados. Su objetivo es la base naval de Túruz, punto estratégico para el Imperio. El mayor general Romel, deduciendo que la estrategia republicana consiste en dispersar las tropas para cercarlos y destruirlos, planea una táctica para evitarlo.",
     "sinopsis_fuente_url": "https://www.todostuslibros.com/libros/diario-de-guerra-saga-of-tanya-the-evil-num-24_979-13-7052-047-2",
     "sinopsis_tipo": "extracto_editorial",
     "slug": "diario-de-guerra-saga-of-tanya-the-evil-num-24-9791370520472",
-    "titulo": "Diario de Guerra - Saga of Tanya the Evil Núm. 24"
+    "titulo": "Diario de Guerra - Saga of Tanya the Evil Núm. 24",
+    "traductores": [
+      "Gabriel Álvarez Martínez"
+    ],
+    "traductores_fuente": {
+      "fecha": "2026-12-25",
+      "origen": "amazon_ficha_firma",
+      "url": "https://www.amazon.es/dp/B0HQ7CJ5VC"
+    }
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388586491&tag=davidporto-21",
@@ -5958,6 +6025,7 @@
       "Juvenil > Ciencia ficción y fantasía > Fantasía y terror > Fantasía épica",
       "Juvenil > Ciencia ficción y fantasía > Fantasía y terror > Magos y brujas",
       "Fantasía y ciencia ficción > Fantasía > Romántico",
+      "Fantasía y ciencia ficción > Fantasía > Épico",
       "Juvenil > Novelas románticas > Fantasía",
       "Romántica > Fantasía"
     ],
@@ -6196,7 +6264,7 @@
         "url": "https://www.amazon.es/dp/B0HWS3Y97L?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8410299291",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8410299291",
     "id": "isbn-9788410299290",
@@ -6245,7 +6313,9 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Literatura y ficción > Ficción por género > Terror > Recopilaciones y antologías"
+      "Literatura y ficción > Ficción por género > Terror > Místico y sobrenatural",
+      "Literatura y ficción > Ficción por género > Terror > Recopilaciones y antologías",
+      "Fantasía y ciencia ficción > Ciencia ficción > Posapocalíptica"
     ],
     "descripcion_breve": "ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata), de Álvaro Aparicio, Miguel Ángel Aispuro, Santiago Eximeno, Isabel Galán, Regino García, Miguel Garrido de Vega, Daniel Guzmán, David Jasso, Marta Junquera, Miguel Ramírez Moreno, Antonio Sancho, Víctor Sellés, Rubén Serrano, Sére Skuld, Diego Soler. Edición de Orciny Press en castellano, en tapa blanda. Consta de 400 páginas. La editorial la incluye en ensayo, relatos, ciencia ficción. Publicación editorial: 2022-11-28.",
     "descripcion_original_confirmada": true,
@@ -6268,7 +6338,7 @@
         "url": "https://www.amazon.es/dp/8412604237?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8412604237",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8412604237",
     "id": "isbn-9788412604238",
@@ -6355,6 +6425,9 @@
       "Paco Somoza"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Hogar, manualidades y estilos de vida"
+    ],
     "descripcion_breve": "77 sopas: 4 (Libros singulares), de Ana de la Peña, Paco Somoza. Edición de Punto de Vista Editores en castellano, en tapa dura. Consta de 176 páginas. La editorial la incluye en cocina, tiempo libre. Publicación editorial: 2026-12-02.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa dura · Punto de Vista Editores",
@@ -6376,12 +6449,31 @@
         "url": "https://www.amazon.es/dp/B0HS4R5YS3?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HS4R5YS3",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HS4R5YS3",
     "id": "isbn-9791387624675",
     "idioma": "es",
     "isbn13": "9791387624675",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 31238
+        },
+        {
+          "categoria": "Cocina, bebida y hospitalidad",
+          "puesto": 663
+        },
+        {
+          "categoria": "Hogar, manualidades y estilos de vida",
+          "puesto": 2792
+        }
+      ]
+    },
     "numero_paginas": 176,
+    "peso_g": 690,
     "portada_alto": 500,
     "portada_ancho": 345,
     "portada_edicion_verificada": true,
@@ -6412,8 +6504,16 @@
       "Q-HAYASHIDA"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Cómics, manga y novelas gráficas > Cómics y novelas gráficas"
+    ],
     "descripcion_breve": "Dai Dark 02: 2, de Q-HAYASHIDA. Edición de Norma Editorial en castellano, en tapa blanda. Consta de 210 páginas. La editorial la incluye en cómic y novela gráfica. Publicación editorial: 2026-12-04.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      1.0,
+      17.0,
+      26.0
+    ],
     "edicion": "Tapa blanda · Norma Editorial",
     "editorial": "Norma Editorial",
     "editorial_catalogo_slug": "norma-editorial",
@@ -6433,12 +6533,27 @@
         "url": "https://www.amazon.es/dp/8467981148?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8467981148",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8467981148",
     "id": "isbn-9788467981148",
     "idioma": "es",
     "isbn13": "9788467981148",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 10560
+        },
+        {
+          "categoria": "Cómics y novelas gráficas",
+          "puesto": 591
+        }
+      ]
+    },
     "numero_paginas": 210,
+    "peso_g": 306,
     "portada_alto": 500,
     "portada_ancho": 354,
     "portada_edicion_verificada": true,
@@ -6454,11 +6569,19 @@
         "url": "https://www.goodreads.com/search?q=9788467981148"
       }
     ],
+    "saga_amazon": {
+      "nombre": "DAI DARK",
+      "numero": 2,
+      "total": 2
+    },
     "sinopsis_breve": "Tras la llegada de Dorohedoro a catálogo, llega a librerías la nueva obra de Q-Hayashida, Dai Dark, un manga repleto de acción, oscuridad y…",
     "sinopsis_completa": "Los Cuatro Males se reúnen\n\nTras la llegada de Dorohedoro a catálogo, llega a librerías la nueva obra de Q-Hayashida, Dai Dark, un manga repleto de acción, oscuridad y humor donde su protagonista contará con una particular misión. ¡No pierdas la oportunidad de conocer a Zanko!\n\nSanko explora junto a Avakian y Death Shimada, el dios de la muerte, el universo en busca de huesos. Pero pronto deciden adentrarse en una aparente e inofensiva aventura: asaltar una nave. Pero esta nave pertenece a la poderosa compañía Fotoma...",
     "sinopsis_fuente_url": "https://www.todostuslibros.com/libros/dai-dark-02_978-84-679-8114-8",
     "sinopsis_tipo": "extracto_editorial",
     "slug": "dai-dark-02-2-9788467981148",
+    "tambien_vieron": [
+      "isbn-9788467981032"
+    ],
     "titulo": "Dai Dark 02: 2"
   },
   {
@@ -7082,6 +7205,9 @@
       "Vicente Luis Mora"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Ficción por género > Ficción histórica"
+    ],
     "descripcion_breve": "Centroeuropa (Narrativa), de Vicente Luis Mora. Edición de Galaxia Gutenberg en castellano, en tapa blanda. Consta de 184 páginas. La editorial la incluye en narrativa contemporánea, novela histórica. Publicación editorial: 2026-12-10.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Galaxia Gutenberg",
@@ -7101,14 +7227,55 @@
         "precio_centimos": 1757,
         "precio_referencia_centimos": 1850,
         "url": "https://www.amazon.es/dp/B0HSCFJ716?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/8418218088",
+        "url": "https://www.amazon.es/dp/8418218088?tag=davidporto-21"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B087SRNGKR",
+        "url": "https://www.amazon.es/dp/B087SRNGKR?tag=davidporto-21"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HSCFJ716",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HSCFJ716",
     "id": "isbn-9791388456343",
     "idioma": "es",
     "isbn13": "9791388456343",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 10181
+        },
+        {
+          "categoria": "Ficción rural y de ciudades pequeñas",
+          "puesto": 70
+        },
+        {
+          "categoria": "Ficción histórica",
+          "puesto": 126
+        },
+        {
+          "categoria": "Ficción contemporánea",
+          "puesto": 351
+        }
+      ]
+    },
     "numero_paginas": 184,
+    "otros_idiomas": [
+      {
+        "asin": "1913512398",
+        "idioma": "en"
+      }
+    ],
+    "peso_g": 250,
     "portada_alto": 500,
     "portada_ancho": 306,
     "portada_edicion_verificada": true,
@@ -7116,6 +7283,16 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/413iEfYXTCL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9791388456343.webp",
     "portada_sustituida": true,
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1300,
+        "ancho": 796,
+        "asin": "B087SRNGKR",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/81j0fPDHePL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9791388456343-ebook-vc874bafe.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-13",
     "resenas": [
       {
@@ -7129,6 +7306,23 @@
     "sinopsis_fuente_url": "https://www.todostuslibros.com/libros/centroeuropa-rustica_979-13-88456-34-3",
     "sinopsis_tipo": "extracto_editorial",
     "slug": "centroeuropa-rustica-narrativa-9791388456343",
+    "tambien_compraron": [
+      "isbn-9788432251269"
+    ],
+    "tambien_vieron": [
+      "isbn-9791388236044",
+      "isbn-9791387713096",
+      "isbn-9788432251269",
+      "isbn-9788433951205",
+      "isbn-9788477029885",
+      "isbn-9788433949097",
+      "isbn-9791387928018",
+      "isbn-9791399230024",
+      "isbn-9791387846794",
+      "isbn-9788410944176",
+      "isbn-9791387605728",
+      "isbn-9791388019906"
+    ],
     "titulo": "Centroeuropa (Narrativa)"
   },
   {
@@ -8153,7 +8347,7 @@
         "url": "https://www.amazon.es/dp/8492026626?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8492026626",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8492026626",
     "id": "isbn-9788492026623",
@@ -8401,8 +8595,16 @@
       "Alfredo Tolín Arias"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Religión > Cristianismo"
+    ],
     "descripcion_breve": "Ejercicio de lectura orante de los evangelios dominicales: Ciclo B (Fuera de Colección), de Alfredo Tolín Arias. Edición de PPC Editorial en castellano, en tapa blanda. Consta de 256 páginas. La editorial la incluye en religión y espiritualidad. Publicación editorial: 2026-11-26.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      12.0,
+      1.4,
+      19.0
+    ],
     "edicion": "Tapa blanda · PPC Editorial",
     "editorial": "PPC Editorial",
     "editorial_catalogo_slug": "ppc-editorial",
@@ -8421,12 +8623,14 @@
         "url": "https://www.amazon.es/dp/8428844356?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8428844356",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8428844356",
     "id": "isbn-9788428844352",
     "idioma": "es",
     "isbn13": "9788428844352",
     "numero_paginas": 256,
+    "peso_g": 270,
     "portada_alto": 932,
     "portada_ancho": 600,
     "portada_edicion_verificada": true,
@@ -8534,7 +8738,7 @@
         "url": "https://www.amazon.es/dp/8491058273?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8491058273",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8491058273",
     "id": "isbn-9788491058274",
@@ -8997,7 +9201,7 @@
         "url": "https://www.amazon.es/dp/B08HBF83F7?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8466395547",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8466395547",
     "id": "isbn-9788466395540",
@@ -9320,7 +9524,7 @@
         "url": "https://www.amazon.es/dp/B0HXB2QQYB?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8426742726",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8426742726",
     "id": "isbn-9788426742728",
@@ -9919,8 +10123,12 @@
       "Lucía Chacón"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Ficción contemporánea"
+    ],
     "descripcion_breve": "Siete agujas de coser (Siete agujas de coser 1) (edición especial firmada por la autora) (Campaña | Libros firmados), de Lucía Chacón. Edición de Penguin Bolsillo en castellano, en tapa dura. Consta de 560 páginas. La editorial la incluye en narrativa contemporánea. Publicación editorial: 2027-03-11.",
     "descripcion_original_confirmada": true,
+    "duracion_audiolibro_min": 671,
     "edicion": "Tapa dura · Penguin Bolsillo",
     "editorial": "Penguin Bolsillo",
     "editorial_catalogo_slug": "penguin-bolsillo",
@@ -9963,11 +10171,36 @@
         "url": "https://www.amazon.es/dp/B09ZN5J4RY?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HS7ZQNK3",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HS7ZQNK3",
     "id": "isbn-9791388147548",
     "idioma": "es",
     "isbn13": "9791388147548",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 29262
+        },
+        {
+          "categoria": "Ficción contemporánea",
+          "puesto": 939
+        },
+        {
+          "categoria": "Ficción literaria",
+          "puesto": 1057
+        },
+        {
+          "categoria": "Ficción por género",
+          "puesto": 1617
+        }
+      ]
+    },
+    "narradores": [
+      "Elsa Veiga"
+    ],
     "numero_paginas": 560,
     "portada_alto": 500,
     "portada_ancho": 327,
@@ -9977,6 +10210,24 @@
     "portada_local": "/assets/reading-covers/isbn-9791388147548-v5d6a2eaf.webp",
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-12-18",
+    "portadas_formato": {
+      "audiolibro": {
+        "alto": 800,
+        "ancho": 800,
+        "asin": "B09ZN5J4RY",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/81BD4H6k1wL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9791388147548-audiolibro-v32042a45.webp"
+      },
+      "ebook": {
+        "alto": 1223,
+        "ancho": 800,
+        "asin": "B09V9BN926",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/816A4jc8taL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9791388147548-ebook-vd26eadd8.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-18",
     "resenas": [
       {
@@ -9985,11 +10236,28 @@
         "url": "https://www.goodreads.com/search?q=9791388147548"
       }
     ],
+    "saga_amazon": {
+      "nombre": "Siete agujas de coser"
+    },
     "sinopsis_breve": "Madrid, 1991. Siete mujeres muy diferentes coinciden en una pequeña academia de costura donde compartirán la historia de sus vidas. Cada una tiene un…",
     "sinopsis_completa": "«Coser era mucho más que unir piezas. Con ilusión, telas e hilos íbamos construyendo algo que de verdad nos importaba. Coser era compartir, crear, soñar. Sí, coser se parecía cada vez más a vivir».\n\nMadrid, 1991. Siete mujeres muy diferentes coinciden en una pequeña academia de costura donde compartirán la historia de sus vidas. Cada una tiene un motivo distinto para aprender a coser y, entre telas, patrones y alfileres, todas ellas irán conectando con partes de sí mismas que creían olvidadas, descubrirán el poder terapéutico de la amistad entre mujeres y, puntada tras puntada, hilvanarán el relato de sus amores, dolores y secretos familiares.\n\nUna historia inolvidable que nos muestra que en la costura, como en la vida, casi todo tiene remedio; que equivocarse y aprender van de la mano, y que cada puntada siempre encierra una enseñanza.\n\nJulia siempre soñó con tener su propia academia para compartir con otras mujeres el amor por la costura que su madre le transmitió desde pequeña.\n\nAmelia acaba de quedarse viuda tras permanecer toda la vida a la sombra de su marido. Cuando decide ayudar a Julia a cumplir su sueño rompe con los corsés que la sociedad le ha impuesto.\n\nSara necesita un respiro. Entró en la academia buscando un modo de evadirse de una vida monótona y anodina que la había alejado de sus sueños.\n\nCatherine llegó a España en los años sesenta y es la voz de la sabiduría. Coser y compartir las historias de toda una vida la ayudarán a conectar con su juventud.\n\nMargarita es mexicana, está casada con un diplomático, tiene dos hijos y, aunque lleva una vida cómoda, a veces se siente una extraña lejos de su hogar.\n\nLaura es una de esas mujeres que necesita demostrar al mundo que puede con todo, que es una gran profesional y una madre excelente. Pero también necesita tiempo para sí misma.\n\nMarta, moderna y pizpireta, es la más joven de todas. Entró en la academia alentada por su abuela aunque sus intereses son muy distintos a los del resto de sus compañeras.",
     "sinopsis_fuente_url": "https://www.todostuslibros.com/libros/siete-agujas-de-coser-siete-agujas-de-coser-1-edicion-especial-firmada-por-la-autora_979-13-88147-54-8",
     "sinopsis_tipo": "extracto_editorial",
     "slug": "siete-agujas-de-coser-siete-agujas-de-coser-1-edicion-especial-firmada-por-9791388147548",
+    "tambien_vieron": [
+      "isbn-9791387652739",
+      "isbn-9788408311638",
+      "isbn-9788466389037",
+      "isbn-9788466353809",
+      "isbn-9788466379403",
+      "isbn-9788408299592",
+      "isbn-9788466685016",
+      "isbn-9788408322764",
+      "isbn-9786073879019",
+      "isbn-9788408322665",
+      "isbn-9788466381253",
+      "isbn-9788408320555"
+    ],
     "titulo": "Siete agujas de coser (Siete agujas de coser 1) (edición especial firmada por la autora) (Campaña | Libros firmados)"
   },
   {
@@ -11155,7 +11423,7 @@
         "url": "https://www.amazon.es/dp/8467981970?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8467981970",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8467981970",
     "id": "isbn-9788467981971",
@@ -11373,7 +11641,7 @@
         "url": "https://www.amazon.es/dp/846798323X?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/846798323X",
     "fuente_publicacion_url": "https://www.amazon.es/dp/846798323X",
     "id": "isbn-9788467983234",
@@ -11407,6 +11675,9 @@
       "Alberto del Campo Tejedor"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Deportes y aire libre > Fútbol"
+    ],
     "descripcion_breve": "Historia del Sevilla Fútbol Club: Los orígenes del fútbol sevillano, de Alberto del Campo Tejedor. Edición de El Paseo Editorial en castellano, en tapa blanda. Consta de 536 páginas. La editorial la incluye en historia, tiempo libre. Publicación editorial: 2026-05-18.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · El Paseo Editorial",
@@ -11428,6 +11699,7 @@
         "url": "https://www.amazon.es/dp/8419188883?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8419188883",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8419188883",
     "id": "isbn-9788419188885",
@@ -11442,6 +11714,8 @@
     "portada_local": "/assets/reading-covers/isbn-9788419188885.webp",
     "portada_sustituida": true,
     "precios_amazon_revision": "2026-12-13",
+    "pvp_centimos": 2995,
+    "pvp_fecha_verificacion": "2026-12-25",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-28",
@@ -11559,6 +11833,11 @@
         "url": "https://www.goodreads.com/search?q=9788467980417"
       }
     ],
+    "saga_amazon": {
+      "nombre": "ROMPIENDO EL HIELO",
+      "numero": 9,
+      "total": 13
+    },
     "slug": "rompiendo-el-hielo-09-9-9788467980417",
     "titulo": "Rompiendo el hielo 09: 9"
   },
@@ -12245,7 +12524,8 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Fantasía y ciencia ficción > Fantasía > Militar"
+      "Fantasía y ciencia ficción > Fantasía > Militar",
+      "Romántica > Paranormal"
     ],
     "descripcion_breve": "El Rey Lycan y su Oscura Tentación: LIBRO 1: La Llamada de los Cuervos, de Luna Nova. Edición de Luna Nova Books en castellano, en tapa blanda. Consta de 348 páginas. La editorial la incluye en aventuras, fantasía, romance. Publicación editorial: 2026-08-03.",
     "descripcion_original_confirmada": true,
@@ -12267,7 +12547,7 @@
         "url": "https://www.amazon.es/dp/8409885980?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8409885980",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8409885980",
     "id": "isbn-9788409885985",
@@ -15395,6 +15675,9 @@
       "Cormac McCarthy"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Ficción por género > Oeste americano"
+    ],
     "descripcion_breve": "El guardián del vergel: 6 (Contemporánea | Narrativa), de Cormac McCarthy. Edición de Penguin Bolsillo en castellano, en libro de bolsillo. Consta de 224 páginas. La editorial la incluye en aventuras, narrativa contemporánea, novela histórica. Publicación editorial: 2006-02-10.",
     "descripcion_original_confirmada": true,
     "edicion": "Libro de bolsillo · Penguin Bolsillo",
@@ -15416,6 +15699,7 @@
         "url": "https://www.amazon.es/dp/8497939131?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8497939131",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8497939131",
     "id": "isbn-9788497939133",
@@ -15430,6 +15714,8 @@
     "portada_local": "/assets/reading-covers/isbn-9788497939133.webp",
     "portada_sustituida": true,
     "precios_amazon_revision": "2026-12-13",
+    "pvp_centimos": 1295,
+    "pvp_fecha_verificacion": "2026-12-25",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-29",
@@ -16230,6 +16516,9 @@
       "Eric Holt"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Libros universitarios y de estudios superiores > Ciencias sociales > Psicología > Psicopatología"
+    ],
     "descripcion_breve": "Vivir Con TDAH: Una guía completa para hombres y mujeres adultos con TDAH para lograr el control emocional, aumentar la productividad, mejorar las relaciones y lograr el éxito en la vida., de Eric Holt. Edición de Eric Holt en castellano, en tapa blanda. Consta de 90 páginas. La editorial la incluye en psicología, ensayo. Publicación editorial: 2023-12-07.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Eric Holt",
@@ -16248,8 +16537,25 @@
         "precio_centimos": 1542,
         "precio_referencia_centimos": 1875,
         "url": "https://www.amazon.es/dp/183512366X?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B0CGSP7KMR",
+        "url": "https://www.amazon.es/dp/B0CGSP7KMR?tag=davidporto-21"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "audiolibro",
+        "fuente_url": "https://www.amazon.es/dp/B0FG91Z2GW",
+        "precio_centimos": 1199,
+        "url": "https://www.amazon.es/dp/B0FG91Z2GW?tag=davidporto-21"
       }
     ],
+    "formatos_en_suscripcion": {
+      "audiolibro": "2026-12-25"
+    },
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/183512366X",
     "fuente_publicacion_url": "https://www.amazon.es/dp/183512366X",
     "id": "isbn-9781835123669",
@@ -16263,7 +16569,9 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41DmnqPu7UL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9781835123669.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2026-12-13",
+    "precios_amazon_revision": "2026-12-25",
+    "pvp_centimos": 1875,
+    "pvp_fecha_verificacion": "2026-12-25",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-30",
@@ -17293,8 +17601,17 @@
       "Héctor Fernández Moreira"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Infantil > Desarrollo y cuestiones personales y sociales > Vida familiar > Abuelos"
+    ],
     "descripcion_breve": "Luna de sangre (EL EQUILIBRIO DE MORFEO), de Melina Fernández Moreira, Héctor Fernández Moreira. Edición de Babidi-bu Libros en castellano, en tapa dura. Consta de 40 páginas. La editorial la incluye en religión y espiritualidad. Publicación editorial: 7 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      17.0,
+      1.0,
+      24.0
+    ],
+    "edad_recomendada": "De 8 a 12 años",
     "edicion": "Tapa dura · Babidi-bu Libros",
     "editorial": "Babidi-bú",
     "editorial_catalogo_slug": "babidi-bu",
@@ -17314,12 +17631,50 @@
         "url": "https://www.amazon.es/dp/B0HPMTWSBW?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HPMTWSBW",
+    "fuente_edad_url": "https://www.amazon.es/dp/B0HPMTWSBW",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HPMTWSBW",
     "id": "isbn-9791388537295",
     "idioma": "es",
+    "ilustradores": [
+      "Javier Fernández"
+    ],
+    "ilustradores_fuente": {
+      "fecha": "2026-12-25",
+      "origen": "amazon_ficha_firma",
+      "url": "https://www.amazon.es/dp/B0HPMTWSBW"
+    },
     "isbn13": "9791388537295",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 73827
+        },
+        {
+          "categoria": "Libros sobre abuelos para niños",
+          "puesto": 14
+        },
+        {
+          "categoria": "Ficción fantástica mágica para niños",
+          "puesto": 163
+        },
+        {
+          "categoria": "Libros de naturaleza, libros para niños",
+          "puesto": 777
+        }
+      ]
+    },
     "numero_paginas": 40,
+    "otros_papeles": [
+      {
+        "nombre": "Javier Fernández",
+        "papel": "Ilustrador"
+      }
+    ],
+    "peso_g": 309,
     "portada_alto": 850,
     "portada_ancho": 602,
     "portada_edicion_verificada": true,
@@ -17328,6 +17683,7 @@
     "portada_local": "/assets/reading-covers/isbn-9791388537295.webp",
     "portada_sustituida": true,
     "precios_amazon_revision": "2026-12-13",
+    "publico_amazon": "infantil",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-06",
@@ -17349,6 +17705,9 @@
       "Javier Domínguez Martínez"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Deportes y aire libre > Entrenamiento y coaching > Entrenamiento > Fútbol"
+    ],
     "descripcion_breve": "Lo que Cruyff nos enseñó para que construyas tu Dream Team en equipos y empresa (Fútbol), de Javier Domínguez Martínez. Edición de Libros de Ruta en castellano, en tapa blanda. Consta de 288 páginas. La editorial la incluye en economía, tiempo libre. Publicación editorial: 26 de enero de 2027.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Libros de Ruta",
@@ -17370,12 +17729,14 @@
         "url": "https://www.amazon.es/dp/B0HTZ8FKL6?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HTZ8FKL6",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HTZ8FKL6",
     "id": "isbn-9791387955663",
     "idioma": "es",
     "isbn13": "9791387955663",
     "numero_paginas": 288,
+    "peso_g": 505,
     "portada_alto": 500,
     "portada_ancho": 340,
     "portada_edicion_verificada": true,
@@ -17492,7 +17853,7 @@
         "url": "https://www.amazon.es/dp/B0GSS7PX44?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/607386745X",
     "fuente_publicacion_url": "https://www.amazon.es/dp/607386745X",
     "id": "isbn-9786073867450",
@@ -17730,6 +18091,9 @@
       "Great Minds"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Ciencias, tecnología y medicina > Matemáticas > Teoría matemática"
+    ],
     "descripcion_breve": "Spanish - Eureka Math Grade 3 Learn Workbook #3 (Modules 5-6), de Great Minds. Edición de Great Minds en castellano, en tapa blanda. Consta de 270 páginas. La editorial la incluye en ciencia. Publicación editorial: 15 de marzo de 2021.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Great Minds",
@@ -17749,6 +18113,7 @@
         "url": "https://www.amazon.es/dp/1640548912?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/1640548912",
     "fuente_publicacion_url": "https://www.amazon.es/dp/1640548912",
     "id": "isbn-9781640548916",
@@ -17781,6 +18146,9 @@
       "Great Minds"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Ciencias, tecnología y medicina > Matemáticas > Teoría matemática"
+    ],
     "descripcion_breve": "Spanish - Eureka Math Grade 3 Learn Workbook #4 (Module 7), de Great Minds. Edición de Great Minds en castellano, en tapa blanda. Consta de 202 páginas. La editorial la incluye en ciencia. Publicación editorial: 15 de marzo de 2021.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Great Minds",
@@ -17800,6 +18168,7 @@
         "url": "https://www.amazon.es/dp/1640548920?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/1640548920",
     "fuente_publicacion_url": "https://www.amazon.es/dp/1640548920",
     "id": "isbn-9781640548923",
@@ -18547,6 +18916,9 @@
       "Gary Hamel"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Libros universitarios y de estudios superiores > Negocios y finanzas > Inversiones y valores"
+    ],
     "descripcion_breve": "Futuro de la administracion/ The Future of Administration, de Gary Hamel. Edición de Norma S a Editorial en castellano, en tapa dura. Consta de 376 páginas. La editorial la incluye en economía. Publicación editorial: 30 de marzo de 2008.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa dura · Norma S a Editorial",
@@ -18566,6 +18938,7 @@
         "url": "https://www.amazon.es/dp/9584508393?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/9584508393",
     "fuente_publicacion_url": "https://www.amazon.es/dp/9584508393",
     "id": "isbn-9789584508393",
@@ -19158,7 +19531,7 @@
         "url": "https://www.amazon.es/dp/B0FNMZ16W8?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8435055825",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8435055825",
     "id": "isbn-9788435055826",
@@ -20182,6 +20555,10 @@
       "María Villamayor"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Acción y aventura > Misterio, thriller y suspense > Misterio",
+      "Literatura y ficción > Acción y aventura > Misterio, thriller y suspense > Thriller y suspense"
+    ],
     "descripcion_breve": "Lienzo de sangre (Autores Españoles e Iberoamericanos), de María Villamayor. Edición de Editorial Planeta en castellano, en tapa dura. Consta de 592 páginas. La editorial la incluye en misterio, novela histórica, arte y diseño. Publicación editorial: 17 de abril de 2024.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa dura · Editorial Planeta",
@@ -20203,6 +20580,13 @@
         "url": "https://www.amazon.es/dp/8408286234?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "bolsillo",
+        "fuente_url": "https://www.amazon.es/dp/8408306103",
+        "precio_centimos": 1325,
+        "url": "https://www.amazon.es/dp/8408306103?tag=davidporto-21"
+      },
+      {
         "fecha_verificacion": "2026-12-13",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0CVF4Y3VD",
@@ -20211,6 +20595,7 @@
         "url": "https://www.amazon.es/dp/B0CVF4Y3VD?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8408286234",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8408286234",
     "id": "isbn-9788408286233",
@@ -20224,7 +20609,9 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51fkHbE+kHL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788408286233.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2026-12-13",
+    "precios_amazon_revision": "2026-12-25",
+    "pvp_centimos": 2190,
+    "pvp_fecha_verificacion": "2026-12-25",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-08",
@@ -21404,8 +21791,17 @@
       "Marc Giraud"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Ciencias, tecnología y medicina > Biología"
+    ],
     "descripcion_breve": "Reconocer Fácilmente los Hongos, Guía Ilustrada, de Isabelle Jacob, Amélie Sander, Marc Giraud. Edición de Omega en castellano, en tapa blanda. Consta de 80 páginas. La editorial la incluye en novela juvenil. Publicación editorial: 1 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      19.0,
+      11.5,
+      0.5
+    ],
+    "edad_recomendada": "A partir de 12 años",
     "edicion": "Tapa blanda · Omega",
     "editorial": "Ediciones Omega",
     "editorial_catalogo_slug": "ediciones-omega",
@@ -21425,12 +21821,15 @@
         "url": "https://www.amazon.es/dp/8428218064?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8428218064",
+    "fuente_edad_url": "https://www.amazon.es/dp/8428218064",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8428218064",
     "id": "isbn-9788428218061",
     "idioma": "es",
     "isbn13": "9788428218061",
     "numero_paginas": 80,
+    "peso_g": 130,
     "portada_alto": 500,
     "portada_ancho": 302,
     "portada_edicion_verificada": true,
@@ -21537,7 +21936,7 @@
         "url": "https://www.amazon.es/dp/849142931X?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/849142931X",
     "fuente_publicacion_url": "https://www.amazon.es/dp/849142931X",
     "id": "isbn-9788491429319",
@@ -21848,8 +22247,10 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
+      "Infantil > Literatura y ficción > Acción y aventura > Fantasía",
       "Infantil > Misterios y detectives > Thrillers y suspense",
-      "Juvenil > Misterio y suspense > Acción y aventura"
+      "Juvenil > Misterio y suspense > Acción y aventura",
+      "Juvenil > Misterio y suspense > Suspense"
     ],
     "descripcion_breve": "Amanda Black 4 - La Campana de Jade (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado, Bárbara Montes. Edición de Ediciones B en castellano, en tapa dura. Consta de 208 páginas. La editorial la incluye en fantasía, aventuras, misterio, infantil. Publicación editorial: 24 de marzo de 2022.",
     "descripcion_original_confirmada": true,
@@ -21887,7 +22288,7 @@
         "url": "https://www.amazon.es/dp/B09TV4V943?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8418688270",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8418688270",
     "id": "isbn-9788418688270",
@@ -22086,7 +22487,7 @@
         "url": "https://www.amazon.es/dp/B0GP4TXZGS?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8414360009",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8414360009",
     "id": "isbn-9788414360002",
@@ -22293,7 +22694,7 @@
         "url": "https://www.amazon.es/dp/B0GQLGW3B5?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8467080760",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8467080760",
     "id": "isbn-9788467080766",
@@ -22329,6 +22730,7 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Infantil > Fantasía y ciencia ficción > Fantasía > Dragones, unicornios y criaturas mitológicas",
+      "Infantil > Fantasía y ciencia ficción > Fantasía > Magia",
       "Infantil > Fantasía y ciencia ficción > Fantasía > Paranormal",
       "Infantil > Fantasía y ciencia ficción > Terror, fantasmas y monstruos > Monstruos",
       "Infantil > Ciencia, naturaleza y cómo funciona > Misterios y maravillas"
@@ -22354,7 +22756,7 @@
         "url": "https://www.amazon.es/dp/8414073255?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8414073255",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8414073255",
     "id": "isbn-9788414073254",
@@ -22539,7 +22941,7 @@
         "url": "https://www.amazon.es/dp/B0GZ5X116L?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8408320599",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8408320599",
     "id": "isbn-9788408320593",
@@ -23400,7 +23802,11 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Fantasía y ciencia ficción > Fantasía > Humorístico"
+      "Fantasía y ciencia ficción > Fantasía > Paranormal y urbana > Contemporáneo",
+      "Fantasía y ciencia ficción > Fantasía > Humorístico",
+      "Fantasía y ciencia ficción > Fantasía > Romántico",
+      "Literatura y ficción > Mitos, leyendas y sagas > Cuentos de hadas",
+      "Romántica > Paranormal"
     ],
     "descripcion_breve": "Un pequeño porvenir (Novela), de Julie Leong. Edición de Roca Editorial en castellano, en tapa blanda. Consta de 352 páginas. La editorial la incluye en aventuras, fantasía, romance. Publicación editorial: 19 de junio de 2025.",
     "descripcion_original_confirmada": true,
@@ -23944,8 +24350,16 @@
       "ELEFANTES"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Arte y fotografía > Música > Partituras, cancioneros y letras > Combinación de piano, vocal y guitarra"
+    ],
     "descripcion_breve": "PAISAJES / PALABRAS o los diferentes estados del tiempo: CANCIONERO 1994-2026 (Alhajas), de ELEFANTES. Edición de Ya Lo Dijo Casimiro Parker en castellano, en tapa blanda. Consta de 296 páginas. La editorial la incluye en arte y diseño. Publicación editorial: 15 de enero de 2027.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      17.0,
+      2.5,
+      22.0
+    ],
     "edicion": "Tapa blanda · Ya Lo Dijo Casimiro Parker",
     "editorial": "Ya Lo Dijo Casimiro Parker",
     "editorial_catalogo_slug": "ya-lo-dijo-casimiro-parker",
@@ -23964,12 +24378,27 @@
         "url": "https://www.amazon.es/dp/B0HVPQF9Q3?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HVPQF9Q3",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HVPQF9Q3",
     "id": "isbn-9791387766351",
     "idioma": "es",
     "isbn13": "9791387766351",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 224534
+        },
+        {
+          "categoria": "Cancioneros de piano, vocal y guitarra",
+          "puesto": 136
+        }
+      ]
+    },
     "numero_paginas": 296,
+    "peso_g": 505,
     "portada_alto": 500,
     "portada_ancho": 386,
     "portada_edicion_verificada": true,
@@ -24799,7 +25228,8 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Fantasía y ciencia ficción > Ciencia ficción > Exploración",
-      "Fantasía y ciencia ficción > Ciencia ficción > Imperio galáctico"
+      "Fantasía y ciencia ficción > Ciencia ficción > Imperio galáctico",
+      "Literatura y ficción > Ficción por género > Viajes en el tiempo"
     ],
     "descripcion_breve": "Y sin embargo, se mueve, de Alba Mena. Edición de Editorial Autores de Argentina en castellano, en tapa blanda. Consta de 334 páginas. La editorial la incluye en ciencia ficción. Publicación editorial: 4 de diciembre de 2024.",
     "descripcion_original_confirmada": true,
@@ -24826,7 +25256,7 @@
         "url": "https://www.amazon.es/dp/B0DP6Y45DM?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/987875622X",
     "fuente_publicacion_url": "https://www.amazon.es/dp/987875622X",
     "id": "isbn-9789878756226",
@@ -24986,6 +25416,9 @@
       "Aníbal Bueno"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Sociedad y ciencias sociales > Antropología"
+    ],
     "descripcion_breve": "Last tribes of Angola, de Joan Riera, Aníbal Bueno. Edición de Exlibric en castellano, en tapa blanda. Consta de 374 páginas. La editorial la incluye en ensayo. Publicación editorial: 11 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Exlibric",
@@ -25003,14 +25436,31 @@
         "fuente_url": "https://www.amazon.es/dp/B0HWF9GBPC",
         "precio_centimos": 2900,
         "url": "https://www.amazon.es/dp/B0HWF9GBPC?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/8418730722",
+        "url": "https://www.amazon.es/dp/8418730722?tag=davidporto-21"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HWF9GBPC",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HWF9GBPC",
     "id": "isbn-9791388445750",
     "idioma": "es",
     "isbn13": "9791388445750",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Antropología",
+          "puesto": 1684
+        }
+      ]
+    },
     "numero_paginas": 374,
+    "peso_g": 636,
     "portada_alto": 500,
     "portada_ancho": 357,
     "portada_edicion_verificada": true,
@@ -25041,8 +25491,16 @@
       "Helbert Justo Luque Zevallos"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Ciencias, tecnología y medicina > Matemáticas > Álgebra"
+    ],
     "descripcion_breve": "Teoría de Proyecciones Volumen 4 Teoremas de Bourgain, Paseos Aleatorios en Grupos Finitos, Discretización, Crecimiento Combinatorio y Mezcla, de Helbert Justo Luque Zevallos. Edición de Helbert Justo Luque Zevallos en castellano, en tapa blanda. Consta de 562 páginas. La editorial la incluye en ciencia. Publicación editorial: 8 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      15.24,
+      2.9,
+      22.86
+    ],
     "edicion": "Tapa blanda · Helbert Justo Luque Zevallos",
     "editorial": "Helbert Justo Luque Zevallos",
     "estado": "publicado",
@@ -25059,12 +25517,14 @@
         "url": "https://www.amazon.es/dp/B0HVSP8X8W?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HVSP8X8W",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HVSP8X8W",
     "id": "isbn-9798237724462",
     "idioma": "es",
     "isbn13": "9798237724462",
     "numero_paginas": 562,
+    "peso_g": 744,
     "portada_alto": 500,
     "portada_ancho": 333,
     "portada_edicion_verificada": true,
@@ -25155,6 +25615,9 @@
       "Yolanda López Benítez"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Libros universitarios y de estudios superiores > Ciencias informáticas > Inteligencia artificial y machine learning"
+    ],
     "descripcion_breve": "Algoritmos de la inteligencia artificial. Ejemplo de modelos, de Yolanda López Benítez. Edición de IC Editorial en castellano, en tapa blanda. Consta de 254 páginas. La editorial la incluye en ciencia. Publicación editorial: 4 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · IC Editorial",
@@ -25174,12 +25637,14 @@
         "url": "https://www.amazon.es/dp/B0HVKF856K?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HVKF856K",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HVKF856K",
     "id": "isbn-9791370275617",
     "idioma": "es",
     "isbn13": "9791370275617",
     "numero_paginas": 254,
+    "peso_g": 440,
     "portada_alto": 500,
     "portada_ancho": 342,
     "portada_edicion_verificada": true,
@@ -26005,6 +26470,9 @@
       "Bernard Cornwell"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Ficción por género > Ficción histórica"
+    ],
     "descripcion_breve": "1356 (Histórica 20 años), de Bernard Cornwell. Edición de Ediciones Pàmies en castellano, en tapa blanda. Consta de 448 páginas. La editorial la incluye en novela histórica. Publicación editorial: 25 de enero de 2027.",
     "descripcion_original_confirmada": true,
     "edicion": "Tapa blanda · Ediciones Pàmies",
@@ -26023,14 +26491,22 @@
         "precio_centimos": 2275,
         "precio_referencia_centimos": 2395,
         "url": "https://www.amazon.es/dp/B0HTFLRMFL?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B0HX9JN98F",
+        "url": "https://www.amazon.es/dp/B0HX9JN98F?tag=davidporto-21"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HTFLRMFL",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HTFLRMFL",
     "id": "isbn-9791388504358",
     "idioma": "es",
     "isbn13": "9791388504358",
     "numero_paginas": 448,
+    "peso_g": 505,
     "portada_alto": 500,
     "portada_ancho": 326,
     "portada_edicion_verificada": true,
@@ -26038,6 +26514,16 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41vyEAdqR8L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9791388504358.webp",
     "portada_sustituida": true,
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1227,
+        "ancho": 800,
+        "asin": "B0HX9JN98F",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/91zSvGxEL6L.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9791388504358-ebook-v2fb9d09c.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-21",
     "resenas": [
       {
@@ -26051,7 +26537,15 @@
     "sinopsis_fuente_url": "https://www.todostuslibros.com/libros/1356_979-13-88504-35-8",
     "sinopsis_tipo": "extracto_editorial",
     "slug": "1356-historica-20-anos-9791388504358",
-    "titulo": "1356 (Histórica 20 años)"
+    "titulo": "1356 (Histórica 20 años)",
+    "traductores": [
+      "Montserrat Batista"
+    ],
+    "traductores_fuente": {
+      "fecha": "2026-12-25",
+      "origen": "amazon_ficha_firma",
+      "url": "https://www.amazon.es/dp/B0HTFLRMFL"
+    }
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9789801877332&tag=davidporto-21",
@@ -26418,6 +26912,11 @@
     ],
     "descripcion_breve": "La responsabilidad de acompañar: Psicología, ética y madurez en la práctica constelatoria (Psicología para Consteladores), de Francisco Lopez Juliao. Edición de López Juliao, Francisco José María en castellano, en tapa blanda. Consta de 263 páginas. La editorial la incluye en psicología, ensayo. Publicación editorial: 12 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      16.99,
+      1.52,
+      24.0
+    ],
     "edicion": "Tapa blanda · López Juliao, Francisco José María",
     "editorial": "López Juliao, Francisco José María",
     "estado": "publicado",
@@ -26441,13 +26940,14 @@
         "url": "https://www.amazon.es/dp/B0HVTBCQGV?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/6280276082",
     "fuente_publicacion_url": "https://www.amazon.es/dp/6280276082",
     "id": "isbn-9786280276083",
     "idioma": "es",
     "isbn13": "9786280276083",
     "numero_paginas": 263,
+    "peso_g": 535,
     "portada_alto": 500,
     "portada_ancho": 354,
     "portada_edicion_verificada": true,
@@ -26455,6 +26955,16 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51s3PGZSJqL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9786280276083.webp",
     "portada_sustituida": true,
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1300,
+        "ancho": 722,
+        "asin": "B0HVTBCQGV",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/81c+T3rcUSL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9786280276083-ebook-v5b905f10.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-24",
     "resenas": [
       {
@@ -26463,6 +26973,15 @@
         "url": "https://www.goodreads.com/search?q=9786280276083"
       }
     ],
+    "saga_amazon": {
+      "nombre": "Psicología para Consteladores",
+      "numero": 5,
+      "total": 5
+    },
+    "sinopsis_breve": "Acompañar a otra persona supone recibir una confianza que nunca debería convertirse en poder incuestionable. La responsabilidad de acompañar cierra esta colección interrogando la…",
+    "sinopsis_completa": "Acompañar a otra persona supone recibir una confianza que nunca debería convertirse en poder incuestionable. La responsabilidad de acompañar cierra esta colección interrogando la ética, la madurez y los límites de la práctica constelatoria. Su centro no es la defensa de una escuela, sino la protección de la persona que busca ayuda.\n\nA partir del diálogo entre enfoques psicológicos, cuerpo, narrativas familiares, ética profesional y reflexión crítica, el libro invita a diferenciar sin mezclar, a reconocer los límites de la propia competencia y a sostener decisiones responsables. No todo lo que conmueve es terapéutico; no todo lo que parece verdadero puede afirmarse como hecho. La madurez profesional comienza cuando el acompañante acepta que su tarea no es dirigir una vida ajena, sino cuidar las condiciones para que el otro conserve su libertad.",
+    "sinopsis_fuente_url": "https://www.amazon.es/dp/6280276082",
+    "sinopsis_tipo": "extracto_editorial",
     "slug": "la-responsabilidad-de-acompanar-psicologia-etica-y-madurez-en-la-practica-c-9786280276083",
     "titulo": "La responsabilidad de acompañar: Psicología, ética y madurez en la práctica constelatoria (Psicología para Consteladores)"
   },
@@ -26479,6 +26998,11 @@
     ],
     "descripcion_breve": "Solo una mentira, de Adele Parks. Edición de Vinci Books en castellano, en tapa blanda. Consta de 542 páginas. La editorial la incluye en narrativa contemporánea. Publicación editorial: 9 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      12.85,
+      3.45,
+      19.84
+    ],
     "edicion": "Tapa blanda · Vinci Books",
     "editorial": "Vinci Books",
     "estado": "publicado",
@@ -26501,13 +27025,23 @@
         "url": "https://www.amazon.es/dp/B0HMHTNL45?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/1036755541",
     "fuente_publicacion_url": "https://www.amazon.es/dp/1036755541",
     "id": "isbn-9781036755546",
     "idioma": "es",
     "isbn13": "9781036755546",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Ficción sobre mujeres contemporáneas",
+          "puesto": 57
+        }
+      ]
+    },
     "numero_paginas": 542,
+    "peso_g": 671,
     "portada_alto": 500,
     "portada_ancho": 324,
     "portada_edicion_verificada": true,
@@ -26515,6 +27049,16 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41U2xd7v+OL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9781036755546.webp",
     "portada_sustituida": true,
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1281,
+        "ancho": 800,
+        "asin": "B0HMHTNL45",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/71GZu28NdPL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9781036755546-ebook-va0b0269e.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-24",
     "resenas": [
       {
@@ -26523,6 +27067,10 @@
         "url": "https://www.goodreads.com/search?q=9781036755546"
       }
     ],
+    "sinopsis_breve": "Steph es una esposa y madre entregada, con una vida familiar aparentemente perfecta. Pip es una madre divorciada que sale adelante sola y trata…",
+    "sinopsis_completa": "¿Hasta dónde llegarías para salvar a tu mejor amiga?\n\nSteph es una esposa y madre entregada, con una vida familiar aparentemente perfecta. Pip es una madre divorciada que sale adelante sola y trata de reconstruir su vida tras una traición. Son mejores amigas desde la infancia y siempre se han apoyado, aunque suele ser Steph, siempre tan fiable, quien acude al rescate.\n\nPero sus papeles habituales se invierten cuando Steph le pide a Pip que le dé una coartada falsa. Esa mentira podría proteger a la familia de Steph, pero también podría poner en peligro todo lo que Pip tanto ha luchado por reconstruir.\n\nUna mentira puede salvar su amistad o destruir la vida de las dos.",
+    "sinopsis_fuente_url": "https://www.amazon.es/dp/1036755541",
+    "sinopsis_tipo": "extracto_editorial",
     "slug": "solo-una-mentira-9781036755546",
     "titulo": "Solo una mentira"
   },
@@ -26770,7 +27318,7 @@
         "url": "https://www.amazon.es/dp/B0GHQM1XQW?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8498164192",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8498164192",
     "id": "isbn-9788498164190",
@@ -26957,12 +27505,16 @@
         "url": "https://www.amazon.es/dp/B0HNDD1N43?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2026-12-23",
+        "fecha_verificacion": "2026-12-25",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0F7LF6PK7",
+        "precio_centimos": 854,
         "url": "https://www.amazon.es/dp/B0F7LF6PK7?tag=davidporto-21"
       }
     ],
+    "formatos_en_suscripcion": {
+      "ebook": "2026-12-25"
+    },
     "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8415955162",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8415955162",
@@ -26977,7 +27529,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51oNdvMxxlL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788415955160.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2026-12-24",
+    "precios_amazon_revision": "2026-12-25",
     "pvp_centimos": 1750,
     "pvp_fecha_verificacion": "2026-12-23",
     "resenas": [
@@ -27003,7 +27555,8 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Infantil > Cómics y novelas gráficas > Ficción"
+      "Infantil > Cómics y novelas gráficas > Ficción",
+      "Infantil > Cómics y novelas gráficas > Manga"
     ],
     "descripcion_breve": "Capitán Tsubasa nº 12/21 (Manga Kodomo), de Yoichi Takahashi. Edición de Planeta Cómic en castellano, en tapa blanda. Consta de 328 páginas. La editorial la incluye en cómic y novela gráfica, infantil. Publicación editorial: 22 de febrero de 2023.",
     "descripcion_original_confirmada": true,
@@ -27032,7 +27585,7 @@
         "url": "https://www.amazon.es/dp/B0CNW8RWV8?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8411403033",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8411403033",
     "id": "isbn-9788411403030",
@@ -27257,8 +27810,17 @@
       "Edith Wharton"
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "categorias_amazon": [
+      "Literatura y ficción > Ficción por género"
+    ],
     "descripcion_breve": "La casa de la alegría | Edith Wharton | Colección Novelas Eternas, de Edith Wharton. Edición de RBA Coleccionables en castellano, en tapa dura. Consta de 336 páginas. La editorial la incluye en novela histórica, romance. Publicación editorial: 23 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      15.5,
+      2.5,
+      23.2
+    ],
+    "duracion_audiolibro_min": 796,
     "edicion": "Tapa dura · RBA Coleccionables",
     "editorial": "RBA Coleccionables",
     "editorial_catalogo_slug": "rba-coleccionables",
@@ -27269,19 +27831,60 @@
     "formato_edicion": "tapa-dura",
     "formatos_compra": [
       {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/B09V8TVWPC",
+        "url": "https://www.amazon.es/dp/B09V8TVWPC?tag=davidporto-21"
+      },
+      {
         "fecha_verificacion": "2026-12-23",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/B0HTK8SCN9",
         "precio_centimos": 999,
         "url": "https://www.amazon.es/dp/B0HTK8SCN9?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B0FMXPFCF8",
+        "url": "https://www.amazon.es/dp/B0FMXPFCF8?tag=davidporto-21"
+      },
+      {
+        "fecha_verificacion": "2026-12-25",
+        "formato": "audiolibro",
+        "fuente_url": "https://www.amazon.es/dp/B09T6QTPJW",
+        "precio_centimos": 1799,
+        "url": "https://www.amazon.es/dp/B09T6QTPJW?tag=davidporto-21"
       }
     ],
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HTK8SCN9",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HTK8SCN9",
     "id": "isbn-9788413292328",
     "idioma": "es",
     "isbn13": "9788413292328",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 224441
+        },
+        {
+          "categoria": "Romance histórico",
+          "puesto": 3259
+        },
+        {
+          "categoria": "Ficción por género",
+          "puesto": 10382
+        }
+      ]
+    },
+    "narradores": [
+      "José Luis Espina"
+    ],
     "numero_paginas": 336,
+    "peso_g": 525,
     "portada_alto": 500,
     "portada_ancho": 500,
     "portada_edicion_verificada": true,
@@ -27289,7 +27892,25 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/510vGiIw4dL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788413292328.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2026-12-23",
+    "portadas_formato": {
+      "audiolibro": {
+        "alto": 800,
+        "ancho": 800,
+        "asin": "B09T6QTPJW",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/A1Y07pzCsKL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9788413292328-audiolibro-vdbb71539.webp"
+      },
+      "ebook": {
+        "alto": 1280,
+        "ancho": 800,
+        "asin": "B0FMXPFCF8",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/91Ee2t+yzGL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9788413292328-ebook-v47f65e71.webp"
+      }
+    },
+    "precios_amazon_revision": "2026-12-25",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-23",
@@ -27440,6 +28061,11 @@
     ],
     "descripcion_breve": "La magia que vivía en mí: La historia de una niña y el rey del corral, de Gabriela Aguirre. Edición de WAS Editorial en castellano, en tapa dura. Consta de 76 páginas. La editorial la incluye en relatos. Publicación editorial: 1 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      15.84,
+      0.94,
+      23.46
+    ],
     "edicion": "Tapa dura · WAS Editorial",
     "editorial": "WAS Editorial",
     "estado": "publicado",
@@ -27463,13 +28089,14 @@
         "url": "https://www.amazon.es/dp/B0HTKGVCFD?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/9689795228",
     "fuente_publicacion_url": "https://www.amazon.es/dp/9689795228",
     "id": "isbn-9789689795223",
     "idioma": "es",
     "isbn13": "9789689795223",
     "numero_paginas": 76,
+    "peso_g": 168,
     "portada_alto": 500,
     "portada_ancho": 335,
     "portada_edicion_verificada": true,
@@ -27477,6 +28104,16 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41fJOvm2QgL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9789689795223.webp",
     "portada_sustituida": true,
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1113,
+        "ancho": 800,
+        "asin": "B0HTKGVCFD",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/81OJiIF+TTL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9789689795223-ebook-v000f186b.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-24",
     "resenas": [
       {
@@ -27485,6 +28122,10 @@
         "url": "https://www.goodreads.com/search?q=9789689795223"
       }
     ],
+    "sinopsis_breve": "Entre caballos, aventuras y experiencias de la infancia, una pequeña niña descubrirá que la magia no se encuentra en los lugares extraordinarios, sino dentro…",
+    "sinopsis_completa": "Entre caballos, aventuras y experiencias de la infancia, una pequeña niña descubrirá que la magia no se encuentra en los lugares extraordinarios, sino dentro de ella misma.\n\nEs una historia llena de imaginación, valentía y amor que le recordará a cada niña que los sueños más grandes comienzan en el corazón.\n\nLa gran aventura comienza cuando t e atreves a creer en tus sueños.",
+    "sinopsis_fuente_url": "https://www.amazon.es/dp/9689795228",
+    "sinopsis_tipo": "extracto_editorial",
     "slug": "la-magia-que-vivia-en-mi-la-historia-de-una-nina-y-el-rey-del-corral-9789689795223",
     "titulo": "La magia que vivía en mí: La historia de una niña y el rey del corral"
   },
@@ -27500,6 +28141,11 @@
     ],
     "descripcion_breve": "El niño y la niña: (poemas), de Lara Otero Romero. Edición de Astrum Editorial en castellano, en tapa blanda. Consta de 126 páginas. La editorial la incluye en poesía. Publicación editorial: 29 de noviembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      12.7,
+      0.76,
+      20.32
+    ],
     "edicion": "Tapa blanda · Astrum Editorial",
     "editorial": "Astrum Editorial",
     "estado": "publicado",
@@ -27516,13 +28162,27 @@
         "url": "https://www.amazon.es/dp/6597040465?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-23",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/6597040465",
     "fuente_publicacion_url": "https://www.amazon.es/dp/6597040465",
     "id": "isbn-9786597040469",
     "idioma": "es",
     "isbn13": "9786597040469",
+    "mas_vendidos_amazon": {
+      "fecha": "2026-12-25",
+      "puestos": [
+        {
+          "categoria": "Libros",
+          "puesto": 258370
+        },
+        {
+          "categoria": "Poesía de autoras",
+          "puesto": 297
+        }
+      ]
+    },
     "numero_paginas": 126,
+    "peso_g": 195,
     "portada_alto": 500,
     "portada_ancho": 313,
     "portada_edicion_verificada": true,
@@ -27538,6 +28198,10 @@
         "url": "https://www.goodreads.com/search?q=9786597040469"
       }
     ],
+    "sinopsis_breve": "El niño y la niña reúne poemas que Lara Otero Romero escribió a lo largo de varios años. Entre recuerdos de infancia, vínculos familiares…",
+    "sinopsis_completa": "El niño y la niña reúne poemas que Lara Otero Romero escribió a lo largo de varios años. Entre recuerdos de infancia, vínculos familiares y escenas cotidianas, la autora se detiene en el amor, la pérdida y el paso del tiempo. En sus versos, una imagen sencilla o un gesto familiar bastan para devolverle presencia a lo que parecía olvidado.\n\nUn poemario íntimo para leer despacio y volver a los versos que nos traen a la memoria algo propio.",
+    "sinopsis_fuente_url": "https://www.amazon.es/dp/6597040465",
+    "sinopsis_tipo": "extracto_editorial",
     "slug": "el-nino-y-la-nina-poemas-9786597040469",
     "titulo": "El niño y la niña: (poemas)"
   },
@@ -27553,6 +28217,11 @@
     ],
     "descripcion_breve": "La enseñanza escolar y el desarrollo psíquico: Investigación psicológica teórica y experimental. Con una introducción crítica, de Vasili Davídov. Edición de Editorial Progreso en castellano, en tapa blanda. Consta de 340 páginas. La editorial la incluye en ensayo. Publicación editorial: 28 de noviembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      15.49,
+      2.16,
+      23.5
+    ],
     "edicion": "Tapa blanda · Editorial Progreso",
     "editorial": "Editorial Progreso",
     "estado": "publicado",
@@ -27576,13 +28245,14 @@
         "url": "https://www.amazon.es/dp/B0HMS1C3YM?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/5010152541",
     "fuente_publicacion_url": "https://www.amazon.es/dp/5010152541",
     "id": "isbn-9785010152543",
     "idioma": "es",
     "isbn13": "9785010152543",
     "numero_paginas": 340,
+    "peso_g": 579,
     "portada_alto": 500,
     "portada_ancho": 330,
     "portada_edicion_verificada": true,
@@ -27590,6 +28260,16 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41aAIwldJCL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9785010152543.webp",
     "portada_sustituida": true,
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1280,
+        "ancho": 800,
+        "asin": "B0HMS1C3YM",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/71AHa9br5gL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9785010152543-ebook-v08878e4b.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-24",
     "resenas": [
       {
@@ -27598,6 +28278,10 @@
         "url": "https://www.goodreads.com/search?q=9785010152543"
       }
     ],
+    "sinopsis_breve": "¿Puede la escuela desarrollar el pensamiento de los niños, y no sólo transmitirles conocimientos? Vasili Davídov, discípulo de la escuela de Vigotski, responde a…",
+    "sinopsis_completa": "¿Puede la escuela desarrollar el pensamiento de los niños, y no sólo transmitirles conocimientos? Vasili Davídov, discípulo de la escuela de Vigotski, responde a esta pregunta con una investigación teórica y experimental de largo aliento. Contrapone el pensamiento empírico que cultiva la escuela tradicional al pensamiento teórico, y apoya su análisis en la lógica dialéctica. Expone después su teoría de la actividad de estudio y los programas experimentales de idioma ruso, matemáticas y artes plásticas. Un apéndice examina las ideas de Vigotski, Leóntiev y Luria. Editorial Progreso, Moscú, 1988, serie Biblioteca de psicología soviética; traducción de Marta Shuare. Esta edición se abre con una introducción crítica de Dmitry Chasovennikov que sitúa el libro en su tiempo.",
+    "sinopsis_fuente_url": "https://www.amazon.es/dp/5010152541",
+    "sinopsis_tipo": "extracto_editorial",
     "slug": "la-ensenanza-escolar-y-el-desarrollo-psiquico-investigacion-psicologica-teo-9785010152543",
     "titulo": "La enseñanza escolar y el desarrollo psíquico: Investigación psicológica teórica y experimental. Con una introducción crítica"
   },
@@ -27667,6 +28351,11 @@
     ],
     "descripcion_breve": "Comunicación No Verbal Médica: La ciencia del rapport clínico para construir confianza y conexión., de Diego Canaval. Edición de Canaval Caicedo, Diego Fernando en castellano, en tapa blanda. Consta de 296 páginas. La editorial la incluye en ciencia. Publicación editorial: 2 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
+    "dimensiones_cm": [
+      16.99,
+      1.88,
+      23.5
+    ],
     "edicion": "Tapa blanda · Canaval Caicedo, Diego Fernando",
     "editorial": "Canaval Caicedo, Diego Fernando",
     "estado": "publicado",
@@ -27689,13 +28378,14 @@
         "url": "https://www.amazon.es/dp/B0HS38QJ44?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/6280276511",
     "fuente_publicacion_url": "https://www.amazon.es/dp/6280276511",
     "id": "isbn-9786280276519",
     "idioma": "es",
     "isbn13": "9786280276519",
     "numero_paginas": 296,
+    "peso_g": 581,
     "portada_alto": 500,
     "portada_ancho": 362,
     "portada_edicion_verificada": true,
@@ -27703,6 +28393,16 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41YwiLv-I9L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9786280276519.webp",
     "portada_sustituida": true,
+    "portadas_formato": {
+      "ebook": {
+        "alto": 1106,
+        "ancho": 800,
+        "asin": "B0HS38QJ44",
+        "fecha": "2026-12-25",
+        "fuente_url": "https://m.media-amazon.com/images/I/81avmQIl2FL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9786280276519-ebook-v23122a81.webp"
+      }
+    },
     "precios_amazon_revision": "2026-12-24",
     "resenas": [
       {
@@ -27711,6 +28411,10 @@
         "url": "https://www.goodreads.com/search?q=9786280276519"
       }
     ],
+    "sinopsis_breve": "Una mirada, un gesto, una postura o un silencio pueden cambiar la manera en que un paciente experimenta la atención médica. En un entorno…",
+    "sinopsis_completa": "La consulta comienza mucho antes de que se pronuncie la primera palabra.\n\nUna mirada, un gesto, una postura o un silencio pueden cambiar la manera en que un paciente experimenta la atención médica. En un entorno donde cada palabra importa, lo que el profesional comunica sin hablar merece la misma atención.\n\n¿Cuánto de la confianza entre un profesional de la salud y su paciente se construye sin palabras?\n\nEn Comunicación No Verbal Médica, Diego Canaval explora una dimensión esencial y frecuentemente inadvertida del encuentro clínico: la comunicación que ocurre a través del cuerpo, la voz, el espacio, el tiempo y la presencia.\n\nA partir de investigaciones científicas, observación del comportamiento humano y experiencias en entornos hospitalarios, esta obra ofrece una mirada rigurosa y profundamente humana sobre el rapport clínico, la construcción de confianza y los desafíos de la comunicación asistencial.\n\nEl lector descubrirá cómo intervienen las señales no verbales en la escucha, la relación terapéutica, las conversaciones difíciles y la comunicación de malas noticias. No se trata de descifrar gestos mediante fórmulas universales, sino de comprender el comportamiento en su contexto y desarrollar una presencia profesional más consciente.\n\nDirigido a médicos, enfermeros, estudiantes y demás profesionales de la salud, este libro invita a reconocer una dimensión del cuidado que ninguna tecnología puede reemplazar por completo: la calidad humana del encuentro entre dos personas.\n\nPorque en medicina, no solo importa lo que se hace o lo que se dice, sino también cómo se está presente.\n\nUna obra pionera en Latinoamérica dedicada íntegramente a la comunicación no verbal aplicada a la práctica médica.",
+    "sinopsis_fuente_url": "https://www.amazon.es/dp/6280276511",
+    "sinopsis_tipo": "extracto_editorial",
     "slug": "comunicacion-no-verbal-medica-la-ciencia-del-rapport-clinico-para-construir-9786280276519",
     "titulo": "Comunicación No Verbal Médica: La ciencia del rapport clínico para construir confianza y conexión."
   },
@@ -27835,7 +28539,10 @@
         "url": "https://www.amazon.es/dp/B0FMBLJQB6?tag=davidporto-21"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-24",
+    "formatos_en_suscripcion": {
+      "ebook": "2026-12-25"
+    },
+    "formatos_pagina_buscados": "2026-12-25",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8411262529",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8411262529",
     "id": "isbn-9788411262521",
@@ -28133,7 +28840,7 @@
         "url": "https://www.amazon.es/dp/B0HBPKN251?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
-    "formatos_pagina_buscados": "2026-12-25",
+    "formatos_pagina_buscados": "2026-12-24",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0HBPKN251",
     "fuente_edad_url": "https://www.amazon.es/dp/B0HBPKN251",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0HBPKN251",
