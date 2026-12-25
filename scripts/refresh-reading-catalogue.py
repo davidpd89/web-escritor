@@ -189,6 +189,97 @@ def bot_identity(root=ROOT):
     git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com', root=root)
 
 
+def arbol_de_fuentes(root=ROOT):
+    """Árbol git de HEAD con los datos fuente que hay ahora en disco. Usa un índice temporal: ni HEAD ni el índice
+    real cambian."""
+    # Todas las fuentes, también las que ya no están en disco: `preparar` omite las que nunca existieron y
+    # registra el borrado de las versionadas (GPT r25-08: filtrar por `exists()` dejaba viva la versión borrada).
+    index = root / git('rev-parse', '--git-path', 'checkpoint-index', root=root).decode().strip()
+    env = {**os.environ, 'GIT_INDEX_FILE': str(index)}
+    try:
+        subprocess.run(['git', 'read-tree', 'HEAD'], cwd=root, check=True, capture_output=True, env=env)
+        git_estado.preparar(root, list(SOURCE_PATHS), env=env)
+        return subprocess.run(['git', 'write-tree'], cwd=root, check=True, capture_output=True, text=True, env=env).stdout.strip()
+    finally:
+        index.unlink(missing_ok=True)
+
+
+def sumar(branch, root=ROOT, skipped=None):
+    """Añade otro punto de guardado a los datos que ya hay en el árbol, sin perder ninguno.
+
+    Lo acumulado hace el papel de main: si los dos traen el mismo libro, gana el que ya estaba. Devuelve las altas que
+    aporta, o None si no aporta nada (todo está ya en main o en lo acumulado)."""
+    from reading_source_recovery import recover
+    git('fetch', '--quiet', 'origin', f'+refs/heads/{branch}:refs/remotes/origin/{branch}', root=root)
+    head = git('rev-parse', 'origin/' + branch, root=root).decode().strip()
+    base = git('merge-base', 'HEAD', head, root=root).decode().strip()
+    bot_identity(root)
+    acumulado = git('commit-tree', arbol_de_fuentes(root), '-p', 'HEAD', '-m', 'Datos acumulados', root=root).decode().strip()
+    return recover(root, head, base, acumulado, skipped)
+
+
+class SinTiempo(Exception):
+    """No cabe trasladar ningún punto de guardado en lo que queda de job."""
+
+
+def reunir_guardados(day, root=ROOT):
+    """Todos los puntos de guardado en una sola carga: (altas, rama que los contiene) o None si no queda ninguno.
+
+    Hasta el 25/12 cada carga recogía uno y las comprobaciones de todo el catálogo (más de una hora) cuestan lo mismo
+    con 60 libros que con 700: ese día había 735 libros preparados esperando en diez ramas. Del más nuevo al más
+    antiguo, para que de un libro repetido quede el dato más reciente. Un punto que no se puede trasladar se aparta con
+    su issue y no se lleva lo de los demás; las ramas solo se borran cuando su contenido está a salvo en otra."""
+    altas, usados = [], []
+    for saved in reversed(checkpoints(root=root)):
+        if sin_tiempo_para_trasladar(saved):
+            if not usados:
+                raise SinTiempo(saved)
+            break  # lo reunido sigue adelante; el resto conserva su rama para la siguiente carga
+        antes = git_estado.foto(root, *SOURCE_PATHS) if usados else None
+        skipped = []
+        try:
+            nuevas = (sumar if usados else carry)(saved, root=root, skipped=skipped)
+        except Exception as exc:  # noqa: BLE001
+            report_stuck(saved, exc, root=root)  # deja el árbol en HEAD
+            if usados:
+                git_estado.restaurar(root, antes, *SOURCE_PATHS)
+            continue
+        if skipped and report_skipped(saved, skipped, root=root) is None:
+            # Sin copia de las apartadas no se publica (eso borraría el punto de guardado): se reintenta mañana.
+            if usados:
+                git_estado.restaurar(root, antes, *SOURCE_PATHS)
+            else:
+                git('reset', '--quiet', '--hard', root=root)
+                git('clean', '--quiet', '-fd', root=root)
+            continue
+        if nuevas is None:
+            print(f'{saved}: ya está en main o en un punto más reciente; se descarta', flush=True)
+            if usados:
+                usados.append(saved)  # puede estar solo en lo reunido: se borra cuando eso esté guardado
+            else:
+                drop_checkpoint(saved, root=root)
+            continue
+        print(f'Datos de {saved} recuperados sin nueva consulta: {len(nuevas)} libros nuevos', flush=True)
+        altas += [b for b in nuevas if b not in altas]
+        usados.append(saved)
+    if not usados:
+        return None
+    destino = usados[0]
+    if len(usados) == 1:
+        return altas, destino
+    # Se reescribe el más nuevo con todo: si la carga se corta después, la siguiente parte de una sola rama.
+    try:
+        cover_store.reconcile_local(root)
+        save_checkpoint(day, root=root, branch=destino)
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::warning::Los {len(usados)} puntos de guardado siguen en sus ramas ({type(exc).__name__}: {exc})', flush=True)
+        return altas, destino
+    for saved in usados[1:]:
+        drop_checkpoint(saved, root=root)
+    print(f'{len(usados)} puntos de guardado reunidos en {destino}: {len(altas)} libros nuevos', flush=True)
+    return altas, destino
+
+
 def save_checkpoint(day, root=ROOT, branch=None):
     """Sube a una rama propia los datos fuente recién consultados, antes de construir páginas y de las pruebas.
 
@@ -200,17 +291,7 @@ def save_checkpoint(day, root=ROOT, branch=None):
     # El punto de guardado registra portadas del almacén externo: sus bytes se suben antes, o una ejecución
     # posterior podría publicar el catálogo con portadas que no existen (Codex #1495). Sin almacén: no-op.
     cover_store.flush('Portadas de la carga ' + day, root)
-    # Todas las fuentes, también las que ya no están en disco: `preparar` omite las que nunca existieron y
-    # registra el borrado de las versionadas (GPT r25-08: filtrar por `exists()` dejaba viva la versión borrada).
-    paths = list(SOURCE_PATHS)
-    index = root / git('rev-parse', '--git-path', 'checkpoint-index', root=root).decode().strip()
-    env = {**os.environ, 'GIT_INDEX_FILE': str(index)}
-    try:
-        subprocess.run(['git', 'read-tree', 'HEAD'], cwd=root, check=True, capture_output=True, env=env)
-        git_estado.preparar(root, paths, env=env)
-        tree = subprocess.run(['git', 'write-tree'], cwd=root, check=True, capture_output=True, text=True, env=env).stdout.strip()
-    finally:
-        index.unlink(missing_ok=True)
+    tree = arbol_de_fuentes(root)
     if tree == git('rev-parse', 'HEAD^{tree}', root=root).decode().strip():
         return None
     bot_identity(root)
@@ -599,33 +680,19 @@ def refresh(*, publish=False):
                                          'esta propuesta y su rama como referencia; el escritor vuelve a consultar las fuentes.')
     if publish and not heredado:
         # Una ejecución anterior consultó y no llegó a abrir PR: se publica eso, sin consultar de nuevo.
-        for saved in checkpoints():
-            if sin_tiempo_para_trasladar(saved):
-                return
-            skipped = []
-            try:
-                carried = carry(saved, skipped=skipped)
-            except Exception as exc:  # noqa: BLE001
-                report_stuck(saved, exc)
-                continue
-            if skipped and report_skipped(saved, skipped) is None:
-                # Sin copia de las apartadas no se publica (eso borraría el punto de guardado): se reintenta mañana.
-                git('reset', '--quiet', '--hard')
-                git('clean', '--quiet', '-fd')
-                continue
-            if carried is None:
-                print(f'{saved}: ya está en main; se descarta', flush=True)
-                drop_checkpoint(saved)
-                continue
-            print(f'Datos de {saved} recuperados sin nueva consulta: {len(carried)} libros nuevos', flush=True)
+        try:
+            reunido = reunir_guardados(datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat())
+        except SinTiempo:
+            return  # sin_tiempo_para_trasladar ya dejó la cadena encargada
+        if reunido:
+            carried, saved = reunido
             motivo = motivo_para_consultar(saved, carried, ahora_utc())
-            if motivo:
-                heredado = {'new_books': carried, 'consumed': saved}
-                anunciar_consulta(saved, motivo)
-                break
-            # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
-            chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
-            return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}}, checkpoint=saved)
+            if not motivo:
+                # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
+                chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
+                return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}}, checkpoint=saved)
+            heredado = {'new_books': carried, 'consumed': saved}
+            anunciar_consulta(saved, motivo)
     # Con datos recuperados de otra carga, sinopsis, autores y sellos reservan una vuelta de montaje más: con la reserva
     # de una sola, la segunda vuelta no cabía y la carga se aplazaba noche tras noche (21→23/12, 7 ramas sin montar).
     RESERVA['extra'] = CICLO_CI_PR if heredado else 0
