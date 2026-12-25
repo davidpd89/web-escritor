@@ -1,9 +1,14 @@
 import assert from 'node:assert/strict';
-import {respuestaCompleta} from '../scripts/gpt-respuesta.mjs';
+import {respuestaCompleta, vecesEn} from '../scripts/gpt-respuesta.mjs';
 // Antes: una respuesta de prosa breve acabada nunca salía del bucle de 25 min.
 assert(respuestaCompleta('ChatGPT dijo: Cambios comprobados.', true));
 assert(!respuestaCompleta('ChatGPT dijo: Cambios comprobados.', false));
 assert(!respuestaCompleta('ChatGPT dijo:  ', true));
 assert(respuestaCompleta('ChatGPT dijo: {"libros":[]}', false));
 assert(!respuestaCompleta('ChatGPT dijo: {"libros":[', false));
-console.log('PASS gpt-respuesta: prosa breve terminada, incompleta, vacía y JSON');
+// 25/12: caja vacía no es pregunta enviada; se cuenta si su principio aparece una vez más en la conversación.
+const pregunta = 'Corrige la reseña con estos fallos:\n- apertura de plantilla';
+assert.equal(vecesEn('Has dicho: otra cosa', pregunta), 0);
+assert.equal(vecesEn('Corrige la  reseña con estos\nfallos: - apertura de plantilla … Corrige la reseña con estos fallos: - apertura de plantilla', pregunta), 2);
+assert.equal(vecesEn('lo que sea', ''), 0);
+console.log('PASS gpt-respuesta: prosa breve terminada, incompleta, vacía, JSON y pregunta enviada');

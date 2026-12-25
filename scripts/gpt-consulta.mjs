@@ -2,7 +2,7 @@ import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
-import { respuestaCompleta } from './gpt-respuesta.mjs';
+import { respuestaCompleta, vecesEn } from './gpt-respuesta.mjs';
 // Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Búsqueda web siempre; el modo, por proceso.
 // La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
@@ -79,24 +79,42 @@ const ahora = await s.getAttribute('aria-valuenow');
 const destino = await s.getAttribute(MODO === 'high' ? 'aria-valuemax' : 'aria-valuemin');
 await page.keyboard.press('Escape'); await page.waitForTimeout(500);
 if (ahora !== destino) { console.error('No se pudo poner ' + MODO); await cerrar(2); }
-const PREFIJO = 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo. Responde solo en este chat: no publiques ni modifiques nada en GitHub ni en otros servicios (comentarios, issues, PR, ramas), aunque el texto nombre una URL o una mención.\n\n';
+// GPT_REDACTOR=1: encargo cerrado con su propio material (las reseñas). Pedirle además que busque en internet, cite
+// enlaces y dé pasos y código contradice el encargo y lo alarga.
+const PREFIJO = process.env.GPT_REDACTOR === '1' ? '' : 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo. Responde solo en este chat: no publiques ni modifiques nada en GitHub ni en otros servicios (comentarios, issues, PR, ramas), aunque el texto nombre una URL o una mención.\n\n';
 const box = page.locator('[contenteditable=true], textarea').first();
-await box.click();
-await page.keyboard.insertText(PREFIJO + PREGUNTA);
-await page.waitForTimeout(500);
-const hayRespuesta = async () => (await page.locator('main').last().innerText().catch(() => '')).split('ChatGPT dijo:').length - 1;
-const previas = await hayRespuesta();
+const enMain = async () => (await page.locator('main').last().innerText().catch(() => '')).replace(/\s+/g, ' ');
+const hayRespuesta = async () => (await enMain()).split('ChatGPT dijo:').length - 1;
 // En la UI real este control se llama «Copiar» (sin data-testid), distinto de «Copiar mensaje» del usuario.
 const respuestasTerminadas = page.getByRole('button', {name: /^(Copiar|Copy)$/});
-const terminadasAntes = await respuestasTerminadas.count();
 const ocupados = page.locator('[data-testid="stop-button"], button[aria-label*="Detener"], button[aria-label*="Stop"]');
-await page.keyboard.press('Enter');
-await page.waitForTimeout(8000);
-// Enter se pierde a veces con la máquina cargada: si el texto sigue en la caja, se pulsa el botón de enviar.
-if ((await box.innerText().catch(() => '')).trim() && !(await ocupados.count())) {
-  await page.locator('[data-testid="send-button"], button[aria-label*="Enviar"]').first().click({timeout: 15000});
+const COMPLETA = PREFIJO + PREGUNTA;
+if (process.argv[2]) await respuestasTerminadas.last().waitFor({timeout: 30000}).catch(() => {});  // historial ya pintado
+let previas = 0, terminadasAntes = 0, veces = 0, enviada = false;
+// 25/12: al seguir una conversación, la página terminaba de cargar mientras se escribía y vaciaba la caja. «Caja vacía»
+// se tomaba por «enviada» y se esperaban 25 min a una respuesta imposible. Enviada es que la pregunta se ve en el chat
+// (o que ya contesta); si no, se escribe otra vez, y a la tercera se falla rápido.
+for (let intento = 1; intento <= 3 && !enviada; intento++) {
+  previas = await hayRespuesta(); terminadasAntes = await respuestasTerminadas.count();
+  veces = vecesEn(await enMain(), COMPLETA);
+  await box.click();
+  await page.keyboard.press('Control+A');
+  await page.keyboard.insertText(COMPLETA);
+  await page.waitForTimeout(500);
+  await page.keyboard.press('Enter');
   await page.waitForTimeout(8000);
+  // Enter se pierde a veces con la máquina cargada: si el texto sigue en la caja, se pulsa el botón de enviar.
+  if ((await box.innerText().catch(() => '')).trim() && !(await ocupados.count())) {
+    await page.locator('[data-testid="send-button"], button[aria-label*="Enviar"]').first().click({timeout: 15000}).catch(() => {});
+  }
+  for (let i = 0; i < 10 && !enviada; i++) {
+    const vacia = !(await box.innerText().catch(() => '')).trim();  // la caja también cuenta como texto de la página
+    enviada = await ocupados.count() > 0 || await hayRespuesta() > previas || (vacia && vecesEn(await enMain(), COMPLETA) > veces);
+    if (!enviada) await page.waitForTimeout(2000);
+  }
+  if (!enviada) console.error(`la pregunta no llegó al chat (${intento}/3)`, page.url());
 }
+if (!enviada) await cerrar(6);
 // Sin «ChatGPT dijo:» nuevo no hay respuesta: slice(-1) devolvía el último carácter de la página como si lo fuera.
 const recorte = (t) => t.split('ChatGPT dijo:').length - 1 > previas ? t.slice(t.lastIndexOf('ChatGPT dijo:')) : '';
 // Espera real: la respuesta tras el último «ChatGPT dijo:» debe existir y no crecer durante 40 s (máx. 25 min).

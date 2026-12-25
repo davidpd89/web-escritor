@@ -120,7 +120,10 @@ FICHA_FUENTE = re.compile(
     r'\b(?:en|este|nuestro) cat[aá]logo\b|\bcat[aá]logo (?:no )?(?:recoge|registra|incluye|muestra|indica)\b|'
     r'\bentre los formatos disponibles\b|\b(?:no )?(?:constan?|figuran?|registra) (?:kindle|tapa|audiolibro|otras|variantes|ediciones)\b|'
     r'\b(?:único formato|formato|edición|presentación|opción) registrad[oa]\b|\búnica (?:edición|opción) registrada\b|'
-    r'\bcatalogad[oa]s? en la web\b', re.I)
+    r'\bcatalogad[oa]s? en la web\b|'
+    # 25/12: «la diferencia documentada es…», «la información editorial confirma…, aunque no especifica…».
+    r'\b(?:diferencia|rasgo|dato|coincidencia) (?:documentad[oa]|verificable|comprobable)s?\b|'
+    r'\b(?:la|su) (?:información|presentación|descripción) editorial\b', re.I)
 FECHA_ISO = re.compile(r'\b(?:19|20)\d\d-\d\d-\d\d\b')
 MOVIL_PLANTILLA = re.compile(r'\bse lleva (?:entero )?en el m[oó]vil\b', re.I)
 # 25/12: «De 9 a 12 años, Laura Moreno pasa de fan a…» cuenta la trama y parece la edad de Laura: «Para quién es» tiene
