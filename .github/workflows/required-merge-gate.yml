@@ -594,9 +594,17 @@ jobs:
   public-artifact-contract:
     name: public-artifact-contract
     needs: construir
+    # Es el check obligatorio del ruleset y GitHub da por aprobado un obligatorio saltado: el 25/12 #3136 entró en main
+    # con «Construir generados» en rojo (obra duplicada) porque este job se saltaba. Con `always()` sale rojo.
+    if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Exigir la construcción de los generados
+        env:
+          CONSTRUIR: ${{ needs.construir.result }}
+        run: test "$CONSTRUIR" = success
+
       - name: Checkout
         uses: actions/checkout@v7
         with:
