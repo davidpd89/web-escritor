@@ -4,6 +4,7 @@ import gzip
 import html
 import http.client
 import json
+import os
 import re
 import time
 import zlib
@@ -1042,9 +1043,11 @@ def cover_taken(root,path,image):
         return True
     if not folder.is_dir():
         return False
-    for other in folder.iterdir():
-        if other!=path and not other.name.endswith('-320.webp') and other.is_file() and other.stat().st_size==len(image) and other.read_bytes()==image:
-            return True
+    with os.scandir(folder) as entries:  # el tamaño viene en el listado: sin un stat por portada de la carpeta
+        for other in entries:
+            if other.name!=path.name and not other.name.endswith('-320.webp') and other.is_file() \
+                    and other.stat().st_size==len(image) and (folder/other.name).read_bytes()==image:
+                return True
     return False
 
 
@@ -1280,27 +1283,40 @@ def format_cover_path(book,fmt):
 VERSION_SUFFIX=re.compile(r'-v[0-9a-f]{8}$')
 
 
+def format_covers_due(book,record):
+    """[(formato, lectura, url por bajar)] de las portadas de Kindle y audiolibro que el libro no tiene aún; url None si
+    la ficha no trae imagen o es la general."""
+    seen=record.get('portadas_formato')
+    if not isinstance(seen,dict) or not book.get('portada_local') or generated_cover(book):
+        return []
+    out=[]
+    for fmt in FORMAT_COVER_FORMATS:
+        read=seen.get(fmt)
+        if not isinstance(read,dict) or not isinstance(read.get('asin'),str):
+            continue
+        url=read.get('url') if isinstance(read.get('url'),str) else None
+        mine=(book.get('portadas_formato') or {}).get(fmt)
+        mine=mine if isinstance(mine,dict) else {}
+        if mine.get('asin')==read['asin'] and (not url or cover_image_id(mine.get('fuente_url'))==cover_image_id(url)):
+            continue  # ya leída; una lectura sin imagen no borra la que ya tiene
+        out.append((fmt,read,url if url and cover_image_id(url)!=cover_image_id(book.get('portada_fuente_url')) else None))
+    return out
+
+
 def apply_format_covers(book,record,root,fetch_bytes,convert,day):
     """Lleva al libro la portada propia de Kindle y de audiolibro que leyó el lector (registro `portadas_formato`):
     `libro.portadas_formato[formato]` = {asin, portada_local, ancho, alto, fuente_url}; solo {asin} si la ficha de
     ese ASIN no trae portada o es la misma imagen que la general (la web usa entonces la general). Se descarga por el
     mismo camino que la general (fetch_bytes/convert de la carga) y se guarda en el almacén de portadas con nombre
     nuevo. Una descarga fallida no apunta nada: se reintenta en la siguiente carga. Devuelve cuántas portadas puso."""
-    seen=record.get('portadas_formato')
-    if not isinstance(seen,dict) or not book.get('portada_local') or generated_cover(book):
+    due=format_covers_due(book,record)
+    if not due:
         return 0
     current={k:v for k,v in (book.get('portadas_formato') or {}).items() if k in FORMAT_COVER_FORMATS and isinstance(v,dict)}
     added=0
-    for fmt in FORMAT_COVER_FORMATS:
-        read=seen.get(fmt)
-        if not isinstance(read,dict) or not isinstance(read.get('asin'),str):
-            continue
-        url=read.get('url') if isinstance(read.get('url'),str) else None
-        mine=current.get(fmt) or {}
-        if mine.get('asin')==read['asin'] and (not url or cover_image_id(mine.get('fuente_url'))==cover_image_id(url)):
-            continue  # ya leída; una lectura sin imagen no borra la que ya tiene
+    for fmt,read,url in due:
         entry={'asin':read['asin']}
-        if url and cover_image_id(url)!=cover_image_id(book.get('portada_fuente_url')):
+        if url:
             try:
                 image,small,dimensions=convert(fetch_bytes(url))
             except Exception:  # noqa: BLE001 - marcador, pequeña o caída: se reintenta en la siguiente carga

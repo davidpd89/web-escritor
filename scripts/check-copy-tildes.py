@@ -185,6 +185,8 @@ def surname_occurrence(text: str, m: re.Match) -> bool:
     Richmond» (biografía de Poe, #1980, 08/12). En español el gentilicio nunca va en mayúscula a mitad de frase."""
     if not (m.group().lower() in SURNAMES and m.group()[0].isupper() and not m.group().isupper()):
         return False
+    if AUTHORS_LIST_BEFORE.search(text[:m.start()]):
+        return True  # «Autores: Mateo Aleman.» en la descripción de una editorial; «Libros de Mateo Aleman…» en su ficha (25/12)
     before = MID_SENTENCE_BEFORE.search(text[:m.start()])
     if before and before.group(1).lower() not in FUNCTION_WORDS:
         return True  # «esposa Frances»; «Curso de Aleman» o «Aprende en Frances» siguen siendo idiomas
@@ -192,6 +194,7 @@ def surname_occurrence(text: str, m: re.Match) -> bool:
             and NAME_BEFORE.search(text[:m.start()]) is not None)
 
 
+AUTHORS_LIST_BEFORE = re.compile(r"(?:\bAutor(?:es|a)?:\s(?:[^:]*[\s,])?|^\s*Libros de\s(?:\S+\s){0,4})[^\W\d_a-zß-öø-ÿ][\w.'’-]*\s+$")
 MID_SENTENCE_BEFORE = re.compile(r"\b([a-zß-öø-ÿ][\w'’-]*)\s+$")
 FUNCTION_WORDS = {"a", "al", "de", "del", "en", "para", "por", "sobre", "con", "sin", "desde", "hacia", "y", "e", "o",
                   "u", "el", "la", "los", "las", "un", "una", "lo", "su", "sus", "que", "es", "como", "entre"}

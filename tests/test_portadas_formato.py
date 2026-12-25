@@ -145,6 +145,21 @@ class Carga(unittest.TestCase):
         self.assertTrue(market.generated_cover(self.book))
         self.assertEqual(self.aplicar({'ebook': {'asin': 'BKINDLE001', 'url': IMG.format('KindleImg1')}}), 0)
 
+    def test_en_paralelo_da_lo_mismo_y_una_caida_no_para_el_resto(self):
+        spec = importlib.util.spec_from_file_location('audit_portadas', ROOT / 'scripts/reading-amazon-audit.py')
+        audit = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(audit)
+        libros = []
+        for i in range(130):  # más de dos tandas
+            url = IMG.format('Rota1' if i == 7 else f'KindleImg{i}')
+            libros.append((dict(self.book, id=f'libro-{i}', portada_local=f'/assets/reading-covers/isbn-{i}.webp'),
+                           {'fecha': '2026-12-25', 'portadas_formato': {'ebook': {'asin': f'B{i:09}', 'url': url}}}))
+        self.assertEqual(audit.portadas_de_formato(libros, self.root, self.fetch_bytes, self.convert), 129)
+        self.assertNotIn('portadas_formato', libros[7][0])
+        self.assertTrue((self.root / libros[129][0]['portadas_formato']['ebook']['portada_local'].lstrip('/')).is_file())
+        self.assertEqual(audit.portadas_de_formato(libros, self.root, self.fetch_bytes, self.convert), 0)
+        self.assertEqual(len(self.bajadas), 131)  # la segunda vez solo reintenta la caída
+
 
 class Web(unittest.TestCase):
     def test_la_tarjeta_lleva_la_portada_de_cada_formato(self):

@@ -137,6 +137,12 @@ class AltaAutores(unittest.TestCase):
         self.assertEqual([a['nombre'] for a in autores['autores']], ['Autor de un libro'])
         self.assertEqual(len(autores['autores'][0]['fuentes']), 1)
 
+    def test_un_libro_en_borrador_no_crea_ficha_de_autor(self):
+        borrador = {**libro(9, ['Solo Borrador']), 'estado': 'borrador'}
+        autores = {'autores': []}
+        update_authors(autores, {'libros': [borrador]}, [borrador], HOY)
+        self.assertEqual(autores['autores'], [])
+
 
 class BiografiaPorQid(unittest.TestCase):
     def test_identidad_por_qid_sin_filtro_de_titulo_ni_ocupacion(self):

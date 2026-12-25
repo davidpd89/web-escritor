@@ -199,6 +199,12 @@ class Repartir(unittest.TestCase):
         self.assertEqual(bien, [*fijas, comodin])
         self.assertEqual(rw.errores_de_reglas('core', bien), [])
 
+    def test_una_url_retirada_redirige_desde_el_worker_que_la_atiende(self):
+        plan = {'nucleo': 'n', 'fragmentos': [{'worker': 'f', 'prefijos': ['recomendaciones/autores/a']}]}
+        a, b = '/recomendaciones/autores/ana/ /x/ 301', '/recomendaciones/autores/bea /x/ 301'
+        g = '/recomendaciones/generos/* /recomendaciones/ 301'
+        self.assertEqual(rw.reglas_por_worker([a, b, g], plan), {'f': [a], 'n': [b, g]})
+
     def test_las_reglas_reales_del_nucleo_caben(self):
         retiradas = json.loads(rw.AUTORES_RETIRADOS.read_text(encoding='utf-8'))['retiradas']
         vivas = {h.strip('/') + '/index.html' for r in retiradas for h in r.get('sustituidaPor', [])}
