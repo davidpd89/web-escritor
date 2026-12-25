@@ -113,6 +113,24 @@ def _sin_subtitulo_vacio(texto):
     return ''.join(trozos)
 
 
+def _sin_cola_suelta(texto):
+    """«…de Argenton,» → «…de Argenton»; «Libro II -» → «Libro II». Un guion pegado cierra un inciso: «-Poemas-» queda."""
+    fin = texto.rstrip()
+    while fin and (fin[-1] in ',;' or (fin[-1] in '-–—' and fin[:-1] != fin[:-1].rstrip())):
+        fin = fin[:-1].rstrip()
+    return fin if sum(c.isalnum() for c in fin) >= 2 else texto
+
+
+def sin_su_isbn(titulo, isbn):
+    """El título sin el ISBN del propio libro, que la fuente pega al final («… (Divulgación) - 9788490660690») o en medio
+    («Peregrinos de9788491657651 la esperanza», 25/12/2026). Otro número de 13 cifras no se toca."""
+    if not isinstance(isbn, str) or len(isbn) != 13 or isbn not in titulo:
+        return titulo
+    antes, _, despues = titulo.partition(isbn)
+    sin = f'{antes.rstrip()} {despues.lstrip()}'.strip().rstrip(' -–—:')
+    return sin if sum(c.isalpha() for c in sin) >= 2 else titulo
+
+
 def _sin_punto_suelto_final(texto):
     """«Las alas invisibles .» -> «Las alas invisibles»."""
     recortado = texto.rstrip()
@@ -123,10 +141,15 @@ def _sin_punto_suelto_final(texto):
     return sin if sin and sin != cuerpo else texto
 
 
+DOS_PUNTOS_REPETIDOS = re.compile(r':{2,}')  # «Errancias:: Prácticas artístico-pedagógicas» (25/12/2026, 14 fichas)
+
+
 def signos_sueltos(texto):
-    """Quita el subtítulo vacío y el espacio antes de «,» «;» o del punto final. Idempotente."""
-    texto = _sin_subtitulo_vacio(texto)
+    """Quita el subtítulo vacío, los «::», el espacio antes de «,» «;» o del punto final y la coma o el guion que quedan
+    colgando al final. Idempotente."""
+    texto = _sin_subtitulo_vacio(_sin_cola_suelta(DOS_PUNTOS_REPETIDOS.sub(':', texto)))
     texto = ESPACIO_ANTES_COMA.sub('', texto)
+    texto = _sin_cola_suelta(texto)
     return _sin_punto_suelto_final(texto).strip() or texto
 
 
@@ -134,11 +157,14 @@ def normalizar_titulo(book):
     titulo = book.get('titulo')
     if not isinstance(titulo, str) or not titulo.strip():
         return 0
-    limpio = signos_sueltos(texto_plano(titulo))
+    limpio = signos_sueltos(sin_su_isbn(texto_plano(titulo), book.get('isbn13')))
     if len(limpio) > 200:  # el contrato admite hasta 200
         # Primero se quita el subtítulo; si aun así no cabe, corte por palabra.
         principal = re.split(r'\s[:\-–—]\s|:\s', limpio, maxsplit=1)[0].strip()
         limpio = principal if 12 <= len(principal) <= TITULO_MAX else recortar(limpio, TITULO_MAX)
+    breve = book.get('descripcion_breve')
+    if limpio != titulo and isinstance(breve, str) and breve.startswith(titulo):  # la descripción abre con el título
+        book['descripcion_breve'] = limpio + breve[len(titulo):]
     return _set(book, 'titulo', limpio)
 
 
