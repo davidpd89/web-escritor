@@ -1,4 +1,23 @@
 {
   "schema_version": 1,
-  "reglas": []
+  "reglas": [
+    {
+      "regla": "portada-duplicada",
+      "ejemplo": "isbn-9788433974662: isbn-9788433974662: portada duplicada (igual que isbn-9791387600679)",
+      "veces": 1,
+      "desde": "2026-12-25"
+    },
+    {
+      "regla": "reparar_en_origen-mojibake-mojibake-en-sinopsis_breve",
+      "ejemplo": "isbn-9788413693613: isbn-9788413693613: reparar_en_origen mojibake: mojibake en sinopsis_breve",
+      "veces": 1,
+      "desde": "2026-12-25"
+    },
+    {
+      "regla": "sinopsis que empieza gritando",
+      "ejemplo": "isbn-9781506537139: isbn-9781506537139: contrato de datos sinopsis que empieza gritando: ENFRENTA TUS MIEDOS\"Si tienes miedos en tu vida y estos te detienen para seguir ",
+      "veces": 1,
+      "desde": "2026-12-25"
+    }
+  ]
 }
