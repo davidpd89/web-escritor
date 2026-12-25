@@ -92,6 +92,8 @@ De los libros relacionados solo se enlazan los que están en la web. Se añaden 
 3. Un libro que falla se aparta con su motivo y no para a los demás.
 4. Se abre la PR, se prueba una sola vez, se fusiona y se despliega.
 
+Una carga que se corta deja sus libros guardados en una rama `automation/reading-datos-*`. La siguiente recoge todas las que haya, las junta en una y las publica en un solo viaje: comprobar el catálogo cuesta más de una hora, con 60 libros o con 700. Si un libro está en varias, vale el dato más reciente.
+
 Si hay una carga esperando, los trabajos de autores y precios guardan lo suyo y le ceden el turno.
 
 Si el PC lleva más de 3 días sin subir fichas, la carga avisa y busca como antes.
@@ -103,6 +105,8 @@ El listado del día se compara con el anterior. Si en un libro publicado cambia 
 ## Fase 5. Textos
 
 La IA recibe la ficha guardada y escribe «para quién es» y el resto del texto propio. Un libro se publica sin esperar a su texto.
+
+Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos y varios lotes por conversación. Primero los próximos lanzamientos, después lo ya publicado. Si el PC tiene menos de 1.300 MB libres, la IA espera. Los textos se publican a las 8, 14 y 21 h.
 
 La sinopsis de la editorial no se reescribe: se deja entera y se añade texto propio. Medido con Search Console (24/11 a 21/12, libros comparables de la web): con texto propio, 950 clics por mil fichas frente a 711; con la sinopsis entera, 30 impresiones por ficha frente a 20 sin ella. Son comparaciones, no un experimento.
 
@@ -125,4 +129,5 @@ La sinopsis de la editorial no se reescribe: se deja entera y se añade texto pr
 - 25/12/2026, fase 1: 73 tarjetas de 4 listados. Faltan en la web 1.380 libros, contando desde el 18/12.
 - 25/12/2026, fase 2: 30 libros de los que faltan. Los 30 con título, editorial, fecha, páginas y categorías; 29 con autor, 28 con sinopsis, 28 con precio y 22 con portada. Con las reglas de entrada: 5 se publican, 16 autopublicados, 7 sin portada, 1 en espera y 1 descartado.
 - 25/12/2026, inventario: 321 bloques distintos en 8 páginas enteras de libros muy diferentes. Todo lo que habla del libro se guarda, menos las fotos y vídeos que suben los clientes y la muestra de audio.
+- 25/12/2026, fase 3: 735 libros ya preparados esperaban en 10 ramas y cada carga recogía una.
 - 25/12/2026, fase 3, sin publicar: 12 fichas. 2 completas, 4 sin portada, 3 agendas o métodos de idiomas, 2 libros de texto y 1 sin género claro.

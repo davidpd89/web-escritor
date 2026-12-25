@@ -79,7 +79,7 @@ class RefreshConBarridoVencido(unittest.TestCase):
             reconcile_pending=lambda p: p[-1],
             checkpoints=lambda root=refresh.ROOT: list(puntos),
             sin_tiempo_para_trasladar=lambda origen: False,
-            carry=lambda origen, skipped=None: list(trasladados),
+            carry=lambda origen, root=refresh.ROOT, skipped=None: list(trasladados),
             report_skipped=lambda *a, **k: None,
             chain_report=lambda *a, **k: llamadas.append(('chain_report', k)),
             ultimo_barrido=lambda root=refresh.ROOT: barrido,
