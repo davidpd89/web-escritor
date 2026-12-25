@@ -94,9 +94,18 @@ class LecturaDeLaFicha(unittest.TestCase):
         self.assertEqual(estados[0], {'formato': 'tapa-blanda', 'asin': '8400000001', 'estado': 'terceros'})
 
     def test_histograma_a_medias_o_aria_label(self):
-        self.assertEqual(market.ficha_histograma(['5 estrellas 70%', '4 estrellas 30%']), {})
+        self.assertEqual(market.ficha_histograma(['5 estrellas 70%']), {})  # a medias: no suma ~100
+        self.assertEqual(market.ficha_histograma(['5 estrellas 70%', '4 estrellas 10%']), {})
         filas = [f'El {p} por ciento de las reseñas tienen {e} estrellas' for e, p in zip('54321', (50, 20, 10, 10, 10))]
         self.assertEqual(market.ficha_histograma(filas), {'5': 50, '4': 20, '3': 10, '2': 10, '1': 10})
+
+    def test_histograma_sin_las_filas_al_cero(self):
+        # Amazon no pinta las filas al 0 % (B0FPTFMDFV y 8467977957, fichas guardadas el 25/12): antes se perdían.
+        filas = ['5 estrellas representan el 75% de las valoraciones', '4 estrellas representan el 19% de las valoraciones',
+                 '3 estrellas representan el 5% de las valoraciones', '2 estrellas representan el 1% de las valoraciones']
+        self.assertEqual(market.ficha_histograma(filas), {'5': 75, '4': 19, '3': 5, '2': 1, '1': 0})
+        self.assertEqual(market.ficha_histograma(['5 estrellas representan el 100% de las valoraciones']),
+                         {'5': 100, '4': 0, '3': 0, '2': 0, '1': 0})
 
     def test_segunda_mano_sin_usados_no_cuenta(self):
         self.assertIsNone(market.ficha_segunda_mano('Ver todas las opciones de compra'))

@@ -33,7 +33,10 @@
   const migas_nodos = migasA.map(a => ((a.getAttribute('href') || '').match(/[?&]node=(\d+)/) || [])[1] || null);
   const pagina = T(document.title);
   // PVP: «Precio recomendado: 20,95 €» del bloque de precio (la ley del libro lo fija; Amazon lo enseña al rebajar).
-  const pvp = (T(q('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #apex_desktop')?.innerText)
+  // Todos los contenedores, no el primero: querySelector con lista da el primero del documento, que es #corePrice_feature_div
+  // y no lleva el PVP (está en #corePriceDisplay_desktop_feature_div). 25/12: 0 PVP en 8.598 fichas, 3.154 con «-5 %».
+  const pvp = ([...document.querySelectorAll('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #apex_desktop')]
+    .map(e => T(e.innerText)).join(' ')
     .match(/Precio recomendado:?\s*([\d.]+,\d{2})\s*€/) || [])[1] || null;
   // Firma: cada nombre con su papel («Autor», «Traductor», «Ilustrador»…) y, si enlaza, el ID de su página de autor.
   const idAutor = href => ((href || '').match(/\/(?:e|stores\/author)\/([A-Z0-9]{10})/) || [])[1] || null;
