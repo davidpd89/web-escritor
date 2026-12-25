@@ -114,6 +114,35 @@ class Logs(unittest.TestCase):
         self.escribir('run desactivado: x\nisbn-1: ok\n')  # vuelve a correr: se vigila de nuevo
         self.assertFalse(pulso.chequear_log(c, T, {'cuenta': 1, 'desde': hace(31)})[0])
 
+    def test_altas_en_pausa_calla_el_barrido_hasta_un_arranque_sin_pausa(self):
+        """25/12 (lote 2239): con las altas en pausa el barrido está apagado a propósito; avisaba cada hora."""
+        patrones = unittest.mock.patch.dict(pulso.PATRONES, {'prueba': pulso.PATRONES['barrido']})
+        patrones.start()
+        self.addCleanup(patrones.stop)
+        c = {**self.c, 'pausa': 'altas-en-pausa', 'max_horas': 1}
+        previo = {'cuenta': 1, 'desde': hace(3)}
+        self.escribir('19:55:21 páginas 962 vuelta 3 páginas 962\n--- 25/12/2026 23:01:27,35 arranque\n'
+                      'Altas en pausa: solo libros publicados (25/12/2026, David)\nPrecios y formatos: 16 de 16\n')
+        bien, texto, _ = pulso.chequear_log(c, T, previo)
+        self.assertTrue(bien, texto)
+        self.assertIn('parada deliberada', texto)
+        # se levanta la pausa: el arranque siguiente ya no la anuncia y, si no avanza, se avisa
+        self.escribir('19:55:21 páginas 962 vuelta 3\n--- a arranque\nAltas en pausa: x\n--- b arranque\nPrecios: 1\n')
+        self.assertFalse(pulso.chequear_log(c, T, previo)[0])
+
+    def test_ruta_con_comodin_suma_los_registros_de_cada_ia(self):
+        """25/12 (lote 2239): cada IA escribe carril-<ia>.log; carril.log solo dice «lanzado»."""
+        d = self.log.parent
+        (d / 'carril.log').write_text('--- carril de meta lanzado\n', encoding='utf-8')
+        for nombre, texto in (('meta', 'Lote de 20: 20 guardados\n'), ('gemini', '  autor guardado\n  autor guardado\n')):
+            (d / f'carril-{nombre}.log').write_text(texto, encoding='utf-8')
+            os.utime(d / f'carril-{nombre}.log', (T.timestamp(), T.timestamp()))
+        c = {'ruta': str(d / 'carril-*.log'), 'patron': 'textos', 'max_horas': 3}
+        bien, texto, nuevo = pulso.chequear_log(c, T, {'cuenta': 1, 'desde': hace(5)})
+        self.assertTrue(bien, texto)
+        self.assertEqual(nuevo['cuenta'], 3)
+        self.assertIn('no existe', pulso.chequear_log({**c, 'ruta': str(d / 'nada-*.log')}, T, {})[1])
+
     def test_registro_de_tarea_desactivada_no_avisa_y_activa_si(self):
         # 24/12: «progreso expertos» avisaba de 51 h sin escribir con web-escritor-expertos desactivada a propósito
         c = {**self.c, 'de_tarea': 'web-escritor-expertos'}

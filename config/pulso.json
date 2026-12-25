@@ -67,8 +67,8 @@
   },
   {
    "nombre": "progreso fichas IA (carril único)",
-   "_motivo": "24/12: una sola IA a la vez (scripts/textos_carril_unico.py); sustituye a los cinco carriles.",
-   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/carril.log",
+   "_motivo": "24/12: carril único (scripts/textos_carril_unico.py). 25/12: cada IA escribe su registro carril-<ia>.log; carril.log solo dice «lanzado».",
+   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/carril-*.log",
    "patron": "textos",
    "max_horas": 3
   },
@@ -95,6 +95,7 @@
    "_motivo": "23/12: un solo Edge (9275) para todo Amazon; las novedades de listados se turnan en la pestaña del lector (tarea web-escritor-amazon).",
    "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "listados",
+   "pausa": "altas-en-pausa",
    "max_horas": 6
   },
   {
@@ -102,6 +103,7 @@
    "_motivo": "23/12: el barrido de Libros/castellano va en 1 pestaña del mismo Edge 9275, en un hilo de reading-amazon-audit.py run --barrido 1 (tarea web-escritor-amazon); escribe en su bucle.log y en .local/amazon-barrido del checkout principal. La línea «páginas N vuelta» solo sale si avanzó.",
    "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "barrido",
+   "pausa": "altas-en-pausa",
    "max_horas": 1
   },
   {
@@ -109,6 +111,7 @@
    "_motivo": "23/12: importar_barrido corre dentro del mismo bucle (amazon_listados.Barredor.fondo_al_listado) cada 3 h y otra vez desde las 21:30 UTC, antes de la carga de las 22:17 UTC; sin ella la carga solo veía lo importado a medianoche.",
    "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "importar_barrido",
+   "pausa": "altas-en-pausa",
    "max_horas": 7
   },
   {
