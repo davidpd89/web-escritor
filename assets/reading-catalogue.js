@@ -459,16 +459,21 @@ const readingOffers = (() => {
   const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
   const fieldWords = card => card.fieldWords ?? (card.fieldWords = [wordsOf(card.dataset.author), wordsOf(card.dataset.title), wordsOf(card.dataset.publisher)]);
   const FIELD_WEIGHT = [3, 2, 1];
+  // Título sin subtítulo ni colección: buscarlo entero («la asistenta») va antes que otro que empieza igual (25/12).
+  const titleHead = card => card.titleHead ?? (card.titleHead = wordsOf((card.dataset.title || '').split(/[:(.|]/)[0]).join(' '));
   const relevance = (card, terms, raw = [], fuzzy = false) => {
     let score = 0;
-    const fieldsOfCard = fieldWords(card);
+    const fieldsOfCard = fieldWords(card), long = terms.some(([term]) => term.length > 2);
     for (const [term, flat] of terms) {
+      if (long && term.length <= 2) continue;  // «el», «la», «de» no ordenan: «Malaclypse El Joven» salía antes que El Principito
       let best = 0;
-      // Con erratas, la palabra parecida («alanna» → Alana) también puntúa, con el peso de su campo.
+      // Con erratas, la palabra parecida («alanna» → Alana) también puntúa, con el peso de su campo; a un solo cambio, más («principto» → Principito antes que Príncipe).
       const max = fuzzy ? fuzzyMax(term) : 0;
-      fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? 1 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
+      fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? (nearWord(term, w, 1) ? 1.5 : 1) : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
+    const asked = wordsOf(terms.map(([term]) => term).join(' ')).join(' '), head = titleHead(card);
+    if (head && head === asked) score += 6; else if (head.startsWith(asked + ' ')) score += 2;
     // Desempate: la palabra escrita tal cual (con su ñ o su tilde) en el autor o el título va antes que la que solo casa al plegar acentos.
     if (raw && `${card.dataset.author || ''} ${card.dataset.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => raw.includes(w) && w.length >= 3)) score += 1;
     return score;
@@ -486,7 +491,9 @@ const readingOffers = (() => {
     return prev[b.length] <= max;
   };
   const fuzzyMax = term => term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
-  const nearTerm = (term, w, max) => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max));
+  // Primero, palabras enteras parecidas («hobit» → «hobbit»); el principio parecido («habitamos») solo si no hay ninguna (24/12).
+  let fuzzyStart = false;
+  const nearTerm = (term, w, max) => nearWord(term, w, max) || (fuzzyStart && w.length > term.length && nearWord(term, w.slice(0, term.length), max));
   const fuzzyTerm = (card, term) => {
     const max = fuzzyMax(term);
     if (!max) return searchOf(card).includes(term);
@@ -1348,14 +1355,18 @@ const readingOffers = (() => {
       }
     };
 
-    if (fuzzyQuery !== v.q) fuzzyQuery = null;
+    fuzzyQuery = null;
     let hits = cards.filter(card => matches(card, v));
-    const fuzzyWorth = v.q && fuzzyQuery !== v.q && queryOf(v).some(([term]) => term.length >= 4);
-    if (fuzzyWorth && !hits.length) { fuzzyQuery = v.q; hits = cards.filter(card => matches(card, v)); if (!hits.length) fuzzyQuery = null; }
+    const similar = ok => {
+      fuzzyQuery = v.q;
+      for (fuzzyStart of [false, true]) { const near = cards.filter(card => matches(card, v)); if (ok(near)) return near; }
+      return fuzzyQuery = null;
+    };
+    const fuzzyWorth = v.q && queryOf(v).some(([term]) => term.length >= 4);
+    if (fuzzyWorth && !hits.length) hits = similar(near => near.length) || hits;
     else if (fuzzyWorth && queryOf(v).some(([term]) => /\p{L}/u.test(term)) && !hits.some(card => relevance(card, queryOf(v)) > 0)) {
       // Lo exacto solo casa pegando palabras («alanna» dentro de «…al Anna…»): si las erratas traen una palabra parecida de verdad, mandan ellas.
-      fuzzyQuery = v.q; const near = cards.filter(card => matches(card, v));
-      if (near.some(card => relevance(card, queryOf(v), [], true) > 0)) hits = near; else fuzzyQuery = null;
+      hits = similar(near => near.some(card => relevance(card, queryOf(v), [], true) > 0)) || hits;
     }
     // Orden por precio de un formato: solo los libros con precio real en ese formato (no «Prueba gratis» ni sin precio).
     if (catalogueRules.priceSortFormat(v)) hits = hits.filter(card => catalogueRules.pricedForSort(card.dataset, v));
