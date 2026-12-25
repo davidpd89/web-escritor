@@ -8,9 +8,9 @@ Cola: los libros del documento maestro (fondo.jsonl) que salen de hoy en adelant
 y no están en la web. `nuevos.json` apunta cómo quedó cada uno:
   leido          ficha completa guardada: lista para publicar
   sin_portada    Amazon enseña su imagen gris; se relee cuando el listado diario ya traiga cubierta
-  autopublicado  sin editorial en la ficha, o de una plataforma de autopublicación: apartado
+  autopublicado  lo dice su editorial (KDP, Lulu…, o el propio autor) o su ISBN (978-84-09): apartado
   otro_idioma    no está en español: apartado hasta que exista el filtro de idiomas
-  espera         a la ficha le falta otro dato sin el que no se publica; se relee cada día
+  espera         a la ficha le falta otro dato sin el que no se publica; se relee cada día (sin editorial, cada 7)
   descartado     no es un libro de lectura, o la ficha es de otro libro
   error          no se pudo leer; se reintenta al día siguiente
 Solo `leido` sale del PC hacia la carga. De los apartados se conserva la ficha entera.
@@ -35,7 +35,9 @@ ISBN_ESPANOL = ('97884', '97913')  # solo ordena la lectura: si un libro entra l
 PUBLICAR_CADA = 3600     # segundos entre subidas de las fichas listas
 ATRAS = 7               # días hacia atrás que aún se dan de alta
 RELEER_ESPERA = 1       # días entre lecturas de una ficha incompleta o con error
-REGLAS_V = 3            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
+RELEER_SIN_EDITORIAL = 7  # una preventa la recibe más tarde; si nunca llega, suele ser autopublicado
+SIN_EDITORIAL = 'sin editorial'
+REGLAS_V = 4            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
 # Lo que solo pinta el navegador: una lectura sin él no borra lo que ya se tenía.
 SOLO_NAVEGADOR = ('formatos', 'carruseles', 'videos')
 
@@ -52,7 +54,7 @@ CAMPOS_BLOQUE = {
     'aplus': 'láminas de la editorial y otros libros del autor: material para la ficha; pintarlo es diseño, con David',
     'videos': 'vídeo de la editorial: pintarlo es diseño, con David',
     'imagenes': 'imágenes interiores (id de Amazon): pintarlas es diseño, con David',
-    'idiomas_obra': 'la obra en otros idiomas, con su ASIN: pintarlo es diseño, con David',
+    'idiomas_obra': 'page_ficha',
     'numero_uno': 'distintivo «Más vendido» y su categoría', 'serie_texto': 'saga cuando los detalles no la traen',
     'descuento': 'descuento (se calcula del precio y el PVP; sirve de comprobación)',
     'comprados_mes': 'ventas del último mes, si Amazon las enseña: orden de prioridad',
@@ -166,15 +168,15 @@ def veredicto(isbn, bloque):
     autores = [a['nombre'] for a in ficha.get('autores_amazon') or []]
     if why := sobra(isbn, bloque.get('titulo'), ficha.get('editorial') or '', autores, ficha.get('migas') or ()):
         return ('autopublicado' if why.startswith('autopublicado') else 'descartado'), why
-    lengua = codigo_lengua(ficha.get('idioma'))
-    if lengua and lengua != 'es':
+    lenguas = [i.strip() for i in (ficha.get('idioma') or '').split(',') if i.strip()]
+    if lenguas and not any(codigo_lengua(i) == 'es' for i in lenguas):
         return 'otro_idioma', ficha['idioma']
     sin = [nombre for nombre, hay in (('título', bloque.get('titulo')), ('autor', autores),
                                       ('fecha', ficha.get('fecha_publicacion')), ('ISBN', ficha.get('isbn13'))) if not hay]
     if sin:  # sin ISBN ni fecha es que Amazon no pintó los detalles: tampoco se puede decir que no tenga editorial
         return 'espera', 'sin ' + ', '.join(sin)
     if not ficha.get('editorial'):
-        return 'autopublicado', 'sin editorial en Amazon'
+        return 'espera', SIN_EDITORIAL
     if not portada_real(bloque.get('portada')):
         return 'sin_portada', None
     return 'leido', None
@@ -210,7 +212,8 @@ class Nuevos:
         dias = (hoy - date.fromisoformat(r['fecha'])).days
         if r['estado'] == 'sin_portada' and not portada_real((fila or {}).get('imagen')):
             return False
-        return r['estado'] in ('espera', 'error', 'sin_portada') and dias >= RELEER_ESPERA
+        return r['estado'] in ('espera', 'error', 'sin_portada') and dias >= (
+            RELEER_SIN_EDITORIAL if r.get('motivo') == SIN_EDITORIAL else RELEER_ESPERA)
 
     def poner_cola(self, en_web, hoy):
         hoy, self.en_web = date.fromisoformat(hoy), set(en_web)

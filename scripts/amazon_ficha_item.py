@@ -23,7 +23,7 @@ FICHERO = 'amazon-fichas.json'  # en la rama catalogo-estado
 # Datos de page_ficha que apply_ficha lleva al libro. Fuera: autores_amazon (biografías) y los carruseles, que se
 # traducen a libros del catálogo cuando el lector publica.
 FICHA_VIAJA = ('edad', 'paginas', 'fecha_publicacion', 'saga', 'serie', 'mas_vendidos', 'migas', 'pvp_centimos', 'idioma', 'isbn13',
-               'dimensiones_cm', 'peso_g', 'traductores', 'otros_papeles', 'ilustradores', 'disponibilidad_formatos')
+               'dimensiones_cm', 'peso_g', 'traductores', 'otros_papeles', 'ilustradores', 'disponibilidad_formatos', 'otros_idiomas')
 
 
 def nodo(ruta):

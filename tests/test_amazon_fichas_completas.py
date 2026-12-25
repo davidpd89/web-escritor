@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import amazon_edge  # noqa: E402
 import amazon_fichas_completas as fc  # noqa: E402
+from campos_ficha_amazon import campos_invalidos  # noqa: E402
 from reading_amazon_market import page_ficha  # noqa: E402
 
 spec = importlib.util.spec_from_file_location('reading_amazon_audit_nuevos', ROOT / 'scripts/reading-amazon-audit.py')
@@ -49,10 +50,12 @@ class Cola(unittest.TestCase):
                           'sin': {'estado': 'sin_portada', 'fecha': '2026-12-22'},
                           'pronto': {'estado': 'sin_portada', 'fecha': HOY},
                           'hoy': {'estado': 'espera', 'fecha': HOY}, 'ayer': {'estado': 'error', 'fecha': '2026-12-24'},
+                          'sello': {'estado': 'espera', 'motivo': 'sin editorial', 'fecha': '2026-12-20'},
+                          'sello7': {'estado': 'espera', 'motivo': 'sin editorial', 'fecha': '2026-12-18'},
                           'no': {'estado': 'descartado', 'fecha': '2026-01-01'}}
             hoy = date(2026, 12, 25)
-            self.assertEqual({k: n.toca(k, hoy, {'imagen': '71abc'}) for k in ('ok', 'sin', 'pronto', 'hoy', 'ayer', 'no', 'otro')},
-                             {'ok': False, 'sin': True, 'pronto': False, 'hoy': False, 'ayer': True, 'no': False, 'otro': True})
+            self.assertEqual({k: n.toca(k, hoy, {'imagen': '71abc'}) for k in ('ok', 'sin', 'pronto', 'hoy', 'ayer', 'sello', 'sello7', 'no', 'otro')},
+                             {'ok': False, 'sin': True, 'pronto': False, 'hoy': False, 'ayer': True, 'sello': False, 'sello7': True, 'no': False, 'otro': True})
             # sin cubierta tampoco en el listado diario, no se vuelve a abrir
             self.assertFalse(n.toca('sin', hoy, {'imagen': '01GmVhVRioL'}))
 
@@ -81,7 +84,8 @@ class Turno(unittest.TestCase):
                                     (documento(portada=None), 'sin_portada', None),
                                     (documento(portada='01GmVhVRioL'), 'sin_portada', None),
                                     (documento(detalles={'Editorial': 'Independently published'}), 'autopublicado', 'plataforma'),
-                                    (documento(detalles={'Idioma': 'Español', 'ISBN-13': '978-8491296027', 'Fecha de publicación': '8 enero 2027'}), 'autopublicado', 'sin editorial'),
+                                    (documento(detalles={'Idioma': 'Español', 'ISBN-13': '978-8491296027', 'Fecha de publicación': '8 enero 2027'}), 'espera', 'sin editorial'),
+                                    (documento(detalles={'Idioma': 'Polaco'}), 'otro_idioma', 'Polaco'),
                                     (documento(detalles={}), 'espera', 'fecha, ISBN'),
                                     (documento(titulo='Agenda 2027'), 'descartado', 'no es un libro de lectura'),
                                     (documento(titulo=''), 'error', 'sin ficha')):
@@ -164,6 +168,19 @@ class Contrato(unittest.TestCase):
         libro = {'id': 'yo'}
         audit.apply_ficha_completa(libro, {'asin': 'X', 'fecha': HOY}, ficha, {'842337050X': 'lote', '8491291733': 'otro'})
         self.assertEqual(libro['tambien_compraron'], ['lote', 'otro'])
+
+    def test_otros_idiomas_de_la_obra(self):
+        obra = [{'idioma': i, 'asin': a} for i, a in (('Español', '8411076008'), ('Inglés', '0571135390'), ('Chino', '7532789888'),
+                                                     ('Chino mandarín', 'B004WKC9US'), ('Klingon', 'B000000000'), ('Francés', 'mal'))]
+        ficha = page_ficha(documento(idiomas_obra=obra))
+        self.assertEqual(ficha['otros_idiomas'], [{'idioma': 'en', 'asin': '0571135390'}, {'idioma': 'zh', 'asin': '7532789888'}])
+        self.assertEqual(ficha['campos_nuevos'], ['idioma:Klingon'])
+        libro = {'id': 'yo'}
+        audit.apply_ficha_completa(libro, {'asin': 'X', 'fecha': HOY}, ficha, {})
+        self.assertEqual(libro['otros_idiomas'], ficha['otros_idiomas'])
+        audit.apply_ficha_completa(libro, {'asin': 'X', 'fecha': HOY}, {}, {})
+        self.assertEqual((len(libro['otros_idiomas']), campos_invalidos(libro)), (2, []))
+        self.assertTrue(campos_invalidos({'otros_idiomas': [{'idioma': 'es', 'asin': '8411076008'}]}))
 
     def test_estrellas_en_la_forma_actual_de_amazon(self):
         filas = [f'{n} estrellas representan el {p}% de las valoraciones' for n, p in ((5, 70), (4, 21), (3, 5), (2, 3), (1, 1))]

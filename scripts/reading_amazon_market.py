@@ -13,6 +13,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request, urlopen
 
+from campos_ficha_amazon import codigo_idioma  # noqa: E402
 from reading_ratings_refresh import isbn13, title_matches, author_matches, key
 import reading_cover_store as cover_store
 
@@ -1666,6 +1667,17 @@ def page_ficha(document):
     ficha.update(carruseles)
     if (juntos:=[a for a in data.get('comprados_juntos') or [] if isinstance(a,str) and re.fullmatch(r'[A-Z0-9]{10}',a)]):
         ficha['comprados_juntos']=juntos
+    idiomas={}
+    for i in data.get('idiomas_obra') or []:
+        if not isinstance(i,dict) or not re.fullmatch(r'[A-Z0-9]{10}',str(i.get('asin') or '')):
+            continue
+        if (codigo:=codigo_idioma(i.get('idioma'))):
+            idiomas.setdefault(codigo,i['asin'])
+        else:
+            nuevos.append(f"idioma:{i.get('idioma')}")
+    idiomas.pop('es',None)
+    if idiomas:
+        ficha['otros_idiomas']=[{'idioma':c,'asin':a} for c,a in idiomas.items()]
     nuevos+=[f'detalle:{k}' for k in details if not any(re.fullmatch(p,k.strip()) for p in DETALLES_CONOCIDOS)]
     if nuevos:
         ficha['campos_nuevos']=nuevos
@@ -1698,6 +1710,7 @@ CAMPOS_FICHA={
                      'cola de textos, ADR 0011: nunca se copia tal cual); el ID entra en la cola de páginas de autor',
     'preventa':'registro: la fecha de salida ya la trae fecha_publicacion; marca la ficha para volver a leerla al salir',
     'comprados_juntos':'libro.tambien_compraron, los primeros («Comprados juntos habitualmente»)',
+    'otros_idiomas':'libro.otros_idiomas (apply_ficha_completa): la obra traducida → filtro y ficha',
     'del_autor':'registro: «Títulos populares de este autor»; los que no están en el catálogo son candidatos a alta',
     'tambien_compraron':'libro.tambien_compraron (ids del catálogo) → primeros de «También te puede interesar»',
     'tambien_vieron':'libro.tambien_vieron (ids del catálogo) → relleno de «También te puede interesar»',
@@ -1706,8 +1719,8 @@ CAMPOS_FICHA={
                       'son candidatos a alta (pendiente: semillas de la carga)',
     'disponibilidad_formatos':'libro.formatos_solo_terceros (apply_ficha): los formatos que solo venden otros vendedores no '
                               'se enlazan (build purchase_formats); agotado y preventa, registro; el aviso visible, diseño con David',
-    'histograma':'registro: reparto 5★…1★ en %; pintarlo es diseño, con David',
-    'segunda_mano_centimos':'registro: «segunda mano desde»; pintarlo es diseño, con David',
+    'histograma':'registro: reparto 5★…1★ en %; no se pinta (David, 25/12)',
+    'segunda_mano_centimos':'registro: «segunda mano desde»; no se pinta',
     'narradores':'libro.narradores (apply_ficha_completa) si falta; solo de la ficha del audiolibro (audible_datos)',
     'duracion_min':'libro.duracion_audiolibro_min (apply_ficha_completa) si falta; minutos',
     'campos_nuevos':'aviso de la auditoría: detalle o carrusel que la ficha trae y aún no tiene destino aquí',
@@ -1717,17 +1730,19 @@ DETALLES_CONOCIDOS=(r'Editorial',r'Fecha de publicación',r'Edición',r'Idioma',
                     r'Número de páginas',r'ISBN-10',r'ISBN-13',r'ASIN',r'Peso del producto',r'Dimensiones',
                     r'Libro \d+ de \d+',r'Parte de la serie',r'Clasificación en los más vendidos de Amazon',
                     r'Opiniones de los clientes',r'(?i).*edad.*',r'(?i)Nivel de lectura',r'(?i)Tapa (blanda|dura)',
-                    r'(?i)Libro de bolsillo',r'(?i)Encuadernación.*')
+                    r'(?i)Libro de bolsillo',r'(?i)Encuadernación.*',
+                    # Curso escolar (la edad ya dice lo mismo) y prestaciones del archivo Kindle: sin uso en la web.
+                    r'Curso',r'Accesibilidad',r'Tamaño del archivo',r'Lector de pantalla',r'Tipografía mejorada',r'Word Wise',r'Volteo de página')
 PREVENTA=re.compile(r'saldrá a la venta|preventa|reserva',re.I)
 # Carruseles de la ficha: título → clave. Los personales (historial del navegador) y los patrocinados no dicen nada
 # del libro y se descartan; un título que no casa con ninguno sale en campos_nuevos.
-CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también|compran los clientes tras ver',re.I),'tambien_compraron'),
+CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también|compran los clientes tras ver|han leído este libro también',re.I),'tambien_compraron'),
             (re.compile(r'^Títulos populares de este autor',re.I),'del_autor'),
             (re.compile(r'vieron este producto también',re.I),'tambien_vieron'),
             (re.compile(r'^Libros relacionados',re.I),'relacionados'),
             (re.compile(r'^Más vendidos en (.+)$',re.I),'mas_vendidos_en'))
 CARRUSELES_DESCARTADOS=re.compile(r'historial|inspirad|patrocinad|relacionados con este|han visto productos que aparecen'
-                                  r'|recomendados para ti|tu navegaci',re.I)
+                                  r'|recomendados para ti|tu navegaci|más artículos|marcas similares',re.I)
 PAPEL_AUTOR=re.compile(r'^(autor|autora|autores)$',re.I)
 
 
