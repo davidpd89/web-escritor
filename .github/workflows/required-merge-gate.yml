@@ -623,6 +623,11 @@ jobs:
         env:
           CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
+      # «Comprobaciones del artefacto» no corre en una PR normal: #3028 y #3030 pasaron el tope del Asistente sin verlo y
+      # las que lo encontraban en rojo eran las PR de datos, la carga incluida (25/12/2026). Tarda 0,2 s.
+      - name: Verify performance budgets on every pull request
+        run: python scripts/check-performance-budgets.py --check
+
       - name: Run public-artifact boundary regression tests
         run: python tests/test-public-artifact-contract.py
 
