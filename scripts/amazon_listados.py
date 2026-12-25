@@ -219,12 +219,22 @@ def libros(datos, nodo, hoy, impresos=None):
     return filas, {'solo_digital': solo_digital, 'sin_fecha': sin_fecha, 'impreso_sin_isbn': impreso_sin_isbn}
 
 
-def guardar_impresos(impresos, path=None):
-    """Suma las filas de impresos B0… a IMPRESOS_B0 ({asin: fila}): la fila nueva manda y los departamentos se suman."""
+def en_ventana(fila, hoy=None):
+    """La fecha de la fila cae en la ventana de la carga (de hoy − VENTANA_CARGA en adelante)."""
+    desde = (date.fromisoformat(hoy) if hoy else date.today()) - timedelta(days=VENTANA_CARGA)
+    return isinstance(fila, dict) and (fila.get('fecha') or '') >= desde.isoformat()
+
+
+def guardar_impresos(impresos, path=None, hoy=None):
+    """Suma las filas de impresos B0… a IMPRESOS_B0 ({asin: fila}): la fila nueva manda y los departamentos se suman.
+    Solo las que amazon_isbn_sueltos puede abrir (`en_ventana`): el barrido del fondo guardaba también las de 1993 en
+    adelante, el fichero llegó a 117 MB (218.000 filas, 27.600 útiles) y se reescribía entero en cada página de
+    listado, con picos de más de 1 GB de memoria (25/12/2026)."""
+    impresos = {asin: fila for asin, fila in impresos.items() if en_ventana(fila, hoy)}
     if not impresos:
         return
     path = Path(path or IMPRESOS_B0)
-    todos = _leer(path, {})
+    todos = {asin: fila for asin, fila in _leer(path, {}).items() if en_ventana(fila, hoy)}
     for asin, fila in impresos.items():
         nodos = sorted(set((todos.get(asin) or {}).get('nodos') or []) | set(fila.get('nodos') or []))
         todos[asin] = {**fila, 'nodos': nodos}
@@ -742,7 +752,7 @@ class Barredor:
         if resultado != 'captcha':
             impresos = {}
             filas, cuenta = libros(datos, nodo, hoy, impresos)
-            guardar_impresos(impresos)  # tapas B0… sin ISBN: amazon_isbn_sueltos abre su ficha
+            guardar_impresos(impresos, hoy=hoy)  # tapas B0… sin ISBN: amazon_isbn_sueltos abre su ficha
             if fondo:
                 FONDO.parent.mkdir(parents=True, exist_ok=True)
                 with open(FONDO, 'a', encoding='utf-8') as f:

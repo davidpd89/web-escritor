@@ -88,10 +88,22 @@ class Analisis(unittest.TestCase):
     def test_guardar_impresos_suma_nodos(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / 'impresos.json'
-            al.guardar_impresos({'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['1'], 'visto': '2026-12-20'}}, path)
-            al.guardar_impresos({'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['2'], 'visto': '2026-12-21'}}, path)
+            al.guardar_impresos({'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['1'], 'fecha': '2026-12-01', 'visto': '2026-12-20'}}, path, '2026-12-21')
+            al.guardar_impresos({'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['2'], 'fecha': '2026-12-01', 'visto': '2026-12-21'}}, path, '2026-12-21')
             self.assertEqual(json.loads(path.read_text(encoding='utf-8')),
-                             {'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['1', '2'], 'visto': '2026-12-21'}})
+                             {'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['1', '2'], 'fecha': '2026-12-01',
+                                             'visto': '2026-12-21'}})
+
+    def test_solo_se_guardan_los_impresos_que_la_cola_puede_abrir(self):
+        """25/12/2026: 218.000 filas desde 1993 (117 MB) reescritas en cada página de listado; útiles, 27.600."""
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'impresos.json'
+            path.write_text(json.dumps({'B0VIEJO': {'fecha': '1993-12-06'}, 'B0NUEVO': {'fecha': '2026-12-01'}}), encoding='utf-8')
+            antes = path.stat().st_mtime_ns
+            al.guardar_impresos({'B0OTRO': {'fecha': '2019-01-01'}, 'B0SIN': {}}, path, '2026-12-21')
+            self.assertEqual(path.stat().st_mtime_ns, antes, 'una página sin nada útil no reescribe el fichero')
+            al.guardar_impresos({'B0MAS': {'fecha': '2027-02-01'}}, path, '2026-12-21')
+            self.assertEqual(sorted(json.loads(path.read_text(encoding='utf-8'))), ['B0MAS', 'B0NUEVO'])
 
     def test_opiniones(self):
         self.assertEqual([al.opiniones(t) for t in ('497', '1,2 mil', '20.345', '3 mil', '', None, 'muchas')],
