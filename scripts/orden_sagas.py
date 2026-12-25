@@ -10,16 +10,24 @@ import importlib.util
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 # «(Serie Pecados, 3)», «(La asistenta 2)», «(Crimson Moth. Libro 2)», «(Juego de canastas #1)»: nombre sin cifras y número.
 PARENTESIS = re.compile(r'\(([^()\d]*[^\W\d_][^()\d]*?)[\s,.:;#-]*(\d{1,3})\)')
 # «Fire Force 22», «Blue period, vol. 19», «Campamento Mestizo 1 - La zona rebelde»: el número cierra el título o va
-# seguido de puntuación. «Los 7 hábitos…» no es una entrega.
-TOMO = re.compile(r'^(\D*?[^\W\d_]\D*?)[\s,.:;#-]*\b(\d{1,3})(?=\s*(?:$|[:.,;(\[–—-]))')
-# Lo que acompaña al número sin ser el nombre de la serie.
-ROTULO = re.compile(r'\b(?:libro|tomo|vol|volumen|volume|num|numero|n|no|parte|book)$')
+# seguido de puntuación. «Los 7 hábitos…» no es una entrega, ni «Electromedicina 5.0» (decimal) ni «(La Palma, 5-7 de
+# mayo)» o «No. 1-[3]» (intervalos).
+TOMO = re.compile(r'^(\D*?[^\W\d_]\D*?)[\s,.:;#-]*\b(\d{1,3})(?![.,]\d)(?!\s*[-–/]\s*\[?\d)(?=\s*(?:$|[:.,;(\[–—-]))')
+# Lo que acompaña al número sin ser el nombre de la serie («(Module 3)» de un libro de texto tampoco es una serie).
+ROTULO = re.compile(r'\b(?:libro|tomo|vol|volumen|volume|num|numero|n|no|parte|book|module|modulo|unidad)$')
+# Un número que no es de entrega aunque cierre el paréntesis: edad de una colección editorial («(Tucán +10)»,
+# «(Cuatrovientos +12)»), una fecha («(Centenario Generación del 27)») o una cifra pegada al nombre («(Español Somos8)»).
+NO_ENTREGA = re.compile(r'(?:\+[\s,.:;#-]*|(?:^|\s)(?:de|del)[\s,.:;#-]*|[^\W\d_º°])$')
+# Estuches y packs: reúnen varias entregas y no son ninguna («Divergente (estuche con: …)», «Pack Wistoria: volumen 1
+# y 2», «(edición pack con: …)»).
+PACK = re.compile(r'\b(?:pack|estuche|box ?set)\b')
 GENERICO = re.compile(r'^(?:(?:la|el)\s+)?(?:serie|saga|trilogia|bilogia|tetralogia|coleccion)\s+(?:(?:de|del)\s+)?')
 ARTICULO = re.compile(r'^(?:la|el|los|las|the)\s+')
 _CATALOGO = None
@@ -36,9 +44,14 @@ def catalogo():
     return _CATALOGO
 
 
+def _plain(texto):
+    """Como `_plain` de build-reading-catalogue.py: sin tildes y en minúsculas (aquí, sin cargar el catálogo)."""
+    return unicodedata.normalize('NFKD', texto).encode('ascii', 'ignore').decode().casefold()
+
+
 def nombre_serie(texto):
     """Clave de una serie: sin tildes, rótulos («Serie…», «Libro») ni artículo inicial. '' si no queda un nombre."""
-    t = re.sub(r'[^a-z0-9]+', ' ', catalogo()._plain(texto)).strip()
+    t = re.sub(r'[^a-z0-9]+', ' ', _plain(texto)).strip()
     t = ROTULO.sub('', t).strip()
     t = ARTICULO.sub('', GENERICO.sub('', t)).strip()
     return t if len(t) >= 3 else ''
@@ -48,42 +61,119 @@ def del_titulo(titulo):
     """(clave de la serie, número) que dice el título, o None. Manda el paréntesis: es la serie, no el nombre del tomo."""
     for patron in (PARENTESIS, TOMO):
         for m in patron.finditer(titulo):
+            if patron is PARENTESIS and NO_ENTREGA.search(titulo[m.start(1):m.start(2)].lower()):
+                continue
             if nombre := nombre_serie(m.group(1)):
                 return nombre, int(m.group(2))
     return None
+
+
+def es_pack(titulo):
+    """Estuche o pack de varias entregas: no es un tomo de la saga."""
+    return bool(PACK.search(_plain(titulo)))
+
+
+def _amazon(libro):
+    """(clave, número) de `saga_amazon`, o None."""
+    amazon = libro.get('saga_amazon')
+    if isinstance(amazon, dict) and type(amazon.get('numero')) is int and (nombre := nombre_serie(amazon.get('nombre') or '')):
+        return nombre, amazon['numero']
+    return None
+
+
+def _subserie(libro, nombre):
+    """(clave, número) del título si nombra una subserie de `nombre` tras punto o dos puntos, o None."""
+    t = del_titulo(libro['titulo'])
+    if not t or t[0] == nombre or not t[0].startswith(nombre + ' '):
+        return None
+    serie = r'\W+'.join(map(re.escape, nombre.split()))
+    return t if re.search(r'\b' + serie + r'\s*[.:]\s*\w', _plain(libro['titulo'])) else None
+
+
+def subseries(libros):
+    """{id(libro): (clave, número) de su subserie} de los libros a los que Amazon da el número de otro tomo de la serie.
+
+    Amazon numera «Magic Animals. Misiones especiales 2» como «Magic Animals» 2, el mismo número que «Magic Animals 2.
+    La invasión de las ranas gigantes». Solo cuenta si choca con un tomo de la serie: «Criaturas imposibles: Gran
+    fenómeno internacional: 1» es el 1 de la serie aunque el título añada un lema."""
+    por_numero = {}
+    for libro in libros:
+        if dicho := _amazon(libro):
+            por_numero.setdefault(dicho, []).append(libro)
+    salida = {}
+    for (nombre, _), mismos in por_numero.items():
+        sub = {id(x): t for x in mismos if (t := _subserie(x, nombre))}
+        if sub and len(sub) < len(mismos):
+            salida.update(sub)
+    return salida
+
+
+def numero_explicito(libro, sub=None):
+    """(clave de la serie, número) que declaran Amazon o el título, o None. Manda Amazon salvo en una subserie (`sub`,
+    de `subseries`)."""
+    if sub and id(libro) in sub:
+        return sub[id(libro)]
+    return _amazon(libro) or del_titulo(libro['titulo'])
+
+
+def _claves_del_texto(saga, nombre, explicitos, edition_key):
+    """Clave de orden de cada título de la saga del texto del autor: (número, 0) si alguna edición lo declara y, si no,
+    (número del anterior numerado, posición tras él). La lista del texto incluye precuelas y novelas cortas («La boda
+    de la asistenta» entre el 2 y el 3): contar posiciones ponía «La asistenta te vigila (La asistenta 3)» como 4.ª y
+    chocaba con otro 4 que sí lo es."""
+    ultimo, tras, claves = 0, 0, []
+    for x in saga['libros']:
+        n = explicitos.get((edition_key(x), nombre))
+        if n is None:
+            tras += 1
+            claves.append((ultimo, tras))
+        else:
+            ultimo, tras = n, 0
+            claves.append((n, 0))
+    return claves
 
 
 def sagas(libros, autores, textos):
     """Listas de entregas en orden de lectura; cada entrega es la lista de sus ediciones (la primera publicada, delante).
 
     Una saga es del mismo primer autor y tiene al menos dos entregas distintas. El primer libro, que casi nunca lleva
-    número («La asistenta»), entra como el 1 si se titula como la serie."""
+    número («La asistenta»), entra como el 1 si se titula como la serie. Un mismo número es una sola entrega: sus
+    ediciones («Rey de la gula (Pecados 6)» y «Pecados 6. Rey de la gula. Edición especial») comparten vecinos, en vez
+    de que «Siguiente» lleve de una edición a la otra. Los estuches y packs no son entregas."""
     b = catalogo()
     slug_de = {}
     for a in autores:
         slug_de.setdefault(a['nombre'], a.get('slug'))
-    grupos, sueltos = {}, {}
+    candidatos, explicitos, sub = [], {}, subseries(libros)
     for libro in libros:
-        if libro.get('estado') != 'publicado' or not libro.get('autores') or libro['autores'][0] in b.COLLECTIVE_AUTHORS:
+        if (libro.get('estado') != 'publicado' or not libro.get('autores') or libro['autores'][0] in b.COLLECTIVE_AUTHORS
+                or es_pack(libro['titulo'])):
             continue
-        autor, obra, dicho = libro['autores'][0], b.edition_key(libro['titulo']), None
-        for s in (textos.get(slug_de.get(autor)) or {}).get('sagas', []):
-            if any(b.edition_key(x) == obra for x in s['libros']) and nombre_serie(s['nombre']):
-                dicho = nombre_serie(s['nombre']), b.saga_position(s, libro['titulo']) + 1
-                break
-        amazon = libro.get('saga_amazon')
-        if not dicho and isinstance(amazon, dict) and type(amazon.get('numero')) is int and nombre_serie(amazon.get('nombre') or ''):
-            dicho = nombre_serie(amazon['nombre']), amazon['numero']
-        dicho = dicho or del_titulo(libro['titulo'])
+        autor, obra, dicho = libro['autores'][0], b.edition_key(libro['titulo']), numero_explicito(libro, sub)
+        candidatos.append((autor, obra, dicho, libro))
         if dicho:
-            grupos.setdefault((autor, dicho[0]), {}).setdefault((dicho[1], obra), []).append(libro)
+            explicitos.setdefault(autor, {}).setdefault((obra, dicho[0]), dicho[1])
+    grupos, sueltos, claves_texto = {}, {}, {}
+    for autor, obra, explicito, libro in candidatos:
+        dicho = None
+        for i, s in enumerate((textos.get(slug_de.get(autor)) or {}).get('sagas', [])):
+            if any(b.edition_key(x) == obra for x in s['libros']) and (nombre := nombre_serie(s['nombre'])):
+                if (autor, i) not in claves_texto:
+                    claves_texto[autor, i] = _claves_del_texto(s, nombre, explicitos.get(autor, {}), b.edition_key)
+                dicho = nombre, claves_texto[autor, i][b.saga_position(s, libro['titulo'])]
+                break
+        if not dicho and explicito:
+            dicho = explicito[0], (explicito[1], 0)
+        if dicho:
+            grupos.setdefault((autor, dicho[0]), {}).setdefault(dicho[1], []).append(libro)
         else:
-            sueltos.setdefault((autor, nombre_serie(re.sub(r'\([^()]*\)', ' ', libro['titulo']))), []).append((obra, libro))
+            sueltos.setdefault((autor, nombre_serie(re.sub(r'\([^()]*\)', ' ', libro['titulo']))), []).append(libro)
     salida = []
     for clave, entregas in sorted(grupos.items()):
-        if min(n for n, _ in entregas) > 1:
-            for obra, libro in sueltos.get(clave, ()):
-                entregas.setdefault((1, obra), []).append(libro)
+        primera = min(entregas)  # (n, 0) numerada; (0, k) k-ésima del texto antes de cualquier número
+        if primera[0] > 1 or (primera[0] == 0 and primera[1] > 1):
+            for libro in sueltos.get(clave, ()):
+                entregas.setdefault((0, 0), []).append(libro)
         if len(entregas) >= 2:
             salida.append([sorted(entregas[k], key=lambda x: (x.get('fecha_publicacion') or '9999', x['slug']))
                            for k in sorted(entregas)])
