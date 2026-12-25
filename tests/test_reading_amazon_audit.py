@@ -40,6 +40,12 @@ DESCRIPTION = ('<div id="bookDescription_feature_div" class="celwidget" data-fea
 
 
 class AmazonAuditTests(unittest.TestCase):
+    def setUp(self):
+        # Las fechas de estas pruebas son de antes de recoger traducciones: aquí no cuenta (test_libro_ya_leido_...).
+        antes = audit.IDIOMAS_DESDE
+        audit.IDIOMAS_DESDE = ''
+        self.addCleanup(setattr, audit, 'IDIOMAS_DESDE', antes)
+
     def test_synopsis_is_read_from_the_book_description_block(self):
         text = page_synopsis(PAGE + DESCRIPTION)
         self.assertTrue(text.startswith('Dicen que las princesas son elegantes, encantadoras y un poquito mágicas.'))
@@ -168,6 +174,18 @@ class AmazonAuditTests(unittest.TestCase):
         self.assertIsNone(corte.detecta_sinopsis_cortada(saved))
         self.assertNotIn('tal como', saved['sinopsis_completa'])
         self.assertEqual(stats['repaired'].get('sinopsis_cortada'), 1)
+
+    def test_libro_ya_leido_vuelve_una_vez_por_sus_traducciones(self):
+        """25/12: las banderas solo salían en lo leído desde ese día; ~4.000 fichas de antes no iban a volver en meses."""
+        audit.IDIOMAS_DESDE = '2026-12-25'
+        now = datetime(2026, 12, 26, 12, tzinfo=ZoneInfo('Europe/Madrid'))
+        base = {'estado': 'publicado', 'fecha_publicacion': '2026-12-27', 'sinopsis_breve': 'x', 'categorias_amazon': ['y'],
+                'formatos_compra': [{'precio_centimos': 1}]}
+        books = [{**base, 'id': 'antes'}, {**base, 'id': 'ya-las-tiene', 'otros_idiomas': [{'idioma': 'en', 'asin': 'B000000000'}]},
+                 {**base, 'id': 'despues'}]
+        records = {'antes': {'fecha': '2026-12-24', 'estado': 'ok'}, 'ya-las-tiene': {'fecha': '2026-12-24', 'estado': 'ok'},
+                   'despues': {'fecha': '2026-12-25', 'estado': 'ok'}}
+        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['antes'])
 
     def test_books_without_synopsis_not_yet_read_for_it_go_first_closest_first(self):
         now = datetime(2026, 11, 3, 12, tzinfo=ZoneInfo('Europe/Madrid'))

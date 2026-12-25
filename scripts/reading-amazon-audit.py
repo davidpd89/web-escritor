@@ -96,12 +96,17 @@ def sin_precio(book):
     return not any(o.get('precio_centimos') for o in book.get('formatos_compra') or [])
 
 
+# Desde ese día la lectura recoge las traducciones (`otros_idiomas`): banderas de la portada y filtro «Traducido a».
+IDIOMAS_DESDE = '2026-12-25'
+
+
 def releer(book, record):
-    """Ficha leída con un extractor viejo de algo que el libro sigue sin tener: sinopsis o precio."""
+    """Ficha leída con un extractor viejo de algo que el libro sigue sin tener: sinopsis, precio o traducciones."""
     if record.get('estado') != 'ok':
         return False
     return ((sin_sinopsis(book) and record.get('sinopsis_v') != SINOPSIS_V)
-            or (sin_precio(book) and record.get('precios_v') != PRECIOS_V))
+            or (sin_precio(book) and record.get('precios_v') != PRECIOS_V)
+            or (not book.get('otros_idiomas') and (record.get('fecha') or '') < IDIOMAS_DESDE))
 
 
 def portada_por_llegar(book, today):
