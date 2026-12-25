@@ -89,6 +89,7 @@ class RefreshConBarridoVencido(unittest.TestCase):
             save_checkpoint=lambda day, root=refresh.ROOT, branch=None: 'automation/reading-datos-nuevo',
             market_refresh=lambda config, barrido=True: llamadas.append(('market_refresh', barrido)) or False,
             sinopsis_refresh=lambda config, publish=False: llamadas.append('sinopsis'),
+            sinopsis_guardadas=lambda: llamadas.append('sinopsis_guardadas') or 0,
             autores_refresh=lambda: llamadas.append('autores'),
             sellos_refresh=lambda: llamadas.append('sellos'),
             follow_main=lambda root=refresh.ROOT: None,
