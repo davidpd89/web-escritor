@@ -71,9 +71,9 @@ class IA:
 # Orden de arranque. Copilot conserva su Edge: solo él pide el PingID con cada uno nuevo.
 IAS = (
     IA('meta', 'meta', 9239, 20, SERVICIO / 'perfil-meta'),
-    IA('gemini', 'gemini-web', 9267, 5, SERVICIO / 'perfil-gemini'),
-    IA('chatgpt', 'chatgpt', 9240, 5),
-    IA('copilot', 'copilot-web', 9264, 6, Path.home() / '.edge-copilot-9264', True),
+    IA('gemini', 'gemini-web', 9267, 10, SERVICIO / 'perfil-gemini'),
+    IA('chatgpt', 'chatgpt', 9240, 10),
+    IA('copilot', 'copilot-web', 9264, 10, Path.home() / '.edge-copilot-9264', True),
 )
 
 

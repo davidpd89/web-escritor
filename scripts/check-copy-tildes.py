@@ -325,7 +325,9 @@ INTERNAL_LEFT = re.compile(
     r'modulos_permitidos|para_quien|edad_y_sensibilidad|encaje_documentado|esta_edicion|temas_y_enfoque|'
     r'contenido_y_uso|como_se_utiliza|edad_y_formato|que_formato_elegir|lecturas_afines|genero_gpt|publico_gpt|'
     r'libros_en_la_web|candidatos_parecidos|autores_frecuentes|generos_frecuentes|por_donde_empezar|'
-    r'fecha_revision|fuente_hash)\b|(?<![:\w])null\b')
+    # 25/12: «…en la ruta de genero_amazon. Ophelia llega…» se publicó porque las claves nuevas no estaban en la lista;
+    # tests/test_claves_internas.py comprueba que están todas las que reciben las IA.
+    r'\w+_amazon|otros_papeles|medidas_y_peso|afines_ids|fecha_revision|fuente_hash)\b|(?<![:\w])null\b')
 
 
 def clean_generated(text: str) -> str | None:

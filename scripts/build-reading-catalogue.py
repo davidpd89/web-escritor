@@ -4833,11 +4833,17 @@ def amazon_related(data, book):
         return []
     by_id = cached(data, 'published_by_id', lambda: {x['id']: x for x in published_books(data)})
     own = related_work(book)
+    indice = cached(data, 'related_category_index', lambda: category_index(data))
+    publico, edad = audience({c['id'] for c in categories(data, book, indice)}), min_age(book)
     out, seen, works = [], set(), set()
     for campo, motivo in (('tambien_compraron', 'También lo compraron en Amazon'), ('tambien_vieron', 'También lo vieron en Amazon')):
         for i in book.get(campo) or []:
             x = by_id.get(i)
             if x is None or i in seen or i == book['id'] or same_work_as(own, work := related_work(x)) or work in works:
+                continue
+            # La misma regla que el resto del carrusel (25/12: los «Cuentos de la selva» llevaban a un crimen juvenil).
+            otro, suya = audience({c['id'] for c in categories(data, x, indice)}), min_age(x)
+            if (publico and otro and publico != otro) or (None not in (edad, suya) and abs(edad - suya) > 4):
                 continue
             seen.add(i)
             works.add(work)
