@@ -48,6 +48,17 @@ def without(n):
 
 
 class QuarantineTest(unittest.TestCase):
+    def test_isolate_keeps_stored_names(self):
+        # El nombre que pinta la web no se guarda: chocaba con la ficha de autor y tumbó «Autores pendientes» (25/12).
+        before, data = clone(DATA), clone(DATA)
+        for lote in (before, data):
+            lote['libros'][1]['autores'] = ['Anna MILBOURNE']
+        self.assertEqual(q.build.display_author_page('Anna MILBOURNE'), 'Anna Milbourne')
+        data['libros'][0]['autores'] = []  # algo que apartar: la validación se repite
+        clean, out = q.isolate(data, ROOT, before, today='2026-12-25')
+        self.assertEqual(len(out), 1)
+        self.assertEqual(clean['libros'][1]['autores'], ['Anna MILBOURNE'])
+
     def test_bad_new_book_leaves_the_batch(self):
         before, book, cats = without(0)
         data = clone(DATA)

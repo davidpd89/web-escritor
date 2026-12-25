@@ -144,6 +144,18 @@ def sigue_apartado(h, version, today):
     return bool(version and reciente and h.get('huella') == huella(h['libro'], h['categorias'], version))
 
 
+def validar_sin_presentar(data, root):
+    """build.validate() sin quedarse con los nombres que pinta la web. El validador deja autor y sello «presentados»
+    en los mismos libros; guardarlos hacía pasar por cambiados libros intactos y chocaba con la grafía de la ficha de
+    autor («Anna MILBOURNE»): 32 libros señalados y la pasada entera perdida (25/12/2026, 51734572705)."""
+    origen = [(b, {c: b[c] for c in ('autores', 'editorial') if c in b}) for b in data['libros'] if isinstance(b, dict)]
+    try:
+        return build.validate(data, root)
+    finally:
+        for libro, campos in origen:
+            libro.update(campos)
+
+
 def isolate(data, root, previous=None, held=(), today=None, flagged=None, por_libro=None):
     """Valida `data` apartando libros hasta que pasa. Devuelve (data, apartados) o lanza ValidationError.
 
@@ -186,7 +198,7 @@ def isolate(data, root, previous=None, held=(), today=None, flagged=None, por_li
             for book_id, why in blame.items():
                 if book_id not in reverted and any(b['id'] == book_id for b in data['libros']):
                     raise build.ValidationError(f'{book_id}: {why}', libro=book_id, regla=why)
-            build.validate(data, root)
+            validar_sin_presentar(data, root)
             return data, out + quietos
         except build.ValidationError as exc:
             book_id = owner(exc, data)
@@ -700,7 +712,7 @@ def repair_restored(clean, out, published, root, today):
     if candidato['libros'] == clean['libros']:
         return []
     try:
-        build.validate(candidato, root)
+        validar_sin_presentar(candidato, root)
     except build.ValidationError as exc:
         print(f'Cuarentena: los restaurados se quedan sin reparar ({exc})', flush=True)
         return []
