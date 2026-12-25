@@ -101,6 +101,9 @@ def _tras_cita(text):
     return resto if resto[:1].isupper() and len(resto.split()) >= 10 else text
 
 
+EXCERPT_ENOUGH = 15  # palabras; el extracto enseña 24
+
+
 def editorial_excerpt(value, limit=24):
     """A short attributed excerpt for cards and meta descriptions."""
     paragraphs = [p for p in _synopsis_paragraphs(value) if len(p.split()) >= 10
@@ -117,7 +120,9 @@ def editorial_excerpt(value, limit=24):
         folded = normalize_text(text)
         letters = [ch for ch in text if ch.isalpha()]
         uppercase = sum(ch.isupper() for ch in letters) / max(1, len(letters))
-        value = min(len(text.split()), 80) / 20
+        # Con EXCERPT_ENOUGH palabras ya vale, y a igual nota gana el primero: puntuar por longitud hasta 80 sacaba un
+        # párrafo del medio en un tercio de las fichas («Pero Los hijos malditos…», «Una de ellas…»; 25/12/2026).
+        value = min(len(text.split()), EXCERPT_ENOUGH) / EXCERPT_ENOUGH * 4
         if uppercase > .6:
             value -= 10
         if any(word in folded for word in ('bestseller', 'premio', 'exito internacional', 'vuelve el autor', 'llega a las librerias', 'nuevo libro', 'fenomeno editorial')):
