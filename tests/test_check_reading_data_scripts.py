@@ -8,6 +8,7 @@ import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('check_reading_data', ROOT / 'scripts/check-reading-data.py')
@@ -40,6 +41,14 @@ class ScriptsDeDatosTest(unittest.TestCase):
             fallos = puerta.run_scripts(raiz)
             self.assertEqual([f['test'] for f in fallos], ['tests/test-mal.py'])
             self.assertIn('titulo de 206', fallos[0]['texto'])
+
+    def test_el_registro_dice_que_comprobaciones_son_las_lentas(self):
+        reloj = iter((0, 95, 100, 103, 200, 240))
+        with mock.patch.object(puerta.time, 'monotonic', lambda: next(reloj)):
+            medir = puerta.cronometrada(lambda nombre: nombre.upper())
+            self.assertEqual([medir(n) for n in ('larga', 'corta', 'media')], ['LARGA', 'CORTA', 'MEDIA'])
+        self.assertEqual(puerta.mas_lentas(), '  más lentas: larga 95s, media 40s')
+        self.assertEqual(puerta.mas_lentas(), '')  # cada fase cuenta solo lo suyo
 
 
 if __name__ == '__main__':
