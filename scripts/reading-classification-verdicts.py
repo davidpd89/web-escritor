@@ -31,7 +31,7 @@ import time
 import urllib.request
 from collections import Counter, deque
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, timedelta
 from itertools import islice
 from pathlib import Path
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -179,6 +179,13 @@ def fila(tid: str, b: dict) -> str:
 def orden(ids, semilla: str) -> list[str]:
     """Orden pseudoaleatorio estable por semilla: los parecidos no van juntos y cada fase baraja distinto."""
     return sorted(ids, key=lambda i: hashlib.sha256(f'{semilla}:{i}'.encode()).hexdigest())
+
+
+def urgentes_primero(ids, libros: dict, hoy: date) -> list[str]:
+    """Delante, los libros que se anuncian ya (de hace 3 días a dentro de 40), sin deshacer el barajado: con 3.186 en
+    cola (25/12/2026) salían al azar y 75 de los 93 anunciados ese día llegaron al canal sin veredicto."""
+    desde, hasta = (hoy - timedelta(days=3)).isoformat(), (hoy + timedelta(days=40)).isoformat()
+    return sorted(ids, key=lambda i: not desde <= str((libros.get(i) or {}).get('fecha_publicacion') or '') <= hasta)
 
 
 def etiqueta_txt(gen, pub) -> str:
@@ -378,6 +385,7 @@ def run(args) -> int:
     reglas = etiquetas_reglas(data)
     estado = read_json(ESTADO, {})
     cola = pendientes(data, {**veredictos_main(), **aceptados(estado)}, estado)
+    cola = urgentes_primero(cola, libros, date.today())
     if args.max_libros:
         cola = cola[:args.max_libros]
     print(f'{len(cola)} libros sin veredicto (prompt v{v})', flush=True)
@@ -413,7 +421,7 @@ def run(args) -> int:
         write_json(ESTADO, estado)
         lotes = []
         for fase, ids in trabajo.items():
-            ids = orden(ids, f'{date.today()}:{fase}:{vuelta}')
+            ids = urgentes_primero(orden(ids, f'{date.today()}:{fase}:{vuelta}'), libros, date.today())
             lotes += [(fase, ids[k:k + args.lote]) for k in range(0, len(ids), args.lote)]
         if not lotes:
             break

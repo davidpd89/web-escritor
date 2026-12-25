@@ -475,7 +475,7 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
     catalog = from_reading_catalogue(
         root / "catalogue.json", root / "channels.json", groups, cover_root=root / "covers",
         rutas=main_json("reading-amazon-rutas.json"), today=today, tag=intake["amazon_partner_tag"],
-        comunidades=comunidades,
+        comunidades=comunidades, veredictos=main_json("reading-classification-verdicts.json"),
     )
     catalog["digests"] = digest_candidate_keys(catalog, today)
     cover_fixes = []
