@@ -171,9 +171,14 @@ def normalizar_titulo(book):
     titulo = book.get('titulo')
     if not isinstance(titulo, str) or not titulo.strip():
         return 0
-    limpio = enlaces_en_minuscula(nombres_propios(signos_sueltos(sin_su_isbn(texto_plano(titulo), book.get('isbn13')))))
-    if book.get('idioma') == 'es':
-        limpio = titulo_con_vocabulario(limpio)  # tildes y nombres propios que la fuente pierde
+    limpio = sin_su_isbn(texto_plano(titulo), book.get('isbn13'))
+    for _ in range(4):  # una regla puede habilitar otra (el nombre propio cambia el reparto de mayúsculas): hasta que no cambie
+        previo = limpio
+        limpio = enlaces_en_minuscula(nombres_propios(signos_sueltos(limpio)))
+        if book.get('idioma') == 'es':
+            limpio = titulo_con_vocabulario(limpio)  # tildes y nombres propios que la fuente pierde
+        if limpio == previo:
+            break
     if len(limpio) > 200:  # el contrato admite hasta 200
         # Primero se quita el subtítulo; si aun así no cabe, corte por palabra.
         principal = re.split(r'\s[:\-–—]\s|:\s', limpio, maxsplit=1)[0].strip()
