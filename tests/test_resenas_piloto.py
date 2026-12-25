@@ -64,6 +64,13 @@ class ContratoTest(unittest.TestCase):
         self.assertIn('frase comodín', fallos)
         self.assertIn('cifra de valoración', fallos)
 
+    def test_estrellas_del_cielo_o_del_titulo_no_son_valoracion(self):
+        base = texto()['que_destacan']
+        for frase, falla in ((' Bajo las estrellas del desierto.', False), (' Le dan cinco estrellas.', True),
+                             (' Merece 5 estrellas.', True)):
+            fallos = ' '.join(rp.contrato(texto(que_destacan=base + frase), LIBRO)[0])
+            self.assertEqual('cifra de valoración' in fallos, falla, frase)
+
     def test_cita_larga_falla_y_titulo_no(self):
         larga = texto(que_destacan=texto()['que_destacan'] + ' «me la leí de un tirón y lloré con el último capítulo entero»')
         self.assertTrue(any('cita' in f for f in rp.contrato(larga, LIBRO)[0]))

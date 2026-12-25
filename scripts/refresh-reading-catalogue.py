@@ -968,8 +968,8 @@ def autores_refresh():
     before = [p.read_bytes() if p.exists() else None for p in paths]
     limite = publisher.publication.limite_del_job()
     inicio = time.monotonic()
-    plazo = lambda: (limite is not None and time.monotonic() - inicio >= AUTORES_MINIMO  # noqa: E731
-                     and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])
+    plazo = lambda: CEDER['si']() or (limite is not None and time.monotonic() - inicio >= AUTORES_MINIMO  # noqa: E731
+                                      and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])
     # Primero las fotos de Amazon (las localizó el lector de páginas de autor): son unas decenas de descargas de
     # segundos. Al final llegaban con el plazo ya agotado por Wikidata y no entraba ninguna (22/12: 56 candidatos,
     # 0 fotos, sin errores). Wikidata no pisa una foto puesta; con 1810 autores pendientes allí, esperar era no tenerla.
@@ -1011,8 +1011,8 @@ def sellos_refresh():
     from reading_ttl_source import consulta_ttl
     limite = publisher.publication.limite_del_job()
     inicio = time.monotonic()
-    plazo = lambda: (limite is not None and time.monotonic() - inicio >= SELLOS_MINIMO  # noqa: E731
-                     and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])
+    plazo = lambda: CEDER['si']() or (limite is not None and time.monotonic() - inicio >= SELLOS_MINIMO  # noqa: E731
+                                      and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])
     # Con plazo de job no hay cupo propio: el tope de 30 por noche dejaba 859 sellos en cola (18/12, 26 altas por
     # noche). Corta el plazo, que reserva lo de publicar, o el 429/403 de la fuente.
     tope = None if limite is not None else SELLOS_SIN_PLAZO
@@ -1039,7 +1039,7 @@ def sinopsis_refresh(config, *, publish):
     if not publish:
         config = {**config, 'max_ttl_synopsis': SINOPSIS_ENSAYO, 'max_google_synopsis': SINOPSIS_ENSAYO}
     sinopsis_de_respaldo(books, state, config, datetime.now(ZoneInfo('Europe/Madrid')).date(), stats,
-                         parar=lambda: limite is not None and (
+                         parar=lambda: CEDER['si']() or limite is not None and (
                              limite - time.monotonic() < MIN_TRASLADO
                              or (time.monotonic() - inicio >= SINOPSIS_MINIMO
                                  and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])))
@@ -1054,6 +1054,46 @@ def sinopsis_refresh(config, *, publish):
         return False
     changed = catalogue_store.save(path, books)
     return write_changed(state_path, state) or changed
+
+
+# Los jobs de precios y de autores comparten turno con la carga (un solo escritor) y pueden durar 5 h; el 25/12 la carga
+# de la noche esperó más de 3 h detrás de los precios. Con una carga esperando y este rato ya trabajado, dejan de
+# consultar y publican lo hecho: lo que falta vuelve en su próxima pasada, que empieza por lo más antiguo.
+CESION_MINIMO = 45 * 60
+CESION_CADA = 5 * 60
+CARGA_FLUJO = 'reading-catalogue-sync.yml'
+
+
+def carga_esperando():
+    """True si hay una carga parada en el turno (GitHub la deja `pending` o `queued`). Sin respuesta, False."""
+    try:
+        runs = gh_listas.ultimas(publisher.publication.gh, 'run', 'list', '--workflow', CARGA_FLUJO, '--json', 'status', n=20)
+    except Exception as exc:  # noqa: BLE001 - gh caído: se sigue hasta el plazo del job, como antes
+        print(f'::warning::Sin estado de la carga para cederle el turno ({type(exc).__name__})', flush=True)
+        return False
+    return any(r.get('status') in {'pending', 'queued', 'waiting'} for r in runs)
+
+
+class Cesion:
+    """`cesion()` pasa a True cuando toca ceder el turno a una carga, y ya no vuelve atrás."""
+
+    def __init__(self, esperando=carga_esperando, reloj=time.monotonic):
+        self.esperando, self.reloj = esperando, reloj
+        self.inicio, self.mirado, self.cedido = reloj(), None, False
+
+    def __call__(self):
+        ahora = self.reloj()
+        if self.cedido or ahora - self.inicio < CESION_MINIMO:
+            return self.cedido
+        if self.mirado is None or ahora - self.mirado >= CESION_CADA:
+            self.mirado = ahora
+            self.cedido = self.esperando()
+            if self.cedido:
+                print('::notice title=Turno cedido::Hay una carga de libros esperando: se deja de consultar y se publica lo hecho.', flush=True)
+        return self.cedido
+
+
+CEDER = {'si': lambda: False}  # precios_job y autores_job ponen una Cesion; dentro de la propia carga no se cede
 
 
 PROVIDER_DOWN = ('provider_unavailable', 'pending_amazon_eligibility')
@@ -1165,13 +1205,13 @@ def barrido_amazon(config, market=None, reserva=None):
             from reading_amazon_market import recheck_generated_covers
             cover_stats=recheck_generated_covers(books,ROOT,provider,fetch_amazon_image,cover_bytes,now,fetch_json=fetch_cover_json,
                                                  max_requests=int(amazon_config.get('cover_recheck_requests',600)),
-                                                 deadline=plazo)
+                                                 deadline=plazo,stop=CEDER['si'])
             print('Portadas (repaso): '+json.dumps(cover_stats,ensure_ascii=True),flush=True)
         # Nightly sweep: prices are written into formatos_compra and the pages are
         # rebuilt below; prices stay published until a newer one replaces them. The same answer
         # brings the edition's cover: a book still on its typographic cover gets the real one.
         market,price_stats=refresh_offers(books,market,provider,tag,
-                                         now,sweep_days=int(amazon_config.get('sweep_days',7)),deadline=plazo,
+                                         now,sweep_days=int(amazon_config.get('sweep_days',7)),deadline=plazo,stop=CEDER['si'],
                                          cover=lambda book,url:swap_cover(book,ROOT,url,fetch_amazon_image,cover_bytes,now.date().isoformat()))
         MARKET_STATUS['precios']=price_stats.get('status')
         write_if_changed(ROOT/'.ci/reading-intake/prices-report.json',price_stats)
@@ -1862,6 +1902,7 @@ def precios_job(*, publish=False):
               f'último barrido: {ultimo_barrido() or "ninguno"}', flush=True)
         return None
     MARKET_STATUS.clear()
+    CEDER['si'] = Cesion()
     changed = barrido_amazon(config, reserva=RESERVA_PUBLICAR)
     if MARKET_STATUS.get('precios') in PROVIDER_DOWN:
         degrade('precios y portadas', RuntimeError(f"proveedor de precios: {MARKET_STATUS['precios']}"),
@@ -1905,6 +1946,7 @@ def autores_job(*, publish=False):
         print(f'Autores pendientes (ensayo): se buscaría hasta {RESERVA_PUBLICAR // 60} min antes del límite del job', flush=True)
         return None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    CEDER['si'] = Cesion()
     caidas = fichas_de_autor_y_sello() + sinopsis_del_job(config)
     for fase, exc in caidas:
         degrade(fase, exc, 'lo de la otra fase se publica')

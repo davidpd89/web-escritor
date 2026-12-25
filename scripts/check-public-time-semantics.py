@@ -15,9 +15,12 @@ import sys
 from datetime import date, datetime
 from html.parser import HTMLParser
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-TODAY = date.today()
+# El día de Madrid, que es con el que se fechan las páginas: en Actions (UTC) lo generado entre las 0:00 y la 1:00 (2:00 en
+# verano) salía «en el futuro» (25/12, run 51684014908).
+TODAY = datetime.now(ZoneInfo('Europe/Madrid')).date()
 REGISTRY = json.loads((ROOT / "data/content-registry.json").read_text(encoding="utf-8"))
 DEFAULTS = REGISTRY.get("defaults", {})
 

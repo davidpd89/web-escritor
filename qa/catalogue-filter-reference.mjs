@@ -67,14 +67,17 @@ export function filtrar(libros, consulta, ctx = {}) {
   const rawWords = (v.q || '').toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
   const relevance = b => {
     let score = 0;
-    const fields = fieldWords(b);
+    const fields = fieldWords(b), long = terms.some(term => term.length > 2);
     for (const term of terms) {
+      if (long && term.length <= 2) continue;
       const flat = compact(term);
       let best = 0;
       const max = fuzzy ? fuzzyMax(term) : 0;
-      fields.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? 1 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
+      fields.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? (nearWord(term, w, 1) ? 1.5 : 1) : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
+    const asked = wordsOf(terms.join(' ')).join(' '), head = wordsOf((b.title || '').split(/[:(.|]/)[0]).join(' ');
+    if (head && head === asked) score += 6; else if (head.startsWith(asked + ' ')) score += 2;
     if (`${b.author || ''} ${b.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => rawWords.includes(w) && w.length >= 3)) score += 1;
     return score;
   };
@@ -89,7 +92,9 @@ export function filtrar(libros, consulta, ctx = {}) {
     return prev[w.length] <= max;
   };
   const fuzzyMax = term => term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
-  const nearTerm = (term, w, max) => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max));
+  // Palabra entera parecida antes que principio parecido: «hobit» trae «hobbit», no «habitamos» (24/12).
+  let fuzzyStart = false;
+  const nearTerm = (term, w, max) => nearWord(term, w, max) || (fuzzyStart && w.length > term.length && nearWord(term, w.slice(0, term.length), max));
   const fuzzyTerm = (b, term) => {
     const max = fuzzyMax(term);
     if (searchOf(b).includes(term)) return true;
@@ -149,10 +154,15 @@ export function filtrar(libros, consulta, ctx = {}) {
   }
   };
   run();
+  const similar = ok => {
+    fuzzy = true;
+    for (fuzzyStart of [false, true]) { run(); if (ok()) return; }
+    fuzzy = false; run();
+  };
   // Erratas: solo si lo exacto no encuentra nada y alguna palabra tiene 4 letras o más; si tampoco hay parecidos, se queda lo exacto.
-  if (!found.length && v.q && terms.some(term => term.length >= 4)) { fuzzy = true; run(); if (!found.length) { fuzzy = false; run(); } }
+  if (!found.length && v.q && terms.some(term => term.length >= 4)) similar(() => found.length);
   // Lo exacto solo casa pegando palabras (ninguna palabra puntúa): mandan las erratas si traen una palabra parecida de verdad.
-  else if (v.q && terms.some(term => term.length >= 4) && terms.some(term => /\p{L}/u.test(term)) && !found.some(b => relevance(b) > 0)) { fuzzy = true; run(); if (!found.some(b => relevance(b) > 0)) { fuzzy = false; run(); } }
+  else if (v.q && terms.some(term => term.length >= 4) && terms.some(term => /\p{L}/u.test(term)) && !found.some(b => relevance(b) > 0)) similar(() => found.some(b => relevance(b) > 0));
   // Orden por precio de un formato: solo los libros con precio en ese formato (#2617); las casillas cuentan sin este corte.
   if (reglas.priceSortFormat(v)) found = found.filter(b => reglas.pricedForSort(b, v));
   const byRelevance = Boolean(v.q) && orden === 'editorial';

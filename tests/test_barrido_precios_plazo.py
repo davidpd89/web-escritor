@@ -122,6 +122,45 @@ class RefreshOffersConPlazo(unittest.TestCase):
         self.assertNotIn('cortado_por_tiempo', stats)
 
 
+class CesionDelTurno(unittest.TestCase):
+    """25/12: la carga de la noche esperó horas detrás del barrido de precios, que comparte su turno."""
+
+    def test_cede_tras_el_minimo_y_solo_si_una_carga_espera(self):
+        reloj, espera, consultas = Reloj(0), [False], []
+
+        def esperando():
+            consultas.append(reloj.t)
+            return espera[0]
+        cesion = refresh.Cesion(esperando, lambda: reloj.t)
+        self.assertFalse(cesion())
+        self.assertEqual(consultas, [], 'antes del mínimo ni pregunta')
+        reloj.t += refresh.CESION_MINIMO
+        self.assertFalse(cesion())
+        espera[0] = True
+        self.assertFalse(cesion(), 'no pregunta a GitHub en cada libro')
+        reloj.t += refresh.CESION_CADA
+        self.assertTrue(cesion())
+        espera[0] = False
+        self.assertTrue(cesion(), 'una vez cedido, se publica')
+        self.assertEqual(len(consultas), 2)
+
+    def test_carga_esperando_mira_el_estado_y_aguanta_sin_gh(self):
+        for estados, esperado in ((['in_progress', 'completed'], False), (['pending', 'in_progress'], True)):
+            with patch.object(refresh.gh_listas, 'ultimas', return_value=[{'status': e} for e in estados]):
+                self.assertEqual(refresh.carga_esperando(), esperado)
+        with patch.object(refresh.gh_listas, 'ultimas', side_effect=RuntimeError('gh caído')):
+            self.assertFalse(refresh.carga_esperando())
+
+    def test_el_barrido_para_y_guarda_lo_hecho(self):
+        reloj = Reloj(60)
+        catalogo = {'libros': libros(6)}
+        with patch.object(market_mod, 'PRICE_GROUP', 2):
+            _, stats = refresh_offers(catalogo, {'offers': []}, Proveedor(reloj), 'contrato-21', NOW, sweep_days=1,
+                                      clock=reloj, log=lambda _: None, stop=lambda: len(revisados(catalogo)) >= 2)
+        self.assertTrue(stats['cortado_por_tiempo'])
+        self.assertEqual(len(revisados(catalogo)), 2)
+
+
 class RepasoDePortadasConPlazo(unittest.TestCase):
     def test_pasado_el_plazo_no_pide_ni_marca_libros(self):
         reloj = Reloj(60)

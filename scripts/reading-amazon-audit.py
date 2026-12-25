@@ -46,6 +46,9 @@ RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche
 # Segundos entre páginas, además de la navegación humana del lector Edge (carga, mirar, ratón). Eran 15 fijos: con unas
 # 800 páginas sin un solo captcha (21-22/12) la pausa era el 40 % del tiempo por ficha. Si Amazon pide captcha, la
 # espera creciente del bucle sigue frenando.
+# Sinopsis leídas sin navegador que lleva cada publicación (scripts/amazon_sinopsis_plana.py): el resto, en la siguiente.
+# Una PR con las 22.800 pendientes no se podría revisar ni aislar si un contrato la señala.
+SINOPSIS_POR_PUBLICACION = 6000
 # 23/12 (David): solo se abren enlaces y se copia, sin clics; Amazon no pone pegas. Pausa corta; el captcha sigue frenando.
 PAUSE = (1, 3)
 
@@ -464,6 +467,14 @@ def apply_ficha_completa(book, record, ficha, asins):
     # ya estaba no se pisa; si es el mismo que dice la ficha y le faltaba la fuente, se le pone.
     fuente = {'origen': 'amazon_ficha_firma', 'url': f"https://www.amazon.es/dp/{record['asin']}",
               'fecha': str(record['fecha'])[:10]} if record.get('asin') and record.get('fecha') else None
+    narradores = ficha.get('narradores')
+    if not book.get('narradores') and isinstance(narradores, list) and narradores and all(isinstance(n, str) and n.strip() for n in narradores):
+        book['narradores'] = [n.strip() for n in narradores]
+        puestos.append('narradores')
+    duracion = ficha.get('duracion_min')
+    if not book.get('duracion_audiolibro_min') and type(duracion) is int and 1 <= duracion <= 6000:
+        book['duracion_audiolibro_min'] = duracion
+        puestos.append('duracion_audiolibro')
     for campo in ('traductores', 'ilustradores', 'otros_papeles'):
         valor = ficha.get(campo)
         if not (isinstance(valor, list) and valor):
@@ -594,7 +605,7 @@ def ruta_migas(migas):
 
 
 def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
-                  filas=None, arbol=None, sagas_autor=None, almacen_autores=None):
+                  filas=None, arbol=None, sagas_autor=None, almacen_autores=None, sinopsis=None):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
     de reconocer las tipográficas de la ingesta de Amazon, 1449 quedaron registradas como «editorial».
@@ -603,7 +614,9 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     trae y cubre los libros que el lector aún no abrió; con `arbol` (departamentos del barredor) también sus
     `categorias_amazon`. `sagas_autor` ({ISBN-13: saga}, amazon_autores.sagas_por_isbn): serie y número que la página
     de autor da a los libros cuya ficha no trae saga. `almacen_autores` (`.local/amazon-autores/autores.json`): biografía,
-    libro más popular y libros de cada autor con `amazon_autor_id` (amazon_autores.datos_catalogo), solo datos."""
+    libro más popular y libros de cada autor con `amazon_autor_id` (amazon_autores.datos_catalogo), solo datos.
+    `sinopsis` ({id: registro}, amazon_sinopsis_plana): las leídas sin navegador, para los libros que siguen sin ninguna;
+    no cuentan como ficha auditada."""
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
@@ -631,6 +644,18 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         for campo in puestos:
             stats['ficha_fields'][campo] = stats['ficha_fields'].get(campo, 0) + 1
         stats['categories_added'] += 'categorias' in amazon_listados_aplicar.aplicar_categorias(book, record)
+    if sinopsis:
+        from sinopsis_google_books import cercania
+        faltan = [b for b in data['libros'] if b.get('estado') == 'publicado' and b['id'] in sinopsis and sin_sinopsis(b)]
+        planas = 0
+        for book in sorted(faltan, key=lambda b: cercania(b, today)):
+            if planas >= SINOPSIS_POR_PUBLICACION:
+                break
+            if apply_synopsis(book, sinopsis[book['id']]):
+                planas += 1
+                con_sinopsis.append(book)
+        stats['synopses_added'] += planas
+        stats['synopses_plain'] = planas
     if desde_autores := apply_author_sagas(data['libros'], sagas_autor):  # página de autor (ADR 0011, fase 4)
         stats['sagas_added'] += desde_autores
         stats['ficha_fields']['saga_autor'] = desde_autores
@@ -678,7 +703,8 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     import reparar_en_origen
     stats['repaired'] = reparar_en_origen.reparar_uno_a_uno(con_sinopsis)
     stats['repaired'] |= reparar_en_origen.reparar_de_lote(data['libros'])  # frente al catálogo entero
-    stats['accents_repaired'] = reading_quarantine.repair_title_accents([book for book, _ in published], tree, today)
+    stats['accents_repaired'] = reading_quarantine.repair_title_accents(
+        list({b['id']: b for b in [*(book for book, _ in published), *con_sinopsis]}.values()), tree, today)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     autores_path = tree / 'data/reading-authors.json'
     if autores_path.exists():
@@ -709,8 +735,9 @@ def load_module(name, rel):
 
 
 def publish():
-    records, filas = read_json(RECORD, {}), amazon_listados_aplicar.filas_locales()
-    if not records and not filas:
+    import amazon_sinopsis_plana
+    records, filas, sinopsis = read_json(RECORD, {}), amazon_listados_aplicar.filas_locales(), amazon_sinopsis_plana.cargar()
+    if not records and not filas and not sinopsis:
         print('Sin registro que publicar')
         return False
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
@@ -720,7 +747,7 @@ def publish():
     stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
                           arbol=amazon_listados_aplicar.arbol_local(),
                           sagas_autor=amazon_autores.sagas_por_isbn(almacen := amazon_autores._leer(amazon_autores.SALIDA, {})),
-                          almacen_autores=almacen)
+                          almacen_autores=almacen, sinopsis=sinopsis)
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
     # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
     # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
@@ -775,6 +802,24 @@ def arrancar_barrido(args, amazon_edge):
     return parar, hilo
 
 
+def arrancar_sinopsis(horas):
+    """Las sinopsis que faltan, sin navegador, en un hilo de este proceso (scripts/amazon_sinopsis_plana.py). Su propio
+    candado evita dos lecturas a la vez. Devuelve (parar, hilo)."""
+    import threading
+    import amazon_sinopsis_plana
+    parar = threading.Event()
+
+    def leer():
+        try:
+            amazon_sinopsis_plana.leer(amazon_sinopsis_plana.libros_del_catalogo(), horas, parar=parar)
+        except Exception as exc:  # noqa: BLE001 - un fallo aquí no puede parar el lector de fichas
+            print(f'Sinopsis sin navegador: {type(exc).__name__}: {exc}', flush=True)
+
+    hilo = threading.Thread(target=leer, name='sinopsis', daemon=True)
+    hilo.start()
+    return parar, hilo
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='cmd', required=True)
@@ -797,6 +842,8 @@ def main(argv=None):
                     help='barrido rápido de categorías (scripts/amazon_barrido.py) con estas pestañas en el MISMO Edge: '
                          'un solo Edge y un solo puerto para todo Amazon; el fondo lo lee el barrido y los listados '
                          'solo leen novedades. 0 = sin barrido')
+    ru.add_argument('--sin-sinopsis', dest='sinopsis', action='store_false',
+                    help='sin la lectura de sinopsis sin navegador (scripts/amazon_sinopsis_plana.py)')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
@@ -808,6 +855,7 @@ def main(argv=None):
         import amazon_isbn_sueltos
         anotar_pid_lector()
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
+        sinopsis = arrancar_sinopsis(args.hours) if args.fichas and args.sinopsis else None
         try:
             loop(args, amazon_edge.fetch,
                  amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
@@ -815,6 +863,9 @@ def main(argv=None):
                  amazon_autores.Lector(amazon_edge.lector()) if args.autores else None,
                  amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None)
         finally:
+            if sinopsis is not None:
+                sinopsis[0].set()
+                sinopsis[1].join(60)
             if barrido is not None:
                 parar, hilo = barrido
                 parar.set()

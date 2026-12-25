@@ -643,6 +643,31 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(next(x for x in blocks if x['modulo'] == self.third)['texto'], longer['texto'])
         self.assertNotIn('1987', ' '.join(x['texto'] for x in blocks))
 
+    def test_un_lote_grande_acaba_con_el_repaso_de_lo_que_mas_se_devuelve(self):
+        lote = texts.build_prompt([self.payload] * 6)
+        final = lote[lote.rindex('Antes de responder'):]
+        self.assertGreater(lote.rindex('Antes de responder'), lote.rindex(self.book['id']))
+        for clave in ('sinopsis_editorial', 'afines_catalogo', str(texts.COPY_WORDS)):
+            self.assertIn(clave, final)
+        self.assertNotIn('Antes de responder, repasa', texts.build_prompt([self.payload]))
+
+    def test_una_correccion_que_no_cambia_nada_no_se_repite(self):
+        wrong = {**self.others[2], 'texto': self.others[2]['texto'] + ' Se publicó en 1987.'}
+        first = {'id': self.book['id'], 'bloques': [self.block, self.others[0], self.others[1], wrong]}
+        sent = []
+
+        def send(question, port, wait_min, follow_up):
+            n, message = 0, question
+            while message:
+                sent.append(message)
+                n += 1
+                message = follow_up('```json\n' + json.dumps({'fichas': [first]}, ensure_ascii=False) + '\n```', n)
+
+        with mock.patch.object(texts, 'SHORT_BLOCK', 0):
+            fichas = texts.converse([self.payload], {}, 0, 1, send=send)
+        self.assertEqual(len(sent), 2)  # la consulta y una sola corrección
+        self.assertEqual([f['id'] for f in fichas], [self.book['id']])
+
     def test_a_failed_repair_turn_keeps_the_fichas_already_received(self):
         wrong = {**self.others[2], 'texto': self.others[2]['texto'] + ' Se publicó en 1987.'}
         first = {'id': self.book['id'], 'bloques': [self.block, self.others[0], self.others[1], wrong]}
