@@ -206,8 +206,25 @@ def normalizar_sinopsis(book):
     return cambios
 
 
+# «Consta de 1 página»: Amazon da 1 o 2 «páginas» a estuches, tarots, bolsas, juegos y packs (25/12/2026, 28 fichas
+# publicadas con 1-2). Un libro no tiene 1 página: el dato no es de la edición y se retira (con la frase que lo repite).
+PAGINAS_MINIMAS = 3
+CONSTA_DE_PAGINAS = re.compile(r' ?Consta de \d+ páginas?\.?')
+
+
+def normalizar_paginas(book):
+    paginas = book.get('numero_paginas')
+    if not isinstance(paginas, int) or isinstance(paginas, bool) or paginas >= PAGINAS_MINIMAS:
+        return 0
+    del book['numero_paginas']
+    for key in ('descripcion_breve', 'sinopsis_breve'):
+        if isinstance(book.get(key), str):
+            book[key] = CONSTA_DE_PAGINAS.sub('', book[key])
+    return 1
+
+
 FUNCIONES = (normalizar_autores, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
-             normalizar_sinopsis)
+             normalizar_sinopsis, normalizar_paginas)
 
 
 SUSTITUCION = '�'

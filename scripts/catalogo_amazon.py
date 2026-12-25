@@ -1680,7 +1680,7 @@ def to_record(entry, day, proper=None):
         'encuadernacion': binding_text[:1].upper() + binding_text[1:], 'formato_edicion': fmt,
         'materias': record_subjects(item, materias), 'palabras_clave': [], 'nodos': nodes[:12],
         'fecha_publicacion_edicion': published[:10], 'precision_fecha': 'dia',
-        'numero_paginas': pages if isinstance(pages, int) and 0 < pages < 10000 else None,
+        'numero_paginas': pages if isinstance(pages, int) and 2 < pages < 10000 else None,
         'portada_fuente_url': f'https://www.amazon.es/dp/{asin}', 'cover_use_basis': COVER_BASIS,
         'fuente_bibliografica_url': f'https://www.amazon.es/dp/{asin}',
         'item': item,
