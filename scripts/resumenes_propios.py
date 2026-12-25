@@ -160,7 +160,7 @@ def conversar(fichas, enviar):
     buenos, malos = {}, {i: ['sin respuesta'] for i in por_id}
 
     def seguir(respuesta, turno):
-        for fila in rt.extract_json(respuesta or '') or []:
+        for fila in rt.extract_json(respuesta or '') or rt.rescatar_fichas(respuesta or '') or []:
             ficha = por_id.get(str(fila.get('id'))) if isinstance(fila, dict) else None
             if not ficha or ficha['id'] in buenos:
                 continue
