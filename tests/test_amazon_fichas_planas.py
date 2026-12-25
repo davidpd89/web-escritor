@@ -54,6 +54,26 @@ class PlanoTest(unittest.TestCase):
             amazon_plano.con_bloque('<title>Página no encontrada</title>', 'https://www.amazon.es/dp/X')
 
 
+class LigeroTest(unittest.TestCase):
+    def test_da_el_mismo_bloque_que_la_peticion_normal_y_reabre_tras_un_fallo(self):
+        import amazon_edge
+        lector = amazon_edge.LectorLigero()
+        abiertas, cerradas = [], []
+        lector.abrir = lambda: abiertas.append(1) or setattr(lector, 'ws', object())
+        lector.cerrar = lambda: cerradas.append(1) or setattr(lector, 'ws', None)
+        lector.cargar = lambda url: None
+        lector.evaluar = lambda js: FICHA
+        url = 'https://www.amazon.es/dp/8412818067'
+        self.assertEqual(edge_extract(lector.fetch(url)), edge_extract(amazon_plano.fetch(url, pedir=lambda _u: FICHA)))
+
+        def caida(js):
+            raise RuntimeError('websocket cerrado')
+        lector.evaluar = caida
+        with self.assertRaises(OSError):
+            lector.fetch(url)
+        self.assertEqual((len(abiertas), len(cerradas)), (1, 1))
+
+
 class HiloTest(unittest.TestCase):
     def crear(self, leer, cola, registro=None, espera=(0.01, 0.01)):
         self.guardado = {}

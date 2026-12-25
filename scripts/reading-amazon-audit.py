@@ -372,15 +372,18 @@ def altas_en_pausa(root=ROOT):
     return (read_json(root / 'data/reading-intake-config.json', {}).get('amazon_catalogo') or {}).get('altas_en_pausa')
 
 
-def fichas_planas():
-    """El lector sin navegador con el registro de este worktree."""
+def fichas_planas(ligero=None):
+    """El lector sin navegador con el registro de este worktree. `ligero` (amazon_edge.LectorLigero): las pide con una
+    pestaña del Edge, tres veces más deprisa; se usa con las altas en pausa, en lugar del barrido de categorías."""
     import amazon_plano
+    pedir = ligero.fetch if ligero else amazon_plano.fetch
 
     def guardar(registro):
         write_json(RECORD_PLANO, registro)
     almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
     return amazon_fichas_planas.FichasPlanas(
-        lambda libro, dia: audit_book(libro, almacen.guardando(amazon_plano.fetch, lambda: dia), dia), due, lambda: read_json(RECORD_PLANO, {}), guardar, MADRID)
+        lambda libro, dia: audit_book(libro, almacen.guardando(pedir, lambda: dia), dia), due, lambda: read_json(RECORD_PLANO, {}), guardar, MADRID,
+        ritmo=amazon_fichas_planas.RITMO_LIGERO if ligero else amazon_fichas_planas.RITMO)
 
 
 def start_publish():
@@ -968,12 +971,18 @@ def main(argv=None):
         import amazon_listados
         import amazon_isbn_sueltos
         anotar_pid_lector()
+        # En pausa todo el Edge es para los publicados: ni categorías ni novedades, que buscan libros que no van a entrar.
+        pausa_altas = altas_en_pausa()
+        if pausa_altas:
+            args.barrido, args.listados = 0, False
+            print(f'Altas en pausa: solo libros publicados ({pausa_altas})', flush=True)
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
-        planas = fichas_planas() if args.fichas and args.planas else None
+        ligero = amazon_edge.LectorLigero() if pausa_altas and args.fichas and args.planas else None
+        planas = fichas_planas(ligero) if args.fichas and args.planas else None
         lector_autores = amazon_autores.Lector(amazon_edge.lector()) if args.autores else None
         nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo,
                                                  autores=lector_autores)
-                  if args.fichas and args.nuevos and not altas_en_pausa() else None)
+                  if args.fichas and args.nuevos and not pausa_altas else None)
         almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
         try:
             loop(args, almacen.guardando(amazon_edge.fetch, lambda: datetime.now(MADRID).date().isoformat()),
@@ -984,6 +993,8 @@ def main(argv=None):
         finally:
             if planas is not None:
                 planas.terminar()
+            if ligero is not None:
+                ligero.cerrar()
             if barrido is not None:
                 parar, hilo = barrido
                 parar.set()
