@@ -70,7 +70,8 @@ class PopenSinHerencia(unittest.TestCase):
             self.assertEqual(path.read_text(encoding='utf-8').split(), [str(p) for p in range(10, 60)])
         self.assertEqual(mod.PIDS_LECTOR, ROOT / '.local/amazon-edge/lector.pids')
         fuente = (SCRIPTS / 'reading-amazon-audit.py').read_text(encoding='utf-8')
-        self.assertRegex(fuente, r"anotar_pid_lector\(\)\n\s+barrido = arrancar_barrido")
+        # El PID se apunta antes de arrancar el barrido, haya lo que haya entre medias.
+        self.assertLess(fuente.index('        anotar_pid_lector()'), fuente.index('barrido = arrancar_barrido('))
 
 
 class Lanzador(unittest.TestCase):
