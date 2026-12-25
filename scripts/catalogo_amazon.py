@@ -147,6 +147,27 @@ AMAZON_SUBJECTS = {
     'Infantil': ['infantil'],
     'Novela juvenil': ['juvenil'],
 }
+# Departamentos y ramas anchas: solo cuando ningún nodo más concreto da materia. El 25/12 unos 170 libros de una carga
+# («Humor», «Salud, familia y desarrollo personal», «Mente, cuerpo y espiritualidad»…) se quedaban fuera de la web por no
+# tener dónde ponerlos. Los géneros son los de reading_taxonomy.DEPARTMENT_GENRES, que ya clasifica así los publicados.
+BROAD_SUBJECTS = {key(node): subject for node, subject in {
+    'Humor': 'Humor', 'Humor y sátira': 'Humor', 'Ficción cómica': 'Humor', 'Erótica': 'Romance',
+    'Libros de literatura y ficción erótica': 'Romance', 'Policíaca, negra y suspense': 'Misterio',
+    'Economía y empresa': 'Economía', 'Salud, familia y desarrollo personal': 'Autoayuda',
+    'Mente, cuerpo y espiritualidad': 'Religión y espiritualidad', 'Libros y guías de viaje': 'Viajes',
+    'Informática, internet y medios digitales': 'Guías y referencia',
+}.items()}
+STUDY_NODES = re.compile(r'^(?:libros de texto|libros universitarios|guias de estudio)')
+
+
+def broad_subjects(nodes):
+    """Materia del departamento para un libro sin otra; nada si es material de estudio (va a revisión, como antes)."""
+    keys = [key(n) for n in nodes]
+    if any(STUDY_NODES.match(k) for k in keys):
+        return []
+    return list(dict.fromkeys(BROAD_SUBJECTS[k] for k in keys if k in BROAD_SUBJECTS))
+
+
 SUBJECT_OF_NODE = {key(node): subject for subject, nodes in AMAZON_SUBJECTS.items() for node in nodes}
 # Encuadernaciones de papel que el mapa común no conoce: el libro de cartón infantil (79 en la descarga del
 # 2026-11-06), el de tela, el de espiral y el grapado se compran igual que una tapa dura o blanda. «Libro» a secas
@@ -1700,6 +1721,7 @@ def to_record(entry, day, proper=None):
     if why := non_reading_reason(title, nodes):
         raise Rejected('no es un libro de lectura: ' + why)
     materias = public_subjects(dict.fromkeys(node_subjects(item) + [SUBJECT_OF_NODE[key(n)] for n in nodes if key(n) in SUBJECT_OF_NODE]))
+    materias = materias or broad_subjects(nodes)
     record = {
         'isbn13': isbn, 'asin': asin, 'titulo': title, 'autores': authors, 'editorial': publisher,
         'encuadernacion': binding_text[:1].upper() + binding_text[1:], 'formato_edicion': fmt,

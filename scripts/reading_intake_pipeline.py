@@ -92,6 +92,7 @@ GENRES = {
     'autoayuda': ('desarrollo-personal', 'Desarrollo personal'),
     'familia y crianza': ('familia-y-crianza', 'Familia y crianza'),
     'cocina': ('cocina', 'Cocina'),
+    'humor': ('humor', 'Humor'),
     # Sinónimos de las materias editoriales: una sola etiqueta por concepto en los filtros.
     'narrativa': ('narrativa', 'Narrativa contemporánea'),
     'narrativa contemporanea': ('narrativa', 'Narrativa contemporánea'),
