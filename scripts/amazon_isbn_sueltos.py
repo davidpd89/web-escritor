@@ -91,10 +91,9 @@ def cola_impresos(impresos, hechos, hoy):
     """ASIN B0… de tapas sin ISBN en el listado (amazon_listados.IMPRESOS_B0) cuya fecha cae en la ventana de la carga
     (de hoy − VENTANA_CARGA en adelante), los más cercanos a hoy primero. Fuera los abiertos hace menos de REPETIR_DIAS."""
     hoy_d = date.fromisoformat(hoy)
-    desde = (hoy_d - timedelta(days=amazon_listados.VENTANA_CARGA)).isoformat()
     limite = (hoy_d - timedelta(days=REPETIR_DIAS)).isoformat()
     salida = [(fecha_cercana.cercania(fila.get('fecha'), hoy_d), asin) for asin, fila in impresos.items()
-              if isinstance(fila, dict) and (fila.get('fecha') or '') >= desde
+              if amazon_listados.en_ventana(fila, hoy)
               and ((hechos.get(asin) or {}).get('visto') or '') <= limite]
     return [asin for _, asin in sorted(salida)]
 
