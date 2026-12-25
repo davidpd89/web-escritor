@@ -323,8 +323,9 @@ def amazon_cover_bytes(raw):
 def author_record(name, key, authors_books, today):
     """Ficha bibliográfica de un autor a partir de sus libros publicados (descripción y fuentes del catálogo)."""
     titles = '; '.join(b['titulo'] for b in authors_books[:4])
+    titles = f' incluidos en este catálogo: {titles}' if titles else ' en este catálogo'
     return {'slug': key, 'nombre': name, 'tipo': 'bibliografico',
-            'descripcion': f'Libros de {name} incluidos en este catálogo: {titles}. Consulta sus ediciones, fechas de publicación y fichas editoriales en los enlaces de cada libro.',
+            'descripcion': f'Libros de {name}{titles}. Consulta sus ediciones, fechas de publicación y fichas editoriales en los enlaces de cada libro.',
             'fuentes': [{'titulo': b['titulo'] + ' · ficha editorial', 'url': b['fuente_bibliografica_url']} for b in authors_books[:8]],
             'fecha_verificacion': today}
 

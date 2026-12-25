@@ -114,8 +114,8 @@ def reglas_generos(todos, retirados=None):
 
     El destino se comprueba contra lo que se publica en este despliegue: si la categoría ya no tiene página, a la de su
     tipo de libro; si tampoco, al catálogo (nunca un 301 a un 404). Su RSS va al de novedades y cualquier otra URL
-    bajo /generos/ (una regla comodín, al final), al índice de categorías. Los destinos viven en el núcleo, así que las
-    reglas solo van en él."""
+    bajo /generos/ (una regla comodín, al final), al índice de categorías. `reglas_por_worker` pone cada
+    regla en el Worker que atiende su URL."""
     if retirados is None:
         retirados = json.loads(RETIRADOS.read_text(encoding='utf-8'))['generos']
     todos = set(todos)
@@ -146,7 +146,7 @@ def reglas_autores(todos, retiradas=None):
 
     Una sola heredera: esa. Varias (la firma se repartió): la de slug más parecido al antiguo, y si ninguna se publica,
     el índice de autores. Solo vale una ficha que exista en este despliegue (nunca un 301 a un 404) y una ficha viva
-    nunca se redirige (las reglas van antes que los assets). Las reglas solo van en el núcleo, que atiende /autores/."""
+    nunca se redirige (las reglas van antes que los assets). `reglas_por_worker` pone cada una en el Worker de su URL."""
     if retiradas is None:
         retiradas = json.loads(AUTORES_RETIRADOS.read_text(encoding='utf-8')).get('retiradas', [])
     todos = set(todos)
@@ -165,6 +165,16 @@ def reglas_autores(todos, retiradas=None):
             destino = '/recomendaciones/autores/'
         reglas += [f'{origen}/ {destino} 301', f'{origen} {destino} 301']
     return reglas
+
+
+def reglas_por_worker(reglas, plan):
+    """{worker: [regla]}: cada redirección va en el Worker que recibe su URL de origen. Escritas siempre en el núcleo,
+    las de una carpeta que pasa a un fragmento nunca se aplicarían y la URL retirada daría 404."""
+    indice, salida = indice_prefijos(plan), {}
+    for regla in reglas:
+        origen = regla.split()[0].lstrip('/').split('*')[0]
+        salida.setdefault(worker_de_url(origen, indice, plan['nucleo']), []).append(regla)
+    return salida
 
 
 def es_dinamica(regla):
@@ -385,6 +395,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
     if out.exists():
         shutil.rmtree(out)
     todos = {r for rs in asignacion.values() for r in rs}
+    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos), plan)
     for w, rels in asignacion.items():
         destino = out / w / 'dist'
         for rel in rels:
@@ -401,8 +412,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
         if cabeceras.strip():
             destino.mkdir(parents=True, exist_ok=True)
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
-        reglas = ordenar_reglas(reglas_redirects(rels, todos)
-                                + (reglas_generos(todos) + reglas_autores(todos) if w == plan['nucleo'] else []))
+        reglas = ordenar_reglas(reglas_redirects(rels, todos) + retiradas.get(w, []))
         if excesos := errores_de_reglas(w, reglas):
             return asignacion, excesos, avisos
         (destino / '_redirects').write_text(CABECERA_REDIRECTS + ''.join(r + '\n' for r in reglas), encoding='utf-8')

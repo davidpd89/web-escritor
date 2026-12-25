@@ -43,6 +43,10 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(self.flagged('Frances es la lengua que estudia.'), ['Frances'])
         # La reparación de títulos de la carga no cambia: solo afecta a lo que se señala.
         self.assertEqual(tildes.restore_accents('Diccionario Español Aleman'), 'Diccionario Español Alemán')
+        for nombre in ('Autores: Mateo Aleman.', 'Autores: Ana Ruiz, Mateo Aleman.', 'Libros de Mateo Aleman incluidos en este catálogo'):
+            self.assertTrue(tildes.is_technical_use(nombre, 'aleman'), nombre)
+        for idioma in ('Curso de Aleman.', 'Aprende Aleman.', 'Libros de Aleman para empezar', 'Autores: Ana. Tema: Aleman.'):
+            self.assertFalse(tildes.is_technical_use(idioma, 'aleman'), idioma)
 
     def test_practica_as_a_verb_is_valid_spanish(self):
         text = 'El soporte permite consultar los pasos mientras se practica con los materiales de pintura.'
