@@ -250,7 +250,8 @@ class ReadingTextsTest(unittest.TestCase):
         páginas» (45 libros) es un error inequívoco y entra también en validate_block."""
         for frase in ('Harpercollins recoge también Kindle entre los formatos disponibles.', 'Es la única edición registrada para este título.',
                       'No figuran variantes digitales en el catálogo.', 'Es el formato que recoge la ficha de esta edición.',
-                      'No consta Kindle ni audiolibro.', 'No figuran Kindle ni audiolibro.'):
+                      'No consta Kindle ni audiolibro.', 'No figuran Kindle ni audiolibro.',
+                      'La diferencia documentada es la serie.', 'La información editorial confirma material adicional.'):
             self.assertTrue(texts.FICHA_FUENTE.search(frase), frase)
         for frase in ('Se publicó el 17 de septiembre de 2026 en tapa blanda.', 'Kindle figura entre los formatos de Penguin.',
                       'El catálogo de Penguin incluye otras novelas.', 'Tiene 320 páginas en tapa dura.'):
