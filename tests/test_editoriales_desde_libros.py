@@ -87,14 +87,49 @@ class AsignarTest(unittest.TestCase):
                          ['Capitán Swing Libros', 'Grupo Anaya', 'Penguin Random House Grupo Editorial'])
         self.assertEqual(mod.reparar_grupos(store), 0)
 
-    def test_no_crea_si_ttl_da_otro_sello(self):
+    def test_nombre_de_grupo_cada_libro_va_a_su_sello(self):
         books = [book('9788411111111', 'Penguin Random House Grupo Editorial'),
                  book('9788411111112', 'Penguin Random House Grupo Editorial')]
         pages = {i: ttl_page(i, 'Lumen', 'Penguin Random House Grupo Editorial') for i in ('9788411111111', '9788411111112')}
         stats, store, _ = self.run_asignar(books, pages)
-        self.assertEqual(store['editoriales'], [])
-        self.assertEqual(stats['sin_confirmar'], 1)
-        self.assertFalse(any(mod.linked(b) for b in books))
+        self.assertEqual([(p['nombre'], p['grupo']) for p in store['editoriales']],
+                         [('Lumen', 'Penguin Random House Grupo Editorial')])
+        self.assertEqual(stats['enlazados_por_isbn'], 2)
+        self.assertEqual({b['editorial'] for b in books}, {'Lumen'})
+
+    def test_el_autor_como_editorial_que_el_registro_da_por_autoedicion(self):
+        books = [book('9788411111111', 'Enrique Ruiz', autores=['Enrique Ruiz Pérez'])]
+        stats, store, _ = self.run_asignar(books, {'9788411111111': ttl_page('9788411111111', 'Autoedición', '')}, minimo=1)
+        self.assertEqual((books[0]['editorial'], store['editoriales'], stats['autoedicion']), ('Autoedición', [], 1))
+        self.assertTrue(mod.autopublicado(books[0]))
+
+    def test_marca_de_otra_empresa_conserva_su_nombre(self):
+        """«Icaria» de «Ediciones de Intervención Cultural»: el sello es Icaria y la empresa, su grupo."""
+        books = [book(f'978841111111{i}', 'Icaria Editorial', autores=[f'Autora {i}']) for i in range(3)]
+        pages = {b['isbn13']: ttl_page(b['isbn13'], 'Ediciones de Intervención Cultural', '') for b in books}
+        _, store, _ = self.run_asignar(books, pages, minimo=1)
+        self.assertEqual([(p['nombre'], p['grupo']) for p in store['editoriales']],
+                         [('Icaria Editorial', 'Ediciones de Intervención Cultural')])
+
+    def test_razon_social_en_el_registro_es_el_mismo_sello(self):
+        self.assertTrue(mod.mismo_sello(mod.publisher_key('Edebé'), 'Grupo EDEBÉ'))
+        self.assertTrue(mod.mismo_sello(mod.publisher_key('LID Editorial'), 'LID Editorial Empresarial'))
+        self.assertTrue(mod.mismo_sello(mod.publisher_key('Geoforenseek Editorial Científica y Académica'),
+                                        'Geoforenseek Editorial Cientifica y Acad'))
+        self.assertFalse(mod.mismo_sello(mod.publisher_key('Narrativa'), 'Sexto Piso'))
+        self.assertFalse(mod.mismo_sello('', 'Sexto Piso'))
+
+    def test_sello_extranjero_con_la_ficha_de_amazon_como_fuente(self):
+        def ext(n, editorial, autor):
+            return book(f'97815000000{n:02d}', editorial, autores=[autor], fuente_publicacion_url=f'https://www.amazon.es/dp/X{n}')
+        books = [ext(1, 'Ediciones Olejnik', 'Ana Gil'), ext(2, 'Ediciones Olejnik', 'Luis Paz'),
+                 ext(3, 'Rubin Editorial', 'Rubén Centurión'), ext(4, 'Legare Street Press', 'Ana Gil'),
+                 ext(5, 'Legare Street Press', 'Luis Paz'), ext(6, 'Lulu.com', 'Ana Gil'), ext(7, 'Lulu.com', 'Luis Paz'),
+                 ext(8, 'Sánchez Molina, Yesmin', 'Ana Gil'), ext(9, 'Sánchez Molina, Yesmin', 'Luis Paz')]
+        stats, store, calls = self.run_asignar(books, {}, minimo=1)
+        self.assertEqual([p['nombre'] for p in store['editoriales']], ['Ediciones Olejnik'])
+        self.assertEqual((calls, stats['enlazados_extranjeros']), ([], 2))
+        self.assertEqual(store['editoriales'][0]['fuentes'][0]['url'], 'https://www.amazon.es/dp/X1')
 
     def test_no_consulta_isbn_extranjero_ni_bajo_minimo(self):
         books = [book('9781234567890', 'Lulu.com'), book('9781234567891', 'Lulu.com'), book('9788499999999', 'Solo Uno')]
@@ -183,7 +218,7 @@ class ColaAutomaticaTest(unittest.TestCase):
                 mod.directory_entries = original
                 store_mod.load = original_load
             self.assertFalse(changed)
-            self.assertEqual(set(saved), {'lulu', 'alfa'})
+            self.assertEqual({k for k in saved if not k.startswith('isbn:')}, {'lulu', 'alfa'})
             self.assertGreater(first, 0)
             self.assertEqual(len(calls), first)   # la segunda noche no repite ninguna petición
             self.assertEqual(stats2['claves_ya_probadas'], 2)
