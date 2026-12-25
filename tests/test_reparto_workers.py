@@ -105,9 +105,31 @@ class Repartir(unittest.TestCase):
             self.assertTrue((out / 'frag-01/dist/404.html').exists())
             self.assertTrue((out / 'frag-01/dist/recomendaciones/libros/ana/index.html').exists())
             self.assertFalse((out / 'core/dist/recomendaciones/libros/ana').exists())
-            self.assertIn('noindex', (out / 'frag-01/dist/_headers').read_text(encoding='utf-8'))
+            cabeceras = (out / 'frag-01/dist/_headers').read_text(encoding='utf-8')
+            # Un segundo bloque `/*` sustituye al primero en Cloudflare: HSTS y noindex van en el mismo.
+            self.assertEqual(cabeceras.splitlines().count('/*'), 1)
+            general = cabeceras.split('\n/*\n')[1]
+            self.assertIn('noindex', general)
+            self.assertIn('Strict-Transport-Security', general)
             resumen = json.loads((out / 'reparto.json').read_text(encoding='utf-8'))
             self.assertEqual(resumen['rutas'], {'h.example.com/recomendaciones/libros/a*': 'frag-01'})
+
+    def test_cabeceras_de_cache_y_juego_de_caracteres(self):
+        reglas, ruta = {}, None
+        for linea in rw.CABECERAS_SITIO.splitlines():
+            if linea.startswith('/'):
+                ruta = linea
+                self.assertNotIn(ruta, reglas)
+                self.assertLessEqual(ruta.count('*'), 1)  # Cloudflare admite un comodín por regla
+                reglas[ruta] = {}
+            elif linea.strip():
+                nombre, valor = linea.strip().split(': ', 1)
+                reglas[ruta][nombre] = valor
+        self.assertIn('max-age=31556952', reglas['/*']['Strict-Transport-Security'])
+        self.assertNotIn('Cache-Control', reglas['/*'])  # el HTML se revalida siempre: enlaza la versión de cada estilo
+        self.assertEqual({r for r in reglas if 'Cache-Control' in reglas[r]}, {'/assets/*.css', '/assets/fonts/*'})
+        for ruta in ('/*.txt', '/*.md', '/*.ics'):
+            self.assertIn('charset=utf-8', reglas[ruta]['Content-Type'])
 
     def test_workers_have_no_script_so_they_cannot_spend_quota(self):
         """Protocolo de cupo (a): un Worker con `main` gasta invocaciones (100.000/día en el plan Free, después 1027 en

@@ -58,6 +58,32 @@ NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler
 # un wrangler.jsonc vuelve a llevar `main`.
 MAX_REGLAS_ESTATICAS = 2000  # límite de `_redirects` de Workers Static Assets
 MAX_REGLAS_DINAMICAS = 100   # ídem, con comodín o marcador (`*`, `:slug`)
+# Cabeceras del sitio (`_headers`). Workers sirve por defecto todo con `max-age=0, must-revalidate` y sin juego de caracteres:
+# - Estilos y tipografías bloquean el pintado y cada página preguntaba por una veintena. Los estilos se piden con `?v=huella`;
+#   una hora fresca (más un día sirviendo lo guardado mientras se renueva) limita lo que dura un descuadre entre despliegues.
+# - El JS NO entra: los módulos se importan entre sí sin versión y mezclar uno nuevo con otro guardado los rompe.
+# - `/*` va la última y una sola vez: `repartir` le añade noindex, y un segundo bloque `/*` borra el primero (wrangler dev, 25/12).
+# - Texto sin `charset` se lee como ISO-8859-1 en muchos clientes: llms.txt salía «David Porto DÃ­az».
+CABECERAS_SITIO = '''
+/assets/*.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/fonts/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/*.txt
+  Content-Type: text/plain; charset=utf-8
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+
+/*.ics
+  Content-Type: text/calendar; charset=utf-8
+
+/*
+  Strict-Transport-Security: max-age=31556952
+  X-Content-Type-Options: nosniff
+'''
 CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x (rutas_publicas), /x.html -> /x 301 y generos retirados.\n'
 
 
@@ -369,7 +395,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
             shutil.copyfile(dist / '404.html', destino / '404.html')
         cabeceras = (dist / '_headers').read_text(encoding='utf-8') if (dist / '_headers').exists() else ''
         # HSTS como GitHub Pages (05/12): tras el corte el apex lo sirve el Worker y sin esto se perdía.
-        cabeceras += '\n/*\n  Strict-Transport-Security: max-age=31556952\n'
+        cabeceras += CABECERAS_SITIO
         if plan.get('noindex'):
             cabeceras += '  X-Robots-Tag: noindex\n'
         if cabeceras.strip():
