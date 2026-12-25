@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import { chromium, devices } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
+import { precioInvalido } from './lib/numero-es.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseNombre = process.argv[2] || 'publicada';
@@ -293,7 +294,7 @@ async function recorrer(nombreDisp) {
         if (e.amazon && !/sponsored/.test(e.rel)) bug('enlace-amazon-sin-sponsored', 'media', `enlace Amazon sin rel=sponsored (${e.rel})`, `${LISTADO} caja «${c.titulo}»`);
         if (e.target === '_blank' && !/noopener/.test(e.rel)) bug('blank-sin-noopener', 'media', `target=_blank sin noopener: ${e.href.slice(0, 60)}`, `${LISTADO}`);
         if (/€/.test(e.texto) && !/\d,\d{2}\s?€/.test(e.texto)) bug('precio-formato', 'media', `precio con formato raro: «${e.texto}»`, `${LISTADO} caja «${c.titulo}»`);
-        if (/NaN|undefined|null|0,00\s?€/.test(e.texto)) bug('precio-invalido', 'alta', `precio invalido: «${e.texto}»`, `${LISTADO} caja «${c.titulo}»`);
+        if (precioInvalido(e.texto)) bug('precio-invalido', 'alta', `precio invalido: «${e.texto}»`, `${LISTADO} caja «${c.titulo}»`);
       }
     }
     if (!cajas.length) bug('sin-cajas-precio', 'media', 'ninguna tarjeta con caja de formatos/precios', LISTADO);
