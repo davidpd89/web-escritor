@@ -17,7 +17,7 @@ spec = importlib.util.spec_from_file_location('reading_texts_tramos', ROOT / 'sc
 texts = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(texts)
 
-BOOKS = [{'id': f'sint-{i}', 'titulo': f'Libro {i}', 'fecha_publicacion': f'2026-01-{i + 1:02d}'} for i in range(6)]
+BOOKS = [{'id': f'sint-{i}', 'titulo': f'Libro {i}', 'fecha_publicacion': f'2026-01-{i + 1:02d}', 'sinopsis_breve': 'Una historia.'} for i in range(6)]
 
 
 class PendientesPorTramos(unittest.TestCase):
