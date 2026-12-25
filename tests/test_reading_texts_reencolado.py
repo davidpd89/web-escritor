@@ -18,7 +18,7 @@ class ReencoladoTest(unittest.TestCase):
                         'evidencias': {'titulo': 'Libro', 'autores': [], 'categorias': ['adultos'],
                                        'sinopsis_editorial': 'Un relato sobre un viaje y sus consecuencias.'}}
         self.block = {'modulo': 'para_quien', 'evidencias': ['categorias', 'sinopsis_editorial'],
-                      'texto': 'Para lectores adultos que buscan una historia sobre decisiones personales. En Kindle se lleva en el móvil para leer durante los trayectos.'}
+                      'texto': 'Para lectores adultos que buscan una historia sobre decisiones personales. El viaje avanza hacia sus consecuencias, así que encaja con quien prefiere tramas de causa y efecto (no solo en Kindle).'}
 
     def record(self, block, errors):
         return {'id': 'libro', 'bloques': [block], 'version': rt.VERSION,

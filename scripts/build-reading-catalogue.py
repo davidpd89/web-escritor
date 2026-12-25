@@ -6764,8 +6764,11 @@ def photo_credit(a):
     foto = a['foto']
     licence = ('<a href="' + esc(foto['licencia_url']) + '" target="_blank" rel="noopener noreferrer license">' + esc(foto['licencia']) + NEW_TAB + '</a>'
                if foto.get('licencia_url') else esc(foto['licencia']))
-    return ('<li id="' + esc(a['slug']) + '"><a href="' + author_url(a) + '">' + esc(a['nombre']) + '</a>: foto de <a href="' + esc(foto['fuente_url'])
-            + '" target="_blank" rel="noopener noreferrer">' + esc(foto['autor']) + NEW_TAB + '</a> · ' + licence + '</li>')
+    fuente, rel = foto['fuente_url'], 'noopener noreferrer'
+    if '//www.amazon.es/' in fuente:  # foto de su página de autor en Amazon: con la etiqueta, como todo enlace a Amazon
+        fuente, rel = amazon_es(fuente + '?tag=' + AUTHOR_TAG), 'sponsored nofollow noopener noreferrer'
+    return ('<li id="' + esc(a['slug']) + '"><a href="' + author_url(a) + '">' + esc(a['nombre']) + '</a>: foto de <a href="' + esc(fuente)
+            + '" target="_blank" rel="' + rel + '">' + esc(foto['autor']) + NEW_TAB + '</a> · ' + licence + '</li>')
 
 
 def render_photo_credits(authors, template):

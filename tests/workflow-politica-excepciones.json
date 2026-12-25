@@ -3,6 +3,7 @@
     {"clave": "analisis-estatico.yml|python|Ruff", "motivo": "informativo hasta dejar el repo limpio; el resumen lista los hallazgos", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "analisis-estatico.yml|python|Pyright", "motivo": "informativo hasta dejar el repo limpio; el resumen lista los hallazgos", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "analisis-estatico.yml|knip|Knip", "motivo": "informativo hasta dejar el repo limpio; el resumen lista los hallazgos", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "broken-links.yml|check-links|Audit the covers store (full audit only)", "motivo": "el fallo no se pierde: «Fail when the covers store audit failed» lo hace rojo después de recoger el resto", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "broken-links.yml|check-links|Check links with Lychee", "motivo": "hosts externos caídos no son de la PR; el informe se sube y los nuevos se avisan aparte", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "calidad-html-css.yml|html-css|Elegir la muestra de fichas", "motivo": "sin muestra se valida solo lo fijo; no debe tumbar el job", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "calidad-html-css.yml|html-css|HTML-validate", "motivo": "informativo hasta dejar el HTML limpio", "responsable": "davidpd89", "revisa": "2027-03-07"},
