@@ -8,7 +8,7 @@ Cola: los libros del documento maestro (fondo.jsonl) que salen de hoy en adelant
 y no están en la web. `nuevos.json` apunta cómo quedó cada uno:
   leido       ficha completa guardada: lista para publicar
   espera      a la ficha le falta un dato sin el que no se publica; se relee cada día
-  descartado  la ficha es de otro libro o está en otro idioma
+  descartado  no entra en la web: otro idioma, autopublicado, no es de lectura, o la ficha es de otro libro
   error       no se pudo leer; se reintenta al día siguiente
 «publicado» no se apunta: lo dice el catálogo, que es quien lo sabe.
 """
@@ -22,11 +22,14 @@ from urllib.error import HTTPError
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from reading_amazon_market import edge_extract, isbn10, page_ficha, page_is_captcha  # noqa: E402
+from reading_autopublicado import motivo as autopublicado  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua  # noqa: E402
+from reading_taxonomy import non_reading_reason  # noqa: E402
 
 ISBN_ESPANOL = ('97884', '97913')  # editoriales de España; el resto son ediciones extranjeras y autopublicados
 ATRAS = 7               # días hacia atrás que aún se dan de alta
 RELEER_ESPERA = 1       # días entre lecturas de una ficha incompleta o con error
+REGLAS_V = 1            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
 RELEER_SIN_PORTADA = 3  # la cubierta de una preventa llega días después
 # Lo que solo pinta el navegador: una lectura sin él no borra lo que ya se tenía.
 SOLO_NAVEGADOR = ('formatos', 'carruseles', 'videos')
@@ -128,16 +131,36 @@ def faltan(fondo, en_web, hoy, atras=ATRAS):
     return sorted(out, key=lambda x: (not x[0].startswith(ISBN_ESPANOL), orden(x[1]['fecha'], hoy), x[0]))
 
 
-def veredicto(isbn, documento):
+def sobra(isbn, titulo, editorial='', autores=(), migas=()):
+    """Por qué un libro no entra en la web, con las reglas de la carga; None si entra. Sin editorial ni migas sirve para
+    descartarlo antes de abrir su ficha."""
+    if why := autopublicado({'isbn13': isbn, 'editorial': editorial, 'autores': list(autores)}):
+        return 'autopublicado: ' + why
+    if why := non_reading_reason(titulo or '', migas):
+        return 'no es un libro de lectura: ' + why
+    return None
+
+
+def ficha_de(bloque):
+    """page_ficha de un bloque guardado."""
+    crudo = json.dumps(bloque, ensure_ascii=False).replace('</', '<\\/')
+    return page_ficha(f'<script type="application/json" id="edge-extract">{crudo}</script>')
+
+
+def veredicto(isbn, bloque):
     """(estado, motivo) de la ficha leída para el libro `isbn`."""
-    bloque, ficha = edge_extract(documento), page_ficha(documento)
+    ficha = ficha_de(bloque)
     if ficha.get('isbn13') and ficha['isbn13'] != isbn:
         return 'descartado', f"la ficha es del ISBN {ficha['isbn13']}"
     lengua = codigo_lengua(ficha.get('idioma'))
     if lengua and lengua != 'es':
         return 'descartado', f"idioma: {ficha['idioma']}"
-    sin = [nombre for nombre, hay in (('título', bloque.get('titulo')), ('autor', ficha.get('autores_amazon')),
-                                      ('fecha', ficha.get('fecha_publicacion')), ('ISBN', ficha.get('isbn13'))) if not hay]
+    autores = [a['nombre'] for a in ficha.get('autores_amazon') or []]
+    if why := sobra(isbn, bloque.get('titulo'), ficha.get('editorial') or '', autores, ficha.get('migas') or ()):
+        return 'descartado', why
+    sin = [nombre for nombre, hay in (('título', bloque.get('titulo')), ('autor', autores), ('editorial', ficha.get('editorial')),
+                                      ('fecha', ficha.get('fecha_publicacion')), ('ISBN', ficha.get('isbn13')),
+                                      ('portada', bloque.get('portada'))) if not hay]
     return ('espera', 'sin ' + ', '.join(sin)) if sin else ('leido', None)
 
 
@@ -154,19 +177,28 @@ class Nuevos:
         except (OSError, ValueError):
             self.registro = {}
         self.cola = []
+        self._reglas_nuevas()
+
+    def _reglas_nuevas(self):
+        for isbn, r in self.registro.items():
+            if r.get('v') != REGLAS_V and r.get('asin') and (guardada := self.almacen.leer(r['asin'])):
+                r.pop('motivo', None)
+                r['estado'], why = veredicto(isbn, guardada['bloque'])
+                r.update(v=REGLAS_V, **({'motivo': why} if why else {}))
 
     def toca(self, isbn, hoy):
         r = self.registro.get(isbn)
         if not r:
             return True
         dias = (hoy - date.fromisoformat(r['fecha'])).days
-        if r['estado'] in ('espera', 'error'):
-            return dias >= RELEER_ESPERA
-        return r['estado'] == 'leido' and not r.get('portada') and dias >= RELEER_SIN_PORTADA
+        if r['estado'] not in ('espera', 'error'):
+            return False
+        return dias >= (RELEER_SIN_PORTADA if r.get('motivo') == 'sin portada' else RELEER_ESPERA)
 
     def poner_cola(self, en_web, hoy):
         hoy = date.fromisoformat(hoy)
-        self.cola = [(isbn, fila) for isbn, fila in faltan(self.fondo(), en_web, hoy) if self.toca(isbn, hoy)]
+        self.cola = [(isbn, fila) for isbn, fila in faltan(self.fondo(), en_web, hoy)
+                     if self.toca(isbn, hoy) and not sobra(isbn, fila.get('titulo'))]
         return len(self.cola)
 
     def pendiente(self, hoy=None):
@@ -195,11 +227,11 @@ class Nuevos:
         if not bloque.get('titulo'):
             return self._apuntar(isbn, fila, asin, 'error', 'página sin ficha', hoy)
         self.almacen.guardar(asin, bloque, hoy, entera=True)
-        estado, motivo = veredicto(isbn, documento)
-        return self._apuntar(isbn, fila, asin, estado, motivo, hoy, bool(bloque.get('portada')))
+        estado, motivo = veredicto(isbn, bloque)
+        return self._apuntar(isbn, fila, asin, estado, motivo, hoy)
 
-    def _apuntar(self, isbn, fila, asin, estado, motivo, hoy, portada=False):
-        self.registro[isbn] = {'estado': estado, 'fecha': hoy, 'asin': asin, 'sale': fila.get('fecha'), 'portada': portada,
+    def _apuntar(self, isbn, fila, asin, estado, motivo, hoy):
+        self.registro[isbn] = {'estado': estado, 'fecha': hoy, 'asin': asin, 'sale': fila.get('fecha'), 'v': REGLAS_V,
                                **({'motivo': motivo} if motivo else {})}
         self.registro_ruta.parent.mkdir(parents=True, exist_ok=True)
         tmp = self.registro_ruta.with_suffix('.tmp')
