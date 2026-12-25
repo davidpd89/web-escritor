@@ -286,5 +286,16 @@ class BuilderFicha(unittest.TestCase):
         self.assertEqual([x['id'] for _, _, x in builder.amazon_related(data, libros[0])], ['cerca'])
 
 
+class ParteDe(unittest.TestCase):
+    def test_serie_de_comic_sin_la_palabra_serie(self):
+        def serie(detalles, texto):
+            bloque = {'titulo': 'Gato gafe, 2', 'detalles': detalles, 'serie_texto': texto}
+            return market.page_ficha('<script type="application/json" id="edge-extract">' + json.dumps(bloque) + '</script>')
+        ficha = serie({'Parte de': 'Gato gafe : Gato gafe', 'Parte de: Gato gafe': 'Gato gafe'}, 'Parte de: Gato gafe (2 libros)')
+        self.assertEqual(ficha.get('serie'), 'Gato gafe')
+        self.assertNotIn('campos_nuevos', ficha)
+        self.assertNotIn('serie', serie({}, 'Libro 3 de 5: Stella Diaz'))
+
+
 if __name__ == '__main__':
     unittest.main()
