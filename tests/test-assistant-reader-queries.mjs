@@ -16,11 +16,20 @@ const cases = [
   ["Busco una novela histórica ambientada en Roma", "/recomendaciones/#grande=novela&tipo=historica"],
   ["los libros más vendidos en Kindle", "/recomendaciones/#formato=ebook&orden=ventas"],
   ["próximos lanzamientos de fantasía", "/recomendaciones/#grande=novela&tipo=fantasia&estado=proximos"],
+  ["Busco lecturas parecidas a la fantasía juvenil", "/recomendaciones/#grande=infantil-y-juvenil&tipo=edad-juvenil&q=fantasía"],
+  ["algo parecido a la novela negra", "/recomendaciones/#grande=novela&tipo=misterio-y-thriller"],
+  ["novelas de misterio para niños de 10 años", "/recomendaciones/#grande=infantil-y-juvenil&tipo=edad-9-12&q=misterio"],
   ["un libro parecido a Año de sequía 100%", "/recomendaciones/#q=Año+de+sequía+100"],
 ];
 for (const [query, expected] of cases) {
   assert.equal(url(query), expected, query);
   for (const link of resolveReaderQuery(query).links) assert.ok(isSafeInternalPath(link.url), `${query}: ${link.url}`);
+}
+
+// Se buscan fichas sueltas solo cuando la pregunta dice algo que los filtros no recogen.
+for (const [query, searched] of [["¿Tienes libros recomendados de fantasía?", false], ["libros para una niña de 8 años", false],
+  ["los libros más vendidos en Kindle", false], ["Busco una novela histórica ambientada en Roma", true], ["libros para un niño de 6 años sobre dinosaurios", true]]) {
+  assert.equal(Boolean(resolveReaderQuery(query).search), searched, query);
 }
 
 // Lo que ya tenía su respuesta (obras de David, escritores, contacto) sigue por su camino.

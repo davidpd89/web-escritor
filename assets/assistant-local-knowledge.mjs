@@ -572,6 +572,26 @@ function topicAfter(query, formula) {
   return clean.slice(match.index + match[0].length).trim().replace(/[.,;:]+$/u, "");
 }
 
+// Palabras que no dicen qué libro se busca. Lo que quede tras quitarlas (y los filtros) es lo que hay que buscar aparte.
+const READER_FILLER = new Set(("a al algo alguna alguno algun algunas algunos años anos busco buscar buena buenas bueno buenos con cual cuales cualquier "
+  + "de del el en es estilo euros gustaria hay hasta juvenil la las le leer leo lectura lecturas libro libros lo los maximo mas me mejor mejores menos "
+  + "mi mis muy necesito novela novelas o para parecida parecidas parecido parecidos por que quiero quisiera recomendada recomendadas recomendado "
+  + "recomendados recomiendame recomiendas regalar regalo saga sagas ser similar similares sobre son su tenga tengan tienen tienes tipo un una unas "
+  + "unos ver y").split(" "));
+const READER_FILTER_WORDS = [/\b\d{1,3}\b/gu, /\b(proxim\w+|futuros?|novedades|lanzamientos|nuev[oa]s|recien|ultim[oa]s|salir|van|barat\w+|vendid[oa]s?|valorad\w+|best ?sellers?)\b/gu,
+  /\b(infantil(?:es)?|ninos?|ninas?|bebes?|adolescentes?|juveniles|cuentos?)\b/gu];
+
+// ¿Dice algo la pregunta que los filtros no recojan? «novela histórica ambientada en Roma» sí; «libros de fantasía», no.
+function readerLeftover(q) {
+  let rest = q;
+  for (const [pattern] of [...READER_GENRES, ...READER_FORMATS]) rest = rest.replace(new RegExp(pattern.source, "gu"), " ");
+  for (const pattern of READER_FILTER_WORDS) rest = rest.replace(pattern, " ");
+  return rest.split(/[^\p{L}\p{N}]+/u).filter((word) => word && !READER_FILLER.has(word)).join(" ");
+}
+
+// Con edad, el catálogo ya usa sus dos filtros: el género va como texto, con la palabra que sus libros llevan.
+const GENRE_AS_TEXT = Object.freeze({ "misterio-y-thriller": "misterio", "romantica-y-erotica": "romántica", historica: "histórica" });
+
 /** Respuesta con enlaces al catálogo para una pregunta de lector, o null si no lo es.
  *  `search` es lo que además se busca en el índice de la web y `prefer` qué páginas interesan de lo encontrado. */
 export function resolveReaderQuery(query) {
@@ -586,7 +606,8 @@ export function resolveReaderQuery(query) {
   }
 
   const similar = topicAfter(query, /\b(?:parecid\w+|similar(?:es)?|del estilo|al estilo) (?:a|de) (?:los libros de |la saga )?/u);
-  if (similar.length > 2) {
+  // «Parecidas a la fantasía juvenil» nombra un género, no un libro: sigue hacia los filtros.
+  if (similar.length > 2 && readerLeftover(foldQuery(similar))) {
     return { intent: "reader-similar", search: similar, prefer: ["/recomendaciones/parecidos/", "/recomendaciones/libros/", "/recomendaciones/autores/"],
       answer: `Para encontrar algo parecido a «${similar}», empieza por su ficha: al final tiene «También te puede interesar», con libros de su mismo género.`,
       links: [catalogueLink({ q: similar }, `«${similar}» en el catálogo`, "Sus ediciones y los libros relacionados.")] };
@@ -605,7 +626,7 @@ export function resolveReaderQuery(query) {
   if (age) {
     Object.assign(filters, { grande: "infantil-y-juvenil", tipo: age[1] });
     used.push(age[2]);
-    if (genre && genre[1] === "comic-y-manga") { filters.q = genre[2] || "cómic"; used.push(genre[3]); }
+    if (genre) { filters.q = GENRE_AS_TEXT[genre[2]] || genre[3]; used.push(genre[3]); }
   } else if (genre) {
     Object.assign(filters, { grande: genre[1], tipo: genre[2] });
     used.push(genre[3]);
@@ -622,7 +643,7 @@ export function resolveReaderQuery(query) {
   if (!used.length) return null;
 
   const summary = used.join(" · ");
-  return { intent: "reader-catalogue", search: age || (genre && !format && !limit) ? query : "", prefer: ["/recomendaciones/libros/", "/recomendaciones/sagas/"],
+  return { intent: "reader-catalogue", search: readerLeftover(q) ? query : "", prefer: ["/recomendaciones/libros/", "/recomendaciones/sagas/"],
     answer: `He preparado el catálogo con lo que he entendido: ${summary}. Allí puedes afinar por formato, precio, edad y fecha.`,
     links: [catalogueLink(filters, `Catálogo: ${summary}`, "Libros con esos filtros ya puestos.")] };
 }
