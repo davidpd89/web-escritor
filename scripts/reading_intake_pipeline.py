@@ -370,10 +370,11 @@ def update_authors(payload, catalogue, new_books, today):
 # Firmas que no son personas: sin ficha de autor aunque firmen muchos libros (departamentos, sellos, colecciones).
 COLLECTIVE_AUTHORS = frozenset({'Varios autores', 'Anónimo', 'Anonimo', 'VV.AA.', 'VV. AA.', 'AA.VV.', 'Autores varios'})
 NOT_A_PERSON = _NOT_A_PERSON
-MIN_BOOKS_NEW_AUTHOR = 2
+FIRMA_CON_ACLARACION = re.compile(r'[()\[\]@/\d]|https?:')
+MIN_BOOKS_NEW_AUTHOR = 1  # David, 25/12: ningún libro publicado con su autor sin página (antes 2: faltaban 21.700)
 
 
-def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR):
+def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR, con_amazon=None):
     """Mantiene las fichas bibliográficas con el catálogo: da de alta a los autores con `minimo` libros publicados
     y pone al día la descripción y las fuentes de los ya dados de alta cuando cambian sus libros.
 
@@ -385,7 +386,11 @@ def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR):
     persona escrita de varias formas («Geoff Johns» / «Johns, Geoff» / «Gastón Leroux» / «Gaston Leroux») suma sus
     libros en UNA ficha, con la grafía preferida (`preferred_name`) y sin duplicar una ficha existente. Los autores
     que la carga anota en `pendientes-creacion.json` siguen esta misma regla (no hay segunda vía ni biografías
-    inventadas: la ficha es bibliográfica) y la clave impide crear una segunda ficha de la misma persona."""
+    inventadas: la ficha es bibliográfica) y la clave impide crear una segunda ficha de la misma persona.
+
+    `con_amazon` ({author_key: ID de Amazon}): el identificador con el que nace la ficha; de él cuelgan su foto y su
+    biografía. Una firma con aclaraciones («Josep Maria Panes (Compilador)») espera a que la carga la limpie."""
+    con_amazon = con_amazon or {}
     index = books_by_author(catalogue)
     people = {}
     for name, books in index.items():
@@ -416,9 +421,11 @@ def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR):
         name = preferred_name({n: len(b) for n, b in signatures.items()})
         works = {(b['titulo'].strip().casefold(), tuple(sorted(author_key(n) for n in b['autores']))) for b in books}
         # dos ISBN de la misma obra (título y autores iguales) cuentan como un libro: no bastan para una ficha
-        if len(works) < minimo or not may_have_card(name) or name in COLLECTIVE_AUTHORS or not slug(name):
+        if len(works) < minimo or FIRMA_CON_ACLARACION.search(name) or not may_have_card(name) or name in COLLECTIVE_AUTHORS or not slug(name):
             continue
         record = author_record(name, _new_author_slug(name, used), books, today)
+        if key in con_amazon:
+            record['amazon_autor_id'] = con_amazon[key]
         payload['autores'].append(record)
         known[name] = record
         by_key[key] = [record]

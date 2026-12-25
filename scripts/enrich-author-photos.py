@@ -25,6 +25,7 @@ import json
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -125,6 +126,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     return stats
 
 
+FOTOS_A_LA_VEZ = 8
 AMAZON_CREDITO = {'autor': 'Amazon', 'licencia': 'Página de autor en Amazon'}
 
 
@@ -153,17 +155,29 @@ def amazon_run(root: Path = ROOT, *, stop=lambda: False, log=print, leer=None, g
     report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
     todo = [a for a in data['autores'] if not a.get('foto') and urls.get(a.get('amazon_autor_id') or '')]
     stats['candidatos'] = len(todo)
-    for a in todo:
-        if stop():
-            log(f"Fotos de Amazon: plazo agotado tras {stats['fotos']}/{len(todo)}; el resto, en la próxima pasada")
-            break
+
+    def bajar(a):
         try:
-            a['foto'] = {**base.store_photo(get_bytes(urls[a['amazon_autor_id']]), a['slug'], root), **AMAZON_CREDITO,
-                         'fuente_url': f"https://www.amazon.es/stores/author/{a['amazon_autor_id']}"}
-            stats['fotos'] += 1
-        except Exception as exc:  # una imagen caída no frena las demás; se reintenta en la próxima pasada
-            stats['errores'] += 1
-            log(f"Fotos de Amazon: error {a['nombre']}: {type(exc).__name__}: {exc}")
+            return a, get_bytes(urls[a['amazon_autor_id']])
+        except Exception as exc:  # noqa: BLE001 - se cuenta abajo, con su autor
+            return a, exc
+    # De una en una valían para las decenas de antes; desde el 25/12 cada autor con libro tiene ficha y son miles. Se
+    # bajan a la vez y se guardan en orden (el almacén y su manifiesto no admiten dos escrituras juntas).
+    with ThreadPoolExecutor(FOTOS_A_LA_VEZ) as hilos:
+        for i in range(0, len(todo), 4 * FOTOS_A_LA_VEZ):
+            if stop():
+                log(f"Fotos de Amazon: plazo agotado tras {stats['fotos']}/{len(todo)}; el resto, en la próxima pasada")
+                break
+            for a, imagen in hilos.map(bajar, todo[i:i + 4 * FOTOS_A_LA_VEZ]):
+                try:
+                    if isinstance(imagen, Exception):
+                        raise imagen
+                    a['foto'] = {**base.store_photo(imagen, a['slug'], root), **AMAZON_CREDITO,
+                                 'fuente_url': f"https://www.amazon.es/stores/author/{a['amazon_autor_id']}"}
+                    stats['fotos'] += 1
+                except Exception as exc:  # una imagen caída no frena las demás; se reintenta en la próxima pasada
+                    stats['errores'] += 1
+                    log(f"Fotos de Amazon: error {a['nombre']}: {type(exc).__name__}: {exc}")
     if stats['fotos']:
         base.save(data, report, root)
     log(f"Fotos de Amazon: {stats['fotos']}/{stats['candidatos']} autores con foto nueva")

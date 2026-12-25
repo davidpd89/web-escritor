@@ -25,21 +25,31 @@ import time
 from datetime import date, datetime, timedelta
 from html import unescape
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from amazon_listados import _escribir, _leer, isbn_de_asin  # noqa: E402
+from amazon_listados import _leer, isbn_de_asin  # noqa: E402
+from author_names import author_key, fold, may_have_card  # noqa: E402
 
 LOCAL = ROOT / '.local/amazon-autores'
 SALIDA = LOCAL / 'autores.json'
+BUSCADOS = LOCAL / 'buscados.json'  # {author_key: día en que se buscó su página por el nombre}
+REBUSCAR_DIAS = 60
 NOMBRE = 'amazon-autores.json'  # en la rama catalogo-estado (scripts/catalogo_estado.py, AJENOS)
 AUTORES = 'data/reading-authors.json'
 REVISAR_DIAS = 30  # mantenimiento: cada autor se vuelve a leer al mes (precios, opiniones, libros nuevos)
 PUBLICAR_CADA = 3600
 MADRID = ZoneInfo('Europe/Madrid')
 CAPTCHA = re.compile(r'validateCaptcha|id="captchacharacters"')
+SILUETA = '01Kv-W2ysOL'  # la imagen de Amazon cuando el autor no tiene foto
+TANDA = 16  # páginas de autor pedidas a la vez (LectorLigero.varias): 16 en 2 s el 25/12
+GUARDAR_CADA = 30  # s: el almacén entero se reescribe; una parada pierde como mucho medio minuto de lecturas
+FRENO_S = 1800
+FALLOS_MAX = 3
+AUTOR_V = 2  # lo que se saca de la página; al subirlo se vuelven a leer. 2 (25/12): la foto que no está en amzn-author-media
 OG_IMAGE = re.compile(r'<meta\s+property="og:image"\s+content="([^"]+)"')
 _DEC = json.JSONDecoder()
 
@@ -112,6 +122,35 @@ def libro(p):
     return out
 
 
+def _imagen(url):
+    """Nombre de la imagen sin el tamaño: 81s7wYI6GBL._SY300_.jpg y 81s7wYI6GBL.jpg son la misma."""
+    return url.rsplit('/', 1)[-1].split('.')[0]
+
+
+def isbns_de(fila):
+    """ISBN-13 de un libro de la página de autor: el suyo y los de sus otros formatos impresos."""
+    if 'isbns' in fila:
+        return fila['isbns']
+    formatos = fila.get('formatos') if isinstance(fila.get('formatos'), dict) else {}
+    return list(dict.fromkeys(i for i in (fila.get('isbn13'), *(isbn_de_asin(a) for a in formatos.values() if isinstance(a, str))) if i))
+
+
+def compacto(reg):
+    """El registro como se guarda: de cada libro solo su ISBN y su saga. Título, precio, portada y opiniones los da la
+    ficha del propio libro; con ellos 1.700 autores ocupaban 26 MB y los 20.000 del catálogo no cabrían en la rama."""
+    if not isinstance(reg, dict) or not isinstance(reg.get('libros'), list):
+        return reg
+    filas = [{'isbns': isbns, **({'serie': f['serie']} if f.get('serie') else {})}
+             for f in reg['libros'] if isinstance(f, dict) and (isbns := isbns_de(f))]
+    return {**{k: v for k, v in reg.items() if k != 'libros'}, **({'libros': filas} if filas else {})}
+
+
+def en_texto(almacen):
+    """JSON con un autor por línea: ocupa poco y las diferencias en git son pequeñas."""
+    return '{\n' + ',\n'.join(json.dumps(i) + ':' + json.dumps(r, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+                              for i, r in sorted(almacen.items())) + '\n}\n'
+
+
 def extraer(html):
     """Lo que la página de autor trae en su HTML. {'captcha': True} si Amazon pide captcha; {} si no es página de autor."""
     if CAPTCHA.search(html or ''):
@@ -121,8 +160,6 @@ def extraer(html):
         if isinstance(bio, list) and any(isinstance(x, str) and x.strip() for x in bio):
             out['biografia'] = '\n\n'.join(unescape(x).strip() for x in bio if isinstance(x, str) and x.strip())
             break
-    if (m := OG_IMAGE.search(html)) and 'amzn-author-media' in m.group(1):
-        out['foto'] = m.group(1)
     for nombre in _bloques(html, '"authorName":'):
         if isinstance(nombre, str) and nombre.strip():
             out['nombre'] = unescape(nombre.strip())
@@ -135,6 +172,11 @@ def extraer(html):
     for p in mejor:
         fila = libro(p)
         libros.setdefault(fila['asin'], fila)
+    # La imagen de la página es la foto del autor, esté en amzn-author-media o en images/I (25/12: Lisa Kleypas y muchos
+    # más salían «sin foto»). No lo es la silueta genérica ni la portada de uno de sus libros.
+    if ((m := OG_IMAGE.search(html)) and m.group(1).startswith('https://m.media-amazon.com/images/') and SILUETA not in m.group(1)
+            and _imagen(m.group(1)) not in {_imagen(f.get('portada') or '') for f in libros.values()}):
+        out['foto'] = m.group(1)
     if libros:
         out['libros'] = list(libros.values())
     for total in _bloques(html, '"totalResultCount":'):
@@ -145,12 +187,15 @@ def extraer(html):
 
 
 def pendientes(ids, almacen, hoy, revisar_dias=REVISAR_DIAS):
-    """IDs por leer hoy: primero los nunca leídos (en el orden dado), luego los más antiguos ya vencidos."""
+    """IDs por leer hoy: primero los nunca leídos (en el orden dado), luego los leídos con un extractor anterior
+    (AUTOR_V) y al final los más antiguos ya vencidos."""
     corte = (date.fromisoformat(hoy) - timedelta(days=revisar_dias)).isoformat()
     nuevos = [i for i in ids if not (almacen.get(i) or {}).get('leido')]  # solo visto en una ficha = sin leer
-    vencidos = sorted((i for i in ids if (almacen.get(i) or {}).get('leido') and almacen[i]['leido'] <= corte),
-                      key=lambda i: almacen[i].get('leido') or '')
-    return nuevos + vencidos
+    leidos = [i for i in ids if (almacen.get(i) or {}).get('leido')]
+    anteriores = [i for i in leidos if almacen[i].get('v', 1) < AUTOR_V]
+    vencidos = sorted((i for i in leidos if almacen[i].get('v', 1) >= AUTOR_V and almacen[i]['leido'] <= corte),
+                      key=lambda i: almacen[i]['leido'])
+    return nuevos + anteriores + vencidos
 
 
 def ids_de_autores(texto, libros_por_autor=None):
@@ -169,6 +214,67 @@ def ids_de_autores(texto, libros_por_autor=None):
         if re.fullmatch(r'[A-Z0-9]{10}', i) and i not in vistos:
             vistos.append(i)
     return vistos
+
+
+RESULTADO = re.compile(r'data-asin="([A-Z0-9]{10})"[^>]*data-component-type="s-search-result"|data-component-type="s-search-result"[^>]*data-asin="([A-Z0-9]{10})"')
+TITULO_RESULTADO = re.compile(r'<h2[^>]*aria-label="([^"]+)"')
+AUTOR_RESULTADO = re.compile(r'<a[^>]*href="/[^"/]+/e/([A-Z0-9]{10})[^"]*"[^>]*>([^<]+)</a>')
+
+
+def url_busqueda(nombre):
+    return f'https://www.amazon.es/s?i=stripbooks&k={quote(nombre)}'
+
+
+def resultados(html):
+    """[(ISBN-13 o None, título, [(ID, nombre)])] de las tarjetas de una búsqueda de libros con el enlace a la página
+    de cada autor que la tiene."""
+    marcas = list(RESULTADO.finditer(html or ''))
+    out = []
+    for m, sig in zip(marcas, [*marcas[1:], None]):
+        trozo = html[m.end():sig.start() if sig else m.end() + 60000]
+        titulo = TITULO_RESULTADO.search(trozo)
+        out.append((isbn_de_asin(m.group(1) or m.group(2)), unescape(titulo.group(1)) if titulo else '',
+                    [(i, unescape(n).strip()) for i, n in AUTOR_RESULTADO.findall(trozo)]))
+    return out
+
+
+def titulo_corto(texto):
+    return fold(re.split(r'[:(]', str(texto or ''))[0])
+
+
+def libros_por_firma(libros):
+    """{author_key: {nombre, isbns, titulos}} de los autores de los libros publicados que pueden tener ficha."""
+    out = {}
+    for b in libros:
+        if b.get('estado') != 'publicado':
+            continue
+        for nombre in b.get('autores') or []:
+            if may_have_card(nombre):
+                suyo = out.setdefault(author_key(nombre), {'nombre': nombre, 'isbns': set(), 'titulos': set()})
+                suyo['isbns'] |= {b['isbn13']} if b.get('isbn13') else set()
+                suyo['titulos'].add(titulo_corto(b.get('titulo')))
+    return out
+
+
+def confirmados(almacen, por_firma):
+    """{author_key: ID} de las páginas de autor con el nombre de una firma nuestra y al menos uno de sus libros: el
+    nombre solo no basta, un homónimo colgaría su foto y su vida en la ficha de otro. Si varias páginas lo cumplen
+    (Amazon tiene autores repetidos) gana la que trae biografía, luego foto y luego más libros."""
+    out = {}
+    for ident, reg in (almacen or {}).items():
+        if not isinstance(reg, dict):
+            continue
+        ficha = reg.get('ficha') if isinstance(reg.get('ficha'), dict) else {}
+        # Su página y la tarjeta del libro pueden escribirlo distinto («Ana Oncina» / «Ana Oncina Tortosa»): valen las dos.
+        claves = {author_key(n) for n in (reg.get('nombre'), ficha.get('nombre')) if n} & por_firma.keys()
+        if not claves:
+            continue
+        isbns = {i for f in reg.get('libros') or [] if isinstance(f, dict) for i in isbns_de(f)} | set(ficha.get('de') or [])
+        merito = (bool(reg.get('biografia')), bool(reg.get('foto')), len(reg.get('libros') or []), ident)
+        for clave in claves:
+            if isbns & por_firma[clave]['isbns']:
+                out[clave] = max(out.get(clave, merito), merito)
+    return {k: v[-1] for k, v in out.items()}
 
 
 def fusionar(viejo, nuevo):
@@ -209,14 +315,17 @@ def de_ficha(almacen, autores_amazon, fuente_url, hoy):
 class Lector:
     """Lee una página de autor por turno; el bucle de la auditoría la intercala con fichas y listados."""
 
-    def __init__(self, lector, pausa=(1.5, 4.0)):
+    def __init__(self, lector, pausa=(1.5, 4.0), ligero=None):
+        self.ligero = ligero  # amazon_edge.LectorLigero: con él cada turno lee TANDA páginas a la vez
+        self.guardado, self.frenado, self.fallos = 0.0, 0.0, {}
         self.lector = lector  # amazon_edge.Lector (o un doble en los tests): cargar(url), mirar() y evaluar(js)
         self.pausa = pausa
         self.primero = []  # autores de los libros por publicar (amazon_fichas_completas): su ficha se hace con la página ya leída
         self.ids = []  # los pone el bucle desde data/reading-authors.json de origin/main
-        self.almacen = _leer(SALIDA, {})
+        self.almacen = {i: compacto(r) for i, r in _leer(SALIDA, {}).items()}
         self.publicado = time.time()
         self.cambios = 0
+        self.buscados, self.busquedas, self.por_firma = _leer(BUSCADOS, {}), [], {}
 
     def cola(self):
         """Los ID de los autores de los libros por publicar, los del catálogo y, detrás, los que las fichas descubrieron."""
@@ -228,8 +337,73 @@ class Lector:
         ids = [a.get('id') for r in records for a in r['ficha'].get('autores_amazon') or [] if a.get('id') in self.almacen]
         self.primero = list(dict.fromkeys([*self.primero, *ids]))
 
+    def por_leer(self, hoy):
+        return [i for i in pendientes(self.cola(), self.almacen, hoy) if self.fallos.get(i, 0) < FALLOS_MAX]
+
     def pendiente(self, hoy):
-        return bool(pendientes(self.cola(), self.almacen, hoy))
+        return time.time() >= self.frenado and bool(self.por_leer(hoy) or (self.ligero is not None and self.busquedas))
+
+    def guardar(self, forzar=False):
+        if forzar or time.time() - self.guardado > GUARDAR_CADA:
+            SALIDA.parent.mkdir(parents=True, exist_ok=True)
+            tmp = SALIDA.with_suffix('.tmp')
+            tmp.write_text(en_texto(self.almacen), encoding='utf-8')
+            tmp.replace(SALIDA)
+            self.guardado = time.time()
+
+    def poner_busquedas(self, libros, con_id, hoy):
+        """Autores de libros publicados sin página de Amazon conocida, los de más libros delante. La ficha del libro solo
+        enlaza a uno de cada tres (25/12); el buscador da la página de muchos de los demás. Devuelve cuántos."""
+        self.por_firma = libros_por_firma(libros)
+        sabidos = set(con_id) | set(confirmados(self.almacen, self.por_firma))
+        corte = (date.fromisoformat(hoy) - timedelta(days=REBUSCAR_DIAS)).isoformat()
+        self.busquedas = sorted((k for k in self.por_firma if k not in sabidos and self.buscados.get(k, '') < corte),
+                                key=lambda k: (-len(self.por_firma[k]['titulos']), k))
+        print(f'Autores: {len(self.por_firma)} con libros publicados, {len(sabidos & set(self.por_firma))} con página de Amazon, '
+              f'{len(self.busquedas)} por buscar', flush=True)
+        return len(self.busquedas)
+
+    def buscar(self, hoy):
+        """Busca TANDA autores por su nombre: las páginas de quien se llama igual entran en la cola de lectura y, si la
+        tarjeta es de un libro suyo de los nuestros, ya confirmadas."""
+        claves, self.busquedas = self.busquedas[:TANDA], self.busquedas[TANDA:]
+        paginas = self.ligero.varias([url_busqueda(self.por_firma[k]['nombre']) for k in claves])
+        candidatas, seguros, fallidas = 0, 0, []
+        for clave in claves:
+            suyo = self.por_firma[clave]
+            pagina = paginas.get(url_busqueda(suyo['nombre']))
+            if getattr(pagina, 'code', None) in (429, 503) or (isinstance(pagina, str) and CAPTCHA.search(pagina)):
+                return self.frenar(claves[claves.index(clave):] + fallidas)
+            if not isinstance(pagina, str) or 's-result' not in pagina:
+                self.fallos[clave] = self.fallos.get(clave, 0) + 1
+                if self.fallos[clave] < FALLOS_MAX:
+                    fallidas.append(clave)
+                continue
+            self.buscados[clave] = hoy
+            for isbn, titulo, autores in resultados(pagina):
+                for ident, nombre in autores:
+                    if author_key(nombre) != clave:
+                        continue
+                    reg = self.almacen.setdefault(ident, {})
+                    if not reg.get('ficha'):
+                        reg['ficha'] = {'nombre': nombre, 'fuente_url': url_busqueda(suyo['nombre']), 'fecha': hoy}
+                        candidatas += 1
+                    if isbn in suyo['isbns'] or titulo_corto(titulo) in suyo['titulos']:
+                        nuestros = sorted(suyo['isbns'])[:3]
+                        seguros += reg['ficha'].get('de') != nuestros
+                        reg['ficha']['de'] = nuestros
+                        self.cambios += 1
+        self.busquedas += fallidas
+        self.guardar()
+        BUSCADOS.write_text(json.dumps(self.buscados, ensure_ascii=False, sort_keys=True), encoding='utf-8')
+        print(f'Autores buscados: {len(claves)}, {candidatas} páginas nuevas, {seguros} confirmadas (quedan {len(self.busquedas)})', flush=True)
+        return 'leido'
+
+    def frenar(self, claves=()):
+        self.busquedas = [*claves, *self.busquedas]
+        self.frenado = time.time() + FRENO_S
+        print(f'Amazon frena las páginas de autor: esperan {FRENO_S // 60} min', flush=True)
+        return 'leido'
 
     def de_ficha(self, record, hoy):
         """Autores de la ficha de un libro recién auditado (reading-amazon-audit): al almacén y a la cola."""
@@ -238,7 +412,7 @@ class Lector:
             return []
         nuevos = de_ficha(self.almacen, ficha['autores_amazon'], f"https://www.amazon.es/dp/{record['asin']}", hoy)
         self.cambios += 1
-        _escribir(SALIDA, self.almacen)
+        self.guardar()
         return nuevos
 
     def de_fichas(self, records, hoy):
@@ -248,7 +422,7 @@ class Lector:
                   de_ficha(self.almacen, r['ficha']['autores_amazon'], f"https://www.amazon.es/dp/{r['asin']}", hoy)]
         if con_autor:
             self.cambios += len(con_autor)
-            _escribir(SALIDA, self.almacen)
+            self.guardar()
         return nuevos
 
     def leer(self, url):
@@ -270,26 +444,58 @@ class Lector:
 
     def turno(self, hoy):
         """Lee el autor que toca: 'captcha', 'vacia' (no es página de autor), 'leido' o None si no quedaba nadie."""
-        cola = pendientes(self.cola(), self.almacen, hoy)
+        cola = self.por_leer(hoy)
+        if not cola and self.ligero is not None and self.busquedas:
+            return self.buscar(hoy)
         if not cola:
             return None
+        if self.ligero is not None:
+            return self.tanda(cola, hoy)
         autor_id = cola[0]
         datos = extraer(self.leer(url_autor(autor_id)))
         if datos.get('captcha'):
             print(f'Autor {autor_id}: captcha', flush=True)
             return 'captcha'
-        resultado = 'leido' if datos else 'vacia'
-        ficha = (self.almacen.get(autor_id) or {}).get('ficha')
-        # vacía también se apunta: no se relee hasta el mes. Lo que dijeron las fichas de sus libros se conserva.
-        self.almacen[autor_id] = {'leido': hoy, **datos, **({'ficha': ficha} if ficha else {})}
-        self.cambios += 1
-        _escribir(SALIDA, self.almacen)
+        resultado = self.apuntar(autor_id, datos, hoy)
+        self.guardar()
         print(f"Autor {autor_id}: {resultado}, {len(datos.get('libros') or [])} libros, "
               f"bio={'sí' if datos.get('biografia') else 'no'}, foto={'sí' if datos.get('foto') else 'no'}", flush=True)
         return resultado
 
+    def apuntar(self, autor_id, datos, hoy):
+        ficha = (self.almacen.get(autor_id) or {}).get('ficha')
+        # vacía también se apunta: no se relee hasta el mes. Lo que dijeron las fichas de sus libros se conserva.
+        self.almacen[autor_id] = {'leido': hoy, 'v': AUTOR_V, **compacto(datos), **({'ficha': ficha} if ficha else {})}
+        self.cambios += 1
+        return 'leido' if datos else 'vacia'
+
+    def tanda(self, cola, hoy):
+        """TANDA páginas de autor en una vuelta. Un control o un 429/503 de Amazon para solo a los autores FRENO_S; una
+        página que falla vuelve a la cola y a la tercera se deja para el siguiente arranque."""
+        ids = cola[:TANDA]
+        paginas = self.ligero.varias([url_autor(i) for i in ids])
+        leidos = con_foto = 0
+        for autor_id in ids:
+            pagina = paginas.get(url_autor(autor_id))
+            codigo = getattr(pagina, 'code', None)
+            datos = {} if codigo == 404 else extraer(pagina) if isinstance(pagina, str) else None
+            if codigo in (429, 503) or (datos or {}).get('captcha'):
+                self.frenar()
+                break
+            if datos is None:
+                self.fallos[autor_id] = self.fallos.get(autor_id, 0) + 1
+                continue
+            self.apuntar(autor_id, datos, hoy)
+            leidos += 1
+            con_foto += bool(datos.get('foto'))
+        self.guardar()
+        print(f'Autores: {leidos} de {len(ids)} leídos, {con_foto} con foto (quedan {len(cola) - leidos})', flush=True)
+        return 'leido'
+
     def publicar(self, forzar=False):
         """Sube el almacén a la rama catalogo-estado si hay cambios y toca (cada hora)."""
+        if forzar and self.cambios:
+            self.guardar(forzar=True)
         if not self.cambios or (not forzar and time.time() - self.publicado < PUBLICAR_CADA):
             return False
         import catalogo_estado
@@ -301,7 +507,7 @@ class Lector:
                 viejo = json.loads(remoto.decode('utf-8')) if remoto else {}
             except ValueError:
                 viejo = {}
-            return (json.dumps(fusionar(viejo, propio), ensure_ascii=False, indent=1, sort_keys=True) + '\n').encode('utf-8')
+            return en_texto({i: compacto(r) for i, r in fusionar(viejo, propio).items()}).encode('utf-8')
 
         catalogo_estado.escribir(NOMBRE, rehacer(None), f'Autores de Amazon {hoy}: {len(propio)} autores', rehacer=rehacer)
         self.publicado, self.cambios = time.time(), 0
@@ -357,9 +563,7 @@ def sagas_por_isbn(almacen):
             if not nombre or type(numero) is not int or numero < 1:
                 continue
             saga = {'nombre': nombre, 'numero': numero, **({'total': total} if type(total) is int and total >= numero else {})}
-            formatos = fila.get('formatos')
-            isbns = {fila.get('isbn13')} | {isbn_de_asin(a) for a in (formatos.values() if isinstance(formatos, dict) else ()) if isinstance(a, str)}
-            for isbn in isbns - {None, ''}:
+            for isbn in isbns_de(fila):
                 previo = vistos.setdefault(isbn, saga)
                 if (previo['nombre'], previo['numero']) != (nombre, numero):
                     dudosos.add(isbn)
@@ -397,9 +601,7 @@ def datos_catalogo(almacen, id_por_isbn):
         for fila in reg.get('libros') if isinstance(reg.get('libros'), list) else []:
             if not isinstance(fila, dict):
                 continue
-            formatos = fila.get('formatos') if isinstance(fila.get('formatos'), dict) else {}
-            isbns = [fila.get('isbn13'), *(isbn_de_asin(a) for a in formatos.values() if isinstance(a, str))]
-            libro_id = next((id_por_isbn[i] for i in isbns if i and i in id_por_isbn), None)
+            libro_id = next((id_por_isbn[i] for i in isbns_de(fila) if i in id_por_isbn), None)
             if libro_id and libro_id not in ids:
                 ids.append(libro_id)
         if ids:

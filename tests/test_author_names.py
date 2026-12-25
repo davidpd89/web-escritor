@@ -125,11 +125,11 @@ class AltasPorPersona(unittest.TestCase):
         self.assertEqual(0, alta_autores(payload, cat, '2026-12-14')['altas'])
         self.assertEqual('Biografía escrita a mano', payload['autores'][0]['descripcion'])
 
-    def test_sin_ficha_para_colectivos_ni_entidades_ni_un_solo_libro(self):
+    def test_sin_ficha_para_colectivos_ni_entidades(self):
         payload = {'autores': []}
         cat = {'libros': [libro(1, ['Varios autores']), libro(2, ['AA.VV.']), libro(3, ['Lefebvre']), libro(4, ['Lefebvre']),
                           libro(5, ['Un Autor Solo'])]}
-        self.assertEqual(0, alta_autores(payload, cat, '2026-12-14')['altas'])
+        self.assertEqual(1, alta_autores(payload, cat, '2026-12-14')['altas'])
 
 
 class EdicionesDeLaMismaObra(unittest.TestCase):
