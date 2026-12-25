@@ -1,122 +1,118 @@
 # Proceso de carga de libros
 
-Documento maestro, acordado con David el 25/12/2026. Si el código y este documento no coinciden, hay un fallo en uno de los dos: se corrige en la misma PR.
+Documento maestro, acordado con David el 25/12/2026. Si el código y este documento no coinciden, uno de los dos está mal: se corrige en la misma PR.
 
-**Idea:** Amazon se lee una vez, se guarda entero y ya en el formato de la web. La carga no busca libros: publica lo que ya está leído.
+**Idea:** Amazon se lee una vez y se guarda entero. La carga no busca libros: publica los que ya están leídos.
 
-| Fase | Qué hace | Resultado | Estado (25/12/2026) |
-|---|---|---|---|
-| 1. Listado | Recorre Amazon cada día, por categoría y fecha | Documento maestro con todos los libros | Hecha |
-| 2. Ficha | Abre uno a uno los libros que faltan en la web | Ficha completa guardada | Hecha: abre primero los libros que faltan |
-| 3. Publicar | Sube los libros leídos | Libro en la web | Por conectar con las fases 1 y 2 |
-| 4. Actualizar | Cambia solo el dato que ha cambiado | Precio, valoración, etc. al día | Por conectar |
-| 5. Textos | La IA escribe «para quién es» y lo demás con la ficha guardada | Texto propio | Funciona aparte |
+| Fase | Qué hace | Estado (25/12/2026) |
+|---|---|---|
+| 1. Listado | Recorre Amazon cada día, por categoría y fecha, y apunta todos los libros | Funciona |
+| 2. Ficha | Abre uno a uno los libros que faltan en la web y guarda la página entera | Funciona |
+| 3. Publicar | Sube los libros leídos que cumplen las reglas de entrada | Programada; falta verla en una carga real |
+| 4. Actualizar | Cambia en la web solo el dato que ha cambiado | Funciona por lotes; falta que sea dato a dato |
+| 5. Textos | La IA escribe el texto propio con la ficha guardada | Funciona aparte; falta darle la ficha guardada |
 
-Reglas para todas las fases:
+## Qué libros entran
 
-- Primero lo que sale hoy, después lo futuro por cercanía y al final lo pasado.
-- Un libro que falla se aparta con su motivo. Nunca para a los demás.
-- Publicar no espera a tener el 100 % de la información: lo que falte se añade después.
-- Una carga que acaba sin publicar habiendo libros listos termina en rojo y avisa.
+Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estado `leido`.
+
+| Caso | Estado | Qué se hace |
+|---|---|---|
+| En español, con editorial y con portada | `leido` | Se publica, tenga el ISBN del país que tenga |
+| Amazon pone la imagen gris de «no disponible» | `sin_portada` | No se publica. Se vuelve a abrir cuando el listado diario ya traiga portada |
+| Autopublicado: lo dice su editorial (KDP, Lulu, Círculo Rojo…, o el propio autor) o su ISBN (978-84-09) | `autopublicado` | No se publica |
+| Amazon no dice la editorial | `espera` | No se publica todavía. Se relee cada 7 días y entra si aparece |
+| Sin edición en español | `otro_idioma` | No se publica. Se guarda para un futuro catálogo aparte en ese idioma |
+| No es un libro de lectura (agendas, cuadernos, colorear), o la ficha es de otro ISBN | `descartado` | No se publica |
+| Falta título, autor, fecha o ISBN | `espera` | Se relee al día siguiente |
+| Amazon no mostró la página | `error` | Se reintenta al día siguiente |
+
+De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados o agendas en el listado no se abren.
+
+Orden: primero los que tienen portada y, entre ellos, los de ISBN español; lo que sale hoy, lo próximo por cercanía y, al final, lo salido en los 7 últimos días.
 
 ## Fase 1. Listado diario
 
-El lector abre cada categoría de Libros de amazon.es, en español y ordenada por fecha, y guarda todas las tarjetas. Código: `scripts/amazon_listados.py` y `scripts/amazon_listados_extraer.js`. Datos: `fondo.jsonl` en el PC de David.
+El lector abre cada categoría de Libros de amazon.es, en español y por fecha.
 
-Lo que trae una tarjeta (revisado el 25/12/2026 en 4 listados y 73 tarjetas):
+| Dato de la tarjeta | Dónde se usa |
+|---|---|
+| ISBN o ASIN | Identifica el libro |
+| Título, autores, fecha y portada | Tarjeta y ficha |
+| Formatos, precio y precio recomendado | Precio, descuento, botones de compra y filtro «Formato y precio» |
+| Valoración y número de opiniones | Tarjeta, ficha y «Mejor valorados» |
+| «Más vendido» y su categoría | Distintivo de la tarjeta |
+| Categoría recorrida | Género y subgénero |
+| Edad | Infantil y juvenil |
+| Incluido en Kindle Unlimited o Audible | Guardado; no se ve |
+| Segunda mano desde | Guardado; no se ve |
 
-| Dato | ¿Se guardaba? | Para qué sirve |
-|---|---|---|
-| ISBN o ASIN | sí | Identificar el libro |
-| Título, colección y edición especial | sí | Tarjeta |
-| Todos los autores | **no**: solo los que tienen página en Amazon | Tarjeta |
-| Fecha de salida | sí | Orden y preventa |
-| Portada | sí | Tarjeta |
-| Formatos, precio y precio recomendado | sí | Compra y filtro de precio |
-| Precio de compra de lo incluido en Kindle Unlimited o Audible | **no**: salía a 0 € y se perdía | Compra |
-| Incluido en suscripción | **no** | Aviso en Kindle y audiolibro |
-| Precio tachado del audiolibro | **no** | Descuento |
-| Valoración y número de opiniones | sí | «Mejor valorados» |
-| «Más vendido» y en qué categoría | sí | Distintivo |
-| Edad | **no** | Infantil y juvenil |
-| Segunda mano desde | **no** | Ficha |
-| Categoría recorrida | sí | Género y subgénero |
-
-No se guarda, porque depende del día o de quien mira: entrega, Prime, cuotas, cesta, promociones de Amazon Music y anuncios patrocinados.
-
-La tarjeta no dice quién es autor y quién traductor: el papel de cada uno sale de la ficha (fase 2). Tampoco trae editorial, páginas ni sinopsis.
-
-Cada libro del maestro tiene un estado:
-
-| Estado | Qué significa | Dónde consta |
-|---|---|---|
-| nuevo | Está en el maestro, no en la web, y su ficha no se ha leído | No está en `nuevos.json` |
-| leído | Ficha completa guardada; listo para publicar | `nuevos.json` |
-| espera | A la ficha le falta título, autor, editorial, fecha, ISBN o portada; se relee cada día (sin portada, cada 3) | `nuevos.json`, con el motivo |
-| descartado | Otro idioma, autopublicado, no es de lectura (agendas, colorear) o la ficha es de otro ISBN | `nuevos.json`, con el motivo |
-| error | Amazon no la mostró; se reintenta al día siguiente | `nuevos.json`, con el motivo |
-| publicado | Está en la web | Catálogo de la web |
+No se guarda: entrega, Prime, cuotas, promociones y anuncios.
 
 ## Fase 2. Ficha del libro
 
-Entran los libros del maestro que salen de hoy en adelante, o salieron en los 7 últimos días, y no están en la web. El lector abre cada uno, espera a que Amazon pinte también los bloques que solo cargan al bajar, y la guarda entera.
+Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 últimos días, y no están en la web.
 
-- Código: `scripts/amazon_fichas_completas.py` (cola, estados y almacén), `scripts/amazon_edge.py` (navegador) y `scripts/amazon_edge_extraer.js` (qué se copia de la página).
-- Datos: un fichero por libro en `completas/` y el estado en `nuevos.json`, dentro de `%LOCALAPPDATA%\amazon-fichas-estado\reading-amazon-audit` en el PC de David. No se suben a git: llevan opiniones y textos ajenos.
-- No se abren los que ya se sabe que no entran: autopublicados (David, 23/12), agendas y libros de actividades.
-- Orden: primero las editoriales de España (ISBN 978-84 y 979-13), por cercanía de la fecha; después las ediciones extranjeras y los autopublicados.
-- Turnos: uno de cada dos es para un libro que falta; el resto, listados y autores.
-- Los libros ya publicados se releen sin navegador. Esa lectura trae todo menos «también compraron», el precio de cada formato y los vídeos, y no borra los que ya se tenían.
-
-Lo que trae una ficha (revisado el 25/12/2026 en 8 libros: superventas, preventa, infantil, manga, traducido, bolsillo, autopublicado y clásico):
-
-| Dato | ¿Se recogía? | Para qué sirve |
-|---|---|---|
-| Título, autores y traductor o ilustrador con su papel | sí | Tarjeta y ficha |
-| Sinopsis completa | sí | Ficha |
-| Editorial, fecha, páginas, idioma, ISBN, peso y medidas | sí | «Más datos de la edición» |
-| Género y subgéneros | sí | Categorías |
-| Puestos en más vendidos | sí | Ficha y distintivo |
-| Saga y número | sí | Orden de lectura |
-| Edad de lectura | sí | Infantil y juvenil |
-| Formatos, precios y quién lo vende | sí | Compra |
-| Biografía y foto del autor | sí | Material para la ficha de autor |
-| Comprados juntos habitualmente | nuevo | Los primeros de «También te puede interesar» |
-| También compraron | casi nunca; ahora sí | «También te puede interesar» |
-| También vieron | sí | «También te puede interesar» |
-| Reparto de estrellas (5 a 1) | no: Amazon cambió su forma; ahora sí | Ficha (diseño por decidir) |
-| «Los clientes dicen» | nuevo | Material para el texto de la IA |
-| Reseñas destacadas (hasta 14) | en otro proceso; ahora también en esta visita | Material para nuestras reseñas, en la misma visita |
-| Otros idiomas de la obra | nuevo | Ediciones (diseño por decidir) |
-| Otros libros del autor en el bloque de la editorial | nuevo | Ficha de autor y relacionados |
-| Títulos populares del autor | nuevo | Ficha de autor |
-| Imágenes interiores, láminas y vídeos de la editorial | nuevo | Ficha (diseño por decidir) |
+| Dato de la página | Dónde se ve en la web |
+|---|---|
+| Título, autores, traductor e ilustrador | Tarjeta, ficha y «Más datos de la edición» |
+| Sinopsis | Ficha. Si falta, se busca en todostuslibros por ISBN |
+| Editorial, fecha y páginas | Ficha |
+| Idioma e ISBN | «Más datos de la edición» |
+| Peso y medidas | «Más datos de la edición» |
+| Categorías | Género, subgénero y público |
+| Puestos en más vendidos | «Más datos de la edición» |
+| Saga y número | Orden de lectura y «Siguiente» |
+| Edad de lectura | Infantil y juvenil |
+| Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |
+| Comprados juntos y «también compraron» | Los primeros de «También te puede interesar» |
+| «También vieron» y relacionados | Completan «También te puede interesar» |
+| Biografía del autor | Material para que la IA escriba su texto; no se copia |
+| Reseñas y «Los clientes dicen» | Material para la IA; no se copian |
+| Reparto de estrellas (5 a 1) | No se enseña (David, 25/12): bastan la nota y el número de opiniones |
+| La misma obra en otros idiomas | Va al libro (`otros_idiomas`). Falta pintarlo: banderas, filtro y ediciones dentro de la ficha |
+| Imágenes interiores, láminas y vídeos | Guardado; no se ve |
+| Otros libros del autor | Guardado; no se ve |
 
 No se guarda: patrocinados, historial de navegación, entrega y garantías.
 
-Si falta un dato en Amazon:
-
-| Falta | Qué se hace |
-|---|---|
-| Título, autor, editorial, fecha o ISBN | Queda en `espera` con su motivo y se relee al día siguiente |
-| Portada | Queda en `espera` y se relee cada 3 días: sin cubierta no se publica (David, 20/12) |
-| Sinopsis | Se busca en todostuslibros por ISBN; si tampoco está, entra sin ella |
+De los libros relacionados solo se enlazan los que están en la web. Se añaden en la publicación siguiente a la del libro.
 
 ## Fase 3. Publicar
 
-Un lote al día con los libros en estado `leído`. Se aplican las reglas que ya existen (títulos, autores, categorías, ISBN), se comprueban los libros nuevos, se abre la PR, se fusiona y se despliega. Las pruebas de la web entera van en la PR, una sola vez.
+1. El lector sube cada hora los libros en estado `leido` a `amazon-fichas.json` (rama `catalogo-estado`), sin opiniones ni biografías porque la rama es pública.
+2. La carga los pasa al formato de la web con las reglas de títulos, autores, categorías y obras repetidas.
+3. Un libro que falla se aparta con su motivo y no para a los demás.
+4. Se abre la PR, se prueba una sola vez, se fusiona y se despliega.
+
+Si el PC lleva más de 3 días sin subir fichas, la carga avisa y busca como antes.
 
 ## Fase 4. Actualizar
 
-El listado del día siguiente se compara con el maestro. Si en un libro publicado cambia el precio, la valoración, la fecha, la portada o un formato, se cambia ese dato y nada más. Los libros nuevos vuelven a la fase 2.
+El listado del día se compara con el anterior. Si en un libro publicado cambia el precio, la valoración, la fecha, la portada o un formato, se cambia ese dato. Los libros nuevos pasan a la fase 2.
 
 ## Fase 5. Textos
 
-La IA recibe la ficha ya guardada y escribe el texto propio. Las reseñas y opiniones de Amazon son material de trabajo: no se copian.
+La IA recibe la ficha guardada y escribe «para quién es» y el resto del texto propio. Un libro se publica sin esperar a su texto.
 
-## Comprobación
+## Pendiente
 
-Cada fase se da por cerrada cuando una muestra real demuestra que recoge todo lo de su tabla. El resultado se apunta aquí con su fecha.
+1. Ver la fase 3 en una carga real y comprobar los libros en la web.
+2. La carga que acabe sin publicar habiendo libros listos termina en rojo.
+3. Otros idiomas de un libro en español (aprobado por David): filtro «Idioma», banderas pequeñas y las ediciones traducidas dentro de su ficha. Nunca una ficha aparte en el catálogo.
+4. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
+5. Fase 4 dato a dato y fase 5 con la ficha guardada.
+6. Decidir con David si se enseñan las láminas, los vídeos y los otros libros del autor.
 
-- 25/12/2026, fase 2: 30 libros reales que faltaban, abiertos uno a uno. Los 30 traen título, editorial, fecha, páginas, portada y categorías; 29, autor; 28, sinopsis; 28, precio. Faltan 661 de editoriales de España con fecha desde el 18/12.
-- 25/12/2026, fase 1: 64 tarjetas de 4 listados. Con autor, de 49 a 64. Con edad, de 0 a 15. Con segunda mano, 23. Los formatos en suscripción ya traen su precio de compra.
+## Dónde está cada cosa
+
+- Listado: `scripts/amazon_listados.py`. Datos: `%LOCALAPPDATA%\amazon-listados-estado\fondo.jsonl`.
+- Ficha, reglas de entrada y estados: `scripts/amazon_fichas_completas.py`. Datos: `completas/` y `nuevos.json` en `%LOCALAPPDATA%\amazon-fichas-estado\reading-amazon-audit`. No se suben a git.
+- Publicar: `scripts/amazon_ficha_item.py` y `scripts/catalogo_amazon.py`. Se activa con `altas_de_fichas` en `data/reading-intake-config.json`.
+
+## Comprobado
+
+- 25/12/2026, fase 1: 73 tarjetas de 4 listados. Faltan en la web 1.380 libros, contando desde el 18/12.
+- 25/12/2026, fase 2: 30 libros de los que faltan. Los 30 con título, editorial, fecha, páginas y categorías; 29 con autor, 28 con sinopsis, 28 con precio y 22 con portada. Con las reglas de entrada: 5 se publican, 16 autopublicados, 7 sin portada, 1 en espera y 1 descartado.
+- 25/12/2026, inventario: 321 bloques distintos en 8 páginas enteras de libros muy diferentes. Todo lo que habla del libro se guarda, menos las fotos y vídeos que suben los clientes y la muestra de audio.
+- 25/12/2026, fase 3, sin publicar: 12 fichas. 2 completas, 4 sin portada, 3 agendas o métodos de idiomas, 2 libros de texto y 1 sin género claro.

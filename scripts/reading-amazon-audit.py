@@ -213,9 +213,13 @@ def impreso_turn(sueltos, today):
 
 def nuevo_turn(nuevos, today):
     """Un libro del documento maestro que aún no está en la web (scripts/amazon_fichas_completas.py): como `listing_turn`."""
-    if nuevos is None or not nuevos.pendiente(today):
+    if nuevos is None:
         return None
-    return nuevos.turno(today)
+    try:
+        nuevos.publicar(today)
+    except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:  # se reintenta en la próxima hora
+        print(f'Fichas listas sin subir: {exc}', flush=True)
+    return nuevos.turno(today) if nuevos.pendiente(today) else None
 
 
 def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None, nuevos=None):
@@ -576,6 +580,10 @@ def apply_ficha_completa(book, record, ficha, asins):
         if not book.get('peso_g') and type(peso) is int and 10 <= peso <= 10000:
             book['peso_g'] = peso
             puestos.append('peso')
+    idiomas = ficha.get('otros_idiomas')
+    if idiomas and idiomas != book.get('otros_idiomas'):  # una lectura sin el selector no borra lo que ya había
+        book['otros_idiomas'] = idiomas
+        puestos.append('otros_idiomas')
     for campo, claves in (('tambien_compraron', ('comprados_juntos', 'tambien_compraron')), ('tambien_vieron', ('tambien_vieron', 'relacionados'))):
         if not any(k in ficha for k in claves):
             continue  # la ficha no trajo el carrusel (lectura parcial): se queda lo que había
@@ -902,7 +910,7 @@ def main(argv=None):
         anotar_pid_lector()
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         planas = fichas_planas() if args.fichas and args.planas else None
-        nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo)
+        nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo)
                   if args.fichas and args.nuevos else None)
         try:
             loop(args, amazon_edge.fetch,

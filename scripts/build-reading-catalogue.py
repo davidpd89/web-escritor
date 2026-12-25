@@ -2127,6 +2127,14 @@ def load_publisher_records(path):
     return payload['editoriales']
 
 
+def directory_group(d):
+    """Grupo de un sello del directorio. El directorio lo guarda como ruta «Sello · Grupo» («Alfaguara · Penguin Random
+    House Grupo Editorial», «Alianza Editorial · Grupo Anaya» para Runas): la ficha decía «Pertenece a Alfaguara ·
+    Penguin Random House…». El grupo es el último tramo (auditoría como lector de editoriales, 25/12)."""
+    group = (d.get('group') or '').split(' · ')[-1].strip()
+    return group or d['name']
+
+
 def directory_publisher_records(root=ROOT):
     """Sellos del directorio de editoriales (data/editoriales.json) con la misma forma que los del catálogo.
 
@@ -2140,7 +2148,7 @@ def directory_publisher_records(root=ROOT):
         if d.get('publish') is not True:
             continue
         web = d.get('website_url') or ''
-        rows.append({'slug': d['slug'], 'nombre': display_publisher(d['name']), 'grupo': d.get('group') or d['name'],
+        rows.append({'slug': d['slug'], 'nombre': display_publisher(d['name']), 'grupo': directory_group(d),
                      'fuentes': [{'titulo': 'Web de ' + d['name'], 'url': web}] if web.startswith('https://') else [],
                      'fecha_verificacion': d.get('verified_at') or ''})
     return rows
