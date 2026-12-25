@@ -177,7 +177,8 @@ class NormalizarTest(unittest.TestCase):
             self.assertEqual(n.normalizar_sinopsis(book), 0)
 
     def test_nombres_propios_en_minuscula(self):
-        for antes, despues in (('Los reyes de españa', 'Los reyes de España'),
+        for antes, despues in (('Harry Potter Y La Piedra Filosofal', 'Harry Potter y la Piedra Filosofal'),
+                               ('Los reyes de españa', 'Los reyes de España'),
                                ('Pack - flash gordon', 'Pack - Flash Gordon'),
                                ('Flash gordon 1973-1974', 'Flash Gordon 1973-1974'),
                                ('Trazos de magia en tinta china', 'Trazos de magia en tinta china'),
