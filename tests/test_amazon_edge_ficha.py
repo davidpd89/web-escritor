@@ -96,12 +96,23 @@ class EdgeFichaTests(unittest.TestCase):
         self.assertNotIn('audiolibro', record['ficha']['precios'])
 
     def test_run_reads_with_the_edge_reader(self):
-        fake = mock.Mock()
-        with mock.patch.dict(sys.modules, {'amazon_edge': fake}), mock.patch.object(audit, 'loop') as loop:
-            audit.main(['run'])
-        loop.assert_called_once()
-        self.assertIs(loop.call_args.args[1], fake.fetch)
-        fake.cerrar.assert_called_once()
+        for pausa in (None, 'motivo'):
+            fake = mock.Mock()
+            fake.fetch.return_value = '<html></html>'
+            with mock.patch.dict(sys.modules, {'amazon_edge': fake}), mock.patch.object(audit, 'loop') as loop, \
+                 mock.patch.object(audit, 'altas_en_pausa', return_value=pausa), \
+                 mock.patch.object(audit, 'arrancar_barrido') as barrido, mock.patch.object(audit, 'anotar_pid_lector'):
+                barrido.return_value = (mock.Mock(), mock.Mock())
+                audit.main(['run', '--barrido', '1'])
+            loop.assert_called_once()
+            args, fetch, barredor, _autores, sueltos, planas, nuevos = loop.call_args.args
+            fetch('https://www.amazon.es/dp/8498382378')
+            fake.fetch.assert_called_once()
+            fake.cerrar.assert_called_once()
+            self.assertIsNotNone(planas)
+            # En pausa, nada de lo que busca libros nuevos; las fichas de los publicados, con la pestaña ligera.
+            self.assertEqual([x is None for x in (barredor, sueltos, nuevos)], [bool(pausa)] * 3)
+            self.assertEqual((barrido.called, fake.LectorLigero.called), (not pausa, bool(pausa)))
 
 
 AUDIT_SPEC = importlib.util.spec_from_file_location('reading_amazon_audit_ficha', Path(__file__).resolve().parents[1] / 'scripts/reading-amazon-audit.py')

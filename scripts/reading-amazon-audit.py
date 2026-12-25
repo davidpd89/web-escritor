@@ -971,10 +971,10 @@ def main(argv=None):
         import amazon_listados
         import amazon_isbn_sueltos
         anotar_pid_lector()
-        # En pausa todo el Edge es para los publicados: ni categorías ni novedades, que buscan libros que no van a entrar.
+        # En pausa todo el Edge es para los publicados: ni categorías, ni novedades, ni ISBN sueltos: buscan libros que no van a entrar.
         pausa_altas = altas_en_pausa()
         if pausa_altas:
-            args.barrido, args.listados = 0, False
+            args.barrido, args.listados, args.sueltos = 0, False, False
             print(f'Altas en pausa: solo libros publicados ({pausa_altas})', flush=True)
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         ligero = amazon_edge.LectorLigero() if pausa_altas and args.fichas and args.planas else None
