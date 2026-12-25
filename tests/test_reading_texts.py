@@ -353,6 +353,14 @@ class ReadingTextsTest(unittest.TestCase):
              'evidencias': {**self.payload['evidencias'], 'afines_catalogo': ['«Diario de Greg 21 - Montando un pollo», de Jeff Kinney: Greg vuelve al instituto.']}}
         self.assertEqual(texts.linked(p, 'Quien disfrutó de Diario de Greg 21 o de Alchemised encontrará aquí otro diario.'), ['greg', 'alc'])
         self.assertEqual(texts.linked(p, 'Un libro de humor.'), [])
+        # 25/12: formas naturales, con mayúscula y palabra entera; nunca la que comparte con el propio título.
+        corto = {'evidencias': {'titulo': 'Pokemon 20. Escarlata 03'}, 'afines_ids': {
+            'Redes (Invisible 2)': 'redes', 'Pokemon 17. Diamante y perla 01': 'perla', 'Técnicas de conducción. SSC_B_1653. (Certificado)': 'tec'}}
+        self.assertEqual(texts.linked(corto, 'Redes sigue a la misma pandilla.'), ['redes'])
+        self.assertEqual(texts.linked(corto, 'Con Pokemon 17. Diamante y perla comparte dibujante.'), ['perla'])
+        self.assertEqual(texts.linked(corto, 'Técnicas de conducción trata el manejo de turismos.'), ['tec'])
+        self.assertEqual(texts.linked(corto, 'Habla de las redes sociales.'), [])
+        self.assertEqual(texts.linked(corto, 'Pokemon vuelve con otra región.'), [])
         block = {'modulo': 'lecturas_afines', 'evidencias': [self.genre],
                  'texto': 'Quien haya seguido Diario de Greg 21, de Jeff Kinney, encontrará aquí otro diario escolar con humor y torpezas cotidianas.'}
         self.assertEqual(texts.validate_block(p, block), [])
