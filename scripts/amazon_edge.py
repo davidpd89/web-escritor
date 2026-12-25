@@ -26,6 +26,7 @@ EDGE = os.environ.get('AMAZON_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge
 EXTRACTOR = Path(__file__).with_name('amazon_edge_extraer.js')
 CARGA_S = 45          # tope de espera a que la ficha termine de cargar
 ARRANQUE_S = 40       # tope de espera a que un Edge recién lanzado abra su puerto
+ENTERA_S = 12         # tope de espera a los bloques que solo cargan al bajar por la ficha
 OCUPADO_S = 90        # un Edge que escucha y no contesta se espera tanto antes de tratarlo como colgado
 SW_SHOWMINNOACTIVE = 7
 EXTRA_FLAGS = []      # opciones propias de quien reutiliza el lanzador (el barrido quita imágenes, GPU...)
@@ -244,6 +245,9 @@ class Lector:
             self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
             self.send('Page.enable')
             minimizar(self)
+            # 25/12: con la ventana minimizada cada movimiento de ratón esperaba 5 s a un fotograma que no llega (15 s
+            # por página). Con el foco simulado la pestaña responde al momento y la ventana sigue minimizada.
+            self.send('Emulation.setFocusEmulationEnabled', {'enabled': True})
             limpiar_blancas()
         except OSError:
             self.cerrar()
@@ -307,13 +311,31 @@ class Lector:
                 return
             time.sleep(0.25)
 
-    def fetch(self, url):
-        """HTML de la ficha con el bloque `edge-extract` incrustado. HTTPError 404 si Amazon dice que no existe."""
+    def pintar_entera(self, tope=ENTERA_S):
+        """Hace que Amazon pinte los bloques de abajo («también compraron», más vendidos, vídeos). Solo se cargan al
+        verse, y la ventana del lector está minimizada: se simula una pantalla tan alta como la página. 25/12/2026: la
+        ficha sale completa en unos 6 s; bajar con la ventana minimizada no los cargaba ni en 12."""
+        self.send('Emulation.setDeviceMetricsOverride', {'width': 1300, 'height': 14000, 'deviceScaleFactor': 1, 'mobile': False})
+        try:
+            limite, antes, iguales = time.time() + tope, None, 0
+            while time.time() < limite and iguales < 3:
+                time.sleep(1)
+                ahora = self.evaluar("document.querySelectorAll('.a-carousel-container [data-a-carousel-options], "
+                                     ".a-carousel-container, [data-hook=\"review\"], [data-video-url]').length")
+                iguales, antes = iguales + 1 if ahora == antes else 0, ahora
+        finally:
+            self.send('Emulation.clearDeviceMetricsOverride')
+
+    def fetch(self, url, entera=False):
+        """HTML de la ficha con el bloque `edge-extract` incrustado. HTTPError 404 si Amazon dice que no existe.
+        `entera`: espera también a lo que solo carga al bajar por la página (pintar_entera)."""
         if self.ws is None:
             self.abrir()
         try:
             self.cargar(url)
             self.mirar()
+            if entera:
+                self.pintar_entera()
             extraido = self.evaluar(self.extractor)
             documento = self.evaluar('document.documentElement.outerHTML') or ''
         except (OSError, ValueError):

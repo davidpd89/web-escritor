@@ -1,0 +1,196 @@
+"""Fase 2 de la carga: ficha entera guardada por libro y cola de los que faltan (scripts/amazon_fichas_completas.py)."""
+import importlib.util
+import json
+import re
+import sys
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
+from urllib.error import HTTPError
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import amazon_edge  # noqa: E402
+import amazon_fichas_completas as fc  # noqa: E402
+from reading_amazon_market import page_ficha  # noqa: E402
+
+spec = importlib.util.spec_from_file_location('reading_amazon_audit_nuevos', ROOT / 'scripts/reading-amazon-audit.py')
+audit = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(audit)
+
+HOY = '2026-12-25'
+
+
+def documento(isbn='9788491296027', **cambios):
+    bloque = {'titulo': 'Libro de prueba', 'portada': '71abc', 'firma': [{'nombre': 'Ana Ruiz', 'rol': 'Autor', 'id': None}],
+              'detalles': {'Idioma': 'Español', 'ISBN-13': f'{isbn[:3]}-{isbn[3:]}', 'Fecha de publicación': '8 enero 2027'},
+              **cambios}
+    return f'<script type="application/json" id="edge-extract">{json.dumps(bloque, ensure_ascii=False)}</script>'
+
+
+class Cola(unittest.TestCase):
+    def test_primero_hoy_y_lo_proximo_despues_lo_recien_salido(self):
+        fondo = {'a': {'fecha': '2027-02-01'}, 'b': {'fecha': HOY}, 'c': {'fecha': '2026-12-20'}, 'd': {'fecha': '2026-12-24'},
+                 'e': {'fecha': '2026-12-10'}, 'f': {'fecha': '2027'}, 'g': {}, 'h': {'fecha': '2026-12-28'}}
+        self.assertEqual([i for i, _ in fc.faltan(fondo, {'h'}, date(2026, 12, 25))], ['b', 'a', 'd', 'c'])
+        fondo = {'9798150000000': {'fecha': HOY}, '9788400000000': {'fecha': '2027-03-01'}, '9791370000000': {'fecha': '2027-02-01'}}
+        self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['9791370000000', '9788400000000', '9798150000000'])
+
+    def test_cuando_se_relee(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            n = fc.Nuevos(None, tmp, dict)
+            n.registro = {'ok': {'estado': 'leido', 'fecha': '2026-12-01', 'portada': True},
+                          'sin': {'estado': 'leido', 'fecha': '2026-12-22', 'portada': False},
+                          'hoy': {'estado': 'espera', 'fecha': HOY}, 'ayer': {'estado': 'error', 'fecha': '2026-12-24'},
+                          'no': {'estado': 'descartado', 'fecha': '2026-01-01'}}
+            hoy = date(2026, 12, 25)
+            self.assertEqual({k: n.toca(k, hoy) for k in ('ok', 'sin', 'hoy', 'ayer', 'no', 'otro')},
+                             {'ok': False, 'sin': True, 'hoy': False, 'ayer': True, 'no': False, 'otro': True})
+
+
+class Turno(unittest.TestCase):
+    def nuevos(self, tmp, respuesta):
+        fetch = mock.Mock(side_effect=respuesta if isinstance(respuesta, Exception) else None, return_value=respuesta)
+        n = fc.Nuevos(SimpleNamespace(fetch=fetch), tmp, lambda: {'9788491296027': {'fecha': '2027-01-08'}})
+        n.poner_cola(set(), HOY)
+        return n, fetch
+
+    def test_ficha_leida_se_guarda_entera_y_no_se_repite(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            n, fetch = self.nuevos(tmp, documento())
+            self.assertEqual(n.turno(HOY), 'leido')
+            fetch.assert_called_once_with('https://www.amazon.es/dp/8491296026', entera=True)
+            guardada = n.almacen.leer('8491296026')
+            self.assertEqual((guardada['entera'], guardada['bloque']['titulo']), (HOY, 'Libro de prueba'))
+            otra = fc.Nuevos(None, tmp, n.fondo)
+            self.assertEqual(otra.poner_cola(set(), HOY), 0)
+
+    def test_veredictos(self):
+        for doc, estado, motivo in ((documento('9788400000000'), 'descartado', 'ISBN'),
+                                    (documento(detalles={'Idioma': 'Inglés'}), 'descartado', 'idioma'),
+                                    (documento(firma=[]), 'espera', 'autor'),
+                                    (documento(titulo=''), 'error', 'sin ficha')):
+            with self.subTest(motivo=motivo), tempfile.TemporaryDirectory() as tmp:
+                n, _ = self.nuevos(tmp, doc)
+                self.assertEqual(n.turno(HOY), estado)
+                self.assertIn(motivo, n.registro['9788491296027']['motivo'])
+
+    def test_captcha_deja_el_libro_el_primero_y_un_fallo_no_para_la_cola(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            n, _ = self.nuevos(tmp, documento(captcha=True))
+            self.assertEqual(n.turno(HOY), 'captcha')
+            self.assertEqual((len(n.cola), n.registro), (1, {}))
+            n, _ = self.nuevos(tmp, HTTPError('u', 404, 'no', None, None))
+            self.assertEqual((n.turno(HOY), n.cola), ('error', []))
+            n, _ = self.nuevos(tmp, OSError('Edge cerrado'))
+            n.registro = {}
+            n.poner_cola(set(), HOY)
+            self.assertEqual((n.turno(HOY), len(n.cola)), ('error', 1))
+
+
+class Guardado(unittest.TestCase):
+    def test_leer_sin_navegador_no_borra_lo_que_solo_da_el_navegador(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            a = fc.Almacen(tmp)
+            a.guardar('A', {'titulo': 'x', 'carruseles': [1], 'videos': [2], 'precio': '1'}, '2026-12-24', entera=True)
+            ficha = a.guardar('A', {'titulo': 'y', 'carruseles': [], 'videos': [], 'precio': '2'}, HOY)
+            self.assertEqual(ficha['bloque'], {'titulo': 'y', 'carruseles': [1], 'videos': [2], 'precio': '2'})
+            self.assertEqual((ficha['leida'], ficha['entera']), (HOY, '2026-12-24'))
+
+    def test_la_auditoria_guarda_lo_que_lee(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            a = fc.Almacen(tmp)
+            leer = a.guardando(lambda url: documento(), lambda: HOY)
+            self.assertEqual(leer('https://www.amazon.es/dp/8491296026'), documento())
+            self.assertEqual(a.leer('8491296026')['leida'], HOY)
+            a.guardando(lambda url: documento(captcha=True), lambda: HOY)('https://www.amazon.es/dp/8400000000')
+            self.assertIsNone(a.leer('8400000000'))
+
+
+class Contrato(unittest.TestCase):
+    def test_todo_lo_que_devuelve_el_extractor_tiene_destino(self):
+        js = (ROOT / 'scripts/amazon_edge_extraer.js').read_text(encoding='utf-8')
+        cuerpo = js[js.rindex('return JSON.stringify({'):]
+        claves = set()
+        for linea in cuerpo.splitlines()[1:]:
+            if not re.match(r' {4}[a-z]', linea):
+                continue
+            linea = re.sub(r"'[^']*'|\"[^\"]*\"|`[^`]*`", '', linea)
+            while (corta := re.sub(r'\([^()]*\)', '', linea)) != linea:
+                linea = corta
+            claves |= set(re.findall(r'(?:^|,)\s*([a-z_]+)\s*(?=[:,])', linea))
+        self.assertGreater(len(claves), 30)
+        self.assertEqual(claves - set(fc.CAMPOS_BLOQUE), set())
+
+    def test_comprados_juntos_y_carruseles_nuevos(self):
+        ficha = page_ficha(documento(comprados_juntos=['842337050X', 'mal'], carruseles=[
+            {'titulo': '¿Qué otros productos compran los clientes tras ver este producto?', 'asins': ['8491291733']},
+            {'titulo': 'Títulos populares de este autor', 'asins': ['8491292187']}]))
+        self.assertEqual((ficha['comprados_juntos'], ficha['tambien_compraron'], ficha['del_autor']),
+                         (['842337050X'], ['8491291733'], ['8491292187']))
+        self.assertNotIn('campos_nuevos', ficha)
+        libro = {'id': 'yo'}
+        audit.apply_ficha_completa(libro, {'asin': 'X', 'fecha': HOY}, ficha, {'842337050X': 'lote', '8491291733': 'otro'})
+        self.assertEqual(libro['tambien_compraron'], ['lote', 'otro'])
+
+    def test_estrellas_en_la_forma_actual_de_amazon(self):
+        filas = [f'{n} estrellas representan el {p}% de las valoraciones' for n, p in ((5, 70), (4, 21), (3, 5), (2, 3), (1, 1))]
+        self.assertEqual(page_ficha(documento(histograma=filas))['histograma'], {'5': 70, '4': 21, '3': 5, '2': 3, '1': 1})
+
+
+class Lector(unittest.TestCase):
+    def test_la_pantalla_alta_se_quita_aunque_falle(self):
+        lector = amazon_edge.Lector()
+        with mock.patch.object(lector, 'send') as send, mock.patch.object(lector, 'evaluar', side_effect=ValueError), \
+                mock.patch.object(amazon_edge.time, 'sleep'):
+            with self.assertRaises(ValueError):
+                lector.pintar_entera()
+        self.assertIn('Emulation.clearDeviceMetricsOverride', [c.args[0] for c in send.call_args_list])
+
+    def test_la_pestana_se_abre_con_el_foco_simulado(self):
+        lector = amazon_edge.Lector()
+        ws = SimpleNamespace(create_connection=mock.Mock())
+        with mock.patch.dict(sys.modules, {'websocket': ws}), mock.patch.object(lector, 'send') as send, \
+                mock.patch.multiple(amazon_edge, lanzar_edge=mock.DEFAULT, minimizar=mock.DEFAULT, limpiar_blancas=mock.DEFAULT,
+                                    crear_pestana_fondo=mock.Mock(return_value={'id': 'prueba', 'webSocketDebuggerUrl': 'ws://x'})):
+            lector.abrir()
+        amazon_edge._PROPIAS.discard('prueba')
+        self.assertIn(mock.call('Emulation.setFocusEmulationEnabled', {'enabled': True}), send.call_args_list)
+
+    def test_el_bucle_da_a_los_que_faltan_uno_de_cada_dos_turnos(self):
+        hechos = []
+
+        class Falso:
+            def __init__(self, nombre):
+                self.nombre, self.ids, self.conocidos = nombre, [], set()
+
+            def pendiente(self, hoy=None):
+                return True
+
+            def poner_cola(self, *_):
+                return 1
+
+            def turno(self, hoy):
+                hechos.append(self.nombre)
+                return 'sigue'
+
+            def publicar(self, forzar=False):
+                return False
+
+        def sleep(_):
+            if len(hechos) >= 6:
+                raise StopIteration
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(audit, 'RECORD', Path(tmp) / 'r.json'), \
+                mock.patch.object(audit, 'git', return_value='{"autores": []}'), \
+                mock.patch.object(audit.catalogue_store, 'from_git', return_value={'libros': []}), \
+                mock.patch.object(audit.time, 'sleep', side_effect=sleep):
+            with self.assertRaises(StopIteration):
+                audit.loop(SimpleNamespace(hours=1, publish_at=[]), lambda url: '', Falso('listado'), Falso('autor'), nuevos=Falso('nuevo'))
+        self.assertEqual(hechos[:6], ['nuevo', 'listado', 'nuevo', 'autor', 'nuevo', 'nuevo'])
+
+
+if __name__ == '__main__':
+    unittest.main()

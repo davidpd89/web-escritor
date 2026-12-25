@@ -1664,6 +1664,8 @@ def page_ficha(document):
         ficha['preventa']=True
     carruseles,nuevos=ficha_carruseles(data.get('carruseles'),crumbs)
     ficha.update(carruseles)
+    if (juntos:=[a for a in data.get('comprados_juntos') or [] if isinstance(a,str) and re.fullmatch(r'[A-Z0-9]{10}',a)]):
+        ficha['comprados_juntos']=juntos
     nuevos+=[f'detalle:{k}' for k in details if not any(re.fullmatch(p,k.strip()) for p in DETALLES_CONOCIDOS)]
     if nuevos:
         ficha['campos_nuevos']=nuevos
@@ -1695,6 +1697,8 @@ CAMPOS_FICHA={
     'autores_amazon':'autor.amazon_autor_id (apply_records) y almacén de autores (biografía de la editorial para la '
                      'cola de textos, ADR 0011: nunca se copia tal cual); el ID entra en la cola de páginas de autor',
     'preventa':'registro: la fecha de salida ya la trae fecha_publicacion; marca la ficha para volver a leerla al salir',
+    'comprados_juntos':'libro.tambien_compraron, los primeros («Comprados juntos habitualmente»)',
+    'del_autor':'registro: «Títulos populares de este autor»; los que no están en el catálogo son candidatos a alta',
     'tambien_compraron':'libro.tambien_compraron (ids del catálogo) → primeros de «También te puede interesar»',
     'tambien_vieron':'libro.tambien_vieron (ids del catálogo) → relleno de «También te puede interesar»',
     'relacionados':'libro.tambien_vieron, tras los vistos («Libros relacionados» de Amazon)',
@@ -1717,7 +1721,8 @@ DETALLES_CONOCIDOS=(r'Editorial',r'Fecha de publicación',r'Edición',r'Idioma',
 PREVENTA=re.compile(r'saldrá a la venta|preventa|reserva',re.I)
 # Carruseles de la ficha: título → clave. Los personales (historial del navegador) y los patrocinados no dicen nada
 # del libro y se descartan; un título que no casa con ninguno sale en campos_nuevos.
-CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también',re.I),'tambien_compraron'),
+CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también|compran los clientes tras ver',re.I),'tambien_compraron'),
+            (re.compile(r'^Títulos populares de este autor',re.I),'del_autor'),
             (re.compile(r'vieron este producto también',re.I),'tambien_vieron'),
             (re.compile(r'^Libros relacionados',re.I),'relacionados'),
             (re.compile(r'^Más vendidos en (.+)$',re.I),'mas_vendidos_en'))
