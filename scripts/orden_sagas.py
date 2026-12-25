@@ -57,11 +57,19 @@ def nombre_serie(texto):
     return t if len(t) >= 3 else ''
 
 
+BORDE = ' ,.:;#-–—(["«'
+DELANTE = frozenset(('serie', 'saga', 'colección', 'coleccion'))
+DETRAS = frozenset(('libro', 'tomo', 'vol', 'volumen', 'volume', 'num', 'núm', 'numero', 'número', 'n', 'nº', 'n°', 'no', 'parte'))
+
+
 def nombre_visible(texto):
     """El nombre de la serie como se enseña: sin «Serie», «Libro», «vol.» ni la puntuación de alrededor."""
-    t = re.sub(r'^\s*(?:serie|saga|colecci[oó]n)\s+(?=\S)', '', texto.strip(), flags=re.I)
-    t = re.sub(r'[\s,.:;#-]*(?<!\w)(?:libro|tomo|vol(?:umen?|\.)?|volume|n[uú]m(?:ero)?|n\.?\s*[º°o?]|n|parte)\.?\s*$', '', t, flags=re.I)
-    t = t.strip(' ,.:;#-–—(["«')
+    palabras = texto.strip(BORDE).split()
+    if len(palabras) > 1 and palabras[0].lower() in DELANTE:
+        palabras = palabras[1:]
+    if len(palabras) > 1 and palabras[-1].lower().replace('.', '').replace('?', '') in DETRAS:
+        palabras = palabras[:-1]
+    t = ' '.join(palabras).strip(BORDE)
     if t.isupper() and len(t) > 6:  # «HERO ORGANIZATION»; «MAD» o «GOAT» se quedan
         t = t.lower()
     return t[:1].upper() + t[1:]
@@ -202,20 +210,17 @@ def con_nombre(libros, autores, textos, b=None):
         primera = min(entregas)  # (n, 0) numerada; (0, k) k-ésima del texto antes de cualquier número
         # El título sin número es el primero si lo que falta es el principio; «Meditaciones: 103 (Los pequeños libros
         # de la sabiduría)» lleva el número de su colección, no es la entrega 103 de «Meditaciones».
-        if 1 < primera[0] <= 3 or (primera[0] == 0 and primera[1] > 1):
+        if 1 < primera[0] <= 20 or (primera[0] == 0 and primera[1] > 1):
             for libro in sueltos.get(clave, ()):
                 entregas.setdefault((0, 0), []).append(libro)
         if len(entregas) >= 2:
             votos = nombres.get(clave) or {}
             orden = sorted(entregas)
-            # Sin ningún número declarado vale el puesto en la lista; con alguno, lo que va entre dos («La boda de la
-            # asistenta») no lo lleva. Si lo primero numerado es el 2, el que va justo delante es el 1.
-            numeros = [k[0] or None if not k[1] else None for k in orden]
-            primero = next((i for i, n in enumerate(numeros) if n), 0)
-            if primero and numeros[primero] <= 3 and 1 not in numeros:
-                numeros[primero - 1] = 1
-            if not any(numeros):
-                numeros = range(1, len(orden) + 1)
+            # Lo que solo está en la lista del autor, (0, k), es el libro k si nadie declara número o si la cuenta cuadra
+            # con el primero que lo declara; si no (precuelas, huecos), sin número. (0, 0) es el que abre la serie.
+            declarado = next((k[0] for k in orden if k[0]), None)
+            cuadra = declarado is None or max((k[1] for k in orden if not k[0]), default=0) == declarado - 1
+            numeros = [(k[0] if not k[1] else None) if k[0] else (k[1] or 1) if cuadra or not k[1] else None for k in orden]
             salida.append((max(votos, key=lambda n: (votos[n], n)) if votos else clave[1].capitalize(),
                            [(n, sorted(entregas[k], key=lambda x: (x.get('fecha_publicacion') or '9999', x['slug'])))
                             for n, k in zip(numeros, orden)]))

@@ -38,6 +38,15 @@ class NombreYNumero(unittest.TestCase):
                                          libro('La jefa (La asistenta 3)'), **{'autora-uno': texto})
         self.assertEqual((nombre, [n for n, _ in entregas]), ('La asistenta', [1, 2, None, 3]))
 
+    def test_sin_libros_del_principio_no_se_renumera(self):
+        texto = {'autora-uno': {'sagas': [{'nombre': 'La casa', 'libros': ['La casa', 'El secreto', 'Vigila']}]}}
+
+        def numeros(*titulos):
+            return [n for _, entregas in self.saga(*map(libro, titulos), **texto) for n, _ in entregas]
+        self.assertEqual(numeros('El secreto', 'Vigila'), [2, 3])
+        self.assertEqual(numeros('La casa', 'El secreto', 'Vigila (La casa 3)'), [1, 2, 3])
+        self.assertEqual(numeros('La casa', 'El secreto', 'Vigila (La casa 2)'), [None, None, 2], 'hay una precuela: no se sabe cuál es el 1')
+
     def test_nombre_sin_rotulos_ni_mayusculas(self):
         for escrito, visible in {'Crimson Moth. Libro': 'Crimson Moth', 'Serie Pecados,': 'Pecados', 'Blue period, vol.': 'Blue period',
                                  'HERO ORGANIZATION': 'Hero organization', 'MAD': 'MAD', 'manara': 'Manara', '¡Atrapa a ese!': '¡Atrapa a ese!',
