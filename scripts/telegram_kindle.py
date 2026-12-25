@@ -43,18 +43,17 @@ DESCUENTO_MINIMO = 40
 # Lo que no va en un canal abierto a cualquiera, por la categoría de Amazon, el título o la sinopsis.
 ADULTOS = re.compile(r'er[oó]tic|sexo explícito|contenido (?:sexual )?expl[ií]cito|\+ ?18|solo (?:para )?adultos', re.I)
 
-ELEMENTO = re.compile(r'id="gridItemRoot"(.*?)(?=id="gridItemRoot"|\Z)', re.S)
 # El precio que se paga, tal como lo lee un lector de pantalla: no lo confunde con los de otros libros de la página.
-PRECIO = re.compile(r'apex-pricetopay-accessibility-label"[^>]*>\s*([\d.,]+)(?:&nbsp;|\s|\xa0)*(?:&euro;|€)')
+PRECIO = re.compile(r'apex-pricetopay-accessibility-label"[^>]*>\s*([\d.,]+)\s*€')
 
 
 def lista_gratis(documento):
     """[(asin, título)] de la lista «Top 100 gratis», en su orden, solo los que marcan 0,00 €."""
     out = []
-    for bloque in ELEMENTO.findall(documento):
+    for bloque in documento.split('id="gridItemRoot"')[1:]:
         asin = re.search(r'data-asin="([A-Z0-9]{10})"', bloque)
         titulo = re.search(r'<img alt="([^"]+)"', bloque)
-        if asin and titulo and re.search(r'>0,00(?:\s|\xa0|&nbsp;)*(?:€|&euro;)<', bloque):
+        if asin and titulo and re.search(r'>0,00\s*€<', html.unescape(bloque)):
             out.append((asin.group(1), html.unescape(titulo.group(1))))
     return out
 
@@ -63,7 +62,7 @@ def ficha(asin, leer=amazon_plano.fetch):
     """Datos comprobados del Kindle en su ficha, o el motivo (texto) por el que no se publica."""
     documento = leer(f'https://www.amazon.es/dp/{asin}')
     x = edge_extract(documento)
-    precio = PRECIO.search(documento)
+    precio = PRECIO.search(html.unescape(documento))
     if x.get('captcha') or not x.get('titulo'):
         raise OSError('Amazon no ha dado la ficha')
     if not precio:

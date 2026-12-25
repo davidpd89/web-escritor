@@ -102,6 +102,8 @@ def community_cta() -> str:
         f'<li><strong>1 mensaje al día.</strong> {html.escape(digest["name"])}: todos los libros de hoy y un enlace para verlos juntos en Amazon.</li>'
         '<li><strong>1 mensaje los lunes.</strong> Próximos lanzamientos: lo que sale en los 7 días siguientes.</li>'
         '<li><strong>Libro a libro.</strong> Portada, editorial y sinopsis de cada novedad, también solo de tus géneros (thriller, romántica, fantasía, histórica…).</li>'
+        f'<li><strong>Kindle.</strong> <a href="{html.escape(groups["kindle"]["invite"])}" rel="noopener">Libros gratis y ofertas</a>, con el precio comprobado cada tarde.</li>'
+        f'<li><strong>Audiolibros.</strong> <a href="{html.escape(groups["audiolibros"]["invite"])}" rel="noopener">Novedades para escuchar</a> y la prueba gratis de Audible.</li>'
         '</ul><p class="catalogue-community__actions">'
         f'<a class="catalogue-community__join catalogue-community__join--telegram" href="{html.escape(telegram)}" rel="noopener">Telegram · 1 mensaje al día</a>'
         f'<a class="catalogue-community__join catalogue-community__join--discord" href="{html.escape(discord)}" rel="noopener">Entrar en Discord</a>'
@@ -4070,6 +4072,7 @@ def format_intro(f, current):
     """Cabecera de la vista Kindle o Audiolibros: primero la prueba gratis (quien aún no tiene el servicio), luego la
     compra directa (quien ya lo tiene). Está en todas las páginas del catálogo y el JS la muestra al entrar en la vista."""
     attrs = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
+    canal = next(g for g in _community_config()['groups'] if g['id'] == ('kindle' if f == 'ebook' else 'audiolibros'))
     if f == 'ebook':
         trial, gc, name = KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(AUTHOR_TAG), 'kindle-unlimited-prueba-vista', 'Kindle Unlimited'
         new = '¿Aún no tienes Kindle Unlimited?'
@@ -4084,6 +4087,7 @@ def format_intro(f, current):
             f'<p class="catalogue-format-intro__step"><strong>{new}</strong> <a class="catalogue-format-intro__trial" href="{esc(trial)}"{attrs} data-gc="{gc}">'
             f'Pruébalo gratis 30 días <span aria-hidden="true">↗</span><span class="sr-only"> ({name}; otra pestaña)</span></a></p>'
             f'<p class="catalogue-format-intro__step"><strong>{have}</strong> {buy}</p>'
+            f'<p class="catalogue-format-intro__step"><strong>¿Los quieres cada día?</strong> <a href="{esc(canal["invite"])}" rel="noopener" data-gc="telegram-canal-{canal["id"]}">{esc(canal["name"])} en Telegram</a></p>'
             '<p class="catalogue-format-intro__notice"><small>Publicidad · Enlace de afiliado. 30 días gratis para usuarios elegibles. '
             'Después, renovación automática de pago salvo cancelación.</small></p></div>')
 

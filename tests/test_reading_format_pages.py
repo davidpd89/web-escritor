@@ -93,6 +93,8 @@ class FormatPagesTest(unittest.TestCase):
         self.assertIn('data-gc="kindle-unlimited-prueba-vista"', kindle)
         self.assertIn(builder.esc(builder.AUDIBLE_TRIAL + '&tag=davidporto-21'), audio)
         self.assertIn('data-gc="audible-prueba-vista"', audio)
+        self.assertIn('data-gc="telegram-canal-kindle"', kindle)
+        self.assertIn('data-gc="telegram-canal-audiolibros"', audio)
         for block in (kindle, audio):
             self.assertLess(block.index('Pruébalo gratis'), block.index('directamente'))
             self.assertIn('Publicidad · Enlace de afiliado', block)
