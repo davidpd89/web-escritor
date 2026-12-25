@@ -37,6 +37,27 @@ def pagina(tarjetas, pagina=1, ultima=3, siguiente=True, departamentos=(), captc
 
 
 class Analisis(unittest.TestCase):
+    def test_nada_de_la_tarjeta_se_pierde(self):
+        """25/12/2026: se perdían los autores sin página propia, la edad, la segunda mano y el precio en suscripción."""
+        t = tarjeta('846666666', formatos=[
+            {'asin': isbn10('846666666'), 'nombre': 'Tapa blanda', 'precio': '18,00', 'pvp': '18,95'},
+            {'asin': 'B0KINDLE06', 'nombre': 'Versión Kindle', 'precio': '6,99', 'pvp': None, 'suscripcion': True},
+            {'asin': 'B0AUDIO006', 'nombre': 'Audiolibro', 'precio': '13,29', 'pvp': None, 'tachado': '18,99'}])
+        t.update(autores=[{'nombre': 'Ana Pruebas', 'id': 'B0PRUEBA01'}, {'nombre': 'Luis Sin Página', 'id': None}],
+                 edad='Edad sugerida por los clientes: De 2 a 4 años', otras_ofertas='20,66 €(12+ ofertas usadas y nuevas)')
+        fila = al.libros(pagina([t]), '1', '2026-12-25')[0][isbn13_de('846666666')]
+        self.assertEqual(fila['autores'], [{'nombre': 'Ana Pruebas', 'id': 'B0PRUEBA01'}, {'nombre': 'Luis Sin Página'}])
+        self.assertEqual((fila['edad'], fila['segunda_mano_centimos']), ('Edad sugerida por los clientes: De 2 a 4 años', 2066))
+        kindle, audio = fila['formatos'][1:]
+        self.assertEqual((kindle['precio_centimos'], kindle['suscripcion']), (699, True))
+        self.assertEqual((audio['precio_centimos'], audio['tachado_centimos']), (1329, 1899))
+        self.assertNotIn('suscripcion', audio)
+
+    def test_segunda_mano(self):
+        self.assertEqual(al.segunda_mano('1.020,66 €(12 ofertas usadas y nuevas)'), 102066)
+        for nada in (None, '', '15,00 €(3 ofertas nuevas)'):
+            self.assertIsNone(al.segunda_mano(nada))
+
     def test_fecha_en_castellano(self):
         self.assertEqual(al.fecha_iso('3 de marzo de 2027'), '2027-03-03')
         self.assertEqual(al.fecha_iso('30 de febrero de 2027'), None)

@@ -10,23 +10,36 @@
   const tarjetas = [...document.querySelectorAll('[data-component-type="s-search-result"][data-asin]')].map(t => {
     const texto = T(t.innerText);
     const patrocinado = !!t.querySelector('.puis-sponsored-label-text, .s-sponsored-label-text') || /^Patrocinado\b/.test(texto);
+    // Firma entera, «de A, B y C | fecha»: con enlace a su página (/e/ID) o sin él. Hasta el 25/12/2026 solo se
+    // guardaban los enlazados y más de la mitad de los próximos libros que faltaban estaban sin autor.
     const autores = [];
-    t.querySelectorAll('a[href*="/e/"], a[href*="field-author="]').forEach(a => {
-      const nombre = T(a.innerText), id = ((a.getAttribute('href') || '').match(/\/e\/(B[0-9A-Z]{9})/) || [])[1] || null;
-      if (nombre && !autores.some(x => x.nombre === nombre)) autores.push({ nombre, id });
-    });
+    const firma = [...t.querySelectorAll('[data-cy="title-recipe"] .a-color-secondary .a-row')].find(r => /^(de|por)\s/.test(T(r.innerText)));
+    for (const e of firma ? firma.children : t.querySelectorAll('a[href*="/e/"], a[href*="field-author="]')) {
+      const nombre = T(e.innerText).replace(/^[,\s]+|[,\s]+$/g, '');
+      if (nombre === '|') break;  // detrás va la fecha
+      if (!nombre || /^(de|por|y|e|et ál\.?|&)$/i.test(nombre)) continue;
+      const id = ((e.getAttribute('href') || e.querySelector('a')?.getAttribute('href') || '').match(/\/e\/(B[0-9A-Z]{9})/) || [])[1] || null;
+      if (!autores.some(x => x.nombre === nombre)) autores.push({ nombre, id });
+    }
     // Formatos: los enlaces de la tarjeta agrupados por el ASIN al que llevan; el texto del grupo trae nombre y precios.
     const grupos = new Map();
     t.querySelectorAll('a[href*="/dp/"]').forEach(a => {
       const asin = asinDe(a.getAttribute('href'));
       if (asin) grupos.set(asin, [...(grupos.get(asin) || []), T(a.innerText)].filter(Boolean));
     });
+    // Kindle Unlimited y la prueba de Audible salen a «0,00 €»: el precio es el de compra, que va aparte.
+    const compraKindle = (texto.match(/\bO (\d{1,3}(?:\.\d{3})*,\d{2})\s*€ por la compra/) || [])[1] || null;
     const formatos = [...grupos].map(([asin, textos]) => {
       const junto = textos.join(' | ');
-      const precio = (junto.match(/(\d{1,3}(?:\.\d{3})*,\d{2})\s*€/) || [])[1] || null;
+      const precios = [...junto.matchAll(/(\d{1,3}(?:\.\d{3})*,\d{2})\s*€/g)].map(m => m[1]);
+      const kindle = /Kindle/.test(junto), audio = /^Audiolibro|\| Audiolibro/.test(junto);
+      const suscripcion = precios[0] === '0,00';
+      const precio = (suscripcion ? (kindle ? compraKindle : precios.find(p => p !== '0,00')) : precios[0]) || null;
       const pvp = (junto.match(/(?:Recomendado|PVP[^:]*):\s*(\d{1,3}(?:\.\d{3})*,\d{2})\s*€/) || [])[1] || null;
       const nombre = textos.find(x => /^(Tapa|Versión Kindle|Kindle|Audiolibro|Libro de bolsillo|Rústica|Encuadernación|Cartoné|Libro de cartón|Espiral|CD|MP3|Edición)/i.test(x)) || null;
-      return { asin, nombre: nombre ? nombre.replace(/,$/, '') : null, precio, pvp };
+      // Audiolibro: el precio tachado no lleva rótulo («13,29 € 18,99 €»).
+      const tachado = audio && !suscripcion ? precios.find(p => Number(p.replace(/\./g, '').replace(',', '.')) > Number((precio || '0').replace(/\./g, '').replace(',', '.'))) || null : null;
+      return { asin, nombre: nombre ? nombre.replace(/,$/, '') : null, precio, pvp, suscripcion, tachado };
     });
     const img = t.querySelector('img.s-image');
     const estrellas = t.querySelector('[aria-label*="de 5 estrellas"], .a-icon-alt');
@@ -45,6 +58,10 @@
       insignia: T(insignia?.textContent) || ((texto.match(/^(Más vendido|Elección de Amazon|Novedad)\b/) || [])[1] || null),
       insignia_tipo: ((insignia?.className || '').match(/rio-badge-style-([A-Z_]+)/) || [])[1] || null,
       insignia_en: T(t.querySelector('.rio-badge-supplementary-text')?.textContent).replace(/^en\s+/, '') || null,
+      // «Edad sugerida por los clientes: De 2 a 4 años» o «Edades: 11 años o más, según los editores», tal cual.
+      edad: T(t.querySelector('[data-cy="product-details-recipe"]')?.innerText).match(/Edad[^:]*:\s*.+/)?.[0] || null,
+      // «Más opciones de compra 20,66 €(12+ ofertas usadas y nuevas)»: desde cuánto y cuántas.
+      otras_ofertas: (texto.match(/Más opciones de compra\s*(\d{1,3}(?:\.\d{3})*,\d{2}\s*€\s*\(\d+\+? ofertas?[^)]*\))/) || [])[1] || null,
       opciones: (texto.match(/Opciones:\s*([^|]*?formatos?)/) || [])[1] || null,
       imagen: ((img?.getAttribute('src') || '').match(/\/images\/I\/([^._]+)/) || [])[1] || null,
     };
