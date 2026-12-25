@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
+import modulos_propios
 import gh_listas
 from ci import proceso  # git con plazo en red y árbol entero
 import reading_cover_store as cover_store
@@ -1961,6 +1962,7 @@ def autores_job(*, publish=False):
 
 
 def main(publish, precios=False, autores=False):
+    modulos_propios.cargar(__file__)  # antes de que follow_main cambie los ficheros bajo este proceso
     try:
         if precios:
             precios_job(publish=publish)
