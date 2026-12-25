@@ -19,6 +19,7 @@ se sirve como `d/` y `d` (307 a `d/`); `x.html` como `x` (301 a `x.html`)), así
     python scripts/reparto_workers.py desplegar --repartido $RUNNER_TEMP/workers   # CLOUDFLARE_API_TOKEN/_ACCOUNT_ID
 """
 import argparse
+import difflib
 import hashlib
 import json
 import re
@@ -38,6 +39,7 @@ from rutas_publicas import CON_EXTENSION  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 PLAN = ROOT / 'config' / 'workers-reparto.json'
 RETIRADOS = ROOT / 'config' / 'generos-retirados.json'
+AUTORES_RETIRADOS = ROOT / 'data' / 'reading-author-retirements.json'
 API = 'https://api.cloudflare.com/client/v4'
 WRANGLER = 'wrangler@4.169.0'
 MAX_BYTES_FICHERO = 25 * 1024 * 1024  # límite de Workers Static Assets por fichero
@@ -110,6 +112,32 @@ def reglas_generos(todos, retirados=None):
             reglas.append(f'{base}/feed.xml /recomendaciones/novedades.xml 301')
     indice = '/recomendaciones/categorias/' if 'recomendaciones/categorias/index.html' in todos else '/recomendaciones/'
     return reglas + [f'/recomendaciones/generos {indice} 301', f'/recomendaciones/generos/* {indice} 301']
+
+
+def reglas_autores(todos, retiradas=None):
+    """301 de las fichas de autor retiradas al unificar firmas (data/reading-author-retirements.json) a su ficha buena.
+
+    Una sola heredera: esa. Varias (la firma se repartió): la de slug más parecido al antiguo, y si ninguna se publica,
+    el índice de autores. Solo vale una ficha que exista en este despliegue (nunca un 301 a un 404) y una ficha viva
+    nunca se redirige (las reglas van antes que los assets). Las reglas solo van en el núcleo, que atiende /autores/."""
+    if retiradas is None:
+        retiradas = json.loads(AUTORES_RETIRADOS.read_text(encoding='utf-8')).get('retiradas', [])
+    todos = set(todos)
+    if 'recomendaciones/autores/index.html' not in todos:
+        return []
+    reglas = []
+    for r in sorted(retiradas, key=lambda r: r['url']):
+        origen = r['url'].rstrip('/')
+        if origen.lstrip('/') + '/index.html' in todos:
+            continue
+        vivas = [h for h in r.get('sustituidaPor', []) if h.strip('/') + '/index.html' in todos]
+        if vivas:
+            viejo = origen.rsplit('/', 1)[-1]
+            destino = max(vivas, key=lambda h: difflib.SequenceMatcher(None, viejo, h.strip('/').rsplit('/', 1)[-1]).ratio())
+        else:
+            destino = '/recomendaciones/autores/'
+        reglas += [f'{origen}/ {destino} 301', f'{origen} {destino} 301']
+    return reglas
 
 
 def leer_plan(path=PLAN):
@@ -322,7 +350,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
         if cabeceras.strip():
             destino.mkdir(parents=True, exist_ok=True)
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
-        reglas = reglas_redirects(rels, todos) + (reglas_generos(todos) if w == plan['nucleo'] else [])
+        reglas = reglas_redirects(rels, todos) + (reglas_generos(todos) + reglas_autores(todos) if w == plan['nucleo'] else [])
         if len(reglas) > MAX_REGLAS_ESTATICAS:
             return asignacion, [f'{w}: {len(reglas)} reglas en _redirects (máximo {MAX_REGLAS_ESTATICAS})'], avisos
         (destino / '_redirects').write_text(CABECERA_REDIRECTS + ''.join(r + '\n' for r in reglas), encoding='utf-8')
