@@ -50,6 +50,9 @@ VEREDICTOS = ROOT / '.local/clasificacion-veredictos/estado.json'  # scripts/rea
 PROMPT = ROOT / 'scripts/templates/reading-texts-prompt.md'
 RRSS_TOOLS = Path(os.environ.get('RRSS_TOOLS', r'C:\GIT\RRSS_DavidPorto\tools'))
 VERSION = 3
+# Sube cuando cambia lo que se puede esperar de un texto, sin invalidar los ya escritos (eso es VERSION). 2 = 25/12/2026:
+# «Para quién es» abre respondiendo a quien duda; build-reading-catalogue.py lo usa como descripción de la página.
+ENCARGO = 2
 MAX_ATTEMPTS = 4
 MIN_BLOCKS = 2
 COPY_WORDS = 8
@@ -1325,7 +1328,7 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
             rejected += 1
             continue
         record = {'id': p['id'], 'familia': p['familia'], 'bloques': blocks,
-                  'descartados': errors, 'version': VERSION, 'fuente_hash': h, 'origen': origen}
+                  'descartados': errors, 'version': VERSION, 'encargo': ENCARGO, 'fuente_hash': h, 'origen': origen}
         write_json(out / (p['id'] + '.json'), record)
         saved += 1
     return saved, rejected

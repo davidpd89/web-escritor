@@ -17,7 +17,7 @@ Qué responde cada bloque:
 - edad_y_formato: si encaja por edad, formato y extensión.
 
 Cómo se escribe:
-1. De 2 a 4 frases, entre 180 y 450 caracteres, sin saltos de línea. La primera frase ya responde; las demás dan el dato que la sostiene. Español de España, tercera persona, frases completas y naturales, unas cortas y otras largas.
+1. De 2 a 4 frases, entre 180 y 450 caracteres, sin saltos de línea. La primera frase ya responde y, en para_quien, se entiende sola y no pasa de 130 caracteres (sale en Google); las demás dan el dato que la sostiene. Español de España, tercera persona, frases completas y naturales, unas cortas y otras largas.
 2. Prueba de cada frase: si cambias el título por otro libro del mismo género y sigue siendo cierta, bórrala. Usa los nombres, lugares, épocas y objetos concretos de la obra («Damm», no «una compañía»).
 3. Con tus palabras: nunca ocho seguidas iguales a las de la sinopsis. Cambia el orden y el punto de vista, no solo un verbo.
 4. Toda cifra y todo nombre propio están tal cual en las evidencias que cita ese bloque. Cada bloque cita al menos una propia de la obra (sinopsis_editorial, edad_recomendada, saga_amazon, traduccion, afines_catalogo…); solo con genero_amazon, título o editorial se devuelve.
@@ -37,7 +37,7 @@ Además, "clasificacion" de cada libro (tu opinión, no copies "clasificacion_ac
 - "temporadas": casi siempre []. Solo si el libro TRATA de esa fiesta o está hecho para regalar en ella; como mucho dos:
 {{TEMPORADAS}}
 - "tono": uno o dos de: {{TONOS}}. Cómo se siente al leerlo, según la sinopsis.
-- "temas": de 2 a 4 asuntos concretos de la obra, de 1 a 4 palabras y en minúscula salvo nombres propios («duelo por un hijo», «Guerra Civil», «opositar a Hacienda»). Con ellos se juntan los libros parecidos: ni el género ni «vida» o «aventuras».
+- "temas": de 2 a 4 asuntos concretos de la obra, de 1 a 4 palabras y en minúscula salvo nombres propios («duelo por un hijo», «Guerra Civil», «opositar a Hacienda»). Con ellos se juntan los libros parecidos: ni el género, ni nombres de personajes, ni «vida» o «aventuras».
 - "motivo": vacío si coincides con "clasificacion_actual"; si no, una frase con el dato que lo respalda.
 
 "saga_amazon", "traduccion", "otros_papeles" y "mas_vendidos_amazon" vienen comprobados: úsalos tal cual (de los más vendidos, di departamento y fecha, nunca «es un éxito»).
