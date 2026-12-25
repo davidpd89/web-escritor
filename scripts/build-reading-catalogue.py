@@ -43,6 +43,7 @@ import site_clock
 import amazon_rutas_catalogo
 import canales_comunidad
 import generos_jerarquia
+import idiomas_libro
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -2573,6 +2574,16 @@ def edition_tokens(b):
     return [SPECIAL_EDITION] if special_edition(b) else []
 
 
+KINDLE_UNLIMITED = 'kindle-unlimited'
+
+
+def extra_tokens(b):
+    """[(grupo, valor)] de los grupos del panel que no son categorías: edición especial, incluido en Kindle Unlimited y
+    lenguas a las que está traducido (David, 25/12). Los llevan data-categories y los recuentos."""
+    return ([('edicion', t) for t in edition_tokens(b)] + ([('suscripcion', KINDLE_UNLIMITED)] if included(b, 'ebook') else [])
+            + [('idioma', t) for t in idiomas_libro.fichas_filtro(b)])
+
+
 def edition_badge(b):
     """Banda «Edición especial / ilustrada / coleccionista / limitada» abajo a la izquierda de la portada (la cinta
     Novedad va abajo a la derecha). La decide edicion_especial.etiqueta: el título («Orgullo y prejuicio. Edición
@@ -2721,19 +2732,25 @@ def trial_links(b, by_format):
     - «Comprar el audiolibro por X €» si su audiolibro tiene precio: la casilla del audiolibro ya lleva a la prueba
       de Audible de ese título (10-15 €), y esta línea deja la compra directa a quien ya es socio.
     Llevan la etiqueta de afiliado de los enlaces del propio libro; sin etiqueta no se ofrece nada."""
-    links = []
+    links, unlimited = [], ''
     ebook, audio = by_format.get('ebook'), by_format.get('audiolibro')
-    if ebook and ebook.get('precio_centimos') and _trial_tag(ebook):
+    if included(b, 'ebook') and (tag := _trial_tag(ebook or {}) or book_tag(b, by_format)):
+        # Incluido: bloque propio, que se entienda que se puede leer sin comprarlo (David, 25/12).
+        unlimited = ('<p class="catalogue-unlimited"><strong>Incluido en Kindle Unlimited</strong> '
+                     '<span>Con la suscripción lo lees sin comprarlo.</span> <a href="' + esc(KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(tag))
+                     + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="kindle-unlimited-incluido-ficha">'
+                     'Léelo gratis con la prueba de Kindle Unlimited<span class="sr-only"> (otra pestaña)</span></a></p>')
+    elif ebook and ebook.get('precio_centimos') and _trial_tag(ebook):
         links.append(('kindle-unlimited-prueba-ficha', KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(_trial_tag(ebook)),
-                      'Léelo gratis con la prueba de Kindle Unlimited' if included(b, 'ebook') else 'Prueba Kindle Unlimited gratis'))
+                      'Prueba Kindle Unlimited gratis'))
     if audio and audio.get('precio_centimos') and _trial_tag(audio):
         links.append(('audiolibro-compra-ficha', amazon_es(audio['url']), 'Comprar el audiolibro por ' + money(audio['precio_centimos'])))
-    if not links:
+    if not links and not unlimited:
         return ''
     anchors = ' · '.join('<a href="' + esc(href) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" '
                          'data-gc="' + gc + '">' + label + '<span class="sr-only"> (otra pestaña)</span></a>'
                          for gc, href, label in links)
-    return '<p class="catalogue-formats__audible"><small>' + anchors + ' · ' + TRIAL_NOTICE + '</small></p>'
+    return unlimited + '<p class="catalogue-formats__audible"><small>' + (anchors + ' · ' if anchors else '') + TRIAL_NOTICE + '</small></p>'
 
 
 PAPER_PAIR = ('tapa-dura', 'tapa-blanda', 'bolsillo')
@@ -2856,7 +2873,8 @@ def format_box(b, compact=False, anchor=None, trial=True):
     if compact:
         return (f'<div class="catalogue-formats catalogue-formats--card" role="group" aria-label="Formatos y precios de {esc(display_title(b["titulo"]))} en Amazon">'
                 '<ul>' + ''.join(cells) + '</ul>' + trial_html + '</div>')
-    return f'<section class="catalogue-formats" id="formatos" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
+    translations = idiomas_libro.en_ficha(b, book_tag(b, by_format))
+    return f'<section class="catalogue-formats" id="formatos" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + translations + '</section>'
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
@@ -3532,7 +3550,7 @@ def facet_counts(data, books, anchor):
         # en cada tipo; el género se pinta bajo el tipo que más libros le da (genre_sections).
         keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
-        keys += [('edicion', token) for token in edition_tokens(b)]
+        keys += extra_tokens(b)
         keys += list(route_facet_keys(b))
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
@@ -3554,7 +3572,7 @@ def genre_sections(counts, type_options):
     return {cid: gid for cid, (_n, gid) in best.items()}
 
 
-FIXED_FACET_ORDER = ('grupo', 'edad', 'formato')  # = FIXED_ORDER de assets/reading-catalogue.js
+FIXED_FACET_ORDER = ('grupo', 'edad', 'formato', 'idioma')  # = FIXED_ORDER de assets/reading-catalogue.js
 
 
 def facet_group(key, label, options, opened=False, counts=None, sections=None):
@@ -3697,6 +3715,10 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
         facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
+    if counts is None or counts.get(('suscripcion', KINDLE_UNLIMITED), 0):
+        facets += facet_group('suscripcion', 'Kindle Unlimited', [(KINDLE_UNLIMITED, 'Incluidos en Kindle Unlimited')], counts=counts)
+    if languages := idiomas_libro.opciones_filtro(counts):
+        facets += facet_group('idioma', 'Traducido a', languages, counts=counts)
     # El panel aprobado ordena tipo, género, formato y precio, páginas y fecha de publicación.
     controls = select('paginas', 'Páginas', [('', 'Cualquier extensión'), ('breve', 'Menos de 200 páginas'), ('media', 'De 200 a 399 páginas'), ('larga', 'De 400 a 599 páginas'), ('muy-larga', '600 páginas o más')])
     controls = filter_section('paginas', 'Páginas', controls)
@@ -3928,7 +3950,7 @@ def card_attr_pairs(b, cats, anchor):
     published = b.get('fecha_publicacion', '')
     year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
     pairs = [('data-group', book_group(cats, b)), ('data-book-id', b['id']),
-             ('data-categories', ' '.join([c['id'] for c in facet_categories(cats)] + edition_tokens(b))), ('data-title', b['titulo']),
+             ('data-categories', ' '.join([c['id'] for c in facet_categories(cats)] + [t for _k, t in extra_tokens(b)])), ('data-title', b['titulo']),
              ('data-author', ', '.join(b['autores'])), ('data-publisher', b.get('editorial') or ''), ('data-isbn', b.get('isbn13', '')), ('data-formats', formats),
              ('data-published', published)]
     if portada_provisional.es_provisional(b):
@@ -3974,6 +3996,8 @@ def hub_context(data, books):
         groups[group] = groups.get(group, 0) + 1
     return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups, 'group_of': group_of,
             'page_count': max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)),
+            # «Solo con descuento» se enseña antes de bajar el índice: los 20 de la página 1 pueden no tener ninguno (25/12).
+            'discounts': any(format_discounts(b, anchor) for b in books),
             'version': hashlib.sha256(json.dumps(books, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16],
             'modified': max((b['fecha_actualizacion'] for b in books), default='2026-10-20')}
 
@@ -4117,7 +4141,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
@@ -4184,6 +4208,8 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
                       r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=3">', page, count=1)
     mode = (f' data-format-mode="{fmt}" data-catalogue-format-page="{fmt}" data-catalogue-page-count="{page_count}"' if fmt else '')
+    if ctx['discounts']:
+        mode += ' data-catalogue-discounts'
     routes_attr = esc(format_routes())
     page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
     modified = ctx['modified']
