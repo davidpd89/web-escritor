@@ -549,7 +549,7 @@ def cerrar_edge(puerto, ruta):
 
 def preguntar(texto, cfg, url=None):
     env = dict(os.environ, GPT_PUERTO=str(puerto_gpt(cfg)), GPT_MODO=cfg['gpt']['modo'],
-               GPT_PLAZO_MIN=str(PLAZO_CONSULTA_MIN))
+               GPT_PLAZO_MIN=str(PLAZO_CONSULTA_MIN), GPT_REDACTOR='1')
     cmd = ['node', str(ROOT / 'scripts' / 'gpt-consulta.mjs')] + ([url] if url else [])
     try:
         p = subprocess.run(cmd, input=texto, capture_output=True, text=True, encoding='utf-8', env=env,
