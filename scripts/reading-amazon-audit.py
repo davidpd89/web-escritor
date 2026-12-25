@@ -211,6 +211,11 @@ def impreso_turn(sueltos, today):
     return suelto_turn(sueltos, today)
 
 
+# Libros que faltan en la web por cada página de listado, autor o impreso. Con 1, el 25/12 abría unos 80 por hora y
+# quedaban 1.300: el presente y el futuro son lo primero (David). Sin libros pendientes el turno pasa al siguiente.
+NUEVOS_POR_TURNO = 3
+
+
 def nuevo_turn(nuevos, today):
     """Un libro del documento maestro que aún no está en la web (scripts/amazon_fichas_completas.py): como `listing_turn`."""
     if nuevos is None:
@@ -228,7 +233,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
     no tiene trabajo cede su turno al siguiente (o a la ficha).
     Sin fichas, listados ni autores por leer, la cola de ISBN sin ruta de Amazon (`sueltos`), sin tope: solo la
     frena un captcha o un 429.
-    `nuevos` (amazon_fichas_completas.Nuevos): los libros que faltan en la web van en uno de cada dos turnos.
+    `nuevos` (amazon_fichas_completas.Nuevos): los libros que faltan en la web van en NUEVOS_POR_TURNO de cada NUEVOS_POR_TURNO + 1 turnos.
     `planas` (amazon_fichas_planas.FichasPlanas): mientras lee las fichas sin navegador, aquí no se abre ninguna y el
     Edge queda para listados, autores e ISBN sueltos; si Amazon la frena, este bucle vuelve a leerlas."""
     records = read_json(RECORD, {})
@@ -286,8 +291,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         result = None
         if listing:  # el hueco entre fichas se turna entre los tres; el que no tiene trabajo lo cede al siguiente
             turnos = [(listing_turn, barredor), (author_turn, autores), (impreso_turn, sueltos)]
-            if nuevos is not None:  # lo que falta en la web, en uno de cada dos turnos
-                turnos = [t for otro in turnos for t in ((nuevo_turn, nuevos), otro)]
+            if nuevos is not None:  # lo que falta en la web va delante; el resto no se para
+                turnos = [t for otro in turnos for t in (*[(nuevo_turn, nuevos)] * NUEVOS_POR_TURNO, otro)]
             for i in range(len(turnos)):
                 puesto = (turno_de + i) % len(turnos)
                 turno, lector = turnos[puesto]
