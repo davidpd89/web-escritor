@@ -215,12 +215,13 @@ ARTICULOS = frozenset('el la los las un una unos unas su sus'.split())
 CON_ARTICULO = frozenset('habana haya rioja mancha coruña paz plata palma palmas gomera meca pampa vegas ángeles angeles '
                          'cairo salvador escorial cid greco bierzo bosco hierro ejido niño corán'.split())
 CON_DE = frozenset('niro gaulle vito sica quincey palma rey toro vinci beers bono'.split())
-TRAMO_DE_TITULO = re.compile(r'(\s*(?:[:.(\[/|¡!¿?«»"“”]+|\s[-–—]\s)\s*)')
+TRAMO_DE_TITULO = re.compile(r'([:.(\[/|¡!¿?«»"“”]| [-–—] )')
+SIGNOS_DE_PALABRA = ',;)]…\'’*-–—'
 
 
 def _tramo_con_enlaces_en_minuscula(tramo):
-    palabras = tramo.split(' ')
-    nucleo = [re.sub(r'^\W+|\W+$', '', p) for p in palabras]
+    palabras = tramo.strip().split(' ')
+    nucleo = [p.strip(SIGNOS_DE_PALABRA) for p in palabras]
     dentro = range(1, len(palabras) - 1)  # ni la primera ni la última: «Generación Y», «Plan B»
     plenas = [n for n in nucleo if n[:1].isalpha() and n.lower() not in ENLACES | ARTICULOS]
     if not plenas or not all(n[:1].isupper() for n in plenas if len(n) > 3):
@@ -237,7 +238,7 @@ def _tramo_con_enlaces_en_minuscula(tramo):
         if (baja in ENLACES and not (baja in {'de', 'del'} and sigue in CON_DE)) or (
                 baja in ARTICULOS and sigue not in CON_ARTICULO):
             palabras[i] = baja
-    return ' '.join(palabras)
+    return tramo.replace(tramo.strip(), ' '.join(palabras))
 
 
 def enlaces_en_minuscula(titulo):
