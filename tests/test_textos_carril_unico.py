@@ -98,7 +98,7 @@ def test_respeta_la_pausa_que_pide_el_servicio():
 def test_los_fallos_repetidos_descansan_cada_vez_mas_y_un_turno_bueno_lo_borra():
     pausas, ia = {}, cu.IAS[0]
     esperas = [cu.anotar(ia, 125, pausas, 0) for _ in range(6)]
-    assert esperas[:3] == [cu.PAUSA_FALLO_S, 2 * cu.PAUSA_FALLO_S, 4 * cu.PAUSA_FALLO_S]
+    assert esperas[:3] == [cu.PAUSA_PRIMER_FALLO_S, cu.PAUSA_FALLO_S, 2 * cu.PAUSA_FALLO_S]
     assert max(esperas) == cu.PAUSA_MAX_S
     assert cu.anotar(ia, 0, pausas, 0) == 0 and not pausas
 

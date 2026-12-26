@@ -93,6 +93,18 @@ class AgruparTest(unittest.TestCase):
                         self.assertEqual([b['id'] for b in lote], ['b1'])
                         rt.liberar(out, ['b1'])
 
+    def test_una_reserva_que_otro_carril_esta_borrando_no_tumba_al_que_llega(self):
+        # 26/12: con la reserva caducada, dos carriles la borraron a la vez; Windows negó el acceso y Copilot cayó.
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            self.assertTrue(rt.reservar(out, 'a1'))
+            os.utime(out / '.reservas/a1', (1, 1))
+            with patch.object(rt.Path, 'unlink', side_effect=PermissionError(5, 'Acceso denegado')):
+                self.assertFalse(rt.reservar(out, 'a1'))
+            with patch.object(rt.os, 'open', side_effect=PermissionError(5, 'Acceso denegado')):
+                self.assertFalse(rt.reservar(out, 'nuevo'))
+            self.assertTrue(rt.reservar(out, 'a1'))
+
     def test_el_autor_sigue_con_su_ia_al_acabar_el_lote(self):
         # 18/12 noche: 12 de 103 autores con varios libros pasaron por dos IA en relevo (Alice Kellen: Copilot con
         # lote de 2 a las 15:33, ChatGPT el resto a las 15:43). Tras el lote, el autor queda con su IA un rato.

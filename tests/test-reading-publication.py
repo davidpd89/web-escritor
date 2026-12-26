@@ -127,24 +127,42 @@ with tempfile.TemporaryDirectory() as tmp:
     marker.write_text(json.dumps(_marker('1.5.2')), encoding='utf-8')
     assert not m.node_modules_satisfies_lock(nm, lock)
 
-    # ensure_node_modules reinstala (npm ci) cuando no satisface, y no lo hace cuando sí.
-    installs = []
-    def fake_run(cmd, **kwargs):
-        installs.append((cmd, kwargs.get('cwd')))
-        return subprocess.CompletedProcess(cmd, 0)
-    with patch.object(m.subprocess, 'run', fake_run):
-        m.ensure_node_modules(checkout)  # marker = 1.5.2, desfasado
-    assert installs and installs[0][0] == 'npm ci --no-audit --no-fund' and installs[0][1] == checkout, installs
-    installs.clear()
+    # Un sobrante del lockfile («extraneous») no lo instala npm ci: exigirlo reinstalaba en cada publicación (26/12).
+    lock.write_text(json.dumps({'packages': {**LOCK['packages'], 'node_modules/sobra': {'version': '1.0.0', 'extraneous': True}}}), encoding='utf-8')
     marker.write_text(json.dumps(_marker('1.6.0')), encoding='utf-8')
-    with patch.object(m.subprocess, 'run', fake_run):
-        m.ensure_node_modules(checkout)  # ya satisface
-    assert not installs, 'no debe reinstalar si node_modules ya satisface el lockfile'
-    # Sin lockfile no hay nada que instalar (checkout de prueba sin dependencias Node).
-    lock.unlink()
-    with patch.object(m.subprocess, 'run', fake_run):
-        m.ensure_node_modules(checkout)
-    assert not installs, 'sin package-lock.json no se ejecuta npm ci'
+    assert m.node_modules_satisfies_lock(nm, lock), 'un sobrante no debe exigirse'
+
+# Con lockfile, el árbol usa la instalación compartida de SU versión: se instala una vez, no se toca la del checkout
+# principal (otra publicación puede estar usándola) y un enlace viejo al principal se cambia.
+import worktrees
+with tempfile.TemporaryDirectory() as tmp:
+    repo, tree = Path(tmp) / 'repo', Path(tmp) / 'repo/.local/main'
+    repo.mkdir()
+    quiet = {'cwd': repo, 'check': True, 'stdout': subprocess.DEVNULL, 'stderr': subprocess.DEVNULL}
+    subprocess.run(['git', 'init', '-q'], **quiet)
+    subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-q', '--allow-empty', '-m', 'x'], **quiet)
+    (repo / 'node_modules').mkdir()
+    (repo / 'node_modules/vieja.txt').write_text('x', encoding='utf-8')
+    subprocess.run(['git', 'worktree', 'add', '-q', '--detach', str(tree)], **quiet)
+    m.link_node_modules(tree)  # sin lockfile: enlaza la del principal
+    assert (tree / 'node_modules/vieja.txt').exists()
+    (tree / 'package-lock.json').write_text(json.dumps(LOCK), encoding='utf-8')
+    installs = []
+    def fake_install(path, store):
+        installs.append(store)
+        (store / 'node_modules/pagefind').mkdir(parents=True)
+        (store / 'node_modules/pagefind/package.json').write_text('{}', encoding='utf-8')
+        (store / 'node_modules/.package-lock.json').write_text(json.dumps(_marker('1.6.0')), encoding='utf-8')
+        return store / 'node_modules'
+    with patch.object(worktrees, 'instalar_almacen', fake_install):
+        m.link_node_modules(tree)
+        m.link_node_modules(tree)
+    assert len(installs) == 1, installs
+    assert os.path.samefile(tree / 'node_modules', installs[0] / 'node_modules')
+    assert (repo / 'node_modules/vieja.txt').exists(), 'la instalación del checkout principal no se toca'
+    if os.name == 'nt':
+        os.rmdir(tree / 'node_modules')
+    subprocess.run(['git', 'worktree', 'remove', '--force', str(tree)], **quiet)
 
 deploy = (ROOT / '.github/workflows/deploy-pages.yml').read_text(encoding='utf-8')
 assert 'github.event.before || inputs.before_sha' in deploy

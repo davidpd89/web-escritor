@@ -2164,9 +2164,11 @@ def reservar(out, book_id, clave=None):
             path.unlink(missing_ok=True)
     except FileNotFoundError:
         pass
+    except PermissionError:  # Windows: otro carril la está borrando o la tiene abierta; el libro es suyo (26/12: tumbó a Copilot)
+        return False
     try:
         fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
-    except FileExistsError:
+    except (FileExistsError, PermissionError):
         return False
     os.write(fd, (str(os.getpid()) + (f'\n{clave}' if clave else '')).encode('utf-8'))
     os.close(fd)
