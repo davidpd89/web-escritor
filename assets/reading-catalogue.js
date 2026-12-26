@@ -1527,9 +1527,11 @@ const readingOffers = (() => {
   const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
   // «Preparando la búsqueda…» solo si de verdad hay que esperar: con el índice ya bajado son décimas y el texto parpadeaba.
   const sayWaiting = wait => setTimeout(() => { if (wait === textWait) root.querySelector('[data-catalogue-count]').textContent = 'Preparando la búsqueda en todo el catálogo…'; }, 400);
+  // Sin «Sagas» se quita también el «Incluir próximamente» que puso ella. Si después se apaga o se cambia a mano, ya no es
+  // suyo: quitarlo, volver a ponerlo y desmarcar «Sagas» lo apagaba igual (QA de #3216, 26/12).
+  const sagaLeft = () => { if (sagaView && viewField()?.value !== 'todos') sagaView = false; if (sagaView && !boxesOf('saga').some(b => b.checked)) { sagaView = false; viewField().value = ''; } };
   function apply(save = true) {
-    // Sin «Sagas» se quita también el «Incluir próximamente» que puso ella.
-    if (sagaView && !boxesOf('saga').some(b => b.checked)) { sagaView = false; if (viewField()?.value === 'todos') viewField().value = ''; }
+    sagaLeft();
     const v = values(), wait = ++textWait;
     if (v.q && textsMissing) {
       const push = pushNext;
