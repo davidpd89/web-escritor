@@ -161,7 +161,7 @@ def test_presente_y_futuro_antes_que_pasado():
               libro('hace20', '2026-12-04'), libro('noviembre', '2026-11-01'), libro('sin', None),
               libro('mudo', '2026-10-01', sinopsis=None), libro('mudo-manana', '2026-12-26', sinopsis=None)]
     orden = sorted(libros, key=lambda b: rt.urgencia(b, hoy), reverse=True)
-    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'noviembre', 'viejo', 'sin', 'mudo-manana', 'mudo']
+    assert [b['id'] for b in orden] == ['manana', 'marzo', 'hace20', 'noviembre', 'viejo', 'sin', 'mudo-manana', 'mudo']
 
 
 def test_agrupar_por_autor_no_adelanta_libros_viejos():

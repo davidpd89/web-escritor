@@ -46,10 +46,53 @@ class Cola(unittest.TestCase):
         fondo = {'9798150000000': {'fecha': HOY, 'imagen': '71abc'}, '9788400000000': {'fecha': HOY}}
         self.assertEqual(fc.faltan(fondo, set(), date(2026, 12, 25))[0][0], '9798150000000')
 
+    def test_al_final_el_fondo_de_los_autores_de_la_web_autor_por_autor(self):
+        hoy = date(2026, 12, 25)
+        libros = [{'estado': 'publicado', 'autores': ['Ana Ruiz', 'Varios autores'], 'fecha_publicacion': '2027-01-10'},
+                  {'estado': 'publicado', 'autores': ['Leo Mar'], 'fecha_publicacion': '2026-12-27'},
+                  {'estado': 'publicado', 'autores': ['Leo Mar'], 'fecha_publicacion': '2001-01-01'},
+                  {'estado': 'publicado', 'autores': ['Eva Sol'], 'fecha_publicacion': '2020-01-01'},
+                  {'estado': 'borrador', 'autores': ['Sin Publicar'], 'fecha_publicacion': HOY}]
+        autores = fc.autores_por_cercania(libros, hoy)
+        self.assertEqual(sorted(autores, key=autores.get), ['leomar', 'anaruiz', 'evasol'])
+
+        def viejo(autor, fecha, **cambios):
+            return {'fecha': fecha, 'imagen': '71abc', 'precio_centimos': 1500, 'autores': [{'id': None, 'nombre': autor}], **cambios}
+        fondo = {'9788400000001': viejo('Eva Sol', '2015-01-01'), '9788400000002': viejo('Ruiz, Ana', '2010-01-01'),
+                 '9788400000003': viejo('Leo Mar', '2010-01-01'), '9788400000004': viejo('Ana Ruiz', '2019-01-01'),
+                 '9788400000005': viejo('Otra Persona', '2019-01-01'), '9788400000006': viejo('Varios autores', '2019-01-01'),
+                 '9788400000007': viejo('Leo Mar', '2012-01-01', precio_centimos=None), '9788400000008': viejo('Leo Mar', '2012-01-01', imagen='01gris'),
+                 '9780000000009': viejo('Leo Mar', '2012-01-01'), '9788400000010': viejo('Otra Persona', '2026-12-30')}
+        orden = [i[-2:] for i, _ in fc.cola_de(fondo, set(), hoy, autores)]
+        self.assertEqual(orden, ['10', '03', '04', '02', '01'])
+        # Dos autores de la misma semana: antes el más leído, con todos sus libros seguidos.
+        parejos = {'anaruiz': (1, 9), 'leomar': (1, 8)}
+        fondo['9788400000002']['opiniones'] = 50
+        self.assertEqual([i[-2:] for i, _ in fc.cola_de(fondo, set(), hoy, parejos)], ['10', '04', '02', '03'])
+
+    def test_con_bastantes_leidos_sin_publicar_no_se_abre_mas_fondo(self):
+        libros = [{'estado': 'publicado', 'autores': ['Ana Ruiz'], 'fecha_publicacion': HOY}]
+        fondo = {'9788400000001': {'fecha': '2015-01-01', 'titulo': 'Uno', 'imagen': '71abc', 'precio_centimos': 900, 'autores': [{'nombre': 'Ana Ruiz'}]}}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(fc, 'LISTOS_MAX', 1):
+            n = fc.Nuevos(None, tmp, lambda: fondo)
+            self.assertEqual(n.poner_cola(set(), HOY, libros), 1)
+            n.registro = {'9788400000099': {'estado': 'leido', 'fecha': '2026-12-24', 'asin': 'X'}}
+            self.assertEqual(n.poner_cola(set(), HOY, libros), 0)
+            self.assertEqual(n.poner_cola({'9788400000099'}, HOY, libros), 1)
+            n.registro['9788400000099']['fecha'] = '2026-12-10'  # la carga no lo quiso: no para a los demás
+            self.assertEqual(n.poner_cola(set(), HOY, libros), 1)
+
+    def test_a_la_carga_van_antes_los_de_fecha_cercana(self):
+        dia = date(2026, 12, 25)
+        fechas = ['2026-12-20', '2010-01-01', '2027-03-01', None, HOY, '2026-12-28']
+        self.assertEqual(sorted(fechas, key=lambda f: fc.orden_listo(f, dia)),
+                         [HOY, '2026-12-28', '2027-03-01', '2026-12-20', '2010-01-01', None])
+
     def test_cuando_se_relee(self):
         with tempfile.TemporaryDirectory() as tmp:
             n = fc.Nuevos(None, tmp, dict)
-            n.registro = {'ok': {'estado': 'leido', 'fecha': '2026-12-01'},
+            n.registro = {'ok': {'estado': 'leido', 'fecha': '2026-12-19'}, 'no-quiso': {'estado': 'leido', 'fecha': '2026-12-18', 'sale': '2027-02-01'},
+                          'viejo': {'estado': 'leido', 'fecha': '2026-12-01', 'sale': '2015-01-01'}, 'viejo-espera': {'estado': 'espera', 'fecha': '2026-12-01', 'sale': '2015-01-01'},
                           'sin': {'estado': 'sin_portada', 'fecha': '2026-12-22'},
                           'pronto': {'estado': 'sin_portada', 'fecha': HOY},
                           'hoy': {'estado': 'espera', 'fecha': HOY}, 'ayer': {'estado': 'error', 'fecha': '2026-12-24'},
@@ -57,8 +100,8 @@ class Cola(unittest.TestCase):
                           'sello7': {'estado': 'espera', 'motivo': 'sin editorial', 'fecha': '2026-12-18'},
                           'no': {'estado': 'descartado', 'fecha': '2026-01-01'}}
             hoy = date(2026, 12, 25)
-            self.assertEqual({k: n.toca(k, hoy, {'imagen': '71abc'}) for k in ('ok', 'sin', 'pronto', 'hoy', 'ayer', 'sello', 'sello7', 'no', 'otro')},
-                             {'ok': False, 'sin': True, 'pronto': False, 'hoy': False, 'ayer': True, 'sello': False, 'sello7': True, 'no': False, 'otro': True})
+            self.assertEqual({k: n.toca(k, hoy, {'imagen': '71abc'}) for k in ('ok', 'no-quiso', 'viejo', 'viejo-espera', 'sin', 'pronto', 'hoy', 'ayer', 'sello', 'sello7', 'no', 'otro')},
+                             {'ok': False, 'no-quiso': True, 'viejo': False, 'viejo-espera': False, 'sin': True, 'pronto': False, 'hoy': False, 'ayer': True, 'sello': False, 'sello7': True, 'no': False, 'otro': True})
             # sin cubierta tampoco en el listado diario, no se vuelve a abrir
             self.assertFalse(n.toca('sin', hoy, {'imagen': '01GmVhVRioL'}))
 
@@ -96,6 +139,21 @@ class Turno(unittest.TestCase):
                 n, _ = self.nuevos(tmp, doc)
                 self.assertEqual(n.turno(HOY), estado)
                 self.assertIn(motivo or '', n.registro['9788491296027'].get('motivo', ''))
+
+    def test_por_tandas_un_freno_deja_sus_libros_delante(self):
+        fondo = {i: {'fecha': HOY, 'titulo': 'Libro', 'imagen': '71abc'} for i in
+                 ('9788491296027', '9788491296034', '9788491296041', '9788491296058')}
+        paginas = {'9788491296027': documento(), '9788491296034': HTTPError('u', 503, 'freno', None, None),
+                   '9788491296041': HTTPError('u', 404, 'no', None, None), '9788491296058': OSError('red')}
+        por_url = {f'https://www.amazon.es/dp/{fc.isbn10(i)}': p for i, p in paginas.items()}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(sys.modules, {'amazon_plano': SimpleNamespace(con_bloque=lambda d, _: d)}):
+            n = fc.Nuevos(None, tmp, lambda: fondo, ligero=SimpleNamespace(varias=lambda urls: {u: por_url[u] for u in urls}))
+            n.poner_cola(set(), HOY)
+            self.assertEqual(n.turno(HOY), 'captcha')
+            self.assertEqual([i for i, _ in n.cola], ['9788491296034', '9788491296058'])
+            self.assertEqual({i: r['estado'] for i, r in n.registro.items()}, {'9788491296027': 'leido', '9788491296041': 'error'})
+            guardada = n.almacen.leer(fc.isbn10('9788491296027'))
+            self.assertIsNone(guardada['entera'])  # el navegador aún puede completarla
 
     def test_autores_del_libro_nuevo_y_datos_desconocidos(self):
         autores = mock.Mock()
@@ -175,6 +233,22 @@ class Contrato(unittest.TestCase):
             claves |= set(re.findall(r'(?:^|,)\s*([a-z_]+)\s*(?=[:,])', linea))
         self.assertGreater(len(claves), 30)
         self.assertEqual(claves - set(fc.CAMPOS_BLOQUE), set())
+
+    def test_quien_firma_con_varios_papeles_es_autor(self):
+        def personas(*firma):
+            f = page_ficha(documento(firma=[{'nombre': n, 'rol': r, 'id': None} for n, r in firma]))
+            return [a['nombre'] for a in f.get('autores_amazon') or []], f.get('ilustradores')
+        self.assertEqual(personas(('Will H', 'Autor Ilustrador'), ('Eva T', 'Traductor')), (['Will H'], ['Will H']))
+        self.assertEqual(personas(('Ana', 'Autor'), ('Leo', 'Redactor'), ('Mar', 'Ilustrador')), (['Ana'], ['Mar']))
+        self.assertEqual(personas(('Sonia C', 'Redactor'), ('Eva T', 'Traductor')), (['Sonia C'], None))
+        self.assertEqual(personas(('Mar', 'Ilustrador')), (['Mar'], ['Mar']))
+        self.assertEqual(personas(('Eva T', 'Traductor'), ('Voz', 'Narrador'), ('Sello', 'Editorial')), ([], None))
+
+    def test_a_la_carga_llega_como_autor_y_no_su_traductor(self):
+        from amazon_ficha_item import listo
+        bloque = json.loads(re.search(r'>(.*)</script>', documento(firma=[{'nombre': 'Eva T', 'rol': 'Traductor'}, {'nombre': 'Will H', 'rol': 'Autor Ilustrador'}]))[1])
+        firmas = listo('9788491296027', '8491296026', bloque)['item']['itemInfo']['byLineInfo']['contributors']
+        self.assertEqual([(c['name'], c['role']) for c in firmas], [('Eva T', 'Traductor'), ('Will H', 'Autor')])
 
     def test_comprados_juntos_y_carruseles_nuevos(self):
         ficha = page_ficha(documento(comprados_juntos=['842337050X', 'mal'], carruseles=[

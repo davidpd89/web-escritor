@@ -4,23 +4,21 @@ Documento maestro, acordado con David el 25/12/2026. Si el código y este docume
 
 **Idea:** Amazon se lee una vez y se guarda entero. La carga no busca libros: publica los que ya están leídos.
 
-| Fase | Qué hace | Estado (25/12/2026) |
+| Fase | Qué hace | Estado (26/12/2026) |
 |---|---|---|
 | 1. Listado | Recorre Amazon cada día, por categoría y fecha, y apunta todos los libros | Funciona |
 | 2. Ficha | Abre uno a uno los libros que faltan en la web y guarda la página entera | Funciona |
-| 3. Publicar | Sube los libros leídos que cumplen las reglas de entrada | Programada; falta verla en una carga real |
+| 3. Publicar | Sube los libros leídos que cumplen las reglas de entrada | Funciona: 676 de los 895 libros leídos ya están en la web |
 | 4. Actualizar | Cambia en la web solo el dato que ha cambiado | Funciona por lotes; falta que sea dato a dato |
 | 5. Textos | La IA escribe el texto propio con la ficha guardada | Funciona aparte; falta darle la ficha guardada |
 
-## Ahora mismo: altas en pausa
+## Altas abiertas y cómo pausarlas
 
-Desde el 25/12/2026 no entran libros nuevos (David). El lector y las cargas se dedican a completar los publicados, unos 30.000.
+Reabiertas el 26/12/2026 (David), tras completar los 30.000 libros publicados: ficha de Amazon leída en 30.940 de 31.037.
 
-- **Pausa:** `amazon_catalogo.altas_en_pausa` en `data/reading-intake-config.json`. La respetan el lector y la carga. Para volver a las altas se borra esa línea, con el visto bueno de David.
-- **Pasada completa:** cada ficha leída guarda la versión del extractor (`FICHA_V`, en `scripts/reading_amazon_market.py`). Un libro publicado con otra versión se relee una vez. Cuando el extractor aprende un dato nuevo se sube `FICHA_V` y la pasada se repite sola.
-- **Cómo se lee:** en pausa el lector no abre listados, solo fichas de libros publicados, sin cargar imágenes (`LectorLigero`, en `scripts/amazon_edge.py`). Si Amazon pide un control antirrobots, espera y baja el ritmo.
-- **Precios y formatos primero:** ver la fase 4.
-- **Al terminar:** se mide cuántos libros tienen cada dato y se decide si se reanudan las altas.
+- **Pausa:** añadir `amazon_catalogo.altas_en_pausa` (con el motivo) en `data/reading-intake-config.json` y reiniciar el lector. La respetan el lector y la carga: en pausa solo se leen libros publicados.
+- **Dato nuevo del extractor:** cada ficha leída guarda la versión del extractor (`FICHA_V`, en `scripts/reading_amazon_market.py`). Si se sube, cada libro publicado se relee una vez.
+- **Cómo se leen los libros nuevos:** de 16 en 16 con `LectorLigero` (`scripts/amazon_edge.py`), sin ejecutar la página ni cargar imágenes. Si Amazon pide un control antirrobots, espera y baja el ritmo.
 
 ## Qué libros entran
 
@@ -39,7 +37,13 @@ Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estad
 
 De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados o agendas en el listado no se abren.
 
-Orden (David, 25/12): primero lo que sale de hoy a 7 días; después, semana a semana; al final, lo salido en los 7 últimos días. Dentro de cada semana, antes los que ya tienen portada.
+**Orden (David, 26/12): presente, futuro y después pasado, agrupado por autor.** Es el mismo al leer fichas, al publicar y al escribir los textos:
+
+1. Lo que sale de hoy a 7 días; después, semana a semana.
+2. Lo ya salido, lo más reciente primero.
+3. El fondo, autor por autor y todos sus libros seguidos: primero los autores con un libro más cercano a hoy y, dentro de la misma semana, los más leídos (número de opiniones).
+
+Del fondo solo se leen libros en español, con portada y precio, de autores que ya están en la web. No se abre más fondo mientras haya 3.000 libros leídos esperando a la carga (`LISTOS_MAX`).
 
 ## Fase 1. Listado diario
 
@@ -61,7 +65,7 @@ No se guarda: entrega, Prime, cuotas, promociones y anuncios.
 
 ## Fase 2. Ficha del libro
 
-Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 últimos días, y no están en la web.
+Entran los libros del listado que no están en la web, en el orden de arriba.
 
 | Dato de la página | Dónde se ve en la web |
 |---|---|
@@ -85,7 +89,9 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 | Imágenes interiores, láminas de la editorial y vídeos | No se enseñan: pesan y no ayudan a posicionar. El texto de las láminas sirve a la IA |
 | Otros libros del autor | Carrusel en la ficha y lista en la página del autor |
 
-**Ritmo (con las altas abiertas):** 3 de cada 4 turnos del lector son para los libros que faltan; el resto, para autores y actualizaciones. No se sube más porque Amazon lo frena.
+**Ritmo:** 3 de cada 4 turnos del lector son para los libros que faltan, 16 por turno; el resto, para listados, autores y actualizaciones.
+
+**Si la carga no quiere un libro leído:** a los 7 días se vuelve a leer su ficha. A muchas preventas Amazon les pone más tarde la encuadernación o la categoría buena («Libros de texto» suele ser provisional). Del fondo, a los 90 días.
 
 **Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). La carga siguiente las coloca todas de golpe, también en los libros nuevos.
 
@@ -133,7 +139,7 @@ En la misma respuesta la IA da también:
 
 La primera frase de «Para quién es» es la descripción que sale en Google. Solo en los textos escritos desde el 25/12/2026; el resto conserva la anterior hasta que se renueve.
 
-Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos y varios lotes por conversación. Primero los próximos lanzamientos, después lo ya publicado. Ritmo medido el 25/12: unos 800 libros por hora. Un Edge de la IA o del lector que pasa de 400 MB en su proceso gráfico se renueva solo (`scripts/edge_memoria.py`). Si el PC tiene menos de 1.300 MB libres, la IA espera. Los textos se publican a las 8, 14 y 21 h.
+Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos y varios lotes por conversación. Primero lo que sale hoy y los próximos lanzamientos, después lo ya publicado; cada lote junta los libros de un mismo autor. Ritmo medido el 25/12: unos 800 libros por hora. Un Edge de la IA o del lector que pasa de 400 MB en su proceso gráfico se renueva solo (`scripts/edge_memoria.py`). Si el PC tiene menos de 1.300 MB libres, la IA espera. Los textos se publican a las 8, 14 y 21 h.
 
 Cada texto pasa un verificador. Los rechazos se guardan con su motivo, y antes de poner o endurecer una regla se mide con textos reales cuántos buenos rechazaría: `python scripts/banco_reglas_textos.py`.
 
@@ -141,7 +147,7 @@ La sinopsis de la editorial no se reescribe: se deja entera y se añade texto pr
 
 ## Pendiente
 
-1. Ver la fase 3 en una carga real y comprobar los libros en la web.
+1. Ver la primera carga nocturna con el orden nuevo.
 2. La carga que acabe sin publicar habiendo libros listos termina en rojo.
 3. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
 4. Fase 4 dato a dato y fase 5 con la ficha guardada entera (opiniones, biografía), no solo con la sinopsis.
@@ -163,3 +169,6 @@ La sinopsis de la editorial no se reescribe: se deja entera y se añade texto pr
 - 26/12/2026, audiolibros: 322 de 1.094 enseñaban el precio de socio. 466 corregidos y 369 sin precio hasta leer su ficha (#3162, #3166).
 - 26/12/2026, autores: 205 libros con la firma unificada. Tras el repaso, 0 publicados incumplen las reglas de la carga (antes, 75).
 - 26/12/2026, carga: 107 min de repasos sin altas y 23 min la vuelta de montaje (antes, entre 45 y 90).
+- 26/12/2026, lector rápido: 31 libros nuevos leídos de las dos formas. Mismo resultado en los 31; solo faltan los carruseles de relacionados. Tardó 9 segundos.
+- 26/12/2026, cola: 278 libros por salir, 161 de los 7 últimos días y 22.181 de fondo.
+- 26/12/2026, fase 3, sin publicar: de 207 leídos que no estaban en la web entrarían 130. Los demás: 37 sin encuadernación en Amazon, 14 con categoría de estudio, 11 ediciones de una obra ya publicada y 14 que no son libros de lectura o son de biblioteca.

@@ -195,12 +195,11 @@ class Priorizar(unittest.TestCase):
     @FIJO
     @given(filas=st.lists(st.tuples(FECHAS, st.sampled_from(('novela', 'ensayo', '')),
                                     st.one_of(st.none(), st.integers(-5, 10**6), st.just('123'))), max_size=60),
-           limite=st.integers(0, 70), esperando=st.lists(st.integers(0, 59), max_size=20),
+           limite=st.integers(0, 70),
            dia=st.sampled_from(('2026-11-25', '2026-12-31', '2028-02-29')))
-    def test_ningun_candidato_se_pierde_ni_se_duplica(self, filas, limite, esperando, dia):
+    def test_ningun_candidato_se_pierde_ni_se_duplica(self, filas, limite, dia):
         candidatos = [registro(n, *fila) for n, fila in enumerate(filas)]
-        waiting = {f'B{n:09d}': '2026-11-01' for n in esperando if n < len(candidatos)}
-        elegidos, aplazados = ca.priorizar(candidatos, dia, limite, waiting)
+        elegidos, aplazados = ca.priorizar(candidatos, dia, limite)
         self.assertEqual(len(elegidos), min(limite, len(candidatos)))
         self.assertEqual(Counter(map(id, elegidos + aplazados)), Counter(map(id, candidatos)))
 

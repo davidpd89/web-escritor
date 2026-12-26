@@ -1782,7 +1782,11 @@ CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también|comp
             (re.compile(r'^Más vendidos en (.+)$',re.I),'mas_vendidos_en'))
 CARRUSELES_DESCARTADOS=re.compile(r'historial|inspirad|patrocinad|relacionados con este|han visto productos que aparecen'
                                   r'|recomendados para ti|tu navegaci|más artículos|marcas similares',re.I)
-PAPEL_AUTOR=re.compile(r'^(autor|autora|autores)$',re.I)
+# Amazon junta los papeles de una persona: «Autor Ilustrador», «Autor Narrador», «Autor Dibujos Escritor».
+PAPEL_AUTOR=re.compile(r'^(autora?|autores|escritora?|creadora?)\b',re.I)
+# Sin ningún autor, el libro lo firma quien lo coordina («Redactor» es su traducción de «editor») o lo dibuja. 26/12/2026:
+# 56 de 58 libros nuevos en espera tenían firma y constaban como «sin autor».
+PAPEL_SI_NO_HAY_AUTOR=re.compile(r'^(redactora?|coredactora?|compiladora?|coordinadora?|directora?|adaptadora?|ilustradora?|dibujos|fot[oó]graf[oa])\b',re.I)
 
 
 # Quién vende cada formato del selector (docs/amazon-campos.md §3). «1 opción a partir de…» o «Disponible a través de
@@ -1868,11 +1872,14 @@ def ficha_personas(data):
     autor solo si la firma tiene un único autor: con dos no se sabe de quién es.'''
     firma=[c for c in data.get('firma') or [] if isinstance(c,dict) and isinstance(c.get('nombre'),str) and c['nombre'].strip()]
     autores,traductores,otros,ilustradores=[],[],[],[]
-    for c in firma:
-        papel=re.sub(r'[(),]','',c.get('rol') or '').strip() if isinstance(c.get('rol'),str) else ''
+    papeles=[re.sub(r'[(),]','',c['rol']).strip() if isinstance(c.get('rol'),str) else '' for c in firma]
+    patron=PAPEL_AUTOR if any(not p or PAPEL_AUTOR.match(p) for p in papeles) else PAPEL_SI_NO_HAY_AUTOR
+    for c,papel in zip(firma,papeles):
         nombre=c['nombre'].strip()
-        if not papel or PAPEL_AUTOR.match(papel):
+        if not papel or patron.match(papel):
             autores.append({'nombre':nombre,**({'id':c['id']} if isinstance(c.get('id'),str) and re.fullmatch(r'[A-Z0-9]{10}',c['id']) else {})})
+            if re.search(r'\bilustra',papel,re.I) and nombre not in ilustradores:
+                ilustradores.append(nombre)
         elif re.match(r'tradu',papel,re.I):
             if not re.search(r'editorial',nombre,re.I):  # «Editorial Planeta S. A.» firma a veces como traductor
                 traductores.append(nombre)

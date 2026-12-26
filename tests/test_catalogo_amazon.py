@@ -589,8 +589,8 @@ class Priorizar(unittest.TestCase):
         rows = [{'isbn13': d, 'fecha_publicacion_edicion': d} for d in
                 ('2019-05-01', '2026-10-01', '2027-02-01', '2028-06-01', '2026-11-20')]
         chosen, deferred = ca.priorizar(rows, '2026-11-06', 4)
-        # Novedades de la más cercana a hoy a la más lejana (antes del 07/11, la preventa de febrero iba primera).
-        self.assertEqual([r['isbn13'] for r in chosen], ['2026-11-20', '2026-10-01', '2027-02-01', '2028-06-01'])
+        # Todo lo que está por salir, de lo más cercano a lo más lejano; después, lo ya salido.
+        self.assertEqual([r['isbn13'] for r in chosen], ['2026-11-20', '2027-02-01', '2028-06-01', '2026-10-01'])
         self.assertEqual([r['isbn13'] for r in deferred], ['2019-05-01'])
 
     def test_backlist_goes_by_author_completing_each_one(self):
@@ -607,7 +607,7 @@ class Priorizar(unittest.TestCase):
                     'item': {'browseNodeInfo': {'websiteSalesRank': {'salesRank': rank}}}}
         rows = [row('nuevo', 'Nueva', '2001-01-01', 1), row('ficha', 'Fichada', '2001-01-01', 50),
                 row('obra', 'Novel', '2001-01-01', 9000), row('hoy', 'Novel', '2026-11-10', 5)]
-        chosen, _ = ca.priorizar(rows, '2026-11-06', 4, None, ['Fichada'])
+        chosen, _ = ca.priorizar(rows, '2026-11-06', 4, ['Fichada'])
         self.assertEqual([r['isbn13'] for r in chosen], ['hoy', 'obra', 'ficha', 'nuevo'])
 
     def test_negative_quota_takes_nothing_and_defers_everything(self):
@@ -622,16 +622,6 @@ class Priorizar(unittest.TestCase):
         self.assertEqual([r['isbn13'] for r in chosen], ['r1', 'r2', 'bad'])
         self.assertEqual(deferred, [])
 
-    def test_a_quarter_of_the_quota_goes_to_the_longest_waiting(self):
-        # Sin esto, un libro de fondo aplazado perdería siempre frente a las novedades de cada noche.
-        fresh = [{'asin': f'N{i}', 'isbn13': f'N{i}', 'fecha_publicacion_edicion': '2026-11-01'} for i in range(8)]
-        old = [{'asin': f'F{i}', 'isbn13': f'F{i}', 'fecha_publicacion_edicion': '2001-01-01'} for i in range(3)]
-        waiting = {'F0': '2026-10-01', 'F1': '2026-09-01', 'F2': '2026-11-06'}  # F2 entró hoy: no cuenta
-        chosen, deferred = ca.priorizar(fresh + old, '2026-11-06', 8, waiting)
-        self.assertEqual([r['isbn13'] for r in chosen[:2]], ['F1', 'F0'])
-        self.assertEqual(len(chosen) + len(deferred), 11)
-        self.assertIn('F2', [r['isbn13'] for r in deferred])
-
     def test_each_day_gets_one_book_per_genre_before_a_second_of_any(self):
         def row(name, day, genre, rank):
             return {'isbn13': name, 'fecha_publicacion_edicion': day, 'materias': [genre],
@@ -640,10 +630,16 @@ class Priorizar(unittest.TestCase):
                 row('T3', '2026-11-07', 'Thriller', 30), row('R1', '2026-11-07', 'Romántica', 500),
                 row('T8', '2026-11-08', 'Thriller', 5), row('A5', '2026-11-05', 'Autoayuda', 900)]
         chosen, deferred = ca.priorizar(rows, '2026-11-06', 4)
-        # Mañana: el thriller más vendido y la romántica; luego ayer (empate a un día: primero el posterior)
-        # y pasado mañana; los otros dos thrillers de mañana, después.
-        self.assertEqual([r['isbn13'] for r in chosen], ['T1', 'R1', 'A5', 'T8'])
-        self.assertEqual([r['isbn13'] for r in deferred], ['T2', 'T3'])
+        # Esta semana: el thriller más vendido de mañana y la romántica, el del día siguiente y los otros dos thrillers
+        # de mañana; lo que salió ayer, detrás.
+        self.assertEqual([r['isbn13'] for r in chosen], ['T1', 'R1', 'T8', 'T2'])
+        self.assertEqual([r['isbn13'] for r in deferred], ['T3', 'A5'])
+
+    def test_a_week_is_finished_before_the_next_one_starts(self):
+        rows = [{'isbn13': n, 'fecha_publicacion_edicion': d, 'materias': [g]} for n, d, g in (
+            ('otra semana', '2026-11-13', 'Romántica'), ('misma 1', '2026-11-12', 'Thriller'), ('misma 2', '2026-11-12', 'Thriller'))]
+        chosen, _ = ca.priorizar(rows, '2026-11-06', 3)
+        self.assertEqual([r['isbn13'] for r in chosen], ['misma 1', 'misma 2', 'otra semana'])
 
     def test_backlist_goes_by_amazon_sales_rank_after_new_releases(self):
         ranked = lambda d, r: {'isbn13': d, 'fecha_publicacion_edicion': d,
@@ -1037,14 +1033,14 @@ class OrdenDeCarga(unittest.TestCase):
                 rec('B000000015', 6, 'Novedad de hoy', 'Otra Persona', '2026-12-14', 7000)]          # 1: la más cercana
         known = [a['nombre'] for a in self.AUTHORS]
         published = {a['nombre']: a['distancia'] for a in first}  # sus novedades ya están en el catálogo: no hay candidato fresco suyo
-        chosen, deferred = ca.priorizar(pool, self.DAY, 6, None, known, published)
+        chosen, deferred = ca.priorizar(pool, self.DAY, 6, known, published)
         self.assertEqual([r['titulo'] for r in chosen],
                          ['Novedad de hoy', 'Novedad lejana', 'Fondo de Nuevo', 'Fondo de Ana', 'Fondo de Benito', 'Descubierto uno'])
         titles = [r['titulo'] for r in chosen]
         fresh = {'Novedad de hoy', 'Novedad lejana'}
         self.assertTrue(all(titles.index(t) < min(titles.index(o) for o in titles if o not in fresh) for t in fresh))
         # con cupo para 3: el pasado de menos prioridad es lo que se aplaza, nunca una novedad
-        chosen, deferred = ca.priorizar(pool, self.DAY, 3, None, known, published)
+        chosen, deferred = ca.priorizar(pool, self.DAY, 3, known, published)
         self.assertEqual({r['titulo'] for r in deferred}, {'Fondo de Benito', 'Descubierto uno', 'Fondo de Ana'})
 
     def test_authors_with_several_names_count_for_every_name(self):
@@ -1052,7 +1048,7 @@ class OrdenDeCarga(unittest.TestCase):
         multi = rec('B000000020', 7, 'A cuatro manos', 'Coautor Dos', '2003-03-03', 9000)
         multi['autores'] = ['Primero Cualquiera', 'Coautor Dos']
         other = rec('B000000021', 8, 'De otro', 'Autor Ajeno', '2003-03-03', 10)
-        chosen, _ = ca.priorizar([other, multi], self.DAY, 2, None, [], {'Coautor Dos': 30})
+        chosen, _ = ca.priorizar([other, multi], self.DAY, 2, [], {'Coautor Dos': 30})
         self.assertEqual([r['titulo'] for r in chosen], ['A cuatro manos', 'De otro'])
 
 

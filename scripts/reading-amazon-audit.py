@@ -251,7 +251,7 @@ NUEVOS_POR_TURNO = 3
 
 
 def nuevo_turn(nuevos, today):
-    """Un libro del documento maestro que aún no está en la web (scripts/amazon_fichas_completas.py): como `listing_turn`."""
+    """Una tanda de libros del maestro que aún no están en la web (scripts/amazon_fichas_completas.py): como `listing_turn`."""
     if nuevos is None:
         return None
     try:
@@ -291,7 +291,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                 if planas is not None:
                     planas.actualizar(data, amazon_fichas_planas.mas_reciente(vistos, records))
                 if nuevos is not None:
-                    quedan = nuevos.poner_cola({b.get('isbn13') for b in data.get('libros') or []}, now.date().isoformat())
+                    quedan = nuevos.poner_cola({b.get('isbn13') for b in data.get('libros') or []}, now.date().isoformat(),
+                                               data.get('libros') or [])
                     print(f'Libros del maestro que faltan en la web y toca leer: {quedan}', flush=True)
                 if barredor is not None:  # las filas del fondo de libros del catálogo se publican (precios, opiniones)
                     barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
@@ -1367,7 +1368,7 @@ def main(argv=None):
         planas = fichas_planas(ligero) if args.fichas and args.planas else None
         lector_autores = amazon_autores.Lector(amazon_edge.lector(), ligero=amazon_edge.LectorLigero()) if args.autores else None
         nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo,
-                                                 autores=lector_autores)
+                                                 autores=lector_autores, ligero=amazon_edge.LectorLigero())
                   if args.fichas and args.nuevos and not pausa_altas else None)
         almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
         try:
