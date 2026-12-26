@@ -15,10 +15,10 @@ HUB = (BUILD[BUILD.index('def render_hub_filters'):BUILD.index('def hub_facet_co
        + BUILD[BUILD.index('def search_box'):BUILD.index('def filter_section')])
 # selector de la guía -> fragmento que render_hub_index tiene que emitir
 EMITE = {
-    'header.catalogue-hero': 'catalogue-hero',
+    'header.catalogue-heading': 'catalogue-heading',
     '[data-filter="q"]': 'data-filter="q"',
     '[data-filter="estado"]': 'data-filter="estado"',
-    # desde #2526 el estado se elige con las pestañas visibles; el select queda oculto
+    # desde #2526 el estado se elige con el conmutador visible; el select queda oculto
     '[data-catalogue-views]': 'data-catalogue-views',
     '[data-filter="orden"]': 'data-filter="orden"',
     '[data-catalogue-count]': 'data-catalogue-count',

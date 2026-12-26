@@ -4356,6 +4356,13 @@ CARD_EMPTY_BYLINE = '<p class="catalogue-byline"></p>'
 
 
 @con_dueno(0)
+def card_box(attrs, cover_link, cover, body, ficha, ficha_label, buy):
+    """Caja de tarjeta única (26/12, David: «mismo código» en catálogo, autores y editoriales): portada o retrato con su
+    enlace, lo propio de cada tipo y la fila «Ver ficha · botón de Amazon». Un cambio aquí llega a los tres listados."""
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}>{cover}</a><div>{body}'
+            f'<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{ficha}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(ficha_label)} (se abre en otra pestaña)">Ver ficha</a>' + buy + '</div></div></li>')
+
+
 def book_card(b, cats, anchor, lazy=True):
     """Tarjeta de libro del catálogo: la misma en el catálogo, sus géneros y vistas y en la ficha de cada sello.
 
@@ -4376,7 +4383,9 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return card_box(attrs, cover_link, f'<span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span>',
+                    f'<p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}',
+                    url(b), display_title(b["titulo"]), affiliate_cta + share_button(b))
 
 
 
@@ -7556,7 +7565,7 @@ def entity_stats(bs, data, index, anchor):
     coming = [b for (lo, _hi), b in spans if lo > anchor]
     return {'books': _newest_first(bs), 'groups': sorted({book_group(cats[b['id']], b) for b in bs}), 'categories': [cid for _kind, cid in pairs], 'pairs': pairs,
             'genres': [g for g, _ in genres], 'dates': dates, 'latest': latest[0] if latest else '', 'upcoming': [publication_bounds(b)[0] for b in coming],
-            'latest_label': publication_date_label(latest[1]) if latest else '', 'upcoming_label': publication_date_label(coming[0]) if coming else '',
+            'latest_label': fecha_corta(latest[1]) if latest else '', 'upcoming_label': fecha_corta(coming[0]) if coming else '',
             'score': author_score(dates, anchor, len(bs))}
 
 
@@ -7657,12 +7666,12 @@ def hub_card(r, entity, base, cover, search, ficha, amazon_url, lines, extra_att
     chips = ''.join(f'<li><a href="{base}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
     if genres:
         attrs += genre_attr(genres)
-    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)">{cover}</a>'
-            + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
+    # Mismo orden que la tarjeta de libro: fecha, nombre, datos, géneros y botones.
+    body = ((f'<p class="eyebrow catalogue-when"><span class="catalogue-date">{esc(when)}</span></p>' if when else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)">{esc(name)}</a></h3>'
-            + ''.join(lines)
-            + f'<a class="text-action catalogue-card__ficha" href="{ficha}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(name)} (se abre en otra pestaña)">Ver ficha</a>'
-            + f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(name)} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a></div></li>')
+            + ''.join(lines[:-1]) + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '') + lines[-1])
+    buy = f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(name)} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a>'
+    return card_box(attrs, f'{amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)"', cover, body, ficha, name, buy)
 
 
 def author_card(r, lazy=True):
@@ -7698,6 +7707,16 @@ def render_author_filters(data, rows, counts):
     return render_hub_filters(data, rows, counts, author_hub_spec())
 
 
+def hub_type_chips(groups, counts):
+    """Fila de tipos bajo el buscador, como la del catálogo: cada botón marca la casilla «grupo» del panel. De más a
+    menos fichas; el JS esconde por el final los que no caben en dos líneas."""
+    live = sorted(((s, name) for s, name in group_options(groups) if counts.get(('grupo', s), 0)), key=lambda x: (-counts[('grupo', x[0])], x[1]))
+    if len(live) < 2:
+        return ''
+    items = ''.join(f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(s)}" data-show-only disabled><span>{esc(name)}</span></label>' for s, name in live)
+    return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}</fieldset>'
+
+
 def render_hub_filters(data, rows, counts, spec):
     used = {v for r in rows for v in r['categories']}
     groups = {g for r in rows for g in r['groups']}
@@ -7723,7 +7742,7 @@ def render_hub_filters(data, rows, counts, spec):
                     key=lambda s: (-counts[('editorial', 'editorial-' + s)], labels[s].casefold(), s))
     if len(owners) > 1:
         facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + s, labels[s]) for s in owners], counts=counts)
-    return filter_panel(search_box(spec['search_label'], spec['search_placeholder']), facets, date_section(HUB_DATE_LABELS))
+    return filter_panel(search_box(spec['search_label'], spec['search_placeholder']), facets, date_section(HUB_DATE_LABELS), hub_type_chips(groups, counts))
 
 
 # El JS compara con el último libro de cada autor o sello (data-published): «desde» = alguno desde esa fecha.
@@ -7780,6 +7799,7 @@ def hub_index_files(spec, rows):
         require(card.startswith(_CARD_START) and card.endswith('</li>'), 'Tarjeta de índice inesperada')
         tag, inner = card[len(_CARD_START):].split('>', 1)
         attrs = {k: html.unescape(v) for k, v in re.findall(r' ([a-z][a-z0-9-]*)(?:="([^"]*)")?', tag)}
+        attrs.pop('data-card', None)  # la marca de la caja la pone el JS en todas, no es un dato de la fila
         name, search = attrs.get('data-title', ''), attrs.pop('data-search', '')
         require(search.startswith(name + ' '), 'El texto de búsqueda de ' + name + ' no empieza por su nombre')
         parsed.append((attrs, search[len(name) + 1:], inner[:-len('</li>')]))
@@ -7821,9 +7841,9 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     views = ('<nav class="catalogue-views" aria-label="Vistas de ' + nounn + '" data-catalogue-views>' + view_switch() + '</nav>') if first and any(r['upcoming'] for r in rows) else ''
     static_count = hub_static_count(rows, noun1, nounn, first, offset, len(visible))
     catalogue = ('<section class="catalogue-section" id="catalogo" aria-label="Buscar ' + nounn + '"><div class="' + ('catalogue-layout' if first else 'catalogue-static-layout') + '">' + filters
-                 + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>' + spec['h2'] + '</h2>' + views + '<div class="catalogue-results-controls">' + show + sort + '</div>'
+                 + '<div class="catalogue-main"><div class="catalogue-results-head">' + views + '<div class="catalogue-results-controls">' + show + sort + '</div>'
                  + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if first else '') + '</div>'
-                 + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if first else '') + '</div><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count, base)
+                 + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if first else '') + '</div><h2 class="sr-only">' + spec['h2'] + '</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count, base)
                  + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if rows else '') + '><h2>No hay ' + nounn + ' con estos filtros</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
                  '<noscript><p>Puedes consultar todos los ' + nounn + ' recorriendo las páginas del índice. Los filtros requieren JavaScript.</p></noscript></div></div></section>')
     if not first:
@@ -7834,9 +7854,9 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     heading = spec['h1'] if first else f"{spec['h1']}: página {page_number}"
     root_attrs = (f' data-reading-catalogue data-catalogue-total="{len(rows)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-tarjetas="{HUB_CARDS_SIZE}"' if first else '') + f' data-catalogue-version="{version}" data-catalogue-base="{base}" data-noun-one="{noun1}" data-noun-many="{nounn}" data-catalogue-market="off" data-catalogue-hub="{spec["key"]}"'
     main = (f'<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue {spec["hub_class"]}"{root_attrs} data-family="recomendaciones">'
-            f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
-            f'<header class="recommendations-hero catalogue-hero"><p class="eyebrow">{spec["eyebrow"]}</p><h1>{heading}</h1><p>{spec["lead"]}</p></header>'
-            + quiz + catalogue + '<p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a> · ' + spec['other_link'] + '</p></main>')
+            f'<header class="catalogue-heading"><h1>{heading}</h1></header>'
+            + catalogue + quiz + f'<p class="catalogue-intro">{spec["lead"]}</p><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
+            + '<p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a> · ' + spec['other_link'] + '</p></main>')
     title = spec['title'] if first else f"{spec['title'].split(' | ')[0]}: página {page_number} | David Porto Díaz"
     description = (spec['description'].format(n=len(rows)) if first else f"Página {page_number} del índice de {nounn} de los libros recomendados. Vuelve al índice para filtrar y buscar entre todos.")
     schema = {'@context': 'https://schema.org', '@graph': [
@@ -7858,7 +7878,7 @@ def hub_facet_counts(rows):
 
 
 def author_hub_spec():
-    return {'key': 'autores', 'hub_class': 'catalogue-authors-hub', 'base': AUTHORS_BASE, 'noun_one': 'autor', 'noun_many': 'autores', 'crumb': 'Autores', 'h1': 'Autores', 'h2': 'Los autores', 'eyebrow': 'Catálogo · Autores',
+    return {'key': 'autores', 'hub_class': 'catalogue-authors-hub', 'base': AUTHORS_BASE, 'noun_one': 'autor', 'noun_many': 'autores', 'crumb': 'Autores', 'h1': 'Autores', 'h2': 'Los autores',
             'lead': 'Descubre a los autores de los libros recomendados: qué escriben, sus últimos y próximos libros, y dónde encontrarlos.',
             'quiz': '¿Qué te apetece leer? Haz el test y encuentra a tu próximo autor', 'min_owners': 5, 'search_label': 'Buscar por autor, título o ISBN', 'search_placeholder': 'Nombre, libro o ISBN',
             'title': 'Autores de los libros recomendados | David Porto Díaz', 'description': '{n} autores de los libros recomendados: filtra por tipo de libro, género y edad, y descubre sus últimos y próximos lanzamientos.',
@@ -7891,12 +7911,12 @@ def publisher_card(r, lazy=True):
     lines = [f'<p class="author-book-count"><strong>{count}</strong> {"libro" if count == 1 else "libros"} en el catálogo · {names} {"autor" if names == 1 else "autores"}</p>',
              (f'<p class="catalogue-author">{esc(owner)}</p>' if owner else '<p class="catalogue-author">Sello independiente</p>'),
              f'<p class="catalogue-card__description">{esc(", ".join(display_title(b["titulo"]) for b in bs[:2]))}{"…" if count > 2 else ""}</p>']
-    cover = image(star, lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(star["titulo"]))
+    cover = '<span class="catalogue-cover-box">' + image(star, lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(star["titulo"])) + '</span>'
     return hub_card(r, p, PUBLISHERS_BASE, cover, p['nombre'] + ' ' + r['owner'] + ' ' + titles + ' ' + isbns, publisher_url(p), publisher_amazon_destination(p), lines)
 
 
 def publisher_hub_spec():
-    return {'key': 'editoriales', 'hub_class': 'catalogue-publishers-hub', 'base': PUBLISHERS_BASE, 'noun_one': 'sello', 'noun_many': 'sellos', 'crumb': 'Editoriales del catálogo', 'h1': 'Editoriales del catálogo', 'h2': 'Los sellos', 'eyebrow': 'Catálogo · Editoriales',
+    return {'key': 'editoriales', 'hub_class': 'catalogue-publishers-hub', 'base': PUBLISHERS_BASE, 'noun_one': 'sello', 'noun_many': 'sellos', 'crumb': 'Editoriales del catálogo', 'h1': 'Editoriales del catálogo', 'h2': 'Los sellos',
             'lead': 'Editoriales de los libros recomendados: qué publican, sus últimos y próximos libros, y los autores con los que trabajan.',
             'quiz': '', 'min_owners': 2, 'search_label': 'Buscar por sello, título o ISBN', 'search_placeholder': 'Sello, libro o ISBN',
             'title': 'Editoriales de los libros recomendados | David Porto Díaz', 'description': '{n} editoriales de los libros recomendados: filtra por tipo de libro, género y grupo editorial, y descubre sus últimos y próximos lanzamientos.',

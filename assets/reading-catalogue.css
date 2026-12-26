@@ -271,7 +271,7 @@ html.v1 .catalogue-facet[open]>summary::after{transform:translateY(25%) rotate(-
 html.v1 .reading-catalogue .catalogue-facet__search{min-height:40px;margin:.2rem 0 .5rem;padding:.45rem .6rem;font-size:.9rem;}
 .catalogue-static-note{margin:0 0 1rem;padding:.7rem .9rem;border:1px solid #d9dee8;border-radius:8px;background:#f6f8fb;font-size:.95rem;}
 /* Índice de autores: mismo motor y rejilla que el catálogo; retrato en lugar de portada. */
-html.v1 .catalogue-authors-hub .catalogue-card__cover{aspect-ratio:1;max-height:200px;max-width:100%;min-width:0;align-items:center;}
+html.v1 .catalogue-authors-hub .catalogue-card__cover{max-width:100%;min-width:0;align-items:center;}
 html.v1 .catalogue-authors-hub .catalogue-author-photo{max-width:100%;}
 html.v1 .catalogue-author-page{overflow-wrap:anywhere;} html.v1 .reading-catalogue h2{overflow-wrap:anywhere;}
 html.v1 .catalogue-author-photo{display:block;width:min(100%,180px);aspect-ratio:1;height:auto;border-radius:50%;object-fit:cover;object-position:50% 25%;}
@@ -281,8 +281,10 @@ html.v1 .catalogue-photo-credits li{margin-bottom:.5rem;break-inside:avoid;}
 html.v1 .catalogue-photo-credits a{display:inline-block;max-width:100%;min-height:24px;padding-block:2px;}
 html.v1 .catalogue-author-life{margin:0 0 .3rem;color:var(--catalogue-deep);font:400 .82rem/1.4 var(--font-ui);}
 html.v1 .catalogue-author-count{color:var(--catalogue-deep);font:600 .78rem/1.4 var(--font-ui);}
-html.v1 .catalogue-authors-hub .catalogue-card__ficha{display:inline-block;margin-bottom:.4rem;}
-@media(max-width:450px){html.v1 .catalogue-authors-hub .catalogue-card__cover{max-height:140px;}}
+/* Autores y sellos usan la tarjeta de libro (26/12): solo cambian el retrato redondo y el alto estimado. */
+html.v1 [data-catalogue-hub] .catalogue-card[data-card="libro"]{contain-intrinsic-size:auto 560px;}
+html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{aspect-ratio:1;max-height:200px;}
+@media(max-width:450px){html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{max-height:140px;}}
 /* Ficha de autor: retrato a la izquierda, datos a la derecha; en móvil, apilado. */
 html.v1 .catalogue-author-hero--photo{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr);gap:clamp(1rem,3vw,2.5rem);align-items:start;}
 html.v1 .catalogue-author-figure{margin:0;}
