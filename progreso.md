@@ -1,3 +1,4 @@
 # Carga [51879930684](https://github.com/davidpd89/web-escritor/actions/runs/51879930684)
 
 - 04:20 · min 4 · Altas
+- 04:20 · min 4 · Precios y formatos (barrido de respaldo)
