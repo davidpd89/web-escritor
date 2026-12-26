@@ -25,7 +25,7 @@ class ReencoladoTest(unittest.TestCase):
                 'fuente_hash': rt.source_hash(self.payload), 'descartados': errors}
 
     def pending(self, out):
-        book = {'id': 'libro', 'fecha_publicacion': '', 'sinopsis_breve': 'Una historia.'}
+        book = {'id': 'libro', 'estado': 'publicado', 'fecha_publicacion': '', 'sinopsis_breve': 'Una historia.'}
         with mock.patch.object(rt, 'published', return_value=[book]), \
              mock.patch.object(rt, 'payload', return_value=self.payload), \
              mock.patch.object(rt.catalogue, 'index_categories'), \

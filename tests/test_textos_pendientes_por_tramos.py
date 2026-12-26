@@ -17,7 +17,7 @@ spec = importlib.util.spec_from_file_location('reading_texts_tramos', ROOT / 'sc
 texts = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(texts)
 
-BOOKS = [{'id': f'sint-{i}', 'titulo': f'Libro {i}', 'fecha_publicacion': f'2026-01-{i + 1:02d}', 'sinopsis_breve': 'Una historia.'} for i in range(6)]
+BOOKS = [{'id': f'sint-{i}', 'estado': 'publicado', 'titulo': f'Libro {i}', 'fecha_publicacion': f'2026-01-{i + 1:02d}', 'sinopsis_breve': 'Una historia.'} for i in range(6)]
 
 
 class PendientesPorTramos(unittest.TestCase):
@@ -46,6 +46,16 @@ class PendientesPorTramos(unittest.TestCase):
         with contextlib.redirect_stdout(salida):
             rows = texts.pending({}, out=self.out)
         return [b['id'] for b in rows], salida.getvalue()
+
+    def test_books_without_a_page_do_not_take_turns(self):
+        """26/12: una de cada cuatro fichas escritas era de un autopublicado o de un libro sin portada real."""
+        libros = [dict(b) for b in BOOKS]
+        libros[1]['autopublicado'] = True
+        libros[2]['autorizacion_o_base_uso'] = 'Portada tipográfica propia'
+        libros[3].update(autorizacion_o_base_uso='Portada tipográfica propia', portada_sustituida='2026-12-26')
+        with mock.patch.object(texts, 'published', lambda data: libros):
+            rows, _ = self.pending()
+        self.assertEqual(sorted(rows), ['sint-0', 'sint-3', 'sint-4', 'sint-5'])
 
     def test_a_killed_run_leaves_its_work_for_the_next_one(self):
         self.muere_en = 'sint-4'
