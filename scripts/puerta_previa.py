@@ -27,10 +27,15 @@ imprime «RESTO DELEGADO A ACTIONS (N contratos)» y no espera al resto.
   python scripts/puerta_previa.py --completa  # forzar todos los contratos elegidos, sin delegar
   python scripts/puerta_previa.py --lista     # solo decir qué correría y por qué
   python scripts/puerta_previa.py --instalar  # gancho pre-push en este clon (todos sus worktrees)
+  python scripts/puerta_previa.py --contra-base   # lo que ya falla en la base avisa y no cuenta (job contratos-tocados)
+
+26/12: la PR ya no corre los contratos (van de noche) y #3198 dejó en rojo uno que nombraba el script que cambiaba. Esta
+selección corre también en la puerta de la PR, en paralelo a la construcción, con el presupuesto de siempre.
 """
 from __future__ import annotations
 
 import argparse
+import collections
 import concurrent.futures as cf
 import json
 import os
@@ -89,6 +94,8 @@ PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomenda
 LEE_GENERADO = re.compile(r'recomendaciones/|editoriales/|pagefind', re.I)
 # La puerta da respuesta rápida; un contrato lento lo corre igual la CI. 900 s por contrato la hacía de >10 min.
 PLAZO_S = int(os.environ.get('CONTRATO_TIMEOUT_S', '300'))
+# Tope de toda la tanda (0 = sin tope): lo que no haya empezado al agotarse se da por no comprobado, no por fallido.
+TOPE_S = int(os.environ.get('PUERTA_TOPE_S', '0'))
 # Umbral de delegación (17/12, pp1): #2425 listó 239 contratos y la puerta tardó >10 min; los trabajadores se quedaban
 # esperando y no hacían push (h7c, h8b, b5). Criterio, calculado y no fijo: la puerta debe caber en PRESUPUESTO_S.
 #   umbral = PRESUPUESTO_S * trabajos_en_paralelo / duración_media_por_contrato
@@ -293,14 +300,16 @@ def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dic
     verificadores tras fusionar) más ANTES_DE_PUSH y, hasta `limite`, los más cercanos al cambio: los que recorren
     los workflows y los que nombran un fichero tocado. #2461 perdió una vuelta de CI (18/12) porque se delegaron
     test_workflow_policy (añadía un workflow) y el contrato que nombraba el script tocado; en local tardaban 40 s.
-    El resto de lo elegido es lo delegado."""
+    Entre los que nombran, primero los de un fichero que nombran pocos: con reading-amazon-audit.py (40 contratos) por
+    delante en orden alfabético, los de un módulo pequeño no entraban nunca. El resto de lo elegido es lo delegado."""
     propios = {c: m for c, m in elegidos.items() if m == 'tocado' or m.startswith('verificador tras fusionar')}
     for c in ANTES_DE_PUSH:
         if (raiz / c).is_file():
             propios.setdefault(c, 'ANTES DE CADA PUSH')
+    veces = collections.Counter(elegidos.values())
     cercanos = sorted((c for c, m in elegidos.items() if c not in propios
                        and (m == 'recorre los workflows' or m.startswith('nombra '))),
-                      key=lambda c: (elegidos[c] != 'recorre los workflows', c))
+                      key=lambda c: (elegidos[c] != 'recorre los workflows', veces[elegidos[c]], c))
     for c in cercanos[:max(0, limite - len(propios))]:
         propios[c] = elegidos[c]
     return dict(sorted(propios.items())), len(set(elegidos) - set(propios))
@@ -318,6 +327,20 @@ def anotar_duraciones(segundos: list[float], fichero: Path = DURACIONES) -> None
                            encoding='utf-8')
     except OSError:
         pass                                  # solo afina el umbral; no puede tumbar la puerta
+
+
+def ya_fallaban(fallos: list[tuple[str, str]], raiz: Path, base: str, temporal: Path) -> list[str]:
+    """De los contratos que fallan, los que fallan igual en `base`: no los rompe esta PR y no deben pararla."""
+    destino = temporal / 'base'
+    git('worktree', 'add', '--no-checkout', '--detach', str(destino), base, cwd=raiz)
+    try:
+        git('sparse-checkout', 'set', '--no-cone', '/*', '!/recomendaciones/', '!/pagefind/', '!/assets/no usadas/',
+            cwd=destino)
+        git('checkout', cwd=destino)
+        return [c for c, _ in fallos if (destino / c.split()[0]).is_file()
+                and correr_uno(c, destino, temporal / 'pytest-base')[1] not in (0, 124)]
+    finally:
+        git('worktree', 'remove', '--force', str(destino), cwd=raiz)
 
 
 def arbol_de_prueba(raiz: Path, destino: Path) -> Path:
@@ -371,6 +394,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--lista', action='store_true', help='solo mostrar qué correría y por qué')
     ap.add_argument('--instalar', action='store_true', help='instalar el gancho pre-push en este clon')
     ap.add_argument('--completa', action='store_true', help='correr todos los contratos elegidos, sin delegar en Actions')
+    ap.add_argument('--contra-base', action='store_true', help='lo que ya falla en la base avisa y no cuenta')
     ap.add_argument('--desde-gancho', action='store_true', help=argparse.SUPPRESS)
     ap.add_argument('-j', type=int, default=0, help='contratos a la vez (0 = los que quepan en la memoria libre)')
     a = ap.parse_args(argv)
@@ -407,7 +431,14 @@ def main(argv: list[str] | None = None) -> int:
     if a.lista or not elegidos:
         return 0
 
-    fallos, sin_recomendaciones, lentos, duraciones = [], [], [], []
+    fallos, sin_recomendaciones, lentos, duraciones, heredados = [], [], [], [], []
+    limite_s = time.monotonic() + TOPE_S if TOPE_S else None
+
+    def correr(contrato: str) -> tuple[str, int, float, str]:
+        if limite_s and time.monotonic() > limite_s:
+            return contrato, 124, 0.0, f'sin empezar: agotados los {TOPE_S} s de la tanda'
+        return correr_uno(contrato, arbol, Path(tmp) / 'pytest')
+
     with tempfile.TemporaryDirectory(prefix='puerta-previa-', ignore_cleanup_errors=True) as tmp:
         (Path(tmp) / 'pytest').mkdir()
         arbol = raiz
@@ -419,8 +450,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f'worktree ligero: árbol de prueba con data/ y assets/ montado en {time.monotonic() - t:.0f} s')
         try:
             with cf.ThreadPoolExecutor(max_workers=max(1, a.j)) as pool:
-                for contrato, rc, segundos, salida in pool.map(
-                        lambda c: correr_uno(c, arbol, Path(tmp) / 'pytest'), elegidos):
+                for contrato, rc, segundos, salida in pool.map(correr, elegidos):
                     print(f'{"ok " if rc == 0 else "FALLA"} {segundos:5.0f} s  {contrato}')
                     if rc != 124:
                         duraciones.append(segundos)
@@ -431,6 +461,10 @@ def main(argv: list[str] | None = None) -> int:
                         sin_recomendaciones.append(contrato)
                     elif rc:
                         fallos.append((contrato, salida))
+            if fallos and a.contra_base:
+                (Path(tmp) / 'pytest-base').mkdir()
+                heredados = ya_fallaban(fallos, raiz, a.base, Path(tmp))
+                fallos = [f for f in fallos if f[0] not in heredados]
         finally:
             if arbol != raiz:
                 git('worktree', 'remove', '--force', str(arbol), cwd=raiz)
@@ -438,6 +472,8 @@ def main(argv: list[str] | None = None) -> int:
         anotar_duraciones(duraciones)
     for contrato, salida in fallos:
         print(f'\n===== {contrato} =====\n{salida[-4000:]}')
+    if heredados:
+        print(f'\n::warning::{len(heredados)} contrato(s) ya fallan en {a.base} y no los rompe esta PR: {", ".join(heredados)}')
     if sin_recomendaciones:
         print(f'\naviso: {len(sin_recomendaciones)} contrato(s) leen lo generado, que en local puede ir por detrás '
               f'de main; los comprobará la CI: {", ".join(sin_recomendaciones)}')

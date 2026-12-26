@@ -47,7 +47,9 @@ class GateEsperaTests(unittest.TestCase):
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
         # El orden de los contratos (10/12) lo sube `construir`: los tres trozos reparten con la misma lista.
         for job in TRABAJOS:
-            self.assertEqual(JOBS[job]['needs'], 'construir', job)
+            # 26/12: el artefacto (el check obligatorio) exige además los contratos de lo tocado, que corren a la vez.
+            espera = ['construir', 'contratos-tocados'] if job == 'public-artifact-contract' else 'construir'
+            self.assertEqual(JOBS[job]['needs'], espera, job)
             if job != 'public-artifact-contract':
                 # 23/12 (David): en la PR solo construir + artefacto; lo pesado corre de noche y a mano.
                 self.assertEqual(JOBS[job]['if'], "${{ github.event_name != 'pull_request' }}", job)

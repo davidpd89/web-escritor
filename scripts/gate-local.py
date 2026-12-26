@@ -72,6 +72,7 @@ def local_values():
             # Los jobs paralelos de la puerta: en local sus pasos se ejecutan en serie y aquí se dan por buenos.
             # Salen de los needs de la puerta: un job nuevo no exige tocar esta lista (#1872).
             **{f'needs.{job}.result': 'success' for job in _needs_puerta()},
+            'needs.contratos-tocados.result': 'success',
             # En local no hay etiquetas de PR: las puertas que se saltan con una etiqueta se ejecutan enteras.
             'pull_request.labels': '',
             # En local se da el catálogo por tocado entero: la puerta exige entonces el humo en success.
