@@ -2,6 +2,9 @@
    reading-catalogue.css y todo cuelga de main.bk. Iconos por máscara: así no se repite un SVG por ficha. */
 html.v1 main.bk{--bk-linea:#e3e8ef;--bk-fondo:#f7f9fc;--bk-suave:#eef5fb;--bk-gris:#56606d;--bk-verde:#2b7a78;--bk-oro:#946500;padding-top:.75rem;padding-bottom:2rem;}
 html.v1 .bk :is(h1,h2,p,ul,dl,dd){margin:0;}
+/* Con la letra al 200 % las palabras largas se parten antes que salirse; la tabla de ediciones ya se desliza sola. */
+html.v1 main.bk{overflow-wrap:anywhere;}
+html.v1 .bk .catalogue-editions__scroll{overflow-wrap:normal;}
 html.v1 .bk ul{padding:0;list-style:none;}
 html.v1 .bk .book-breadcrumb{margin:0 0 1rem;padding:0;border:0;}
 html.v1 .bk .book-breadcrumb ol{display:flex;flex-wrap:wrap;gap:.15rem .4rem;margin:0;padding:0;font:400 .82rem/1.5 var(--font-ui);list-style:none;}
@@ -14,7 +17,8 @@ html.v1 .bk .catalogue-cover-panel .catalogue-book-cover{border-radius:6px;box-s
 html.v1 .bk .catalogue-book-heading{grid-area:cabecera;min-width:0;margin:0;padding:0;border:0;}
 html.v1 .bk .catalogue-book-heading h1{max-width:none;margin:0;color:var(--catalogue-blue);font:700 clamp(1.5rem,2.6vw,2.25rem)/1.18 var(--font-ui);letter-spacing:-.015em;text-wrap:balance;}
 html.v1 .bk .bk-insignias{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;min-height:1.6rem;margin-bottom:.5rem;color:var(--bk-gris);font:400 .82rem/1.4 var(--font-ui);}
-html.v1 .bk .bk-insignias .catalogue-novelty,html.v1 .bk .bk-puesto strong{padding:.2rem .6rem;border-radius:4px;background:var(--bk-oro);color:#fff;font:700 .74rem/1.35 var(--font-ui);visibility:visible;}
+html.v1 .bk .bk-insignias .catalogue-novelty,html.v1 .bk .bk-puesto strong{padding:.2rem .6rem;border-radius:4px;background:var(--bk-oro);color:#fff;font:700 .74rem/1.35 var(--font-ui);white-space:normal;visibility:visible;}
+html.v1 .bk .bk-insignias>*{min-width:0;max-width:100%;}
 html.v1 .bk .bk-insignias .catalogue-novelty{background:var(--catalogue-blue);}
 html.v1 .bk .bk-insignias .catalogue-novelty[data-estado="proximo"]{background:var(--bk-verde);}
 html.v1 .bk .bk-firma{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem 1rem;margin-top:.4rem;}
@@ -42,6 +46,7 @@ html.v1 .bk .bk-datos{display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flo
 html.v1 .bk .bk-datos li{display:flex;flex-direction:column;align-items:center;gap:.15rem;min-width:0;padding:.7rem .3rem;color:var(--bk-gris);font:400 .74rem/1.35 var(--font-ui);text-align:center;box-shadow:-1px -1px 0 var(--bk-linea);overflow-wrap:anywhere;}
 html.v1 .bk .bk-datos :is(strong,time,a){color:var(--color-text);font:700 .8rem/1.3 var(--font-ui);letter-spacing:0;}
 html.v1 .bk .bk-datos a{color:var(--catalogue-blue);}
+html.v1 .bk .bk-datos li>*{max-width:100%;}
 html.v1 .bk :is(.bk-datos li,.bk-prueba)::before{content:"";flex:none;width:22px;height:22px;background:var(--catalogue-blue);-webkit-mask:var(--icono) center/contain no-repeat;mask:var(--icono) center/contain no-repeat;}
 html.v1 .bk [data-dato="paginas"]{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7'/%3E%3C/svg%3E");}
 html.v1 .bk [data-dato="edad"]{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c0-5 4-7 8-7s8 2 8 7'/%3E%3C/svg%3E");}
@@ -56,7 +61,7 @@ html.v1 .bk .bk-compra{grid-area:compra;min-width:0;padding:1.1rem;border:1px so
 html.v1 .bk .bk-compra .catalogue-formats{margin:0;}
 html.v1 .bk .bk-compra .catalogue-formats h2{margin:0 0 .7rem;color:var(--color-text);font:700 1.02rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none;}
 html.v1 .bk .bk-compra .catalogue-formats>ul{display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem;}
-html.v1 .bk .bk-compra .catalogue-format{flex-direction:row;align-items:center;justify-content:space-between;gap:.5rem;min-height:44px;padding:.4rem .8rem;border:1px solid var(--bk-linea);border-radius:8px;background:#fff;color:var(--color-text);font:400 .92rem/1.3 var(--font-ui);}
+html.v1 .bk .bk-compra .catalogue-format{flex-flow:row wrap;align-items:center;justify-content:space-between;gap:.5rem;min-height:44px;padding:.4rem .8rem;border:1px solid var(--bk-linea);border-radius:8px;background:#fff;color:var(--color-text);font:400 .92rem/1.3 var(--font-ui);}
 html.v1 .bk .bk-compra .catalogue-format strong{display:flex;flex-flow:row-reverse wrap;align-items:center;gap:.1rem .5rem;color:inherit;font:700 .95rem/1.3 var(--font-ui);}
 html.v1 .bk .bk-compra .catalogue-format__off{padding:.1rem .35rem;background:#fdecea;color:#b3261e;font-size:.72rem;}
 html.v1 .bk .bk-compra .catalogue-format.is-primary{border-color:var(--catalogue-blue);background:var(--bk-suave);box-shadow:inset 0 0 0 1px var(--catalogue-blue);}
@@ -89,15 +94,16 @@ html.v1 .bk [id]{scroll-margin-top:8rem;}
 html.v1 .bk .bk-caja{margin:0 0 2.2rem;padding:1.4rem 1.5rem;border-radius:12px;background:var(--bk-fondo);}
 html.v1 .bk .bk-caja>h2{margin-bottom:.8rem;}
 html.v1 .bk .catalogue-edition-data dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 2rem;font:400 .88rem/1.5 var(--font-ui);}
-html.v1 .bk .catalogue-edition-data dl>div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.6rem;padding:.55rem 0;border-bottom:1px solid var(--bk-linea);}
+html.v1 .bk .catalogue-edition-data dl>div{display:grid;grid-template-columns:min(7.5rem,42%) minmax(0,1fr);gap:.6rem;padding:.55rem 0;border-bottom:1px solid var(--bk-linea);}
 html.v1 .bk .catalogue-edition-data dt{font-weight:700;}
 html.v1 .bk .catalogue-edition-data dd{color:#384250;overflow-wrap:anywhere;}
 html.v1 .bk .catalogue-reader-review{border:1px solid var(--bk-linea);background:#fff;}
 html.v1 .bk .catalogue-reader-review .catalogue-rating-line{margin:0 0 .7rem;}
 html.v1 .bk .bk-nota{margin-top:.5rem;color:var(--bk-gris);font-size:.8rem;}
 html.v1 .bk .catalogue-editions{margin:0 0 2.2rem;}
-html.v1 .bk .bk-autor{display:flex;align-items:center;gap:1.3rem;}
+html.v1 .bk .bk-autor{display:flex;flex-wrap:wrap;align-items:center;gap:1.3rem;}
 html.v1 .bk .bk-autor .catalogue-author-photo{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;}
+html.v1 .bk .bk-autor>:last-child{flex:1 1 9rem;min-width:0;}
 html.v1 .bk .bk-autor p{margin-top:.35rem;font-size:.93rem;line-height:1.55;}
 html.v1 .bk .bk-autor p+p{font-weight:700;}
 

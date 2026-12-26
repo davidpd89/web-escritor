@@ -44,8 +44,8 @@ try {
     assert.ok(clean && b.titulo.startsWith(clean), `${b.slug}: «${clean}» (H1 «${h1}») no es prefijo de «${b.titulo}»`);
     await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     // The main button names the edition it sells: «Comprar en Amazon · Tapa dura».
-    // El comparador de ediciones lleva sus propios enlaces de compra (catalogue-editions__buy): aquí, el botón principal.
-    const search = page.locator('a.catalogue-buy-link:not(.catalogue-editions__buy)');
+    // El comparador de ediciones lleva sus propios enlaces de compra (catalogue-editions__buy) y la barra del móvil el suyo: aquí, el botón principal.
+    const search = page.locator('.bk-compra > a.catalogue-buy-link');
     assert.match(await search.textContent(), /^(?:Comprar|Ver) en Amazon(\s|$)/);
     // Straight to the Amazon product when its ASIN is verified; otherwise the ISBN search.
     const buy = new URL(await search.getAttribute('href'));
