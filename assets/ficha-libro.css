@@ -75,6 +75,9 @@ html.v1 .bk .bk-compra .catalogue-translations ul{display:flex;flex-wrap:wrap;ga
 /* Los textos solo para lector de pantalla van en posición absoluta: sin esto se salían de las filas y ensanchaban la página. */
 html.v1 .bk :is(.catalogue-related ul,.catalogue-translations ul,.bk-pestanas){position:relative;}
 
+html.v1 .bk .catalogue-editions h2{margin-bottom:.9rem;}
+html.v1 .bk a.catalogue-editions__buy{letter-spacing:0;text-transform:none;}
+
 /* El último paso de la ruta (este libro) solo lo oye el lector de pantalla: sin barra suelta detrás. */
 html.v1 .bk .book-breadcrumb li:nth-last-child(2)::after{content:none;}
 
