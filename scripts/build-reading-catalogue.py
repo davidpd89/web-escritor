@@ -1121,9 +1121,15 @@ def book_meta_description(data, b):
         seen = {}
         for x in books:
             seen.setdefault(visible_meta(meta_synopsis(x)), set()).add(x['id'])
-        _SHARED_META.update(key=key, shared={text for text, ids in seen.items() if len(ids) > 1})
+        shared = {text for text, ids in seen.items() if len(ids) > 1}
+        titled = Counter(visible_meta(x['titulo'] + ': ' + meta_synopsis(x)) for x in books if visible_meta(meta_synopsis(x)) in shared)
+        _SHARED_META.update(key=key, shared=shared, titled={text for text, n in titled.items() if n > 1})
     text = meta_synopsis(b)
-    return b['titulo'] + ': ' + text if visible_meta(text) in _SHARED_META['shared'] else text
+    if visible_meta(text) not in _SHARED_META['shared']:
+        return text
+    titled = b['titulo'] + ': ' + text
+    # Mismo título y misma contracubierta («Fuente Ovejuna» para ESO en dos ISBN, 26/12): la distingue su edición.
+    return edition_meta(b) if visible_meta(titled) in _SHARED_META['titled'] and (b.get('isbn13') or '').strip() else titled
 TEXTS_DIR = 'data/reading-texts'
 OWN_TEXTS = {}
 # Títulos visibles de cada módulo de orientación (scripts/reading-texts.py decide cuáles admite cada familia).
@@ -6570,10 +6576,21 @@ def build_amazon_sagas(books, anchor):
                     parent[root(i)] = root(first_by_author[name])
                 else:
                     first_by_author[name] = i
+        # «Vicente Raga» y «Vicente Raga Segarra» firman la misma serie: dentro de una misma saga son la misma persona.
+        signed = {name: set(_saga_name_key(name).split()) for name in first_by_author}
+        for name, words in signed.items():
+            for other, longer in signed.items():
+                if len(words) > 1 and words < longer:
+                    parent[root(first_by_author[name])] = root(first_by_author[other])
         components = {}
         for i, b in enumerate(members):
             components.setdefault(root(i), []).append(b)
-        for comp in components.values():
+        # Amazon pone a «Los héroes del Olimpo» (Riordan) en «Mile High» (Tomforde): entre homónimas, si los títulos de
+        # una dicen la serie y los de otra no la nombran nunca, la que no la nombra no tiene página.
+        says = {i: any(key in _saga_name_key(b['titulo']) for b in comp) for i, comp in components.items()}
+        for i, comp in components.items():
+            if any(says.values()) and not says[i]:
+                continue
             by_number = {}
             for b in comp:
                 by_number.setdefault(b['saga_amazon']['numero'], []).append(b)
@@ -6609,6 +6626,9 @@ def build_amazon_sagas(books, anchor):
             slug, n = f'{base}-{n}', n + 1
         used.add(slug)
         saga['slug'] = slug
+    named = Counter(s['nombre'].casefold() for s in sagas)
+    for saga in sagas:
+        saga['homonima'] = named[saga['nombre'].casefold()] > 1
     return sorted(sagas, key=lambda s: s['slug'])
 
 
@@ -6673,7 +6693,7 @@ def render_saga(saga, data, template):
     authors = [a for a in saga['autores'] if a not in COLLECTIVE_AUTHORS][:3]
     by = (' de ' + _spanish_list(authors)) if authors else ''
     heading = 'Saga ' + name + ': orden de lectura'
-    title = name + ': orden de lectura de la saga'
+    title = name + (by if saga.get('homonima') else '') + ': orden de lectura de la saga'
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
                'por su número de tomo, con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
@@ -7067,6 +7087,12 @@ def build_amazon_categories(data, books):
             genres.append(child)
         item['generos'] = sorted(genres, key=lambda c: (-len(c['libros']), c['nombre'].casefold(), c['slug']))
         tree.append(item)
+    # Dos tipos con un género del mismo nombre («Europea» en Poesía y en Teatro, carga del 26/12) daban el mismo título.
+    repeated = Counter(g['title'] for t in tree for g in t['generos'])
+    for t in tree:
+        for g in t['generos']:
+            if repeated[g['title']] > 1:
+                g['title'] += ' (' + t['nombre'] + ')'
     return tree
 
 
