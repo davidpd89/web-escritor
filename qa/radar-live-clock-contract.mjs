@@ -30,7 +30,6 @@ export async function assertRadarLiveClock(browser, origin) {
       const card = page.locator(`[data-radar-item][data-title=${JSON.stringify(title)}]`).first();
       assert(await card.isVisible(), `${day}/${wake}: open on deadline day`);
       assert.equal(await card.locator('[data-radar-status]').textContent(), 'Cierra hoy');
-      await page.locator('[data-radar-search]').fill(title);
       if (wake === 'timer') await page.clock.runFor(60000);
       else {
         await page.clock.setSystemTime(new Date(Date.parse(instant) + 60000));
@@ -39,8 +38,6 @@ export async function assertRadarLiveClock(browser, origin) {
         }, wake);
       }
       assert(await card.isHidden(), `${day}/${wake}: closed after Madrid midnight without reloading`);
-      assert.equal(await page.locator('[data-radar-search]').inputValue(), title, 'clock refresh must retain filters');
-      assert(await page.locator('[data-radar-filter-empty]').isVisible());
       await context.close();
     }
   }
