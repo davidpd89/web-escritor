@@ -59,6 +59,19 @@ def test_js_publico_corre_los_verificadores_que_la_pr_ya_no_corre(tmp_path: Path
     assert not puerta_previa.elegir(['assets/reading-catalogue.css', 'assets/sub/x.js'], raiz)
 
 
+def test_trozo_del_catalogo_corre_los_contratos_de_lote_aunque_se_recorte(tmp_path: Path) -> None:
+    """#3218 (26/12): 256 sinopsis recuperadas en libros/*.json entraron con la PR en verde y 15 eran de otra obra de
+    otro autor; el contrato (que nombra data/reading-catalogue.json) no se eligió y main quedó en rojo."""
+    raiz = _repo(tmp_path, {c: "store.load(ROOT / 'data/reading-catalogue.json')\n"
+                            for c in puerta_previa.CONTRATOS_DE_LOTE} | {'tests/test_ajeno.py': 'import json\n'})
+    elegidos = puerta_previa.elegir(['data/reading-catalogue/libros/09.json'], raiz)
+    assert set(elegidos) == set(puerta_previa.CONTRATOS_DE_LOTE), elegidos
+    muchos = {**elegidos, **{f'tests/test_x{i}.py': 'nombra scripts/a.py' for i in range(30)}}
+    propios, _ = puerta_previa.recortar(muchos, raiz, limite=1)
+    assert set(puerta_previa.CONTRATOS_DE_LOTE) <= set(propios), propios
+    assert not puerta_previa.elegir(['data/reading-catalogue/indice.json', 'data/otra/libros/09.json'], raiz)
+
+
 def test_fichero_de_carpeta_recorrida_elige_su_contrato(tmp_path: Path) -> None:
     """#2076 (10/12): el ADR 0005 sin «## Alternativas» solo lo vio test_lecciones en la CI."""
     raiz = _repo(tmp_path, {'tests/test_lecciones.py': "carpeta = RAIZ / 'docs' / 'decisiones'\n",

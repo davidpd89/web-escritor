@@ -15,7 +15,9 @@ Qué elige, a partir del diff con origin/main (más lo no confirmado):
   4. si cambia un workflow, también los contratos que recorren la carpeta de workflows;
   5. los verificadores de todo el repo que, por el ADR 0003, la PR ya no corre y solo se comprueban tras fusionar
      (VERIFICADORES_TRAS_FUSIONAR). Si no se corren aquí, el fallo se ve en main o en la PR siguiente que toque su
-     workflow: un evento de analítica nuevo sin registrar rompió así la carcasa de #1996 (09/12).
+     workflow: un evento de analítica nuevo sin registrar rompió así la carcasa de #1996 (09/12);
+  6. si cambia un trozo del catálogo (data/reading-catalogue/libros/*.json), los contratos de las reglas que comparan
+     cada libro con el resto (CONTRATOS_DE_LOTE): #3218 dejó así sinopsis de otra obra en main (26/12).
 
 Corre cada uno igual que scripts/run-python-contracts.sh (guion con python, subrayado con
 run-unittest-contract.py, que usa pytest para los de estilo pytest), sin red y en paralelo.
@@ -87,6 +89,15 @@ VERIFICADORES_TRAS_FUSIONAR = {
     # 21/12: variable sin declarar en reading-catalogue.js (#2599) rompió la búsqueda sin que lo viera ningún contrato.
     'scripts/check-js-lint.py': re.compile(r'^(?:assets/[^/]+\.js|qa/.+\.mjs|eslint\.config\.mjs|scripts/check-js-lint\.py)$'),
 }
+# 26/12: #3218 (código y 256 sinopsis recuperadas con un script suelto) entró con la PR en verde y dejó «Contratos del
+# catálogo» en rojo en main (runs 51957648038, 51960952558, 51965738923): 15 libros con la sinopsis de otra obra de
+# otro autor, como la de «Hirayasumi 10» en «La nobleza de las flores 21». Las reglas que comparan cada libro con el
+# resto (reparar_en_origen.reparar_de_lote) solo las pasa quien escribe por la carga o por la publicación de Amazon.
+# Sus contratos nombran data/reading-catalogue.json, no los trozos de libros/, y la selección no los elegía. Tardan
+# ~10 s cada uno: con un trozo tocado se corren siempre, también por encima del umbral.
+TROZO_DEL_CATALOGO = re.compile(r'^data/reading-catalogue/libros/[^/]+\.json$')
+CONTRATOS_DE_LOTE = ('tests/test_sinopsis_repetida_smoke.py', 'tests/test_editorial_grafia_unica.py')
+MOTIVO_DE_LOTE = 'regla de lote de los datos (reparar_en_origen.reparar_de_lote)'
 PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomendaciones')
 # Tras el corte (ADR 0002) lo generado local (recomendaciones/, editoriales/, pagefind/) puede ir por detrás de
 # main: un contrato que falla sobre ello avisa y lo decide la CI, que materializa lo de main (07/12: Pagefind
@@ -248,6 +259,10 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
         origen = next((r for r in rutas if patron.match(r)), None)
         if origen:
             elegidos[orden] = f'verificador tras fusionar (ADR 0003), toca {origen}'
+    trozo = next((r for r in rutas if TROZO_DEL_CATALOGO.match(r)), None)
+    for contrato in CONTRATOS_DE_LOTE if trozo else ():
+        if contrato in contratos and elegidos.get(contrato) != 'tocado':
+            elegidos[contrato] = f'{MOTIVO_DE_LOTE}, toca {trozo}'
     return dict(sorted(elegidos.items()))
 
 
@@ -304,7 +319,8 @@ def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dic
     test_workflow_policy (añadía un workflow) y el contrato que nombraba el script tocado; en local tardaban 40 s.
     Entre los que nombran, primero los de un fichero que nombran pocos: con reading-amazon-audit.py (40 contratos) por
     delante en orden alfabético, los de un módulo pequeño no entraban nunca. El resto de lo elegido es lo delegado."""
-    propios = {c: m for c, m in elegidos.items() if m == 'tocado' or m.startswith('verificador tras fusionar')}
+    propios = {c: m for c, m in elegidos.items()
+               if m == 'tocado' or m.startswith(('verificador tras fusionar', MOTIVO_DE_LOTE))}
     for c in ANTES_DE_PUSH:
         if (raiz / c).is_file():
             propios.setdefault(c, 'ANTES DE CADA PUSH')
