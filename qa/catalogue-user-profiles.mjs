@@ -6,11 +6,19 @@
 // mostrar» quedan fuera de escena (data-facet-offstage hidden): el lector usa «Género» (tipo) y «Subgénero» (gen), y un
 // filtro fuera de escena (el de una página de género) se quita con su etiqueta de filtros activos.
 // Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-user-profiles.mjs [--only=estable|tipo|solo|perfiles|botones|otros]
+//      [--dispositivo=escritorio|movil]
+// 26/12: «perfiles» y «botones» tardaban 850 y 795 s cada una (runs 51761305140 y 51920769544), el suelo del paso;
+// --dispositivo parte cada sección en sus dos mitades (mismas comprobaciones) para repartirlas en jobs distintos, y
+// cada cabecera lleva los segundos transcurridos y cada espera del catálogo que vence se anota, para ver dónde se va.
 import { chromium } from 'playwright';
 import { catalogoListo, casillaAplicada } from './lib/catalogo-listo.mjs';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const CHANNEL = process.env.QA_BROWSER_CHANNEL || undefined;
 const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
+const DISPOSITIVO = (process.argv.find(a => a.startsWith('--dispositivo=')) || '').slice(14);
+if (DISPOSITIVO && !['escritorio', 'movil'].includes(DISPOSITIVO)) throw new Error(`--dispositivo=${DISPOSITIVO}: escritorio o movil`);
+const T0 = Date.now();
+const seg = () => Math.round((Date.now() - T0) / 1000);
 const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/'];
 let fails = 0;
 const ok = (cond, msg, extra = '') => { if (!cond) fails++; console.log((cond ? '  OK  ' : '  MAL ') + msg + (extra ? '  ' + extra : '')); };
@@ -36,7 +44,12 @@ const tap = async (page, loc) => {
   await page.waitForTimeout(700);
 };
 // Catálogo quieto (qa/lib/catalogo-listo.mjs): antes no miraba data-facets-pending ni data-catalogue-painting.
-const ready = page => catalogoListo(page).catch(() => {}).then(() => page.waitForTimeout(300));
+// Si vence (60 s por espera) no lanza, como antes: el assert dirá qué ve. Solo se anota cuánto se perdió.
+const ready = page => {
+  const t = Date.now();
+  return catalogoListo(page).catch(e => console.log(`  (espera del catálogo vencida tras ${Math.round((Date.now() - t) / 1000)} s: ${String(e.message || e).split('\n')[0]})`))
+    .then(() => page.waitForTimeout(300));
+};
 const snap = page => page.evaluate(([TYPE, GENRE]) => {
   const facet = k => [...document.querySelectorAll(`[data-facet-group="${k}"] input[data-facet]`)].filter(i => !i.closest('label').hidden).map(i => i.value + (i.checked ? '*' : '') + ':' + (i.closest('label').querySelector('[data-facet-count]')?.textContent || ''));
   const cards = [...document.querySelectorAll('li.catalogue-card')].filter(c => !c.hidden && c.offsetParent !== null);
@@ -75,7 +88,10 @@ async function box(page, mobile, k, value) {
   const badge = num(await label.locator('[data-facet-count]').textContent());
   const was = await label.locator('input').isChecked();
   // Se espera a la casilla aplicada y al catálogo quieto: a los 500 ms el recuento aún era el de antes (run 51497758538).
+  const t = Date.now();
   await tap(page, label); await casillaAplicada(page, k, value, !was);
+  const s = Math.round((Date.now() - t) / 1000);
+  if (s >= 10) console.log(`  (la casilla ${k}=${value} tardó ${s} s en quedar aplicada)`);
   await panel(page, mobile, false);
   return badge;
 }
@@ -88,6 +104,7 @@ const reloadSame = async (page, label) => {
 };
 
 for (const mobile of [false, true]) {
+  if (DISPOSITIVO && DISPOSITIVO !== (mobile ? 'movil' : 'escritorio')) continue;
   const tagv = mobile ? '[móvil]' : '[escritorio]';
   for (const p of PAGES) {
     if (ONLY && ONLY !== 'estable') break;
@@ -167,7 +184,7 @@ for (const mobile of [false, true]) {
     for (const [name, steps] of perfiles) {
       const { browser, page } = await open(mobile, '/recomendaciones/');
       const base = (await snap(page)).count, base0 = base;
-      console.log(`\n${tagv} Perfil: ${name}`);
+      console.log(`\n${tagv} Perfil: ${name}  [t=${seg()} s]`);
       const used = new Set(); let prev = num(base);
       for (const [k, want] of steps) {
         const v = typeof want === 'function' ? want(await snap(page)) : want;
@@ -205,7 +222,7 @@ for (const mobile of [false, true]) {
       ({ browser, page } = await open(mobile, '/recomendaciones/'));
       await tap(page, page.locator(`[data-format-view="${btn}"]`).first()); await ready(page);
       await box(page, mobile, TYPE, 'misterio-y-thriller'); const b = await snap(page);
-      console.log(`\n${tagv} ${f} + thriller: casilla ${a.count} / botón ${b.count} (${b.path})`);
+      console.log(`\n${tagv} ${f} + thriller: casilla ${a.count} / botón ${b.count} (${b.path})  [t=${seg()} s]`);
       ok(a.count === b.count, `${f}+thriller: mismo recuento por casilla y por botón`);
       ok(a.ids === b.ids, `${f}+thriller: mismas tarjetas`);
       await tap(page, page.locator(`[data-format-view="${btn}"]`).first()); await ready(page);
@@ -267,5 +284,5 @@ for (const mobile of [false, true]) {
     await browser.close();
   }
 }
-console.log(`\nFALLOS: ${fails}`);
+console.log(`\nFALLOS: ${fails}  [t=${seg()} s]`);
 process.exit(fails ? 1 : 0);

@@ -22,12 +22,56 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
-  recommendations:
+  # 26/12: un solo job tardaba 34 min el 25/12 y 52 min el 26/12 (runs 51761305140 y 51920769544): 30-40 min de
+  # validación en serie de 3 en 3 y, el 26/12, 569 s de «Materializar generados» construyendo la web. Ahora se
+  # materializa una vez aquí (o se espera al productor del mismo commit, acción materializar) y las tres partes
+  # restauran esa caché, comprueban que es la misma huella y reparten la validación (pasos_paralelo.py --parte).
+  construir:
     runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    outputs:
+      dia: ${{ steps.huella.outputs.dia }}
+      huella: ${{ steps.huella.outputs.huella }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+      # Día del catálogo y huella de las fuentes (git ls-files + contenido): las partes fijan el mismo día y no
+      # usan lo restaurado si su huella no es esta.
+      - name: Huella de lo materializado
+        id: huella
+        run: |
+          echo "dia=$CATALOGO_HOY" >> "$GITHUB_OUTPUT"
+          echo "huella=$(cat .local/materializado.huella)" >> "$GITHUB_OUTPUT"
+          echo "Materializado para $GITHUB_SHA, día $CATALOGO_HOY, huella $(cat .local/materializado.huella)"
+
+  recommendations:
+    needs: construir
+    name: recommendations (${{ matrix.parte }}/3)
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [1, 2, 3]
+    env:
+      # El mismo día que `construir`: si una parte arrancase pasada la medianoche de Madrid su huella cambiaría.
+      CATALOGO_HOY: ${{ needs.construir.outputs.dia }}
     # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
-    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run y parte.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-recommendations', github.run_id) }}
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-recommendations-{1}', github.run_id, matrix.parte) }}
       queue: max
     # 35 min se quedó corto con 16 390 libros (run 46703972821 cancelado subiendo artefactos, 01/12).
     timeout-minutes: 65
@@ -89,9 +133,24 @@ jobs:
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
       - name: Materializar generados
+        id: materializar
         uses: ./.github/actions/materializar
+      - name: Generados de «construir» (misma huella)
+        env:
+          HUELLA: ${{ needs.construir.outputs.huella }}
+          ACIERTO: ${{ steps.materializar.outputs.cache-hit }}
+        run: |
+          actual=$(python3 scripts/materializar_generados.py --huella | sed -n 's/^huella=//p')
+          marca=$(cat .local/materializado.huella)
+          echo "construir=$HUELLA parte=$actual árbol=$marca caché=$ACIERTO"
+          if [ "$actual" != "$HUELLA" ] || [ "$marca" != "$actual" ]; then
+            echo "::error::Lo materializado no es de las mismas fuentes que «construir» ($GITHUB_SHA)"; exit 1
+          fi
+          [ "$ACIERTO" = "true" ] || echo "::warning::La caché de «construir» no estaba: esta parte construyó su copia"
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+        with:
+          parte: ${{ matrix.parte }}
 
       - name: Start static server
         shell: bash
@@ -104,6 +163,7 @@ jobs:
           cat /tmp/recommendations-server.log
           exit 1
       - name: Browser QA and screenshots
+        if: matrix.parte == 1
         env:
           RECOMMENDATIONS_BASE_URL: http://127.0.0.1:4173
           RECOMMENDATIONS_ARTIFACT_DIR: artifacts/recommendations
@@ -119,63 +179,73 @@ jobs:
           RECOMMENDATIONS_ARTIFACT_DIR: artifacts/recommendations/catalogue
           LANE: ${{ steps.lane.outputs.lane }}
         # Todos los pasos corren aunque falle uno: la carga recibe la lista completa de fallos de una vez y no
-        # uno por relanzamiento (15/11).
-        # Independientes y de solo lectura sobre el servidor de 4173: corren de 3 en 3 (eran 17 min en serie, 05/12).
-        # Ordenados del más lento al más rápido para repartir mejor. Todos corren aunque falle uno: la carga recibe la
-        # lista completa de fallos de una vez y no uno por relanzamiento (15/11). Los exhaustivos, solo en la vía
-        # completa (código, plantilla o auditoría nocturna).
+        # uno por relanzamiento (15/11). Independientes y de solo lectura sobre el servidor de 4173: corren de 3 en 3
+        # (eran 17 min en serie, 05/12) y, desde el 26/12, repartidos en las 3 partes de la matriz (pasos_paralelo.py
+        # --parte): ninguna comprobación se quita, cada una corre en una sola parte. La lista va del más lento al más
+        # rápido (segundos del run 51920769544, 26/12, 26.259 libros) para que el reparto en serpiente salga parejo:
+        # al añadir un paso, ponlo en su sitio por duración. «perfiles» y «botones» (850 y 795 s, el suelo del paso)
+        # van por dispositivo. Los exhaustivos, solo en la vía completa (código, plantilla o auditoría nocturna).
         run: |
           q='QA_ORIGIN=http://127.0.0.1:4173'
           # Paridad: las consultas deterministas (cada orden, select y valor de faceta) corren siempre. En la vía de
           # contenido el código del motor no cambia y basta una muestra de 50 aleatorias (consulta GPT 05/12); la vía
           # completa y la auditoría nocturna siguen con el presupuesto entero.
           if [ "$LANE" = "content" ]; then paridad='QA_PARITY_QUERIES=0 QA_PARITY_MIN_RANDOM=50 '; else paridad=''; fi
+          perfiles="$q node qa/catalogue-user-profiles.mjs --only"
           pasos=(
-            'python scripts/build-reading-catalogue.py --check'
-            "$paridad$q node qa/catalogue-filter-parity.mjs"
-            'node qa/reading-catalogue-browser.mjs'
-            "$q node qa/catalogue-facet-count-dependent.mjs"
-            "$q node qa/catalogue-pagination-shareable-url.mjs"
-            'node qa/reading-catalogue-v2-browser.mjs'
-            'node qa/reading-intake-browser.mjs'
-            'node qa/reading-commerce-browser.mjs'
-            "$q node qa/catalogue-ratings-trust.mjs"
-            "$q node qa/catalogue-mobile-discovery.mjs"
-            "$q node qa/catalogue-facet-count-parity.mjs"
-            "$q node qa/reading-catalogue-script-failure-smoke.mjs"
-            'node qa/reading-type-selector-browser.mjs'
-            'node qa/reading-upcoming-browser.mjs'
-            'node qa/guia-web-browser.mjs'
-            'node qa/reading-novedades-browser.mjs'
-            'python tests/test-reading-static-pagination.py'
-            'python tests/test_reading_catalogue_isbn_search_smoke.py'
-            'python tests/test-catalogue-performance-budget-coverage.py'
-            'python tests/test-ahrefs-schema-regressions.py'
+            'node qa/reading-intake-browser.mjs'                                  # 644 s
+            'python scripts/build-reading-catalogue.py --check'                   # 601 s
+            "$q node qa/catalogue-filter-matrix.mjs"                              # 455 s
+            "$paridad$q node qa/catalogue-filter-parity.mjs"                      # 432 s
+            "$perfiles=perfiles --dispositivo=escritorio"                         # 852 s las dos mitades
+            "$perfiles=perfiles --dispositivo=movil"
+            "$perfiles=botones --dispositivo=escritorio"                          # 795 s las dos mitades
+            "$perfiles=botones --dispositivo=movil"
+            'node qa/reading-catalogue-browser.mjs'                               # 385 s
+            "$q node qa/catalogue-facet-count-parity.mjs"                         # 367 s
+            "$q node qa/catalogue-filter-interaction-matrix.mjs"                  # 282 s
+            'node qa/guia-web-browser.mjs'                                        # 242 s
+            "$q node qa/catalogue-facet-count-dependent.mjs"                      # 236 s
+            "$perfiles=tipo"                                                      # 205 s
+            'node qa/reading-commerce-browser.mjs'                                # 189 s
+            "$q node qa/catalogue-sequence-fuzz.mjs"                              # 173 s
+            "$perfiles=otros"                                                     # 139 s
+            "$perfiles=solo"                                                      # 137 s
+            'node qa/reading-catalogue-v2-browser.mjs'                            # 61 s
+            "$q node qa/catalogue-pagination-shareable-url.mjs"                   # 47 s
+            "$perfiles=generos"                                                   # 34 s
+            'node qa/reading-novedades-browser.mjs'                               # 30 s
+            "$q node qa/catalogue-random-walk.mjs"                                # 28 s
+            "$q node qa/catalogue-device-matrix.mjs"                              # 27 s
+            "$perfiles=estable"                                                   # 25 s
+            'node qa/reading-type-selector-browser.mjs'                           # 23 s
+            'python tests/test-reading-static-pagination.py'                      # 20 s
+            "$q node qa/catalogue-ratings-trust.mjs"                              # 19 s
+            "$q node qa/catalogue-mobile-discovery.mjs"                           # 14 s
+            'python tests/test_reading_catalogue_isbn_search_smoke.py'            # 10 s
+            'node qa/reading-upcoming-browser.mjs'                                # 8 s
+            "$q node qa/reading-catalogue-script-failure-smoke.mjs"               # 1 s
+            'python tests/test-catalogue-performance-budget-coverage.py'          # 0 s
+            'python tests/test-ahrefs-schema-regressions.py'                      # 0 s
           )
           if [ "$LANE" = "content" ]; then
-            echo "vía de contenido: omito los exhaustivos (device-matrix, sequence-fuzz, filter-matrix, filter-interaction-matrix, random-walk)"
-          else
-            pasos=(
-              "${pasos[@]:0:3}"
-              "$q node qa/catalogue-sequence-fuzz.mjs"
-              "${pasos[@]:3}"
-              "$q node qa/catalogue-filter-matrix.mjs"
-              "$q node qa/catalogue-device-matrix.mjs"
-              "$q node qa/catalogue-random-walk.mjs"
-              "$q node qa/catalogue-filter-interaction-matrix.mjs"
-            )
-            # Entero pasaba de los 1200 s del plazo por paso con 24.000 libros (run 51469231375, todo en OK):
-            # una sección por paso, que el reparto en paralelo ya equilibra y que crece por partes con el catálogo.
-            for parte in estable tipo solo perfiles botones generos otros; do
-              pasos+=("$q node qa/catalogue-user-profiles.mjs --only=$parte")
+            echo "vía de contenido: omito los exhaustivos (device-matrix, sequence-fuzz, filter-matrix, filter-interaction-matrix, random-walk, user-profiles)"
+            resto=()
+            for p in "${pasos[@]}"; do
+              case "$p" in
+                *catalogue-device-matrix*|*catalogue-sequence-fuzz*|*catalogue-filter-matrix*) ;;
+                *catalogue-filter-interaction-matrix*|*catalogue-random-walk*|*catalogue-user-profiles*) ;;
+                *) resto+=("$p") ;;
+              esac
             done
+            pasos=("${resto[@]}")
           fi
-          python scripts/ci/pasos_paralelo.py --jobs 3 "${pasos[@]}"
+          python scripts/ci/pasos_paralelo.py --jobs 3 --parte "${{ matrix.parte }}/3" "${pasos[@]}"
       - name: Use lockfile-pinned Lighthouse CI
-        if: always()
+        if: always() && matrix.parte == 1
         run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
       - name: Configure recommendations Lighthouse
-        if: always()
+        if: always() && matrix.parte == 1
         shell: bash
         run: |
           cat > /tmp/recommendations-lighthouserc.json <<'JSON'
@@ -206,10 +276,10 @@ jobs:
           }
           JSON
       - name: Lighthouse collect
-        if: always()
+        if: always() && matrix.parte == 1
         run: lhci collect --config=/tmp/recommendations-lighthouserc.json
       - name: Lighthouse assert
-        if: always()
+        if: always() && matrix.parte == 1
         run: lhci assert --config=/tmp/recommendations-lighthouserc.json
       - name: Save server log
         if: always()
@@ -220,7 +290,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: recommendations-qa
+          name: recommendations-qa-${{ matrix.parte }}
           path: |
             artifacts/recommendations/
             .lighthouseci/

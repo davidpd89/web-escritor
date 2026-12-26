@@ -83,7 +83,74 @@ class SupervisorComun(unittest.TestCase):
                 self.assertIn('timeout -k 30 "$plazo"', ln, f'{ruta}: contrato sin plazo: {ln.strip()}')
 
 
+class Partes(unittest.TestCase):
+    """26/12: el paso se reparte en N jobs (--parte K/N). Ninguna comprobación se pierde ni se repite."""
+
+    def test_las_partes_juntas_son_la_lista_entera(self):
+        cmds = [f'c{i}' for i in range(34)]
+        for n in (1, 2, 3, 4, 7):
+            partes = [pasos_paralelo.parte(cmds, k, n) for k in range(1, n + 1)]
+            self.assertEqual(sorted(c for p in partes for c in p), sorted(cmds), n)
+            self.assertLessEqual(max(map(len, partes)) - min(map(len, partes)), 1, n)
+            # Cada parte conserva el orden (del más lento al más rápido) y la primera vuelta da un lento a cada una.
+            for k, p in enumerate(partes):
+                self.assertEqual(p, sorted(p, key=cmds.index))
+                self.assertEqual(p[0], cmds[k])
+
+    def test_serpiente_reparte_parejo(self):
+        pesos = [600, 500, 400, 300, 200, 100]
+        cmds = [f'sleep {p}' for p in pesos]
+        sumas = [sum(int(c.split()[1]) for c in pasos_paralelo.parte(cmds, k, 3)) for k in (1, 2, 3)]
+        self.assertEqual(sumas, [700, 700, 700])
+
+    def test_parte_fuera_de_rango(self):
+        with self.assertRaises(ValueError):
+            pasos_paralelo.parte(['a'], 4, 3)
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            pasos_paralelo.main(['--parte', '0/3', 'true'])
+
+    @unittest.skipUnless(shutil.which('bash'), 'necesita bash')
+    def test_main_solo_corre_su_parte(self):
+        salida = io.StringIO()
+        with contextlib.redirect_stdout(salida):
+            rc = pasos_paralelo.main(['--jobs', '2', '--parte', '2/2', 'echo p-uno', 'echo p-dos', 'echo p-tres'])
+        out = salida.getvalue()
+        self.assertEqual(rc, 0)
+        self.assertIn('Parte 2/2: 2 de 3 comandos', out)
+        self.assertIn('p-dos', out)
+        self.assertIn('p-tres', out)
+        self.assertNotIn('::group::echo p-uno', out)
+
+
 class WorkflowUsaElEjecutor(unittest.TestCase):
+    def test_la_matriz_y_las_partes_coinciden(self):
+        import yaml
+        ruta = ROOT / '.github' / 'workflows' / 'recommendations-browser-qa.yml'
+        wf = yaml.safe_load(ruta.read_text(encoding='utf-8'))
+        job = wf['jobs']['recommendations']
+        partes = job['strategy']['matrix']['parte']
+        self.assertEqual(partes, list(range(1, len(partes) + 1)))
+        self.assertFalse(job['strategy']['fail-fast'])   # una parte en rojo no cancela las otras: lista completa
+        texto = ruta.read_text(encoding='utf-8')
+        self.assertIn(f'--parte "${{{{ matrix.parte }}}}/{len(partes)}"', texto)
+        # Lo materializado viene de `construir` y se comprueba que es de las mismas fuentes antes de usarlo.
+        self.assertEqual(job['needs'], 'construir')
+        self.assertIn('needs.construir.outputs.huella', texto)
+        self.assertIn('CATALOGO_HOY: ${{ needs.construir.outputs.dia }}', texto)
+        # Cada parte guarda su artefacto y su caché de portadas (con nombre común chocarían).
+        self.assertIn('name: recommendations-qa-${{ matrix.parte }}', texto)
+        self.assertIn('parte: ${{ matrix.parte }}', texto)
+        # Ninguna sección de los perfiles se queda fuera al partirlos por dispositivo.
+        for seccion in ('estable', 'tipo', 'solo', 'generos', 'otros'):
+            self.assertIn(f'$perfiles={seccion}"', texto)
+        for seccion in ('perfiles', 'botones'):
+            for disp in ('escritorio', 'movil'):
+                self.assertIn(f'$perfiles={seccion} --dispositivo={disp}"', texto)
+        perfiles = (ROOT / 'qa' / 'catalogue-user-profiles.mjs').read_text(encoding='utf-8')
+        self.assertEqual(sorted(set(re.findall(r"ONLY [!=]== '(\w+)'", perfiles))),
+                         sorted(('estable', 'tipo', 'solo', 'perfiles', 'botones', 'generos', 'otros')))
+
+
     def test_cada_script_del_paso_existe(self):
         texto = (ROOT / '.github' / 'workflows' / 'recommendations-browser-qa.yml').read_text(encoding='utf-8')
         self.assertIn('python scripts/ci/pasos_paralelo.py', texto)
