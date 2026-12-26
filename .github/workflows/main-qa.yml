@@ -19,6 +19,12 @@ concurrency:
   group: main-qa
   cancel-in-progress: false
 
+# 26/12: la descarga del código se quedaba colgada para siempre con la red lenta de GitHub (runs 51961497412 y 51969031717,
+# 39 y 28 min) y retenía la cola. Con menos de 1 KB/s durante 2 min git corta y actions/checkout lo reintenta.
+env:
+  GIT_HTTP_LOW_SPEED_LIMIT: '1000'
+  GIT_HTTP_LOW_SPEED_TIME: '120'
+
 jobs:
   seleccionar:
     name: Selección de QA (sombra)
