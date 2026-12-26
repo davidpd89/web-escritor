@@ -31,7 +31,8 @@ class FormatBoxTest(unittest.TestCase):
         book = {**original, 'formatos_compra': [*original.get('formatos_compra', []), {
             'formato': 'ebook', 'url': URL, 'precio_centimos': 999}]}
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
-        html = m.render_book(data, book, template)
+        # Solo este libro: con el catálogo entero, una ficha suelta repartía los afines de 26.000 (10 min).
+        html = m.render_book({**data, 'libros': [book]}, book, template)
         formats = html.index('<section class="catalogue-formats"')
         trial = html.index('data-gc="kindle-unlimited-prueba-ficha"')
         # Precios, botón de compra y, después, los dos botones de prueba (David, 26/12).
@@ -97,7 +98,7 @@ class FormatBoxTest(unittest.TestCase):
         self.assertNotIn('amazon.es/s?', box)
         # 2 formatos + prueba Kindle Unlimited (línea) + prueba Audible (casilla del audiolibro que falta)
         self.assertEqual(box.count('rel="sponsored nofollow noopener noreferrer"'), 4)
-        self.assertIn('<h2>Formatos y precios en Amazon</h2>', box)
+        self.assertIn('<h2>Formatos y precios</h2>', box)
         card = m.format_box(BOOK, compact=True)
         self.assertIn('catalogue-formats--card', card)
         self.assertNotIn('<h2>', card)
@@ -301,6 +302,8 @@ class FormatBoxTest(unittest.TestCase):
 
     def test_real_catalogue_has_no_catch_all_type(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        m.index_categories(data)  # sin el índice recalcula las categorías en cada libro (minutos)
+        self.addCleanup(setattr, m, 'CATEGORY_INDEX', None)
         groups = {m.book_group(m.categories(data, b)) for b in data['libros'] if b['estado'] == 'publicado'}
         self.assertNotIn('otros', groups)
         self.assertIn('poesia', groups)

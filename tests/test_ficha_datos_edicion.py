@@ -55,7 +55,7 @@ class FilasDatosEdicion(unittest.TestCase):
         self.assertEqual(m.edition_data_section({'id': 'y', 'autores': ['A']}), '')
 
     def test_sin_coletilla_de_fuente(self):
-        self.assertIn('<h2 id="datos-edicion">Datos de la edición</h2>', m.edition_data_section(FULL))
+        self.assertIn('<h2 id="ficha-tecnica">Ficha técnica</h2>', m.edition_data_section(FULL))
         self.assertNotIn('según', m.edition_data_section(FULL))
 
     def test_papeles_no_se_repiten_en_mas_datos(self):
@@ -144,6 +144,10 @@ class FichaRenderizada(unittest.TestCase):
         self.assertEqual(m.author_start_card(own, [{**libro, 'fecha_publicacion': '2999-01-01'}], anchor), '')
         self.assertEqual(m.author_start_card(own, [{**libro, 'titulo': 'Otro'}], anchor), '')
         self.assertEqual(m.author_start_card(None, [libro], anchor), '')
+        especial = {**libro, 'id': 'especial', 'slug': 'marfil-especial', 'titulo': 'Marfil (edición limitada Black Friday) (Enfrentados 1)'}
+        self.assertEqual(m.edition_key(especial['titulo']), m.edition_key(libro['titulo']))
+        for orden in ([especial, libro], [libro, especial]):
+            self.assertIn(f'href="{m.url(libro)}"', m.author_start_card(own, orden, anchor))
 
     def test_puesto_en_mas_vendidos_solo_si_es_bueno(self):
         def ranks(*xs):
