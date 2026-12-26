@@ -29,6 +29,17 @@ spec.loader.exec_module(builder)
 HOY = '2026-12-05'
 
 
+def setUpModule():
+    # Sin red: el lote SPARQL no decide nada aquí; la pasada va por la búsqueda de uno en uno simulada.
+    global _sin_lote
+    _sin_lote = patch.object(enrich, 'candidatos_lote', return_value={})
+    _sin_lote.start()
+
+
+def tearDownModule():
+    _sin_lote.stop()
+
+
 def libro(n, autores, estado='publicado'):
     return {'id': f'b{n}', 'titulo': f'Libro {n}', 'autores': autores, 'estado': estado,
             'fuente_bibliografica_url': f'https://www.amazon.es/dp/84{n:08d}'}

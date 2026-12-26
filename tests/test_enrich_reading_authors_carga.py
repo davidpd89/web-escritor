@@ -21,6 +21,18 @@ spec.loader.exec_module(enrich)
 HOY = dt.date(2026, 12, 3)
 
 
+def setUpModule():
+    # Sin red: el lote SPARQL no decide nada en estas pruebas (nombre ausente = «el lote no lo decide») y la pasada
+    # sigue por la búsqueda de uno en uno que cada prueba simula. El lote tiene las suyas en test_autores_lote_sparql.py.
+    global _sin_lote
+    _sin_lote = patch.object(enrich, 'candidatos_lote', return_value={})
+    _sin_lote.start()
+
+
+def tearDownModule():
+    _sin_lote.stop()
+
+
 def human(qid, name, p18=None, sitelinks=None):
     claims = {'P31': [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': {'id': 'Q5'}}}}],
               'P106': [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': {'id': 'Q36180'}}}}]}
