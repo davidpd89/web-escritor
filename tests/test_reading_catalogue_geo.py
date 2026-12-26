@@ -58,8 +58,9 @@ class CatalogueGEO(unittest.TestCase):
         for b in with_audience:
             line = lines[builder.url(b)]
             who = builder.own_summary(b).translate(builder.SIN_ANGULOS)  # «>» de una ruta de categorías sale como «›»
-            # Entero, salvo cuando la línea llega al tope de 700: entonces cede espacio, pero empieza igual.
-            self.assertIn('Para quién es: ' + (who if len(line) < 640 else who[:40]), line, b['id'])
+            # Entero, salvo cuando la línea llega al tope de 700: entonces cede espacio, pero empieza igual. El margen es
+            # de 100: el texto y la sinopsis se cortan los dos en palabra entera (26/12, isbn-9786319195828 quedó en 632).
+            self.assertIn('Para quién es: ' + (who if len(line) < 600 else who[:40]), line, b['id'])
             self.assertLessEqual(len(line), 700, b['id'])
             # Misma etiqueta que el generador: sin sinopsis breve de la editorial, el texto es una «Descripción».
             # La publicación de textos del 07/11 se paró aquí con el primer texto propio de un libro sin sinopsis.

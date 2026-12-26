@@ -615,6 +615,30 @@ def datos_catalogo(almacen, id_por_isbn):
     return out
 
 
+def quitar_id_compartido(autores, libros):
+    """Quita el autor de Amazon (y lo leído de su página) a los coautores de un mismo libro publicado que lo comparten.
+
+    26/12: Amazon enlaza a veces a los tres firmantes de un libro con la página de uno (B0GVX7RQMC, B0H3SH5KX4), y salían
+    con la biografía y los libros de otro. No dice de quién es, así que no se le deja a ninguno. Devuelve sus nombres."""
+    por_id = {}
+    for a in autores or ():
+        if isinstance(a, dict) and a.get('amazon_autor_id'):
+            por_id.setdefault(a['amazon_autor_id'], {})[a.get('nombre')] = a
+    repetidos = {n: i for i, fichas in por_id.items() if len(fichas) > 1 for n in fichas}
+    malos = set()
+    for b in libros if repetidos else ():
+        if b.get('estado') == 'publicado':
+            ids = [repetidos[n] for n in dict.fromkeys(b.get('autores') or []) if n in repetidos]
+            malos |= {i for i in ids if ids.count(i) > 1}
+    quitados = []
+    for i in sorted(malos):
+        for nombre, a in por_id[i].items():
+            for campo in ('amazon_autor_id', *CAMPOS_AUTOR):
+                a.pop(campo, None)
+            quitados.append(nombre)
+    return quitados
+
+
 def aplicar_a_autores(autores, datos):
     """Pone los campos de `datos_catalogo` en cada autor con su `amazon_autor_id`; lo que Amazon ya no da se queda como
     estaba (una lectura vacía no borra). Devuelve cuántos autores cambiaron."""

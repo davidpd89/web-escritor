@@ -24,6 +24,7 @@ RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
 AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
+from amazon_autores import quitar_id_compartido  # noqa: E402
 from reading_intake_core import _name_words, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
@@ -64,7 +65,8 @@ def record_retirements(retired, changed, authors, today):
         url = AUTHOR_URL.format(author['slug'])
         heirs = sorted({AUTHOR_URL.format(slugs[n]) for _, old, new in changed if author['nombre'] in old
                         for n in new if n in slugs})
-        if url not in known and heirs:
+        # La ficha nueva puede heredar la misma dirección («Stanislaw Lem» → «Stanisław Lem»): sigue viva, no es una baja.
+        if url not in known and url not in vivas and heirs:
             payload['retiradas'].append({'url': url, 'nombre': author['nombre'], 'retirada': today,
                                          'sustituidaPor': heirs})
     resolve_heir_chains(payload)
@@ -90,24 +92,32 @@ def remove_retired_pages(retired, recorded, root=ROOT):
     return removed
 
 
+PARTICULAS = {'de', 'del', 'la', 'las', 'los'}
+
+
 def misma_persona(palabras):
     """True si las firmas (en palabras plegadas) pueden ser una persona, dado que ya comparten identificador: el mismo
-    apellido final o una que continúa a la otra («Haizea López» / «Haizea López Martínez»). Una firma conjunta
-    («Sonia Calaza López e Ixusko Ordeñana») continúa a la de su primera persona y no es ella."""
+    apellido final y un nombre compatible, o una que continúa a la otra con un apellido más («Haizea López» / «Haizea
+    López Martínez»). Una firma conjunta («Sonia Calaza López e Ixusko Ordeñana», «Milo Manara Jean-Pierre Enard»)
+    continúa a la de su primera persona y no es ella; «Hans» y «Martina Thörn Durefelt» son un matrimonio (26/12)."""
     if any(len(p) < 2 for p in palabras):
         return False
     larga = max(palabras, key=len)
     if any({'y', 'e', 'i', 'and'} & set(larga[len(p):]) for p in palabras):
         return False
-    return len({p[-1] for p in palabras}) == 1 or all(larga[:len(p)] == p for p in palabras)
+    if all(larga[:len(p)] == p and len([w for w in larga[len(p):] if w not in PARTICULAS]) <= 1 for p in palabras):
+        return True
+    return len({p[-1] for p in palabras}) == 1 and (
+        len({p[0][0] for p in palabras}) == 1 or all(set(p) <= set(larga) for p in palabras))
 
 
-def mismo_identificador(authors, cuenta):
+def mismo_identificador(authors, cuenta, firmas=()):
     """{nombre: nombre} de fichas bibliográficas distintas con el mismo Wikidata o el mismo autor de Amazon.
 
     24/12: 15 personas tenían dos fichas con el mismo identificador. El identificador solo no basta: «Kishimoto» (una
     comedia romántica) llevaba el de Masashi Kishimoto. Se pide además que los nombres casen
-    (`misma_persona`); lo demás lo avisa el control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
+    (`misma_persona`) y que no firmen juntos ningún libro (`firmas`: los autores de cada uno); lo demás lo avisa el
+    control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
     mapping, avisos = {}, []
     for campo in ('wikidata', 'amazon_autor_id'):
         grupos = collections.defaultdict(list)
@@ -118,7 +128,8 @@ def mismo_identificador(authors, cuenta):
             palabras = [_name_words(a['nombre']) for a in fichas]
             if len(fichas) < 2:
                 continue
-            if misma_persona(palabras):
+            nombres = {a['nombre'] for a in fichas}
+            if misma_persona(palabras) and not any(len(nombres & set(f)) > 1 for f in firmas):
                 best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', -cuenta[a['nombre']], a['nombre']))
                 mapping.update({a['nombre']: best['nombre'] for a in fichas
                                 if a is not best and a.get('tipo') == 'bibliografico'})
@@ -145,7 +156,7 @@ def unify_variants(catalogue, authors):
     mapping = unify_spellings([b['autores'] for b in books], [a['nombre'] for a in authors['autores']],
                               [a['nombre'] for a in authors['autores'] if a.get('tipo') != 'bibliografico'])
     cuenta = collections.Counter(mapping.get(n, n) for b in books for n in b['autores'])
-    iguales, avisos = mismo_identificador(authors, cuenta)
+    iguales, avisos = mismo_identificador(authors, cuenta, [b['autores'] for b in books if len(b['autores']) > 1])
     for aviso in avisos:
         print(f'::warning::Dos fichas de autor con el mismo identificador y nombres distintos ({aviso}): '
               'unirlas en AUTORES_UNIFICADOS o corregir el identificador')
@@ -169,6 +180,41 @@ def unify_variants(catalogue, authors):
             changed.append((book['id'], book['autores'], fixed))
             book['autores'] = fixed
     return changed
+
+
+# Lo que describe a la ficha y no a la persona: lo rehace la ficha que se queda.
+PROPIO_DE_LA_FICHA = {'nombre', 'slug', 'tipo', 'descripcion', 'fuentes', 'fecha_verificacion', 'identificadores'}
+
+
+def heredar_datos(retired, changed, authors):
+    """La ficha que se queda recibe lo que solo tenía la retirada: foto, biografía, nacimiento, autor de Amazon.
+
+    26/12: al unir «Flavia Company i Navau» con «Flavia Company» se perdían su foto y su biografía. Solo si la firma se
+    sustituye una a una y ningún identificador las desmiente (dos Wikidata distintos son dos personas)."""
+    fichas = {a['nombre']: a for a in authors['autores']}
+    destino = collections.defaultdict(set)
+    for _, old, new in changed:
+        for nombre in old:
+            if nombre not in new:
+                destino[nombre] |= set(new) - set(old) if len(old) == len(new) else {None}
+    heredado = {}
+    for vieja in retired:
+        nombres = destino.get(vieja['nombre'], set())
+        nueva = fichas.get(next(iter(nombres))) if len(nombres) == 1 else None
+        if not nueva or any(vieja.get(k) and nueva.get(k) and vieja[k] != nueva[k] for k in ('wikidata', 'nacimiento')):
+            continue
+        # Lo de Amazon es un bloque (identificador, biografía, libros, fecha): se lleva entero o no se lleva.
+        otro_amazon = nueva.get('amazon_autor_id') not in (None, vieja.get('amazon_autor_id'))
+        claves = [k for k in vieja if k not in PROPIO_DE_LA_FICHA and k not in nueva
+                  and not (otro_amazon and k.startswith('amazon_'))]
+        for k in claves:
+            nueva[k] = vieja[k]
+        ids = {**vieja.get('identificadores', {}), **nueva.get('identificadores', {})}
+        if ids:
+            nueva['identificadores'] = ids
+        if claves:
+            heredado[nueva['nombre']] = claves
+    return heredado
 
 
 def rename_in_descriptions(catalogue, changed):
@@ -242,6 +288,12 @@ def main():
             return 1
         print(f'Autores normalizados: {len(catalogue["libros"])} libros')
         return 0
+    sin_id = quitar_id_compartido(authors['autores'], catalogue['libros'])
+    if sin_id:
+        print('Coautores con el autor de Amazon de otro, retirado: ' + ', '.join(sin_id))
+        if not changed and not renombradas:
+            write_if_changed(auth_path, authors)
+            return 0
     if not changed and not renombradas:
         print('Nada que normalizar')
         return 0
@@ -255,6 +307,9 @@ def main():
     authors['autores'] = [a for a in authors['autores'] if not gone(a)]
     update_authors(authors, catalogue, [b for b in catalogue['libros'] if b['id'] in split_ids], date.today().isoformat())
     alta_autores(authors, catalogue, date.today().isoformat())  # las grafías unificadas: ficha desde 2 libros, sin sellos
+    # Después del alta: la ficha que hereda puede ser nueva («Stanisław Lem» en lugar de «Stanislaw Lem»).
+    for nombre, claves in heredar_datos(retired, changed, authors).items():
+        print(f'{nombre}: recibe de la ficha retirada {claves}')
     # Mismo serializador que el refresco de precios: conserva el orden de claves del catálogo.
     catalogue_store.save(cat_path, catalogue)
     write_if_changed(auth_path, authors)

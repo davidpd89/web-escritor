@@ -87,6 +87,15 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertEqual(unify_spellings([["Susaeta Ediciones"]] * 3 + [["Equipo Susaeta"]], pinned=["Equipo Susaeta"]),
                          {"Susaeta Ediciones": "Equipo Susaeta"})
 
+    def test_conjuncion_e_ante_i(self):
+        """26/12: cuatro libros firmados «Sonia Calaza Lopez E Ixusko Ordeñana Gez» tenían una sola autora inventada."""
+        self.assertEqual(split_authors(["Sonia Calaza López e Ixusko Ordeñana Gez"]),
+                         ["Sonia Calaza López", "Ixusko Ordeñana Gez"])
+        self.assertEqual(len(split_authors(["Sonia Calaza Lopez E Ixusko Ordeñana Gez"])), 2)
+        for uno in ("Anne E Hill", "Elizabeth E James", "Débora Bós e Silva", "Catarina Sarmento e Castro",
+                    "Guillermo E Cervantes Delgado"):
+            self.assertEqual(split_authors([uno]), [uno])
+
     def test_misma_persona_con_otro_nombre(self):
         self.assertEqual(split_authors(["Fiódor M. Dostoievski"]), ["Fiódor Dostoievski"])
         self.assertEqual(split_authors(["Fiodor Dostoyevski", "Lev Tolstoi"]), ["Fiódor Dostoievski", "León Tolstói"])
@@ -120,6 +129,48 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertTrue(module.misma_persona(fold("Haizea López", "Haizea López Martínez")))
         self.assertFalse(module.misma_persona(fold("Sonia Calaza López", "Sonia Calaza Lopez E Ixusko Ordeñana Gez")))
         self.assertFalse(module.misma_persona(fold("F. Gómez", "F. Simón")))
+        # 26/12: la unión perdió a dos coautores, Martina Thörn Durefelt y Jean-Pierre Enard.
+        self.assertFalse(module.misma_persona(fold("Hans Thörn Durefelt", "Martina Thörn Durefelt")))
+        self.assertFalse(module.misma_persona(fold("Milo Manara", "Milo Manara Jean-Pierre Enard")))
+        for uno, otro in (("J. H. Elliott", "John H. Elliott"), ("Sheridan Le Fanu", "Joseph Sheridan Le Fanu"),
+                          ("Electra Díaz Ortiz", "Electra D. Ortiz"), ("Lucía Etxebarria", "Lucía Etxebarria de Asteinza"),
+                          ("Luis Tomas Melgar", "Luis Melgar"), ("Fidel Castro", "Fidel Castro Ruz")):
+            self.assertTrue(module.misma_persona(fold(uno, otro)), uno)
+        pareja = {"autores": [ficha("Ana Gil", "Q9"), ficha("Ana Gil Sanz", "Q9")]}
+        dos = {"Ana Gil": 1, "Ana Gil Sanz": 1}
+        self.assertEqual(module.mismo_identificador(pareja, dos, [["Ana Gil", "Ana Gil Sanz"]])[0], {}, "firman juntas un libro")
+        self.assertEqual(len(module.mismo_identificador(pareja, dos)[0]), 1)
+
+    def test_direccion_de_una_ficha_nueva_con_letras_especiales(self):
+        from reading_intake_pipeline import _new_author_slug
+        for nombre, direccion in (("Stanisław Lem", "stanislaw-lem"), ("Søren Kierkegaard", "soren-kierkegaard"),
+                                  ("Ana Peña", "ana-pena")):
+            self.assertEqual(_new_author_slug(nombre, set()), direccion)
+
+    def test_la_ficha_que_se_queda_hereda_lo_de_la_retirada(self):
+        """26/12: unir «Flavia Company i Navau» con «Flavia Company» tiraba su foto y su biografía."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors_hereda", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        vieja = {"nombre": "Flavia Company i Navau", "slug": "flavia-company-i-navau", "tipo": "bibliografico", "wikidata": "Q1",
+                 "foto": {"url": "f"}, "biografia_breve": "b", "amazon_autor_id": "A1", "amazon_biografia": "x",
+                 "identificadores": {"viaf": "1", "bne": "2"}}
+        cambio = [("isbn-1", ["Flavia Company i Navau"], ["Flavia Company"])]
+
+        def hereda(cambios=cambio, **nueva):
+            ficha = {"nombre": "Flavia Company", "slug": "flavia-company", "tipo": "bibliografico", **nueva}
+            module.heredar_datos([vieja], cambios, {"autores": [ficha]})
+            return ficha
+        self.assertEqual(hereda(wikidata="Q1", biografia_breve="propia", identificadores={"viaf": "9"}),
+                         {**vieja, "nombre": "Flavia Company", "slug": "flavia-company", "biografia_breve": "propia",
+                          "identificadores": {"viaf": "9", "bne": "2"}})
+        self.assertNotIn("foto", hereda(wikidata="Q2"), "dos Wikidata distintos son dos personas")
+        otra = hereda(amazon_autor_id="A2")
+        self.assertIn("foto", otra)
+        self.assertNotIn("amazon_biografia", otra, "la biografía de Amazon va con su identificador")
+        self.assertNotIn("foto", hereda([("isbn-1", ["Flavia Company i Navau"], ["Flavia Company", "Otra"])]),
+                         "una firma conjunta no reparte sus datos")
 
     def test_la_ficha_mal_escrita_se_corrige_con_sus_libros(self):
         """26/12: la ficha «Lope De Vega» ganaba a la grafía de la tabla en los 24 libros suyos."""
@@ -308,6 +359,11 @@ class AuthorSplitTest(unittest.TestCase):
                                       {"autores": [{"nombre": "Rafael", "slug": "rafael"}]}, "2026-12-26")
             self.assertEqual([(r["url"], r["sustituidaPor"]) for r in module.read(module.RETIREMENTS)["retiradas"]],
                              [(module.AUTHOR_URL.format("dr-rafael"), [module.AUTHOR_URL.format("rafael")])])
+            # La ficha corregida conserva la dirección: no es una baja.
+            module.write(module.RETIREMENTS, {"retiradas": []})
+            module.record_retirements([{"nombre": "Stanislaw Lem", "slug": "stanislaw-lem"}], [("x", ["Stanislaw Lem"], ["Stanisław Lem"])],
+                                      {"autores": [{"nombre": "Stanisław Lem", "slug": "stanislaw-lem"}]}, "2026-12-26")
+            self.assertEqual(module.read(module.RETIREMENTS)["retiradas"], [])
 
     def test_heir_chains_resolve_to_live_profiles(self):
         import importlib.util

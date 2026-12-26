@@ -340,8 +340,14 @@ def books_by_author(catalogue):
     return index
 
 
+# Letras que no se descomponen en letra y tilde: `slug` las quita («stanis-aw-lem», «s-ren-kierkegaard»). Solo en fichas
+# nuevas: una dirección publicada no cambia.
+LETRAS = str.maketrans({'ł': 'l', 'Ł': 'L', 'ø': 'o', 'Ø': 'O', 'đ': 'd', 'Đ': 'D', 'ð': 'd', 'Ð': 'D', 'þ': 'th', 'Þ': 'Th',
+                        'æ': 'ae', 'Æ': 'Ae', 'œ': 'oe', 'Œ': 'Oe', 'ß': 'ss', 'ı': 'i'})
+
+
 def _new_author_slug(name, used):
-    key = slug(name)
+    key = slug(name.translate(LETRAS))
     if key in used or key == 'pagina':  # «pagina» está reservado para la paginación del índice
         key += '-' + hashlib.sha256(name.encode()).hexdigest()[:8]
     return key

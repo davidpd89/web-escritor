@@ -185,6 +185,7 @@ AUTORES_UNIFICADOS = {
     'Arsenio Dacosta Martínez': ('Arsenio Dacosta',),
     'Arthur Conan Doyle': ('Sir Arthur Conan Doyle',),
     'Baltasar de Vitoria': ('Baltasar de Vitoria ((O F M ))', 'Baltasar de (O F M ) Vitoria'),
+    'Bàbá Osvaldo Omotobàtálá': ('Bàbá Osvaldo Osvaldo Omotobàtálá', 'Bàbá Osvaldo Osvaldo Omobàtálá'),
     'Bibiana Collado Cabrera': ('Bibana Collado Cabrera',),
     'Bill Gates': ('Bil Gates',),
     'Bram Stoker': ('Bram Stocker',),
@@ -200,6 +201,8 @@ AUTORES_UNIFICADOS = {
     'Fernando Castro Flórez': ('Fernanco Castro Flórez',),
     'Fernando de Alva Ixtlilxóchitl': ('Fernando Alva de Ixtlilxóchitl',),
     'Fiódor Dostoievski': ('Fiódor M. Dostoievski', 'Fiódor Dostoyevski', 'Fiódor M. Dostoyevski', 'Fiodor Dostoyevsky', 'Fiodor Mijaïlovich Dostoevskiï', 'Dostoyevski F. M.'),
+    'Stanisław Lem': ('Stanislaw Lem',),
+    'Flavia Company': ('Flavia Company i Navau',),
     'Francisco de Quevedo': ('Francisco Quevedo Villegas',),
     'Francisco Mellado Benavente': ('Francisco M. Mellado Benavente',),
     'Friedrich Nietzsche': ('Friederich Nietzche',),
@@ -217,6 +220,7 @@ AUTORES_UNIFICADOS = {
     'Izaskun Sagastume': ('Izaskum Sagastume',),
     'J. M. Barrie': ('James Matthew Barrie', 'James Matthew Barry'),
     'J. Nicolás Ferrando': ('Nicolás Ferrando',),
+    'James Tynion IV': ('James Tynion',),
     'JC Deveney': ('Jc Deveney 84372',),
     'Jessica Felleman': ('Jessica M Felleman',),
     'Jody Revenson': ('Jody Ravenson',),
@@ -227,6 +231,7 @@ AUTORES_UNIFICADOS = {
     'José Ramón Díaz de Durana': ('José Ramón Díaz de Durana Ortiz de Urbina',),
     'Juan Miguel Hernández León': ('Juna Miguel Hernández León',),
     'Juan Miguel Zunzunegui': ('Juan Miguell Zunzunegui',),
+    'Juan Ruiz de Alarcón': ('Juan Ruiz de Alarcón y Mendoza',),
     'Julio Verne': ('Jules Verne',),
     'Karl Marx': ('Carlos Marx',),
     'Khalil Gibran': ('Kahlil Gibran', 'Gibran Kahlil Gibran'),
@@ -240,6 +245,7 @@ AUTORES_UNIFICADOS = {
     'Mamen Bustamante': ('Mamen Bustamente',),
     'Manu Larcenet': ('Larcenet',),
     'Maria Grau i Saló': ('Maria Grau Saló',),
+    'Marian Plata': ('Mari Plata', 'Plata'),
     'Mark Twain': ('Marc Twain',),
     'Masami Yuuki': ('Masami Yuki',),
     # Sin tilde la firma rompía «Check content indexes» (check-copy-tildes en editorial-iberia, 25/12, run 51857707086).
@@ -403,7 +409,7 @@ def split_authors(names) -> list[str]:
     out: list[str] = []
     for raw in names or []:
         for piece in _AUTHOR_SEPARATOR.split(_drop_role(_LIFE_YEARS.sub(" ", _HANDLE.sub("", str(raw))))):
-            for pair in _split_pair(clean_title(_drop_role(piece)), r"\s+(?:y|&|and)\s+"):
+            for pair in _split_pair(clean_title(_drop_role(piece)), r"\s+(?:y|&|and|[eE](?=\s+[HhIiÍí]))\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
                     name = _persona_unica(_collective(
                         _drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/")))))))
