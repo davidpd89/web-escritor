@@ -1081,7 +1081,8 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertIn('href="' + builder.url(affine) + '"', page.split('Sinopsis de la editorial')[0])
         self.assertNotIn('Con qué otros libros compararlo', without)
         self.assertIn('<h3>Para quién es</h3>', without)
-        self.assertNotIn('Preguntas frecuentes', page)
+        # Solo sale si el libro de prueba (real) trae valoración reciente: el 26/12 el primero que encajaba la tenía.
+        self.assertEqual('Preguntas frecuentes' in page, bool(builder.book_faq(self.book)))
 
     def test_send_click_does_not_wait_for_project_navigation(self):
         # 22/12: enviar navega de /project a /c/<id>; esperar esa navegación agotaba el clic y repetía el turno.

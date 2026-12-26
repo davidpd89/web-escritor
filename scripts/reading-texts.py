@@ -37,6 +37,7 @@ import push_rama
 import reading_taxonomy
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import chatgpt_pausa
+import portada_provisional
 from author_names import work_key
 from meta_control import atomic_json, merge_json, worker_state
 
@@ -283,7 +284,8 @@ def write_json(path, value):
 # 18/12: cada bucle de textos (GPT, Meta x2, Gemini, Copilot) guardaba el catálogo entero: 400-550 MB por proceso y
 # 2,5 GB entre los cinco, con 1,2 GB libres en el equipo. Estos campos no entran en el payload, la cola ni los afines
 # (unos 14 de los 45 MB de datos por libro) y se sueltan al cargar.
-CAMPOS_SOBRANTES = ('resenas', 'autorizacion_o_base_uso', 'portada_fuente_url', 'portada_local', 'portada_fecha_revision',
+# autorizacion_o_base_uso y portada_fuente_url se quedan: dicen si el libro tiene página (portada_provisional.en_la_web).
+CAMPOS_SOBRANTES = ('resenas', 'portada_local', 'portada_fecha_revision',
                     'fuente_publicacion_url', 'sinopsis_fuente_url', 'precios_amazon_revision',
                     'fecha_verificacion', 'fecha_actualizacion', 'slug')
 
@@ -343,6 +345,8 @@ def payload(data, b, con_afines=True):
         evidence['formatos_disponibles'] = [FORMAT_LABELS[f] for f in formats]
     affines = bought_together(data, b, affine_books(data, b, {c['id'] for c in cats})) if con_afines else []
     if affines:
+        # Delante los que tienen página (la IA ve los AFINES_PARA_IA primeros): no recomendar uno que no se puede abrir.
+        affines = sorted(affines, key=lambda par: not portada_provisional.en_la_web(par[0]))
         # De qué va cada afín, no sus etiquetas: el modelo compara contenido y no el menú de la web.
         evidence['afines_catalogo'] = [f"«{x['titulo']}», de {', '.join(x['autores'])}: {gist(x)}" for x, _ in affines]
     fam = family({c['id'] for c in cats}, evidence['sinopsis_editorial'])
@@ -709,7 +713,7 @@ PENDING_CACHE = '.cache/pendientes-{}.json'
 PENDING_KEEP = 4  # claves vivas a la vez: una por versión de código en marcha más la del catálogo anterior
 # Lo que decide el payload y el validador además del catálogo: si cambia el código, la caché no vale.
 PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py', 'scripts/check-copy-tildes.py',
-                'scripts/reading_taxonomy.py')
+                'scripts/reading_taxonomy.py', 'scripts/portada_provisional.py')
 # El código que corre es el que se leyó al arrancar: mirando el disco en cada llamada, un proceso de antes de un
 # despliegue guardaba sus cuentas con la clave del código nuevo y los turnos siguientes las daban por buenas (25/12).
 CODIGO_AL_ARRANCAR = [(ROOT / rel).read_bytes() if (ROOT / rel).exists() else rel.encode() for rel in PENDING_CODE]
@@ -891,6 +895,10 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                 pass
             print(f'  calculando pendientes: {n} de {len(books)} libros', flush=True)
             beat = time.monotonic()
+        if not portada_provisional.en_la_web(b):
+            # 26/12: 409 de las 1.670 fichas de tres horas eran de autopublicados o sin portada real, que no tienen página.
+            # Entran solos en la cola cuando llega su portada.
+            continue
         if not catalogue.has_real_synopsis(b):
             # 25/12: 21.496 de 29.094 textos se escribieron con solo título, páginas y editorial: family() exigía 200
             # caracteres, pero contaba la frase de plantilla de descripcion_breve. Entra en la cola cuando llega su sinopsis.
