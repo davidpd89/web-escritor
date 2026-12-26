@@ -306,6 +306,34 @@ def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, da
     return None
 
 
+def candidatas(n, out=OUT, state_path=STATE, datos=None):
+    """Payloads de las n primeras editoriales pendientes sin reserva viva, sin reservarlas (gemela de la de autores)."""
+    data, books, publishers = context(data=datos) if datos is not None else context()
+    by_slug = {p['slug']: p for p in publishers}
+    elegidas = []
+    for p in pending(data, books, publishers, read_json(state_path, {}), out):
+        if len(elegidas) >= n:
+            break
+        if p['slug'] in by_slug and not au.reservada(p['slug'], out):
+            elegidas.append(payload(by_slug[p['slug']], data, books))
+    return elegidas
+
+
+def libre(p, out=OUT, momento=0.0):
+    """¿Sigue sin reserva y sin guardar desde `momento` una candidata de un relevo anterior? Mira sin reservar."""
+    return not au.reservada(p['slug'], out) and not escrita_desde(out / (p['slug'] + '.json'), momento)
+
+
+def tomar_candidata(p, out=OUT, momento=0.0):
+    """Reserva una editorial de `candidatas` si ninguna otra IA la guardó desde que se preparó (`momento`), como una_ficha."""
+    if not au.reservar(p['slug'], out):
+        return False
+    if escrita_desde(out / (p['slug'] + '.json'), momento):
+        au.liberar(p['slug'], out)
+        return False
+    return True
+
+
 def escribir_ficha(p, send, port, wait_min, out, state_path):
     origen = getattr(send, 'origen', None)
     print(f'Editorial {p["slug"]} ({len(p["libros_en_la_web"])} obras) con {origen or "chatgpt-web"}', flush=True)

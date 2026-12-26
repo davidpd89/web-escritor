@@ -589,6 +589,41 @@ def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, da
     return None
 
 
+def reservada(slug, out=OUT, now=None):
+    """¿Tiene otro proceso la reserva viva de este autor? Mira sin reservar."""
+    try:
+        return (time.time() if now is None else now) - (out / '.reservas' / slug).stat().st_mtime < RESERVA_S
+    except FileNotFoundError:
+        return False
+
+
+def candidatas(n, out=OUT, state_path=STATE, datos=None):
+    """Payloads de las n primeras fichas pendientes que siguen sin escribir ni reservar, sin reservarlas: las deja en
+    disco el preparador de reading-texts.py (26/12: el carril ya no tiene el catálogo) y el carril reserva la suya al
+    usarla con tomar_candidata. El mismo orden y los mismos filtros que una_ficha."""
+    data, books, authors = context(data=datos) if datos is not None else context()
+    with_amazon_bios(authors, amazon_bios())
+    by_slug = {a['slug']: a for a in authors}
+    elegidas = []
+    for a in pending(data, books, authors, read_json(state_path, {}), out):
+        if len(elegidas) >= n:
+            break
+        slug = a['slug']
+        if slug in by_slug and not (out / (slug + '.json')).exists() and not reservada(slug, out):
+            elegidas.append(payload(by_slug[slug], data, books, authors))
+    return elegidas
+
+
+def libre(p, out=OUT, _momento=None):
+    """¿Sigue sin escribir ni reservar una candidata de un relevo anterior? Mira sin reservar."""
+    return not (out / (p['slug'] + '.json')).exists() and not reservada(p['slug'], out)
+
+
+def tomar_candidata(p, out=OUT, _momento=None):
+    """Reserva una ficha de `candidatas` si sigue sin escribir: la comprobación de una_ficha antes de escribirla."""
+    return not (out / (p['slug'] + '.json')).exists() and reservar(p['slug'], out)
+
+
 def escribir_ficha(p, send, port, wait_min, out, state_path):
     origen = getattr(send, 'origen', None)
     print(f'Autor {p["slug"]} ({len(p["libros_en_la_web"])} obras) con {origen}', flush=True)
