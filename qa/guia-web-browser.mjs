@@ -341,6 +341,27 @@ async function probarCarga() {
   }
 }
 
+// En el móvil, la ficha de un libro no se tapa sola: ni guía ni aviso, tampoco en la primera visita; queda el «?».
+async function probarFichaMovil(ruta) {
+  const etiqueta = `ficha en móvil ${ruta}`;
+  const context = await browser.newContext({viewport: {width: 390, height: 844}, reducedMotion: 'reduce', hasTouch: true, isMobile: true});
+  if (process.env.GUIA_JS_LOCAL) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: process.env.GUIA_JS_LOCAL, contentType: 'application/javascript'}));
+  await context.addInitScript(() => {
+    localStorage.setItem('nl-popup-ts', String(Date.now()));
+    Object.defineProperty(Navigator.prototype, 'webdriver', {get: () => false});
+  });
+  const page = await context.newPage();
+  try {
+    await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
+    await page.evaluate(() => document.querySelectorAll('[data-analytics-consent-banner]').forEach(e => e.remove()));
+    await page.locator('.dp-guia-boton').waitFor({state: 'visible', timeout: 20000});
+    await page.waitForTimeout(7000);
+    assert.equal(await page.locator('.driver-popover, .dp-guia-aviso').count(), 0, `${etiqueta}: la guía o su aviso tapan la ficha`);
+  } finally {
+    await context.close();
+  }
+}
+
 // Primera visita (P10-10, 19/12): sin nada guardado y con un navegador «humano» (navigator.webdriver falso), la guía
 // se abre sola una vez; tras cerrarla, recargar no la vuelve a abrir. Con webdriver (resto de la QA) nunca se abre.
 async function probarPrimeraVisita() {
@@ -396,6 +417,8 @@ try {
   const fichasPedidas = filtro.length ? filtro.filter(r => FICHAS[r]) : Object.keys(FICHAS);
   const todas = {...ZONAS, ...await resolverFichas(fichasPedidas)};
   const rutas = Object.entries(todas).filter(([r, z]) => !filtro.length || filtro.includes(r) || (FICHAS[z] && filtro.includes(z)));
+  const ficha = rutas.find(([, z]) => z === 'ficha');
+  if (ficha) await probarFichaMovil(ficha[0]);
   for (const viewport of [{width: 1280, height: 900}, {width: 390, height: 844}]) {
     for (const [ruta, zona] of rutas) await probar(ruta, zona, viewport);
   }

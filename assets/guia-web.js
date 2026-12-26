@@ -247,7 +247,11 @@
     }
   };
   // Ya no hay que ofrecerla: vista en esta zona, apagada en toda la web o aplazada en esta sesión.
+  // En el móvil la ficha de un libro nunca se tapa sola: casi todo el mundo llega de Google por primera vez y ni el
+  // aviso ni la guía pueden caer encima del botón de compra (David, 26/12). Queda el botón «?».
+  const fichaEnMovil = () => zona.id === 'ficha' && matchMedia('(max-width: 900px)').matches;
   const noOfrecer = () => {
+    if (fichaEnMovil()) return true;
     const estado = leer();
     return estado.todo === 'no' || estado[zona.id] === 'visto' || aplazadaEnSesion();
   };
