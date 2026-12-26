@@ -35,7 +35,7 @@ STUB = textwrap.dedent('''
 ''')
 
 
-def esperar_fichero(ruta, plazo=25):
+def esperar_fichero(ruta, plazo=90):  # con el PC cargado, arrancar dos Python pasó de 25 s (26/12)
     fin = time.time() + plazo
     while time.time() < fin:
         if ruta.exists() and ruta.read_text().strip():
