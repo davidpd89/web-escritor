@@ -14,16 +14,16 @@ class Cards(HTMLParser):
         self.links = []
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
-        if tag == 'article' and 'data-radar-item' in d:
+        if tag == 'li' and 'data-radar-item' in d:
             self.depth = 1
-            self.title = d.get('data-title', '')
+            self.title = d.get('data-title', '').lower()
         elif self.depth:
-            if tag == 'article':
+            if tag == 'li':
                 self.depth += 1
             if tag == 'a' and 'data-radar-source' in d:
                 self.links.append((self.title, d.get('href', '')))
     def handle_endtag(self, tag):
-        if tag == 'article' and self.depth:
+        if tag == 'li' and self.depth:
             self.depth -= 1
             if not self.depth:
                 self.title = None

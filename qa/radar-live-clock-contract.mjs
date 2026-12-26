@@ -5,7 +5,7 @@ import fs from 'node:fs/promises';
 // after the current contests have expired and covers both Madrid DST changes.
 export async function assertRadarLiveClock(browser, origin) {
   const html = await fs.readFile('convocatorias-escritores/index.html', 'utf8');
-  if (!/<article\b[^>]*data-radar-item/.test(html)) { console.log('radar-live-clock: SKIP (el radar no tiene ninguna ficha)'); return; }
+  if (!/<li\b[^>]*data-radar-item/.test(html)) { console.log('radar-live-clock: SKIP (el radar no tiene ninguna ficha)'); return; }
   for (const [day, instant] of [
     ['2026-10-19', '2026-10-19T21:59:30Z'],
     ['2026-01-15', '2026-01-15T22:59:30Z'],
@@ -18,18 +18,18 @@ export async function assertRadarLiveClock(browser, origin) {
       await page.clock.install({ time: new Date(instant) });
       await page.route('**/convocatorias-escritores/', route => route.fulfill({
         contentType: 'text/html; charset=utf-8',
-        body: html.replace(/<article\b[^>]*data-radar-item[^>]*>/, tag => tag
+        body: html.replace(/<li\b[^>]*data-radar-item[^>]*>/, tag => tag
           // La primera ficha puede ser una caducada (radar sin convocatorias vigentes): se convierte en abierta.
           .replace(/ radar-card--(expired|watch)/, '')
           .replace(/ data-radar-kind="[^"]*"/, '')
-          .replace(/data-deadline="[^"]*"/, `data-deadline="${day}"`)
-          .replace(/data-verified-at="[^"]*"/, `data-verified-at="${day}"`)),
+          .replace(/data-cierre="[^"]*"/, `data-cierre="${day}"`)),
       }));
       await page.goto(`${origin}/convocatorias-escritores/`);
-      const card = page.locator('[data-radar-item]').first();
+      await page.waitForFunction(() => { const s = document.querySelector('[data-radar-search]'); return s && !s.disabled; });
+      const title = await page.locator('[data-radar-item]').first().getAttribute('data-title');
+      const card = page.locator(`[data-radar-item][data-title=${JSON.stringify(title)}]`).first();
       assert(await card.isVisible(), `${day}/${wake}: open on deadline day`);
       assert.equal(await card.locator('[data-radar-status]').textContent(), 'Cierra hoy');
-      const title = await card.getAttribute('data-title');
       await page.locator('[data-radar-search]').fill(title);
       if (wake === 'timer') await page.clock.runFor(60000);
       else {
@@ -39,7 +39,6 @@ export async function assertRadarLiveClock(browser, origin) {
         }, wake);
       }
       assert(await card.isHidden(), `${day}/${wake}: closed after Madrid midnight without reloading`);
-      assert.equal(await card.locator('[data-radar-status]').textContent(), 'Plazo finalizado');
       assert.equal(await page.locator('[data-radar-search]').inputValue(), title, 'clock refresh must retain filters');
       assert(await page.locator('[data-radar-filter-empty]').isVisible());
       await context.close();

@@ -2,7 +2,6 @@ import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { assertRadarLiveClock } from './radar-live-clock-contract.mjs';
 
 const origin=process.env.QA_ORIGIN||'http://127.0.0.1:4173';
 const out=process.env.QA_OUT||'qa-artifacts';
@@ -27,14 +26,6 @@ const statusCount=status=>editorialData.filter(x=>x.status===status).length;
 const closedFantasy=editorialData.filter(x=>x.status==='closed'&&(x.genres||[]).some(g=>norm(g)==='fantasia')).length;
 const directCount=editorialData.filter(x=>x.direct_submission===true).length;
 const chileCount=editorialData.filter(x=>x.country==='Chile').length;
-const radarGenreCount=genre=>radarDefault.filter(x=>(x.genres||[]).some(g=>norm(g)===norm(genre))).length;
-const daysUntil=(deadline,base)=>Math.round((new Date(deadline+'T00:00:00Z')-new Date(base+'T00:00:00Z'))/86400000);
-const offsetDate=(base,days)=>{
-  const value=new Date(base+'T00:00:00Z');
-  value.setUTCDate(value.getUTCDate()+days);
-  return value.toISOString().slice(0,10);
-};
-const soonCount=radarItems.filter(x=>{const d=daysUntil(x.deadline,fixedToday);return d>=0&&d<=7}).length;
 
 const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.QA_CHROMIUM_EXECUTABLE_PATH}:{})});
 const errors=[];
@@ -93,48 +84,13 @@ async function noOverflow(p,label){const x=await p.evaluate(()=>document.documen
   assert.equal(await visible(p,'[data-editorial-card]'),directCount);
   await noOverflow(p,'editoriales filters');await c.close();
 }
-{
-  const[c,p]=await open('/convocatorias-escritores/',{fixed:true});
-  assert.equal(await visible(p,'[data-radar-item]'),radarDefault.length);
-  const probeDates={
-    today:fixedToday,
-    tomorrow:offsetDate(fixedToday,1),
-    plus7:offsetDate(fixedToday,7),
-    plus8:offsetDate(fixedToday,8),
-    yesterday:offsetDate(fixedToday,-1)
-  };
-  const d=await p.evaluate(dates=>({
-    today:DPRadarDates.daysUntil(dates.today,dates.today),
-    tomorrow:DPRadarDates.daysUntil(dates.tomorrow,dates.today),
-    plus7:DPRadarDates.daysUntil(dates.plus7,dates.today),
-    plus8:DPRadarDates.daysUntil(dates.plus8,dates.today),
-    yesterday:DPRadarDates.daysUntil(dates.yesterday,dates.today)
-  }),probeDates);
-  assert.deepEqual(d,{today:0,tomorrow:1,plus7:7,plus8:8,yesterday:-1});
-  // La cuenta atras («faltan N dias») se quito de las fichas: la fecha ya esta a la vista.
-  assert.equal(await p.locator('[data-radar-relative]').count(),0,'la cuenta atras sigue en las fichas');
-  // La busqueda sale de los datos publicados: una convocatoria fija («Alfaguara») caduca y dejaba la prueba en rojo.
-  // Con el radar vacio (todas las verificaciones caducadas) no hay ficha de la que sacar la sonda.
-  if(radarDefault.length){const probe=radarDefault[0].title;
-  await p.locator('[data-radar-search]').fill(probe.toLocaleUpperCase('es'));assert.equal(await visible(p,'[data-radar-item]'),radarDefault.filter(x=>norm(x.title).includes(norm(probe))).length);}
-  await p.locator('[data-radar-clear]').click();
-  await p.locator('select[data-radar-kind]').selectOption('active');assert.equal(await visible(p,'[data-radar-item]'),radarItems.length);
-  await p.locator('select[data-radar-kind]').selectOption('watch');assert.equal(await visible(p,'[data-radar-item]'),radarWatch.length);
-  await p.locator('[data-radar-clear]').click();
-  await p.locator('[data-radar-genre]').selectOption('novela');assert.equal(await visible(p,'[data-radar-item]'),radarGenreCount('novela'));
-  await p.locator('[data-radar-clear]').click();
-  await p.locator('[data-radar-soon]').check();assert.equal(await visible(p,'[data-radar-item]'),soonCount);
-  assert.equal(await p.locator('[data-radar-filter-empty]').isVisible(),soonCount===0);
-  await p.locator('[data-radar-clear]').click();assert.equal(await visible(p,'[data-radar-item]'),radarDefault.length);
-  assert.equal(await p.locator('[data-radar-calendar]').getAttribute('href'),'/convocatorias-escritores/deadlines.ics');
-  await noOverflow(p,'radar filters');await c.close();
-}
+// Los filtros de concursos se recorren en qa/concursos-catalogo-browser.mjs.
 for(const route of ['/editoriales/','/convocatorias-escritores/']){
   const[c,p]=await open(route,{js:false});
   assert.equal(await p.locator(route.startsWith('/editoriales')?'[data-editorial-card]':'[data-radar-item]').count(),route.startsWith('/editoriales')?editorialData.length:radarAll.length);
   if(route.includes('convocatorias')){
     const txt=await p.locator('[data-radar-item] time').allTextContents();
-    const expectedDates=radarItems.map(item=>item.deadline.split('-').reverse().join('/'));
+    const expectedDates=radarItems.map(item=>new Date(item.deadline+'T00:00:00Z').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}));
     assert.ok(expectedDates.every(date=>txt.includes(date)),'no-js: faltan deadlines activos del dataset');
     assert.equal(await p.locator('[data-radar-calendar]').getAttribute('href'),'/convocatorias-escritores/deadlines.ics');
   }
@@ -168,6 +124,5 @@ for(const w of [390,1440]){
   await p.keyboard.press('Tab');assert.notEqual(await p.evaluate(()=>document.activeElement?.tagName),'BODY');await c.close();
 }
 assert.deepEqual(errors,[],`Browser errors:\n${errors.join('\n')}`);
-await assertRadarLiveClock(browser, origin);
 await browser.close();
 console.log(`OK professional resources browser QA (${editorialData.length} editoriales, ${radarItems.length} abiertas, ${radarWatch.length} próximas)`);

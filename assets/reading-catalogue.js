@@ -2232,7 +2232,7 @@ const readingOffers = (() => {
 
     let renderedDay = today();
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
-    setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
+    setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); for (const e of ['focus', 'pageshow']) window.addEventListener(e, refreshDay);
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
     // Con texto escrito (o en el enlace) se prepara antes el texto de búsqueda a trozos (warmSearch).
     if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();

@@ -35,8 +35,8 @@ for item in pending:
     radar.validate_watch(item)
     card = radar.watch_card(item)
     assert "Pendiente de verificar" in card
-    assert "Consultar convocatoria y bases" in card
-    assert 'data-deadline=""' in card
+    assert "Ver bases" in card and "data-radar-source" in card
+    assert 'data-cierre=""' in card
     assert item["id"] not in ics, f"unverified call leaked into calendar: {item['id']}"
 assert "arteaula-relato-corto-2027-watch" not in ics, "announced future opening is not an open call"
 assert "aama-literatura-aeronautica-2026@" in ics, "verified AAMA deadline must reach the calendar"

@@ -111,14 +111,17 @@ try {
   await page.goto(`${ORIGIN}/convocatorias-escritores/`, { waitUntil: 'domcontentloaded' });
   const searchInput = page.locator('[data-radar-search]').first();
   assert.equal(await searchInput.count(), 1, 'Journey 7: Search input must exist in radar');
-  await searchInput.fill('Jorge Manrique');
-  await page.waitForTimeout(100);
+  // El texto sale de la primera ficha: un concurso fijo caduca y dejaba la prueba en rojo.
+  await page.waitForFunction(() => { const s = document.querySelector('[data-radar-search]'); return s && !s.disabled; });
+  const nombre = await page.locator('[data-radar-item]').first().getAttribute('data-title');
+  await searchInput.fill(nombre);
+  await page.waitForFunction(t => document.querySelector('[data-radar-item]:not([hidden])')?.dataset.title === t, nombre);
   const visibleCards = await page.locator('[data-radar-item]:visible').count();
-  assert.ok(visibleCards >= 1, 'Journey 7 failed: filter by Jorge Manrique returned 0 cards');
+  assert.ok(visibleCards >= 1, `Journey 7 failed: la búsqueda «${nombre}» no devuelve fichas`);
   const sourceBtn = page.locator('[data-radar-item]:visible a[data-radar-source]').first();
   assert.equal(await sourceBtn.count(), 1, 'Journey 7: Official source link button must exist on filtered opportunity');
   const sourceHref = await sourceBtn.getAttribute('href');
-  assert.ok(sourceHref && sourceHref.startsWith('https://') && sourceHref.includes('diputaciondepalencia.es'), `Journey 7: Invalid official source URL: ${sourceHref}`);
+  assert.ok(sourceHref && sourceHref.startsWith('https://'), `Journey 7: Invalid official source URL: ${sourceHref}`);
   console.log('  ok   Journey 7: Radar de convocatorias -> Filtro en vivo y enlace oficial');
 
   // Journey 8: Pagefind engine integration (not a public UI journey: the site

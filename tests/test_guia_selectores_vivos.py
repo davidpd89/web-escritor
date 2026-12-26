@@ -29,7 +29,7 @@ OPCIONALES = {
     ('autor', '#parecidos'): 'solo los autores con parecidos',
     ('ficha', '#related-books'): 'solo los libros con parecidos',
     ('ficha', '.catalogue-buy-link'): 'solo los libros con enlace de compra',
-    ('convocatorias', 'section[data-radar-section="expired"]'): 'solo si hay convocatorias cerradas',
+    ('convocatorias', '.catalogue-views'): 'solo si hay convocatorias cerradas',
     ('novedades-semana', 'section[aria-labelledby^="week-20"]'): 'un día por cada salida de la semana',
     # Con el día fijado por la puerta, la muestra puede no tener salidas esta semana ni anuncios próximos (#2710).
     ('novedades-semana', 'section[aria-labelledby="week-genres"]'): 'solo si hay novedades esta semana',

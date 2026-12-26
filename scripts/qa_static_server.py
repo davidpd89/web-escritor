@@ -164,6 +164,9 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument('--directory', '-d', default='.')
     args = parser.parse_args(argv)
     handler = functools.partial(Handler, directory=str(Path(args.directory).resolve()))
+    # La cola de espera por defecto es de 5 conexiones: una página con muchos ficheros recibía «conexión rechazada» y la
+    # prueba salía en rojo sin que la página tuviera nada malo (27/12).
+    ThreadingHTTPServer.request_queue_size = 128
     with ThreadingHTTPServer((args.bind, args.port), handler) as server:
         print(f'Serving HTTP on {args.bind} port {args.port} (con almacén de portadas)', flush=True)
         server.serve_forever()
