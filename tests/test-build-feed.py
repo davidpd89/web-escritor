@@ -79,6 +79,16 @@ with tempfile.TemporaryDirectory() as tmp:
     # 4. La descripcion tambien debe venir del nodo Article, no del meta description de pagina.
     check(meta["description"] == "Descripcion real del articulo.", "4. description se lee del nodo Article en @graph", str(meta))
 
+# 4b. Codex, 26/12: lo leído del HTML llega sin referencias de caracteres; el XML ya escapa por su cuenta.
+with tempfile.TemporaryDirectory() as tmp:
+    page = Path(tmp) / "index.html"
+    page.write_text('<title>Pan &amp; vino</title><link rel="canonical" href="https://davidportodiaz.com/cuaderno/x/?a=1&amp;b=2">'
+                    '<meta name="description" content="Uno &amp; dos">', encoding="utf-8")
+    meta = build_feed.extract_metadata(str(page))
+    check((meta["title"], meta["url"], meta["description"])
+          == ("Pan & vino", "https://davidportodiaz.com/cuaderno/x/?a=1&b=2", "Uno & dos"),
+          "4b. los respaldos de HTML se decodifican una vez", str(meta))
+
 # 5. El pubDate resultante debe ser un RFC 2822 valido derivado de esa fecha.
 rfc = build_feed.iso_to_rfc2822("2026-05-26")
 check(rfc == "Tue, 26 May 2026 00:00:00 +0000", "5. iso_to_rfc2822 convierte la fecha extraida correctamente", str(rfc))

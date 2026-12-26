@@ -11,6 +11,7 @@ Usage:
     python scripts/build-feed.py --check
 """
 import argparse
+import html
 import os
 import sys
 import re
@@ -137,11 +138,11 @@ def extract_metadata(path):
     # Fallback to meta title
     if not title:
         m = re.search(r'<title>([^<]+)</title>', s, flags=re.I)
-        if m: title = m.group(1).strip()
+        if m: title = html.unescape(m.group(1)).strip()
     # canonical link
     if not url:
         m = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)["\']', s, flags=re.I)
-        if m: url = m.group(1)
+        if m: url = html.unescape(m.group(1))  # el XML vuelve a escapar: sin esto, «&amp;amp;»
     # date meta
     if not date:
         m = re.search(r'<meta[^>]+name=["\']datePublished["\'][^>]*content=["\']([^"\']+)["\']', s, flags=re.I)
@@ -149,7 +150,7 @@ def extract_metadata(path):
     # description meta
     if not desc:
         m = re.search(r'<meta[^>]+name=["\']description["\'][^>]*content=["\']([^"\']+)["\']', s, flags=re.I)
-        if m: desc = m.group(1)
+        if m: desc = html.unescape(m.group(1))
     return {'path': path, 'title': title, 'url': url, 'date': date, 'description': desc, 'skip': False}
 
 def iso_to_rfc2822(d):

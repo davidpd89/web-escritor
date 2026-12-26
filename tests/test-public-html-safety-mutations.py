@@ -42,6 +42,13 @@ BAD_CASES = (
     ("encoded source URL in standard src", '<img src="http&#58;//cdn.example.org/cover.webp" alt="">', "mixed-content src"),
 )
 
+BAD_CASES += (
+    # Codex, 26/12: el navegador quita tabuladores y saltos de dentro de la URL antes de leer el esquema.
+    ("tab inside javascript scheme", '<a href="java&#x09;script:alert(1)">x</a>', "javascript: URL"),
+    ("newline inside http src", '<img alt="" src="ht&#10;tp://example.org/a.webp">', "mixed-content"),
+    ("control before javascript", '<a href="&#1;javascript:alert(1)">x</a>', "javascript: URL"),
+    ("tab in meta refresh", '<meta http-equiv="refresh" content="0; URL=java&#x09;script:alert(1)">', "unsafe meta refresh"),
+)
 GOOD_CASES = (
     ("safe new-tab link", '<a href="https://example.org/" target="_blank" rel="noopener noreferrer">Go</a>'),
     ("decorative alt", '<img src="/cover.webp" alt="" />'),

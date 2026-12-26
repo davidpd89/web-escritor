@@ -20,4 +20,7 @@ structured = json.loads(script.group(1))['mainEntity']['itemListElement']
 seo_order = [item['name'] for item in structured]
 assert visible == ['Lectura reciente', 'Lectura antigua'], visible
 assert seo_order == visible, f'orden visible={visible}, JSON-LD={seo_order}'
+# Codex, 26/12: link_kind es opcional; lo validado se tiene que poder pintar.
+sin_enlace, disclosure = m['validate']({'items': [{k: v for k, v in items[0].items() if k != 'link_kind'}]}, date(2026, 10, 23))
+assert 'Lectura antigua' in m['render'](sin_enlace, disclosure, '2026-10-23')
 print('PASS: orden visible y estructurado coincidente')

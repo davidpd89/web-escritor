@@ -89,5 +89,13 @@ with tempfile.TemporaryDirectory() as tmp:
     check(public_json.get("items") == [], "2. atlas-literario-public.json queda sin items publicables")
     check("Aún no hay artículos publicados" in index_html, "2. index muestra placeholder en ausencia de publicados")
 
+# Codex, 26/12: la licencia de la imagen obliga a enseñar autor, licencia y origen en la ficha.
+with tempfile.TemporaryDirectory() as tmp:
+    data = make_base_data(status="published")
+    atlas_builder.build(data, {"bibliotecas": "Bibliotecas"}, Path(tmp))
+    ficha = (Path(tmp) / data["items"][0]["slug"] / "index.html").read_text(encoding="utf-8")
+    check(all(x in ficha for x in ('href="https://example.com/joanina"', ">Autor</a>", "CC BY-SA")),
+          "la ficha enseña la atribución de su imagen")
+
 print("tests/test-atlas-literario: " + ("OK" if not failures else f"{len(failures)} FALLO(S)"))
 raise SystemExit(1 if failures else 0)
