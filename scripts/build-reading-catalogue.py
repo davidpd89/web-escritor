@@ -35,6 +35,7 @@ from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publi
 from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
+from panel_catalogo import date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
@@ -3722,41 +3723,6 @@ def genre_sections(counts, type_options):
     return {cid: gid for cid, (_n, gid) in best.items()}
 
 
-FIXED_FACET_ORDER = ('grupo', 'edad', 'formato', 'idioma')  # = FIXED_ORDER de assets/reading-catalogue.js
-
-
-def facet_group(key, label, options, opened=False, counts=None, sections=None):
-    def badge(v):
-        # mismo separador de miles que la web al filtrar (assets/reading-catalogue.js: fmt): «(19.980)», no «(19980)»
-        return f'({counts.get((key, v), 0):,})'.replace(',', '.') if counts is not None else ''
-    # Dos nombres pueden dar el mismo valor («Grupo Anaya» y una variante): una casilla por valor, la primera,
-    # o el id del input se repite (pa11y, #2042) y el filtro marca dos casillas a la vez.
-    seen = set()
-    options = [(v, t) for v, t in options if not (v in seen or seen.add(v))]
-    # Mismo orden que el JS al cargar (renderFacets: de más a menos libros, salvo tipo, edad y formato, de orden fijo).
-    # En otro orden, la lista de «Género» cambiaba a los pocos segundos de abrirla (David 20/12).
-    if counts is not None and key not in FIXED_FACET_ORDER:
-        options.sort(key=lambda o: -counts.get((key, o[0]), 0))
-    def box(v, t, section=''):
-        attr = f' data-section="{esc(section)}"' if section else ''
-        return f'<label class="catalogue-check"{attr}><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
-    if sections:
-        # Géneros bajo su tipo de libro (David, 21/12): subtítulo por tipo en el orden del panel y, dentro, de más a
-        # menos libros. El JS conserva este orden (renderFacets) y oculta los subtítulos sin casillas visibles.
-        names, of = sections
-        boxes = ''
-        for gid, name in names:
-            own = [(v, t) for v, t in options if of.get(v) == gid]
-            if own:
-                boxes += f'<p class="catalogue-facet__section" data-section-head="{esc(gid)}">{esc(name)}</p>' + ''.join(box(v, t, gid) for v, t in own)
-        rest = [(v, t) for v, t in options if of.get(v) not in {gid for gid, _n in names}]
-        if rest:
-            boxes += '<p class="catalogue-facet__section" data-section-head="otros">Otros</p>' + ''.join(box(v, t, 'otros') for v, t in rest)
-    else:
-        boxes = ''.join(box(v, t) for v, t in options)
-    return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
-
-
 def show_only_bar(type_options, show_only):
     """Casillas «Solo mostrar» arriba, junto a «Filtrar por género» (David, 21/12): espejo de las de «Tipo de libro»
     para los tipos que no son novela de librería. Se suman (Infantil + Cómic enseña los dos) y filtran en la misma
@@ -3789,65 +3755,6 @@ def category_sheet(categories):
             '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
             '<label class="genres-sheet__search"><span class="sr-only">Buscar una categoría</span><input type="search" placeholder="Buscar una categoría" autocomplete="off" data-genres-search></label>'
             f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ninguna categoría con ese nombre.</p></dialog>')
-
-
-def filter_panel(search, facets, controls, quick=''):
-    """Un panel para libros, autores y sellos; los motores conservan sus propios filtros."""
-    form_id = 'catalogue-search-form'
-    attributes = 'data-catalogue-filters'
-    # El buscador vive fuera del <fieldset disabled>: sin JavaScript tiene que declararse deshabilitado él mismo
-    # (reading-catalogue.js lo habilita con el resto en enableControls) o aparenta buscar y solo recarga la página.
-    search = search.replace('<input ', f'<input form="{form_id}" disabled ')
-    rail = ''.join(f'<button type="button" data-catalogue-unfold="{key}" aria-label="Abrir {label}" title="{label}">{icon}</button>'
-                   for key, label, icon in [('tipo', 'Tipo de libro', '☷'), ('gen', 'Género', '▤'), ('sub', 'Subgénero', '▥'), ('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato y precio', '€'), ('paginas', 'Páginas', '≡'),
-                                                 ('edad', 'Edad del lector', '◔'), ('epoca', 'Época', '⌛'), ('editorial', 'Grupo editorial', '⌂')]
-                   if (f'data-facet-group="{key}"' in facets and f'data-facet-group="{key}" data-facet-offstage' not in facets) or f'data-panel-section="{key}"' in facets + controls)
-    return ('<div class="catalogue-search-area">' + search + quick + '</div>'
-            '<aside class="catalogue-sidebar">'
-            '<nav class="catalogue-filter-rail" aria-label="Filtros plegados"><button type="button" data-catalogue-unfold="" aria-label="Desplegar filtros" title="Desplegar filtros">»</button>' + rail + '</nav>'
-            f'<form id="{form_id}" class="catalogue-filters" {attributes}><fieldset disabled><legend class="sr-only">Filtros</legend>'
-            '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine aria-label="Filtros">'
-            '<div class="catalogue-panel-head"><strong>☷ Filtros</strong><button type="button" data-catalogue-fold aria-controls="catalogue-refine" aria-expanded="true" aria-label="Plegar filtros" title="Plegar filtros">«</button>'
-            '<button type="button" class="catalogue-panel-apply" data-catalogue-apply>Ver resultados</button></div>'
-            '<div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
-            '<div class="catalogue-filter-actions"><button type="submit">Aplicar filtros</button><button type="reset" disabled>Restablecer</button></div>'
-            '</div></fieldset></form></aside>'
-            '<div class="catalogue-mobile-tools"><button type="button" data-catalogue-mobile-sort disabled>Ordenar</button>'
-            '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle disabled>Filtrar <span data-catalogue-refine-count></span></button></div>')
-
-
-def search_box(label, placeholder):
-    """Buscador del panel: el mismo en el catálogo, autores y sellos (rótulo solo para lectores de pantalla)."""
-    return (f'<label class="catalogue-search"><span class="sr-only">{label}</span><input type="search" name="q" data-filter="q" maxlength="200"'
-            f' autocomplete="off" placeholder="{placeholder}"></label>')
-
-
-DATE_LABELS = ('Publicado desde', 'Publicado hasta')
-
-
-def date_section(labels=DATE_LABELS):
-    """«Fecha de publicación» con desde y hasta. En autores y sellos el JS compara con su último libro
-    (catalogueRules.bounds lee data-published), así que el rótulo lo dice."""
-    dates = ''.join(f'<label>{label}<input type="date" name="{key}" data-filter="{key}" min="1000-01-01" max="2100-12-31"></label>'
-                    for key, label in zip(('desde', 'hasta'), labels))
-    return filter_section('fechas', 'Fecha de publicación', dates)
-
-
-def view_switch():
-    """Conmutador «Incluir próximamente» (20/12, David): alterna publicados ↔ todos y conserva los demás filtros. El mismo
-    en el catálogo, autores y sellos; «solo próximos» y «novedades» siguen como enlaces profundos (#estado=…)."""
-    return ('<a href="#estado=todos" role="switch" aria-checked="false" data-catalogue-view="todos" data-catalogue-toggle '
-            'title="Añade los libros que todavía no han salido"><span class="catalogue-views__switch" aria-hidden="true"></span>Incluir próximamente</a>')
-
-
-def sort_select(options, extra=''):
-    """«Ordenar por»: el mismo control en el catálogo, autores y sellos; cambian las opciones."""
-    return ('<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled>'
-            + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in options) + extra + '</select></label>')
-
-
-def filter_section(key, label, content, opened=False):
-    return f'<details class="catalogue-facet" data-panel-section="{key}"' + (' open' if opened else '') + f'><summary>{label}</summary><div class="catalogue-panel-fields">{content}</div></details>'
 
 
 def price_fields():
@@ -3905,7 +3812,7 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     # El panel aprobado ordena tipo, género, formato y precio, páginas y fecha de publicación.
     controls = select('paginas', 'Páginas', [('', 'Cualquier extensión'), ('breve', 'Menos de 200 páginas'), ('media', 'De 200 a 399 páginas'), ('larga', 'De 400 a 599 páginas'), ('muy-larga', '600 páginas o más')])
     controls = filter_section('paginas', 'Páginas', controls)
-    controls += date_section()
+    controls += date_fields()
     # Con las rutas de Amazon el género se elige en el panel (tipo → género → subgénero): el botón «Filtrar por
     # género» sobraba entre el buscador y la fila de grupos (David, 22/12).
     quick_links = route_chips(counts, categories) if routes_on else show_only_bar(type_options, show_only)
@@ -7739,7 +7646,7 @@ def render_hub_filters(data, rows, counts, spec):
                     key=lambda s: (-counts[('editorial', 'editorial-' + s)], labels[s].casefold(), s))
     if len(owners) > 1:
         facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + s, labels[s]) for s in owners], counts=counts)
-    return filter_panel(search_box(spec['search_label'], spec['search_placeholder']), facets, date_section(HUB_DATE_LABELS), hub_type_chips(groups, counts))
+    return filter_panel(search_box(spec['search_label'], spec['search_placeholder']), facets, date_fields(HUB_DATE_LABELS), hub_type_chips(groups, counts))
 
 
 # El JS compara con el último libro de cada autor o sello (data-published): «desde» = alguno desde esa fecha.
