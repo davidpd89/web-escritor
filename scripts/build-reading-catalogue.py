@@ -2932,8 +2932,14 @@ def format_box(b, compact=False, anchor=None, trial=True):
     if compact:
         return (f'<div class="catalogue-formats catalogue-formats--card" role="group" aria-label="Formatos y precios de {esc(display_title(b["titulo"]))} en Amazon">'
                 '<ul>' + ''.join(cells) + '</ul>' + trial_html + '</div>')
-    translations = idiomas_libro.en_ficha(b, book_tag(b, by_format))
-    return f'<section class="catalogue-formats" id="formatos" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + translations + '</section>'
+    return f'<section class="catalogue-formats" id="formatos" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
+
+
+def languages_box(b):
+    """Ediciones en otros idiomas, detrás de «Ver en Amazon»: con los 11 idiomas de «Coraline» el botón se salía de la
+    primera pantalla del móvil (918 px de 900, 26/12). La clase de los formatos le da el mismo aspecto que tenía dentro."""
+    html = idiomas_libro.en_ficha(b, book_tag(b, {o['formato']: o for o in purchase_formats(b)}))
+    return f'<section class="catalogue-formats" aria-label="Ediciones en otros idiomas">{html}</section>' if html else ''
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
@@ -4567,7 +4573,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # y añade el formato al que lleva, que la caja de formatos ya enseña.
     buy_text='Ver en Amazon'+(' · '+money(offer['precio_centimos']) if offer else '')
     buy_label=buy_text+(' · '+FORMATS[fmt] if (fmt:=primary_format(b)) else '')
-    buy=format_box(b, anchor=anchor)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_text)+' <span aria-hidden="true">↗</span></a>') if destination else '')
+    buy=format_box(b, anchor=anchor)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_text)+' <span aria-hidden="true">↗</span></a>') if destination else '')+languages_box(b)
     cover=image(b, sizes='(max-width: 700px) 32vw, 400px')
     amazon_href = amazon_destination(b)
     if amazon_href:
