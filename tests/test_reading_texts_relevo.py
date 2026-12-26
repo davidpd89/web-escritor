@@ -223,6 +223,29 @@ class Relevo(unittest.TestCase):
         with mock.patch.object(lotes, 'guardar'):
             self.assertIsNone(lotes.siguiente([]))
 
+    def test_tras_un_cambio_de_codigo_se_trabaja_con_el_relevo_anterior_mientras_llega_el_propio(self):
+        lotes = self.lotes('prestado')
+        self.preparar(lotes.out)
+        lotes.relevo = rt.Relevo(lotes.out, 'codigo-nuevo')
+        with mock.patch.object(rt, 'lanzar_preparador', return_value=mock.Mock(**{'poll.return_value': None})) as lanzar:
+            self.assertEqual(len(lotes.tomar()[0]), 3)  # da libros en el acto, sin esperar
+        self.assertEqual(lanzar.call_args.args[1], 'codigo-nuevo')  # y pide el suyo
+        viejo = lotes.relevo.gen
+        ruta = lotes.relevo.ruta.with_suffix('.json')
+        propio = ruta.with_name(f'codigo-nuevo-{viejo + 1}.json')
+        propio.write_text(json.dumps({**json.loads(ruta.read_text('utf-8')), 'codigo': 'codigo-nuevo', 'gen': viejo + 1}), encoding='utf-8')
+        propio.with_suffix('.jsonl').write_bytes(ruta.with_suffix('.jsonl').read_bytes())
+        self.assertTrue(lotes.relevo.mirar())
+        self.assertFalse(lotes.relevo.prestado())
+
+    def test_un_relevo_de_otro_codigo_y_viejo_no_se_presta(self):
+        out = self.dir / 'viejo'
+        self.preparar(out)
+        with mock.patch.object(rt, 'RELEVO_PRESTADO_S', -60):
+            relevo = rt.Relevo(out, 'codigo-nuevo')
+            self.assertFalse(relevo.mirar())
+            self.assertIsNone(relevo.actual)
+
     def test_un_solo_preparador_a_la_vez(self):
         out = self.dir / 'uno'
         (out / rt.RELEVO_DIR).mkdir(parents=True)
