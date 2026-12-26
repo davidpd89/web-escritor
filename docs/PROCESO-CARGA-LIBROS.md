@@ -122,6 +122,8 @@ De los libros relacionados solo se enlazan los que están en la web. Se añaden 
 
 Una carga que se corta deja sus libros guardados en una rama `automation/reading-datos-*`. La siguiente recoge todas las que haya, las junta en una y las publica en un solo viaje: comprobar el catálogo cuesta más de una hora, con 60 libros o con 700. Si un libro está en varias, vale el dato más reciente.
 
+Si una carga acaba aplazada (no le queda tiempo para la última vuelta), se relanza sola con sus datos guardados, también de día, dos veces como mucho.
+
 Si hay una carga esperando, los trabajos de autores y precios guardan lo suyo y le ceden el turno.
 
 La carga usa el código que había en main al empezar: un cambio posterior no la para.

@@ -152,6 +152,23 @@ class ReglasTest(unittest.TestCase):
         self.assertTrue(noche.toca_cadena(None, self.T, 0, 0, True)[0], 'lote recuperado encadena la consulta')
         self.assertFalse(noche.toca_cadena(None, dia, 0, 0, True)[0], 'de día tampoco con consulta pendiente')
 
+    def test_aplazada_con_datos_guardados_encadena_de_dia(self):
+        # 26/12, run 51978026376: 4.126 altas guardadas esperaban a la noche.
+        dia = datetime(2026, 12, 26, 20, 38, tzinfo=UTC)  # 21:38 Madrid
+        apunte = {'run': 1, 'intento': 1, 'motivo': 'manual', 'inicio': '2026-12-26T16:50:00+00:00',
+                  'fin': '2026-12-26T20:37:00+00:00', 'resultado': 'aplazado'}
+
+        def libro(*resultados):
+            base = noche.de_hoy(None, dia)
+            return {**base, 'intentos': [{**apunte, 'run': n, 'resultado': r} for n, r in enumerate(resultados)]}
+
+        self.assertTrue(noche.toca_cadena(libro('aplazado'), dia, 0, 1)[0])
+        self.assertTrue(noche.toca_cadena(libro('publicado', 'aplazado', 'aplazado'), dia, 0, 1)[0])
+        self.assertFalse(noche.toca_cadena(libro('aplazado', 'aplazado', 'aplazado'), dia, 0, 1)[0], 'sin bucles')
+        self.assertFalse(noche.toca_cadena(libro('aplazado'), dia, 5, 0)[0], 'sin datos guardados no')
+        self.assertFalse(noche.toca_cadena(libro('aplazado', 'publicado'), dia, 5, 1)[0], 'ya publicada')
+        self.assertFalse(noche.toca_cadena(libro('aplazado', 'fallido'), dia, 0, 1)[0])
+
     def test_juez_sin_libro_legible_carga(self):
         with unittest.mock.patch.object(noche, 'leer', side_effect=OSError('git')), \
                 unittest.mock.patch('sys.stdout') as out, unittest.mock.patch.dict('os.environ', {}, clear=False):
