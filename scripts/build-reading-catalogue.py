@@ -5357,8 +5357,10 @@ def author_about(b):
     """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Solo con
     texto propio del autor."""
     a = _author_by_name(author_records()).get(b['autores'][0]) if b.get('autores') else None
-    intro = ((AUTHOR_TEXTS.get(a['slug']) or {}).get('intro') or '').strip() if a else ''
-    if not intro or b['autores'][0] in COLLECTIVE_AUTHORS:
+    if a is None or a['nombre'] in COLLECTIVE_AUTHORS:
+        return ''
+    intro = ((AUTHOR_TEXTS.get(a['slug']) or {}).get('intro') or '').strip()
+    if not intro:
         return ''
     text = ' '.join(re.split(r'(?<=[.!?])\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
     return ('<section class="bk-caja bk-autor" aria-labelledby="sobre-autor">' + author_photo(a) + '<div><h2 id="sobre-autor">Sobre ' + esc(a['nombre']) + '</h2><p>' + esc(text)
