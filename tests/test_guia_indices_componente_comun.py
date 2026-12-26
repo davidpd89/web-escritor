@@ -10,7 +10,9 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 GUIA = (RAIZ / 'assets' / 'guia-web.js').read_text(encoding='utf-8')
 BUILD = (RAIZ / 'scripts' / 'build-reading-catalogue.py').read_text(encoding='utf-8')
-HUB = BUILD[BUILD.index('def render_hub_filters'):BUILD.index('def hub_facet_counts')] + BUILD[BUILD.index('def render_hub_index'):BUILD.index('def hub_facet_counts')]
+# 26/12: buscador, fechas, vistas y orden son piezas comunes con el catálogo (search_box … sort_select), que el índice llama.
+HUB = (BUILD[BUILD.index('def render_hub_filters'):BUILD.index('def hub_facet_counts')] + BUILD[BUILD.index('def render_hub_index'):BUILD.index('def hub_facet_counts')]
+       + BUILD[BUILD.index('def search_box'):BUILD.index('def filter_section')])
 # selector de la guía -> fragmento que render_hub_index tiene que emitir
 EMITE = {
     'header.catalogue-hero': 'catalogue-hero',

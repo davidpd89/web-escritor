@@ -3799,7 +3799,8 @@ def filter_panel(search, facets, controls, quick=''):
     # (reading-catalogue.js lo habilita con el resto en enableControls) o aparenta buscar y solo recarga la página.
     search = search.replace('<input ', f'<input form="{form_id}" disabled ')
     rail = ''.join(f'<button type="button" data-catalogue-unfold="{key}" aria-label="Abrir {label}" title="{label}">{icon}</button>'
-                   for key, label, icon in [('tipo', 'Tipo de libro', '☷'), ('gen', 'Género', '▤'), ('sub', 'Subgénero', '▥'), ('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato y precio', '€'), ('paginas', 'Páginas', '≡')]
+                   for key, label, icon in [('tipo', 'Tipo de libro', '☷'), ('gen', 'Género', '▤'), ('sub', 'Subgénero', '▥'), ('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato y precio', '€'), ('paginas', 'Páginas', '≡'),
+                                                 ('edad', 'Edad del lector', '◔'), ('epoca', 'Época', '⌛'), ('editorial', 'Grupo editorial', '⌂')]
                    if (f'data-facet-group="{key}"' in facets and f'data-facet-group="{key}" data-facet-offstage' not in facets) or f'data-panel-section="{key}"' in facets + controls)
     return ('<div class="catalogue-search-area">' + search + quick + '</div>'
             '<aside class="catalogue-sidebar">'
@@ -3813,6 +3814,36 @@ def filter_panel(search, facets, controls, quick=''):
             '</div></fieldset></form></aside>'
             '<div class="catalogue-mobile-tools"><button type="button" data-catalogue-mobile-sort disabled>Ordenar</button>'
             '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle disabled>Filtrar <span data-catalogue-refine-count></span></button></div>')
+
+
+def search_box(label, placeholder):
+    """Buscador del panel: el mismo en el catálogo, autores y sellos (rótulo solo para lectores de pantalla)."""
+    return (f'<label class="catalogue-search"><span class="sr-only">{label}</span><input type="search" name="q" data-filter="q" maxlength="200"'
+            f' autocomplete="off" placeholder="{placeholder}"></label>')
+
+
+DATE_LABELS = ('Publicado desde', 'Publicado hasta')
+
+
+def date_section(labels=DATE_LABELS):
+    """«Fecha de publicación» con desde y hasta. En autores y sellos el JS compara con su último libro
+    (catalogueRules.bounds lee data-published), así que el rótulo lo dice."""
+    dates = ''.join(f'<label>{label}<input type="date" name="{key}" data-filter="{key}" min="1000-01-01" max="2100-12-31"></label>'
+                    for key, label in zip(('desde', 'hasta'), labels))
+    return filter_section('fechas', 'Fecha de publicación', dates)
+
+
+def view_switch():
+    """Conmutador «Incluir próximamente» (20/12, David): alterna publicados ↔ todos y conserva los demás filtros. El mismo
+    en el catálogo, autores y sellos; «solo próximos» y «novedades» siguen como enlaces profundos (#estado=…)."""
+    return ('<a href="#estado=todos" role="switch" aria-checked="false" data-catalogue-view="todos" data-catalogue-toggle '
+            'title="Añade los libros que todavía no han salido"><span class="catalogue-views__switch" aria-hidden="true"></span>Incluir próximamente</a>')
+
+
+def sort_select(options, extra=''):
+    """«Ordenar por»: el mismo control en el catálogo, autores y sellos; cambian las opciones."""
+    return ('<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled>'
+            + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in options) + extra + '</select></label>')
 
 
 def filter_section(key, label, content, opened=False):
@@ -3831,7 +3862,7 @@ def price_fields():
 def render_filters(data, type_options, counts=None, show_only=(), categories=()):
     def select(key, label, options, extra=''):
         return f'<label><span class="sr-only">{label}</span><select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
-    search = '<label class="catalogue-search"><span class="sr-only">Buscar por título, autor o ISBN</span><input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="Buscar por título, autor o ISBN"></label>'
+    search = search_box('Buscar por título, autor o ISBN', 'Buscar por título, autor o ISBN')
     used = {r['categoria_id'] for r in data['libro_categorias']}
     facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts)
     for kind, label in TYPES.items():
@@ -3874,10 +3905,7 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     # El panel aprobado ordena tipo, género, formato y precio, páginas y fecha de publicación.
     controls = select('paginas', 'Páginas', [('', 'Cualquier extensión'), ('breve', 'Menos de 200 páginas'), ('media', 'De 200 a 399 páginas'), ('larga', 'De 400 a 599 páginas'), ('muy-larga', '600 páginas o más')])
     controls = filter_section('paginas', 'Páginas', controls)
-    dates = ''
-    for key,label in [('desde', 'Publicado desde'), ('hasta', 'Publicado hasta')]:
-        dates += f'<label>{label}<input type="date" name="{key}" data-filter="{key}" min="1000-01-01" max="2100-12-31"></label>'
-    controls += filter_section('fechas', 'Fecha de publicación', dates)
+    controls += date_section()
     # Con las rutas de Amazon el género se elige en el panel (tipo → género → subgénero): el botón «Filtrar por
     # género» sobraba entre el buscador y la fila de grupos (David, 22/12).
     quick_links = route_chips(counts, categories) if routes_on else show_only_bar(type_options, show_only)
@@ -4368,7 +4396,9 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     canonical = SITE + (FORMAT_PAGES[fmt]['url'] if fmt else catalogue_page_url(page_number))
     for i,b in enumerate(visible_books):
         cards.append(book_card(b, categories(data,b,index), anchor, i>1))
-    sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in PRICE_FILTER_FORMATS) + '<option value="valoracion_desc" data-sort-market="ratings" disabled hidden>Mejor valorados</option><option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
+    sort = sort_select([('editorial', 'Más recientes'), ('fecha_asc', 'Más antiguos'), ('paginas_asc', 'Páginas · menor a mayor'), ('paginas_desc', 'Páginas · mayor a menor')]
+                       + [(f'precio_{k}', f'{FORMATS[k]} · del más barato al más caro') for k in PRICE_FILTER_FORMATS],
+                       '<option value="valoracion_desc" data-sort-market="ratings" disabled hidden>Mejor valorados</option><option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option>')
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<select hidden aria-label="Vista del catálogo" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>'
     # Barra de vistas (20/12, David): un conmutador «Incluir próximamente» (role=switch sobre un enlace con hash: el JS
@@ -4378,8 +4408,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     # Kindle y Audiolibros (20/12, David): botones que filtran el catálogo por ese formato, igual que la casilla del panel;
     # sin JS son enlaces a su vista (/recomendaciones/kindle/, /audiolibros/), que es esa misma página ya filtrada.
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
-             '<a href="#estado=todos" role="switch" aria-checked="false" data-catalogue-view="todos" data-catalogue-toggle '
-             'title="Añade los libros que todavía no han salido"><span class="catalogue-views__switch" aria-hidden="true"></span>Incluir próximamente</a>'
+             + view_switch()
              + ''.join(f'<a class="catalogue-views__format" href="{"/recomendaciones/" if f == fmt else FORMAT_PAGES[f]["url"]}" role="button" aria-pressed="{"true" if f == fmt else "false"}" data-format-view="{f}" data-gc="vista-{FORMAT_PAGES[f]["slug"]}">{esc(FORMAT_PAGES[f]["name"])}</a>' for f in FORMAT_PAGES)
              + '</nav>' + ''.join(format_intro(f, fmt, audiolibro_de_muestra(books)) for f in FORMAT_PAGES))
     # Sin enlace «Ver los próximos»: la pestaña «Próximamente» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
@@ -7615,24 +7644,32 @@ def author_score(dates, anchor, count):
     return 35 * soon + 30 * fresh + 4 * min(count, 5)
 
 
+def hub_card(r, entity, base, cover, search, ficha, amazon_url, lines, extra_attrs=''):
+    """Tarjeta base de los índices de autores y sellos (26/12): atributos para el JS común, foto o portada, cuándo
+    salió o sale su libro, géneros, nombre, las líneas propias de cada tipo, «Ver ficha» y «Sus libros en Amazon»."""
+    bs, name = r['books'], entity['nombre']
+    attrs = (f'data-catalogue-book data-group="{" ".join(r["groups"])}" data-book-id="{esc(entity["slug"])}" data-categories="{esc(" ".join(r["categories"]))}" data-title="{esc(name)}"'
+             f' data-sort-name="{esc(name.casefold())}" data-score="{r["score"]}" data-search="{esc(search)}" data-books="{len(bs)}"'
+             + (f' data-dates="{" ".join(r["dates"])}"' if r['dates'] else '') + (f' data-published="{r["latest"]}"' if r['latest'] else '') + extra_attrs)
+    amazon = f'href="{esc(amazon_url)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
+    when = ('Próximo libro · ' + r['upcoming_label']) if r['upcoming'] else ('Último libro · ' + r['latest_label']) if r['latest'] else ''
+    genres = r['genres'][:2] if len(r['genres']) <= 2 else []
+    chips = ''.join(f'<li><a href="{base}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
+    if genres:
+        attrs += genre_attr(genres)
+    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)">{cover}</a>'
+            + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
+            + f'<h3><a {amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)">{esc(name)}</a></h3>'
+            + ''.join(lines)
+            + f'<a class="text-action catalogue-card__ficha" href="{ficha}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(name)} (se abre en otra pestaña)">Ver ficha</a>'
+            + f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(name)} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a></div></li>')
+
+
 def author_card(r, lazy=True):
     a, bs = r['a'], r['books']
     titles = ' '.join(b['titulo'] for b in bs)
     isbns = ' '.join(b['isbn13'] for b in bs if b.get('isbn13'))
     born = a.get('nacimiento', '')[:4]
-    attrs = (f'data-catalogue-book data-group="{" ".join(r["groups"])}" data-book-id="{esc(a["slug"])}" data-categories="{esc(" ".join(r["categories"]))}" data-title="{esc(a["nombre"])}"'
-             f' data-sort-name="{esc(a["nombre"].casefold())}" data-score="{r["score"]}" data-search="{esc(a["nombre"] + " " + titles + " " + isbns)}" data-books="{len(bs)}"'
-             + (f' data-dates="{" ".join(r["dates"])}"' if r['dates'] else '') + (f' data-published="{r["latest"]}"' if r['latest'] else '') + (f' data-born="{born}"' if born else ''))
-    destination = amazon_author_destination(a, bs)
-    amazon = f'href="{esc(destination)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
-    if r['upcoming']:
-        when = 'Próximo libro · ' + r['upcoming_label']
-    elif r['latest']:
-        when = 'Último libro · ' + r['latest_label']
-    else:
-        when = ''
-    genres = r['genres'][:2] if len(r['genres']) <= 2 else []
-    chips = ''.join(f'<li><a href="{AUTHORS_BASE}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
     bio = a.get('biografia_breve')
     if bio:
         description = first_sentence(bio)
@@ -7640,20 +7677,17 @@ def author_card(r, lazy=True):
         names = [g['nombre'].lower() for g in r['genres'][:2]]
         description = (a['nombre'] + (' escribió sobre todo ' if a.get('fallecimiento') else ' escribe sobre todo ') + ' y '.join(names) + '.') if names else ''
     life = life_line(a)
-    if genres:
-        attrs += genre_attr(genres)
-    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{author_photo(a, lazy)}</a>'
-            + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
-            + f'<h3><a {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{esc(a["nombre"])}</a></h3>'
-            + (f'<p class="catalogue-author-life">{esc(life)}</p>' if life else '')
-            + f'<p class="author-book-count"><strong>{len(bs)}</strong> {"libro" if len(bs) == 1 else "libros"} en el catálogo</p>'
-            + (f'<p class="catalogue-author">{esc(r["imprint"])}</p>' if r['imprint'] else '')
-            + (f'<p class="catalogue-card__description">{esc(description)}</p>' if description else '')
-            + f'<a class="text-action catalogue-card__ficha" href="{author_url(a)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(a["nombre"])} (se abre en otra pestaña)">Ver ficha</a>'
-            + f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(a["nombre"])} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a></div></li>')
+    lines = [(f'<p class="catalogue-author-life">{esc(life)}</p>' if life else ''),
+             f'<p class="author-book-count"><strong>{len(bs)}</strong> {"libro" if len(bs) == 1 else "libros"} en el catálogo</p>',
+             (f'<p class="catalogue-author">{esc(r["imprint"])}</p>' if r['imprint'] else ''),
+             (f'<p class="catalogue-card__description">{esc(description)}</p>' if description else '')]
+    return hub_card(r, a, AUTHORS_BASE, author_photo(a, lazy), a['nombre'] + ' ' + titles + ' ' + isbns, author_url(a), amazon_author_destination(a, bs), lines,
+                    f' data-born="{born}"' if born else '')
 
 
 AUTHOR_HUB_SORTS = (('editorial', 'Último libro · más reciente primero'), ('destacados', 'Destacados · próximos y novedades'), ('nombre', 'Nombre · A–Z'))
+# Tamaño del catálogo (26/12): «libros_desc» ya lo ordena el JS (data-books); sirve a autores y a sellos.
+HUB_SIZE_SORTS = (('libros_desc', 'Libros en el catálogo · de más a menos'),)
 AUTHOR_BIRTH_SORTS = (('nacimiento_asc', 'Nacimiento · del más antiguo al más reciente'), ('nacimiento_desc', 'Nacimiento · del más reciente al más antiguo'))
 
 
@@ -7667,7 +7701,8 @@ def render_author_filters(data, rows, counts):
 def render_hub_filters(data, rows, counts, spec):
     used = {v for r in rows for v in r['categories']}
     groups = {g for r in rows for g in r['groups']}
-    facets = facet_group('grupo', 'Tipo que escribe' if spec['key'] == 'autores' else 'Tipo de libro', group_options(groups), True, counts)
+    # Plegadas como en el catálogo (26/12): antes «Tipo de libro» salía abierto y empujaba el resto del panel.
+    facets = facet_group('grupo', 'Tipo que escribe' if spec['key'] == 'autores' else 'Tipo de libro', group_options(groups), counts=counts)
     for kind in (kind for kind in PUBLIC_TYPES if kind != 'edad'):
         choices = sorted({c['id']: c for r in rows for c in r['genres']}.values(), key=lambda c: genre_sort_key(c['nombre']))
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if NO_VALUE[kind]['id'] in used else [])
@@ -7688,9 +7723,11 @@ def render_hub_filters(data, rows, counts, spec):
                     key=lambda s: (-counts[('editorial', 'editorial-' + s)], labels[s].casefold(), s))
     if len(owners) > 1:
         facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + s, labels[s]) for s in owners], counts=counts)
-    controls = '<label>Con algún libro publicado desde<input type="date" name="desde" data-filter="desde" min="1000-01-01" max="2100-12-31"></label>'
-    search = '<label class="catalogue-search">' + spec['search_label'] + '<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="' + spec['search_placeholder'] + '"></label>'
-    return filter_panel(search, facets, filter_section('fechas', 'Fecha de publicación', controls))
+    return filter_panel(search_box(spec['search_label'], spec['search_placeholder']), facets, date_section(HUB_DATE_LABELS))
+
+
+# El JS compara con el último libro de cada autor o sello (data-published): «desde» = alguno desde esa fecha.
+HUB_DATE_LABELS = ('Con algún libro publicado desde', 'Último libro publicado hasta')
 
 
 def authors_page_url(number):
@@ -7777,12 +7814,11 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     # P10-12: los índices se manejan y se ven como el catálogo: mismo control de orden y mismas vistas (barra de enlaces
     # con un select oculto que las sigue). Cambian las opciones, no el manejo. La pestaña «Próximamente» sustituye al
     # enlace «Ver … con próximos lanzamientos», que el JS ya ocultaba cuando hay barra de vistas.
-    sort = ('<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled>' + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in spec['sorts'](rows)) + '</select></label>') if first else ''
-    show = ('<select hidden aria-label="Vista de ' + nounn + '" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Con libros publicados</option><option value="publicados">Solo con libros publicados</option><option value="proximos" id="estado=proximos">Con próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>') if first else ''
-    views = ('<nav class="catalogue-views" aria-label="Vistas de ' + nounn + '" data-catalogue-views>'
-             '<a href="#" data-catalogue-view="publicados" aria-current="true" title="Con libros ya publicados">Ya publicados</a>'
-             + ('<a href="#estado=proximos" data-catalogue-view="proximos" title="Con próximos lanzamientos">Próximamente</a>' if any(r['upcoming'] for r in rows) else '')
-             + '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>') if first else ''
+    sort = sort_select(spec['sorts'](rows) + HUB_SIZE_SORTS) if first else ''
+    show = ('<select hidden aria-label="Vista de ' + nounn + '" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Con libros publicados</option><option value="publicados">Solo con libros publicados</option><option value="novedades" id="estado=novedades">Con novedades · 7 días</option><option value="proximos" id="estado=proximos">Con próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>') if first else ''
+    # Las vistas son las del catálogo (26/12): el conmutador «Incluir próximamente» en vez de tres pestañas propias.
+    # «Solo próximos» y «novedades» siguen en el select oculto (#estado=proximos, #estado=novedades).
+    views = ('<nav class="catalogue-views" aria-label="Vistas de ' + nounn + '" data-catalogue-views>' + view_switch() + '</nav>') if first and any(r['upcoming'] for r in rows) else ''
     static_count = hub_static_count(rows, noun1, nounn, first, offset, len(visible))
     catalogue = ('<section class="catalogue-section" id="catalogo" aria-label="Buscar ' + nounn + '"><div class="' + ('catalogue-layout' if first else 'catalogue-static-layout') + '">' + filters
                  + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>' + spec['h2'] + '</h2>' + views + '<div class="catalogue-results-controls">' + show + sort + '</div>'
@@ -7849,27 +7885,14 @@ def publisher_card(r, lazy=True):
     searchable = bs[:PUBLISHER_SEARCH_BOOKS]
     titles = ' '.join(b['titulo'] for b in searchable)
     isbns = ' '.join(b['isbn13'] for b in searchable if b.get('isbn13'))
-    attrs = (f'data-catalogue-book data-group="{" ".join(r["groups"])}" data-book-id="{esc(p["slug"])}" data-categories="{esc(" ".join(r["categories"]))}" data-title="{esc(p["nombre"])}"'
-             f' data-sort-name="{esc(p["nombre"].casefold())}" data-score="{r["score"]}" data-search="{esc(p["nombre"] + " " + r["owner"] + " " + titles + " " + isbns)}" data-books="{len(bs)}"'
-             + (f' data-dates="{" ".join(r["dates"])}"' if r['dates'] else '') + (f' data-published="{r["latest"]}"' if r['latest'] else ''))
-    destination = publisher_amazon_destination(p)
-    amazon = f'href="{esc(destination)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
-    when = ('Próximo libro · ' + r['upcoming_label']) if r['upcoming'] else ('Último libro · ' + r['latest_label']) if r['latest'] else ''
-    genres = r['genres'][:2] if len(r['genres']) <= 2 else []
-    chips = ''.join(f'<li><a href="{PUBLISHERS_BASE}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
-    if genres:
-        attrs += genre_attr(genres)
     count = len(bs)
     owner = '' if r['owner'] == 'Sellos independientes' else r['owner']
     names = r['authors']
-    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{image(star, lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(star["titulo"]))}</a>'
-            + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
-            + f'<h3><a {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{esc(p["nombre"])}</a></h3>'
-            + f'<p class="author-book-count"><strong>{count}</strong> {"libro" if count == 1 else "libros"} en el catálogo · {names} {"autor" if names == 1 else "autores"}</p>'
-            + (f'<p class="catalogue-author">{esc(owner)}</p>' if owner else '<p class="catalogue-author">Sello independiente</p>')
-            + f'<p class="catalogue-card__description">{esc(", ".join(display_title(b["titulo"]) for b in bs[:2]))}{"…" if count > 2 else ""}</p>'
-            + f'<a class="text-action catalogue-card__ficha" href="{publisher_url(p)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(p["nombre"])} (se abre en otra pestaña)">Ver ficha</a>'
-            + f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(p["nombre"])} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a></div></li>')
+    lines = [f'<p class="author-book-count"><strong>{count}</strong> {"libro" if count == 1 else "libros"} en el catálogo · {names} {"autor" if names == 1 else "autores"}</p>',
+             (f'<p class="catalogue-author">{esc(owner)}</p>' if owner else '<p class="catalogue-author">Sello independiente</p>'),
+             f'<p class="catalogue-card__description">{esc(", ".join(display_title(b["titulo"]) for b in bs[:2]))}{"…" if count > 2 else ""}</p>']
+    cover = image(star, lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(star["titulo"]))
+    return hub_card(r, p, PUBLISHERS_BASE, cover, p['nombre'] + ' ' + r['owner'] + ' ' + titles + ' ' + isbns, publisher_url(p), publisher_amazon_destination(p), lines)
 
 
 def publisher_hub_spec():

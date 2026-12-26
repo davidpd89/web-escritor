@@ -52,9 +52,11 @@ class IndicesComponenteComunTests(unittest.TestCase):
                  'p': {'slug': 'sello', 'nombre': 'Sello', 'grupo': 'Sello'}}]
         spec = BRC.publisher_hub_spec()
         card = BRC.publisher_card.__code__
-        self.assertIn('catalogue-card', body('publisher_card'))
-        self.assertIn('data-catalogue-book', body('publisher_card'))
-        self.assertIn('data-catalogue-book', body('author_card'))
+        # 26/12: las dos tarjetas delegan en hub_card, que pinta la caja común.
+        self.assertIn('catalogue-card', body('hub_card'))
+        self.assertIn('data-catalogue-book', body('hub_card'))
+        for name in ('author_card', 'publisher_card'):
+            self.assertIn('hub_card(', body(name), name)
         for key in ('base', 'noun_one', 'noun_many', 'card', 'sorts', 'schema_item', 'search_label', 'min_owners'):
             self.assertIn(key, spec)
             self.assertIn(key, BRC.author_hub_spec())
@@ -121,6 +123,52 @@ class IndicesComponenteComunTests(unittest.TestCase):
         self.assertIn('size = CATALOGUE_PAGE_SIZE', body('render_hub_index'))
         self.assertNotIn('page_size', {**BRC.publisher_hub_spec(), **BRC.author_hub_spec()})
         self.assertLessEqual(BRC.PUBLISHER_SEARCH_BOOKS, 50, 'el texto de búsqueda por sello debe seguir acotado (935 KB con todos los ISBN)')
+
+
+class PiezasComunesConElCatalogoTests(unittest.TestCase):
+    """26/12 (encargo de David «catálogo, autores y editoriales iguales»): buscador, fechas, vistas, orden y tarjeta base
+    salen de UNA función para los tres listados. Si un índice vuelve a escribir su propia copia, falla aquí."""
+    ROWS = [{'categories': ['novela', 'siglo-19', 'siglo-20', 'editorial-a', 'editorial-b'], 'groups': ['novela'], 'owners': ['A', 'B'],
+             'dates': ['2020-01-01'], 'latest': '2020-01-01', 'genres': [],
+             'pairs': [('editorial', 'editorial-a'), ('editorial', 'editorial-b'), ('epoca', 'siglo-19'), ('epoca', 'siglo-20')]}] * 6
+
+    def test_catalogo_e_indices_llaman_a_las_mismas_piezas(self):
+        for name in ('render_filters', 'render_hub_filters'):
+            self.assertIn('search_box(', body(name), name)
+            self.assertIn('date_section(', body(name), name)
+            self.assertNotIn('type="search"', body(name), f'{name}: el buscador es search_box, no una copia')
+            self.assertNotIn('type="date"', body(name), f'{name}: las fechas son date_section, no una copia')
+        for name in ('render_hub', 'render_hub_index'):
+            self.assertIn('view_switch()', body(name), name)
+            self.assertIn('sort_select(', body(name), name)
+            self.assertNotIn('<select name="orden"', body(name), f'{name}: el orden es sort_select, no una copia')
+
+    def test_la_tarjeta_base_de_autores_y_sellos_es_una(self):
+        for name in ('author_card', 'publisher_card'):
+            self.assertIn('hub_card(', body(name), name)
+            self.assertNotIn('catalogue-card__ficha', body(name), f'{name}: «Ver ficha» lo pinta hub_card')
+            self.assertNotIn('rel="sponsored', body(name), f'{name}: el enlace de Amazon lo pinta hub_card')
+        self.assertIn('rel="sponsored nofollow noopener noreferrer"', body('hub_card'))
+
+    def test_panel_de_indices_como_el_del_catalogo(self):
+        data = {'categorias': []}
+        for spec in (BRC.author_hub_spec(), BRC.publisher_hub_spec()):
+            html = BRC.render_hub_filters(data, self.ROWS, BRC.hub_facet_counts(self.ROWS), spec)
+            # Secciones plegadas al entrar, como en el catálogo.
+            self.assertNotRegex(html, r'<details class="catalogue-facet"[^>]* open[ >]', spec['key'])
+            # Buscador con el rótulo solo para lectores de pantalla, como el del catálogo.
+            self.assertIn(f'<span class="sr-only">{spec["search_label"]}</span>', html)
+            # Desde y hasta, como el catálogo (el JS ya filtra los dos con data-published).
+            self.assertIn('data-filter="desde"', html)
+            self.assertIn('data-filter="hasta"', html)
+            # Cada sección visible tiene su icono en el riel plegado.
+            for key in re.findall(r'data-facet-group="([a-z]+)"', html):
+                self.assertIn(f'data-catalogue-unfold="{key}"', html, f'{spec["key"]}: sin icono para {key}')
+
+    def test_orden_por_tamano_lo_entiende_el_js(self):
+        js = (ROOT / 'assets' / 'reading-catalogue.js').read_text(encoding='utf-8')
+        for value, _label in BRC.HUB_SIZE_SORTS:
+            self.assertIn(f"case '{value}'", js, value)
 
 
 if __name__ == '__main__':
