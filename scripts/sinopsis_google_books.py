@@ -20,7 +20,7 @@ from urllib.request import Request, urlopen
 
 import fecha_cercana
 from reading_editorial_sources import editorial_excerpt, editorial_synopsis
-from reading_sinopsis_idioma import cola_traducida
+from reading_sinopsis_idioma import sin_cola
 
 API = 'https://www.googleapis.com/books/v1/volumes'
 REINTENTO_DIAS = 2
@@ -58,8 +58,7 @@ def volumen_del_isbn(respuesta, isbn):
 
 def sinopsis_de(texto):
     """(breve, completa) válidas para el builder, o None; mismos limpiadores que la ficha editorial."""
-    if (corte := cola_traducida(texto)) is not None:  # «…una verdadera joya.» + aviso legal en inglés del facsímil
-        texto = texto[:corte].rstrip()
+    texto = sin_cola(texto)  # «…una verdadera joya.» + aviso legal en inglés del facsímil
     completa = editorial_synopsis(texto) if texto else ''
     completa = completa if isinstance(completa, str) else '\n\n'.join(completa or [])
     if not 60 <= len(completa) <= 4500:

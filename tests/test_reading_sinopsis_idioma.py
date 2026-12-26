@@ -138,6 +138,7 @@ class EdicionEnOtraLengua(unittest.TestCase):
         self.assertIsNone(idioma.cola_traducida(f'{en}\n\n{en2}'), 'sin castellano delante no hay nada que salvar')
         from sinopsis_google_books import sinopsis_de
         self.assertEqual(sinopsis_de(texto)[1], es)
+        self.assertEqual(sinopsis_de(f'{es[:-1]}\n\n{en}')[1], es, 'sin punto final, pero con otro párrafo detrás: entera')
 
     def test_la_traduccion_delante_deja_solo_el_castellano(self):
         """26/12: «Artefactos mágicos» enseñaba la sinopsis inglesa delante de la española."""

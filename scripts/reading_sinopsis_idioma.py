@@ -128,6 +128,16 @@ def cola_traducida(texto):
     return _parrafos_ajenos(texto)
 
 
+def sin_cola(texto):
+    """El texto sin la traducción de detrás; igual si no la lleva. Si le faltaba el punto final se le pone: detrás venía otro
+    párrafo, así que la frase estaba entera (sin él, el contrato la daba por cortada y se perdía: 15 libros, 26/12)."""
+    corte = cola_traducida(texto)
+    if corte is None:
+        return texto
+    texto = texto[:corte].rstrip()
+    return texto + '.' if texto and texto[-1].isalnum() else texto
+
+
 def cabeza_traducida(texto):
     """Posición donde empieza el castellano si delante va su traducción y una raya («Magical Artifacts… ___ ¿Y si los
     grandes mitos…», 26/12); None si no la hay."""
@@ -294,9 +304,8 @@ def repara_sinopsis_idioma(book, ctx=None):
         if (inicio := cabeza_traducida(book.get(campo))) is not None:
             book[campo] = book[campo][inicio:].lstrip()
             retirados += 1
-        corte = cola_traducida(book.get(campo))
-        if corte is not None:
-            book[campo] = book[campo][:corte].rstrip()
+        if cola_traducida(book.get(campo)) is not None:
+            book[campo] = sin_cola(book[campo])
             if not book[campo]:
                 del book[campo]
             retirados += 1
