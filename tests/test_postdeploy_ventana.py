@@ -77,6 +77,18 @@ class LogicaVentana(unittest.TestCase):
         runs = [self._run(1, self.HOY, 'skipped'), self._run(2, self.HOY, 'cancelled'), self._run(3, self.HOY, None)]
         self.assertTrue(ventana.decidir('schedule', runs, self.HOY)[0])
 
+    def test_audita_lo_publicado_y_no_la_punta_de_main(self):
+        runs = [{'conclusion': 'success', 'head_sha': 'viejo', 'created_at': '2026-12-26T08:00:00Z'},
+                {'conclusion': 'success', 'head_sha': 'publicado', 'created_at': '2026-12-26T10:00:00Z'},
+                {'conclusion': None, 'head_sha': 'desplegando', 'created_at': '2026-12-26T10:30:00Z'}]
+        self.assertEqual((ventana.publicado(runs), ventana.publicado(runs[2:])), ('publicado', ''))
+        yml = (ROOT / '.github/workflows/postdeploy-deep-audit.yml').read_text(encoding='utf-8')
+        trabajos = [_job(yml, n) for n in re.findall(r'^  ([\w-]+):\n', yml.split('\njobs:', 1)[1], re.M)]
+        usan = [j for j in trabajos if 'needs.ventana.outputs.sha || github.sha' in j]
+        self.assertGreaterEqual(len(usan), 5)
+        for job in usan:  # sin depender de ella directamente, el dato llega vacío
+            self.assertRegex(job, r'needs: (ventana\n|\[ventana, )')
+
     def test_no_se_cuenta_a_si_mismo(self):
         self.assertTrue(ventana.decidir('schedule', [self._run(7, self.HOY, 'success')], self.HOY, run_actual=7)[0])
 

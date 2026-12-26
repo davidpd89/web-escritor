@@ -39,6 +39,7 @@ jobs:
       actions: read
     outputs:
       correr: ${{ steps.decidir.outputs.correr }}
+      sha: ${{ steps.decidir.outputs.sha }}  # el commit publicado, no la punta de main
     steps:
       - name: Checkout script
         uses: actions/checkout@v7
@@ -327,7 +328,7 @@ jobs:
     timeout-minutes: ${{ github.event_name == 'workflow_run' && 45 || 170 }}
     env:
       SITE_BASE_URL: https://davidportodiaz.com
-      EXPECTED_RELEASE_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      EXPECTED_RELEASE_SHA: ${{ needs.ventana.outputs.sha || github.sha }}
       AUDIT_SCOPE: ${{ github.event_name == 'workflow_run' && 'muestra' || 'completo' }}
     steps:
       - name: Checkout audited release
@@ -338,7 +339,7 @@ jobs:
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          ref: ${{ needs.ventana.outputs.sha || github.sha }}
 
       # Desde R4-4 el despliegue rehace lo generado con el día de Madrid (CATALOGO_HOY): el árbol del commit no
       # es lo publicado. Se lee el día del despliegue en /version.json y se reconstruye igual que deploy-pages.
@@ -415,12 +416,12 @@ jobs:
       (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') ||
       github.event_name == 'schedule' ||
       github.event_name == 'workflow_dispatch'
-    needs: production-parity
+    needs: [ventana, production-parity]
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
       SITE_BASE_URL: https://davidportodiaz.com
-      EXPECTED_RELEASE_SHA: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
+      EXPECTED_RELEASE_SHA: ${{ needs.ventana.outputs.sha || github.sha }}
     steps:
       - name: Checkout audited release
         uses: actions/checkout@v7
@@ -455,7 +456,7 @@ jobs:
         run: node qa/production-pagefind-coverage.mjs
 
   adaptive-formats:
-    needs: production-parity
+    needs: [ventana, production-parity]
     # Auditoría pesada de formatos: solo nocturna o manual, no tras cada deploy.
     if: >-
       always() && needs.production-parity.result == 'success' &&
@@ -464,7 +465,7 @@ jobs:
     timeout-minutes: 40
     env:
       SITE_BASE_URL: https://davidportodiaz.com
-      EXPECTED_RELEASE_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      EXPECTED_RELEASE_SHA: ${{ needs.ventana.outputs.sha || github.sha }}
     steps:
       - name: Checkout audited release
         uses: actions/checkout@v7
@@ -474,7 +475,7 @@ jobs:
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          ref: ${{ needs.ventana.outputs.sha || github.sha }}
 
       - name: Set up Node
         uses: actions/setup-node@v7
@@ -552,7 +553,7 @@ jobs:
 
   rotating-production-sample:
     name: rotating-production-sample
-    needs: production-parity
+    needs: [ventana, production-parity]
     # Muestra rotativa: solo nocturna o manual; tras cada deploy repetía la muestra sin libros nuevos.
     if: >-
       always() && needs.production-parity.result == 'success' &&
@@ -561,7 +562,7 @@ jobs:
     timeout-minutes: 30
     env:
       SITE_BASE_URL: https://davidportodiaz.com
-      EXPECTED_RELEASE_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      EXPECTED_RELEASE_SHA: ${{ needs.ventana.outputs.sha || github.sha }}
     steps:
       - name: Checkout audited release
         uses: actions/checkout@v7
@@ -571,7 +572,7 @@ jobs:
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          ref: ${{ needs.ventana.outputs.sha || github.sha }}
 
       - name: Set up Node
         uses: actions/setup-node@v7
@@ -610,7 +611,7 @@ jobs:
 
   rotating-cross-engine-production:
     name: rotating-cross-engine-production
-    needs: production-parity
+    needs: [ventana, production-parity]
     # Muestra rotativa: solo nocturna o manual; tras cada deploy repetía la muestra sin libros nuevos.
     if: >-
       always() && needs.production-parity.result == 'success' &&
@@ -619,7 +620,7 @@ jobs:
     timeout-minutes: 30
     env:
       SITE_BASE_URL: https://davidportodiaz.com
-      EXPECTED_RELEASE_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      EXPECTED_RELEASE_SHA: ${{ needs.ventana.outputs.sha || github.sha }}
     steps:
       - name: Checkout audited release
         uses: actions/checkout@v7
@@ -629,7 +630,7 @@ jobs:
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          ref: ${{ needs.ventana.outputs.sha || github.sha }}
 
       - name: Set up Node
         uses: actions/setup-node@v7

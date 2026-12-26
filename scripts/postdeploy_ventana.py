@@ -6,7 +6,11 @@ cron: el nocturno y uno de respaldo. Este script decide en un job de segundos si
 solo si hoy (UTC) no hay ya una auditoría que haya llegado a correr production-parity (success o failure;
 skipped y cancelled no cuentan). workflow_dispatch siempre audita.
 
-Escribe «correr=true|false» en $GITHUB_OUTPUT (o en stdout sin Actions).
+Dice también qué commit auditar: el último desplegado con éxito (`publicado`). Con la punta de main, si se había
+fusionado algo hacía un rato, la auditoría esperaba 5 min un despliegue en marcha, salía en rojo y contaba como hecha
+(24, 25 y 26/12).
+
+Escribe «correr=true|false» y «sha=<commit>» en $GITHUB_OUTPUT (o en stdout sin Actions).
 """
 from __future__ import annotations
 
@@ -22,6 +26,7 @@ import gh_listas  # noqa: E402
 
 WORKFLOW = 'postdeploy-deep-audit.yml'
 JOB_CLAVE = 'production-parity'
+DESPLIEGUE = 'deploy-pages.yml'
 TERMINADAS = {'success', 'failure'}
 
 
@@ -48,6 +53,12 @@ def decidir(evento: str, runs: list[dict], hoy: str, run_actual: int | None = No
     if previo is not None:
         return False, f'ya hay auditoría completa hoy ({hoy}): run {previo}'
     return True, f'sin auditoría completa hoy ({hoy})'
+
+
+def publicado(runs: list[dict]) -> str:
+    """Commit del despliegue terminado con éxito más reciente, o '' (entonces, la punta de main)."""
+    buenos = [r for r in runs if r.get('conclusion') == 'success' and r.get('head_sha')]
+    return max(buenos, key=lambda r: str(r.get('created_at')), default={}).get('head_sha', '')
 
 
 def _gh_json(ruta: str) -> dict:
@@ -81,7 +92,13 @@ def main() -> int:
     actual = os.environ.get('GITHUB_RUN_ID')
     correr, motivo = decidir(evento, runs, hoy, int(actual) if actual else None)
     print(motivo)
-    linea = f'correr={"true" if correr else "false"}\n'
+    try:
+        repo = os.environ['GITHUB_REPOSITORY']
+        sha = publicado(_gh_json(f'repos/{repo}/actions/workflows/{DESPLIEGUE}/runs?branch=main&status=success&per_page=10')['workflow_runs'])
+    except (subprocess.CalledProcessError, KeyError, json.JSONDecodeError) as exc:
+        print(f'::warning::No se sabe qué commit está publicado ({exc}); se audita la punta de main.')
+        sha = ''
+    linea = f'correr={"true" if correr else "false"}\nsha={sha}\n'
     destino = os.environ.get('GITHUB_OUTPUT')
     if destino:
         with open(destino, 'a', encoding='utf-8') as fh:
