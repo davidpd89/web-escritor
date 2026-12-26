@@ -14,7 +14,8 @@ Solo añade datos verificables y nunca pisa lo que ya hay:
   las imágenes no engordan este repositorio.
 
 La carga nocturna lo llama cada noche (`run`, con plazo): los autores nuevos, los pendientes de foto y los que
-Wikidata no conocía hace `RECHECK_DAYS` días se completan solos.
+Wikidata no conocía hace `RECHECK_DAYS` días se completan solos. La identidad se decide por lotes (una consulta SPARQL
+por `LOTE` nombres, `candidatos_lote`); la búsqueda de uno en uno queda para los que el lote no encuentra.
 
 Uso: python scripts/enrich-reading-authors.py [--limite N] [--solo slug,slug] [--sin-fotos] [--subir] [--segundos N]
 """
@@ -84,14 +85,20 @@ def norm(text: str) -> str:
     return re.sub(r'[^a-z0-9]+', ' ', text).strip()
 
 
-def fetch(url: str, timeout: int, read):
+# Lo que cuesta la pasada (26/12, medido en local con 30 autores nuevos y el método de uno en uno: 2,6 peticiones
+# por autor, un 429 cada ~11 peticiones con Retry-After de ~56 s: 359 de 384 s fueron espera, 12,8 s por autor).
+CONTADOR = {'peticiones': 0, 'esperas_429': 0, 'espera_429_s': 0}
+
+
+def fetch(url: str, timeout: int, read, *, data: bytes | None = None, headers: dict | None = None):
     """Una petición en serie con reintentos: ante red caída o 429 espera lo que pida el servidor (Retry-After) o un
     plazo creciente. Es el único freno: sin él, una pasada sin pausa fija acabaría en errores por autor.
     Un 4xx distinto de 408/429 es permanente y sale sin reintentar; un Retry-After mayor que MAX_RETRY_AFTER no se
     adelanta: el error sube y el autor queda para la próxima pasada (CodeRabbit, #1863)."""
     for attempt in range(4):
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, **(headers or {})})
+            CONTADOR['peticiones'] += 1
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return read(resp)
         except Exception as exc:  # noqa: BLE001 - red, 5xx, 408 o 429: se reintenta
@@ -102,6 +109,9 @@ def fetch(url: str, timeout: int, read):
             if wait and str(wait).isdigit():
                 if int(wait) > MAX_RETRY_AFTER:
                     raise
+                if code == 429:
+                    CONTADOR['esperas_429'] += 1
+                    CONTADOR['espera_429_s'] += int(wait)
                 time.sleep(int(wait))
             else:
                 time.sleep(10 * (attempt + 1))
@@ -125,6 +135,67 @@ def search(name: str) -> list[str]:
         ids += [hit['id'] for hit in data.get('search', []) if hit['id'] not in ids]
         time.sleep(PAUSE)
     return ids
+
+
+# Búsqueda por lotes (26/12): una consulta SPARQL con LOTE nombres decide de una vez lo que antes costaba 2-3
+# peticiones y casi 13 s por autor (run 51832251393: 104 de 24.586 pendientes en 34 min). Busca humanos (P31 Q5) cuya
+# etiqueta o alias en es, en, ca o mul es exactamente el nombre; choose() elige entre ellos con las mismas reglas.
+SPARQL = 'https://query.wikidata.org/sparql'
+LOTE = 100  # nombres por consulta: 50 tardaban 1,6 s y 200, 20 s (medido el 26/12)
+LOTE_IDIOMAS = ('es', 'en', 'ca', 'mul')
+
+
+PARTICULAS = re.compile(r'(?<=\S )(De|Del|La|Las|Los|Du|Da|Di|Do|Dos|Das|Van|Von|Der|Den|Le|Y|E)(?= \S)')
+
+
+def variantes(nombre: str) -> list[str]:
+    """El nombre tal cual y las formas que la etiqueta exacta suele llevar distintas: sin tildes («Fernando Trias de
+    Bes»), con las iniciales juntas o separadas («J.R.R. Tolkien» / «J. R. R. Tolkien»), con las partículas en
+    minúscula («Daphne Du Maurier» / «Daphne du Maurier») y, si viene en mayúsculas, en forma de nombre («PEYO»)."""
+    base = re.sub(r'\s+', ' ', nombre or '').strip()
+    out = [base] if base else []
+    sin_tildes = ''.join(c for c in unicodedata.normalize('NFKD', base) if not unicodedata.combining(c))
+    juntas = re.sub(r'\b([A-Z])\. (?=[A-Z]\.)', r'\1.', base)
+    sueltas = re.sub(r'\b([A-Z])\.(?=[A-Z])', r'\1. ', base)
+    particulas = PARTICULAS.sub(lambda m: m[1].lower(), base)
+    nombre_propio = base.title() if base.isupper() else ''
+    for forma in (sin_tildes, juntas, sueltas, particulas, nombre_propio):
+        if forma and forma not in out:
+            out.append(forma)
+    return out
+
+
+def literal(texto: str) -> str:
+    return '"' + texto.replace('\\', '\\\\').replace('"', '\\"').replace('\n', ' ').replace('\r', ' ') + '"'
+
+
+def candidatos_lote(nombres: list[str]) -> dict[str, list[str]]:
+    """{nombre: [QID...]} de los humanos con ese nombre exacto (o una de sus variantes) como etiqueta o alias, para
+    todos los nombres (lista vacía si no hay ninguno). Un solo hilo, con el mismo `fetch` (Retry-After) y la misma
+    identificación genérica. Si el servicio falla, el error sube y esos autores van a la búsqueda de uno en uno."""
+    por_texto: dict[str, set[str]] = {}
+    for nombre in nombres:
+        for forma in variantes(nombre):
+            por_texto.setdefault(forma, set()).add(nombre)
+    if not por_texto:
+        return {nombre: [] for nombre in nombres}
+    vals = ' '.join(f'{literal(forma)}@{lang}' for forma in por_texto for lang in LOTE_IDIOMAS)
+    query = ('SELECT DISTINCT ?n ?item WHERE { VALUES ?n { ' + vals + ' } '
+             '?item rdfs:label|skos:altLabel ?n . ?item wdt:P31 wd:Q5 . }')
+    data = fetch(SPARQL, 90, json.load, data=urllib.parse.urlencode({'query': query}).encode(),
+                 headers={'Accept': 'application/sparql-results+json',
+                          'Content-Type': 'application/x-www-form-urlencoded'})
+    if not isinstance(data, dict) or not isinstance(data.get('results', {}).get('bindings'), list):
+        raise ValueError('respuesta SPARQL sin resultados')
+    out: dict[str, list[str]] = {nombre: [] for nombre in nombres}
+    for fila in data['results']['bindings']:
+        qid = str(fila.get('item', {}).get('value', '')).rsplit('/', 1)[-1]
+        if not re.fullmatch(r'Q\d+', qid):
+            continue
+        for nombre in por_texto.get(fila.get('n', {}).get('value', ''), ()):
+            if qid not in out[nombre]:
+                out[nombre].append(qid)
+    return out
 
 
 # «mul» es la etiqueta común a todos los idiomas: Wikidata está quitando las etiquetas por idioma que la repiten
@@ -453,13 +524,30 @@ def same_person(entity: dict, titles) -> bool:
     return bool(keys & works(entity['id']))
 
 
-def titles_by_author(root: Path) -> dict:
+def catalogo_por_autor(root: Path, today: dt.date) -> dict:
+    """{nombre normalizado: {'titulos', 'publicados', 'proximos'}}: los títulos reconocen al autor en su Wikipedia y las
+    cifras ordenan la pasada (un libro en borrador o con fecha futura es una novedad próxima)."""
     path, out = root / 'data/reading-catalogue.json', {}
     if catalogue_store.exists(path):
         for book in catalogue_store.load(path).get('libros', []):
+            proximo = book.get('estado') != 'publicado' or str(book.get('fecha_publicacion') or '') > today.isoformat()
             for name in book.get('autores') or []:
-                out.setdefault(norm(name), []).append(book.get('titulo', ''))
+                fila = out.setdefault(norm(name), {'titulos': [], 'publicados': 0, 'proximos': 0})
+                fila['titulos'].append(book.get('titulo', ''))
+                fila['proximos' if proximo else 'publicados'] += 1
     return out
+
+
+def titles_by_author(root: Path) -> dict:
+    return {key: fila['titulos'] for key, fila in catalogo_por_autor(root, dt.date.today()).items()}
+
+
+def prioridad(author: dict, entry: dict | None, catalogo: dict) -> tuple:
+    """Orden de la pasada: primero quien tiene novedades próximas, luego quien tiene más libros publicados; a igualdad,
+    los autores nuevos, luego los casados a medias y al final las rebúsquedas."""
+    fila = catalogo.get(norm(author['nombre'])) or {}
+    grupo = 0 if entry is None else 1 if entry.get('qid') else 2
+    return (0 if fila.get('proximos') else 1, -fila.get('publicados', 0), grupo)
 
 
 def photo(entity: dict, slug: str, root: Path) -> dict | None:
@@ -542,7 +630,8 @@ def unfinished(author: dict, entry: dict | None, photos: bool, today: dt.date) -
     if entry is None:
         return True
     if not entry.get('qid'):
-        return entry.get('fecha', '') < (today - dt.timedelta(days=RECHECK_DAYS)).isoformat()
+        return (entry.get('busqueda') == 'lote'  # el lote no lo encontró: falta una búsqueda de uno en uno
+                or entry.get('fecha', '') < (today - dt.timedelta(days=RECHECK_DAYS)).isoformat())
     return ('ids' not in entry or entry.get('descripcion') != DESCRIPCION
             or (photos and not author.get('foto') and entry.get('fotos') != PHOTO_SEARCH))
 
@@ -552,10 +641,20 @@ def save(payload: dict, report: dict, root: Path) -> None:
     (root / REPORT.relative_to(ROOT)).write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
 
 
+def entidad_para_foto(entity: dict) -> dict:
+    """Lo que necesitan same_person() y photo() de una entidad: la fase de fotos no guarda las entidades enteras."""
+    return {'id': entity['id'], 'labels': entity.get('labels', {}), 'sitelinks': entity.get('sitelinks', {}),
+            'claims': {'P18': entity.get('claims', {}).get('P18', [])}}
+
+
 def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = frozenset(), photos: bool | None = None,
         stop=lambda: False, today: dt.date | None = None, log=print, new_authors: bool = True) -> dict:
-    """Una pasada de enriquecimiento. `stop()` se consulta antes de cada autor (plazo de la carga): lo hecho queda
-    guardado y lo que falta se retoma la noche siguiente. Devuelve las cifras de la pasada."""
+    """Una pasada de enriquecimiento. `stop()` se consulta antes de cada lote y de cada autor (plazo de la carga): lo
+    hecho queda guardado y lo que falta se retoma la noche siguiente. Devuelve las cifras de la pasada.
+
+    Fase 1, por lotes de LOTE: candidatos_lote() (una consulta SPARQL) y entities() de 50 en 50 deciden la identidad
+    de todos los pendientes con choose(). Fase 2, en orden de prioridad y con el plazo que quede: la búsqueda de uno en
+    uno para lo que el lote no decidió (lote caído, o ningún humano con ese nombre exacto) y las fotos de los casados."""
     today = today or dt.date.today()
     payload = json.loads((root / AUTHORS.relative_to(ROOT)).read_text(encoding='utf-8'))
     report_path = root / REPORT.relative_to(ROOT)
@@ -567,12 +666,22 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     nuevas = altas(payload, root, today) if new_authors and not only else {'altas': 0, 'actualizados': 0}
     pending = [a for a in payload['autores'] if a['nombre'] not in COLLECTIVE
                and (a['slug'] in only if only else unfinished(a, report.get(a['slug']), photos, today))]
-    # Con plazo, primero lo que más se ve: autores nuevos, luego fotos pendientes y al final las rebúsquedas.
-    pending.sort(key=lambda a: 0 if a['slug'] not in report else 1 if report[a['slug']].get('qid') else 2)
+    # Con plazo, primero lo que más se ve: novedades próximas y autores con más libros (prioridad()).
+    try:
+        catalogo = catalogo_por_autor(root, today) if pending else {}
+    except Exception as exc:  # sin catálogo legible se busca igual, sin orden ni títulos para las fotos
+        catalogo = {}
+        log(f'Autores: catálogo ilegible ({type(exc).__name__}: {exc}); sin orden por libros')
+    pending.sort(key=lambda a: prioridad(a, report.get(a['slug']), catalogo))
     if limit:
         pending = pending[:limit]
-    titles = titles_by_author(root) if photos else {}
-    stats = {**nuevas, 'fotos_sin_fichero': stats_sueltas, 'homonimos': homonimos, 'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
+    stats = {**nuevas, 'fotos_sin_fichero': stats_sueltas, 'homonimos': homonimos, 'pendientes': len(pending), 'mirados': 0,
+             'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0, 'lotes': 0, 'por_lote': 0,
+             'uno_a_uno': 0}
+    gasto_inicial = dict(CONTADOR)
+
+    def gasto() -> dict:
+        return {k: CONTADOR[k] - gasto_inicial[k] for k in CONTADOR}
     # Biografías por identidad Wikidata, antes del bucle: con cientos de altas el bucle agota el plazo de la noche y
     # las dejaría sin turno (también las de autores casados en pasadas anteriores, que el bucle ya no mira).
     bios = WikipediaSummaries(budget=10 ** 6)
@@ -593,74 +702,174 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             log(f'Lugares: error {type(exc).__name__}: {exc}')
             return 0
     stats['lugares'] = lugares(lambda: False)  # unas decenas de consultas por lotes de 50: sin plazo, como las fotos de Amazon
-    for n, author in enumerate(pending, 1):
+    titles = {key: fila['titulos'] for key, fila in catalogo.items()} if photos else {}
+    vistos: set[str] = set()
+    gasto_bucle = dict(CONTADOR)
+
+    def progreso(hechos: int, fase: str) -> None:
+        stats['mirados'] = len(vistos)
+        stats['sin casar'] = sum(1 for slug in vistos if not (report.get(slug) or {}).get('qid'))
+        save(payload, report, root)
+        usado = {k: CONTADOR[k] - gasto_bucle[k] for k in CONTADOR}
+        por_autor = usado['peticiones'] / max(len(vistos), 1)
+        log(f'{fase} {hechos}/{len(pending)} {stats} peticiones {usado["peticiones"]} ({por_autor:.2f}/autor), '
+            f'429 {usado["esperas_429"]} ({usado["espera_429_s"]} s de espera)')
+
+    def verificado(previo: dict) -> str | None:
+        # Un QID ya verificado entra siempre entre los candidatos y se revalida con datos frescos: una búsqueda vacía o
+        # caída no deshace la verificación (06/12: Michel Foucault, Q44272, quedó «sin candidato» en el informe con la
+        # ficha aún enlazándolo, y check-wikidata-sameas tumbó la PR de la carga).
+        return previo.get('qid') if previo.get('motivo') in VERIFICADO else None
+
+    def casar(author: dict, previo: dict, found: dict, descartados: list, *, lote: bool) -> dict | None:
+        """choose() entre los candidatos y los datos que trae la entidad (sin red). Devuelve la entidad casada."""
+        qid, why = choose(author['nombre'], found)
+        entry = {'qid': qid, 'motivo': why, 'fecha': today.isoformat(), **({'descartados': descartados} if descartados else {})}
+        # El lote solo ve nombres exactos: si no halla ningún humano con ese nombre, falta la búsqueda de uno en uno
+        # (tildes, mayúsculas o una etiqueta en otro idioma; 3 de 200 casados el 26/12). Con homónimos a la vista
+        # («ambiguo», «sin oficio») el lote ya decidió. Se apunta y no se repite cada noche: si una búsqueda de uno en
+        # uno anterior tampoco encontró nada, el «no» del lote vale hasta la próxima rebúsqueda.
+        ya_buscado = bool(previo) and not previo.get('qid') and bool(previo.get('motivo')) and previo.get('busqueda') != 'lote'
+        if lote and why == 'sin candidato' and not ya_buscado:
+            entry['busqueda'] = 'lote'
+        report[author['slug']] = entry
+        if not qid:
+            return None
+        entity = found[qid]
+        stats['casados'] += 1
+        ids = identifiers(entity)
+        entry['ids'] = sorted(ids)
+        for name, link in ids.items():
+            author.setdefault('identificadores', {}).setdefault(name, link)
+        author.setdefault('wikidata', qid)
+        if (desc := description(entity)) and not author.get('wikidata_descripcion'):
+            author['wikidata_descripcion'] = desc
+            stats['descripciones'] += 1
+        entry['descripcion'] = DESCRIPCION
+        born, died = life(entity, 'P569'), life(entity, 'P570')
+        if born and not author.get('nacimiento'):
+            author['nacimiento'] = born
+        if died and not author.get('fallecimiento') and (not author.get('nacimiento') or author['nacimiento'][:4] <= died[:4]):
+            author['fallecimiento'] = died
+        stats['vida'] += bool(born)
+        if (amazon := amazon_id(entity)) and not author.get('amazon_autor_id'):
+            author['amazon_autor_id'] = amazon
+            stats['amazon'] += 1
+        return entity
+
+    def poner_foto(author: dict, entity: dict) -> None:
+        if (not author.get('foto') and same_person(entity, titles.get(norm(author['nombre']), []))
+                and (found_photo := photo(entity, author['slug'], root))):
+            author['foto'] = found_photo
+            stats['fotos'] += 1
+        report[author['slug']]['fotos'] = PHOTO_SEARCH
+
+    def deshacer(author: dict, previo: dict, conocido: str | None, exc: Exception) -> None:
+        # Lo verificado se conserva (si no, el informe pierde el QID que la ficha sigue enlazando); lo nuevo se quita
+        # para reintentarlo (CodeRabbit, #1863).
+        if conocido:
+            report[author['slug']] = previo
+        elif previo.get('descartados'):
+            report[author['slug']] = {'descartados': previo['descartados']}  # sin fecha: se reintenta sin olvidar al ajeno
+        else:
+            report.pop(author['slug'], None)
+        log(f'  {author["slug"]}: error {type(exc).__name__}: {exc}')
+
+    # Fase 1: la identidad de todos, por lotes. Los que esperan su búsqueda de uno en uno no vuelven al lote.
+    decididos: set[str] = set()  # identidad decidida por el lote en esta pasada
+    para_foto: dict[str, dict] = {}  # casados por el lote que esperan su foto (fase 2)
+    por_lote = [a for a in pending if (report.get(a['slug']) or {}).get('busqueda') != 'lote']
+    plazo = False
+    for inicio in range(0, len(por_lote), LOTE):
         if stop():
-            log(f'Autores: plazo agotado tras {n - 1}/{len(pending)}; el resto, en la próxima pasada')
+            plazo = True
+            log(f'Autores: plazo agotado en los lotes tras {inicio}/{len(por_lote)}; el resto, en la próxima pasada')
             break
-        stats['mirados'] += 1
-        previo, conocido = {}, None
+        lote = por_lote[inicio:inicio + LOTE]
+        previos = {a['slug']: report.get(a['slug']) or {} for a in lote}
         try:
-            # Un QID ya verificado entra siempre entre los candidatos y se revalida con datos frescos: una búsqueda
-            # vacía o caída no deshace la verificación (06/12: Michel Foucault, Q44272, quedó «sin candidato» en el
-            # informe con la ficha aún enlazándolo, y check-wikidata-sameas tumbó la PR de la carga).
-            previo = report.get(author['slug']) or {}
-            conocido = previo.get('qid') if previo.get('motivo') in VERIFICADO else None
+            cands = candidatos_lote([a['nombre'] for a in lote])
+            stats['lotes'] += 1
+            pedir = set()
+            for a in lote:
+                if a['nombre'] in cands:
+                    descartados = previos[a['slug']].get('descartados') or []
+                    pedir |= {q for q in cands[a['nombre']] if q not in descartados}
+                    pedir |= {q for q in [verificado(previos[a['slug']])] if q}
+            found = entities(sorted(pedir)) if pedir else {}
+        except Exception as exc:  # el lote no decide: sus autores pasan a la búsqueda de uno en uno
+            log(f'Autores: lote {inicio // LOTE + 1} sin respuesta ({type(exc).__name__}: {exc}); esos autores, de uno en uno')
+            continue
+        for author in lote:
+            if author['nombre'] not in cands:
+                continue
+            previo = previos[author['slug']]
+            conocido, descartados = verificado(previo), previo.get('descartados') or []
+            ids = [q for q in cands[author['nombre']] if q not in descartados]
+            if conocido and conocido not in ids:
+                ids.append(conocido)
+            decididos.add(author['slug'])
+            vistos.add(author['slug'])
+            if conocido and conocido not in found:
+                log(f"Autores: {author['slug']} sin respuesta de Wikidata para {conocido}; se conserva lo verificado")
+                continue
+            try:
+                entity = casar(author, previo, {q: found[q] for q in ids if q in found}, descartados, lote=True)
+            except Exception as exc:  # un autor raro no tumba el lote; se reintenta en la próxima pasada
+                deshacer(author, previo, conocido, exc)
+                continue
+            stats['por_lote'] += 1
+            if entity is not None and photos and not author.get('foto'):
+                para_foto[author['slug']] = entidad_para_foto(entity)
+            elif entity is not None and photos:
+                report[author['slug']]['fotos'] = PHOTO_SEARCH
+        progreso(len(vistos), 'Lotes')
+
+    # Fase 2, por prioridad: primero las fotos de los casados por el lote (y los autores de un lote caído, por el camino
+    # de siempre); después, la búsqueda de uno en uno de los que el lote no encontró.
+    hechos = 0
+    rescate = [a for a in pending if a['slug'] in decididos and (report.get(a['slug']) or {}).get('busqueda') == 'lote']
+    fase2 = [a for a in pending if a['slug'] in para_foto or a['slug'] not in decididos] + rescate
+    for author in fase2 if not plazo else ():
+        slug = author['slug']
+        foto_pendiente = slug in para_foto
+        if stop():
+            log(f'Autores: plazo agotado tras {hechos} de uno en uno; el resto, en la próxima pasada')
+            break
+        hechos += 1
+        vistos.add(slug)
+        previo = report.get(slug) or {}
+        conocido = verificado(previo)
+        try:
+            if foto_pendiente:
+                poner_foto(author, para_foto.pop(slug))
+                continue
+            stats['uno_a_uno'] += 1
             descartados = previo.get('descartados') or []
             ids = [i for i in search(author['nombre']) if i not in descartados]
             if conocido and conocido not in ids:
                 ids.append(conocido)
             found = entities(ids)
             if conocido and conocido not in found:
-                log(f"Autores: {author['slug']} sin respuesta de Wikidata para {conocido}; se conserva lo verificado")
+                log(f"Autores: {slug} sin respuesta de Wikidata para {conocido}; se conserva lo verificado")
                 continue
-            qid, why = choose(author['nombre'], found)
-            report[author['slug']] = {'qid': qid, 'motivo': why, 'fecha': today.isoformat(),
-                                      **({'descartados': descartados} if descartados else {})}
-            if not qid:
-                stats['sin casar'] += 1
-                continue
-            entity = found[qid]
-            stats['casados'] += 1
-            ids = identifiers(entity)
-            report[author['slug']]['ids'] = sorted(ids)
-            for name, link in ids.items():
-                author.setdefault('identificadores', {}).setdefault(name, link)
-            author.setdefault('wikidata', qid)
-            if (desc := description(entity)) and not author.get('wikidata_descripcion'):
-                author['wikidata_descripcion'] = desc
-                stats['descripciones'] += 1
-            report[author['slug']]['descripcion'] = DESCRIPCION
-            born, died = life(entity, 'P569'), life(entity, 'P570')
-            if born and not author.get('nacimiento'):
-                author['nacimiento'] = born
-            if died and not author.get('fallecimiento') and (not author.get('nacimiento') or author['nacimiento'][:4] <= died[:4]):
-                author['fallecimiento'] = died
-            stats['vida'] += bool(born)
-            if (amazon := amazon_id(entity)) and not author.get('amazon_autor_id'):
-                author['amazon_autor_id'] = amazon
-                stats['amazon'] += 1
-            if (photos and not author.get('foto') and same_person(entity, titles.get(norm(author['nombre']), []))
-                    and (found_photo := photo(entity, author['slug'], root))):
-                author['foto'] = found_photo
-                stats['fotos'] += 1
-            if photos:
-                report[author['slug']]['fotos'] = PHOTO_SEARCH
+            entity = casar(author, previo, found, descartados, lote=False)
+            if entity is not None and photos:
+                poner_foto(author, entity)
         except Exception as exc:  # un autor raro no tumba la pasada; se reintenta en la siguiente
-            # Lo verificado se conserva (si no, el informe pierde el QID que la ficha sigue enlazando); lo nuevo se
-            # quita para reintentarlo (CodeRabbit, #1863).
-            if conocido:
-                report[author['slug']] = previo
-            elif previo.get('descartados'):
-                report[author['slug']] = {'descartados': previo['descartados']}  # sin fecha: se reintenta sin olvidar al ajeno
+            if foto_pendiente:
+                log(f'  {slug}: foto con error {type(exc).__name__}: {exc}')
             else:
-                report.pop(author['slug'], None)
-            log(f'  {author["slug"]}: error {type(exc).__name__}: {exc}')
-        finally:  # también tras el `continue` de un autor sin casar: el punto de control nunca se salta
-            if n % 25 == 0:
-                save(payload, report, root)
-                log(f'{n}/{len(pending)} {stats}')
+                deshacer(author, previo, conocido, exc)
+        finally:  # también tras un `continue`: el punto de control nunca se salta
+            if hechos % 25 == 0:
+                progreso(hechos, 'Uno a uno y fotos')
+    stats['mirados'] = len(vistos)
+    stats['sin casar'] = sum(1 for slug in vistos if not (report.get(slug) or {}).get('qid'))
+    stats['busqueda_pendiente'] = sum(1 for e in report.values() if not e.get('qid') and e.get('busqueda') == 'lote')
     # Y otra vez después del bucle (si queda plazo): así entran también los casados esta misma noche.
     stats['lugares'] += lugares(stop)
+    stats.update(gasto())
     # Los intentos de biografía sin artículo no piden nada a Wikipedia pero sí fechan el informe: también se guardan.
     intentos = (intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
                 or lugares_antes != [(k, r.get('lugar')) for k, r in report.items()])
