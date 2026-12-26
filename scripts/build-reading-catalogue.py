@@ -5349,7 +5349,7 @@ def _on_date(label):
     return ('en ' if len(label) == 4 else 'el ') + label
 
 
-def author_faq(a, selected, genres, anchor):
+def author_faq(a, selected, genres, anchor, own=None):
     """Preguntas con respuesta en los propios datos: lo que se busca de un autor y lo que un buscador o una IA puede citar."""
     name, out = a['nombre'], []
     released = [b for b in selected if (b.get('fecha_publicacion') or '') <= anchor]
@@ -5361,7 +5361,12 @@ def author_faq(a, selected, genres, anchor):
     if released:
         b = released[0]
         when = publication_date_label(b)
-        out.append((f'¿Cuál es el último libro de {name} publicado en España?', f'En este catálogo, la edición más reciente es «{b["titulo"]}»' + (', publicada ' + _on_date(when) if when else '') + (f' por {b["editorial"].rstrip(".")}' if b.get('editorial') else '') + '.'))
+        fechados = sorted(((x['fecha_publicacion'], x) for x in released if x.get('fecha_publicacion')), key=lambda x: (x[0], x[1]['titulo']), reverse=True)
+        obra = ultima_obra(fechados, own)[0] if own and fechados else b
+        antes = ''
+        if edition_key(obra['titulo']) != edition_key(b['titulo']):  # misma regla que «Última publicación» en la cabecera
+            antes = f'Su obra más reciente en este catálogo es «{obra["titulo"]}», publicada ' + _on_date(publication_date_label(obra)) + '. '
+        out.append((f'¿Cuál es el último libro de {name} publicado en España?', antes + f'En este catálogo, la edición más reciente es «{b["titulo"]}»' + (', publicada ' + _on_date(when) if when else '') + (f' por {b["editorial"].rstrip(".")}' if b.get('editorial') else '') + '.'))
     if a.get('nacimiento'):
         answer = _on_date(life_date_label(a['nacimiento']))
         if a.get('fallecimiento'):
@@ -5543,6 +5548,21 @@ def work_year_label(year):
     return f'{-year} a. C.' if year < 0 else str(year)
 
 
+def obras_en_orden(t):
+    """Obras del texto propio por año y, las de una misma saga en un mismo año, por su número: «Marfil» (Enfrentados 1)
+    salía detrás de «Ébano» (Enfrentados 2), las dos de 2019 (26/12/2026). El resto conserva su orden."""
+    puesto = {(s['nombre'], edition_key(x)): i for s in t.get('sagas') or [] for i, x in enumerate(s['libros'])}
+    obras = sorted(t['obras'], key=lambda w: w['anio'])
+    huecos = {}
+    for i, w in enumerate(obras):
+        if (w.get('saga'), edition_key(w['titulo'])) in puesto:
+            huecos.setdefault((w['anio'], w['saga']), []).append(i)
+    for (_, saga), sitio in huecos.items():
+        for i, w in zip(sitio, sorted((obras[i] for i in sitio), key=lambda w: puesto[(saga, edition_key(w['titulo']))])):
+            obras[i] = w
+    return obras
+
+
 _AUTHOR_BY_NAME: dict = {}
 
 
@@ -5602,7 +5622,7 @@ def author_text_sections(a, t, selected, related_by_name, editions=('author-book
                '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
                + ''.join('<li><span class="catalogue-author-works__year">' + work_year_label(w['anio']) + '</span> ' + link(w['titulo'])
                          + (' <span class="catalogue-author-works__original">(' + esc(w['titulo_original']) + ')</span>' if w.get('titulo_original') else '')
-                         + (' · <span>' + esc(w['saga']) + '</span>' if w.get('saga') else '') + '</li>' for w in t['obras']) + '</ol></section>')
+                         + (' · <span>' + esc(w['saga']) + '</span>' if w.get('saga') else '') + '</li>' for w in obras_en_orden(t)) + '</ol></section>')
     # Las sagas que salen enteras con portada (`shelves`, de saga_shelves) no se repiten en una lista de texto.
     con_portada = {orden_sagas.nombre_serie(html.unescape(x)) for x in re.findall(r'id="saga-\d+">Saga ([^<]*)</h2>', shelves)}
     en_texto = [s for s in t.get('sagas') or [] if orden_sagas.nombre_serie(orden_sagas.nombre_visible(s['nombre'])) not in con_portada
@@ -5871,7 +5891,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     chips=''.join('<li><a href="'+tag_href(g)+'"'+genre_attr([g])+'>'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
     cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a,selected))+'"'+sponsored+'>'+amazon_author_label(a,selected)+' <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
     photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
-    faq=author_faq(a,selected,genres,anchor) if person_like else []
+    faq=author_faq(a,selected,genres,anchor,own) if person_like else []
     toc=before=after=''
     shelves=saga_shelves(data,selected) if first else ''
     if own:
@@ -5891,7 +5911,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     books_html=upcoming_html+('<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>'+position+items+pager+'</section>' if items else '')
     if first:
         hero=('<header class="catalogue-author-hero'+(' catalogue-author-hero--photo' if photo else '')+'">'+photo+'<div><p class="eyebrow">Autores · Libros recomendados</p><h1>'+esc(a['nombre'])+'</h1>'
-              +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>'+release_milestones(selected,anchor)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
+              +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>'+release_milestones(selected,anchor,own)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
               +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>')
         extra=after+(author_atlas_places(a) if person_like else '')+context+editorial_signals(selected=selected)
     else:
@@ -5925,7 +5945,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     graph=[person,{'@type':'CollectionPage','@id':canonical,'url':canonical,'name':page_name,'dateModified':modified,'mainEntity':{'@id':base+'#person'},'hasPart':[{'@id':SITE+url(b)+'#book'} for b in listed],**({'citation':cited} if cited and first else {})},_breadcrumb_schema(trail)]
     if own and first:
         graph.append({'@type':'ItemList','@id':canonical+'#obras','name':'Libros de '+a['nombre']+' en orden de publicación','itemListOrder':'https://schema.org/ItemListOrderAscending',
-                      'itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'Book','name':w['titulo'],**({'datePublished':f"{w['anio']:04d}"} if 0 < w['anio'] <= int((anchor or data_anchor(books))[:4]) else {}),'author':{'@id':canonical+'#person'}}} for i,w in enumerate(own['obras'],1)]})
+                      'itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'Book','name':w['titulo'],**({'datePublished':f"{w['anio']:04d}"} if 0 < w['anio'] <= int((anchor or data_anchor(books))[:4]) else {}),'author':{'@id':canonical+'#person'}}} for i,w in enumerate(obras_en_orden(own),1)]})
     elif selected and person_like and first:
         graph.append({'@type':'ItemList','@id':canonical+'#libros','name':'Libros de '+a['nombre'],'numberOfItems':len(selected),
                       'itemListElement':[{'@type':'ListItem','position':i,'url':SITE+url(b)} for i,b in enumerate(listed,1)]})
@@ -5941,7 +5961,38 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         page=page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />','<meta name="robots" content="noindex,follow" />',1)
     return page
 
-def release_milestones(selected, anchor):
+REEDICION = re.compile(r'\b(?:bolsillo|tubolsillo|debolsillo|booket|edicion (?:especial|limitada|ilustrada|coleccionista|'
+                       r'aniversario|pelicula)|aniversario)\b')
+
+
+def ultima_obra(past, own):
+    """(libro, rótulo) de «Última publicación» de un autor con bibliografía propia. La edición más nueva puede ser el
+    bolsillo de un libro anterior: Dani Francis salía con «Élite plateada» (Tubolsillo) y no con su novela nueva (26/12).
+    Si lo es, se enseña la obra más reciente que esté en la web; si no hay otra posterior, se dice que es una edición."""
+    ultimo = past[0][1]
+    sitio = {}
+    for i, w in enumerate(obras_en_orden(own) if own and own.get('obras') else ()):
+        sitio.setdefault(edition_key(w['titulo']), (i, w))
+    _, obra = sitio.get(edition_key(ultimo['titulo']), (0, None))
+    if not obra:
+        return ultimo, 'Última publicación'
+
+    def reeditado(b, fecha, anio):
+        marca = _plain(' '.join(str(b.get(k) or '') for k in ('titulo', 'editorial', 'edicion', 'formato_edicion')))
+        return anio < int(str(fecha)[:4]) and bool(REEDICION.search(marca) or int(str(fecha)[:4]) - anio >= 4)
+    otras = [(sitio[k][0], fecha, b) for fecha, b in past if (k := edition_key(b['titulo'])) in sitio]
+    saga_sigue = obra.get('saga') and any(sitio[edition_key(b['titulo'])][1].get('saga') == obra['saga']
+                                          and i > sitio[edition_key(ultimo['titulo'])][0] for i, _, b in otras)
+    if not (saga_sigue or reeditado(ultimo, past[0][0], obra['anio'])):
+        return ultimo, 'Última publicación'
+    _, fecha, nueva = max(otras, key=lambda x: (x[0], x[1]))
+    clave = edition_key(nueva['titulo'])
+    if clave == edition_key(ultimo['titulo']) or reeditado(nueva, fecha, sitio[clave][1]['anio']):
+        return ultimo, 'Última edición'
+    return nueva, 'Última publicación'
+
+
+def release_milestones(selected, anchor, own=None):
     """«Último libro» (publicado, fecha <= hoy en Madrid) y «Próximo» (el más cercano después de hoy) de una
     lista de libros: cabecera común de autor y sello. Una fecha parcial (año o año-mes) solo cuenta si cae
     entera antes o después de hoy; la del mes en curso no se clasifica, para no inventar el día."""
@@ -5966,6 +6017,8 @@ def release_milestones(selected, anchor):
     for label, pick in (('Última publicación', past), ('Próximo', future)):
         if pick:
             b = pick[0][1]
+            if pick is past and own:
+                b, label = ultima_obra(past, own)
             day = publication_date_label(b)
             rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a>'
                         + (' <span class="catalogue-milestone-date">(' + esc(day) + ')</span>' if day else '') + '</li>')
