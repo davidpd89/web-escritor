@@ -1,5 +1,5 @@
 """P10-16 paso 2: el país del autor (P27 de Wikidata, guardado en la ficha del autor por el paso 1) llega a la ficha
-del libro como fila de «Más datos de la edición» y como nacionalidad de la Person del JSON-LD. Sin país, nada."""
+del libro como fila de «Datos de la edición» y como nacionalidad de la Person del JSON-LD. Sin país, nada."""
 import importlib.util
 import unittest
 from pathlib import Path

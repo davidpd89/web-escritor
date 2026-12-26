@@ -133,7 +133,7 @@ class VisibleAmazonRating(unittest.TestCase):
         html = self.render(book())
         self.assertIn('<details class="catalogue-details"><summary>¿Qué opinan los lectores de Libro sintético visible?</summary>'
                       '<p>Tiene una nota media de 4,3 sobre 5 en Amazon, con 98.765 valoraciones (dato del 20/12/2026).</p></details>', html)
-        self.assertLess(html.index('Más datos de la edición'), html.index('Qué opinan los lectores'))
+        self.assertLess(html.index('Datos de la edición'), html.index('Qué opinan los lectores'))
 
     def test_no_amazon_figure_in_jsonld(self):
         blocks = [json.loads(raw) for raw in LD.findall(self.render(book()))]

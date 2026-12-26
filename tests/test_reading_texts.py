@@ -1119,14 +1119,14 @@ class ReadingTextsTest(unittest.TestCase):
         finally:
             builder.CATEGORY_INDEX = antes
             builder.OWN_TEXTS.clear()
-        self.assertLess(page.index('Antes de elegir este libro'), page.index('Sinopsis de la editorial'))
+        self.assertLess(page.index('Sinopsis de la editorial'), page.index('Antes de elegir este libro'))  # David, 26/12
         self.assertIn('<h3>Qué tipo de lectura propone</h3>', page)
         self.assertIn('Antes de elegirlo: qué tipo de lectura propone y para quién es.', page)
-        self.assertIn('href="' + builder.url(affine) + '"', page.split('Sinopsis de la editorial')[0])
+        self.assertIn('href="' + builder.url(affine) + '"', page.split('Antes de elegir este libro')[1].split('</section>')[0])
         self.assertNotIn('Con qué otros libros compararlo', without)
         self.assertIn('<h3>Para quién es</h3>', without)
         # Solo sale si el libro de prueba (real) trae valoración reciente: el 26/12 el primero que encajaba la tenía.
-        self.assertEqual('Preguntas frecuentes' in page, bool(builder.book_faq(self.book)))
+        self.assertEqual('Preguntas frecuentes' in page, bool(builder.book_faq(self.book, self.data)))
 
     def test_send_click_does_not_wait_for_project_navigation(self):
         # 22/12: enviar navega de /project a /c/<id>; esperar esa navegación agotaba el clic y repetía el turno.

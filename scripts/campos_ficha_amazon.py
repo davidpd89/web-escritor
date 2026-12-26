@@ -8,7 +8,7 @@ import re
 import unicodedata
 
 CAMPOS_LIBRO_FICHA = (
-    'mas_vendidos_amazon',  # {fecha, puestos: [{puesto, categoria}]}: «nº 2 en Novela negra» en «Más datos de la edición»
+    'mas_vendidos_amazon',  # {fecha, puestos: [{puesto, categoria}]}: «nº 2 en Novela negra» en «Datos de la edición»
     'traductores',          # [nombre]: firma «(Traductor)»
     'traductores_fuente',   # {origen, url, fecha}: de dónde sale `traductores` (sin ella no va al JSON-LD)
     'ilustradores',         # [nombre]: firma «(Ilustrador)» (también siguen en otros_papeles para la ficha visible)
@@ -18,7 +18,7 @@ CAMPOS_LIBRO_FICHA = (
     'peso_g',               # gramos de esta edición (idem)
     'tambien_compraron',    # [id de libro del catálogo]: carrusel «Los clientes que compraron este producto también»
     'tambien_vieron',       # [id de libro del catálogo]: «… vieron este producto también»
-    'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro («Más datos de la edición»)
+    'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro («Datos de la edición»)
     'duracion_audiolibro_min',  # minutos de la ficha del audiolibro (idem)
     'otros_idiomas',        # [{idioma, asin}]: la misma obra traducida (selector «Idioma» de la ficha), sin el castellano
     'formatos_en_suscripcion',  # {formato: día visto}: a 0 € con Kindle Unlimited (ebook) o Audible (audiolibro)
