@@ -51,7 +51,8 @@ const snapshot = page => page.evaluate(() => {
   };
 });
 
-async function temprano(browser, file) {
+// atras: en vez de un género, una categoría grande (deja paso en el historial) y «Atrás» en seguida, aún sin el resto.
+async function temprano(browser, file, atras = false) {
   const context = await browser.newContext({ ...devices[DEVICE], serviceWorkers: 'block' });
   if (file) { const body = readFileSync(file, 'utf8'); await context.route(/\/assets\/reading-catalogue\.js(\?.*)?$/, route => route.fulfill({ status: 200, contentType: 'application/javascript; charset=utf-8', body })); }
   await context.addInitScript(() => { try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ } });
@@ -68,12 +69,14 @@ async function temprano(browser, file) {
   await page.waitForTimeout(800);
   await (devices[DEVICE].hasTouch ? page.locator('[data-catalogue-toggle]').tap() : page.locator('[data-catalogue-toggle]').click());
   await page.waitForFunction(() => { const r = document.querySelector('[data-reading-catalogue]'); return !r.classList.contains('catalogue-is-loading') && !r.dataset.cataloguePainting && !/Preparando/.test(r.querySelector('[data-catalogue-count]').textContent); }, null, { timeout: 120000 });
-  const mientras = await page.evaluate(() => {
-    const b = [...document.querySelectorAll('input[data-facet="grupo"]')].find(x => !x.disabled && !x.checked);
+  const mientras = await page.evaluate(atras => {
+    const b = [...document.querySelectorAll(`input[data-facet="${atras ? 'grande' : 'grupo'}"]`)].find(x => !x.disabled && !x.checked);
     b.checked = true; b.dispatchEvent(new Event('change', { bubbles: true }));
+    const url = location.pathname + location.hash;
+    if (atras) history.back();
     const r = document.querySelector('[data-reading-catalogue]');
-    return { grupo: b.value, recuento: r.querySelector('[data-catalogue-count]').textContent.replace(/\s+/g, ' ').trim(), cargando: r.classList.contains('catalogue-is-loading'), vista: performance.getEntriesByType('resource').some(e => /indice-catalogo-vista/.test(e.name) && e.responseStatus === 200), resto: performance.getEntriesByType('resource').some(e => /indice-catalogo-resto/.test(e.name) && e.responseEnd > 0) };
-  });
+    return { grupo: b.value, url, recuento: r.querySelector('[data-catalogue-count]').textContent.replace(/\s+/g, ' ').trim(), cargando: r.classList.contains('catalogue-is-loading'), vista: performance.getEntriesByType('resource').some(e => /indice-catalogo-vista/.test(e.name) && e.responseStatus === 200), resto: performance.getEntriesByType('resource').some(e => /indice-catalogo-resto/.test(e.name) && e.responseEnd > 0) };
+  }, atras);
   await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
   await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
   await settled(page);
@@ -114,11 +117,14 @@ try {
   const [a, b] = soloTemprano ? [{ errores: [] }, { errores: [] }] : [await recorrer(browser, BASE), await recorrer(browser, JS)];
   const [ta, tb] = [await temprano(browser, BASE), await temprano(browser, JS)];
   a.temprano = ta.temprano; b.temprano = tb.temprano; a.errores.push(...ta.errores); b.errores.push(...tb.errores);
+  const [aa, ab] = [await temprano(browser, BASE, true), await temprano(browser, JS, true)];
+  a.atrasTemprano = aa.temprano; b.atrasTemprano = ab.temprano; a.errores.push(...aa.errores); b.errores.push(...ab.errores);
+  console.log('«Atrás» antes del resto, base:', JSON.stringify(aa.mientras), '· nuevo:', JSON.stringify(ab.mientras));
   console.log('mientras llega el índice, base:', JSON.stringify(ta.mientras), '· nuevo:', JSON.stringify(tb.mientras));
   // Un número en el recuento antes de tener el resto del índice sería un recuento falso o a medias (sin vista, con el índice
   // entero, como el JS de antes, sí lo hay).
   if (tb.mientras.vista && !tb.mientras.resto && /\d/.test(tb.mientras.recuento)) { fallos++; console.log('RECUENTO SIN EL RESTO DEL ÍNDICE:', tb.mientras.recuento); }
-  for (const paso of soloTemprano ? ['temprano'] : ['toque', 'formato', 'busqueda', 'buscarEnFiltro', 'temprano']) {
+  for (const paso of soloTemprano ? ['temprano', 'atrasTemprano'] : ['toque', 'formato', 'busqueda', 'buscarEnFiltro', 'temprano', 'atrasTemprano']) {
     const x = JSON.stringify(a[paso]), y = JSON.stringify(b[paso]);
     if (x === y) { console.log(`OK ${paso}: ${a[paso].recuento} · ${a[paso].tarjetas.length} tarjetas · ${a[paso].grupos.reduce((n, g) => n + g.opciones.length, 0)} opciones`); continue; }
     fallos++;

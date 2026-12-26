@@ -1379,6 +1379,7 @@ const readingOffers = (() => {
     fitGrandRow();
   }
   let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0, restWait = false;
+  const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
   function apply(save = true) {
     const v = values(), wait = ++textWait;
     if (v.q && textsMissing) {
@@ -1391,10 +1392,11 @@ const readingOffers = (() => {
     // él los recuentos y la lista saldrían de datos a medias.
     const loading = on => { const grid = root.querySelector('.catalogue-grid'); root.classList.toggle('catalogue-is-loading', on); if (on) grid?.setAttribute('aria-busy', 'true'); else grid?.removeAttribute('aria-busy'); };
     if (restCols && needsRest(v)) {
-      const push = pushNext;
+      // La dirección (y el paso del historial) se guarda ya, como sin esperar: «Atrás» durante la espera vuelve a donde volvía.
+      if (save) saveUrl(v, pushNext);
       root.querySelector('[data-catalogue-count]').textContent = 'Preparando la búsqueda en todo el catálogo…';
       restWait = true; loading(true);
-      addRest().then(() => { if (wait !== textWait) return; restWait = false; loading(false); pushNext = push; apply(save); pushNext = false; }, () => {
+      addRest().then(() => { if (wait !== textWait) return; restWait = false; loading(false); apply(save); }, () => {
         if (wait !== textWait) return; restWait = false; loading(false);
         root.querySelector('[data-catalogue-count]').textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
       });
@@ -1494,7 +1496,7 @@ const readingOffers = (() => {
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
       const state = JSON.stringify(v); if (save && ready && shownState !== null && shownState !== state) { filterMoved = true; showResultsTop(); } shownState = state;
-      if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
+      if (save) saveUrl(v, pushNext);
       else if (!held && location.hash === restoredHash) {
 
 
