@@ -18,9 +18,11 @@ delete anything this script finds without checking with the site owner
 first, even though the tooling below has a --delete flag for whenever a
 real cleanup pass is actually decided.
 
-Method: build one haystack of every git-tracked text-like file in the repo
-(HTML/CSS/JS/MJS/JSON/XML/TXT/MD), then check whether each candidate binary
-asset's filename appears anywhere in that haystack as a literal substring.
+Method: read every git-tracked text-like file in the repo
+(HTML/CSS/JS/MJS/JSON/XML/TXT/MD) one at a time, and drop each candidate binary
+asset whose filename appears in it as a literal substring. One file at a time
+since 2026-12-26: the single joined string grew with the catalogue (several GB
+at 31,000 books) and took the runner down twice.
 This deliberately over-counts "referenced" (a filename mentioned only in a
 comment or a doc still counts) rather than under-count it -- the goal is
 zero false positives on real, load-bearing assets, not a byte-perfect
@@ -45,7 +47,9 @@ _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
 import argparse
 import importlib.util
+import re
 import subprocess
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -112,22 +116,47 @@ def all_tracked_or_walk() -> list[Path]:
     return found
 
 
-def build_haystack(files: list[Path]) -> str:
-    chunks = []
-    for path in files:
-        if path.suffix.lower() not in HAYSTACK_EXTENSIONS:
-            continue
+# Un nombre de imagen dentro de un texto: letras, números y los signos normales de un nombre de fichero.
+_EXT = "|".join(sorted(e[1:] for e in ASSET_EXTENSIONS))
+MENTION = re.compile(rf"[\w.@+-]+\.(?:{_EXT})", re.I)
+
+
+def mentions_in(job: tuple[list[str], list[str]]) -> tuple[set[str], set[str]]:
+    """(menciones de imagen, nombres raros encontrados tal cual) de un grupo de ficheros, leídos de uno en uno."""
+    paths, odd = job
+    seen, found = set(), set()
+    for path in paths:
         try:
-            chunks.append(path.read_text(encoding="utf-8", errors="replace"))
+            text = Path(path).read_text(encoding="utf-8", errors="replace")
         except OSError:
             continue
-    return "\n".join(chunks)
+        seen.update(MENTION.findall(text))
+        found.update(name for name in odd if name in text)
+    return seen, found
+
+
+def unreferenced(names: set[str], files: list[Path], workers: int = 4) -> set[str]:
+    """Los `names` que no aparecen, como subcadena, en ningún fichero de texto de `files`."""
+    texts = [str(p) for p in files if p.suffix.lower() in HAYSTACK_EXTENSIONS]
+    odd = sorted(n for n in names if not MENTION.fullmatch(n))  # con espacios o signos: se buscan literalmente
+    jobs = [(texts[i:i + 400], odd) for i in range(0, len(texts), 400)]
+    seen, found = set(), set()
+    if len(jobs) > 1:
+        with ProcessPoolExecutor(workers) as pool:
+            parts = list(pool.map(mentions_in, jobs))
+    else:
+        parts = [mentions_in(job) for job in jobs]
+    for part_seen, part_found in parts:
+        seen |= part_seen
+        found |= part_found
+    left = names - seen - found - set(odd) | (set(odd) - found)
+    # «mini-portada.webp» también menciona «portada.webp»: subcadena, como siempre (mejor contar de más que de menos).
+    joined = "\n".join(seen)
+    return {n for n in left if n not in joined}
 
 
 def find_orphans(root: Path, exclude_campaign_assets: bool = False) -> list[tuple[Path, int]]:
     files = all_tracked_or_walk()
-    haystack = build_haystack(files)
-
     campaign = load_campaign_social_assets() if exclude_campaign_assets else set()
 
     candidates = [
@@ -136,14 +165,9 @@ def find_orphans(root: Path, exclude_campaign_assets: bool = False) -> list[tupl
         and (root / "assets") in p.parents
     ]
 
-    orphans = []
-    for path in sorted(candidates):
-        rel = path.relative_to(root).as_posix()
-        if rel in campaign:
-            continue
-        if path.name not in haystack:
-            orphans.append((path, path.stat().st_size))
-    return orphans
+    candidates = [p for p in candidates if p.relative_to(root).as_posix() not in campaign]
+    missing = unreferenced({p.name for p in candidates}, files)
+    return [(p, p.stat().st_size) for p in sorted(candidates) if p.name in missing]
 
 
 def main() -> int:
