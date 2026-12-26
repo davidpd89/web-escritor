@@ -31,6 +31,15 @@ class NormalizarTest(unittest.TestCase):
         self.prueba('autores', 'Ana Gil', ['Ana Gil'])
         self.prueba('autores', ['Ana Gil', 'Ana Gil'], ['Ana Gil'])
 
+    def test_restos_que_no_son_autores(self):
+        for resto in ('Mª', 'M.ª', 'Etc', 'AI', 'et al.'):
+            with self.subTest(resto):
+                self.prueba('autores', ['Ana Gil', resto], ['Ana Gil'])
+        for firma in (['ONE', 'Yusuke Murata'], ['DK'], ['AI']):
+            b = libro(autores=list(firma))
+            n.normalizar([b])
+            self.assertEqual(len(b['autores']), len(firma), 'las firmas cortas de verdad y la única firma se conservan')
+
     def test_mojibake_con_vocal_mayuscula(self):
         # «Á» llega como Ã + U+0081, que cp1252 no codifica.
         sucio = 'José Ángel Mañas'.encode('utf-8').decode('latin-1')
