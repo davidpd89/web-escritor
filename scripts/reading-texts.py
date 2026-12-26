@@ -60,7 +60,8 @@ GRUPO_ENCARGO = -2  # detrás de todos los demás de urgencia()
 # 26/12: «Republicanismo transmoderno busca política emancipadora entre conquistas decoloniales»: sin artículos ni
 # posesivos, el español suena a telegrama. Medido en 30.900 fichas guardadas: por debajo de 10 enlaces por cada 100
 # palabras queda el 46 % de las de Meta y el 0,8 % de las de ChatGPT. Solo se mira al entrar y por bloque, con un corte
-# que ChatGPT casi nunca toca. Lo ya publicado se queda como está (David, 26/12: no se tira trabajo hecho).
+# que ChatGPT casi nunca toca. Lo ya guardado así cuenta como del encargo anterior (David, 26/12 por la noche, con la
+# cola de libros a cero): va al final de la cola y sigue publicado hasta que una ficha completa lo releve.
 ENLACES = re.compile(r'\b(?:el|la|los|las|un|una|unos|unas|lo|al|del|sus?|est[eao]s?|es[eao]s?|cada|otr[oa]s?|tus?|sin|'
                      r'nuestr[oa]s?|cuy[oa]s?|vari[oa]s|dos|tres|cuatro|cinco|\d+)\b', re.I)
 TELEGRAMA_BLOQUE = .07
@@ -860,6 +861,15 @@ def telegrama(texto, corte):
     return len(palabras) >= TELEGRAMA_MIN and len(ENLACES.findall(texto)) < corte * len(palabras)
 
 
+def encargo_de(saved, p):
+    """Encargo con el que se escribió lo guardado; el anterior si algún bloque está en estilo telegrama. Mira lo mismo
+    que validate_block (sin títulos): si no, un texto recién aceptado volvería a la cola."""
+    encargo = saved.get('encargo') or 0
+    if any(telegrama(sin_titulos(p, x.get('texto') or ''), TELEGRAMA_BLOQUE) for x in saved.get('bloques') or []):
+        return min(encargo, ENCARGO - 1)
+    return encargo
+
+
 def vigente(summary, h):
     """El texto guardado corresponde a los datos de hoy y no le falta ni le sobra nada (con el encargo que sea)."""
     return bool(summary and summary['fuente_hash'] == h and summary['version'] == VERSION and not summary['descartados']
@@ -874,13 +884,14 @@ def saved_summary(path, p, h):
     saved = read_json(path)
     if not saved:
         return None
-    stale = []
+    stale, encargo = [], saved.get('encargo') or 0
     if saved.get('fuente_hash') == h and saved.get('version') == VERSION:
         full = p()
+        encargo = encargo_de(saved, full)
         stale = [f"{x.get('modulo')}: " + '; '.join(errors)
                  for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(full, x, legado=True))]
     return {'fuente_hash': saved.get('fuente_hash'), 'version': saved.get('version'),
-            'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h, 'encargo': saved.get('encargo') or 0}
+            'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h, 'encargo': encargo}
 
 
 def pending(data, out=OUT, state=None, only=None):
@@ -1528,7 +1539,7 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
         # Una reparación completa lo guardado (puede traer solo el módulo que faltaba); una peor no lo sustituye.
         merged = blocks + [x for x in kept if x['modulo'] not in {y['modulo'] for y in blocks}]
         repaired = (old and old.get('fuente_hash') == h and not errors
-                    and (old.get('descartados') or (old.get('encargo') or 0) < ENCARGO))
+                    and (old.get('descartados') or encargo_de(old, p) < ENCARGO))
         blocks = merged if blocks and (len(merged) > len(kept) or repaired) else []
         if not blocks:  # se reintenta con los motivos hasta MAX_ATTEMPTS
             rejected += 1
