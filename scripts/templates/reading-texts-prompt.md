@@ -17,7 +17,7 @@ Qué responde cada bloque:
 - edad_y_formato: si encaja por edad, formato y extensión.
 
 Cómo se escribe:
-1. De 2 a 4 frases, entre 180 y 450 caracteres, sin saltos de línea. La primera frase ya responde y, en para_quien, se entiende sola y no pasa de 130 caracteres (sale en Google); las demás dan el dato que la sostiene. Español de España, tercera persona, frases completas y naturales, unas cortas y otras largas.
+1. De 2 a 4 frases, entre 180 y 450 caracteres, sin saltos de línea. La primera frase ya responde y, en para_quien, se entiende sola y no pasa de 130 caracteres (sale en Google); las demás dan el dato que la sostiene. Español de España, tercera persona, frases completas y naturales, unas cortas y otras largas. Con sus artículos y posesivos, como al hablar: «El republicanismo que defiende busca una política emancipadora», no «Republicanismo transmoderno busca política emancipadora».
 2. Prueba de cada frase: si cambias el título por otro libro del mismo género y sigue siendo cierta, bórrala. Usa los nombres, lugares, épocas y objetos concretos de la obra («Damm», no «una compañía»).
 3. Con tus palabras: nunca ocho seguidas iguales a las de la sinopsis. Cambia el orden y el punto de vista, no solo un verbo.
 4. Toda cifra y todo nombre propio están tal cual en las evidencias que cita ese bloque. Cada bloque cita al menos una propia de la obra (sinopsis_editorial, edad_recomendada, saga_amazon, traduccion, afines_catalogo…); solo con genero_amazon, título o editorial se devuelve.

@@ -57,6 +57,14 @@ VERSION = 3
 # están al día salvo en esto van al final de la cola (GRUPO_ENCARGO) y lo guardado vale hasta que haya una completa.
 ENCARGO = 2
 GRUPO_ENCARGO = -2  # detrás de todos los demás de urgencia()
+# 26/12: «Republicanismo transmoderno busca política emancipadora entre conquistas decoloniales»: sin artículos ni
+# posesivos, el español suena a telegrama. Medido en 30.900 fichas guardadas: por debajo de 10 enlaces por cada 100
+# palabras queda el 46 % de las de Meta y el 0,8 % de las de ChatGPT. Solo se mira al entrar y por bloque, con un corte
+# que ChatGPT casi nunca toca. Lo ya publicado se queda como está (David, 26/12: no se tira trabajo hecho).
+ENLACES = re.compile(r'\b(?:el|la|los|las|un|una|unos|unas|lo|al|del|sus?|est[eao]s?|es[eao]s?|cada|otr[oa]s?|tus?|sin|'
+                     r'nuestr[oa]s?|cuy[oa]s?|vari[oa]s|dos|tres|cuatro|cinco|\d+)\b', re.I)
+TELEGRAMA_BLOQUE = .07
+TELEGRAMA_MIN = 22   # palabras sin contar títulos: por debajo, la proporción no dice nada
 MAX_ATTEMPTS = 4
 MIN_BLOCKS = 2
 COPY_WORDS = 8  # lo que se le pide a la IA no repetir
@@ -847,6 +855,11 @@ def claim_pending_cache(out, key):
         return books, saved, lock
 
 
+def telegrama(texto, corte):
+    palabras = re.findall(r'\w+', texto)
+    return len(palabras) >= TELEGRAMA_MIN and len(ENLACES.findall(texto)) < corte * len(palabras)
+
+
 def vigente(summary, h):
     """El texto guardado corresponde a los datos de hoy y no le falta ni le sobra nada (con el encargo que sea)."""
     return bool(summary and summary['fuente_hash'] == h and summary['version'] == VERSION and not summary['descartados']
@@ -1228,6 +1241,8 @@ def validate_block(p, x, legado=False):
     # «J. Rodríguez», «EE. UU.»: el punto de una inicial o abreviatura no cierra frase (25/12, isbn-9785010151386).
     frases = re.findall(r'(?<!\b[A-ZÁÉÍÓÚÑ])(?<!\b[A-ZÁÉÍÓÚÑ][A-Z])(?<!\b(?:n|p|c)\.º)[.!?](?:\s|$)', plain.strip())
     errors = ['más de cuatro frases'] if len(frases) > 4 else []
+    if not legado and telegrama(plain, TELEGRAMA_BLOQUE):
+        errors.append('telegrama: faltan artículos y posesivos')
     if meta := META.search(plain):
         errors.append('habla de las fuentes en vez de informar: ' + meta.group(0).lower())
     if tell := AI_TELLS.search(plain):
@@ -1689,6 +1704,7 @@ HINTS = (  # motivo del validador -> instrucción concreta para la corrección
     ('copia', 'reformula con palabras propias: no repitas ocho palabras seguidas de la sinopsis'),
     ('valoración', 'describe sin valorar ni recomendar'),
     ('muletilla', 'quita la muletilla y di el dato concreto'),
+    ('telegrama', 'escribe frases completas, con sus artículos y posesivos («la novela sigue a una viuda», no «novela sigue a viuda»)'),
     ('habla de las fuentes', 'no menciones fuentes ni datos ausentes: escribe con lo que sí hay'),
     ('categorías', 'explica el parecido por tema, tono, público o autoría, sin decir «categoría»'),
     ('entre 80 y 650', 'el texto va de 80 a 650 caracteres en un solo párrafo'),

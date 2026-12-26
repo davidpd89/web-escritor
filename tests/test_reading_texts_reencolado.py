@@ -68,6 +68,16 @@ class ReencoladoTest(unittest.TestCase):
             self.assertEqual(rt.read_json(out / 'libro.json')['encargo'], rt.ENCARGO)
             self.assertEqual(self.pending(out), [])
 
+    def test_lo_nuevo_no_entra_como_telegrama_y_lo_publicado_no_se_rehace(self):
+        mala = 'Republicanismo transmoderno busca política emancipadora entre conquistas decoloniales y filosofía europea para sostener universalismo crítico frente a nacionalismos excluyentes, populismos autoritarios y liberalismo globalizador.'
+        buena = 'El republicanismo que defiende el autor busca una política emancipadora entre las conquistas decoloniales y la filosofía europea.'
+        self.assertTrue(rt.telegrama(mala, rt.TELEGRAMA_BLOQUE))
+        self.assertFalse(rt.telegrama(buena, rt.TELEGRAMA_BLOQUE))
+        self.assertFalse(rt.telegrama('Novela negra nórdica con giros psicológicos.', rt.TELEGRAMA_BLOQUE))  # corta: no se juzga
+        bloque = {**self.block, 'texto': mala}
+        self.assertTrue([e for e in rt.validate_block(self.payload, bloque) if e.startswith('telegrama')])
+        self.assertFalse([e for e in rt.validate_block(self.payload, bloque, legado=True) if e.startswith('telegrama')])
+
     def test_el_encargo_anterior_va_detras_de_lo_que_no_tiene_ficha(self):
         hoy = rt.datetime.now(rt.ZoneInfo('Europe/Madrid')).date().isoformat()
         books = [{'id': i, 'estado': 'publicado', 'fecha_publicacion': f, 'sinopsis_breve': s}
