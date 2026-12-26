@@ -782,6 +782,7 @@ def refresh(*, publish=False):
     respaldo = not urgente and barrido_vencido(ultimo_barrido(), ahora_utc())
     print(f'Barrido de precios: {"de respaldo en la carga" if respaldo else "lo hace el job Precios Amazon"} '
           f'(último: {ultimo_barrido() or "ninguno"})', flush=True)
+    anotar('Precios y formatos' + (' (barrido de respaldo)' if respaldo else ''))
     try:
         # Con libros esperando, sin barrido (respaldo es False): solo valoraciones y formatos, que no tienen otro job;
         # el repaso de portadas y precios (26,5 min el 24/12) queda para Precios Amazon.
@@ -801,6 +802,7 @@ def refresh(*, publish=False):
     synopsis_failure = None
     if amazon and not urgente:
         antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+        anotar('Sinopsis')
         try:
             changed = sinopsis_refresh(config, publish=True) or changed
         except (Exception, SystemExit) as exc:  # noqa: BLE001
@@ -811,6 +813,8 @@ def refresh(*, publish=False):
     # corría ninguna noche: 166 autores nunca se miraron y 129 casados seguían sin foto. Misma regla que las sinopsis.
     authors_failure = None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    if not urgente:
+        anotar('Autores')
     try:
         changed = (not urgente and autores_refresh()) or changed
     except (Exception, SystemExit) as exc:  # noqa: BLE001
@@ -821,6 +825,8 @@ def refresh(*, publish=False):
     # Cada noche enlaza con las fichas existentes y crea las de los sellos que todostuslibros confirma, por nº de libros.
     publishers_failure = None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    if not urgente:
+        anotar('Sellos')
     try:
         changed = (not urgente and sellos_refresh()) or changed
     except (Exception, SystemExit) as exc:  # noqa: BLE001

@@ -38,7 +38,10 @@ class AccessibleBuying(unittest.TestCase):
             with self.subTest(book=link['book']):
                 a=link['attrs']
                 name=a.get('aria-label') or a.get('title') or link['text'].strip()
-                self.assertIn(link['book'].casefold(),name.casefold())
+                # El botón dice el título como se ve en la tarjeta, sin el paréntesis final («(Ómnibus Deseo)»): vale
+                # si es el comienzo del título completo (26/12, dos libros).
+                visto=name.split(': ',1)[-1].rsplit(' (otra pestaña)',1)[0].strip().casefold()
+                self.assertTrue(len(visto)>1 and link['book'].casefold().startswith(visto),name)
                 self.assertEqual(a.get('target'),'_blank')
                 self.assertTrue({'sponsored','nofollow','noopener','noreferrer'} <= set(a.get('rel','').split()))
 

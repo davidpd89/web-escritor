@@ -24,7 +24,7 @@ RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
 AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from reading_intake_core import _name_words, canonical_authors, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import _name_words, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 from reading_ratings_refresh import write_changed  # noqa: E402
@@ -86,12 +86,24 @@ def remove_retired_pages(retired, recorded, root=ROOT):
     return removed
 
 
+def misma_persona(palabras):
+    """True si las firmas (en palabras plegadas) pueden ser una persona, dado que ya comparten identificador: el mismo
+    apellido final o una que continúa a la otra («Haizea López» / «Haizea López Martínez»). Una firma conjunta
+    («Sonia Calaza López e Ixusko Ordeñana») continúa a la de su primera persona y no es ella."""
+    if any(len(p) < 2 for p in palabras):
+        return False
+    larga = max(palabras, key=len)
+    if any({'y', 'e', 'i', 'and'} & set(larga[len(p):]) for p in palabras):
+        return False
+    return len({p[-1] for p in palabras}) == 1 or all(larga[:len(p)] == p for p in palabras)
+
+
 def mismo_identificador(authors, cuenta):
     """{nombre: nombre} de fichas bibliográficas distintas con el mismo Wikidata o el mismo autor de Amazon.
 
     24/12: 15 personas tenían dos fichas con el mismo identificador. El identificador solo no basta: «Kishimoto» (una
-    comedia romántica) llevaba el de Masashi Kishimoto. Se piden dos nombres de dos palabras o más con el apellido
-    final en común; lo demás lo avisa el control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
+    comedia romántica) llevaba el de Masashi Kishimoto. Se pide además que los nombres casen
+    (`misma_persona`); lo demás lo avisa el control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
     mapping, avisos = {}, []
     for campo in ('wikidata', 'amazon_autor_id'):
         grupos = collections.defaultdict(list)
@@ -102,7 +114,7 @@ def mismo_identificador(authors, cuenta):
             palabras = [_name_words(a['nombre']) for a in fichas]
             if len(fichas) < 2:
                 continue
-            if all(len(p) >= 2 for p in palabras) and len({p[-1] for p in palabras}) == 1:
+            if misma_persona(palabras):
                 best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', -cuenta[a['nombre']], a['nombre']))
                 mapping.update({a['nombre']: best['nombre'] for a in fichas
                                 if a is not best and a.get('tipo') == 'bibliografico'})
@@ -170,16 +182,40 @@ def rename_in_descriptions(catalogue, changed):
         book['descripcion_breve'] = text
 
 
+def corregir_grafia_de_fichas(catalogue, authors):
+    """Renombra la ficha mal escrita («Lope De Vega») y la firma de sus libros, sin cambiar su dirección. La firma del
+    libro sigue siempre a la ficha (`canonical_authors`), así que corregir solo el libro no servía: 24 obras de Lope
+    salían con la grafía mala aunque la tabla tuviera la buena (26/12). Devuelve (id, antes, después) por libro."""
+    ocupados = {a['nombre'] for a in authors['autores']}
+    nuevo = {}
+    for a in authors['autores']:
+        bueno = grafia_de_ficha(a['nombre'])
+        if bueno != a['nombre'] and bueno not in ocupados:
+            nuevo[a['nombre']] = bueno
+            ocupados.add(bueno)
+            if isinstance(a.get('descripcion'), str):
+                a['descripcion'] = a['descripcion'].replace(a['nombre'], bueno)
+            a['nombre'] = bueno
+    changed = []
+    for book in catalogue['libros']:
+        fixed = [nuevo.get(n, n) for n in book['autores']]
+        if fixed != book['autores']:
+            changed.append((book['id'], book['autores'], fixed))
+            book['autores'] = fixed
+    return changed, nuevo
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     cat_path, auth_path = ROOT / 'data/reading-catalogue.json', ROOT / 'data/reading-authors.json'
     catalogue, authors = catalogue_store.load(cat_path), read(auth_path)
-    changed = []
+    changed, renombradas = corregir_grafia_de_fichas(catalogue, authors)
+    indice = author_index([display_author(a['nombre']) for a in authors['autores']])  # las fichas ya corregidas, como se muestran
     taken = collections.Counter(work_key(b, b['autores']) for b in catalogue['libros'])
     for book in catalogue['libros']:
-        fixed = canonical_authors(split_authors(book['autores']))
+        fixed = canonical_authors(split_authors(book['autores']), indice)
         if fixed != book['autores']:
             # Como en `unify_variants`: si la grafía de la ficha dejara dos ediciones con el mismo título y autores,
             # esta se queda como estaba (el contrato las pide en una ficha; lo decide la carga). 14/12: isbn-9788419356871.
@@ -195,12 +231,14 @@ def main():
     if args.check:
         for ident, old, new in changed:
             print(f'{ident}: {old} -> {new}')
-        if changed:
+        for antes, despues in renombradas.items():
+            print(f'ficha: {antes} -> {despues}')
+        if changed or renombradas:
             print('Autores sin normalizar; ejecutar scripts/normalize-reading-authors.py', file=sys.stderr)
             return 1
         print(f'Autores normalizados: {len(catalogue["libros"])} libros')
         return 0
-    if not changed:
+    if not changed and not renombradas:
         print('Nada que normalizar')
         return 0
     rename_in_descriptions(catalogue, changed)

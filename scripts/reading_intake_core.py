@@ -180,7 +180,9 @@ AUTORES_UNIFICADOS = {
     'Alexandre Dumas': ('Alejandro Dumas',),
     'Allan R Brewer-Carías': ('Allan Brewer-Carías',),
     'Ana Oncina': ('Ana Oncina Tortosa',),
+    'Angel O. Navarro Zayas': ('Angel Navarro Zayas',),
     'Anne Aband': ('Anne R. Aband',),
+    'Arsenio Dacosta Martínez': ('Arsenio Dacosta',),
     'Arthur Conan Doyle': ('Sir Arthur Conan Doyle',),
     'Baltasar de Vitoria': ('Baltasar de Vitoria ((O F M ))', 'Baltasar de (O F M ) Vitoria'),
     'Bibiana Collado Cabrera': ('Bibana Collado Cabrera',),
@@ -189,11 +191,12 @@ AUTORES_UNIFICADOS = {
     'Brian McClellan': ('Brain McClellan',),
     'Departamento de Documentación Iberley': ('Departamento de Documentación de Iberley', 'Iberley Departamento de documentación'),
     'E. T. A. Hoffmann': ('E.t.a. Hoffmann', 'E.T.A. Hoffman'),
+    'Eduardo Vaquerizo Rodríguez': ('Eduardo Vaquerizo',),
     'Enrique V. Vegas': ('Enrique Vegas',),
     'Ernesto Valdés Jane': ('Ernesto Vald»S Jane',),
     'F. Scott Fitzgerald': ('Francis Scott Fitzgerald',),
     'Federico García Lorca': ('Federico Garca Lorca',),
-    'Felipe Scio de San Miguel': ('Phelipe Scio De San Miguel',),
+    'Felipe Scio de San Miguel': ('Phelipe Scio De San Miguel', 'Felipe Scio de San Miguel (Bishop)'),
     'Fernando Castro Flórez': ('Fernanco Castro Flórez',),
     'Fernando de Alva Ixtlilxóchitl': ('Fernando Alva de Ixtlilxóchitl',),
     'Fiódor Dostoievski': ('Fiódor M. Dostoievski', 'Fiódor Dostoyevski', 'Fiódor M. Dostoyevski', 'Fiodor Dostoyevsky', 'Fiodor Mijaïlovich Dostoevskiï', 'Dostoyevski F. M.'),
@@ -202,10 +205,12 @@ AUTORES_UNIFICADOS = {
     'Friedrich Nietzsche': ('Friederich Nietzche',),
     'Georgina Lázaro': ('Georgina Lázaro León',),
     'Gustavo Geirola': ('Gustavo O Geirola',),
+    'H. G. Wells': ('H.G. Wells', 'Herbert George Wells', 'Herbert G. Wells'),
     'H. P. Lovecraft': ('Howard Phillips Lovecraft',),
     'Harold Foster': ('Harold R. Foster',),
     'Héctor García (Kirai)': ('Héctor García',),
     'Helena Petrovna Blavatsky': ('Helena Petovna Blavatsky',),
+    'Henry David Thoreau': ('Henry D. Thoreau',),
     'Homero': ('Homer',),
     'Humberto Sprovieri Humby': ('Humberto i Sprovieri Humby',),
     'Humberto Villafuerte': ('Humberto Vilafuerte',),
@@ -218,17 +223,22 @@ AUTORES_UNIFICADOS = {
     'Johann Wolfgang von Goethe': ('Johann Wolfgang Goethe',),
     'John H. Elliott': ('John H. Elliot',),
     'John M. Cobin': ('John Cobin',),
+    'Jorge Luis Borges': ('J.L. Borges',),
+    'José Ramón Díaz de Durana': ('José Ramón Díaz de Durana Ortiz de Urbina',),
     'Juan Miguel Hernández León': ('Juna Miguel Hernández León',),
     'Juan Miguel Zunzunegui': ('Juan Miguell Zunzunegui',),
     'Julio Verne': ('Jules Verne',),
     'Karl Marx': ('Carlos Marx',),
     'Khalil Gibran': ('Kahlil Gibran', 'Gibran Kahlil Gibran'),
+    'Lao-Tse': ('Laozi', 'Lao Tzu'),
     'Ledicia Costas': ('Ledidia Costas',),
     'León Tolstói': ('Lev Tolstói', 'Lev N. Tolstói', 'Liev N Tolstoi'),
     'Liudmila Ulítskaya': ('Ludmila Ulitskaya',),
+    'Lope de Vega': ('Félix Lope de Vega y Carpio', 'Lope de Vega y Carpio', 'Félix Lope de Vega'),
     'Lucy Maud Montgomery': ('Lucy M Montgomery',),
     'Luis de la Puente': ('Luis de la Puente ((S I ))',),
     'Mamen Bustamante': ('Mamen Bustamente',),
+    'Manu Larcenet': ('Larcenet',),
     'Maria Grau i Saló': ('Maria Grau Saló',),
     'Mark Twain': ('Marc Twain',),
     'Masami Yuuki': ('Masami Yuki',),
@@ -242,6 +252,9 @@ AUTORES_UNIFICADOS = {
     'Osvaldo Torres Santiago': ('Osvalldo Torres Santiago',),
     'Pablo Nassarre': ('Pablo Nasarre',),
     'Paramahansa Yogananda': ('Paramhansa Yogananda',),
+    'Rafael Salin-Pascual': ('Dr. Rafael Salin-Pascual',),
+    'Rainer Maria Rilke': ('R.M. Rilke',),
+    'Ramiro Calle': ('Ramiro Calle Capilla',),
     'Ramón María del Valle-Inclán': ('Ramón del Valle-Inclán',),
     'Raquel Touriñán Lemus': ('Raquel Touri??n Lemus',),
     'Real Academia Española': ('Real Academia Española (Madrid)',),
@@ -253,12 +266,45 @@ AUTORES_UNIFICADOS = {
     'Stephen Hawking': ('Stephen W. Hawking',),
     'Taiyo Matsumoto': ('Taiyou Matsumoto',),
     'Tatiana Țîbuleac': ('Tatiana Ibuleac', 'Tatiana Ţîbuleac'),
+    'Tirso de Molina': ('Gabriel Téllez', 'Fray Gabriel Téllez'),
     'Tomás de Kempis': ('Thomas (a Kempis)', 'Thomas a Kempis'),
     'Vicenç Fisas Armengol': ('Vicenç Fisas i Armengol',),
     'Vicente J. Valera Gómez de la Peña': ('Vicente Valera',),
     'Viktor Frankl': ('Viktor E. Frankl',),
     'Virgilio': ('Publio Virgilio Marón',),
     'Wilkie Collins': ('W. Wilkie Collins',),
+    # 26/12: misma obra firmada de las dos formas o el mismo autor de Amazon.
+    'Carlos Romá Mateo': ('Carlos Romá',),
+    'Darío Vilas': ('Darío Vilas Couselo',),
+    'Deepak Chopra': ('Deepak Chopra MD M.D.',),
+    'Diana Carolina Quintero Gil': ('Diana Quintero',),
+    'Gareth Moore': ('Dr. Gareth Moore',),
+    'Dra. Nora Hilda González Durán': ('Dr. Nora Hilda González Durán',),
+    'Emiliana Ramos Remedios': ('Emiliana Ramos',),
+    'Gertrudis Gómez de Avellaneda': ('Gertrudis Gómez Avellaneda de Arteaga', 'Gertrudis Gómez de Avellaneda y Arteaga'),
+    'Jean Dufaux': ('Dufaux',),
+    'Joe Dispenza': ('Dispenza',),
+    'Josep Lluís Berdonces': ('Dr Josep Lluis Berdonces',),
+    'José Zorrilla': ('José - Adaptación de Olga M. Yuste Zorrilla',),
+    'Juana Salabert': ('Juana Salabert Gonzalez',),
+    'Laura Gallego': ('Laura Laura Gallego',),
+    'Liudmyla Pytel': ('Pytel',),
+    'Lluís Montoliu': ('Lluís Montoliu José',),
+    'Lucía Galán Bertrand': ('Dra Lucía Galán',),
+    'Luciano Méndez': ('Luciano Méndez Sánchez',),
+    'Marta del Riego Anta': ('Marta del Riego',),
+    'René Goscinny': ('GOSCINNY',),
+    'Sebastián Celestino': ('Sebastián Celestino Pérez',),
+    'Susana Ubierna': ('Dra. Susana Ubierna',),
+    'Tania Safura Adam': ('Tania Safura Adam Mogne',),
+    'Vicente Medina': ('Vicente Medina y Tómas',),
+    'Vonda Wright': ('Dr. Vonda Wright', 'Dra. Vonda Wright'),
+    'Ángel del Riego Anta': ('Ángel del Riego',),
+    'Mateo Alemán': ('Mateo Aleman',),
+    'Santa Teresa de Lisieux': ('Santa Teresa De Lisieux',),
+    'Soledad Acosta de Samper': ('Soledad Acosta De Samper',),
+    'Clorinda Matto de Turner': ('Clorinda Matto De Turner',),
+    'Joan Ramis i Ramis': ('Joan Ramis I Ramis',),
 }
 _AUTOR_UNIFICADO = {_fold(v): nombre for nombre, variantes in AUTORES_UNIFICADOS.items() for v in variantes}
 
@@ -336,6 +382,10 @@ def _split_pair(name: str, pattern: str) -> list[str]:
     # «Ortega y Gasset» (un apellido tras la conjunción) son un solo nombre.
     parts = re.split(pattern, name)
     if pattern.startswith(r"\s*,") and _ENTITY_ENUMERATION.match(name):
+        return [name]
+    # Lo que empieza en minúscula tras la «y» es el segundo apellido, no otra persona: «Antonio León y de Gama», «Rafael
+    # Tovar y de Teresa» (26/12: al escribir bien la partícula salían los autores «de Gama» y «de Teresa»).
+    if len(parts) > 1 and not pattern.startswith(r"\s*,") and any(part[:1].islower() for part in parts[1:]):
         return [name]
     if len(parts) > 1 and all(len(part.split()) >= 2 for part in parts):
         return parts
@@ -504,6 +554,25 @@ def _unify_rotations(mapping: dict, counts: dict, recorded: set, pinned: set) ->
         mapping.update({n: best for n in counts if n != best and (n in losers or mapping.get(n) in losers)})
 
 
+# Partículas españolas escritas en mayúscula en medio del nombre («Manuel Fernández Y González», «Ángel Del Río»). «De»
+# suelto no entra: en «Daniel De Leo» o «Carl Van Vechten» la mayúscula es del apellido.
+_PARTICULA = re.compile(r"(?<= )(?:Y|Del|[Dd]e (?:La|Las|Los)|De (?:la|las|los))(?= )")
+# La mayúscula es suya (nombre artístico, apellido extranjero o topónimo).
+_PARTICULA_PROPIA = {"Walter De la Mare", "Lana Del Rey", "Daniel Del Vecchio", "Laila Del monte",
+                     "Étienne de La Boétie", "NBLA-Nueva Biblia de Las Américas"}
+
+
+def grafia_de_ficha(name: str) -> str:
+    """El nombre con que debe quedar una ficha de autor cuando solo cambian mayúsculas o tildes: el de la tabla
+    AUTORES_UNIFICADOS («Lope De Vega» → «Lope de Vega», 26/12) o, si no está, con las partículas en minúscula."""
+    for bueno in AUTORES_UNIFICADOS:
+        if bueno != name and _fold(bueno) == _fold(name):
+            return bueno
+    if name in _PARTICULA_PROPIA or name in AUTORES_UNIFICADOS:
+        return name
+    return _PARTICULA.sub(lambda m: m.group().lower(), name)
+
+
 _AUTHOR_INDEX: dict = {}
 
 
@@ -563,7 +632,15 @@ def _is_shout(word: str) -> bool:
 _PEGADO = re.compile(r"([A-ZÁÉÍÓÚÑÜ]{2,}[!?.:;,»”\"')]+)(?=[a-záéíóúñü])")
 
 
+# Rótulo sin signo que se comió el principio de la frase («MANGA PARA ADULTOSro de 3.000 años, el Señor…», por «Dentro»;
+# 26/12, dos fichas de Amazon): lo perdido no se puede rehacer, así que se empieza en la frase siguiente.
+_ROTULO_PEGADO = re.compile(r"^(?:[A-ZÁÉÍÓÚÑÜ]{2,} ){2,}[A-ZÁÉÍÓÚÑÜ]{2,}[a-záéíóúñü][^.!?…]*[.!?…]+\s+(?=[A-ZÁÉÍÓÚÑÜ¿¡«])")
+
+
 def _despegar(text: str) -> str:
+    m = _ROTULO_PEGADO.match(text.replace(".000", "_000"))  # el punto de «3.000» no acaba la frase
+    if m and len(text[m.end():].split()) >= 10:
+        text = text[m.end():]
     return _PEGADO.sub(r"\1 ", text)
 
 

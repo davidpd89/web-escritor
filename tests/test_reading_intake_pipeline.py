@@ -446,6 +446,7 @@ class ContractTests(unittest.TestCase):
             # Libro manual sintético (id sin ISBN) a partir de uno real de la carga: no hay manuales en el catálogo.
             real = next(b for b in source['libros'] if b['estado'] == 'publicado' and b.get('portada_local'))
             manual = dict(copy.deepcopy(real), id='lib-0001')
+            manual.pop('portadas_formato', None)  # apuntan a otros ficheros del almacén, que aquí no están (#3156)
             source['libro_categorias'] = [dict(r, libro_id='lib-0001') for r in source['libro_categorias'] if r['libro_id'] == real['id']]
             source['libros'] = [manual]
             (root / 'data/reading-catalogue.json').write_text(json.dumps(source), encoding='utf-8')

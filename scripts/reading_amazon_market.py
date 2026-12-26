@@ -1945,8 +1945,8 @@ def precio_mas_reciente(option,asin,cents,visto):
         return False
     if precio_de_socio_audible(option['formato'],option['precio_centimos'],cents):
         return True
-    if visto<=str(option.get('fecha_verificacion') or ''):
-        return False
+    if visto<=str(option.get('fecha_verificacion') or '') or precio_de_socio_audible(option['formato'],cents,option['precio_centimos']):
+        return False  # más viejo, o el de socio de Audible frente al público que ya teníamos
     return option['formato'] in DIGITAL_FORMATS or cents<=2*option['precio_centimos']
 
 

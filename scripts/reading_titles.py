@@ -187,6 +187,20 @@ def _a_bytes(text):
     return bytes(out)
 
 
+# Un texto bien leído con algún trozo roto («desagertu egin daâ€¦», «—Â» y un control invisible: 5 fichas de Amazon, 26/12):
+# entero no se puede volver a leer, porque sus tildes buenas no son bytes UTF-8. Se rehace solo cada trozo.
+_SIGUE = '[' + ''.join(re.escape(bytes([n]).decode('cp1252', 'replace').replace('\ufffd', chr(n))) for n in range(0x80, 0xC0)) + ']'
+MOJIBAKE_TROZO = re.compile(f'[ÃÂ]{_SIGUE}|â€{_SIGUE}')
+
+
+def _trozo_legible(m):
+    try:
+        letra = _a_bytes(m.group()).decode('utf-8')
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return m.group()
+    return '' if '\x80' <= letra <= '\x9f' else letra  # un control C1 no se ve ni significa nada
+
+
 def fix_mojibake(text):
     """UTF-8 leído como Windows-1252 («quÃ­mica», «â€•»): vuelve al texto original. Si no es
     reversible, se deja igual. Origen (19/11, isbn-9791399079395): la fuente lo trajo así y la tarjeta ya no
@@ -195,7 +209,7 @@ def fix_mojibake(text):
         try:
             return _a_bytes(text).decode('utf-8')
         except (UnicodeEncodeError, UnicodeDecodeError):
-            return text
+            return MOJIBAKE_TROZO.sub(_trozo_legible, text)
     return text
 
 
