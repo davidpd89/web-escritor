@@ -1616,6 +1616,7 @@ def chat(question, port, wait_min, follow_up):
                     browser = bc.connect_cdp(p.chromium, f'http://127.0.0.1:{target}')
                     if not browser.contexts:
                         raise RuntimeError('CDP sin contexto ChatGPT')
+                    bc.sweep_orphans(target)  # 26/12: un proceso cortado o reiniciado dejaba su pestaña (4 en un día, hasta 9 h)
                     pg = browser.contexts[0].new_page()
                     # 02/12: la pestaña se anota como propia (id CDP + PID). Sin eso, `close_if_idle` de OTRO proceso en el mismo Edge la veía
                     # ajena y cerraba el navegador a media respuesta (autores con TargetClosedError en bucle mientras corrían las editoriales).

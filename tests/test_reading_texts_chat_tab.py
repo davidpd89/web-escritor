@@ -33,6 +33,7 @@ def fakes(log, login=False, recover=None):
         _close_dedicated_if_idle=lambda: log.append('close_if_idle'))
     bc = types.ModuleType('browser_common')
     bc.connect_cdp = lambda chromium, url: browser
+    bc.sweep_orphans = lambda port: log.append(('sweep', port)) or 0
     bc.register_owned = lambda pg, port: log.append(('register', port)) or 'T1'
     bc.forget_owned = lambda target: log.append(('forget', target))
     al = types.ModuleType('action_ledger')
@@ -64,16 +65,16 @@ class ChatTabOwnershipTest(unittest.TestCase):
 
     def test_tab_is_registered_before_use_and_forgotten_before_idle_close(self):
         log = self.run_chat()
-        self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle'])
+        self.assertEqual(log, [('sweep', 9261), ('register', 9261), ('forget', 'T1'), 'close_if_idle'])
 
     def test_tab_is_forgotten_when_the_chat_fails(self):
         log = self.run_chat(login=True)
-        self.assertEqual(log, [('register', 9261), ('copia', 9261, True), ('forget', 'T1'), 'close_if_idle', 'login'])
+        self.assertEqual(log, [('sweep', 9261), ('register', 9261), ('copia', 9261, True), ('forget', 'T1'), 'close_if_idle', 'login'])
 
     def test_expired_session_is_copied_from_another_edge_and_the_chat_goes_on(self):
         # 03/12: sesión perdida al reiniciar el Edge; otro Edge vivo la tiene: se copia, se recarga y no se aparta el lote
         log = self.run_chat(login=True, recover=lambda state: state.update(login=False) or True)
-        self.assertEqual(log, [('register', 9261), ('copia', 9261, True), ('forget', 'T1'), 'close_if_idle'])
+        self.assertEqual(log, [('sweep', 9261), ('register', 9261), ('copia', 9261, True), ('forget', 'T1'), 'close_if_idle'])
 
     def test_unusual_activity_libera_pestana_y_no_pide_otro_turno(self):
         log = []
@@ -84,7 +85,7 @@ class ChatTabOwnershipTest(unittest.TestCase):
              mock.patch.object(texts, 'instant_power'), self.assertRaises(texts.chatgpt_pausa.ChatGPTUnusualActivity):
             texts.chat('pregunta', 0, 1, follow)
         follow.assert_not_called()
-        self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle'])
+        self.assertEqual(log, [('sweep', 9261), ('register', 9261), ('forget', 'T1'), 'close_if_idle'])
 
     def test_timeout_con_aviso_visible_tambien_activa_pausa_larga(self):
         log = []
@@ -102,7 +103,7 @@ class ChatTabOwnershipTest(unittest.TestCase):
         with mock.patch.dict(sys.modules, modules), mock.patch.object(texts, 'rrss', return_value=cc), \
              mock.patch.object(texts, 'instant_power'), self.assertRaises(texts.chatgpt_pausa.ChatGPTUnusualActivity):
             texts.chat('pregunta', 0, 1, lambda *_: None)
-        self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle'])
+        self.assertEqual(log, [('sweep', 9261), ('register', 9261), ('forget', 'T1'), 'close_if_idle'])
 
     def test_texto_de_excepcion_sin_aviso_visible_no_activa_pausa(self):
         log = []

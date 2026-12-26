@@ -77,12 +77,13 @@ class IA:
     conservar: bool = False     # Copilot pide el PingID con cada Edge nuevo: el suyo no se cierra
 
 
+# 26/12/2026: con lotes de 10, Copilot tardaba por lote lo mismo que Meta con 20 (65 y 69 s) y hacía la mitad de fichas.
 # Orden de arranque. Copilot conserva su Edge: solo él pide el PingID con cada uno nuevo.
 IAS = (
     IA('meta', 'meta', 9239, 20, SERVICIO / 'perfil-meta'),
     IA('gemini', 'gemini-web', 9267, 10, SERVICIO / 'perfil-gemini'),
-    IA('chatgpt', 'chatgpt', 9240, 10),
-    IA('copilot', 'copilot-web', 9264, 10, Path.home() / '.edge-copilot-9264', True),
+    IA('chatgpt', 'chatgpt', 9240, 20),
+    IA('copilot', 'copilot-web', 9264, 20, Path.home() / '.edge-copilot-9264', True),
 )
 
 
