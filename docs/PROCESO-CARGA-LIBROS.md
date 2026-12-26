@@ -116,7 +116,9 @@ El listado del día se compara con el anterior. Si en un libro publicado cambia 
 
 **Precios, formatos y valoración de lo publicado** (`scripts/amazon_lotes.py`): el lector pregunta a Amazon por los libros de la web de 16 en 16, en una sola búsqueda con sus ISBN. Cada libro, cada 2 días, porque la web deja de enseñar un precio a los 3 días de comprobarlo. Medido el 25/12: encuentra 233 de 240, unos 20.000 libros por hora.
 
-Manda el precio visto más tarde, siempre que sea del mismo formato y edición. El del audiolibro no se toma de ahí, porque puede ser el de socio de Audible.
+Manda el precio visto más tarde, siempre que sea del mismo formato y edición. El del audiolibro solo sale de su propia ficha, el de compra: la tarjeta del listado da el de socio de Audible, un 30 % menos. Sin esa ficha leída, el audiolibro va sin precio.
+
+El precio en papel de un revendedor, muy por encima del de catálogo o del resto de formatos, no se enseña (`price_outliers` en `scripts/reading_amazon_market.py`).
 
 ## Fase 5. Textos
 
@@ -158,3 +160,6 @@ La sinopsis de la editorial no se reescribe: se deja entera y se añade texto pr
 - 25/12/2026, inventario: 321 bloques distintos en 8 páginas enteras de libros muy diferentes. Todo lo que habla del libro se guarda, menos las fotos y vídeos que suben los clientes y la muestra de audio.
 - 25/12/2026, fase 3: 735 libros ya preparados esperaban en 10 ramas y cada carga recogía una.
 - 25/12/2026, fase 3, sin publicar: 12 fichas. 2 completas, 4 sin portada, 3 agendas o métodos de idiomas, 2 libros de texto y 1 sin género claro.
+- 26/12/2026, audiolibros: 322 de 1.094 enseñaban el precio de socio. 466 corregidos y 369 sin precio hasta leer su ficha (#3162, #3166).
+- 26/12/2026, autores: 205 libros con la firma unificada. Tras el repaso, 0 publicados incumplen las reglas de la carga (antes, 75).
+- 26/12/2026, carga: 107 min de repasos sin altas y 23 min la vuelta de montaje (antes, entre 45 y 90).
