@@ -151,6 +151,31 @@ class PriceOutlierTests(unittest.TestCase):
             {'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/8400000001?tag=t', 'precio_centimos': 3500}]}
         self.assertEqual(drop_price_outliers(book), [])
 
+    def test_cheap_pocket_or_own_list_price_do_not_make_a_good_price_an_outlier(self):
+        """26/12: «Niebla» (tapa dura 18,45 €, bolsillo 3,57 €) y un precio cercano a su PVP se quedan."""
+        def libro(caro, barato, pvp=None):
+            return {'id': 'x', 'pvp_centimos': pvp, 'formatos_compra': [
+                {'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/8400000001?tag=t', 'precio_centimos': caro},
+                {'formato': 'bolsillo', 'url': 'https://www.amazon.es/dp/8400000000?tag=t', 'precio_centimos': barato}]}
+        self.assertEqual(drop_price_outliers(libro(1845, 357, 375)), [])
+        self.assertEqual(drop_price_outliers(libro(9500, 995, 10000)), [])
+        self.assertEqual(len(drop_price_outliers(libro(19500, 995, 1045))), 1)
+
+    def test_reseller_price_does_not_come_back_through_the_product_page_or_the_repairer(self):
+        """26/12: el barrido quitaba la tapa dura a 312 € y la ficha leída la volvía a poner."""
+        import reparar_en_origen
+        book = {**copy.deepcopy(BOOK), 'pvp_centimos': None, 'formatos_compra': [
+            {'formato': 'tapa-blanda', 'url': 'https://www.amazon.es/dp/8400000000?tag=t', 'precio_centimos': 1299,
+             'fecha_verificacion': '2026-12-25'},
+            {'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/B00G9BVVCU?tag=t', 'fecha_verificacion': '2026-12-25'}]}
+        record = {'estado': 'ok', 'fecha': '2026-12-25', 'amazon': {'tapa-dura': 'B00G9BVVCU'},
+                  'ficha': {'precios': {'tapa-dura': 31200}}}
+        apply_audit(book, record, 't')
+        self.assertNotIn('precio_centimos', next(o for o in book['formatos_compra'] if o['formato'] == 'tapa-dura'))
+        next(o for o in book['formatos_compra'] if o['formato'] == 'tapa-dura')['precio_centimos'] = 31200
+        self.assertGreater(reparar_en_origen.repara_precios(book, None), 0)
+        self.assertNotIn('precio_centimos', next(o for o in book['formatos_compra'] if o['formato'] == 'tapa-dura'))
+
     def test_sweep_cleans_saved_outliers_of_books_not_due_tonight(self):
         """22/12: 10 publicados de antes de la regla seguían con su tapa dura de revendedor hasta su turno semanal."""
         import reading_amazon_market as market

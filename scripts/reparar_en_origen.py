@@ -36,7 +36,7 @@ from urllib.parse import urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amazon_rutas_catalogo  # noqa: E402
 import reading_normalizar  # noqa: E402
-from reading_amazon_market import precio_de_socio_audible  # noqa: E402
+from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
@@ -344,6 +344,8 @@ def detecta_precios(book, hoy=None):
     for opcion in _ofertas_con_precio(book):
         if motivo := precio_incumple(book, opcion, hoy):
             return f'{book.get("id")}/{opcion.get("formato")}: {motivo}'
+    for raro in price_outliers(book):
+        return f'{book.get("id")}/{raro["formato"]}: precio de revendedor'
     return None
 
 
@@ -371,7 +373,7 @@ def repara_precios(book, ctx, hoy=None):
             opcion.pop('precio_centimos')
             opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
             cambios += 1
-    return cambios
+    return cambios + len(drop_price_outliers(book))  # precio de revendedor: la oferta sigue, sin precio
 
 
 # --- fecha de publicación imposible (15/12/2026) ------------------------------------------------------------------
