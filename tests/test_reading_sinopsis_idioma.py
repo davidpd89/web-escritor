@@ -125,6 +125,20 @@ class EdicionEnOtraLengua(unittest.TestCase):
         self.assertIsNone(idioma.detecta_sinopsis_idioma(libro))
         self.assertIsNone(idioma.cola_traducida(f'{es} --- {es}'), 'dos partes en castellano no se cortan')
 
+    def test_aviso_legal_en_ingles_detras_de_la_sinopsis(self):
+        es = ('Este catálogo es una guía completa de todas las aves observadas en Andalucía. El autor ofrece una visión de la '
+              'riqueza y la diversidad de la fauna de esta región de España.')
+        en = ('This work has been selected by scholars as being culturally important, and is part of the knowledge base of '
+              'civilization as we know it.')
+        en2 = 'We appreciate your support of the preservation process, and thank you for being an important part of keeping it.'
+        texto = f'{es}\n\n{en}\n\n{en2}'
+        self.assertEqual(texto[:idioma.cola_traducida(texto)], es)
+        self.assertIsNone(idioma.cola_traducida(f'{es}\n\n{en}\n\n{es}'), 'vuelve al castellano: es del texto')
+        self.assertIsNone(idioma.cola_traducida(f'{es}\n\n{es}'))
+        self.assertIsNone(idioma.cola_traducida(f'{en}\n\n{en2}'), 'sin castellano delante no hay nada que salvar')
+        from sinopsis_google_books import sinopsis_de
+        self.assertEqual(sinopsis_de(texto)[1], es)
+
     def test_la_traduccion_delante_deja_solo_el_castellano(self):
         """26/12: «Artefactos mágicos» enseñaba la sinopsis inglesa delante de la española."""
         en = ('The book opens the doors to a universe of enchanted objects drawn from the cultures and the traditions of the '

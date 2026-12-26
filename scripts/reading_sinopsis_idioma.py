@@ -83,8 +83,39 @@ TRANSLATION_INLINE = re.compile(
 SEPARADOR_DE_LENGUAS = re.compile(r'\s(?:-{3,}|\*{3,}|_{3,})\s')
 
 
+def _rotulo_ajeno(palabras, idioma):
+    """Un párrafo corto que es del otro idioma: alguna palabra propia suya y ninguna del castellano."""
+    propias = VACIAS.get(idioma) or frozenset()
+    return any(p in propias and p not in VACIAS['es'] for p in palabras) and not any(p in VACIAS['es'] and p not in propias for p in palabras)
+
+
+def _parrafos_ajenos(texto):
+    """Posición desde la que todos los párrafos que quedan están en otro idioma, con castellano delante; None si no la hay.
+
+    Los facsímiles (Legare Street) pegan su aviso legal en inglés tras la sinopsis: ~350 libros publicados se quedaban sin
+    ella porque el texto entero contaba como inglés (26/12/2026)."""
+    corte = None
+    for salto in reversed(list(re.finditer(r'\n\n', texto))):
+        parrafo = texto[salto.end():].split('\n\n', 1)[0]
+        palabras = PALABRAS.findall(parrafo.casefold())
+        if len(palabras) >= MINIMO_PALABRAS:
+            if not idioma_de(parrafo):
+                break  # un párrafo en castellano (o sin rasgos claros): de aquí para arriba no se toca
+            corte = salto.start()
+        elif corte is not None and _rotulo_ajeno(palabras, idioma_de(texto[corte:])):
+            corte = salto.start()  # el rótulo de la otra versión («The Great Divorce»)
+        elif corte is not None and any(p in VACIAS['es'] for p in palabras):
+            break  # frase corta en castellano: es el final de la sinopsis
+        elif corte is None and not idioma_de(texto[salto.end():]) and any(p in VACIAS['es'] for p in palabras):
+            break
+    if corte is None or idioma_de(texto[:corte]) or len(PALABRAS.findall(texto[:corte].casefold())) < MINIMO_PALABRAS:
+        return None
+    return corte
+
+
 def cola_traducida(texto):
-    """Posición donde empieza la traducción pegada detrás del texto (con su cabecera o tras una raya); None si no la hay."""
+    """Posición donde empieza la traducción pegada detrás del texto (con su cabecera, tras una raya o en párrafos
+    aparte); None si no la hay."""
     if not isinstance(texto, str):
         return None
     cabecera = TRANSLATION_INLINE.search(texto)
@@ -94,7 +125,7 @@ def cola_traducida(texto):
     for raya, fin in zip(rayas, [r.start() for r in rayas[1:]] + [len(texto)]):
         if idioma_de(texto[raya.end():fin]) and not idioma_de(texto[:raya.start()]):
             return raya.start()
-    return None
+    return _parrafos_ajenos(texto)
 
 
 def cabeza_traducida(texto):

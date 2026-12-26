@@ -827,7 +827,7 @@ def apply_ficha_completa(book, record, ficha, asins):
         puestos.append('otros_idiomas')
     if (cambio := marcar_suscripcion(book, ficha.get('en_suscripcion'), str(ficha.get('en_suscripcion_fecha') or record.get('fecha') or '')[:10])):
         puestos.append(cambio)
-    for campo, claves in (('tambien_compraron', ('comprados_juntos', 'tambien_compraron')), ('tambien_vieron', ('tambien_vieron', 'relacionados'))):
+    for campo, claves in (('tambien_compraron', ('comprados_juntos', 'tambien_compraron')), ('tambien_vieron', ('tambien_vieron',))):
         if not any(k in ficha for k in claves):
             continue  # la ficha no trajo el carrusel (lectura parcial): se queda lo que había
         ids = []
