@@ -278,7 +278,7 @@ AUTORES_UNIFICADOS = {
     'Darío Vilas': ('Darío Vilas Couselo',),
     'Deepak Chopra': ('Deepak Chopra MD M.D.',),
     'Diana Carolina Quintero Gil': ('Diana Quintero',),
-    'Dr. Gareth Moore': ('Gareth Moore',),
+    'Gareth Moore': ('Dr. Gareth Moore',),
     'Dra. Nora Hilda González Durán': ('Dr. Nora Hilda González Durán',),
     'Emiliana Ramos Remedios': ('Emiliana Ramos',),
     'Gertrudis Gómez de Avellaneda': ('Gertrudis Gómez Avellaneda de Arteaga', 'Gertrudis Gómez de Avellaneda y Arteaga'),
@@ -382,6 +382,10 @@ def _split_pair(name: str, pattern: str) -> list[str]:
     # «Ortega y Gasset» (un apellido tras la conjunción) son un solo nombre.
     parts = re.split(pattern, name)
     if pattern.startswith(r"\s*,") and _ENTITY_ENUMERATION.match(name):
+        return [name]
+    # Lo que empieza en minúscula tras la «y» es el segundo apellido, no otra persona: «Antonio León y de Gama», «Rafael
+    # Tovar y de Teresa» (26/12: al escribir bien la partícula salían los autores «de Gama» y «de Teresa»).
+    if len(parts) > 1 and not pattern.startswith(r"\s*,") and any(part[:1].islower() for part in parts[1:]):
         return [name]
     if len(parts) > 1 and all(len(part.split()) >= 2 for part in parts):
         return parts

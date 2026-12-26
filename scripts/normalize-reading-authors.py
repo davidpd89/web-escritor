@@ -24,7 +24,7 @@ RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
 AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from reading_intake_core import _name_words, author_index, canonical_authors, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import _name_words, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 from reading_ratings_refresh import write_changed  # noqa: E402
@@ -212,7 +212,7 @@ def main():
     cat_path, auth_path = ROOT / 'data/reading-catalogue.json', ROOT / 'data/reading-authors.json'
     catalogue, authors = catalogue_store.load(cat_path), read(auth_path)
     changed, renombradas = corregir_grafia_de_fichas(catalogue, authors)
-    indice = author_index([a['nombre'] for a in authors['autores']])  # con las fichas ya corregidas, no las del disco
+    indice = author_index([display_author(a['nombre']) for a in authors['autores']])  # las fichas ya corregidas, como se muestran
     taken = collections.Counter(work_key(b, b['autores']) for b in catalogue['libros'])
     for book in catalogue['libros']:
         fixed = canonical_authors(split_authors(book['autores']), indice)

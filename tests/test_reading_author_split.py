@@ -268,6 +268,11 @@ class AuthorSplitTest(unittest.TestCase):
         # Dos grafías de la misma ficha en un libro: una sola firma.
         self.assertEqual(canonical_authors(["Clamp", "CLAMP"], index), ["CLAMP"])
 
+    def test_un_segundo_apellido_con_particula_no_es_otra_persona(self):
+        for nombre in ("Antonio León y de Gama", "Rafael Tovar y de Teresa", "Miguel Lasso de la Vega y l'Opez de Tej"):
+            self.assertEqual(split_authors([nombre]), [nombre])
+        self.assertEqual(split_authors(["Itziar Miranda y Jorge Miranda"]), ["Itziar Miranda", "Jorge Miranda"])
+
     def test_retired_profiles_point_to_existing_heirs(self):
         # El control de enlaces acepta la baja de una ficha solo si sus herederas existen.
         retired = json.loads((ROOT / "data/reading-author-retirements.json").read_text(encoding="utf-8"))
