@@ -188,9 +188,9 @@ class AmazonAuditTests(unittest.TestCase):
         self.assertEqual({b['id'] for b in audit.due({'libros': books}, records, now)}, {'antes', 'con-idiomas'})
 
     def test_el_registro_publicado_va_a_un_libro_por_linea(self):
-        libros = {'isbn-2': {'estado': 'ok', 'ficha': {'migas': ['Libros', 'Ficción']}}, 'isbn-1': {'estado': 'sin'}}
+        leidos = {'isbn-2': {'estado': 'ok', 'ficha': {'migas': ['Libros', 'Ficción']}}, 'isbn-1': {'estado': 'sin'}}
         with tempfile.TemporaryDirectory() as tmp:
-            for caso in (libros, {}):
+            for caso in (leidos, {}):
                 ruta = Path(tmp) / 'data/registro.json'
                 audit.write_registro(ruta, 'Nota «x»', caso)
                 texto = ruta.read_text(encoding='utf-8')

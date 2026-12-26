@@ -65,6 +65,13 @@ class FichasPlanas:
     def actualizar(self, data, vistos):
         """Catálogo y registro publicado recién leídos de main: rehace la cola y resume lo que ya está publicado."""
         with self._turno:
+            # Dado por publicado y en main hay una lectura anterior: se perdió (PR cerrada, publicación pisada). Fuera del
+            # registro vuelve a la cola. 26/12/2026: 709 libros publicados con la ficha antigua y la cola vacía.
+            perdidos = [i for i, r in self.registro.items() if r.get('resumen') and i in vistos and _orden(vistos[i]) < _orden(r)]
+            for i in perdidos:
+                del self.registro[i]
+            if perdidos:
+                print(f'Fichas leídas que no llegaron a main, a releer: {len(perdidos)}', flush=True)
             for i, r in self.registro.items():
                 en_main = vistos.get(i) or {}
                 # Releído el mismo día con un extractor más nuevo: lo de main es la lectura anterior y esta falta por publicar.
