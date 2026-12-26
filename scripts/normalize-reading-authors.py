@@ -24,6 +24,7 @@ RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
 AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
+from amazon_autores import quitar_id_compartido  # noqa: E402
 from reading_intake_core import _name_words, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
@@ -242,6 +243,12 @@ def main():
             return 1
         print(f'Autores normalizados: {len(catalogue["libros"])} libros')
         return 0
+    sin_id = quitar_id_compartido(authors['autores'], catalogue['libros'])
+    if sin_id:
+        print('Coautores con el autor de Amazon de otro, retirado: ' + ', '.join(sin_id))
+        if not changed and not renombradas:
+            write_if_changed(auth_path, authors)
+            return 0
     if not changed and not renombradas:
         print('Nada que normalizar')
         return 0

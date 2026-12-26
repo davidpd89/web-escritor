@@ -87,6 +87,15 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertEqual(unify_spellings([["Susaeta Ediciones"]] * 3 + [["Equipo Susaeta"]], pinned=["Equipo Susaeta"]),
                          {"Susaeta Ediciones": "Equipo Susaeta"})
 
+    def test_conjuncion_e_ante_i(self):
+        """26/12: cuatro libros firmados «Sonia Calaza Lopez E Ixusko Ordeñana Gez» tenían una sola autora inventada."""
+        self.assertEqual(split_authors(["Sonia Calaza López e Ixusko Ordeñana Gez"]),
+                         ["Sonia Calaza López", "Ixusko Ordeñana Gez"])
+        self.assertEqual(len(split_authors(["Sonia Calaza Lopez E Ixusko Ordeñana Gez"])), 2)
+        for uno in ("Anne E Hill", "Elizabeth E James", "Débora Bós e Silva", "Catarina Sarmento e Castro",
+                    "Guillermo E Cervantes Delgado"):
+            self.assertEqual(split_authors([uno]), [uno])
+
     def test_misma_persona_con_otro_nombre(self):
         self.assertEqual(split_authors(["Fiódor M. Dostoievski"]), ["Fiódor Dostoievski"])
         self.assertEqual(split_authors(["Fiodor Dostoyevski", "Lev Tolstoi"]), ["Fiódor Dostoievski", "León Tolstói"])

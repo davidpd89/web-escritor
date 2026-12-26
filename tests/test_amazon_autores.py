@@ -300,6 +300,19 @@ class AlCatalogo(unittest.TestCase):
                 'B000000002': {'ficha': {'biografia': 'Biografía de la solapa del libro, bastante larga.', 'origen': 'tarjeta'}},
                 'B000000003': {'leido': '2026-12-20'}}
 
+    def test_coautores_con_la_pagina_de_otro_se_quedan_sin_ella(self):
+        autores = [{'nombre': 'F. Simón', 'amazon_autor_id': 'B0GVX7RQMC', 'amazon_total_libros': 12, 'slug': 'f-simon'},
+                   {'nombre': 'F. Gómez', 'amazon_autor_id': 'B0GVX7RQMC', 'amazon_total_libros': 12},
+                   {'nombre': 'Mari Plata', 'amazon_autor_id': 'B0HK4LM3GC'},
+                   {'nombre': 'Marian Plata', 'amazon_autor_id': 'B0HK4LM3GC'},  # misma persona, libros distintos
+                   {'nombre': 'B. Hernández', 'amazon_autor_id': 'B000000001'}]
+        libros = [{'estado': 'publicado', 'autores': ['F. Simón', 'F. Gómez', 'B. Hernández']},
+                  {'estado': 'publicado', 'autores': ['Mari Plata']}, {'estado': 'publicado', 'autores': ['Marian Plata']}]
+        self.assertEqual(aa.quitar_id_compartido(autores, libros), ['F. Simón', 'F. Gómez'])
+        self.assertEqual(autores[0], {'nombre': 'F. Simón', 'slug': 'f-simon'})
+        self.assertEqual([a.get('amazon_autor_id') for a in autores[2:]], ['B0HK4LM3GC', 'B0HK4LM3GC', 'B000000001'])
+        self.assertEqual(aa.quitar_id_compartido(autores, libros), [])
+
     def test_datos_y_aplicar(self):
         por_isbn = {aa.isbn_de_asin('8400000005'): 'saga-1', '9788400000014': 'otro'}
         datos = aa.datos_catalogo(self.almacen(), por_isbn)

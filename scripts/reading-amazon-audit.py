@@ -1067,6 +1067,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         # Se suma al /e/ID de los listados (bloque de arriba): ese ya escribió el fichero que se relee aquí.
         desde_fichas = amazon_autor_ids(autores.get('autores') or [], published)
         stats['author_ids_added'] += desde_fichas
+        stats['author_ids_shared_removed'] = len(amazon_autores.quitar_id_compartido(autores.get('autores'), data['libros']))
         stats['author_pages_applied'] = 0
         if almacen_autores:  # página de autor (ADR 0011, fase 4): después de los ID recién puestos
             por_isbn = {b['isbn13']: b['id'] for b in data['libros'] if b.get('estado') == 'publicado' and b.get('isbn13')}
