@@ -90,10 +90,35 @@ class Homonimos(unittest.TestCase):
             (False, ficha('Ryū Murakami', biografia_breve='Escritor japonés'), 'No debe confundirse con Haruki Murakami, otro novelista japonés.'),
             (False, ficha(), 'No debe confundirse con la cantante homónima.'),
             (False, {'nombre': 'Eva Nueva', 'nacimiento': '1900'}, 'Nacida en Lugo en 1980.'),
+            # 26/12 (Ana María Romero Yebra): la primera «nacida…» lleva otro año; la biografía da el bueno después.
+            (False, ficha(nacimiento='1945'), 'Eva Nueva es una poeta nacida en Madrid y vinculada a Almería desde 1981. '
+                                              'Eva Nueva nació en Madrid el 23 de octubre de 1945.'),
         ]
         for esperado, autor, texto in casos:
             with self.subTest(texto):
                 self.assertEqual(enrich.es_homonimo(autor, texto), esperado)
+
+    def test_un_qid_descartado_que_vuelve_se_suelta(self):
+        """26/12: la carga #3054 (rama anterior a #2983) devolvió Q583076 a juan-martinez, ya descartado como homónimo."""
+        with tempfile.TemporaryDirectory() as tmp:
+            autores = [{'slug': 'juan', 'nombre': 'Juan', 'tipo': 'bibliografico', 'wikidata': 'Q583076',
+                        'wikidata_descripcion': 'autor español', 'nacimiento': '1862-03-07'},
+                       {'slug': 'otro', 'nombre': 'Otro', 'wikidata': 'Q9', 'wikidata_descripcion': 'x'},
+                       {'slug': 'sano', 'nombre': 'Sano', 'wikidata': 'Q5'}]
+            report = {'juan': {'qid': None, 'motivo': 'homónimo', 'descartados': ['Q583076']},
+                      'otro': {'qid': 'Q10', 'motivo': 'escritor', 'descartados': ['Q9']},
+                      'sano': {'qid': 'Q5', 'motivo': 'escritor', 'descartados': ['Q4']}}
+            payload = {'autores': autores}
+            self.assertEqual(enrich.soltar_homonimos(payload, report, Path(tmp), HOY), 2)
+        juan, otro, sano = autores
+        self.assertNotIn('wikidata', juan)
+        self.assertNotIn('wikidata_descripcion', juan)
+        self.assertNotIn('nacimiento', juan)
+        self.assertEqual(report['juan']['descartados'], ['Q583076'])
+        self.assertIsNone(report['juan']['qid'])
+        self.assertNotIn('wikidata', otro)
+        self.assertEqual(report['otro']['qid'], 'Q10')  # el verificado no se pierde
+        self.assertEqual(sano['wikidata'], 'Q5')
 
     def test_el_nombre_principal_gana_al_alias_entre_escritores(self):
         """25/12: Emily Brontë (14 libros) salía «ambiguo (2)» porque Charlotte la llevaba de alias."""

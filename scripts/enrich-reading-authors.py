@@ -272,8 +272,12 @@ def es_homonimo(author: dict, text: str) -> bool:
     if not author.get('wikidata') or not text:
         return False
     enlazado = (author.get('nacimiento') or '')[:4]
-    found = _NACIDO.search(text) or _NACIDO_ENTRE_PARENTESIS.search(text[:200])
-    if found and enlazado.isdigit() and abs(int(next(g for g in found.groups() if g)) - int(enlazado)) > MARGEN_NACIMIENTO:
+    # Todas las menciones, no la primera: «nacida en Madrid y vinculada a Almería desde 1981» no es su nacimiento si la
+    # biografía dice luego «nació en Madrid el 23 de octubre de 1945» (26/12: Ana María Romero Yebra perdía su Q-id).
+    # Basta una mención que cuadre con el enlazado para que sea la misma persona.
+    found = list(_NACIDO.finditer(text)) or list(_NACIDO_ENTRE_PARENTESIS.finditer(text[:200]))
+    anios = [int(next(g for g in m.groups() if g)) for m in found]
+    if anios and enlazado.isdigit() and all(abs(a - int(enlazado)) > MARGEN_NACIMIENTO for a in anios):
         return True
     aviso = _NO_CONFUNDIR.search(text)
     if not aviso:
@@ -302,6 +306,17 @@ def soltar_identidad(author: dict, report: dict, today: dt.date) -> None:
 def soltar_homonimos(payload: dict, report: dict, root: Path, today: dt.date) -> int:
     sueltos = 0
     for author in payload['autores']:
+        entry = report.get(author['slug']) or {}
+        if author.get('wikidata') and author['wikidata'] in (entry.get('descartados') or ()):
+            # Un QID ya descartado que vuelve a la ficha se suelta siempre, sin mirar textos ni tipo: una carga de una
+            # rama anterior a la corrección lo reintroduce al trasladar sus datos (26/12: #3054 devolvió Q583076 a
+            # juan-martinez tras #2983, y check-wikidata-sameas tumbó el merge gate). Un QID verificado distinto se queda.
+            verificado = entry.get('qid') if entry.get('motivo') in VERIFICADO else None
+            soltar_identidad(author, report, today)
+            if verificado:
+                report[author['slug']] = entry
+            sueltos += 1
+            continue
         path = root / 'data/reading-author-texts' / f"{author['slug']}.json"
         if author.get('tipo') != 'bibliografico' or not author.get('wikidata') or not path.is_file():
             continue
