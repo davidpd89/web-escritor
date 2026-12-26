@@ -67,6 +67,11 @@ def recortar(value, limite):
     return cut.rsplit(' ', 1)[0].rstrip(' ,;:-–—') + '…'
 
 
+# Trozos que Amazon sirve como si fueran otra firma («Mª» de un nombre partido, «Etc», «AI» de una traducción
+# automática). Solo se quitan si queda otro autor; DK, ONE o MAX son firmas de verdad y no están en la lista.
+RESTOS_DE_AUTOR = frozenset(('mª', 'm.ª', 'etc', 'etc.', 'ai', 'ia', 'et al', 'et al.'))
+
+
 def normalizar_autores(book):
     autores = book.get('autores')
     if isinstance(autores, str):
@@ -80,6 +85,7 @@ def normalizar_autores(book):
         nombre = clean_author(texto_plano(autor))
         if nombre and nombre not in limpios:
             limpios.append(nombre)
+    limpios = [nombre for nombre in limpios if nombre.casefold() not in RESTOS_DE_AUTOR] or limpios
     return _set(book, 'autores', limpios) if limpios else 0
 
 
