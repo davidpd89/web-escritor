@@ -497,7 +497,7 @@ def solo_datos(onto: str) -> bool:
     siempre en esa línea del mapa y la segunda tenía que regenerarse otra vez."""
     if not rama_actual().startswith(RAMA_DE_DATOS) or materializar.versionado(ROOT):
         return False
-    rutas = [r for r in git('diff', '--name-only', '-z', onto, 'HEAD').stdout.split('\0') if r]
+    rutas = git_estado.nombres(ROOT, 'diff', '--name-only', onto, 'HEAD')  # con los dos extremos de un renombrado
     return all(DATOS_DE_LECTURA.fullmatch(r) or r in materializar.REGENERADOS_VERSIONADOS for r in rutas)
 
 

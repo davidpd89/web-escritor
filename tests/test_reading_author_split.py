@@ -130,6 +130,31 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertFalse(module.misma_persona(fold("Sonia Calaza López", "Sonia Calaza Lopez E Ixusko Ordeñana Gez")))
         self.assertFalse(module.misma_persona(fold("F. Gómez", "F. Simón")))
 
+    def test_la_ficha_que_se_queda_hereda_lo_de_la_retirada(self):
+        """26/12: unir «Flavia Company i Navau» con «Flavia Company» tiraba su foto y su biografía."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors_hereda", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        vieja = {"nombre": "Flavia Company i Navau", "slug": "flavia-company-i-navau", "tipo": "bibliografico", "wikidata": "Q1",
+                 "foto": {"url": "f"}, "biografia_breve": "b", "amazon_autor_id": "A1", "amazon_biografia": "x",
+                 "identificadores": {"viaf": "1", "bne": "2"}}
+        cambio = [("isbn-1", ["Flavia Company i Navau"], ["Flavia Company"])]
+
+        def hereda(cambios=cambio, **nueva):
+            ficha = {"nombre": "Flavia Company", "slug": "flavia-company", "tipo": "bibliografico", **nueva}
+            module.heredar_datos([vieja], cambios, {"autores": [ficha]})
+            return ficha
+        self.assertEqual(hereda(wikidata="Q1", biografia_breve="propia", identificadores={"viaf": "9"}),
+                         {**vieja, "nombre": "Flavia Company", "slug": "flavia-company", "biografia_breve": "propia",
+                          "identificadores": {"viaf": "9", "bne": "2"}})
+        self.assertNotIn("foto", hereda(wikidata="Q2"), "dos Wikidata distintos son dos personas")
+        otra = hereda(amazon_autor_id="A2")
+        self.assertIn("foto", otra)
+        self.assertNotIn("amazon_biografia", otra, "la biografía de Amazon va con su identificador")
+        self.assertNotIn("foto", hereda([("isbn-1", ["Flavia Company i Navau"], ["Flavia Company", "Otra"])]),
+                         "una firma conjunta no reparte sus datos")
+
     def test_la_ficha_mal_escrita_se_corrige_con_sus_libros(self):
         """26/12: la ficha «Lope De Vega» ganaba a la grafía de la tabla en los 24 libros suyos."""
         import importlib.util

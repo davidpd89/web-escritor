@@ -172,6 +172,41 @@ def unify_variants(catalogue, authors):
     return changed
 
 
+# Lo que describe a la ficha y no a la persona: lo rehace la ficha que se queda.
+PROPIO_DE_LA_FICHA = {'nombre', 'slug', 'tipo', 'descripcion', 'fuentes', 'fecha_verificacion', 'identificadores'}
+
+
+def heredar_datos(retired, changed, authors):
+    """La ficha que se queda recibe lo que solo tenía la retirada: foto, biografía, nacimiento, autor de Amazon.
+
+    26/12: al unir «Flavia Company i Navau» con «Flavia Company» se perdían su foto y su biografía. Solo si la firma se
+    sustituye una a una y ningún identificador las desmiente (dos Wikidata distintos son dos personas)."""
+    fichas = {a['nombre']: a for a in authors['autores']}
+    destino = collections.defaultdict(set)
+    for _, old, new in changed:
+        for nombre in old:
+            if nombre not in new:
+                destino[nombre] |= set(new) - set(old) if len(old) == len(new) else {None}
+    heredado = {}
+    for vieja in retired:
+        nombres = destino.get(vieja['nombre'], set())
+        nueva = fichas.get(next(iter(nombres))) if len(nombres) == 1 else None
+        if not nueva or any(vieja.get(k) and nueva.get(k) and vieja[k] != nueva[k] for k in ('wikidata', 'nacimiento')):
+            continue
+        # Lo de Amazon es un bloque (identificador, biografía, libros, fecha): se lleva entero o no se lleva.
+        otro_amazon = nueva.get('amazon_autor_id') not in (None, vieja.get('amazon_autor_id'))
+        claves = [k for k in vieja if k not in PROPIO_DE_LA_FICHA and k not in nueva
+                  and not (otro_amazon and k.startswith('amazon_'))]
+        for k in claves:
+            nueva[k] = vieja[k]
+        ids = {**vieja.get('identificadores', {}), **nueva.get('identificadores', {})}
+        if ids:
+            nueva['identificadores'] = ids
+        if claves:
+            heredado[nueva['nombre']] = claves
+    return heredado
+
+
 def rename_in_descriptions(catalogue, changed):
     """La descripción breve generada repite la firma («Unholy Blood 01, de Lim Lina»): al cambiar la grafía de una
     persona, cambia también ahí. Solo cuando la firma se sustituye una a una (no al partir «A / B» en dos)."""
@@ -260,6 +295,8 @@ def main():
     gone = lambda a: a.get('tipo') == 'bibliografico' and a['nombre'] not in used and a['nombre'] in replaced  # noqa: E731
     retired = [a for a in authors['autores'] if gone(a)]
     authors['autores'] = [a for a in authors['autores'] if not gone(a)]
+    for nombre, claves in heredar_datos(retired, changed, authors).items():
+        print(f'{nombre}: recibe de la ficha retirada {claves}')
     update_authors(authors, catalogue, [b for b in catalogue['libros'] if b['id'] in split_ids], date.today().isoformat())
     alta_autores(authors, catalogue, date.today().isoformat())  # las grafías unificadas: ficha desde 2 libros, sin sellos
     # Mismo serializador que el refresco de precios: conserva el orden de claves del catálogo.
