@@ -1,7 +1,7 @@
 # Publicación de Amazon robusta (26/12/2026)
 
 Rama `automation/amazon-publicacion-robusta` (worktree `.worktrees/amazon-publica-robusta`), sobre origin/main `bdfbaa1169e`.
-**SIN EMPUJAR**: main está rojo en la cabeza (ver «Bloqueo»). Hay 3 commits locales listos.
+Rebasada sobre main tras #3148/#3155/#3156; pruebas nuevas y de cobertura repetidas (23 en verde).
 
 ## Problema
 `reading-amazon-audit.py publish` (20-40 min) era hija del lector (`Popen`). `amazon-edge-limpiar.ps1` cierra el lector
@@ -32,13 +32,5 @@ regeneración en Actions y la PR quedaba abierta y sin auto-merge.
   validado en 77,8 s, sin avisos.
 - `puerta_previa.py` pasó de 10 min (lanzó `materializar_generados --asegurar`): parada y su proceso cerrado por PID.
 
-## Bloqueo
-main-contratos en rojo desde el 25/12 19:00 (3 runs). En la cabeza `bdfbaa1169e` sigue rojo en local:
-`test_catalogue_index::test_format_2_roundtrips_to_the_same_rows` (IndexError: el índice tiene 18 columnas, con `saga`; las filas
-del test, 17). Los demás tests caídos de ese run pasan en local. Apunte: `.ci/pendientes/actions/2026-12-26-main-rojo-desde-el-25-12-19-00-runs-5183.md`.
-
 ## Pendiente
-- Cuando main esté verde: rebase, `git push -u origin automation/amazon-publicacion-robusta`, PR lista + `gh pr merge --auto --squash`.
-- La PR #3148 sigue abierta (su run 51864524128 lleva en curso desde el 25/12 23:30). Con este cambio la retomará la
-  siguiente pasada de la publicación cuando el lector use el código nuevo.
-- Real: ver en `publish.log` la primera publicación tras el reinicio del lector.
+- Comprobar en `publish.log` la primera publicación real tras reiniciar el lector con este código.
