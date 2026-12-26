@@ -108,7 +108,7 @@ class SeEntiende(unittest.TestCase):
     js = CascadaJS.js
 
     def test_genero_lleva_subtitulo_por_tipo(self):
-        creacion = self.js[self.js.index('const routeTable = '):self.js.index('const boxes = form')]
+        creacion = self.js[self.js.index('const mountRoute = '):self.js.index('const mountRoutes = ')]
         self.assertIn('dataset.sectionHead', creacion)
         self.assertIn('label.dataset.section', creacion)
         self.assertIn('span.dataset.context', creacion, 'cada subgénero dice de qué género cuelga')
