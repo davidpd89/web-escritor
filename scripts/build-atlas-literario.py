@@ -103,6 +103,9 @@ def build(data,cats,out:Path):
         image = item.get('image') or {}
         image_src = html.escape(image.get('src') or '', quote=True)
         image_alt = html.escape(image.get('alt') or '', quote=True)
+        # load() los exige porque la licencia (CC BY-SA) obliga a enseñarlos junto a la imagen.
+        credit, license_name = html.escape(image['credit']), html.escape(image['license'])
+        image_source = html.escape(image['source_url'], quote=True)
         sources = []
         for url in item.get('source_urls') or []:
             if not isinstance(url, str) or not url.startswith('https://'):
@@ -119,7 +122,8 @@ def build(data,cats,out:Path):
                   f'</head><body><main class="atlas-page">'
                   f'<nav aria-label="Navegación"><a href="/atlas-literario/">Atlas literario</a></nav>'
                   f'<article><header><p>{category} · {country}</p><h1>{title}</h1></header>'
-                  f'<img src="{image_src}" alt="{image_alt}" width="720" height="450">'
+                  f'<figure><img src="{image_src}" alt="{image_alt}" width="720" height="450">'
+                  f'<figcaption>Imagen: <a href="{image_source}" rel="noopener noreferrer">{credit}</a> · {license_name}</figcaption></figure>'
                   f'<p>{summary}</p><section aria-label="Fuentes documentales">'
                   f'<h2>Fuentes</h2><ul>{sources_html}</ul></section></article>'
                   f'</main></body></html>')

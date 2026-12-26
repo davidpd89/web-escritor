@@ -7,6 +7,7 @@ by template or section.
 """
 from __future__ import annotations
 
+import re
 import sys
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))  # html_eventos al importarse por ruta
 from html_eventos import HTMLParser  # noqa: E402  (caché de eventos compartida por job)
@@ -106,12 +107,12 @@ class AuditParser(HTMLParser):
             for value in data.get("content", []):
                 marker = value.lower().find("url=")
                 if marker >= 0:
-                    target = value[marker + 4:].strip(" \t'\"")
+                    target = sin_blancos(value[marker + 4:]).strip(" '\"")
                     if target.startswith("//") or target.lower().startswith(("http://", "javascript:")):
                         self.errors.append(f"{self.rel}: unsafe meta refresh target {target}")
 
     def _check_url(self, attr: str, raw: str):
-        value = raw.strip()
+        value = sin_blancos(raw)
         low = value.lower()
         if low.startswith("javascript:"):
             self.errors.append(f"{self.rel}: {attr} uses javascript: URL")
@@ -121,6 +122,12 @@ class AuditParser(HTMLParser):
             host = (urlparse(value).hostname or "").lower()
             if host not in {"www.w3.org", "w3.org"}:
                 self.errors.append(f"{self.rel}: mixed-content {attr} {value}")
+
+
+def sin_blancos(url: str) -> str:
+    """La URL como la lee el navegador: sin tabuladores ni saltos por dentro y sin controles ni espacios en los bordes
+    (`java&#x09;script:` se ejecuta igual)."""
+    return re.sub(r"[\t\n\r]", "", url).strip("".join(map(chr, range(33))))
 
 
 def main() -> int:

@@ -65,7 +65,7 @@ def validate(data, today):
         if kind=='affiliate' and len(disclosure) < 30: fail('Hay afiliación pero falta disclosure suficiente')
         verified=valid_date(raw.get('verified_on'), f'{ident}.verified_on', today)
         if kind!='none' and not verified: fail(f'{ident}: enlace sin verified_on')
-        out.append({**raw, 'title':title,'author':author,'note':note})
+        out.append({**raw, 'title':title,'author':author,'note':note,'link_kind':kind})
     if not out: fail('No hay items publish=true')
     if sum(1 for x in out if x['status']=='reading') > 5: fail('Máximo 5 lecturas actuales')
     return out, disclosure
