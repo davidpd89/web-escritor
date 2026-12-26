@@ -52,7 +52,10 @@ try {
   assert.deepEqual(await snapshot(second),expected,`${route}: URL ${shared} no recupera las mismas cubiertas`);
 
   // Páginas fuera de rango: la URL debe quedar igual que la vista (página limitada), sin historial nuevo.
-  const state=page=>page.evaluate(()=>({pagina:new URLSearchParams(location.hash.slice(1)).get('pagina'),hash:location.hash,count:document.querySelector('[data-catalogue-count]')?.textContent||'',nav:document.querySelector('[data-catalogue-pagination]')?.textContent||'',length:history.length}));
+  // Las tarjetas que faltan se piden por red y el paginador se pinta al llegar: leer antes veía la URL ya en la página
+  // 13 y el paginador todavía vacío (PR #3223, 26/12).
+  const pintado=page=>page.waitForFunction(()=>{const root=document.querySelector('[data-reading-catalogue]');return !!root&&!('cataloguePainting' in root.dataset);},null,{timeout:60000});
+  const state=async page=>{await pintado(page);return page.evaluate(()=>({pagina:new URLSearchParams(location.hash.slice(1)).get('pagina'),hash:location.hash,count:document.querySelector('[data-catalogue-count]')?.textContent||'',nav:document.querySelector('[data-catalogue-pagination]')?.textContent||'',length:history.length}));};
   const pageCount=async page=>{const m=(await state(page)).nav.match(/[Pp]ágina (\d+) de (\d+)/);return m?Number(m[2]):1;};
   const open=async hash=>{const page=await context.newPage();await page.goto(BASE+route+hash,{waitUntil:'domcontentloaded'});await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });return page;};
   const total=await pageCount(second);
