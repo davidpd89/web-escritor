@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sentido y sensibilidad (Biblioteca Jane Austen), de Jane Austen, encaja con lectores adultos de romance que aceptan 464 páginas en una sola novela. Pide lectura pausada y varias sesiones, no una tarde de lectura rápida ni un bolsillo ligero para trayectos cortos. Quien busque un estuche con varias obras o una edición digital encontrará esta propuesta más limitada.",
+      "texto": "Las actitudes opuestas de Elinor y Marianne Dashwood interesan a lectores de clásicos sobre sentimientos y normas sociales. La muerte de su padre deja a la familia en una situación vulnerable y obliga a las hermanas a afrontar decisiones difíciles. Jane Austen utiliza el contraste entre prudencia e impulsividad para cuestionar las limitaciones impuestas a las mujeres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura da consistencia a un volumen de 464 páginas y favorece conservarlo. Para llevarlo a diario, el peso será mayor que en bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Sentido y sensibilidad desarrolla el conflicto entre dos maneras de responder a la pérdida y las dificultades familiares. Elinor intenta mantener el control racional, mientras Marianne actúa guiada por sus emociones. La novela utiliza sus experiencias para examinar una sociedad rígida donde las mujeres disponen de pocas oportunidades para decidir su futuro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Sentido y sensibilidad forma parte de Biblioteca Jane Austen, una colección conmemorativa del 250 aniversario del nacimiento de la autora. Esta edición de tapa dura incorpora cantos decorados y reúne 464 páginas. La presentación pertenece a una serie que también incluye Orgullo y prejuicio y Emma.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se pone junto a Emma, también de Jane Austen, porque compartir autora facilita pasar de una novela a otra manteniendo el mismo terreno de lectura. Sentido y sensibilidad (Biblioteca Jane Austen) se diferencia por su edición en tapa dura de Austral Editorial y sus 464 páginas. Emma aparece como título independiente, mientras que esta opción se decide por conservación física y extensión.",
+      "texto": "Emma comparte con Sentido y sensibilidad la crítica a las convenciones matrimoniales, pero utiliza una protagonista que interviene en las relaciones de los demás. Sentido y sensibilidad contrapone a dos hermanas que reaccionan de manera distinta ante la adversidad. Estuche Jane Austen reúne ambas novelas junto a Orgullo y prejuicio dentro de la colección conmemorativa.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9788491057345"
+        "isbn-9788408305200",
+        "isbn-9788467077834",
+        "isbn-9788491058304"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61446b34521fb7f2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bf98a486d6341fc1",
+  "origen": "copilot-web"
 }

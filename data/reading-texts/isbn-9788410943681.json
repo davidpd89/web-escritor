@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una introducción a la cultura griega contada en ensayo histórico. El camino de los griegos (HISTORIA), de Edith Hamilton, consta de 320 páginas y la editorial lo incluye en historia y ensayo, no en narrativa contemporánea ni en ficción.",
+      "texto": "La mentalidad y la cultura del mundo griego antiguo interesan a lectores de historia clásica y pensamiento occidental. Edith Hamilton examina sus creencias religiosas y formas de entender la realidad, además de su influencia posterior. Publicado originalmente en 1930, el ensayo ofrece una interpretación cultural de aquella civilización.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 320 páginas de extensión media que se llevan bien en mochila y se prestan con facilidad. Es la edición de La Esfera de los Libros para lectura por capítulos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La religión, las ideas y las expresiones culturales del mundo griego antiguo constituyen el centro del estudio de Edith Hamilton. La autora analiza la manera de pensar de aquella sociedad durante su periodo de esplendor y su influencia sobre civilizaciones posteriores. El enfoque combina historia cultural e interpretación de una tradición intelectual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El infinito en un junco también estudia la Antigüedad y su influencia cultural, pero sigue la historia de los libros y sus formas de transmisión. El camino de los griegos amplía la mirada hacia la religión, la mentalidad y la cultura helénicas. Ambos relacionan el mundo antiguo con elementos que perduran en sociedades posteriores.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788466393041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7375349d27a1c0e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b15a3557543cf3a",
+  "origen": "copilot-web"
 }

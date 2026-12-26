@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Caída de Númenor sitúa el foco en Númenor dentro del mundo de Tolkien. Quien sigue ese universo y quiere un volumen centrado en esa caída encuentra el tema ya delimitado en el título.",
+      "texto": "Pensado para lectores de Tolkien que quieren crónica seguida de la Segunda Edad sin saltar entre apéndices. Brian Sibley reúne textos del autor según la cronología de La Cuenta de los Años.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket edita La Caída de Númenor como libro de bolsillo en tapa blanda, con 396 páginas. La fecha es 2025-07-02 y el texto está en castellano dentro de la Biblioteca Tolkien. Ese bolsillo es la presentación recogida, sin tapa dura alternativa.",
+      "modulo": "encaje_documentado",
+      "texto": "Forja de los Anillos de Poder, construcción de Barad-dûr y surgimiento de Sauron ordenan la Segunda Edad como edad oscura poco contada. Númenor surge del Gran Mar como recompensa por ayudar a Valar y Elfos contra Morgoth, y crece en influencia y riqueza. Poder creciente siembra caída que culmina en Última Alianza de Elfos y Hombres, en 396 páginas.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Palabras de Tolkien extraídas de textos publicados, orden cronológico de apéndices e ilustraciones nuevas en acuarela y lápiz de Alan Lee definen el volumen. Esta presentación en bolsillo de Booket suma 396 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Caída de Gondolin: Editado por Christopher Tolkien. Ilustrado por Alan Lee (Biblioteca J. R. R. Tolkien) repite la estructura de una caída, pero cambia Númenor por Gondolin y anuncia edición e ilustración. El Silmarillion. Edición ilustrada por el autor (cantos tintados) (Biblioteca J. R. R. Tolkien) se diferencia por centrarse en El Silmarillion y por los cantos tintados.",
+      "texto": "Cuentos inconclusos Ilustrada por A.Lee, J.Howe,T.Nasmith (revisada) colecciona relatos de la Historia de la Tierra Media. La Caída de Númenor cose crónica única de Segunda Edad, con auge y caída de la isla.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445006092",
-        "isbn-9788445016794"
+        "isbn-9788445013625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4cc4ed0e70514a4",
+  "encargo": 2,
+  "fuente_hash": "12173311c042f3a6",
   "origen": "meta-web"
 }

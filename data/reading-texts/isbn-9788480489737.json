@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aldea vacía: 224 (Teatroautor), de Ana García Peña, corresponde a escritura dramática dentro de la colección Teatroautor de Fundación Sgae. Sus 78 páginas ofrecen un texto breve de esta serie.",
+      "texto": "Para lectores de teatro contemporáneo interesados en despoblación, Galicia y crisis ecológica. Son 78 páginas de escenas e imágenes duras, más para imaginar montaje que para buscar trama cerrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fundación Sgae publica La aldea vacía: 224 (Teatroautor) en tapa blanda, con 78 páginas, y también cuenta con edición Kindle. El ISBN 9788480489737 identifica la edición impresa en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La aldea se dice vacía pero guarda lo esencial frente a un consumo que devora. Entierros, una rave, fuego, Altri y una megafábrica de celulosa convierten el duelo familiar en duelo del territorio.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Juan Tenorio plantea muerte e infierno desde el clásico de José Zorrilla, en verso y mito conocido. El Rufián Dichoso, de Cervantes, es drama en tres actos de 1615; esta pieza es fragmentaria y actual.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388581069",
+        "isbn-9788498163698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3f4cc2c17629e18",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "bd1f80d0f6b70ba4",
+  "origen": "meta-web"
 }

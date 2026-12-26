@@ -4,33 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a los Futbolísimos y quieren datos de récords, pues Los récords del fútbol contados por los Futbolísimos de Varios autores tiene 156 páginas en tapa dura. No encaja con quien busque una novela de ficción sin datos deportivos ni guías de referencia.",
+      "texto": "Niños de 10 a 12 años que siguen el fútbol recorren récords insólitos con los Futbolísimos. Hay goleadores y goleadoras, estadios asombrosos, rachas fatídicas, robos, misterios y marcas del Mundial 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 156 páginas de Ediciones SM aguantan el uso repetido y la consulta de récords en casa. Es el único formato disponible, pensado para hojear, marcar páginas y prestar entre amigos.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 156 páginas en tapa dura se indican para edades de 10 a 12 años. El tamaño grande y las historias detrás de cada récord lo hacen libro de consulta y hojeo, más que novela seguida de los Futbolísimos.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el enfoque de recopilatorio de marcas del fútbol con World Football Records 2017 (Libros ilustrados). Ambos recogen récords en formato ilustrado para público infantil y juvenil. Los récords del fútbol contados por los Futbolísimos aporta 156 páginas en tapa dura y el sello de los Futbolísimos.",
+      "texto": "World Football Records 2017 recoge récords mundiales en un libro ilustrado oficial de la FIFA. Aquí los Futbolísimos cuentan las historias de goleadores, estadios y rachas, con el Mundial 2026 como referencia reciente.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788490438534"
@@ -39,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2995bb071a5ab08",
+  "encargo": 2,
+  "fuente_hash": "abc1e533c2fc9c52",
   "origen": "meta-web"
 }

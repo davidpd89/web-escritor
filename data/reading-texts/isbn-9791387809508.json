@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de Detectives de barrio, de Isaac Palmiola, pensado para público infantil que busque misterio y aventuras. Quienes prefieran novelas extensas o dramas adultos quedarán fuera de su registro. Tiene 128 páginas y apareció en castellano el 2026-09-03 con Montena.",
+      "texto": "El primer caso de Detectives de barrio interesa desde los 7 años a niños que disfrutan con detectives rivales y situaciones cómicas. Vero Zasca quiere convertirse en aprendiz de Hilario, pero Pepe Bollo aspira al mismo puesto. La investigación en la Calle Sardina los obliga a colaborar pese a su rivalidad escolar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Kindle cubren de forma distinta las 128 páginas de esta edición de Montena. La cubierta rígida aguanta mejor el trajín infantil y el regalo, mientras que Kindle sirve para leer en pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "La competencia entre Vero y Pepe se desarrolla en una aventura de 128 páginas recomendada desde los 7 años. El relato combina un misterio de barrio con discusiones y situaciones humorísticas entre los protagonistas. Al ser la primera entrega, presenta a los personajes y su relación con el detective Hilario.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y planteamiento de serie con Detectives de barrio 2 - ¿Quién ha mangado el Quijote?, de Isaac Palmiola, como arranque del ciclo. Con El detective Sopapo y tú 1. El caso del cuadro misterioso, de Isaac Palmiola, Fran Fuego, mantiene el enigma breve, aunque suma firma compartida.",
+      "texto": "Detectives de barrio 2 - ¿Quién ha mangado el Quijote? continúa las investigaciones de Vero y Pepe con la desaparición de un libro valioso. El primer volumen presenta su rivalidad y el inicio de su colaboración. Perrock Holmes 22 - La caza de Lord Monty también utiliza humor y pistas detectivescas, pero pertenece al cierre de otra serie.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387972042",
-        "isbn-9788408298359"
+        "isbn-9791388222092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcead7d0a452e5a0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a5b18ea14eff3dca",
+  "origen": "copilot-web"
 }

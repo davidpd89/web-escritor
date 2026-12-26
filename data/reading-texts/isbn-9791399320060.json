@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan cuentos de emociones sobre tristeza para leer juntos a Rosa y el gato Rosalino. No encaja con quien busca novela adulta o ensayo, porque la editorial lo incluye en infantil y tiene 28 páginas.",
+      "texto": "Especialmente indicado entre los 2 y los 4 años para niños que echan de menos a sus abuelos cuando viven lejos. La despedida familiar lleva a Rosa a experimentar una tristeza que aprende a expresar sin renunciar a los recuerdos de las personas que quiere.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rosa, la nube Lupe y el gato Rosalino: Un cuento de emociones sobre la tristeza de Rosa y Rosalino: 14 (Rosa y el gato Rosalino), de David Valcárcel Crespo, solo está en tapa blanda, con 28 páginas, edición de Valcar Ediciones en castellano. Ese álbum breve está pensado para pasar páginas en voz alta y señalar ilustraciones con niños. Al no existir en Kindle, no hay versión con texto reajustable.",
+      "modulo": "como_se_utiliza",
+      "texto": "Imitar el chapoteo de las botas, el ronroneo del gato y el sonido de una carta al entrar en el buzón convierte la narración en una actividad compartida. El conejito de trapo permite iniciar una conversación sobre los objetos que recuerdan a familiares ausentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El paisaje otoñal del pueblo y las escenas del dormitorio de Rosa acompañan visualmente los cambios de ánimo de la protagonista. Su formato cuadrado, con 28 páginas de papel ilustradas en color, está concebido para que un adulto acompañe la lectura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rosa, el arcoíris Iris y el gato Rosalino complementa el tratamiento de la tristeza de Rosa, la nube Lupe y el gato Rosalino mediante una historia dedicada a la alegría. La lectura de ambos cuentos permite abordar sentimientos distintos con los mismos personajes y referencias meteorológicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399320084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "299ca01c42779f19",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e5996d952790ab15",
+  "origen": "chatgpt-web"
 }

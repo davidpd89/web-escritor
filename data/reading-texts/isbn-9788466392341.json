@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de las aventuras fantásticas de Stephen King encuentran en Lobos del Calla una novela de 816 páginas. Su extensión corresponde a una entrega de lectura prolongada dentro de La Torre Oscura.",
+      "texto": "Interesa a seguidores en quinta entrega que buscan defensa de comunidad frente a lobos. Roland y ka-tet llegan a Calla Bryn Sturgis, granjeros y renaceros en frontera de Mundo Medio.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Padre Callahan, refugiado de nuestro mundo, protege solar de Segunda Avenida de Manhattan con rosa roja. En Calla Bryn Sturgis, granjeros y renaceros entrenados por ka-tet luchan contra lobos de Tronido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publicó Lobos del Calla con los cantos pintados el 23 de septiembre de 2026. Esta presentación especial contiene el texto en castellano y pertenece a la campaña de ediciones de bolsillo de La Torre Oscura.",
+      "texto": "Doce ilustraciones de Vernie Wrightson, diseñador de cómics durante 35 años, acompañan cantos pintados en bolsillo de 816 páginas. Traducción de Verónica Canales Medina y Laura Martín de Dios sostiene continuidad.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "titulo",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El volumen inmediatamente posterior en la numeración de la serie es Canción de Susannah (edición cantos tintados) (La Torre Oscura 6) (Campaña | Edición con cantos tintados). Ambos comparten el universo narrativo de La Torre Oscura y corresponden a entregas distintas de Stephen King.",
+      "texto": "La llegada de los tres (La Torre Oscura 2) (edición especial con cantos pintados) forma ka-tet mediante tres puertas a otra ciudad y época. La Torre Oscura (edición cantos tintados) (La Torre Oscura 7) ya cierra búsqueda completa de Roland.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392358",
+        "isbn-9788466392266",
         "isbn-9788466392365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34ffca389417bd04",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "363def8ef13090ed",
+  "origen": "meta-web"
 }

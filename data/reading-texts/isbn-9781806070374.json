@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infantil y juvenil encuadra a El dragón comelotodo (Gira la rueda), un libro de cartón de 10 páginas escrito por Anna MILBOURNE. Ediciones Usborne lo publica en castellano el 2026-06-03.",
+      "texto": "Peques de 2 a 4 años alimentan a un dragón que echa burbujas en lugar de fuego porque tiene hambre. Anna MILBOURNE les hace jefes del dragón girando la rueda entre helado, tarta de cumpleaños y chocolate caliente, en 10 páginas de tapa dura.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Gira la rueda marca la mecánica interactiva de El dragón comelotodo (Gira la rueda), concebido como libro de cartón. Sus 10 páginas están pensadas para manipularse directamente en sesiones breves.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única opción registrada para El dragón comelotodo (Gira la rueda). Ediciones Usborne lo edita como Libro de cartón · Ediciones Usborne con 10 páginas.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "¡Cómo brilla el hada! (Brillos y texturas), de Anna MILBOURNE comparte autora y apuesta sensorial con El dragón comelotodo (Gira la rueda). Ratón y rutina cambian en Ratoncito se va a dormir (Ratoncito y su día a día), de Anna MILBOURNE, centrado en el cierre del día.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada giro de rueda hace aparecer un alimento diferente en la página y cambia la reacción del dragón. Se prueba helado, tarta de cumpleaños o chocolate caliente, se observa si le gusta y se descubre al final si podrá lanzar fuego en vez de burbujas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "10 páginas en tapa dura de 20.6 × 20.6 cm y 340 g encajan con 2 a 4 años y mecanismo de rueda de la saga Gira la rueda. Pocas páginas bastan para repetir alimento y reacción del dragón hasta comprobar si lanza fuego, lectura de repetición y anticipación.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ratoncito se va a dormir gira rueda para descubrir sueños tras baño de burbujas, pijama e historia. Buenas noches, Conejito revela luz a través de troqueles; El dragón comelotodo usa la rueda para elegir comida y pasar de burbujas a fuego.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781806070473",
-        "isbn-9781806072750"
+        "isbn-9781806072750",
+        "isbn-9781806072798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1446b4ae6948759d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "13f29866051bd76e",
+  "origen": "meta-web"
 }

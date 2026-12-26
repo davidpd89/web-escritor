@@ -1,35 +1,40 @@
 {
   "id": "isbn-9791399232479",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos y narrativa contemporánea definen Experticia, obra de Irene Arrans en castellano. Con 98 páginas, encaja con quien prefiere lecturas breves y fragmentadas frente a una novela larga. Su extensión facilita terminarlo en pocas sesiones sin renunciar a una firma literaria actual.",
+      "texto": "Lectores de cuento insólito tienen siete relatos de Irene Arrans en 98 páginas, con ilustraciones suyas. Ciencia ficción, fantástico y humor conviven sin perder factor humano ni emotivo.",
       "evidencias": [
-        "categorias",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "idioma",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Otras galaxias, mundos alternativos, apocalipsis extravagantes y espacios inquietantes se suceden con experimentación formal. La referencia a Ray Bradbury y Anna Starobinnets sitúa lucidez e imaginación como brújula.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Esdrujula Ediciones respalda la única variante registrada para Experticia, con 98 páginas y fecha de publicación del 2026-10-01. El ISBN 9791399232479 figura en castellano y carece de ediciones alternativas en tapa dura, digital o audio. Si se necesita lectura en pantalla o escucha, habrá que buscar fuera de este catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "Afectófono reúne cuentos de ciencia ficción sobre dramas relacionales y juicios sin factor humano. El árbol de la buena muerte y otros cuentos viene de H.G. Oesterheld; Arrans ilustra además sus relatos.",
       "evidencias": [
-        "edicion",
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388263439",
+        "isbn-9788445023259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "550a095a01c8e3df",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "335468e8ab18cedd",
+  "origen": "meta-web"
 }

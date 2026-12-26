@@ -1,42 +1,39 @@
 {
   "id": "isbn-9791388030239",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gracia Iglesias centra La muela de Manuela en Manuela y su muela, dentro de Miau. Sus 32 páginas corresponden a un álbum infantil breve, muy lejos de una novela infantil larga. La editorial lo incluye en infantil, dato que marca su público.",
+      "texto": "A partir de 3 años, niños que temen al dentista se reconocen en la cebra Manuela tras morder una mazorca de maíz. El pinchazo en la muela trae remedios de sus amigos, pero Pérez, ratón con tono de experto, insiste en la visita que ella ni se plantea.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "32 páginas de Gracia Iglesias se ofrecen en tapa dura y en Kindle, con Ediciones Jaguar como editorial. Miau figura en el título de La muela de Manuela en ambas opciones. La diferencia es el soporte, no la extensión ni la colección.",
+      "modulo": "edad_y_formato",
+      "texto": "Manuela muerde una mazorca de maíz y siente el pinchazo, un arranque claro para primeros oyentes. Son 32 páginas ilustradas por Sara Sanchez Ñuñez, con lectura breve para compartir.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hay una gotera en la madriguera (Miau) comparte colección Miau y brevedad infantil. La muela de Manuela (Miau) se centra en una muela y en Manuela, frente a la gotera en la madriguera de aquel.",
+      "texto": "Vida la Veterinaria. Koa y el diente maldito también gira en torno a un diente, en Naturlandia. La muela de Manuela pone el conflicto en negarse al dentista pese al consejo de Pérez.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388030390"
+        "isbn-9788410301863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4846b58f11121436",
+  "encargo": 2,
+  "fuente_hash": "916e6031c70d61b0",
   "origen": "meta-web"
 }

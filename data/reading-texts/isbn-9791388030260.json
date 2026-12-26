@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un dinosaurio que pide no asustarse da título al álbum infantil de Ben Lerwill en Miau. Ediciones Jaguar lo fecha el 2026-11-09. Sus 40 páginas lo dejan en lectura breve para niños, en castellano.",
+      "texto": "Pequeños desde 3 años descubren cualidades dinosaurias y para qué servían sin asustarse. Ben Lerwill explica cuello larguísimo de diplodocus y placas puntiagudas de estregosauro. Erica Salcedo ilustra 40 páginas de saludos entre especie.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Jaguar publica ¡No te asustes, solo soy un dinosaurio! (Miau) en tapa dura y Kindle. El álbum impreso tiene 40 páginas.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "otros_papeles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 3 años y 40 páginas en tapa dura o Kindle, preguntas breves presentan cada cualidad. Características terroríficas se reinterpretan como saludo entre misma especie. Cuello de diplodocus abre descubrimiento sin miedo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El perro más grande, de Ben Lerwill, pone el acento en el tamaño de un perro. ¡No te asustes, solo soy un dinosaurio! (Miau), también de Ben Lerwill, pone el acento en calmar el susto ante un dinosaurio. Ambos parten de un animal, pero uno subraya tamaño y el otro, la reacción de miedo.",
+      "texto": "La vuelta al mundo en 80 árboles encuentra secuoyas milenarias y mangles en agua. El perro más grande presenta a Bestia, una chihuahua. Dinosaurio explica placas para saludarse entre especie.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411206457",
         "isbn-9788414065914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "939b392ad09703cd",
+  "encargo": 2,
+  "fuente_hash": "11725d6a0f51bef1",
   "origen": "meta-web"
 }

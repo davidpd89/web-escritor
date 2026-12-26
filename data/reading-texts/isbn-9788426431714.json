@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El aprendizaje del escritor (Ensayo), de Jorge Luis Borges, se centra en la escritura y su aprendizaje. Su clasificación dentro de la historia y la teoría literaria lo sitúa entre las lecturas para adultos interesados en reflexionar sobre el oficio de escribir. La edición de Lumen reúne 184 páginas y la editorial la vincula con el ensayo y la poesía.",
+      "texto": "Interesa a escritores y lectores que quieren ver cómo construye Borges un poema o un relato. El seminario de la Universidad de Columbia en 1971 se grabó en Nueva York en cinta magnetofónica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Lumen con 184 páginas que rescata un texto inédito guardado en cinta, no en cuadernos. Preguntas de estudiantes recrean diálogos platónicos entre autor y lectores.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ficción, poesía y traducción se cruzan con por qué nunca escribió una novela. También distancia entre lo propuesto y lo hecho, y deber del escritor en su tiempo.",
+      "evidencias": [
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El aprendizaje del escritor (Ensayo) guarda relación con Conferencias reunidas: 1960-1985 (Hispánica), de Jorge Luis Borges, por su acercamiento a la vertiente reflexiva del autor. El primero centra su propuesta en el aprendizaje de la escritura, mientras que el segundo reúne conferencias identificadas con el periodo 1960-1985.",
+      "texto": "Textos recobrados 1956-1986 lo presenta como mero hombre de letras en textos de tres décadas. El aprendizaje del escritor se concentra en un seminario de 1971 y en responder cómo escribe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387846640"
+        "isbn-9791388364020",
+        "isbn-9791388364068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e56ac25bb69b2e7e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a54fff0cc6f1d3c7",
+  "origen": "meta-web"
 }

@@ -4,35 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a J. J. Benítez y busca ciencia ficción con humor en castellano en Amado Gurú. Crónicas desde la tierra (Novela) de 296 páginas que es novela y no ensayo breve",
+      "texto": "La llegada de la nave Magonia a una Tierra sin vida interesa a lectores de ciencia ficción satírica. J. J. Benítez utiliza la mirada extraterrestre para examinar las contradicciones humanas, desde las guerras hasta las creencias religiosas. La narración combina informes de apariencia alienígena, ironía y preguntas sobre las causas de nuestra posible desaparición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amado Gurú. Crónicas desde la tierra (Novela) de J. J. Benítez está solo en tapa blanda en castellano, en la edición de Almuzara de 296 páginas con fecha de publicación 2026-09-15, y esa tapa blanda permite llevar la novela completa y subrayar sin abrir el lomo",
+      "modulo": "encaje_documentado",
+      "texto": "Magonia encuentra un planeta donde la humanidad ha desaparecido y sus tripulantes investigan los restos de aquella civilización. El relato transforma esa exploración en una crítica de las fronteras, los enfrentamientos y la destrucción del entorno. Los informes extraterrestres permiten observar las costumbres humanas desde una distancia irónica, con una inquietud de fondo sobre su supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Amado Gurú reúne una selección de señales procedentes de más de treinta años de búsquedas de J. J. Benítez por distintos lugares del mundo. El autor afirma haber localizado cerca de cinco mil antes de escoger las utilizadas en esta narración. La publicación de Almuzara presenta ese material mediante una historia de observación extraterrestre, sin plantearlo como un catálogo documental.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dios es azul: La muerte solo es abrir una puerta (PRACTICA) comparte autor con Amado Gurú. Crónicas desde la tierra (Novela) de J. J. Benítez pero se centra en la muerte como apertura mientras este es novela",
+      "texto": "Dios es azul comparte con Amado Gurú las preguntas sobre la existencia humana, pero recurre a testimonios de experiencias cercanas a la muerte. Jerusalén utiliza una propuesta narrativa distinta, vinculada a Caballo de Troya. En Amado Gurú, el recurso central es una expedición extraterrestre que interpreta los restos de una civilización desaparecida mediante la sátira.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387667467"
@@ -41,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a20232617d41d18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c5d1a4fe75d99aae",
+  "origen": "copilot-web"
 }

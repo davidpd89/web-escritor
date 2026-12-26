@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector que sigue a Academia Unicornio en fantasía y aventuras y quiere Academia Unicornio. La venganza de Morticela: Narrativa 3, una narrativa de 96 páginas. No encaja con quien busca novela larga para adultos o historias sin entorno escolar mágico.",
+      "texto": "Niños desde 8 años que empiezan con Academia Unicornio tienen dos historias fáciles de leer. Un unicornio de magia maligna obliga a los jinetes a actuar, y una familia reunida apunta a final feliz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Academia Unicornio. La venganza de Morticela: Narrativa 3 está en Tapa blanda de 96 páginas y también en Kindle. La tapa blanda facilita el préstamo y la estantería infantil, el Kindle permite llevarlo entero en el móvil y ajustar letra.",
+      "modulo": "edad_y_formato",
+      "texto": "Ocho años y 96 páginas en tapa blanda o Kindle hacen un paso corto para primeros lectores de la serie. Dos historias separadas ayudan a parar sin perder el hilo de los jinetes de unicornio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Academia Unicornio. El templo secreto: Narrativa 1, de Academia Unicornio, mantiene autoría y universo de Academia Unicornio, pero aquel abre la serie y este es Narrativa 3. Con Academia Unicornio. Bajo la luna de las hadas: Cuento, de Academia Unicornio, comparte fantasía y aventuras, aunque ese es cuento y este es narrativa.",
+      "texto": "Academia Unicornio. El templo secreto es Narrativa 1, anterior a esta venganza de Morticela. Academia Unicornio. Bajo la luna de las hadas sigue a Isabel y Río buscando flores estelares en la Isla Unicornio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408323822",
-        "isbn-9788408314707"
+        "isbn-9788408314707",
+        "isbn-9788408323822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2005a1fe037eb17",
+  "encargo": 2,
+  "fuente_hash": "81b838f67ad7d7ec",
   "origen": "meta-web"
 }

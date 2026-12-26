@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía con romance que buscan inicio de saga extensa. No encaja con quien prefiere novela breve y autoconclusiva, porque son 744 páginas y el título lo identifica como Serie Aesymarean 1.",
+      "texto": "A partir de 16 años, lectoras de romantasy con pruebas mortales siguen a Thais Morvaren y a su hermano gemelo. Thais oculta que forja armas con luz de estrellas y, al descubrirse, entra en las Pruebas de la Ascensión.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sus 744 páginas pesan y ocupan, mejor para lectura en casa y para regalo. En Kindle se aligera el volumen y en audiolibro permite avanzar sin tener el libro delante.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación es a partir de 16 años por una competición mortal y el plan de matar a Olinthar, Rey de los Dioses. También pesan los secretos del príncipe oscuro y el riesgo de perderlo todo para convertirse en diosa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Thais no busca gloria: quiere derribar a Olinthar, y el camino exige ascender ella misma. Esa paradoja, unida a su don con la luz estelar y a su vínculo con el príncipe oscuro, sostiene el conflicto central.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con «Riftborne (Trilogía Esprithean 1) (Sin límites)», de Parker Lennox, Bree Grenwich comparte autoría y mezcla de fantasía, aventuras y romance, pero es de otra serie. Con «Duskbound (Trilogía Esprithean 2) (Sin límites)», de Parker Lennox, Bree Grenwich comparte autoría y mundo de referencia, pero al ser el n.º 2 requiere haber leído el anterior.",
+      "texto": "Riftborne también esconde un poder femenino peligroso, pero Fia debe unirse a la Guardia de Sídhe o morir. Duskbound continúa esa historia con captura y traición; aquí el eje es competir para matar a un dios.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387949198",
-        "isbn-9791387949280"
+        "isbn-9791387949280",
+        "isbn-9791387949198"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5c36cf935699b82",
+  "encargo": 2,
+  "fuente_hash": "e6e58b2d8bbca98b",
   "origen": "meta-web"
 }

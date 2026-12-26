@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de manga que empiezan Animales humanos nº 01: 1 (Manga Seinen), de Takuya Okada; el título lo identifica como el n.º 01. Quien busque una lectura infantil o una novela en prosa encontrará un tomo gráfico de 200 páginas.",
+      "texto": "Para lectores de seinen de terror que empiezan por el primer tomo de la granja de humanos. Un padre y una hija caen en manos de seres zoomórficos donde las personas son ganado y la dieta es carne humana.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Animales humanos nº 01: 1 (Manga Seinen), de Takuya Okada, está en tapa blanda en la edición de Planeta Cómic, con 200 páginas; el título lo identifica como el n.º 01. En papel se lee como tomo de serie, se presta y se guarda junto a los números siguientes sin ocupar el espacio de una tapa dura. Su grosor permite llevarlo en la mochila para una lectura seguida.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa pregunta qué sentido tiene comerse la vida y pone a padre e hija ante una hospitalidad cruel. Los regentes parecen animales sin humanidad o entes sin animalidad, en una fábula retorcida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Animales humanos nº 03, de Takuya Okada, por continuar la misma serie y autoría. Frente a As the Gods will 1 (Shônen): Universo Manga, de Muneyuki Kaneshiro, Akeji Fujimura, cambia la serie y el público indicado en el título.",
+      "texto": "Animales humanos n? 02 sigue en la granja y formula la ley del fuerte que se come al débil. As the Gods will 1 cambia ganado humano por supervivencia sobrenatural en un primer tomo de shônen.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388103537",
+        "isbn-9791388101298",
         "isbn-9788410305717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c958d86134c049ef",
+  "encargo": 2,
+  "fuente_hash": "1eae9f8608b83ef3",
   "origen": "meta-web"
 }

@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rita escucha desde la infancia un tic tac dentro de su cabeza, y ese síntoma sostiene Jovantore, de Daniel Eichinger. Quien busque fantasía en cómic a partir de una dolencia invisible encuentra aquí ese punto de partida.",
+      "texto": "Lectores juveniles de ciencia ficción distópica conocen a Rita y un tic tac dentro de su cabeza. Daniel Eichinger lo plantea como dolencia invisible desde la infancia, con algo oscuro detrás.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "14 años marca la recomendación para Rita, joven aparentemente normal atormentada desde la infancia por un tic tac dentro de la cabeza. Lo delicado es esa dolencia invisible y persistente que esconde algo oscuro, sostenida en una novela gráfica distópica de 336 páginas en tapa blanda o Kindle.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un tictac persistente convierte una vida aparentemente normal en el centro oscuro del relato. La lectura avanza desde esa percepción interna de Rita, no desde un mundo fantástico presentado de entrada.",
+      "texto": "Aparentemente normal, Rita escucha un reloj interno que no cesa desde la infancia. El misterio nace dentro de su cabeza, con un persistente tic tac que esconde algo mucho más oscuro.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "336 páginas en rústica con solapas de Planeta Cómic componen la versión impresa. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Ghost Writer sigue a Tsugumi Higurashi, escritor en crisis que regresa al hogar abandonado. Jovantore se concentra en Rita y su tic tac; Dragon Quest: The Adventure of Dai nº 12/25 va a asalto bélico.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387920852",
+        "isbn-9791388484100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8a355e9064369ba",
+  "encargo": 2,
+  "fuente_hash": "a912aec569f1613e",
   "origen": "meta-web"
 }

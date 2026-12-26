@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque una historia de duelo y reconstrucción personal sigue a Tilly Nightingale tras la muerte de su marido en Este libro me hizo pensar en ti (VR). Libby Page articula el relato en doce lecturas mensuales que impulsan a la protagonista a salir de casa.",
+      "texto": "Interesa a lectores de novela emotiva sobre duelo, libros y segundas oportunidades. Libby Page sigue a Tilly Nightingale cinco meses después de morir Joe, que le dejó doce libros, uno por mes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela cruza romance y narrativa contemporánea mediante un encargo de Joe a través de una librería, con Alfie como apoyo inesperado. Vera editó este título de 440 páginas el 23 de noviembre de 2026 con escalas en París, Nueva York, la Toscana y Bali.",
+      "texto": "Cada lectura invita a Tilly a salir de casa y viajar a Bali, la Toscana, Nueva York o París. Alfie, dueño de la librería, la acompaña mientras decide si pasar página es dejar atrás o seguir llevando a Joe.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Este libro me hizo pensar en ti (VR) figura en Tapa blanda con 440 páginas y también dispone de edición Kindle en el catálogo. La ficha de Vera no incluye audiolibro entre las opciones listadas.",
+      "modulo": "lecturas_afines",
+      "texto": "Laura y Elena: La elección parte de pérdidas tras las que aún queda algo por decidir. 20 años de diferencia... y una bicicleta: Una historia sobre el valor de volver a empezar... y la manera en que aprendí otra forma de amar. trata volver a empezar.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786076803943",
+        "isbn-9786280271095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f41644824aebe6c4",
-  "origen": "gemini-web"
+  "fuente_hash": "4680eeb6dfddd9f4",
+  "origen": "meta-web"
 }

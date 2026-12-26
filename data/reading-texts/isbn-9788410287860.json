@@ -4,24 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuba, 1958: Lily secuestra a Concepción, novia de un mafioso, para liberar a su padre, detective ludópata. Frédéric Brrémaud suma a John, exagente de la CIA, y a José en 88 páginas de mafia y revolucionarios castristas.",
+      "texto": "Interesa a lectores de cómic desde los 14 años que siguen Habana Split en su segundo volumen. Lily secuestra a Concepción en Cuba, 1958, para liberar a su padre detective ludópata.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años acompaña mafia, secuestro y a El Torturador, psicópata liberado para buscar a Concepción. John, exagente de la CIA, es perseguido entre partidarios castristas y quienes quieren matarlo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ficción literaria en cómic con guerra entre bandas como amenaza: la mafia libera a El Torturador para encontrar a Concepción. La CIA busca a John mientras unos quieren matarlo y otros lo apoyan.",
+      "texto": "El trato de Lily desata guerra entre bandas mafiosas en la Cuba de 1958. José y John la acompañan mientras la CIA busca a John entre puros habanos.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bungou stray dogs 12 sigue a Kyôka en una agencia con un encargo misterioso, lejos de la Cuba de 1958. Asesinatos en el Harem Imperial 04 también gira en torno a intrigas, pero por la sucesión al trono en un harem imperial.",
+      "texto": "Asesinatos en el Harem Imperial intriga por la sucesión al trono entre miles de bellezas. Bungou stray dogs pone a Kyôka en una agencia con encargo misterioso, sin mafia cubana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac490c341b681b90",
+  "encargo": 2,
+  "fuente_hash": "b13b68aa03ccf566",
   "origen": "meta-web"
 }

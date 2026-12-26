@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791399183481",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sara Uribe reúne en Antígona González una obra breve de 112 páginas catalogada en Poesía y señalada por la editorial dentro de la narrativa contemporánea. Resulta adecuada para lectores interesados en textos híbridos o líricos de extensión contenida, con un acercamiento distinto al de una novela convencional. No se ofrece en la ficha un argumento lineal ni un reparto de escenas.",
+      "texto": "La búsqueda de un hermano desaparecido en México interesa a lectores adultos de poesía testimonial y literatura sobre violencia. Sara Uribe combina testimonios, noticias y versos con una reinterpretación de la tragedia de Sófocles. La voz de Antígona González representa también a otras familias que buscan a sus desaparecidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa blanda y Kindle, la edición de Las afueras de Antígona González mantiene las 112 páginas publicadas el 2026-11-02 en castellano. La rústica fija la materialidad impresa de la editorial, mientras que el formato Kindle ofrece la versión electrónica del mismo título de Sara Uribe.",
+      "modulo": "encaje_documentado",
+      "texto": "Antígona González intenta recuperar el cuerpo de su hermano para darle sepultura, pero su búsqueda adquiere una dimensión colectiva. El texto incorpora materiales periodísticos y testimoniales junto con fragmentos poéticos. La tragedia clásica se traslada al México contemporáneo para examinar la violencia, el duelo y la ausencia de respuestas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Adulta funcional, de Gloria Fortún, Antígona González comparte el registro literario no convencional de la sección, aunque sin el anclaje explícito en la cotidianidad adulta que sugiere el título de Fortún. Frente a Antología Mundial de poesía y narrativa: 2026, de Leo Zelada, se diferencia por ser una obra de una sola autora y no una compilación coral.",
+      "texto": "Antología poética comparte la reflexión sobre el tiempo y la memoria desde la poesía mexicana, pero reúne textos de José Emilio Pacheco. Corte/frecuencia también aborda dificultades de comunicación, aunque las relaciona con la tecnología. Antígona González utiliza voces testimoniales para representar la búsqueda de personas desaparecidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412862287",
-        "isbn-9791399134087"
+        "isbn-9791370092528",
+        "isbn-9791388356513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb47d20d79a13732",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "266da9ffa30f2f23",
+  "origen": "copilot-web"
 }

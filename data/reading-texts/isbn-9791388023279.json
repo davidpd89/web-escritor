@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien tiene curiosidad por las matemáticas y por los libros que han marcado esa disciplina. No encaja con quien busca un libro de texto con ejercicios, porque el enfoque es divulgativo e histórico.",
+      "texto": "La biblioteca del matemático interesa a lectores de historia de la ciencia que desean conocer los textos que transformaron las matemáticas. Thomas K. Briggs examina más de 30 obras, desde antiguas tablillas hasta estudios contemporáneos. Incluye trabajos de Euclides, Fibonacci, Hilbert y Mandelbrot, relacionando sus aportaciones con el desarrollo científico y cultural.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los libros matemáticos sirven para reconstruir una historia de descubrimientos y transmisión de conocimientos entre culturas. La biblioteca del matemático examina Elementos, Liber abaci y estudios posteriores sobre geometría. Su enfoque relaciona la evolución de las ideas con aplicaciones en el comercio, el transporte, el arte y otras disciplinas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para conservar sus 272 páginas y consultarlas con frecuencia. La tapa dura también lo hace adecuado como regalo y como libro de estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cazadores de estrellas: Una historia global de nuestra relación con el cosmos comparte el enfoque divulgativo sobre la ciencia y su historia. Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años abarca un arco histórico mucho más amplio, mientras este libro de Thomas K. Briggs se centra en la biblioteca del matemático.",
+      "texto": "Cazadores de estrellas y La biblioteca del matemático reconstruyen el desarrollo del conocimiento científico a través del tiempo. Joanne Baker se concentra en la relación humana con el cosmos. Thomas K. Briggs utiliza más de 30 obras matemáticas para seguir la evolución de conceptos y métodos, desde las tablillas antiguas hasta la geometría fractal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388387692",
         "isbn-9788430628452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b95c569e92c3370",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dc6fccf8d1a8543a",
+  "origen": "copilot-web"
 }

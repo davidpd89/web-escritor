@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía de William Blake y en los libros que permiten detenerse en cada composición. Sus 100 páginas ofrecen una lectura de extensión reducida, distinta de la experiencia que busca quien prefiere una novela con una trama continuada.",
+      "texto": "La lectura independiente de Cantos de experiencia interesa a quienes buscan profundizar en las contradicciones poéticas de William Blake. La cercanía formal con las antiguas baladas infantiles convive con una reflexión sobre las convenciones adquiridas durante la edad adulta y su relación con la imaginación.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La oposición entre la percepción infantil y los condicionamientos de la madurez articula una lectura abierta a interpretaciones diferentes. Las ambigüedades expresivas y las contradicciones internas de los poemas favorecen una aproximación pausada, en la que cada lector establece sus propias relaciones de significado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "In-verso Ediciones de Poesía publicó esta edición en castellano el 20 de diciembre de 2021. Presenta la obra de William Blake en un volumen de 100 páginas con encuadernación en tapa blanda.",
+      "texto": "In-verso publica Cantos de experiencia como poemario independiente, separado de Cantos de Inocencia, su contraparte original. La traducción concede especial importancia a conservar las particularidades gramaticales, las ambivalencias y las tensiones expresivas presentes en los versos.",
       "evidencias": [
-        "editorial",
-        "idioma",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 100 páginas permiten llevar el poemario con facilidad y alternar sesiones breves de lectura. El formato físico también facilita marcar versos, añadir anotaciones y regresar a composiciones concretas durante la relectura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación más directa es Canciones de inocencia y de experiencia (Letras Universales), también de William Blake. Frente a ese título, que reúne la inocencia y la experiencia, Cantos de experiencia presenta una selección temática centrada en esta última.",
+      "texto": "Canciones de inocencia y de experiencia reúne los dos conjuntos poéticos concebidos por William Blake. Esta publicación de Cantos de experiencia modifica la perspectiva de lectura al presentar únicamente el segundo conjunto, permitiendo examinar sus contradicciones y su universo interior de manera independiente.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788437650487"
@@ -47,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6d77b53e72ee803",
+  "encargo": 2,
+  "fuente_hash": "bad8f714422a1887",
   "origen": "chatgpt-web"
 }

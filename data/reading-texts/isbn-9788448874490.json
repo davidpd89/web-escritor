@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles que disfrutan de los libros con sonidos y las criaturas fantásticas. Sus 10 páginas de cartón y sus 5 sonidos lo distinguen de los cuentos extensos destinados a una lectura continuada sin elementos sonoros.",
+      "texto": "De 0 a 3 años, Peppa Pig. Criaturas fantásticas combina personajes conocidos con una actividad de sonidos. Peppa y sus amigos buscan seres imaginarios mientras los pequeños lectores intervienen pulsando botones. El mecanismo permite trabajar la coordinación de los dedos y relacionar las ilustraciones con estímulos auditivos.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en combinar la lectura con la escucha de 5 sonidos relacionados con criaturas fantásticas. Sus 10 páginas de cartón permiten alternar la exploración del libro con la actividad sonora.",
+      "texto": "Los cinco botones permiten activar sonidos mientras se sigue la búsqueda de criaturas fantásticas de Peppa y sus amigos. Cada pulsación añade un elemento auditivo a las ilustraciones y al texto. La actividad consiste en explorar las páginas, reconocer a los personajes y accionar los mecanismos durante la lectura compartida.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 10 páginas de cartón. Permite utilizar el libro y sus 5 sonidos como una actividad física de lectura y escucha, sin trasladar la experiencia a una pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "Peppa Pig. Criaturas fantásticas está pensado para bebés y niños de hasta 3 años. Sus 10 páginas reúnen dibujos, texto y cinco sonidos activados mediante botones. La combinación de estímulos visuales y auditivos permite que los pequeños participen físicamente en el cuento, incluso antes de saber leer.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Peppa Pig. Un cuento - Navidad en familia comparte personaje y autoría con este libro sonoro. La diferencia está en la temática y la participación infantil: el primero se presenta como cuento navideño y el segundo incorpora 5 sonidos y gira alrededor de criaturas fantásticas.",
+      "texto": "Peppa Pig. Libro juguete - ¿Dónde está Peppa? Busca y encuentra en España también invita a participar activamente, pero mediante la búsqueda de personajes durante una visita familiar a España. Peppa Pig. Un cuento - Las vacaciones de Peppa presenta una historia de vacaciones de verano. Criaturas fantásticas cambia esas situaciones por la búsqueda de seres imaginarios e incorpora cinco botones que reproducen sonidos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788448872915",
+        "isbn-9788448873714",
+        "isbn-9788448873417",
+        "isbn-9788448873219",
         "isbn-9788448874865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bdea2388997361f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c6a71f2c5ea8b7b3",
+  "origen": "copilot-web"
 }

@@ -1,44 +1,29 @@
 {
   "id": "isbn-9789493595071",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pop Quiz encaja con quien busca una publicación breve de ocio y tiempo libre, en lugar de una novela o un manual de estudio. Sus 24 páginas permiten abordar el contenido en sesiones cortas; por su clasificación editorial, queda fuera de las lecturas centradas en una historia de ficción.",
+      "texto": "Jóvenes de la Generación Z aficionados a los pasatiempos encuentran desafíos de rapidez y conocimientos en lenguaje cercano. Pop Quiz plantea competir contra uno mismo y poner a prueba ese sexto sentido para responder.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 24 páginas de Pop Quiz se presentan en tapa blanda, en una edición de Megastar Editorial. Su extensión permite manejarlo y transportarlo sin el volumen de un libro largo, tanto para consultarlo en casa como para llevarlo fuera. Es una publicación física en castellano.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Pop Quiz comparte el ámbito del entretenimiento con Bloc de Crucigramas 20, también de Varios autores. La diferencia está en la actividad identificada: el título afín se centra expresamente en crucigramas, mientras que Pop Quiz se presenta como una publicación de tiempo libre sin esa especialización en su título.",
+      "texto": "La isla de los misterios reúne 201 acertijos para poner a prueba el ingenio en clave de misterio. Pop Quiz cambia la isla enigmática por desafíos ágiles y actuales, pensados para desconectar y responder rápido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789493361928"
+        "isbn-9788420440095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "017e9de13c1bab52",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bee257d80e823655",
+  "origen": "meta-web"
 }

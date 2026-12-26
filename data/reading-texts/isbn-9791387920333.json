@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Evangelion Anima (Novela) 03 (Manga novela) sitúa a khara en el tercer volumen según su título. Encaja en la lectura ordenada de la serie antes del nº 04.",
+      "texto": "Lectores de Evangelion siguen la tercera novela Anima, divergente desde el episodio 24 del anime. Shinji desafía a Armaros en el Valle de los Cuerpos y Asuka regresa como Crimson A1.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "292 páginas en tapa blanda forman la edición de Planeta Cómic de 2026-06-25. No se ofrecen Kindle ni audiolibro para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Un reinicio para un nuevo Plan de Complementación Humana devasta la Tierra con Armaros y Longinus. Rei Torre y Kaworu dudan de su existencia mientras la humanidad lanza una ofensiva a gran escala.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Evangelion Anima (novela) nº 04 continúa la serie de khara con la Lanza de Longinus decidiendo el futuro del mundo. Este volumen 03 precede a ese conflicto en el orden numerado de los títulos.",
+      "texto": "Evangelion Anima (novela) nº 04 continúa con Longinus decidiendo el futuro del mundo. El Protocolo, de Ernesto Priego, plantea colapso terrestre; aquí el cataclismo tiene nombre, Armaros.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101861"
+        "isbn-9791388101861",
+        "isbn-9788412944020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e068b91ff5400db",
+  "encargo": 2,
+  "fuente_hash": "308dca3b286c103b",
   "origen": "meta-web"
 }

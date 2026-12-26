@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álvaro Pavón centra su relato en Sila y en el origen del dictador, con 456 páginas para quien disfruta de personajes del pasado y lecturas largas. Quien prefiera historias ambientadas en el presente, o libros que se terminen en pocas sesiones, tiene aquí una extensión y un escenario muy distintos.",
+      "texto": "El comienzo de una trilogía sobre Sila está dirigido a aficionados a la historia política de la República romana. La novela arranca en el año 121 a. C. y sigue la transformación de un joven patricio desheredado que debe reconstruir su posición dentro de una sociedad marcada por la violencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Plaza & Janés edita esas 456 páginas en tapa blanda, más ligera que una tapa dura para sesiones largas en casa o en transporte. A cambio, el lomo de un volumen tan grueso exige abrirlo con cuidado para no forzarlo. La lectura en móvil no figura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La pérdida de la herencia paterna obliga a Sila a desenvolverse entre quienes antes formaban parte de su entorno privilegiado. Su ascenso político plantea un conflicto entre la ambición y la integridad personal, dentro de una República debilitada por los enfrentamientos y los asesinatos de senadores.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sila. Soldado de Roma (Éxitos), también de Álvaro Pavón, se presenta como continuación de la historia de quien cambió el destino de Roma. Sila, el origen del dictador (Éxitos) apunta al arranque de ese personaje, antes de esa continuación.",
+      "texto": "Sila. Soldado de Roma prolonga la trayectoria del protagonista dentro de la misma reconstrucción novelada de la República. Sila, el origen del dictador establece el punto de partida de ese recorrido, con la pérdida de su posición social y las primeras decisiones que condicionarán su futuro político.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788401039485"
@@ -35,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d1c723c98212c6e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c9c4b3912d12fc9c",
+  "origen": "chatgpt-web"
 }

@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos los cuentos (Best Seller | Ficción) reúne en 568 páginas la vertiente de relatos de Carmen Martín Gaite según la clasificación editorial. Esa amplitud lo orienta a lectores adultos que quieren un volumen recopilatorio y no una sola novela.",
+      "texto": "Quienes deseen conocer la evolución de Carmen Martín Gaite como cuentista encontrarán reunida toda su producción narrativa breve. El volumen abarca desde sus escritos juveniles hasta los de su madurez, con especial atención a las situaciones de extrañeza e inconformismo que surgen en la vida cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación permite recorrer las distintas etapas creativas de la escritora a través de sus cuentos. La observación de lo cotidiano constituye uno de los ejes del conjunto, especialmente cuando las experiencias habituales despiertan sentimientos de disconformidad o desconcierto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las ataduras (Best Seller | Ficción), de Carmen Martín Gaite, comparte marca editorial con Todos los cuentos (Best Seller | Ficción), pero el título de este último anuncia una recopilación completa de cuentos. Entre visillos (Best Seller | Ficción) también es de Carmen Martín Gaite y se clasifica como novela histórica, frente al carácter de relatos señalado para Todos los cuentos (Best Seller | Ficción).",
+      "texto": "Las ataduras concentra en siete narraciones los conflictos derivados de las dependencias familiares, económicas y sociales. Todos los cuentos amplía esa exploración del malestar cotidiano mediante una recopilación que comprende la trayectoria completa de la autora en el género breve.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466381833",
-        "isbn-9788466381802"
+        "isbn-9788466381833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b33ec206fcb3b1c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2aeda032ceceebd6",
+  "origen": "chatgpt-web"
 }

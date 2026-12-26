@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joao Machado protagoniza el volumen 7 de Iberoamérica Gráfica. Maestros, firmado por Sonia Díaz, Felipe Taborda y Gabriel Martínez. Quien colecciona diseño gráfico iberoamericano puede situarlo junto a los demás maestros de la serie.",
+      "texto": "Joao Machado interesa a estudiantes de diseño gráfico y lectores que estudian la tradición visual iberoamericana. Las 88 páginas del volumen permiten incorporar una monografía individual al estudio de los principales representantes de esta disciplina.",
       "evidencias": [
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Experimenta lo publica en tapa blanda con 88 páginas. No hay otro formato disponible, de modo que este tomo breve se lee en esa edición impresa.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El diseño gráfico iberoamericano del siglo XX proporciona el marco histórico de esta monografía. La colección organiza el acercamiento a esa tradición mediante volúmenes dedicados a profesionales concretos, entre ellos Joao Machado.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) es el volumen anterior de la misma serie y con los mismos autores. Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros) sigue ese esquema, cambiando el maestro gráfico retratado en cada tomo.",
+      "texto": "Vicente Larrea y Waleska Belisario amplían el recorrido por el diseño iberoamericano que ofrece Joao Machado. El primero incorpora una figura destacada del diseño chileno y el segundo permite acercarse a la producción editorial y la identidad corporativa en Venezuela.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419555632",
+        "isbn-9788419555434",
         "isbn-9788419555496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c67862e51282cc5f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5d546eea07a0e338",
+  "origen": "chatgpt-web"
 }

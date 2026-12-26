@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entra bien para lectores de aventuras en cómic que disfrutan del oeste con humor y conocen a René Goscinny. Con 48 páginas en tapa dura, es una entrega corta que pide conocer al personaje, por lo que no sirve como novela extensa para quien evite la serie.",
+      "texto": "Entre los 8 y los 12 años, los aficionados a las historias del Oeste encontrarán una aventura centrada en la mediación. La misión de Lucky Luke consiste en conseguir que militares y apaches confíen en él para intentar poner fin a un enfrentamiento prolongado.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas resisten el uso infantil y se abren planas para ver la viñeta grande. Cómic lo publica así en castellano, formato que aguanta mejor el préstamo y el regalo que una edición blanda.",
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado para la franja de 8 a 12 años, el cómic desarrolla su historia a lo largo de 48 páginas. El álbum cuenta con traducción de Laura Muñoz Puelles y presenta un conflicto cuya resolución depende de la negociación y el entendimiento entre adversarios.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y tono con Lucky luke 1 Jesse James: Jesse James, de René Goscinny y con Astérix y los normandos. Edición especial, de René Goscinny, ya que ambos son aventuras en cómic de René Goscinny con humor. Frente al primero, Lucky luke 2 - cañón apache: Cañón apache es continuación numerada y no inicio, y frente a Astérix cambia el oeste por el mundo galo.",
+      "texto": "Lucky Luke. El hilo que canta y Cañón apache sitúan al vaquero ante intereses colectivos enfrentados. La construcción de una infraestructura telegráfica determina el conflicto del primero, mientras el segundo desarrolla una misión diplomática entre el ejército y una comunidad apache.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788469646472",
-        "isbn-9791399214031"
+        "isbn-9788416086276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f853b9cb2e48c83",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "09b79d8711150d95",
+  "origen": "chatgpt-web"
 }

@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, según la clasificación juvenil, Servamp Núm. 21 continúa con Kuro, Mahiru y Tsubaki en Tokio. La numeración alta pide haber leído los tomos anteriores de Tanaka Strike.",
+      "texto": "Se recomienda a lectores desde 16 años que llegan al tomo 21 de Servamp. Pandora arrasa Tokio mientras Kuro, Mahiru y compañía vuelven tras absorber poder del demonio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Pandora se está engullendo la ciudad mientras la C3 y los servamps intentan detenerla. El ritual de reencarnación del conde marca la cuenta atrás de este volumen de terror.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 16 años por hecatombe urbana, ritual de reencarnación y terror shōjo. La ciudad entera está siendo engullida por Pandora antes de lo previsto.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Miembros de la C3 y servamps se unen contra Pandora mientras Kuro busca a Tsubaki, conductor del ritual. La cuenta atrás del conde convierte Tokio en campo de batalla final.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Servamp núm. 20 es el paso previo a este Núm. 21 de Tanaka Strike. Servamp 18 queda tres números atrás en la misma lucha contra Pandora.",
+      "texto": "Servamp núm 20 es el paso inmediato anterior y Servamp 18 queda tres tomos atrás. Este tomo 21 recoge esa escalada con ritual adelantado y Pandora engullendo Tokio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387885229",
-        "isbn-9791387885977"
+        "isbn-9791387885229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecae8ff82ca3ea02",
+  "encargo": 2,
+  "fuente_hash": "761c32b0f71203d6",
   "origen": "meta-web"
 }

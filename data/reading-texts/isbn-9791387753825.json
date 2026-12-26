@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de ensayo interesados en lo literario, con un texto corto de 104 páginas de Adolfo García Ortega en castellano. Editado por Eolas Ediciones, se inscribe en narrativa contemporánea según la editorial. No encaja con quien busque novela extensa o poesía.",
+      "texto": "La fricción entre escribir y leer, en 104 páginas, conviene a quien se pregunta cómo funciona un texto por dentro. Adolfo García Ortega sigue a escritores y lectores transitando una obra y pactando su mecanismo y su belleza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Representar el mundo e interpretarlo aparecen como espacios contiguos pero separados, y lo literario salta entre ambos. El enfoque es reflexivo y de viaje al centro de las obras, no un manual de técnicas de escritura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 104 páginas en castellano. Al ser breve, resulta cómodo para llevar y para lectura en una tarde. Es el formato que recoge la ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los falsarios (IMPEDIMENTA) es del mismo autor, Adolfo García Ortega, pero es narrativa contemporánea, mientras que La belleza de lo literario: 35 es ensayo. Frente a Una tumba en el aire (Narrativa), también de Adolfo García Ortega, este título ofrece una lectura ensayística y más corta.",
+      "texto": "Los falsarios pone en práctica esa invención literaria con la Luna, selenitas y visionarios de varios siglos. Tanto veneno cansa pasa a poemas sobre esperanza abandonada y derrota, sin teorizar sobre el pacto lector.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387641764",
-        "isbn-9788417747084"
+        "isbn-9791387766306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c64e92c042b5719",
+  "encargo": 2,
+  "fuente_hash": "f4feed27305c00ec",
   "origen": "meta-web"
 }

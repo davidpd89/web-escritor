@@ -4,32 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela gráfica interesados en el ambiente que anuncia el título, en 144 páginas de Hervé Bourhis. No encaja con quien busca solo texto o un cómic infantil.",
+      "texto": "Lectores de novela gráfica histórica siguen a teniente Kimberly Tyler al final de años 60 estadounidenses. En Nueva York protege a Bob Cavendish, candidato demócrata con secretos familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA) está en tapa blanda de Ediciones la Cúpula, con 144 páginas de Hervé Bourhis. La cubierta flexible hace el volumen gráfico más ligero para leer fuera de casa y transportarlo junto a otros cómics. Si se va a releer o prestar a menudo, habrá que cuidar lomo y esquinas porque no es una edición rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "Un año después, FBI la propone investigar financiación de Panteras Negras en Universidad de California. Tyler se infiltra entre hippies de Charles Wilcox, músico con carisma sectario hacia noche macabra en Hollywood.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El britbook, también de Hervé Bourhis, centrado en cultura popular. Se diferencia de El pequeño libro de la ecologia porque American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA) anuncia un escenario distinto en su título.",
+      "texto": "El britbook recorre seis décadas de cultura británica de Beatlemanía a Brexit. El pequeño libro de la ecologia dibuja cronología de Thoreau a Monsanto; American Paranoia ficciona Kennedy y Manson.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4ada8def32c279f",
+  "encargo": 2,
+  "fuente_hash": "70ebba8cf018a69c",
   "origen": "meta-web"
 }

@@ -4,51 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bevilacqua y Chamorro dan nombre a la serie de La niebla y la doncella, novela de Lorenzo Silva clasificada en misterio y thriller. Su interés principal está en seguir a esa pareja dentro de la Serie Bevilacqua y Chamorro.",
+      "texto": "La tercera investigación de Bevilacqua y Chamorro interesa a lectores de novela negra centrada en casos antiguos. La muerte de Iván vuelve a examinarse después de que el principal sospechoso, un político local, fuera absuelto. La dificultad de recuperar pruebas se combina con los conflictos íntimos de los investigadores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un asesinato ocurrido en una isla sigue sin esclarecerse pese a que su principal sospechoso ya pasó por los tribunales. Bevilacqua y Chamorro deben reconstruir los hechos con pistas envejecidas y una investigación anterior estancada. La novela utiliza el caso para profundizar en las motivaciones y contradicciones de ambos agentes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket distingue La niebla y la doncella como edición limitada a precio especial dentro de Colección Especial. Es un libro de bolsillo en castellano con 368 páginas, dentro de la Serie Bevilacqua y Chamorro de Lorenzo Silva. La fecha de publicación indicada es el 6 de mayo de 2026.",
+      "texto": "La niebla y la doncella se presenta en una edición limitada de bolsillo dentro de la serie Bevilacqua y Chamorro. Este tercer volumen reúne 368 páginas y mantiene la investigación sobre la muerte de Iván y la absolución del sospechoso. La presentación de Booket permite acceder a esta entrega en un formato compacto.",
       "evidencias": [
-        "editorial",
         "titulo",
         "edicion",
-        "sinopsis_editorial",
+        "saga_amazon",
         "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura, tapa blanda, Kindle y audiolibro figuran para La niebla y la doncella de Lorenzo Silva. La edición de Booket de esta ficha es el libro de bolsillo en tapa blanda, con 368 páginas. Quien compare formatos debe distinguir esa edición limitada a precio especial de las demás opciones.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las fuerzas contrarias: (Bevilacqua y Chamorro, 14) (Crimen y misterio) mantiene a Bevilacqua y Chamorro y el título lo identifica como el n.º 14. La niebla y la doncella también pertenece a su serie, sin número indicado en el título.",
+      "texto": "La marca del meridiano y La niebla y la doncella comparten investigaciones criminales donde el pasado condiciona el trabajo policial. La primera parte del asesinato de un guardia civil retirado y destapa corrupción; la segunda revisa la muerte de Iván tras una absolución judicial. El tercer caso de Bevilacqua y Chamorro da mayor peso a las pruebas deterioradas y las dudas personales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788423369959"
+        "isbn-9788408031239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5dfc6fcbf976732",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f69dcb913d9ca097",
+  "origen": "copilot-web"
 }

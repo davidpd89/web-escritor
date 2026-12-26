@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aficionados a la novela negra con trasfondo religioso y escenario local encuentran en El ebanista del Cristo Negro un misterio ambientado en la concatedral de Cáceres. Loli Galeano plantea una pesquisa discreta a cargo de la detective privada Flora Tortosa antes de la llegada de la Semana Santa.",
+      "texto": "Desde los 18 años, El ebanista del Cristo Negro propone un misterio criminal vinculado a una imagen religiosa de Cáceres. Se dirige a lectores de investigación detectivesca con leyendas y secretos familiares. Flora Tortosa debe localizar una talla desaparecida mientras una familia relacionada con ella sufre acontecimientos que parecen confirmar una antigua maldición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 18 años. La trama incluye la muerte de una niña, desgracias familiares y referencias a una posible maldición religiosa. También aparecen el miedo de los devotos y la presión por ocultar un robo. Estos elementos pueden resultar delicados para lectores sensibles a la muerte infantil o al tratamiento inquietante de creencias religiosas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La desaparición del Cristo Negro tras la muerte de una niña obliga al cabildo catedralicio a encargar una investigación que no trascienda a la prensa. El caso mezcla el robo de la talla con la tragedia de la familia Orellana-Clemente y las leyendas que rodean a la imagen durante siglos.",
+      "texto": "La desaparición del Cristo Negro de una concatedral de Cáceres provoca una investigación que las autoridades religiosas desean mantener alejada de la prensa. Flora Tortosa busca responsables y pistas mientras los Orellana-Clemente padecen una serie de desgracias. La proximidad de Semana Santa añade urgencia al esclarecimiento del robo.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Caso: El novato: Serie del inspector Paco López, mantiene la investigación de un delito en una ciudad española concreta, pero cambia el cadáver de Cartagena por el robo de una talla sacra. Con Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro comparte el peso de una maldición, aunque aquí el conflicto gira en torno a una pesquisa policial y familiar.",
+      "texto": "Caso: El novato también comienza con una muerte que exige investigación, pero utiliza un procedimiento policial relacionado con una universitaria asesinada. El ebanista del Cristo Negro combina el robo de una imagen religiosa con leyendas y desgracias familiares. Gideon Falls comparte la presencia de una amenaza asociada a un lugar misterioso, aunque desarrolla un conflicto sobrenatural.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399322002",
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59c49a9906554769",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "47fce6e5a989b48f",
+  "origen": "copilot-web"
 }

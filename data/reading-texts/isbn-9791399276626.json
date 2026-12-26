@@ -1,49 +1,48 @@
 {
   "id": "isbn-9791399276626",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 88 páginas de extensión breve, este poemario de Pol Guasch se dirige a quienes siguen la poesía editada por Ultramarinos Editorial. Salió en castellano el 2026-10-14 bajo la numeración 18 del título.",
+      "texto": "Interesa a lectores de Pol Guasch que llegan desde Napalm en el corazón o Reliquia y quieren su poesía. Segundo poemario de 88 páginas, traducido del catalán por Max Hidalgo: amar, pensar y decir nunca coinciden del todo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ultramarinos Editorial publica La parte del fuego: 18 en tapa blanda y castellano con 88 páginas, sin edición en tapa dura, Kindle ni audiolibro. Quien busque el texto en lectura electrónica o en formato sonoro no cuenta con esas opciones en la ficha asociada al ISBN 9791399276626. La publicación fechada el 2026-10-14 concentra así toda su oferta física en un único pliego de cubierta flexible.",
+      "modulo": "encaje_documentado",
+      "texto": "Poesía del desfase entre rayo y trueno aplicada al discurso amoroso. Amar, pensar y decir no coinciden, y cada segundo tras pronunciarlo ya es tiempo transcurrido tras su incendio.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Traducción del catalán de Max Hidalgo, con colaboración de Marina Garcés. La edición de Ultramarinos Editorial presenta en tapa blanda un poemario citado desde su arranque amoroso.",
+      "evidencias": [
+        "traduccion",
+        "otros_papeles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Crush: 28, de Richard Siken, comparte el registro poético y la numeración en el título, pero procede de otra firma y trayectoria. Con respecto a El olvido del fuego: 33, de Javier Moro, el cruce se limita a la coincidencia léxica del fuego en el enunciado.",
+      "texto": "La calma del volcán, de Viña Machado, es poemario íntimo y feroz sobre deseo y ausencia. La parte del fuego piensa ese deseo como desfase entre cuerpos, más de Heráclito que de Prometeo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412945157",
-        "isbn-9791399056747"
+        "isbn-9786287832510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbf715581dac3c12",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "77ea33f8574ed47e",
+  "origen": "meta-web"
 }

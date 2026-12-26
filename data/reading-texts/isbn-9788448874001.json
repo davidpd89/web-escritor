@@ -4,32 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a leer cómics y disfrutan con superhéroes de humor y aventuras con un toque de fantasía. No encaja con quien busque una novela larga o una historia sin dibujos, porque es un primer cómic de 64 páginas.",
+      "texto": "La tercera aventura de Superpatata interesa a niños que disfrutan de viajes temporales y cambios de identidad. El héroe busca recuperar su aspecto de SuperMax mediante un portal capaz de alterar el pasado. Los rescates y el reencuentro con Olivia Perdigón acompañan una historia autoconclusiva de humor y ciencia ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 64 páginas se manejan bien en casa y en la mochila, y la edición añade contenido extra. En Kindle se lleva entero en el móvil o la tableta para leer fuera de casa.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, protagonista y humor con Superpatata 10 - Viaje a la Edad Media (nueva edición), aunque este tercer volumen gira en torno a un miniportal temporal. Frente a Superpatata 1 - El origen de superpatata (nueva edición con contenido extra) (Mi primer cómic), que presenta al personaje, aquí la historia parte de un Superpatata ya en marcha.",
+      "texto": "Superpatata 10 - Viaje a la Edad Media y El miniportal temporal comparten los desplazamientos fuera de la época habitual del protagonista. El décimo volumen sitúa la aventura en la Edad Media; el tercero utiliza un portal para intentar modificar el pasado y recuperar la identidad de SuperMax. Aquí el viaje temporal responde a un problema personal del héroe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788448874926",
@@ -39,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "225ca62cb4503cf0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e07c92e92d30d450",
+  "origen": "copilot-web"
 }

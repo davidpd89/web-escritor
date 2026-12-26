@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que practican la lectura inicial en español e inglés mediante materiales bilingües de nivel 3. Sus 24 páginas responden a un formato de aprendizaje breve, alejado de las novelas destinadas a lectores infantiles con mayor autonomía.",
+      "texto": "De 5 a 7 años, los niños que practican la lectura bilingüe encuentran en El Hombre que Tenía Tres Pelos un nivel avanzado. Es la séptima entrega de una colección progresiva en español e inglés. La inseguridad de George por tener únicamente tres cabellos permite trabajar la aceptación de la propia apariencia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 24 páginas permiten incorporar el ejemplar a actividades de lectura en casa o durante el aprendizaje de idiomas. El soporte físico facilita volver sobre las palabras y compartir la lectura entre el niño y un adulto.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El Coche Amarillo / The Yellow Car (Bilingual Edition): Spanish-English Book for Early Readers, Level 3 / Libro Bilingüe Español-Inglés Para Aprender ... 8 (Bilingual Early Readers (Spanish-English) pertenece al mismo nivel de aprendizaje bilingüe y comparte la autoría de Joan Rossell. Los títulos distinguen sus respectivos motivos temáticos: un vehículo y un personaje caracterizado por su cabello.",
+      "modulo": "edad_y_formato",
+      "texto": "El Hombre que Tenía Tres Pelos reúne 24 páginas y está recomendado de 5 a 7 años. Pertenece al nivel avanzado de una serie bilingüe cuya dificultad aumenta entre entregas. El conflicto de George con su apariencia ofrece un argumento concreto para practicar la comprensión lectora en español e inglés.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Coche Amarillo / Libro Bilingüe Español-Inglés para Aprender ... 8 (Bilingual Early Readers (Spanish-English) comparte con El Hombre que Tenía Tres Pelos el aprendizaje bilingüe y un conflicto relacionado con sentirse diferente. En el primero, un coche desea parecerse a otros vehículos; en el segundo, George se avergüenza de su escaso cabello. El Coche Amarillo ocupa el nivel siguiente de la colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387948634"
@@ -35,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a68b14cc1558e249",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16381b6dd7d563f5",
+  "origen": "copilot-web"
 }

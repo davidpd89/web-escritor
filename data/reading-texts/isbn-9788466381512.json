@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reina sola (Best Seller | Ficción), de Jorge Molist, pertenece a la novela histórica según la clasificación editorial. Sus 704 páginas la sitúan entre las obras extensas del autor y permiten identificarla como una lectura de largo recorrido dentro de su narrativa histórica.",
+      "texto": "Constanza de Sicilia afronta una crisis de gobierno en el siglo XIII mientras su marido permanece ausente. Interesa a lectores de novela histórica centrada en conflictos dinásticos y luchas de poder. La reina debe proteger a sus hijos y conservar el trono ante nobles rebeldes, Francia y la intervención del papado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La falta de experiencia política de Constanza coincide con una rebelión nobiliaria que amenaza a su familia. Su esposo, Pedro III, afronta una cruzada contra la Corona de Aragón. La narración combina las decisiones de una reina con recursos limitados y un conflicto militar que involucra a las principales potencias mediterráneas del siglo XIII.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Daré el cielo por ti (Best Seller | Ficción) es una referencia cercana a La reina sola (Best Seller | Ficción) por la autoría de Jorge Molist y su relación con la ficción histórica. La primera desarrolla una intriga en los últimos años de la Orden del Temple; La reina sola figura como novela histórica y cuenta con 704 páginas en su edición de Penguin Bolsillo.",
+      "texto": "El español también presenta personajes condicionados por conflictos entre potencias, pero sitúa su historia en 1771, durante la expansión del imperio español. La reina sola transcurre en el siglo XIII y se centra en Constanza de Sicilia, que debe sostener el gobierno ante nobles rebeldes y amenazas exteriores. El latido del mar comparte las guerras mediterráneas y sus consecuencias familiares.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392846"
+        "isbn-9788408269243",
+        "isbn-9788466388016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6f24ad43bba59e0",
+  "encargo": 2,
+  "fuente_hash": "46d7047e31754a3a",
   "origen": "copilot-web"
 }

@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pack VII Lovecraft reúne cuatro obras de la colección Maestros del fantástico para lectores interesados en la narrativa fantástica clásica. Incluye En la montaña de la locura, La llamada de Ctuhulhu, El caso de Charles Ward y La sombra sobre Innsmouth. Su planteamiento permite acceder a esos cuatro títulos mediante una misma compra.",
+      "texto": "Cuatro obras de H. P. Lovecraft permiten al lector familiarizarse con distintas manifestaciones del horror cósmico. El conjunto abarca desde una expedición científica a la Antártida hasta investigaciones sobre cultos secretos y prácticas de nigromancia, con diferentes formas de aproximarse a lo desconocido.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación funciona como origen del miedo en estas narraciones: cada hallazgo compromete las certezas de los protagonistas. William Dyer se enfrenta a vestigios de civilizaciones anteriores a la humanidad, mientras que Charles Dexter Ward encuentra en su genealogía el acceso a conocimientos perturbadores.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sombra sobre Innsmouth (Maestros del fantástico) permite comparar el pack con uno de sus propios componentes. La diferencia es el alcance: el título individual se centra en La sombra sobre Innsmouth, mientras que Pack VII Lovecraft añade En la montaña de la locura, La llamada de Ctuhulhu y El caso de Charles Ward. Ambos pertenecen a Maestros del fantástico.",
+      "texto": "La sombra sobre Innsmouth y La llamada de Cthulhu también pueden adquirirse por separado y ambas están incluidas en este conjunto. El pack amplía esas historias de cultos y entidades sobrenaturales con una expedición polar y una investigación sobre prácticas esotéricas vinculadas a la ascendencia familiar.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413938561"
+        "isbn-9788413938561",
+        "isbn-9788413937298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f3feefabe2cc6b5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e0abeb291d5698b4",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Pacto de Goya. Tomo 2 continúa la obra de Sergio Bleda y Bel Carrillo en formato de 72 páginas, y el título lo identifica como el Tomo 2. Responde a quien sigue la secuencia editorial iniciada en esta línea de Dawn Entertainment.",
+      "texto": "Segundo tomo para lectores del primer Pacto de Goya que esperan saber quién robó el cráneo. Sergio Bleda cierra en Madrid del siglo XIX, Quinta del Sordo, París, Zaragoza y Burdeos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dawn Entertainment edita El Pacto de Goya. Tomo 2 en tapa blanda con 72 páginas en castellano, con fecha de 2026-11-05. No figura alternativa digital ni rústica distinta en los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Burdeos en 1888 y la tumba abierta sin cráneo dan paso a especulación fantástica con trasfondo histórico documentado. Acuarela, magia y pactos oscuros reivindican también a Rosario Weiss.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eerie 09/27 (Terror) comparte el registro de antología de terror, mientras El Pacto de Goya. Tomo 2 se presenta como entrega numerada de Sergio Bleda y Bel Carrillo. Eerie 19/27 (Terror) mantiene ese formato seriado de piezas cortas sin el anclaje en la figura de Goya.",
+      "texto": "El caso de Charles Dexter Ward nº 01 adapta a Gou Tanabe un relato lovecraftiano de desaparición en Providence. El Pacto de Goya Tomo 2 especula en acuarela sobre un cráneo histórico desaparecido y pinturas negras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411406406",
-        "isbn-9788411406505"
+        "isbn-9791388545115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e928d2dc298934e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e11becb09c15781d",
+  "origen": "meta-web"
 }

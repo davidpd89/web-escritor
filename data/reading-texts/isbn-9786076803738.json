@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Olga Guasp Borrás reúne 20 historias en 144 páginas donde se cruzan arte, ciencia y aventura. La obra se incluye en biografías y memorias y en historia, así que encaja con adultos que prefieren episodios breves y variados frente a una sola biografía extensa. Cada historia funciona como pieza independiente dentro del conjunto.",
+      "texto": "Atrae a curiosos por arte e historia contados mediante episodios poco escolares. Olga Guasp Borrás reúne veinte relatos con fotografías, desde el buque Bélgica hasta objetos guardados de Frida Kahlo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cabezas intercambiables romanas, una bóveda en Svalbard y aves dibujadas por John James Audubon muestran el enfoque. Cada caso parte de una obra, expedición o personaje y busca el relato oculto tras el dato conocido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Brianda de Villavicencio: Retrato de una viuda y su tiempo: 8 (Biografías AH) se centra en una viuda y su tiempo. Lo que la historia no te ha contado: 20 historias sorprendentes donde el arte, la ciencia y la aventura se entrelazan reparte el interés entre veinte historias.",
+      "texto": "Nos quisieron histéricas, nos volvimos históricas recorre milenios de mujeres que cambiaron la historia. El mundo en mi maleta sigue dos siglos familiares ligados a diplomacia, frente a veinte episodios de arte y aventura.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410064287"
+        "isbn-9791399190519",
+        "isbn-9788466685429"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "b5cd35caa38d9e1b",
+  "encargo": 2,
+  "fuente_hash": "e61f08d282c6d628",
   "origen": "meta-web"
 }

@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica con humor, en 224 páginas de Matthew Dooley. Aristóteles y los paraguas perdidos (VARIOS) junta en el título un nombre clásico con paraguas perdidos, una señal clara de tono humorístico. No encaja con quien prefiera solo texto, una historia sin humor o una lectura infantil breve.",
+      "texto": "Una amistad entre generaciones sostiene este cómic para lectores de historias cotidianas con humor y trasfondo melancólico. Matthew Dooley enfrenta al meticuloso señor Daniels, responsable de los objetos perdidos de Dobbiston, con Toby, un adolescente que aspira a dedicarse a la música. La convivencia permite explorar el duelo, la soledad y la necesidad de encontrar un lugar propio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Errata naturae protege las 224 páginas y conviene si el cómic se va a regalar, prestar o releer. En un libro gráfico, la encuadernación rígida ayuda a abrirlo sobre una mesa y a conservar mejor las esquinas. Para llevarlo a diario en la mochila pesa más que una tapa blanda, así que encaja mejor en casa o como regalo.",
+      "modulo": "encaje_documentado",
+      "texto": "Aristóteles y los paraguas perdidos desarrolla una historia de transformación personal a partir de unas prácticas laborales. Toby irrumpe en el sótano municipal donde Daniels conserva los objetos extraviados de sus vecinos. El choque entre la rigidez del funcionario y las aspiraciones del joven acaba revelando una relación marcada por pérdidas, creatividad y pequeños gestos de afecto.",
       "evidencias": [
-        "categorias",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A calzón quitado (La Volátil) sirve como comparación de humor gráfico por su título coloquial. Aristóteles y los paraguas perdidos (VARIOS) se diferencia porque su título junta a Aristóteles con paraguas perdidos.",
+      "texto": "Snoopy y Carlitos 1950-1952 y Aristóteles y los paraguas perdidos utilizan el humor gráfico para explorar las relaciones personales. El primero recopila historietas clásicas protagonizadas por personajes recurrentes. El segundo desarrolla una historia de amistad entre un funcionario solitario y un adolescente, con especial atención al duelo, la identidad y los pequeños gestos de afecto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426403377"
+        "isbn-9788491465430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5c987899ceeed94",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5fc086a51426542e",
+  "origen": "copilot-web"
 }

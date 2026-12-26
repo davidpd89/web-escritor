@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encarna viva (Sillón Orejero), de Javi de Castro, combina el formato de cómic con su clasificación temática de misterio y thriller. Se orienta a lectores adultos interesados en la intriga desarrollada mediante narración gráfica, dentro de la colección Sillón Orejero.",
+      "texto": "Lectores de cómic rural con suspense tienen vampiros en pueblo asturiano en 208 páginas en tapa dura. Javi de Castro pone a Julio, escritor en crisis, ante Encarna y cadáver reciente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ancianas enviudadas cuentan que empezaron a vivir y abrazaron inmortalidad vampírica por poco tiempo restante. Julio y Rocío investigan leyenda nacida de caso real sin resolver y mito en formación.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de Encarna viva (Sillón Orejero) se presentan en tapa dura. Astiberri Ediciones publica este volumen en castellano, identificado con el ISBN 9791387927387, dentro de la colección Sillón Orejero.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cenizas. Edición ampliada (Sillón Orejero) comparte con Encarna viva (Sillón Orejero) su pertenencia a la colección Sillón Orejero y el formato de narración gráfica. La obra de Álvaro Ortiz se identifica como una edición ampliada de Cenizas, mientras que la de Javi de Castro se vincula al misterio y al thriller.",
+      "texto": "Gideon Falls. Edición integral. Libro 1 sigue granero negro sobrenatural que siembra muerte y locura histórica. El cuidado del cadáver Núm. 02 lleva a Akane Kuriya a mansión apartada como cuidadora interna.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418909955"
+        "isbn-9791370520533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5b3b1765fcf1019",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "575d4629268d1c80",
+  "origen": "meta-web"
 }

@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo mortal (Éxitos) encaja con lectores adultos interesados en el terror sobrenatural, las leyendas y la ficción histórica relacionada con escritores. La presencia de brujas, gnomos y espectros lo aleja de quien busca una reconstrucción biográfica estrictamente documental o una novela histórica sin elementos fantásticos.",
+      "texto": "Las leyendas de Bécquer interesan aquí a lectores adultos de terror gótico con ambientación histórica. Alejandro Marcos imagina al poeta enfrentado a criaturas sobrenaturales durante su estancia en Veruela. La historia relaciona su búsqueda de inspiración con brujas, gnomos y espectros que exigen un precio por sus dones.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El monasterio de Veruela y las montañas del Moncayo proporcionan el escenario de una investigación sobre criaturas ocultas. Bécquer acompaña a Mario de Villars porque espera obtener algo que desea profundamente. La aparición de seres legendarios transforma sus relatos literarios en amenazas y conecta la experiencia con su muerte en 1870.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 328 páginas de Todo mortal (Éxitos) en un volumen físico de Plaza & Janés. Es la edición disponible para quien prefiere leer en papel, conservar el ejemplar o incorporarlo a una colección de narrativa histórica y terror.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cosamala, de Alana S. Portero, comparte con Todo mortal (Éxitos) la presencia de elementos góticos y sobrenaturales, incluidas las brujas. La diferencia está en su punto de partida: Cosamala transforma un crimen de la Guerra Civil en ficción gótica, mientras que Alejandro Marcos construye una historia fantástica alrededor de Gustavo Adolfo Bécquer.",
+      "texto": "Cosamala también combina un episodio histórico con brujería y elementos góticos, aunque parte de un crimen relacionado con la Guerra Civil. Todo mortal utiliza la vida de Bécquer y sus leyendas como origen del terror. Ambas novelas convierten acontecimientos del pasado en historias donde lo sobrenatural altera la interpretación de los hechos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432251436"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b301e20f3c087299",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "93a7594dd75c79de",
+  "origen": "copilot-web"
 }

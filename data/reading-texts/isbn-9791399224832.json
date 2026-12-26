@@ -4,46 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil con cruce de fantasía y romance, firmada por Paris de Abreu y publicada por Universo 33. Su extensión de 201 páginas responde a una obra breve dentro de ese registro editorial.",
+      "texto": "Juvenil desde 12 años, para quien busca fantasía épica breve con romance, dioses e imperios en 201 páginas. Tres jóvenes descubren vidas ligadas por una profecía antigua tras el robo del Sol, y deben decidir cuánto arriesgar por la luz y por amor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Universo 33 publica Cuando el tiempo robó el sol en tapa blanda con 201 páginas, sin alternativa digital ni audiolibro en el catálogo. La referencia ISBN 9791399224832 identifica esta edición en castellano del 2026-10-02.",
+      "modulo": "encaje_documentado",
+      "texto": "Dioses, imperios y verdades ocultas presionan a los tres protagonistas a decidir cuánto arriesgar por la luz. El amor no es adorno: compite con el destino que se niega a perderlos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hija de la tierra (Historias de Cathalian 1) (Sin límites), de Andrea Longarela, comparte el cruce con la fantasía, aunque aquel título se apoya en una numeración de serie explícita. Con Hoy no, Satán (Ficción crossover), de Samantha Joyce, coincide en el salto entre etiquetas de ficción, pero el libro de Paris de Abreu fija su ficha en 201 páginas bajo Universo 33.",
+      "texto": "El corazón del rey es tercera entrega de la Saga Rey, así que exige venir de atrás. Saciar a la bestia se presenta como libro 1 en edición especial; este volumen plantea su profecía en un solo arco de 201 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419507402",
-        "isbn-9788427256408"
+        "isbn-9791388108389",
+        "isbn-9788408333302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9e49fa486c756da",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d334998a0ce069a9",
+  "origen": "meta-web"
 }

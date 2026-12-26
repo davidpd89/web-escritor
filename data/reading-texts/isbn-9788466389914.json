@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El suspense sobrenatural es el ámbito de lectura de No tengas miedo (Best Seller | Ficción). Sus 608 páginas corresponden a un volumen de narrativa extensa de Stephen King situado entre el misterio y el terror.",
+      "texto": "Interesa a seguidores de Holly Gibney en novela de 608 páginas con dos hilos narrativos. Carta anuncia matar a trece inocentes y un culpable para expiar muerte innecesaria en Buckeye City.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
-        "numero_paginas",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Izzy Jaynes pide ayuda a Holly Gibney ante carta que anuncia trece inocentes y un culpable muertos. Kate McKay, activista en gira, sufre acosador cada vez más atrevido en sus eventos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misery (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) ofrece otro acercamiento al suspense de Stephen King. Su conflicto gira alrededor de una relación de dependencia entre dos personajes, mientras que No tengas miedo (Best Seller | Ficción) pertenece al ámbito del thriller sobrenatural.",
+      "texto": "Cadena perpetua (Best Seller | Ficción) se centra en convicto injusto y venganza carcelaria, sin detective. La Milla Verde (edición especial limitada Verano) sitúa horror en penitenciaría de condenados a muerte.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395540"
+        "isbn-9788466380997",
+        "isbn-9788466391313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f756d1a8f17513d5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0232ba6f35991b13",
+  "origen": "meta-web"
 }

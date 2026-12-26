@@ -4,33 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía de personajes de Star Wars. The Clone Wars, de Star Wars, para consultar y no solo leer de principio a fin. No encaja con quien quiere una novela con trama seguida, porque es una enciclopedia de 176 páginas.",
+      "texto": "The Clone Wars. Enciclopedia de personajes interesa a seguidores infantiles de Las Guerras Clon que quieren conocer mejor su reparto. El libro cubre las siete temporadas de la serie y reúne perfiles de héroes, villanos, alienígenas y droides. Las imágenes y los datos de cada personaje permiten consultar detalles de sus apariciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura. Con 176 páginas en tapa dura aguanta bien el uso repetido y la consulta con imágenes, y se presta al regalo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Enciclopedia júnior de personajes comparte autoría de Star Wars y el enfoque en personajes como guía de referencia. La afín se centra en un repertorio júnior más amplio, mientras esta enciclopedia se centra en The Clone Wars y suma 176 páginas en tapa dura.",
+      "texto": "Star Wars. Enciclopedia júnior de personajes y The Clone Wars. Enciclopedia de personajes comparten el formato de guía ilustrada sobre protagonistas galácticos. La primera reúne más de 100 figuras de las películas. La segunda delimita su contenido a las siete temporadas de Las Guerras Clon e incorpora perfiles específicos de sus droides y alienígenas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408271055"
@@ -39,6 +23,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "104f2949f325d9e1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "928988e0daadec3e",
+  "origen": "copilot-web"
 }

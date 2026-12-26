@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras con monstruos y sustos suaves. El título lo identifica como el n.º 2 de Universo Espanto, por lo que quien empiece por aquí encontrará una serie ya en marcha.",
+      "texto": "Con 8 años recomendados, Bastian y el pulpo entre rocas abren una aventura para elegir caminos. Es el Universo Espanto #2, con decisiones para derrotar al Espanto y salvar el pellejo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 160 páginas en un libro manejable para llevar al colegio o leer en casa. Su extensión permite una lectura por capítulos sin que resulte pesada para manos pequeñas.",
+      "modulo": "edad_y_formato",
+      "texto": "Bastian está de vacaciones en la playa y el susto nace al explorar la costa, en 160 páginas de lectura interactiva. La edad indicada es 8 años, con pánico y un Espanto interior como motor del juego.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antón Piñón huye del jabón comparte autor, Fran Pintadera, y un lector infantil que busca humor y aventuras. Coraline se acerca más al miedo y al hogar extraño, mientras El pulpo asesino (Universo Espanto #2) se apoya en el monstruo y en la serie de aventuras.",
+      "texto": "Peludópolis, 1. La amenaza de las Chungui Luciérnagas también es de Fran Pintadera y trae dos historias para dar la vuelta al libro. El pulpo asesino se centra en Bastian, el mar y elegir rutas contra un Espanto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410557611",
-        "lib-0001",
-        "isbn-9788418637032"
+        "isbn-9788469647066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "254b400cc4f50edd",
+  "encargo": 2,
+  "fuente_hash": "6c510e75ae38f146",
   "origen": "meta-web"
 }

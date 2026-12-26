@@ -1,48 +1,39 @@
 {
   "id": "isbn-9791399291728",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roxana Fusaru firma Para todas las almas vivas, incluido por Postdata Ediciones en poesía y publicado en castellano. El destinatario que nombra el título son las almas vivas, sin colección ni numeración que lo sitúe en una serie. Su fecha de publicación es 2026-10-22.",
+      "texto": "Quien alguna vez sintió demasiado encuentra a Roxana Fusaru escribiendo con el corazón al descubierto. En 66 páginas, dolor, amistad y amor ordenan un viaje poético breve y directo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Para todas las almas vivas, de Roxana Fusaru, sale en Postdata Ediciones solo en tapa blanda. Son 66 páginas en castellano, dentro de poesía, con publicación el 2026-10-22. Al no figurar Kindle ni audiolibro, la decisión se reduce a aceptar ese impreso breve de 66 páginas o buscar otro título.",
+      "modulo": "encaje_documentado",
+      "texto": "Romper, salvar y desvelar marcan tres movimientos: dolor, amistad y amor. La propuesta es de abrazo más que de distancia, para almas vivas que merecen ser leídas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, pone el acento en un cuerpo en guerra y en el silencio. Para todas las almas vivas, de Roxana Fusaru, desplaza ese foco hacia las almas vivas que nombra su título.",
+      "texto": "Cuerpo y alma, de José Balaguer, habla del amor carnal y espiritual a la vez. Testigo, de Jorge Luis Navarro, se plantea desde una sola respiración; Fusaru reparte el peso entre dolor y amistad.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399177541"
+        "isbn-9791399231694",
+        "isbn-9789563626056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db164e09cbbd2c8e",
+  "encargo": 2,
+  "fuente_hash": "91cfb3ad3c613dc1",
   "origen": "meta-web"
 }

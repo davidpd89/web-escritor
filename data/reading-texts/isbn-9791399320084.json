@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que empiezan a reconocer y nombrar sus emociones, especialmente la alegría. Sus 28 páginas permiten compartir la lectura en familia y conversar sobre esta emoción, frente a quienes buscan una narración infantil centrada en las aventuras.",
+      "texto": "Para pequeños de 2 a 4 años que empiezan a reconocer la alegría y a comprender que las emociones cambian. Rosa descubre que no puede guardar un arcoíris para ella sola y que compartir su entusiasmo con los demás también forma parte de disfrutarlo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 28 páginas en castellano. Su extensión permite compartir el cuento en una sesión de lectura familiar y disponer de un ejemplar físico para volver a trabajar la alegría en distintos momentos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las risas de intensidad creciente permiten que los niños participen en la narración mediante sonidos. Después del cuento, las escenas del arcoíris creado con una manguera y del dibujo con tizas ofrecen ideas para prolongar el descubrimiento de los colores mediante el juego.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El jardín iluminado bajo la lluvia y los reflejos del arcoíris en el río proporcionan referencias visuales para reconocer este fenómeno. Las 28 páginas ilustradas en color, impresas sobre papel y encuadernadas en tapa blanda, favorecen una sesión breve de lectura acompañada.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte personajes y autor con Rosa, el trueno tremendo y el gato Rosalino: Un cuento de emociones sobre el miedo de Rosa y Rosalino: 13 (Rosa y el gato Rosalino). Ambos cuentos de David Valcárcel Crespo abordan las emociones infantiles, pero uno se centra en la alegría y el otro en el miedo.",
+      "texto": "Rosa, el trueno tremendo y el gato Rosalino utiliza una situación meteorológica para acercarse al miedo. Rosa, el arcoíris Iris y el gato Rosalino establece una relación semejante entre naturaleza y sentimientos, pero presta atención a la alegría y a su carácter cambiante.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399320053"
@@ -36,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f93bb0e31508669",
+  "encargo": 2,
+  "fuente_hash": "6bd981f6e4864ab9",
   "origen": "chatgpt-web"
 }

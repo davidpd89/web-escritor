@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Egia Ossorio firma No vengas con nosotros, clasificado por la editorial en misterio. Quien busca una novela de ese registro con un título formulado como advertencia en plural tiene aquí su propuesta.",
+      "texto": "Amantes del thriller de aislamiento siguen a unos amigos que despiden al Viejo en la montaña leonesa. La nieve los sorprende en marzo y aceptan pasar la noche en una caseta de pastor.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tormenta, teléfonos sin cobertura, línea eléctrica caída y caminos bloqueados los atrapan a casi dos mil metros. Una herida antigua y alguien que quiere cazarlos convierten el paraíso en infierno blanco.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No vengas con nosotros, de Carlos Egia Ossorio, se ofrece en tapa blanda. Avant Editorial fija esa edición en castellano en 272 páginas, con fecha 2026-11-06. Al no constar Kindle, la lectura queda ligada a ese volumen impreso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Baile de máscaras, de Enrique Roberto Urrutia, sugiere ocultación desde su título, un punto de contacto con el misterio. No vengas con nosotros se aparta en el tono de su título, una frase dirigida a alguien que podría sumarse a un grupo.",
+      "texto": "El juego de Dante se presenta como thriller juvenil para amantes del slasher. No vengas con nosotros caza a adultos aislados por la nieve en una caseta de pastor, reunidos por la muerte del Viejo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388206290"
+        "isbn-9788408320302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "217233e80b83e17d",
+  "encargo": 2,
+  "fuente_hash": "105271e4f7b72d3b",
   "origen": "meta-web"
 }

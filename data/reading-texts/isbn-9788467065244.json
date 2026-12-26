@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ratonera reúne el interés por el misterio de Agatha Christie y su vertiente artística. Austral Editorial publica este título en castellano dentro de su catálogo de misterio, arte y diseño, en un volumen de 192 páginas.",
+      "texto": "La ratonera interesa a lectores de teatro de suspense que disfrutan con personajes encerrados bajo una amenaza criminal. Agatha Christie sitúa la acción en una pensión incomunicada por la nieve, donde los huéspedes podrían estar en peligro. La tensión surge de la convivencia forzada y las sospechas entre los presentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La ratonera incorpora ilustraciones de Guillermo Berdugo y una introducción firmada por Rosa Solé. Esta última también aporta propuestas de trabajo sobre la pieza teatral de Agatha Christie. El volumen reúne el texto dramático y esos materiales complementarios, destinados a acompañar su lectura y análisis.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte con La ratonera el interés por el misterio, con un crimen situado en un entorno deportivo. Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) reúne, en cambio, varias historias vinculadas a un mismo investigador.",
+      "texto": "Y no quedó ninguno también plantea la presencia de un asesino entre personas aisladas, pero utiliza una isla y desarrolla la investigación como novela. La ratonera traslada esa tensión a una pensión bloqueada por la nieve y la organiza mediante escenas teatrales. Ambas convierten la desconfianza entre desconocidos en el motor del misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083507",
-        "isbn-9788408325680"
+        "isbn-9788467072785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea6ada0d14f8dfc8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fefd3f09afc6a6cb",
+  "origen": "copilot-web"
 }

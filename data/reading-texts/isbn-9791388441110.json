@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chester Gould aparece como autor único de Pack 02 - Dick Tracy, identificado por el 02 y por el nombre Dick Tracy. Sus 300 páginas lo clasifican entre misterio y thriller y cómic y novela gráfica. Plan B Publicaciones lo fecha el 2026-09-03, como volumen recopilatorio en forma de pack.",
+      "texto": "Quien empieza con Dick Tracy tiene pack de 300 páginas en tapa dura con algunas primeras aventuras. Mandíbula cuadrada, abrigo amarillo, sombrero icónico y reloj con radiotransmisor definen detective de comics-strips.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 300 páginas, Pack 02 - Dick Tracy sale en tapa dura con Plan B Publicaciones, S.l., fechado el 2026-09-03. Es la única variante registrada para el ISBN 9791388441110. La elección se reduce a ese tomo duro en castellano de Chester Gould.",
+      "modulo": "encaje_documentado",
+      "texto": "Origen de género policiaco en viñetas durante época dorada de tiras de prensa. Personaje adelantado a su tiempo se reconoce por silueta y tecnología de muñeca antes que por caso concreto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dick Tracy 1951-1952, de Chester Gould, acota el periodo 1951-1952 en el título, mientras Pack 02 - Dick Tracy se identifica como pack. Pack - agente secreto x-9, de Al Williamson, Archie Goodwin, también usa la fórmula pack, pero cambia Dick Tracy por agente secreto x-9.",
+      "texto": "Dick Tracy 1951-1952 muestra calles de años cincuenta, tiroteos y pistas falsas en etapa madura. Pack 02 - Dick Tracy retrocede a primeras aventuras y a presentación de iconos del personaje.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388074653",
-        "isbn-9791388441257"
+        "isbn-9791388074653"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0b9896ab2fb8f38",
+  "encargo": 2,
+  "fuente_hash": "d6b9515a44bb4ea1",
   "origen": "meta-web"
 }

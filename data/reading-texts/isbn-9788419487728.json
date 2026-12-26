@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Articulado en 48 páginas en tapa blanda, este título de Disney y Cliper Plus introduce a Ángel como un nuevo experimento en la línea de Stitch. La clasificación de la tienda lo sitúa entre ficción literaria y fantasía y ciencia ficción, mientras la ficha editorial suma aventuras y terror.",
+      "texto": "Niños desde los 4 años que practican en mayúscula conocen a Angel, el nuevo experimento de Jumbo. Canta como los ángeles, pero cada canción provoca cosas inesperadas que empujan la historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Frases rimadas, ilustraciones a todo color y 48 páginas sostienen la lectura de primeros lectores de 4 años. La letra mayúscula facilita reconocer palabras mientras Angel convierte su canto en problema y sorpresa.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de 5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), aquí el eje es la práctica de lectura en mayúscula sobre el experimento Ángel. Con Stitch. Superstickers comparte el protagonismo de Stitch, pero cambia la narrativa de 48 páginas por un formato de pegatinas.",
+      "texto": "Disney. Aprende a leer con letra MAYÚSCULA - Toy Story. El nuevo juguete usa el mismo formato de primeros lectores con personajes Disney. Aquí el centro es Angel, el experimento de Jumbo cuyo canto provoca cosas inesperadas en el mundo de Stitch.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487810",
-        "isbn-9791387526948"
+        "isbn-9788419487636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f77d07473772a23b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0ee888b28a76c0af",
+  "origen": "meta-web"
 }

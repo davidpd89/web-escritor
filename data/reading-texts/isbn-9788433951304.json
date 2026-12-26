@@ -4,7 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en comprender el cuerpo más allá de la anatomía encontrarán aquí una perspectiva que conecta la experiencia física con la vida psíquica. Vittorio Lingiardi incorpora cuestiones como la enfermedad, la adolescencia, el género y las relaciones de cuidado.",
+      "texto": "Quienes leen ensayo médico con mirada humanista hallan aquí un recorrido amplio. Vittorio Lingiardi une clínica, mito y arte en trescientas veintiocho páginas para pensar órganos como el hígado, el cerebro o el corazón. Editado por Anagrama en tapa blanda y Kindle, encaja si interesa el cruce entre síntomas y biografía.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Vittorio Lingiardi revisa la adolescencia, la enfermedad, la anorexia y las autolesiones sin aislar el síntoma. Defiende la coma del título como pausa frente a la fragmentación digital y bélica.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
@@ -12,26 +23,21 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La relación entre cuerpo y mente vertebra este ensayo de Vittorio Lingiardi, que recorre desde los órganos hasta las experiencias emocionales. La mirada clínica convive con referencias al mito, el arte y la literatura, y presta atención a cuestiones como la anorexia, las autolesiones y las transformaciones del género.",
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El animal que se pregunta, centrado en el origen cósmico de las dudas, aquí manda el cuerpo vivido. Comparte con Cooperar para vivir mañana la apuesta por el cuidado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 328 páginas de Editorial Anagrama están reunidas en una edición de tapa blanda. También existe una versión Kindle, por lo que se puede elegir entre el texto impreso y el formato electrónico.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781064482339",
+        "isbn-9788433878083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80efa5c6397ea6a4",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d15a11852fef0858",
+  "origen": "gemini-web"
 }

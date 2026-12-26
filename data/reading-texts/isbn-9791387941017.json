@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre Alessandro Volta (1745-1827) y la electricidad en un libro de Antonio Moreno de 328 páginas. No encaja con quien busque ficción o una introducción breve sin recorrido biográfico.",
+      "texto": "La vida de Alessandro Volta interesa a lectores de biografías científicas que quieren comprender el origen de la pila eléctrica. Antonio Moreno reconstruye sus disputas con Luigi Galvani y otros investigadores, además de sus conflictos universitarios. El libro relaciona los descubrimientos experimentales con la personalidad y las circunstancias de quien los protagonizó.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección es leer en papel sus 328 páginas. Ese formato facilita subrayar y volver a pasajes concretos de Alessandro Volta (1745-1827): El triunfo de la electricidad (Divulgación Científica) sin depender de una pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La controversia entre Volta y Galvani sobre la electricidad animal sirve para explicar el nacimiento de la pila y sus consecuencias científicas. El recorrido incorpora debates con Spallanzani, Lavoisier y Gay-Lussac, además de las reformas docentes del protagonista. Cartas privadas y documentos de Como y Pavía permiten reconstruir tanto su trabajo como sus relaciones personales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor), de Antonio Moreno, porque comparte autor, aunque aquel título apunta a un cuaderno asturiano y este a Alessandro Volta (1745-1827). También se acerca a Pais del noroeste, de Antonio Moreno, con la diferencia de que aquí el centro es una figura y la electricidad.",
+      "texto": "Dime qué sientes también presenta una trayectoria médica y científica mediante experiencias personales, aunque se centra en la neurocirugía y el estudio de las emociones. Alessandro Volta reconstruye una vida dedicada a la investigación de la electricidad y sus controversias experimentales. El contraste está entre los avances sobre el cerebro y el desarrollo histórico de una tecnología fundamental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388381362",
-        "isbn-9791399011883"
+        "isbn-9788408313946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "549c2bfabf89e619",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cbe1ad18f324b3fb",
+  "origen": "copilot-web"
 }

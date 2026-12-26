@@ -4,48 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el mar y la pregunta ¿Quién habla? sitúan este título infantil de Susaeta Ediciones. Tiene 10 páginas en libro de cartón, una extensión breve para primeros lectores acompañados.",
+      "texto": "Los animales marinos se reconocen por sus sonidos en un juego para niños desde los 2 años. Interesa a pequeños que empiezan a asociar voces e imágenes y disfrutan de las adivinanzas auditivas. La secuencia cambia con cada reproducción, de modo que deben escuchar antes de identificar al animal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "¿Quién habla? se convierte en la pregunta que el adulto repite al cambiar de escena bajo el mar. El niño señala, escucha la respuesta y vuelve a anticiparla en la página siguiente. Las 10 páginas de cartón permiten completar ese turno de pregunta y señalamiento sin alargar la sesión.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "10 páginas en libro de cartón componen la única edición, en tapa dura, de Susaeta - Bajo el mar (¿Quién habla?). No hay Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "El niño pulsa el botón de sonido e intenta relacionar lo que escucha con el animal representado. Las voces aparecen mezcladas y cambian de orden, por lo que cada intento requiere prestar atención. Las ilustraciones de Santhya Shenbagam R acompañan las escenas de este juego de identificación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 10 páginas están recomendadas desde los 2 años y combinan imágenes de animales con un mecanismo sonoro. La actividad consiste en reconocer voces que no siguen una secuencia fija. El formato permite repetir las adivinanzas y relacionar los estímulos auditivos con las ilustraciones sin necesidad de leer.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - En la granja (¿Quién habla?) repite la misma pregunta y estructura, pero cambia el mar por la granja. Susaeta - Bajo el mar (¿Quién habla?) mantiene el escenario submarino en sus 10 páginas.",
+      "texto": "Susaeta - En la granja utiliza el mismo juego de sonidos mezclados, pero lo sitúa entre animales domésticos. Bajo el mar cambia el escenario a la fauna marina. Susaeta - 100 sonidos de animales amplía la variedad de voces y propone buscarlas mediante botones, mientras aquí la dificultad está en reconocerlas cuando cambia su orden.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370342418"
+        "isbn-9788410848276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d725583540d06d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "29a5ce0c7caf172f",
+  "origen": "copilot-web"
 }

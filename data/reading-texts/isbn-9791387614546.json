@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "20 páginas en libro de cartón de Rocio Bonilla, dentro de CARTONES DE ROCIO BONILLA, marcan una lectura infantil muy breve. Editorial Flamboyant lo fecha el 17 de septiembre de 2026 en castellano.",
+      "texto": "Niños de 0 a 3 años que empiezan con secuencias visuales tienen libro mudo de cartón, de 20 páginas. La llegada de un animal de compañía al hogar se cuenta con ternura y humor, sin texto que seguir.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cartón y 20 páginas definen el manejo de este título de Rocio Bonilla para manos pequeñas que pasan hojas gruesas. CARTONES DE ROCIO BONILLA agrupa la propuesta en Editorial Flamboyant sin actividades consignadas.",
+      "texto": "Se mira página a página identificando acciones familiares y ordenando qué ocurre antes y después. Al ser mudo, el adulto puede nombrar gestos, imitar sonidos y dejar que el pequeño señale al animal en cada escena.",
       "evidencias": [
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Veinte páginas de cartón en tapa dura encajan con manos de 0 a 3 años y lecturas cortas repetidas. El formato cuadrado de 16 cm facilita sujetarlo y pasar hojas gruesas sin ayuda constante.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
-        "titulo",
-        "editorial"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De mayor quiero ser... (COLECCIÓN CARTONÉS ROCIO BONILLA) (DE CARTONES DE ROCIO BONILLA) comparte cartón, autora y 20 páginas en la misma colección. Babymoni: ¡Soy Feliz!: 5 (Babymoni en Español) se centra en sentimientos felices dentro de Babymoni en Español.",
+      "texto": "De mayor quiero ser... comparte cartón mudo y secuencias sencillas para descubrir profesiones jugando. Un amigo peludo cambia oficios imaginados por convivencia doméstica con una mascota recién llegada.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387614560",
-        "isbn-9788000079806"
+        "isbn-9791387614560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4e024b3f0df1ce0",
+  "encargo": 2,
+  "fuente_hash": "2b4812bef5bdbfd8",
   "origen": "meta-web"
 }

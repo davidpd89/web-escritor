@@ -4,33 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para familias que buscan un cuento de 7 páginas con un hada que vuela por bosques floridos y cielos resplandecientes, con texto apoyado en Estrellita ¿dónde estás?. No es para quien quiera capítulo largo o trama con conflicto extenso.",
+      "texto": "Buenas noches, hada acompaña a los más pequeños en el momento de acostarse mediante una canción conocida. El recorrido por bosques llenos de flores y cielos iluminados sigue la cadencia de Estrellita, ¿dónde estás? Sus siete páginas permiten compartir una lectura breve al terminar el día.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Buenas noches, hada de Jeffrey Burton, Zoe Waring aguanta la lectura nocturna repetida y el manejo de manos pequeñas en 7 páginas. Al estar solo en ese formato, es el pensado para mesilla y regalo, sin versión digital listada.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Buenas noches, robot, de Jeffrey Burton, Zoe Waring, comparte autores, extensión de 7 páginas y base en Estrellita ¿dónde estás?, pero Buenas noches, hada de Jeffrey Burton, Zoe Waring presenta hada y bosque florido en lugar de robot y galaxia. Ambos funcionan como cuento para cerrar el día, con distinto protagonista y escenario.",
+      "texto": "Buenas noches, robot utiliza también la melodía de Estrellita, ¿dónde estás? para acompañar una historia infantil antes de dormir. La diferencia está en el escenario: el hada recorre paisajes naturales con elementos mágicos, mientras el robot viaja por el espacio entre planetas y cometas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -40,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86063f468f385863",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "958212e9576fb5ec",
+  "origen": "copilot-web"
 }

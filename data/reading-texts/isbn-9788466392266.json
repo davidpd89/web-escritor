@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llegada de los tres reúne la vertiente fantástica y de aventuras de Stephen King. Su clasificación comercial dentro del terror amplía el perfil de lectura de esta entrega de La Torre Oscura.",
+      "texto": "Conviene a lectores en segundo de siete volúmenes, de 536 páginas, que quieren ver nacer ka-tet. Roland febril huye de seres marinos por tres puertas hacia Nueva York en tres décadas.",
       "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial",
-        "genero_amazon",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Publicada el 16 de julio de 2026, la versión especial de La llegada de los tres incorpora cantos pintados. Penguin Bolsillo presenta esta entrega en castellano con una extensión de 536 páginas.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La numeración consecutiva de la serie relaciona este libro con Las tierras baldías (La Torre Oscura 3) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). Son dos entregas diferentes de La Torre Oscura publicadas dentro de la campaña de cantos decorados.",
+      "modulo": "encaje_documentado",
+      "texto": "Eddie Dean heroinómano en años ochenta, Odetta Holmes activista en sesenta y Jack Mort asesino en setenta ponen a prueba elección. Lucha salvaje entre mundos amenaza viaje hacia Torre.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cantos pintados en bolsillo de 536 páginas dan continuidad coleccionable a primeros tomos. Traducción de Cecilia Absatz diferencia esta entrega de otras de la serie.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pistolero (edición cantos tintados) (La Torre Oscura 1) presenta mundo desde escritura de 1970, antes de puertas. Las tierras baldías (La Torre Oscura 3) (edición especial con cantos pintados) entrena ya a nuevos pistoleros.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466392273",
+        "isbn-9788466392259",
         "isbn-9788466392365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c5590a4e77e7cce",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ba90e46bb80628b9",
+  "origen": "meta-web"
 }

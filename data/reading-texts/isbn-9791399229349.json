@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última jugada, escrita por Miguel Azul Pinilla, figura catalogada en misterio y thriller mientras la editorial la ubica en narrativa contemporánea. Su ficha no adelanta tramas ni personajes más allá de ese encuadre.",
+      "texto": "La última jugada interesa a lectores de thrillers policiales que incorporan conflictos éticos del sistema sanitario. En Murcia, una investigación criminal termina relacionada con pacientes terminales, documentación alterada y retrasos en tratamientos oncológicos. La novela conecta el trabajo de una inspectora con una terapia hospitalaria y sus posibles consecuencias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Para La última jugada no hay alternativa en Kindle ni en tapa dura: el catálogo solo registra Tapa blanda con 250 páginas. El ISBN 9791399229349 ampara esta edición en castellano de Dokusou Editorial, con fecha de publicación 2026-11-19.",
+      "modulo": "encaje_documentado",
+      "texto": "Olivia Terrer investiga delitos cuya ejecución apunta a una planificación minuciosa. Las pruebas la conducen hacia irregularidades sanitarias y hacia el grupo de pacientes atendido por Alejandra Córcoles en el Hospital Reina Sofía. El conflicto plantea cómo el sufrimiento de personas desatendidas puede convertirse en el origen de una estrategia criminal.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La última princesa de Troya comparte con La última jugada el escenario hospitalario murciano y la sospecha de que varias muertes responden a algo más que al azar. Lacrima también parte de una investigación sobre una muerte, pero traslada el conflicto al hallazgo de un niño en el Ebro. Aquí las pistas apuntan a decisiones administrativas y fallos en la atención médica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410907843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e44a0a525bd9f52a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "bb8a78d5b17f5d2d",
+  "origen": "copilot-web"
 }

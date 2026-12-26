@@ -1,44 +1,39 @@
 {
   "id": "isbn-9791399089080",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuántica: 23 encaja con lectores adultos interesados en publicaciones científicas en castellano. Su título remite a la cuántica y su clasificación editorial lo sitúa en el ámbito de la ciencia. No responde a la búsqueda de una novela de ciencia ficción ni se presenta como un manual universitario con ejercicios.",
+      "texto": "Para lectores de física que aceptan un acercamiento ensayístico y filosófico a lo cuántico. En 116 páginas cruza el ser o no ser parmenídeo con un efecto fantasmagórico que crece hacia la tecnología más puntera.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial",
-        "idioma"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuántica: 23 está disponible en tapa blanda y reúne 116 páginas. Esta edición en castellano permite leerlo y consultarlo directamente en papel, sin necesidad de pantalla. Por su extensión, resulta más manejable para transportar que un volumen científico de gran tamaño.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque parte de una disyuntiva clásica y la rompe con el tema cuántico, de lo micro a su efecto en la tecnología. La casa real danesa aparece como referencia del ser o no ser llevado a otro terreno.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuántica: 23 comparte el interés por la ciencia con Eclipses. La Sombra de un gigante y El libro del clima (Ensayo). Los tres permiten acercarse a cuestiones científicas, pero sus temas son diferentes: cuántica, eclipses y clima, respectivamente. Cuántica: 23 está firmado por Varios autores, mientras que El libro del clima (Ensayo) incluye también a Greta Thunberg.",
+      "texto": "Eclipses. La Sombra de un gigante se ata a tres eclipses de Sol en España entre 2026 y 2028, un fenómeno observable y fechado. Cuántica: 23 se mueve en lo micro y en una pregunta filosófica sobre estar y dejar de estar presente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370468712",
-        "isbn-9788426423344"
+        "isbn-9791370468712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f6a9a9a004f4d6f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "552fc3699dcfc2d5",
+  "origen": "meta-web"
 }

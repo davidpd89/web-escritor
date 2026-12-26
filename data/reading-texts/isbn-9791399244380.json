@@ -1,49 +1,39 @@
 {
   "id": "isbn-9791399244380",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cada infierno, firmado por Rafael Novoa Blanco, pertenece a Misterio y thriller y se extiende a lo largo de 224 páginas. Llega en castellano bajo el sello Ybernia con fecha de 2026-11-16, pensada para quienes buscan enigmas y tensión narrativa.",
+      "texto": "Interesa a lectores de novela oscura ambientada en 1969, con Benigno, trabajador de la metalurgia, ante un tumor cerebral. Rafael Novoa Blanco lo cruza con el Rapín, excombatiente de la Guerra Civil, en 224 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ybernia edita Cada infierno únicamente en tapa blanda, con 224 páginas y registro del 2026-11-16. Quien busque esta obra de Rafael Novoa Blanco cuenta con esa encuadernación en el catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "Benigno bebe para sobrellevar su matrimonio cuando recibe el diagnóstico en un verano convulso. Conocer al Rapín y a su extraña familia empuja ese día fatídico un paso más hacia el abismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Hot Wax: un viaje ida y vuelta al infierno (THRILLER Y MISTERIO), de M.l. Rio, Cada infierno coincide en el motivo del infierno y la tensión del suspense, pero se presenta como una novela de 224 páginas de Rafael Novoa Blanco. A diferencia de Doce Cuentos Anodinos y uno más, de Rafael Feria Añez, articula el catálogo en una sola entrega de extensión media.",
+      "texto": "Doce Cuentos Anodinos y uno más reúne cuentos de Rafael Feria Añez, frente a una sola caída de Benigno en 1969. El joven Sherlock Tópez y la noche misteriosa plantea un reto infantil, lejos del tumor y el Rapín.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781257018161",
-        "isbn-9791387595609"
+        "isbn-9788414064108",
+        "isbn-9781257018161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65f4e5e5578fd765",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "88ad73f2d8e4dad7",
+  "origen": "meta-web"
 }

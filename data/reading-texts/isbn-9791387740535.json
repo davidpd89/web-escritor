@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor breve y absurdo con niños, pingüinos y amigos imaginarios. No encaja con quien espera una historia larga y continuada, porque se organiza como colección de piezas.",
+      "texto": "Tercera entrega de la nueva etapa de Liniers, pensada para quienes disfrutan del chiste filosófico breve y la fantasía cotidiana sin trama lineal. Pingüinos convencidos de su centralidad cósmica, niñas que leen a sus gatos y brujas atascadas con el streaming pueblan las páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone viñetas independientes donde lo cotidiano se tuerce hacia lo imposible y lo afectivo. Conviven gatos a los que se lee, pingüinos, amigos imaginarios y brujas pendientes de una conexión que falla.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en la edición de Reservoir Books de Macanudo. La senda del pingüino, con 192 páginas. Es la opción a elegir si se busca un volumen de Liniers para releer viñetas sueltas, prestarlo o regalarlo sin que se deteriore pronto. Si la idea es leer en el móvil o viajar ligero, esta edición obliga a llevar el libro físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "numero_paginas",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Ciento noventa y dos páginas en tapa dura encadenan estampas de ternura absurda donde criaturas improbables tantean el sentido del mundo. No hay un arco único, sino variaciones sobre la torpeza afectiva y el desconcierto tecnológico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La imaginación al poder (Best Seller | Cómic), también de Liniers, por compartir autoría y formato de historieta breve. Frente a Para gustos, colores (Best Seller | Cómic), este volumen se presenta como el tercer volumen de la nueva serie.",
+      "texto": "Con La imaginación al poder comparte el humor apaisado y el lirismo mínimo de Liniers, aunque este tomo refuerza el inventario de personajes recurrentes. Respecto a Para gustos, colores, conserva la economía de viñeta pero acentúa el guiño a la cultura digital.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -46,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84f00be829b3d9ac",
-  "origen": "meta-web"
+  "fuente_hash": "d5cd73ef534a3d72",
+  "origen": "gemini-web",
+  "encargo": 2
 }

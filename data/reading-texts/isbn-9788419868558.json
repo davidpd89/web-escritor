@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eloy Moreno firma El nuevo viaje de El Principito (Biblioteca Saint-Exupéry) dentro de la narrativa juvenil señalada por Salamandra. Sus 120 páginas sitúan la lectura en un volumen breve vinculado por el título a El Principito.",
+      "texto": "Desde los 16 años, esta continuación de El Principito interesa a lectores que conocen al personaje y desean reencontrarlo. Eloy Moreno imagina una nueva historia a partir de un encuentro inesperado con el principito. Las ilustraciones a todo color de David Sierra acompañan una narración breve de 120 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra lo ofrece en Tapa dura, Tapa blanda, Kindle y Audiolibro. La ficha de 120 páginas corresponde a la Tapa blanda en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años, aunque El nuevo viaje de El Principito recupera un personaje asociado a la literatura infantil. El fragmento narrativo presenta un reencuentro que inicialmente podría provocar sobresalto, pero también reconocimiento. La propuesta combina esa familiaridad con una nueva interpretación literaria del personaje.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El nuevo viaje de El Principito parte de la aparición de un personaje que el narrador reconoce de inmediato. El encuentro recupera una relación anterior y abre una continuación imaginada por Eloy Moreno. La narración se apoya en la familiaridad con el principito y en la sorpresa de volver a verlo, acompañada por ilustraciones de David Sierra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Invisible, también de Eloy Moreno, este título se presenta ligado a Biblioteca Saint-Exupéry y a El Principito. Redes (Invisible 2) (edición especial) marca su continuidad con el 2 del título, mientras aquí el vínculo declarado es con El Principito.",
+      "texto": "El nuevo viaje de El Principito y Invisible comparten una narración que introduce elementos extraordinarios en experiencias personales. Invisible utiliza la capacidad de desaparecer como conflicto central de un niño que desea controlar cuándo lo ven. El nuevo viaje de El Principito recupera a un personaje literario conocido mediante un reencuentro que prolonga su historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788416588435",
-        "isbn-9788419514486"
+        "isbn-9788419514318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "281bf0bde17055f3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9224094593b1e8be",
+  "origen": "copilot-web"
 }

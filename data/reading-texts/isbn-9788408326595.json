@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Novela histórica y Misterio y thriller en castellano, con Un hombre de honor (Autores Españoles e Iberoamericanos) de Paloma Sánchez-Garnica. No encaja con quien evita la novela histórica contemporánea o prefiere relato corto frente a 480 páginas.",
+      "texto": "Nueva York en 1968 proporciona el escenario para lectores de novela histórica interesados en periodismo, corrupción y derechos civiles. Nicole Donaldson intenta desarrollar su carrera mientras desafía las expectativas de su familia. Su relación con Frank Bernstein conecta el conflicto sentimental con una investigación criminal que alcanza a personas influyentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 480 páginas de Editorial Planeta aguantan mejor la relectura y el regalo, según la edición Tapa dura · Editorial Planeta. En Kindle, se lleva entero en el móvil, con los dos formatos listados.",
+      "modulo": "encaje_documentado",
+      "texto": "La aspiración profesional de Nicole Donaldson choca con las restricciones sociales de su entorno y con los intereses de su familia. Una investigación sobre un crimen la acerca a secretos políticos, mientras Frank Bernstein sigue una red de corrupción relacionada con la mafia. La novela entrelaza ambas pesquisas con las tensiones raciales y la guerra de Vietnam.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Victoria: Premio Planeta 2024 (Autores Españoles e Iberoamericanos), comparte autora Paloma Sánchez-Garnica y enfoque histórico, pero Un hombre de honor (Autores Españoles e Iberoamericanos) es otro título independiente. Respecto a Estuche Trilogía Berlín: Incluye Últimos días en Berlín + Victoria + La sospecha de Sofía (Novela), coincide en autora, con distinta composición en estuche.",
+      "texto": "Victoria también presenta a una mujer condicionada por estructuras políticas y sociales que restringen su autonomía, aunque transcurre durante la posguerra y aborda el racismo estadounidense desde otra experiencia. Un hombre de honor se sitúa en 1968 y añade una investigación sobre corrupción y mafia. El Estuche Trilogía Berlín reúne otras historias de Paloma Sánchez-Garnica vinculadas a la represión y los secretos familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408327509",
-        "isbn-9788408295853",
-        "isbn-9788408319757"
+        "isbn-9788408295853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ffd0d37ba973a23",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e39be0f2428a1f95",
+  "origen": "copilot-web"
 }

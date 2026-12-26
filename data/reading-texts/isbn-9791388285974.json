@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amador queda huérfano en Madrid en 1975, pasa por un convento, marcha a Londres y regresa en los ochenta. Quien busca romance breve con Lucía en el videoclub Bogart encuentra ese recorrido en 88 páginas.",
+      "texto": "Un amor de videoclub interesa a lectores de romances ambientados en el Madrid de los años setenta y ochenta. Amador crece marcado por la orfandad y una estancia en un convento, antes de buscar oportunidades en Londres. Su regreso a Madrid conduce al encuentro con Lucía en el videoclub Bogart, donde comienza una atracción acompañada de inseguridad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cum Sideris Narrativa acoge como número 77 esta novela breve de Miguel Belascoain en Olé Libros. Un amor de videoclub: 77 (Cum Sideris Narrativa) tiene 88 páginas en tapa blanda, en castellano, desde el 2026-11-12, sin Kindle ni audiolibro. Amador, Lucía y el videoclub Bogart solo se leen en ese impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, Un amor de videoclub presenta una historia sentimental precedida por la pérdida de los padres durante la adolescencia. Amador pasa por un convento y posteriormente emigra a Londres antes de regresar a Madrid. La orfandad y la incertidumbre afectiva son los asuntos más delicados de una narración centrada en el encuentro con Lucía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Madrid en 1975 marca el comienzo de la trayectoria de Amador, un adolescente huérfano acogido en un convento. Su desplazamiento a Londres y posterior regreso permiten seguir distintas etapas de su vida. El encuentro con Lucía en el videoclub Bogart introduce una relación sentimental donde la atracción aparece mezclada con el temor.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando fuimos todo parte de Emma y Gael como un para siempre puesto en duda. Un amor de videoclub: 77 (Cum Sideris Narrativa) se diferencia por Madrid, Londres y el mostrador del videoclub Bogart en los ochenta.",
+      "texto": "Cuando fuimos todo comparte con Un amor de videoclub el interés por las expectativas sentimentales y los vínculos que pueden cambiar una vida. La historia de Amador incorpora además la orfandad, la emigración a Londres y el Madrid de los ochenta. Cambiar El Juego también desarrolla una relación romántica, aunque vinculada al universo de Game Changers.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387598440"
@@ -38,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "833c0a2049220ff3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "372db35bdad09bd6",
+  "origen": "copilot-web"
 }

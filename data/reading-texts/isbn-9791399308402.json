@@ -4,45 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sabine Lemire firma esta entrega de cómic infantil en la que el título lo identifica como el n.º 3 de Nina. Conviene a lectores habituales de viñetas breves que siguen una serie seriada sin necesidad de sinopsis extensa.",
+      "texto": "Interesa a lectores de 10 a 15 años que siguen a Nina en su tercer cómic con club de arte. Sabine Lemire y Rasmus Brenghøi montan una exposición mientras aparece el primo de Lia. Nina también duda si su padre es de verdad su padre.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 10 a 15 años y 104 páginas en tapa blanda, el club de arte convive con visitas al padre. Sentirse distinta a él y preguntarse si mamá se acuerda bien crea un misterio que Lia ayuda a resolver. El primo de Lia dificulta concentrarse en la exposición.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gato Sueco Editorial publica Nina 3 en tapa blanda con 104 páginas en castellano. El catálogo recoge esta encuadernación como única opción disponible.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Con Ajax 3. ¡Gatocórcholis! comparte la numeración de entrega en historieta, mientras Nina 3 lleva la firma de Sabine Lemire y se edita en Gato Sueco Editorial S. Coop. Mad. Frente a Amigas para siempre (Cómic infantil juvenil), mantiene el formato de cómic con 104 páginas en tapa blanda.",
+      "texto": "Electra. El secreto del pájaro azul sitúa a Electra en el último verano antes de Secundaria. Agente Stitch. Tras los ladrones del sol viaja a Islandia con detectives y Agente Cobra Burbuja. Nina se queda entre club de arte, primo de Lia y padre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387744205",
-        "isbn-9788411403702"
+        "isbn-9791387902650",
+        "isbn-9788468377346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bfb897d4ea42f9e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4b5d1b5ef0e6d7f7",
+  "origen": "meta-web"
 }

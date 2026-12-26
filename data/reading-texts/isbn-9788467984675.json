@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan historias de fantasía y misterio narradas mediante viñetas. Por su formato de cómic, se aleja de las preferencias de quienes buscan una novela escrita íntegramente en prosa.",
+      "texto": "Lectores al día con Guild encontrarán a la agencia aburrida en un Yokohama en paz. Atsushi afronta recuerdos del orfanato y Kunikida debe demostrar la integridad de sus ideales.",
       "evidencias": [
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 196 páginas y está pensada para la lectura en papel. Su encuadernación facilita el transporte y permite incorporarla a una colección física de cómics.",
+      "modulo": "encaje_documentado",
+      "texto": "Delincuentes menores salen de sus escondrijos cuando cae el reinado de Guild. Ese respiro se rompe con Dostoyevski moviendo ficha, mientras el caso personal de Atsushi baja el foco a su pasado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bungou stray dogs 09 (Nuevo pvp): 9 y Bungou stray dogs 11 (Nuevo pvp) comparten autoría con este volumen. El primero plantea una amenaza contra Yokohama, mientras que el segundo gira alrededor de una investigación encargada a Kyôka. Sus títulos permiten distinguirlos por la numeración de cada entrega.",
+      "texto": "Bungou stray dogs 02 está mucho antes, con Atsushi en la enfermería tras pelear con Akutagawa y queriendo huir. Bungou stray dogs 12 avanza hasta Kyôka ya integrada en la agencia, con un encargo de un desconocido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467984668",
-        "isbn-9788467984682"
+        "isbn-9788467984620",
+        "isbn-9788467984699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f24b0c26208982f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "88ca67bae5773e3c",
+  "origen": "meta-web"
 }

@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien empieza a leer y quiere una aventura breve de fantasía con jardín mágico, como El jardín mágico de las Pequeflores - ¡Flores en apuros! (Primeras lecturas) de Begoña Oro. No sirve a quien busca novela juvenil extensa o relato sin elementos fantásticos.",
+      "texto": "Entre los 7 y los 9 años, los niños que empiezan a leer aventuras fantásticas pueden conocer a las pequeflores en su primera entrega. Margarita y Diente de León afrontan un conflicto con un conejo que amenaza su jardín. La ayuda de Nata, Fresa y Vainilla convierte la amistad en el recurso principal de los personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El jardín mágico de las Pequeflores - ¡Flores en apuros! (Primeras lecturas) de Begoña Oro solo figura en Tapa blanda, con 64 páginas de Beascoa. La Tapa blanda deja el libro ligero para la mochila y facilita abrirlo a lectores pequeños. Con 64 páginas, la lectura cabe en una tarde y el ejemplar se guarda sin ocupar mucho.",
+      "modulo": "edad_y_formato",
+      "texto": "¡Flores en apuros! inaugura la colección El jardín mágico de las pequeflores con una historia de 64 páginas para lectores de 7 a 9 años. Ignacio Hernández firma las ilustraciones. El enfrentamiento con un conejo y la participación de varios personajes ofrecen un conflicto sencillo basado en la colaboración.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jardín mágico de las Pequeflores - Un problema gigante (Primeras lecturas), de Begoña Oro, es de la misma autora y colección, misma extensión y tono, cambia la peripecia. El jardín mágico de las Pequeflores - Susto en la nieve (Primeras lecturas), de Begoña Oro, repite universo y primeras lecturas y aporta otro episodio estacional.",
+      "texto": "El jardín mágico de las Pequeflores - Un problema gigante continúa las aventuras del jardín, pero plantea una sequía que exige trasladar la lluvia. ¡Flores en apuros! presenta a Margarita y Diente de León frente a un conejo hostil. Ambos relatos utilizan la cooperación para resolver amenazas que afectan a su entorno.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788448873837",
@@ -40,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "114d724cea3247c7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "35480cdbbb6ec2a8",
+  "origen": "copilot-web"
 }

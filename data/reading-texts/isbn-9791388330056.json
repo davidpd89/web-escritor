@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que quieren dos historias de Begoña F. Baílez en un mismo volumen, con las pistas como escenario compartido. Quien busque una sola novela corta o un romance fuera de ese ambiente encontrará aquí una lectura más larga y centrada en ese mundo.",
+      "texto": "Los dos tomos de Secreto en las pistas y Reencuentro en las pistas reúnen el romance entre Sebastián y Nicolás. Interesa a lectores adultos de historias sentimentales ambientadas en el deporte profesional, donde la ambición y los secretos condicionan las relaciones. El tenis sirve de escenario para un conflicto entre el éxito competitivo y la estabilidad emocional.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Ediciones Kiwi, cómoda para llevar y leer fuera de casa. Con 594 páginas reúne Secreto en las pistas y Reencuentro en las pistas sin cambiar de libro entre una historia y otra.",
+      "modulo": "encaje_documentado",
+      "texto": "Sebastián aspira a alcanzar el primer puesto del tenis, pero arrastra conflictos personales que afectan a su relación con Nicolás. La historia se desarrolla en dos novelas y combina la presión deportiva con secretos y experiencias sentimentales anteriores. El conflicto gira alrededor de las renuncias que ambos deben afrontar para mantener su vínculo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Rivales perfectos, de Begoña F. Baílez, así que quien disfrute de su manera de construir relaciones encontrará un punto de partida cercano. Frente a ese título suelto, este pack ofrece dos novelas seguidas y un escenario común en las pistas.",
+      "texto": "Rivales perfectos también sitúa una relación conflictiva en el deporte profesional, pero utiliza la rivalidad entre dos pilotos de Fórmula Uno obligados a compartir escudería. Secreto en las pistas y Reencuentro en las pistas desarrolla el vínculo entre Sebastián y Nicolás en el tenis. Su historia ocupa dos tomos y concede importancia a las heridas personales y las segundas oportunidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410479418"
@@ -37,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3169fbcf0d49f143",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "101feb5c050b0cc5",
+  "origen": "copilot-web"
 }

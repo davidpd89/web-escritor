@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta entrega inaugural de Biblioteca vertigo the sandman 01. Preludios y nocturnos encaja con seguidores del cómic de fantasía oscura y el terror en castellano. El título lo identifica como el n.º 01 de la serie publicada por Panini DC el 15 de octubre de 2026. En la ficha aparece acreditado a Neil Gaiman Sam Kieth Mike Dringenberg.",
+      "texto": "Preludios y nocturnos interesa a lectores adultos que quieren comenzar The Sandman por su primer arco argumental. En Inglaterra, en 1916, un ritual de Roderick Burgess captura a Sueño cuando pretendía apresar a Muerte. Este volumen establece el origen del conflicto de Morfeo e introduce a Lucifer y otros Eternos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es Tapa blanda, presentada como Tapa blanda (Bunko) · Panini DC con 248 páginas. Su edición en castellano corresponde al ISBN 9791370580674 y mantiene el formato bunko indicado por la editorial. No se consignan alternativas digitales ni en audiolibro en el catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "Un ritual ocultista fallido desencadena el cautiverio de Sueño y altera el equilibrio entre entidades sobrenaturales. Preludios y nocturnos construye su conflicto alrededor de esa captura y de las consecuencias que tendrá para Morfeo. La historia introduce una mitología fantástica en la que Muerte, Lucifer y los Eternos forman parte de un mismo universo narrativo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca vertigo the sandman 02. Casa de muñecas y Preludios y nocturnos pertenecen a etapas consecutivas de The Sandman. El primer volumen presenta el cautiverio de Sueño y establece las bases de la historia de Morfeo. El segundo reúne los números 9 a 16 de la serie y permite continuar la lectura después del arco inicial.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370582050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d0a3e4b056f1a2e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "c6ca8fec4feab751",
+  "origen": "copilot-web"
 }

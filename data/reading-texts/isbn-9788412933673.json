@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de misterio que siguen los crímenes de Getxo. El título lo identifica como el n.º III, por lo que quien quiera empezar por el inicio debe buscar antes los volúmenes previos.",
+      "texto": "Tercera parte de Los crímenes de Getxo para quienes siguen a Ibarguren y Etxaniz. Haizea López Martínez arranca con Iraia Garaimendi muerta en el Puente Colgante de Getxo. Maitane busca qué le pasó a su amiga entre presente, pasado y leyendas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El akelarre de brujas: Los crímenes de Getxo III se ofrece en tapa blanda de Uzanza Editorial, con 332 páginas. Es práctica para leer misterio fuera de casa y para colocarla junto a las entregas anteriores de Haizea López Martínez. No hay Kindle para llevar la serie en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Investigación policial y empeño personal se cruzan con secretos y magia de Sorginzulo. Las calles de Getxo guardan leyendas que pesan sobre el caso actual. El vilo viene de alternar tiempos, no solo de descubrir un culpable.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cueva de Mari: Los crímenes de Getxo I y El canto de Lamia: Los crímenes de Getxo II preceden a este título por numeración. Comparten autora, Haizea López Martínez, en la misma serie.",
+      "texto": "El canto de Lamia es la segunda entrega, con Aitor Zabala muerto en la cala del Puerto Viejo. La cueva de Mari inicia la saga con el asesino de la flor como expediente abierto. Este tercer caso suma brujas y amistad herida a la investigación.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412753936",
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06932d72a00ae9f5",
+  "encargo": 2,
+  "fuente_hash": "e894c7d65c683dde",
   "origen": "meta-web"
 }

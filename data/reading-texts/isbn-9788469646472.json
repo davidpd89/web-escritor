@@ -4,41 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles y juveniles que disfrutan de las aventuras humorísticas narradas mediante viñetas, además de adultos aficionados al personaje. Su formato de cómic ofrece una experiencia distinta de las novelas de aventuras escritas en prosa.",
+      "texto": "Los lectores infantiles y seguidores de Astérix aficionados al humor absurdo encontrarán una aventura basada en el miedo. La llegada de un joven urbanita a la aldea coincide con una expedición de normandos que interpretan de manera literal una expresión popular.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen se presenta expresamente como una edición especial de Astérix y los normandos. Editorial Bruño publica esta versión en castellano, con 64 páginas y encuadernación rígida, características que favorecen su conservación como ejemplar de colección.",
+      "texto": "El volumen especial incorpora dieciséis páginas adicionales dedicadas al proceso de creación del álbum, con documentos originales, información histórica y curiosidades. Conserva las ilustraciones de Albert Uderzo y cuenta con traducción de Jaime Perich, Isabel Soto y Alejandro Tobar.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 64 páginas y facilita la lectura compartida del cómic en un soporte físico resistente al manejo frecuente. La versión Kindle permite llevar la aventura en un dispositivo compatible, aunque una pantalla pequeña puede dificultar la apreciación de las viñetas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lucky luke 1 Jesse James: Jesse James comparte la autoría de René Goscinny con Astérix y los normandos. Edición especial. Ambos títulos permiten explorar aventuras protagonizadas por personajes de series diferentes bajo la firma del mismo autor.",
+      "texto": "Jesse James y Astérix y los normandos desarrollan aventuras gráficas alrededor de personajes enfrentados a situaciones de miedo. El primero presenta a un forajido que intimida a la población del Oeste, mientras los normandos buscan deliberadamente experimentar esa emoción mediante su encuentro con los galos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399214031"
@@ -47,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e78708526f26186d",
+  "encargo": 2,
+  "fuente_hash": "e864748657add3f7",
   "origen": "chatgpt-web"
 }

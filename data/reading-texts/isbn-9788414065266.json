@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que manipulan libro de cartón de 12 páginas y exploran imágenes. La edición de Editorial Luis Vives propone observación visual y juego de búsqueda en cada doble página. No encaja con quien busca texto largo con capítulos o narrativa con trama extensa.",
+      "texto": "A partir de 3 años, resulta adecuado para pequeños lectores que disfrutan de las sorpresas visuales y los animales. La llegada sucesiva de invitados a la vivienda de Ratón convierte los preparativos navideños en una historia sobre la amistad y la acogida.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón resistente para abrir, señalar y nombrar elementos de la casa del bosque. Con 12 páginas editadas por Editorial Luis Vives, invita a juego de búsqueda y conteo en cada doble página. Sirve para lectura compartida breve y repetición.",
+      "texto": "Al abrir las páginas, las construcciones de papel acompañan la transformación de la vivienda de Ratón. Durante la lectura compartida se puede observar cómo aumenta el espacio disponible, identificar a los animales que llegan y anticipar los preparativos de la celebración.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura como libro de cartón, las 12 páginas resisten uso repetido y permiten abrir y señalar con facilidad. Al figurar Tapa dura entre los formatos disponibles, es el soporte previsto por la editorial. Resulta manejable para mochila y lectura en suelo o mesa baja.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 12 páginas en tapa dura concentran la historia en una sucesión breve de escenas tridimensionales. Desde los 3 años, la lectura acompañada permite dedicar tiempo a observar cada construcción de papel y familiarizarse con la manipulación cuidadosa de los desplegables.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Océano, de Elena Selena, de la misma autora, mantiene formato de álbum ilustrado y tema de naturaleza, pero cambia el escenario del mar al bosque. Ambos comparten extensión breve y edición en Editorial Luis Vives, con enfoque visual para infantil.",
+      "texto": "Océano utiliza construcciones tridimensionales de papel para despertar la curiosidad visual, al igual que La increíble casa del bosque. La exploración imaginativa del mundo submarino sustituye allí a la historia navideña protagonizada por Ratón y sus invitados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410557598"
@@ -47,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cdbc1bd8f583fc5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6aab7208b704010",
+  "origen": "chatgpt-web"
 }

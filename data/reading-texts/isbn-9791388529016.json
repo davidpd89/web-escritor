@@ -4,38 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Badalona a principios del siglo XX y una familia llegada en busca de libertad y dignidad abren Hojas rojas. Quien sigue memoria histórica y exilio encuentra tres generaciones hasta 1936.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Huelgas, injusticias y esperanzas rotas se entrelazan antes de la huida ante el franquismo. Cruzar los Pirineos perseguidos por la dictadura franquista marca el tramo final del relato familiar.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Hojas rojas tiene 114 páginas en tapa blanda de Terra Ignota Ediciones. Carles Martret i Adrubau condensa ahí tres generaciones, desde Badalona a principios del siglo XX hasta la huida de 1936.",
+      "texto": "Hojas rojas está pensada para lectores de novela histórica sobre memoria familiar, represión y exilio. Carles Martret i Adrubau sigue a tres generaciones vinculadas a Badalona, desde la llegada de una familia inmigrante hasta la violencia de 1936. La historia relaciona los conflictos políticos con la conservación de la lengua y la identidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La sombra del odio sitúa en 1936 a Alfonso Perea, médico de Cazorla, ante el estallido de la Guerra Civil. Hojas rojas llega a 1936 tras seguir en Badalona a una familia entre huelgas e injusticias, obligada luego a cruzar los Pirineos.",
+      "modulo": "encaje_documentado",
+      "texto": "La trayectoria de una familia llegada a Badalona a comienzos del siglo XX articula una narración sobre pertenencia y supervivencia. Las huelgas y las desigualdades preceden a la persecución política y a la huida a través de los Pirineos. El relato conecta las decisiones individuales con la represión franquista y sus consecuencias entre generaciones.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sombra del odio comparte con Hojas rojas la transformación de una historia familiar por la violencia iniciada en 1936. La primera sigue a Alfonso Perea, médico de Cazorla, durante la Guerra Civil; Carles Martret i Adrubau desarrolla una trayectoria de tres generaciones en Badalona que desemboca en la persecución y el exilio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399232462"
@@ -44,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "663f52e1741fa92e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8ba64eb0f441a804",
+  "origen": "copilot-web"
 }

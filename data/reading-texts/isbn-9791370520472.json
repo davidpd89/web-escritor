@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlo Zen llega al Núm. 24 con De Lugo al mando tras descabezar al Consejo de Defensa. Quien sigue esta fantasía militar necesita los volúmenes previos para el contraataque hacia Túruz.",
+      "texto": "Se recomienda a lectores desde 16 años que llegan al tomo 24 de Diario de Guerra. De Lugo contraataca hacia la base naval de Túruz con apoyo del Reino Unido de Albion.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 16 años, coherente con guerra militar, cerco y destrucción de tropas. El Consejo de Defensa ha sido descabezado y el continente meridional está en disputa.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "De Lugo ha descabezado al Consejo de Defensa y controla las tropas del continente meridional, con apoyo del Reino Unido de Albion. Su contraataque apunta a Túruz, base naval estratégica para el Imperio. Romel interpreta que los republicanos quieren dispersar a las tropas imperiales para cercarlas, y prepara una táctica para evitar ese cerco.",
+      "texto": "Romel deduce que el enemigo dispersa tropas para cercar y destruir a las imperiales. Su táctica para evitarlo convierte el tomo en ajedrez de estados mayores alrededor de Túruz.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de guerra - Saga of Tanya the evil núm. 01 (Segunda edición) abre la serie de Carlo Zen. Diario de guerra - Saga of Tanya the evil núm. 18 queda más cerca de este Núm. 24 en la secuencia bélica.",
+      "texto": "Diario de guerra - Saga of Tanya the evil núm 01 abre la serie y Diario de Guerra - Saga Of Tanya The Evil núm 12 marca su mitad. Este tomo 24 exige ese arco para seguir a De Lugo y Romel.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419760098",
@@ -37,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e20f59e840ca4e3",
+  "encargo": 2,
+  "fuente_hash": "c7a50bf78f902cbb",
   "origen": "meta-web"
 }

@@ -8,6 +8,7 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -264,6 +265,21 @@ class BuilderFicha(unittest.TestCase):
         self.assertEqual(rows['Medidas'], '12,6 × 2 × 18,9 cm')
         self.assertEqual(rows['Peso'], '242 g')
         self.assertEqual(rows['Más vendidos en Amazon'], 'nº 2 en A; nº 4 en B (22 de diciembre de 2026)')
+
+    def test_fechas_de_relleno_y_lengua_equivocada_de_amazon_no_entran(self):
+        """26/12/2026 (#3186): 14 libros con 1900, 2028, 2105… y 4 ediciones castellanas dadas por extranjeras."""
+        cerca = (date.today() + timedelta(days=200)).isoformat()
+        for fecha, entra in (('1900-01-01', False), ('2105-07-17', False), ((date.today() + timedelta(days=400)).isoformat(), False),
+                             (cerca, True), ('1987-03-02', True)):
+            b = {'id': 'x', 'isbn13': '9788400000004', 'titulo': 'Uno', 'idioma': 'es'}
+            audit.apply_ficha_completa(b, registro({}), {'fecha_publicacion': fecha}, {})
+            self.assertEqual(b.get('fecha_publicacion'), fecha if entra else None)
+        for titulo, lengua, queda in (('Microcosmos del movimiento. Una mirada funcional al desarrollo', 'Inglés', 'es'),
+                                      ('Madre de lunas y cunas: Latidos compartidos', 'Catalán', 'es'),
+                                      ('Russian painting (PINTURA)', 'Alemán', 'de'), ('Brunilda i Bru. On és el Bru?', 'Catalán', 'ca')):
+            b = {'id': 'x', 'isbn13': '9788400000004', 'titulo': titulo, 'idioma': 'es'}
+            audit.apply_ficha_completa(b, registro({}), {'isbn13': '9788400000004', 'idioma': lengua}, {})
+            self.assertEqual(b['idioma'], queda, titulo)
 
     def test_narracion_y_duracion_del_audiolibro(self):
         """26/12/2026: David aprueba enseñarlos; sin el dato no hay fila."""

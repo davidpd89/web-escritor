@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magic Animals 5. La hechicera de los gatos, de Susanna Isern y Carles Dalmau, encaja con niños que disfrutan de la fantasía y las aventuras con animales mágicos. No encaja con quien busque una novela larga para adultos ni un libro fuera de una serie infantil.",
+      "texto": "Peques de 6 a 8 años siguen Magic Animals 5 preocupados por Cloe gatuna que se comporta extraña. Susanna Isern hace aparecer Cabaña Nómada en una granja de Blim con maullido dentro.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda con capítulos breves, letra grande y lenguaje adaptado, parte narrativa y parte cómic. Ilustraciones a todo color de Carles Dalmau sostienen 128 páginas para primeros lectores de 6 a 8 años.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee alternando narrativa breve y páginas de cómic a todo color, con letra grande para primeros lectores. Investigar de noche la cabaña y escuchar maullido familiar marca el avance por capítulos cortos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 128 páginas en la edición de Destino Infantil & Juvenil. La tapa blanda conviene para leer en casa y para la biblioteca infantil, mientras el Kindle permite llevarlo en el móvil en viajes.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Magic Animals 1. El poder del amuleto, de los mismos autores, este libro es el título identificado como el n.º 5, mientras el otro es el inicio de la serie. Comparten autores, colección y 128 páginas, pero difieren en la entrega y en la aventura concreta.",
+      "texto": "Magic Animals 10. La guarida de las águilas celebra el final de las clases con fiesta de pijamas en la cabaña del árbol. Magic Animals. Misiones especiales 1. La senda de los volcanes parte de una pesadilla común con acacia dorada; este 5 se queda en la granja y la Cabaña Nómada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408271833"
+        "isbn-9788408303961",
+        "isbn-9788408310006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d391f515ce6786ef",
+  "encargo": 2,
+  "fuente_hash": "7ae73a43d0a7b00e",
   "origen": "meta-web"
 }

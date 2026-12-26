@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mark Traa explica caramelos, helados y golosinas en un título de no ficción para público infantil. Quien busca divulgación científica sobre dulces encuentra aquí ese tema concreto.",
+      "texto": "Niñas y niños desde 7 años preguntones con los dulces encontrarán por qué el dónut tiene agujero y el Sugus de piña es azul. Mark Traa responde también qué pasa si se traga un chicle y de qué son los ositos de goma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "76 páginas en tapa dura componen Todo lo que debes saber sobre caramelos, helados y golosinas (No ficción), de Mark Traa. Takatuka lo publica en castellano como título infantil y juvenil de divulgación científica. Su extensión breve en tapa dura define la presentación disponible sobre caramelos, helados y golosinas.",
+      "modulo": "edad_y_formato",
+      "texto": "Setenta y seis páginas en tapa dura, ilustradas por Wendy Panders y traducidas por Gustau Raluy, dan para leer por preguntas sueltas. Cacao del chocolate, dientes dañados y gas de las bolsas de patatas chips entran en el mismo juego.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "categorias"
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Toda la carne en el asador: Lo que debes saber si te gusta la carne también usa la fórmula de lo que debes saber, pero aplicada a la carne. Todo lo que debes saber sobre caramelos, helados y golosinas (No ficción) se limita a caramelos, helados y golosinas.",
+      "texto": "Toda la carne en el asador, de Christoph Drösser, responde cuando un niño descubre que salchicha y filete fueron animales vivos. Este libro se queda en caramelos, helados y golosinas, del agujero del dónut a las velas de cumpleaños.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387718268"
@@ -38,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4fa2a3695fc40f2",
+  "encargo": 2,
+  "fuente_hash": "637903efbfa7dcf7",
   "origen": "meta-web"
 }

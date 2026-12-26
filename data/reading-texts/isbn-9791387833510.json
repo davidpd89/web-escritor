@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amok (Clásicos) resume en una palabra el título de estas 96 páginas de Stefan Zweig. Arpa Editores lo incluye en clásicos y narrativa contemporánea, como pieza independiente y breve.",
+      "texto": "El monólogo de un médico europeo en Amok interesa a lectores de relatos psicológicos sobre culpa y autodestrucción. Durante una travesía hacia Europa, el protagonista reconstruye una crisis sufrida en las colonias del sudeste asiático. Su aislamiento, el alcohol y los conflictos profesionales alimentan una confesión marcada por el deterioro mental.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Amok utiliza la confesión de un médico durante una travesía marítima para examinar una pérdida progresiva de control. El protagonista arrastra problemas con la justicia, su profesión y el alcohol después de vivir aislado en las colonias del sudeste asiático. La narración relaciona la furia destructiva con el deseo, el orgullo y una culpa que transforma su percepción de los acontecimientos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Amok se presenta en una edición de tapa blanda de Arpa Editores con traducción de María Luz Morales. El volumen reúne 96 páginas del relato publicado originalmente en 1922. La versión conserva la narración confesional de un médico europeo cuya experiencia colonial desemboca en una crisis psicológica y moral.",
+      "evidencias": [
+        "edicion",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida (Clásicos) comparte Clásicos y las 96 páginas como referencia de esta edición, pero anuncia una carta. Novela de ajedrez (Clásicos), también de Stefan Zweig, pone el ajedrez donde aquí solo figura Amok.",
+      "texto": "Carta de una desconocida comparte con Amok la estructura de una confesión que revela una experiencia emocional extrema. La primera utiliza una carta dirigida a un escritor; Amok presenta el relato oral de un médico durante una travesía marítima. Ambas examinan obsesiones destructivas, aunque una se centra en el amor no correspondido y la otra en la culpa profesional.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387833503",
-        "isbn-9791387833527",
+        "isbn-9788418933554",
         "isbn-9788495359476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4f11731bc9ea6b5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "979485ee8e333f70",
+  "origen": "copilot-web"
 }

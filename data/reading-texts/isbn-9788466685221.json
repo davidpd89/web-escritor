@@ -4,34 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fraude y el rey dan título a El rey al desnudo: El fraude (No ficción), de Ernesto Ekaizer, clasificado en política y actualidad. Son 480 páginas de no ficción fechadas el 2026-02-27 en Ediciones B.",
+      "texto": "El rey al desnudo interesa a lectores de periodismo de investigación sobre la monarquía española y sus controversias recientes. Ernesto Ekaizer reconstruye los episodios que deterioraron la imagen pública de Juan Carlos I mediante el examen de documentos. La investigación conecta relaciones personales, movimientos económicos y actuaciones judiciales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "480 páginas en tapa blanda o Kindle son las dos vías de Ediciones B para El rey al desnudo: El fraude (No ficción), de Ernesto Ekaizer. La edición impresa fechada el 2026-02-27 marca la extensión de referencia frente al Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La caída pública de Juan Carlos I se analiza a través de sus conflictos judiciales, financieros y personales. El relato examina la disputa con Corinna zu Sayn-Wittgenstein-Sayn por cien millones de dólares y el papel del comisario Villarejo. A partir de documentación, Ekaizer plantea una investigación sobre el abuso de poder, la impunidad y sus efectos sobre la monarquía española.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estado de golpe. Una historia de guerra sucia: 210 (Investigación), de Ernesto Ekaizer, comparte autor e investigación política. El rey al desnudo: El fraude (No ficción) apunta al rey y al fraude; Estado de golpe. Una historia de guerra sucia: 210 (Investigación) apunta a la guerra sucia.",
+      "texto": "El rey al desnudo comparte con Estado de golpe una investigación crítica sobre el ejercicio del poder en España. El primero se concentra en Juan Carlos I, sus relaciones personales y las controversias económicas que afectaron a la monarquía. Estado de golpe examina las campañas de deslegitimación contra gobiernos democráticos y la participación de distintos poderes institucionales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -41,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e3ff5b3f9540199",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "87c3955bdd028c4d",
+  "origen": "copilot-web"
 }

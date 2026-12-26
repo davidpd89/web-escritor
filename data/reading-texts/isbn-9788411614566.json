@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores juveniles que buscan manga shonen de fantasía y aventuras en volúmenes extensos. Sus 648 páginas y la numeración n.º 14/24 del título lo hacen menos adecuado para quienes prefieren lecturas breves o comenzar una colección desde el principio.",
+      "texto": "Para lectores de Naruto Jump Remix que esperan la verdad sobre Itachi y la reacción de Sasuke. Es el tomo 14 de 17, con Jiraiya buscando al líder de Akatsuki e infiltrándose en la Aldea Oculta de la Lluvia mientras persiguen a Sasuke e Itachi.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra 648 páginas en un único ejemplar. Su extensión favorece la lectura por sesiones y la conservación en una biblioteca personal, aunque resulta menos cómoda de transportar que un tomo de manga más breve.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada de 9 años incluye infiltración de Jiraiya en la Aldea Oculta de la Lluvia y persecución a Sasuke e Itachi. A la acción ninja se suma la revelación sobre Itachi, con carga emocional para Sasuke además de los combates propios del shonen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos líneas avanzan a la vez: Jiraiya busca al líder de Akatsuki y se infiltra en la Aldea Oculta de la Lluvia, y el grupo de Naruto persigue a Sasuke e Itachi. La verdad sobre Itachi convierte esa persecución en un giro familiar, no solo en una pelea.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto Jump Remix nº 13/24 (Manga Shonen) comparte colección y autoría, pero lleva la numeración inmediatamente anterior. Boruto: Two Blue Vortex nº 07: 7 (Manga Shonen) también pertenece a la obra de Masashi Kishimoto, aunque presenta una colección diferente centrada en los conflictos de Boruto y sus aliados.",
+      "texto": "Naruto Jump Remix, en su tomo 16, parte de Konoha devastada y del espíritu ninja que resiste entre ruinas. Este tomo 14 es anterior y más de revelación: Akatsuki, la Lluvia, Jiraiya infiltrado y Sasuke recibiendo la verdad sobre Itachi.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9791388545153",
-        "isbn-9788411614559"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5505562377849df8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3a90f0d829d2601e",
+  "origen": "meta-web"
 }

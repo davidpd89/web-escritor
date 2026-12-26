@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Aventuras y Humor que siguen el cómic europeo. Lucky luke 3 - en canadá: Lucky luke en canadá, de René Goscinny, es un álbum de 48 páginas en Cómic y novela gráfica. No encaja con quien busca una novela extensa o un libro sin ilustraciones.",
+      "texto": "Para niños de 8 a 12 años aficionados a las aventuras humorísticas con animales, este álbum traslada la acción a Canadá. Los problemas sentimentales del caballo Jolly Jumper motivan un viaje durante el cual Lucky Luke debe enfrentarse a las ambiciones de un banquero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura. Con 48 páginas, la tapa dura protege mejor el dibujo y facilita la relectura y el regalo. Es el formato de edición indicado para esta entrega de Bayard Komi.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas y unas dimensiones de 21,5 por 29,5 centímetros, el álbum presenta una aventura gráfica recomendada entre los 8 y los 12 años. La traducción castellana de Juan Carlos Chandro recoge la historia protagonizada por Lucky Luke y sus compañeros animales.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los normandos. Edición especial comparte el mismo tipo de álbum en tapa dura y el mismo autor, aunque cambia de serie y de protagonistas. Lucky luke 1 Jesse James: Jesse James pertenece a la misma serie que Lucky luke 3 - en canadá: Lucky luke en canadá, por lo que coincide en personaje y en las 48 páginas de la edición en tapa dura, y se diferencia por la historia centrada en Jesse James frente a la centrada en Canadá.",
+      "texto": "Jesse James presenta otro enfrentamiento de Lucky Luke con un personaje que amenaza la tranquilidad de su entorno. Allí debe hacer frente a un conocido forajido del Oeste, mientras Lucky Luke en Canadá desarrolla un conflicto relacionado con las pretensiones económicas de un banquero.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788469646472",
-        "isbn-9791399214031"
+        "isbn-9791399214031",
+        "isbn-9788416086276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "beb631b2f1149097",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ded8b5b366824e3",
+  "origen": "chatgpt-web"
 }

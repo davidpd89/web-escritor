@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "432 páginas reúnen la Antología poética (Contemporánea) de Federico García Lorca, que Editorial Planeta incluye en historia y poesía. Amazon la sitúa en Poesía del Siglo XX, así que la elección pasa por querer una selección amplia en un solo volumen y no un poemario breve.",
+      "texto": "Una selección comentada facilita el acercamiento a Lorca a quienes desean conocer su poesía dentro de su contexto literario. La antología preparada por José Luis Ferris ofrece una perspectiva amplia de su producción lírica y relaciona sus composiciones con la evolución personal del escritor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El vitalismo y la angustia ante la muerte constituyen dos vertientes de la personalidad creativa que explora esta selección. La organización antológica permite reconocer la diversidad emocional de la poesía lorquiana y examinar las contradicciones humanas presentes en sus versos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "José Luis Ferris se ocupa de la selección y los comentarios de las composiciones. El volumen incorpora materiales complementarios, una guía para orientar la interpretación de los poemas y un taller de lectura que amplía las posibilidades de trabajo con la antología.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa - Federico García Lorca comparte autor con Antología poética (Contemporánea), pero su título delimita el conjunto completo frente a una antología. Manos de primavera: Antología poética (No ficción ilustrados) también es una antología y suma a Aitor Saraiba junto a Federico García Lorca.",
+      "texto": "Manos de primavera: Antología poética comparte el planteamiento de presentar el universo lírico lorquiano mediante una selección de versos, acompañados allí por ilustraciones de Aitor Saraiba. Antología poética concede mayor espacio a la contextualización literaria y al análisis guiado de las composiciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788417671419",
-        "isbn-9789500354059"
+        "isbn-9788417671419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5454a2f409783a25",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c0d804463d225786",
+  "origen": "chatgpt-web"
 }

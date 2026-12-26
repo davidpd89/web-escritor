@@ -4,36 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Cessna 172 es el modelo de aeronave al que se dedica Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes, de Facundo Conforti. La obra está orientada a la formación de pilotos hispanohablantes interesados en ese avión concreto. Su planteamiento bilingüe presenta la materia bajo las denominaciones española e inglesa.",
+      "texto": "Interesa a pilotos hispanohablantes que estudian el Cessna 172 y flojean en inglés. Cada lección se lee en español y se compara con la página siguiente en inglés, con la temática ya conocida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Aviation Bookstore LLC publica Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes en tapa blanda. La edición de Facundo Conforti consta de 200 páginas en castellano y lleva el ISBN 9798182842693. Su fecha de publicación es 2026-09-30.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes, de Facundo Conforti, comparte con Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes el enfoque formativo bilingüe sobre aeronaves concretas. La diferencia está en el modelo estudiado: el primero se dedica al 737 y el segundo al Cessna 172. Ambos títulos permiten distinguir la formación por aeronave dentro de los manuales de Facundo Conforti.",
+      "texto": "Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes aplica el mismo cotejo español-inglés a otro avión. Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes se ciñe a este modelo en 200 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9798182727754"
@@ -42,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c05aa7060d0963b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f09c5913c41593e3",
+  "origen": "meta-web"
 }

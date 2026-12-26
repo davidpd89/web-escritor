@@ -1,46 +1,39 @@
 {
   "id": "isbn-9788415801832",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ricardo Márquez Ruiz sitúa Moratalaz en el cruce entre la historia y la novela juvenil, según la etiqueta de su editorial. El título apunta a un distrito madrileño concreto como núcleo de lectura, con 240 páginas en español.",
+      "texto": "Moratalaz reconstruye la historia del distrito madrileño desde sus primeros asentamientos hasta su expansión urbana. Recomendado desde los 16 años, interesa a vecinos, investigadores y lectores de historia local. Incluye más de 270 imágenes y documentación sobre los proyectos de Urbis y los problemas derivados del crecimiento del barrio.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Temporae Libros edita este volumen de 240 páginas exclusivamente en tapa blanda, con fecha de publicación del 2026-10-09. No figuran ediciones en e-book ni audiolibro asociadas a este ISBN.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La transformación de antiguas dehesas, arroyos y quintas en un distrito urbano articula el recorrido histórico. Ricardo Márquez Ruiz examina el papel de la promotora Urbis y las dificultades de una expansión acelerada. Fotografías vecinales, documentos de obra y fondos del Archivo Regional de la Comunidad de Madrid permiten reconstruir esa evolución.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Chamartín. Albúm de fotos, de Carlos Rodriguez Zapata, coincide en el anclaje barrial madrileño, pero se apoya en el álbum fotográfico frente a la extensión de 240 páginas de Moratalaz. Barcelona/Madrid. Un diálogo crítico entre dos ciudades (Historia de tres ciudades), de Agustín Hernández Aja, Oriol Nel·lo, amplía el foco hacia la comparación urbana.",
+      "texto": "Barcos con historia también reconstruye el pasado mediante elementos materiales concretos, aunque organiza su recorrido alrededor de embarcaciones de distintas épocas. Moratalaz concentra la investigación en un territorio madrileño y explica su transformación urbana mediante fotografías y documentos. Ambos utilizan casos específicos para acercar procesos históricos al lector.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415801825",
-        "isbn-9791370382124"
+        "isbn-9791399212938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40e5c2d1867b1067",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a02594bac1f4b522",
+  "origen": "copilot-web"
 }

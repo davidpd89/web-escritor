@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "B. Kuznetsov aparece en Editorial Progreso con 408 páginas clasificadas en filosofía y ensayo. Quien lee ensayo filosófico en castellano tiene aquí un volumen amplio, publicado el 6 de diciembre de 2026.",
+      "texto": "La reflexión sobre los límites del conocimiento interesa a lectores de filosofía e historia de la ciencia. Borís Kuznetsov ofrece una perspectiva histórica particular al formular, desde 1978, sus previsiones acerca del desarrollo científico para el año 2000.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El ensayo perteneciente a la serie Progreso. Problemas actuales se recupera con la traducción castellana de O. Razinkov. El estudio introductorio de Dmitry Chasovennikov permite situar las previsiones científicas de Kuznetsov dentro del contexto intelectual en que fueron formuladas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los avances de la mecánica cuántica, la cibernética y la biología molecular sirven de apoyo a una reflexión sobre las posibilidades del conocimiento. El optimismo de Kuznetsov tiene una fundamentación epistemológica: vincula las aportaciones de la ciencia no clásica con cuestiones relativas a la verdad y los valores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialéctica de lo contingente y de lo necesario: Con una introducción crítica, de N. Pilipenko, figura entre sus afines. Ambos comparten la fórmula Con una introducción crítica, mientras Filosofía del optimismo: Con una introducción crítica suma 408 páginas en Editorial Progreso.",
+      "texto": "Problemas lógicos del conocimiento científico comparte la preocupación por comprender los fundamentos del pensamiento científico. Filosofía del optimismo añade una dimensión prospectiva a esa reflexión, utilizando disciplinas como la física de altas energías para examinar las posibilidades futuras del conocimiento.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9785010152420"
+        "isbn-9785010152390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "575c4698aa1ae08b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2f48706a1ab6c9a1",
+  "origen": "chatgpt-web"
 }

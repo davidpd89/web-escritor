@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que siguen a W. H. Auden y buscan edición breve en castellano. Un poema no escrito (Libre libro) tiene 136 páginas en tapa blanda, así que es lectura corta y no antología extensa.",
+      "texto": "Lectores de W. H. Auden dispuestos a prescindir del verso encontrarán 136 páginas en traducción de Jordi Doce, en la colección Libre libro. No es poemario al uso: la emoción avanza soterrada en prosa, sin adornos extemporáneos que la distraigan.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "idioma",
-        "formato_edicion"
+        "traduccion",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 136 páginas se lee en pocas sesiones y cabe en bolsillo, en edición de Ya Lo Dijo Casimiro Parker del 2026-09-18.",
+      "modulo": "encaje_documentado",
+      "texto": "Cincuenta secciones numeradas componen una meditación en prosa, más ejercicio conceptual que poema convencional. La emoción se mantiene apenas visible bajo la superficie, contenida por la numeración y por la ausencia de verso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de leer: Ensayos literarios (Narrativa) comparte autoría de W. H. Auden, pero es ensayo sobre lectura, mientras Un poema no escrito (Libre libro) es poesía. Ambos están en castellano y en tapa blanda, con extensión contenida.",
+      "texto": "El arte de leer comparte autor, allí ensayos literarios escritos mientras componía su obra poética madura. Un poema no escrito es pieza breve en prosa numerada, no antología crítica extensa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426426260"
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f486abf6070a5cf",
+  "encargo": 2,
+  "fuente_hash": "d38f5cd2e67f1436",
   "origen": "meta-web"
 }

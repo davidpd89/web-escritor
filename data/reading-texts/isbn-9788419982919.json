@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de descifrar casos en sesiones cortas, con 101 propuestas para resolver en 5 minutos. Quien busque una novela con una sola trama larga no encontrará aquí ese formato.",
+      "texto": "Para lectores novatos desde los 7 años que quieren resolver casos con Fanny Holmes y Tommy Watson. Frases cortas y fáciles, con ilustraciones, sostienen 101 casos extraordinarios. Relacionar pistas y descifrar jeroglíficos pide deducción y memoria.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 192 páginas en la edición de Alfaguara. Ese formato resulta práctico para ir y venir entre casos, marcar la página y llevar el libro a cualquier parte.",
+      "modulo": "edad_y_formato",
+      "texto": "Es el tercero de ¿Quién ha sido?, con 192 páginas en tapa blanda y Kindle. La marca de 7 años y el tramo de 6 a 8 años encajan con frases cortas para leer con lupa. No hace falta haber leído los anteriores para jugar.",
       "evidencias": [
-        "formatos_disponibles",
+        "saga_amazon",
         "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrápame si puedes (Libro interactivo), de Varios autores, comparte el juego de seguir pistas y descartar sospechosos, aunque con un planteamiento interactivo distinto. La mansión de los enigmas (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados), de Varios autores, también propone retos encadenados, pero con 201 acertijos y un escenario único.",
+      "texto": "101 casos increíbles para Sherlocks de primera es la entrega anterior de Fanny Holmes y Tommy Watson. Esta tercera renueva casos, jeroglíficos y pruebas variadas con el mismo formato breve. Si gustó aquel, aquí cambia el repertorio, no el juego.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220500",
-        "isbn-9788420487694"
+        "isbn-9788420459318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efe85c74120b3846",
+  "encargo": 2,
+  "fuente_hash": "1bb3d4c3678d8035",
   "origen": "meta-web"
 }

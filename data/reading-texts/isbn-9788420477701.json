@@ -4,33 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en la poesía estadounidense encuentran en Si yo amaneciera otra vez (Hispánica) una faceta de la producción literaria de Javier Marías. Sus 104 páginas corresponden a un volumen que Alfaguara sitúa entre la poesía, los relatos y el ensayo.",
+      "texto": "Interesa a lectores de William Faulkner que entran por persona, dichos y anécdotas antes que por novelas. Javier Marías retrata a tímido e impertinente Nobel de 1950 en 104 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Desde que te vi morir (Hispánica) y Miramientos (Hispánica) permiten continuar la lectura de Javier Marías dentro de la misma línea editorial. El rasgo distintivo de Si yo amaneciera otra vez (Hispánica) es su vinculación con la tradición poética estadounidense.",
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara suma semblanzas William Faulkner a caballo y Faulkner habla a traducción de doce poemas de A Green Bough, de 1933. Manuel Rodríguez Rivero añade notas de viaje por Yoknapatawpha, Oxford y New Albany.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Mientras agonizo en seis semanas, Quijote leído cada año y Santuario publicado por dinero desmitifican al autor. Serio en actividad y poco serio consigo mismo ordena el tributo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde que te vi morir homenajea a Vladimir Nabokov con poemas, ajedrez y Lolita recontada. Si yo amaneciera otra vez cambia mariposas y Pushkin por Mississippi, caballo y poemas de 1933.",
+      "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420477695",
-        "isbn-9788420476186"
+        "isbn-9788420477695"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c2697b44edbd4a6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e305c2a950fadb69",
+  "origen": "meta-web"
 }

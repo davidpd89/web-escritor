@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco historias breves de Disney centradas en el momento de acostarse articulan este ejemplar de Cliper Plus, pensado para rutinas nocturnas de desarrollo y cuestiones personales y sociales. Incorpora pautas y consejos del método BabyREM para dormir bien, algo ausente en recopilaciones puramente narrativas. Con 72 páginas en tapa dura, resulta más acotado que un compendio de varias centenas de páginas.",
+      "texto": "Niños desde los 4 años para buenas noches en familia tienen aquí cinco clásicos de Mickey y amigos. Hay receta secreta de Minnie, día de feria con Donald y picnic con Mickey.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 4 años, 72 páginas en tapa dura sirven para leer en voz alta antes de dormir. Olga Sesé aporta consejos de sueño infantil junto a los cinco cuentos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), mantiene la misma estructura de relatos cortos y pautas del método BabyREM. La diferencia radica en el protagonista y en el repertorio de escenas: Mickey frente a Stitch dentro de Aprendo con Disney.",
+      "texto": "Mickey Mouse. Cuentos de 5 minutos. Navidad prepara a Mickey y amigos para recibir la Navidad. Estos cinco cuentos de Mickey se orientan a dormir, con Minnie, Donald y consejos de Olga Sesé.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419487810"
+        "isbn-9791387902261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1a576a8270ce59b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "467fd03c152ff7b6",
+  "origen": "meta-web"
 }

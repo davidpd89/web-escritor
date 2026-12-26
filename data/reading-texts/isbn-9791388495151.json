@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 9 de la serie de Kousuke Hamada, pensada para quienes siguen la continuidad de RE cervin, vol. 9. Quien ya conoce la entrega anterior entra directamente en este volumen de Milky Way Ediciones.",
+      "texto": "Seguidores de RE cervin llegan al volumen 9 tras la batalla de Sflandel y sus innumerables muertes. La comitiva viaja al fuerte de los avataris y conoce a Luki, joven que dice ser gran hechicero.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Milky Way Ediciones edita RE cervin, vol. 9 en tapa blanda con 192 páginas en castellano. El registro de publicación corresponde al 2026-10-29, sin otras variantes listadas para este volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Un nuevo capítulo sobre destino y verdad se abre en dominios peligrosos de la magia. El viaje hacia los avataris cambia campo de batalla por camino, hechicero misterioso y preguntas sobre lo que espera a Cervin.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "RE cervin, vol. 8 comparte autor, editorial y extensión de 192 páginas con este tomo de Kousuke Hamada. Albus cambia el mundo vol. 3, en cambio, traslada la lectura a otra serie firmada por Akihisa Maki y Miki Yatsubo.",
+      "texto": "RE cervin, vol. 8 deja Sflandel como baño de sangre y choque devastador. El volumen 9 cierra esa batalla, cuenta muertes y desplaza a la comitiva hacia el fuerte de los avataris con Luki.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388055744",
-        "isbn-9791388055898"
+        "isbn-9791388055744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0240c5ac2218d524",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "dfc696aed25e4e78",
+  "origen": "meta-web"
 }

@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Planeta Cómic edita Nausicaa nº 07: 7 (Manga Seinen) dentro del manga seinen, con 224 páginas firmadas por Hayao Miyazaki. En la ficha editorial también figura en cómic y novela gráfica y en novela juvenil, con fecha del 2026-10-07. El volumen se dirige a quien sigue la serie en formato impreso de Tapa blanda.",
+      "texto": "Para lectores de Nausicaa que quieren cerrar la serie con el séptimo tomo de siete. El Valle del Viento, pequeño reino de unos 500 habitantes, vive en la orilla del Mar Tóxico protegido apenas por la brisa que llega desde el océano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada de 12 años encaja con un mundo devastado, efluvios venenosos y ruinas de la humanidad. El Mar Tóxico, enorme bosque micótico, contamina la superficie y los supervivientes se organizan en reinos dispersos, un fondo sombrío y ecológico.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La gigantesca civilización industrial se desvaneció y la superficie quedó cubierta por el Mar Tóxico, bosque micótico de efluvios venenosos. La esperanza se concentra en reinos pequeños como el Valle del Viento, donde unos 500 habitantes resisten gracias a la brisa oceánica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nausicaa nº 06: 6 (Manga Seinen), de Hayao Miyazaki mantiene la misma línea de manga seinen y autoría que Nausicaa nº 07: 7 (Manga Seinen), con numeración inmediatamente anterior. Nausicaa Edición Coleccionista (Manga Seinen) reúne la obra completa en dos volúmenes, mientras esta entrega de 224 páginas va suelta. Comparten creador, pero el tramo de numeración distingue cada tomo.",
+      "texto": "Nausicaa Edición Coleccionista recoge la obra completa de Hayao Miyazaki en dos volúmenes, para quien empieza o quiere reunirla. Este tomo 7, en cambio, da solo el desenlace en 224 páginas y encaja si ya se tienen los seis anteriores en la misma edición suelta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388102752",
-        "isbn-9791388100017"
+        "isbn-9791388102752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "916f03669a4acdd7",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f8e83bfc41d26c06",
+  "origen": "meta-web"
 }

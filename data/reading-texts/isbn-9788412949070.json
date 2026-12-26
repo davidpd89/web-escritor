@@ -3,28 +3,37 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El agua actúa como hilo conductor para enlazar ecología, historia, mitología y vivencias de distintos territorios. Cruza paisajes y testimonios para tratar la pérdida, la curación, la ciclicidad y la transformación. Su mirada es ensayística y paisajística antes que técnica o hidrológica.",
+      "modulo": "para_quien",
+      "texto": "Los lectores interesados en ecología y territorio británico hallan en estas 503 páginas un seguimiento detallado de ríos, marismas y rutas migratorias. Sirve a quien busca prosa de naturaleza que cruce paisaje, historia y memoria sin limitarse a una guía técnica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Carbrame ofrece La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje) en tapa blanda y 503 páginas. Es una extensión amplia para una edición impresa en castellano dentro de su colección.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido por los torrentes del suroeste de Inglaterra, Gales, Escocia y los Yorkshire Wolds examina la relación ecológica y cultural con el agua. Amy-Jane Beer enlaza mitología, transformación y pérdida a través de voces y enclaves de Gran Bretaña.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Walden: La vida en los bosques comparte la interrogación sobre el vínculo con el entorno natural, pero La Corriente: Ríos, Agua y Naturaleza salvaje reparte la mirada entre múltiples cuencas y testimonios. Frente a Cada Niño Cuenta, su eje es el curso fluvial y el paisaje británico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798349220968"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: afirmaciones sin respaldo: galard",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "496fa039032a6d82",
+  "fuente_hash": "299b232361d3f5f7",
   "origen": "gemini-web"
 }

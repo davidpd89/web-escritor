@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de la Guerra del Cerdo aparece en Penguin Bolsillo como novela de misterio y narrativa contemporánea, con 240 páginas. Quien sigue a Adolfo Bioy Casares por el lado del misterio, y no por la ciencia ficción, encuentra aquí ese registro.",
+      "texto": "Diario de la Guerra del Cerdo se recomienda a lectores de ficción política que disfrutan de situaciones cotidianas convertidas en pesadillas. Adolfo Bioy Casares sitúa la acción en el barrio de Palermo, donde grupos de jóvenes comienzan a agredir a personas mayores. La violencia inexplicable y el ambiente realista construyen una alegoría sobre el conflicto generacional y la represión.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La persecución de ancianos por pandillas juveniles transforma la vida cotidiana de Palermo en un escenario de amenaza constante. Bioy Casares mantiene reacciones y espacios reconocibles, pero introduce una violencia colectiva de lógica casi fantástica. Publicada en 1969, durante la dictadura de Juan Carlos Onganía, la novela permite interpretar ese enfrentamiento como una representación de la represión política.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El sueño de los héroes (Contemporánea | Narrativa) comparte autor y colección, aunque aquel se sitúa en fantasía. La invención de Morel (Contemporánea | Narrativa) también es de Adolfo Bioy Casares, pero su clasificación suma ciencia ficción frente al misterio de Diario de la Guerra del Cerdo.",
+      "texto": "El sueño de los héroes también introduce elementos inquietantes en un entorno cotidiano de Buenos Aires, aunque su conflicto nace de una experiencia de carnaval que el protagonista intenta repetir. La invención de Morel utiliza una isla y un diario personal para construir un misterio filosófico. Diario de la Guerra del Cerdo convierte la violencia entre generaciones en una alegoría política de alcance colectivo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -31,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1ec42a1a8ee6dd4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ec921fdd15e574d",
+  "origen": "copilot-web"
 }

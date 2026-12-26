@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien siga Hajime no Ippo nº 16 (Manga Shonen), de Joji Morikawa, y busque un manga de boxeo en entregas largas. Quien no conozca la serie se encontrará en el tomo 16, a mitad de una trayectoria larga.",
+      "texto": "La victoria de Ippo sobre Sendô abre una nueva etapa en el volumen 16 de Hajime no Ippo. Interesa a seguidores de la serie que quieran continuar con las consecuencias deportivas y personales del campeonato. La relación con Kumi se complica cuando su hermano Mashiba debe enfrentarse a Kimura por otro título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 376 páginas, un tomo más grueso de lo habitual que da para varias sesiones de lectura. El formato resulta práctico para leer en casa y para coleccionar la serie en la estantería.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los combates por títulos nacionales y la rivalidad entre Kimura y Mashiba sitúan la violencia deportiva en el centro del relato. La edad recomendada comienza en los 14 años. También aparecen tensiones sentimentales y familiares, especialmente cuando Kumi se distancia de Ippo por el enfrentamiento que implica a su hermano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ippo alcanza el campeonato japonés después de derrotar a Sendô, pero su relación con Kumi cambia inesperadamente. El motivo está relacionado con Mashiba, hermano de ella y campeón de los pesos ligeros junior. Su próximo combate contra Kimura vincula dos conflictos: la competición deportiva y las relaciones personales entre los protagonistas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hajime no Ippo nº 15 (Manga Shonen), de Joji Morikawa, es el tomo anterior de la misma serie y la opción lógica para quien quiera retomar la trama desde más atrás. Hajime no Ippo nº 18 (Manga Shonen), de Joji Morikawa, la continúa con Sanada poniendo al campeón contra las cuerdas, así que muestra el siguiente paso del combate.",
+      "texto": "Hajime no Ippo nº 15 desarrolla el duelo de Ippo contra Sendô por el campeonato de Japón. El volumen 16 muestra las consecuencias de esa victoria y prepara el combate entre Kimura y Mashiba. Hajime no Ippo nº 17 continúa directamente este segundo enfrentamiento y examina sus repercusiones en la carrera de Kimura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919047",
-        "isbn-9791388102196"
+        "isbn-9791387919047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "385aa9e9c5250725",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1941846d30d67610",
+  "origen": "copilot-web"
 }

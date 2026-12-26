@@ -1,47 +1,38 @@
 {
   "id": "isbn-9789873688942",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Predice, de Francisco Marco, interesa a quien busca un título de economía publicado por Empresa Activa en castellano. La fecha editorial es 2026-10-01 y la extensión llega a 320 páginas, así que no es una lectura breve de empresa.",
+      "texto": "El método de siete pasos se dirige a directivos, responsables de contratación y profesionales que participan en negociaciones. Francisco Marco traslada su experiencia investigadora al análisis de comportamientos que pueden advertir de conflictos societarios, irregularidades económicas o posibles engaños.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "320 páginas componen la versión en tapa blanda de Empresa Activa, identificada con el ISBN 9789873688942. También consta en Kindle; entre ambos formatos no aparece audiolibro para Predice.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La anticipación de riesgos empresariales se plantea mediante la observación de conductas y la interpretación de indicios. El procedimiento concede importancia a distinguir las señales relevantes de las coincidencias y a reconocer los errores de juicio que pueden afectar a una decisión profesional.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Finanzas conscientes, de Elizabeth Wakefield, comparte el terreno económico con Predice, pero su título apunta a las finanzas y no a la predicción. Inversiones conscientes, también de Elizabeth Wakefield, se centra por su título en inversiones.",
+      "texto": "PersonotecnIA y Predice conceden importancia al conocimiento de las personas dentro del ámbito empresarial. El primero aborda la relevancia del trato humano en un entorno tecnológico, mientras que Predice desarrolla un procedimiento de investigación conductual orientado a evaluar la confianza en socios, candidatos e interlocutores.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418308369",
-        "isbn-9788418308406"
+        "isbn-9791387936648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d31f57e588f3a0c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8f586bd99cef03d9",
+  "origen": "chatgpt-web"
 }

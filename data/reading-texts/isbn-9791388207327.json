@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moléculas, células y montaje de muebles articulan el recorrido de La mirada al milímetro. Un ensayo sobre moléculas, células y montaje de muebles, escrito por Santiago Cal Miguel. Es una propuesta de divulgación científica breve, de 136 páginas, pensada para quienes buscan conexiones concretas entre escalas físicas cotidianas.",
+      "texto": "La biología celular explicada mediante situaciones cotidianas interesa a lectores sin formación científica especializada. Santiago Cal Miguel relaciona las moléculas y estructuras microscópicas con experiencias reconocibles fuera del laboratorio. El ensayo permite acercarse a procesos biológicos que normalmente permanecen invisibles, utilizando anécdotas como punto de partida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las moléculas y las células se presentan como componentes de la vida que pueden comprenderse mediante ejemplos cercanos. El autor conecta observaciones propias del laboratorio con situaciones habituales, de modo que la explicación científica no depende de conocimientos previos de microscopía. La escala microscópica organiza una reflexión sobre fenómenos presentes en la experiencia diaria.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para La mirada al milímetro. Un ensayo sobre moléculas, células y montaje de muebles, en la edición del Servicio de Publicaciones de la Universidad de Oviedo. Reúne 136 páginas en castellano con fecha de publicación del 2026-10-23.",
+      "modulo": "lecturas_afines",
+      "texto": "La neurogastronomía también conecta procesos biológicos con experiencias cotidianas, pero Miguel Sánchez Romera estudia la relación entre cerebro, percepción sensorial y alimentación. La mirada al milímetro amplía esa aproximación hacia las moléculas y las células mediante ejemplos ajenos al laboratorio. Ambos explican fenómenos científicos a partir de situaciones reconocibles, aunque trabajan escalas y problemas diferentes.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408315377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b294fc60a8d8054",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e6a29ce621dfe095",
+  "origen": "copilot-web"
 }

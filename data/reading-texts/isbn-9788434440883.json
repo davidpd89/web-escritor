@@ -4,51 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de filosofía que quieren leer a Marco Aurelio en una edición ilustrada por Sandra Hernández. Quien busque un manual comentado paso a paso encontrará el texto de Meditaciones en 208 páginas, con el acompañamiento visual como rasgo principal.",
+      "texto": "La aplicación cotidiana de la filosofía estoica interesará a quienes buscan reflexiones prácticas sobre su propia conducta. Marco Aurelio escribió estas anotaciones para uso personal, convirtiendo los principios filosóficos en recordatorios que orientaban sus decisiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Ariel se distingue por ser ilustrada por Sandra Hernández y por presentarse en tapa dura. Consta de 208 páginas en castellano, un dato útil para diferenciarla de otras ediciones de Meditaciones sin ilustraciones o en otro formato.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, una encuadernación adecuada para conservar las ilustraciones y releer sus 208 páginas. También resulta más apropiada para regalar o dejarla visible en casa que para llevarla a diario en un bolsillo.",
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de Sandra Hernández acompañan los escritos filosóficos en la traducción de Sonia Martínez. Ambos trabajos distinguen esta presentación en tapa dura de otras versiones del texto de Marco Aurelio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "traduccion",
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La incertidumbre de la fortuna y la brevedad de la existencia sirven de punto de partida para examinar la actitud humana ante las dificultades. La humildad adquiere importancia dentro de una reflexión moral concebida para afrontar los cambios de circunstancias.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Meditaciones - Edición ilustrada: El libro que reúne todo el saber del estoicismo, de Marco Aurelio, porque ambas ponen el acento en las imágenes. Se diferencia de Meditaciones para nuestro tiempo (SIN COLECCION), de Marco Aurelio y Paloma Ortiz, cuyo título sugiere una presentación orientada al lector actual.",
+      "texto": "Meditaciones - Edición ilustrada contiene los mismos escritos estoicos y también incorpora un acompañamiento visual. Aquella versión presenta más de cincuenta imágenes en color y un formato de grandes dimensiones, mientras este volumen cuenta con ilustraciones de Sandra Hernández.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388182488",
-        "isbn-9788417951245",
-        "isbn-9791399285055"
+        "isbn-9791399285055",
+        "isbn-9788466246309",
+        "isbn-9791388182488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "667e96ce0a64e7c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b100ec2233d5ea0e",
+  "origen": "chatgpt-web"
 }

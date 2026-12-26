@@ -4,54 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes busquen intriga psicológica con cruce romántico hallarán en Colleen Hoover una propuesta de 416 páginas bajo el sello Editorial Planeta. Verity. La sombra de un engaño: Edición especial con cantos tintados reúne las etiquetas de Romance y Misterio y thriller. El relato mantiene el foco en el engaño como eje narrativo.",
+      "texto": "Quien busca Verity con capítulo extra sigue a Lowen, novelista al borde de la bancarrota. Jeremy la contrata para cerrar la serie de Verity Crawford, en coma, y ella encuentra su autobiografía.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lowen revisa notas en la mansión Crawford buscando material y lee confesiones página tras página. La noche que cambió a la familia se cruza con la pregunta de qué verdad es mentira.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados y encuadernación en tapa dura distinguen este ejemplar de Editorial Planeta frente a tiradas convencionales. El título completo es Verity. La sombra de un engaño: Edición especial con cantos tintados, con 416 páginas en castellano. Su registro corresponde al ISBN 9788408325161.",
+      "texto": "Cantos tintados y capítulo extra distinguen este volumen en tapa dura de Editorial Planeta. Suma además el vínculo con la película protagonizada por Anne Hathaway y Dakota Johnson.",
       "evidencias": [
-        "edicion",
-        "formato_edicion",
-        "editorial",
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura define la única opción disponible en esta ficha de 416 páginas editada por Editorial Planeta. El registro indica castellano, sin alternativa en tapa blanda ni electrónica. La mención a cantos tintados forma parte de la propia edición impresa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "edicion"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Layla: Por la autora de Romper el círculo, de Colleen Hoover, comparte autoría pero aquí el reclamo explícito gira en torno a un engaño con edición especial en tapa dura. Con 9 de noviembre (Bestseller), de Colleen Hoover, difiere en el planteamiento de partida al situar el misterio y el thriller junto al romance.",
+      "texto": "Confesiones, Spanish-language edition of Confess arriesga amor entre verdad y mentiras. Verity. La sombra de un engaño concreta el secreto en la autobiografía escondida que Lowen lee en la mansión Crawford, página tras página.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319375",
-        "isbn-9788408328100"
+        "isbn-9781668223918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31bf5a9445994e2a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3ac60016a8c9acee",
+  "origen": "meta-web"
 }

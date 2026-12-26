@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joseph Roth es el autor de Hotel Savoy, incluido en Biblioteca Roth dentro de El libro de bolsillo - Bibliotecas de autor. Quien reúne títulos de Roth puede situarlo por esa colección y por sus 192 páginas.",
+      "texto": "Lectores de clásicos centroeuropeos tienen aquí a Gabriel Dan volviendo de campos de prisioneros de Siberia hacia Occidente. Se detiene en ciudad fronteriza del Este y en el Hotel Savoy, de siete plantas y blasón dorado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa dura componen la edición de Alianza Editorial de Hotel Savoy (El libro de bolsillo - Bibliotecas de autor - Biblioteca Roth). Se publica en castellano en ese formato.",
+      "modulo": "encaje_documentado",
+      "texto": "Pisos altos con exiliados, artistas fracasados, soldados, bailarinas y comerciantes arruinados esperan carta, pago o milagro. Abajo, dinero y poder mandan bajo magnate ausente en Europa suspendida tras la Gran Guerra.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La leyenda del santo bebedor (Clásicos ilustrados), también de Joseph Roth, comparte autoría con Hotel Savoy. Cambia la colección citada en el título, Clásicos ilustrados frente a Biblioteca Roth, y cambia el escenario nominal del hotel.",
+      "texto": "El portador de la esvástica reúne periodismo de Roth entre 1919 y 1927 sobre hundimiento moral alemán. Perlefter retrata vida burguesa en fragmento de novela hallado entre papeles tras su muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752330"
+        "isbn-9788432172298",
+        "isbn-9791387799892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a62531876b1d43b1",
+  "encargo": 2,
+  "fuente_hash": "8749a4d1f74e9a78",
   "origen": "meta-web"
 }

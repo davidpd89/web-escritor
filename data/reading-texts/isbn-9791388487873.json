@@ -4,47 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores juveniles que disfrutan de los cómics donde la acción convive con el humor y las situaciones familiares. Encaja menos con quienes buscan historias cotidianas ajenas a la violencia o al pasado criminal de sus protagonistas.",
+      "texto": "Interesa a lectores de manga shōnen que siguen Sakamoto Days en su tomo 26 de 200 páginas. Taro Sakamoto dejó de ser asesino a sueldo, tiene una hija y regenta un combini.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina aventuras y humor mediante el contraste entre la rutina familiar de un comerciante y su pasado como asesino profesional. El título lo identifica como el n.º 26, dentro de una historia cuyo protagonista conserva las habilidades de su antigua profesión.",
+      "texto": "Una vida tranquila con kilos de más convive con un instinto de asesino intacto. La llegada de un antiguo compañero amenaza ese equilibrio entre familia, tienda y pasado violento.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda y formato bunko contiene 200 páginas. Su presentación compacta facilita llevarlo durante los desplazamientos y conservarlo junto a otras entregas de la colección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Sakamoto days 14 y Sakamoto Days 25 comparten la autoría de Yuto Suzuki y pertenecen a la misma colección. Se distinguen por su numeración, por lo que corresponden a entregas anteriores y permiten situar esta lectura dentro de la secuencia de volúmenes.",
+      "texto": "Sakamoto Days 25 es el tomo inmediatamente anterior de Yuto Suzuki. El 26 comparte protagonista y combini, pero exige venir de esa entrega previa para seguir al antiguo compañero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410388253",
         "isbn-9791388450747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "421829bda33a8b23",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1fcef5bc6e8cf749",
+  "origen": "meta-web"
 }

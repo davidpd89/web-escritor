@@ -1,42 +1,38 @@
 {
   "id": "isbn-9791370482152",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Studio Ghibli es el tema de Colección Mundo Manganime: Studio Ghibli: XII, una obra vinculada al universo del manganime. Su clasificación editorial la relaciona con el cómic, la novela gráfica y las aventuras. El título la identifica como el n.º XII de Colección Mundo Manganime, lo que permite situarla entre los volúmenes numerados de la colección.",
+      "texto": "Los espectadores interesados en conocer el trasfondo artístico de Studio Ghibli disponen de un recorrido por su trayectoria cinematográfica. El libro relaciona los proyectos fundacionales de Hayao Miyazaki e Isao Takahata con la identidad visual y temática desarrollada por el estudio.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Colección Mundo Manganime: Studio Ghibli: XII tiene 144 páginas y encuadernación en tapa dura. La edición pertenece a RBA Coleccionables y está publicada en castellano. Su identificación editorial conserva el número XII de Colección Mundo Manganime.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Personajes como Chihiro, Totoro y Nausicaä permiten examinar distintas manifestaciones de la sensibilidad artística del estudio. El análisis relaciona la representación de la infancia y el entorno natural con cuestiones como los conflictos bélicos, el progreso y la construcción de la identidad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección Mundo Manganime: Akira: IX comparte con Colección Mundo Manganime: Studio Ghibli: XII su pertenencia a Mundo Manganime y la presentación mediante entregas numeradas. La diferencia principal es el objeto de cada volumen: uno está dedicado a Akira y el otro a Studio Ghibli. Sus títulos permiten distinguir ambos asuntos dentro de una misma línea editorial.",
+      "texto": "Doraemon comparte la presencia de personajes infantiles y elementos extraordinarios dentro de universos imaginativos. Colección Mundo Manganime: Studio Ghibli amplía la perspectiva hacia la trayectoria de un estudio cinematográfico y el tratamiento artístico de cuestiones medioambientales, sociales y humanas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370482145",
         "isbn-9791370078188",
-        "isbn-9791370078140",
-        "isbn-9791370078157"
+        "isbn-9791370482138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25bb71c46f55d304",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a896ec73d75a8845",
+  "origen": "chatgpt-web"
 }

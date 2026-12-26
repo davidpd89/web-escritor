@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles atraídos por el fútbol y los dramas de club encuentran en Mamutland 3 (Lunwergg) la tercera entrega de la serie de Kolderiu. La trama combina la lucha por evitar el descenso en la Premier League con el desgaste emocional del vestuario tras la marcha de Booth.",
+      "texto": "Desde los 14 años, la tercera entrega de Mamutland interesa a seguidores de la serie y del fútbol competitivo. El equipo debe evitar el descenso después de recibir una penalización de 15 puntos. La investigación por presunto amaño añade un conflicto judicial a los partidos, mientras Charles afronta las consecuencias emocionales de la marcha de Booth.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 14 años, aborda acusaciones de manipulación de resultados, posibles conductas deshonestas y presión sobre los futbolistas. Charles también necesita apoyo psicológico tras perder a un compañero de equipo. El conflicto combina la amenaza del descenso con el desgaste emocional y la defensa de la reputación del club.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La premisa gira en torno a una sanción de quince puntos y a la investigación por supuesto amaño de partidos que señala a Billy Weaver. El conflicto reparte el peso entre los resultados sobre el césped y un proceso disciplinario que condiciona toda la campaña.",
+      "texto": "Mamutland comienza una nueva temporada con una sanción federativa que compromete su permanencia. Billy Weaver queda bajo sospecha por sus contactos dentro del fútbol inglés y el club debe responder a las acusaciones durante un juicio. La narración alterna la lucha por los resultados deportivos con la investigación sobre el origen de las denuncias.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como continuación directa de Mamutland 2. La lucha por el 10, conserva el equipo y el pulso competitivo, pero desplaza el centro hacia el juicio y la defensa institucional. Con Breathe Out (Silver Springs 1) no comparte el escenario futbolístico ni la investigación federativa, quedando más cerca por el tono de ficción juvenil contemporánea.",
+      "texto": "Mamutland 2 desarrolla la competencia interna por el dorsal 10 y los problemas de convivencia entre jugadores, mientras Mamutland 3 desplaza el conflicto hacia una sanción federativa y una investigación por posibles amaños. 13 también aborda las dificultades del fútbol competitivo, pero sigue la aspiración individual de Raquel de convertirse en profesional, frente a la crisis colectiva de Mamutland.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387761974",
-        "isbn-9791387924430"
+        "isbn-9791387761974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76dfc98e98531a59",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "534c8517934e4517",
+  "origen": "copilot-web"
 }

@@ -4,55 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica breve sobre el Titanic contada desde una superviviente que lo recuerda años después. No encaja con quien prefiera un relato directo de 1912 sin el marco de París de los años 20 ni la hipnosis.",
+      "texto": "Desde los 12 años, interesa a lectores de ficción histórica con secretos familiares y recuerdos traumáticos. Catherine vive en el París de los años veinte, pero sus visiones relacionadas con el agua la conducen hasta el naufragio del Titanic. La investigación de su pasado se desarrolla mediante una sesión de hipnosis y una revelación sobre su identidad.",
       "evidencias": [
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de misterio histórico centrada en Catherine y en unas visiones relacionadas con el agua. La sesión de hipnosis conecta su vida en París con un secreto oculto durante diecisiete años.",
+      "texto": "Catherine desconoce que sobrevivió al hundimiento del Titanic en 1912. Diecisiete años después, unas visiones acuáticas alteran su vida acomodada y la llevan a investigar lo sucedido mediante hipnosis. La novela combina el ambiente social del París de entreguerras con el misterio de una experiencia traumática que permanece fuera de su memoria consciente.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Contempla es en tapa dura, en castellano y consta de 157 páginas. Se presenta como edición ilustrada de lujo, un rasgo que la distingue de una edición corriente en tapa blanda.",
+      "texto": "Las sombras del Titanic se publica en la colección Contempla, en una edición ilustrada de tapa dura. El volumen reúne 157 páginas y presenta la historia de Catherine mediante un formato que incorpora imágenes al relato. La edición combina la narración histórica y el misterio psicológico con una presentación gráfica diferenciada de una novela exclusivamente textual.",
       "evidencias": [
-        "editorial",
         "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es la tapa dura, adecuada para conservar las 157 páginas y para regalar la edición ilustrada. No consta opción en Kindle ni en tapa blanda entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Agua (Todo lo que me rodea), de Cécile Roumiguière, por compartir autoría, aunque aquí el eje es el Titanic y una superviviente. Frente a Tierra (Todo lo que me rodea), también de Cécile Roumiguière, esta novela sitúa el conflicto en París y en 1912.",
+      "texto": "Agua también utiliza este elemento natural como eje de la experiencia lectora, aunque se dirige a un público infantil y explora el entorno mediante sensaciones. Las sombras del Titanic transforma el agua en detonante de recuerdos traumáticos y misterio histórico. Las sirenas y otras quimeras comparte la presencia de elementos imaginarios, pero se centra en criaturas mitológicas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9791399153347",
-        "isbn-9791399153330"
+        "isbn-9788414075050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de990c3156b1a716",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f6e8d303b10a808e",
+  "origen": "copilot-web"
 }

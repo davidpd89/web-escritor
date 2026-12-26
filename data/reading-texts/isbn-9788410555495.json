@@ -1,46 +1,48 @@
 {
   "id": "isbn-9788410555495",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne-Sophie Baumann resume el cosmos en El universo con un enfoque de divulgación científica pensado para público infantil. Sus 22 páginas en castellano ofrecen una puerta de entrada breve antes de obras extensas.",
+      "texto": "Interesa a niños de 6 a 9 años curiosos por Tierra, Luna y Vía Láctea. Anne-Sophie Baumann ofrece información revisada por un astrofísico, con exoplanetas e instrumentos de observación espacial.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 22 páginas en tapa dura, la ficha de El universo de Anne-Sophie Baumann solo ofrece la edición Tapa dura · Ediciones SM sin alternativa digital ni en rústica. Está en castellano, figura con fecha de publicación 2026-10-15 y se identifica con el ISBN 9788410555495.",
+      "modulo": "como_se_utiliza",
+      "texto": "Más de 100 solapas se levantan para descubrir datos sobre sistema solar, galaxias y Big Bang. Naves y vehículos de observación aparecen junto a planetas en un recorrido manipulable.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Seis a nueve años encaja con 22 páginas grandes, de 31,7 cm de alto y 1100 g. Es álbum de mesa para abrir solapas en casa, no lectura breve de bolsillo.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Curiosonautas. El universo y sus secretos, de Mar Gómez, este volumen se limita a 22 páginas frente a un desarrollo más amplio del tema. Con ¿A quién pertenece el universo?, de Anne Scheller, comparte el eje astronómico, pero opta por una formulación directa en el título.",
+      "texto": "El Sol, la Luna y las estrellas (Descubro...) sorprende con tamaño del Sol y vida de una estrella. El universo amplía a Vía Láctea, exoplanetas, Big Bang y más de 100 solapas.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412975499",
-        "isbn-9788491226000"
+        "isbn-9781806074877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ebbe6cf2434a59f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "bb678db2b207bde7",
+  "origen": "meta-web"
 }

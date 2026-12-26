@@ -4,48 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corona de medianoche está orientada al público juvenil que lee fantasía y busca continuar una serie. El título la identifica como el n.º 2 de Trono de cristal, una característica que la aleja de quienes prefieren historias independientes o lecturas realistas.",
+      "texto": "El segundo tomo de Trono de cristal deja a Celaena Sardothien como campeona de un rey perverso. Quien haya leído el primero seguirá sus intrigas con Dorian, Chaol y Nehemia en el castillo de cristal.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es 17 años para estas 512 páginas. Celaena sirve a un rey perverso entre intrigas y misterios, sin poder confiar ni en Dorian, Chaol o Nehemia.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ser campeona no hace leal a Celaena: el castillo de cristal la atrapa entre órdenes reales y vínculos personales. Un suceso inesperado la obliga a decidir a quién ofrece su lealtad y por quién lucha.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial limitada de Corona de medianoche se presenta en tapa dura, en castellano y bajo el sello Editorial Hidra. Consta de 512 páginas y su publicación está fechada el 2 de junio de 2026. El título indica que se trata de una edición limitada hasta fin de existencias.",
+      "texto": "Cantos pintados a color distinguen esta edición especial limitada en tapa dura, hasta fin de existencias. Corresponde al tomo 2 de Trono de cristal, con 512 páginas.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Corona de medianoche está disponible en tapa dura, con una extensión de 512 páginas. Es una presentación física destinada a permanecer en la estantería y que también puede entregarse como regalo. La encuadernación rígida resulta pertinente para quien reúne las ediciones especiales de Trono de cristal.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "saga_amazon",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corona de medianoche comparte autora y serie con Heredera de fuego (EDICIÓN ESPECIAL LIMITADA): Edición limitada hasta fin de existencias: 3 (Trono de cristal). Los títulos identifican ambas como entregas consecutivas de Trono de cristal, diferenciadas por su numeración. Las dos se presentan como ediciones especiales limitadas.",
+      "texto": "Trono de cristal presenta a Celaena en las minas de sal de Endovier y en el torneo a muerte previo. Heredera de fuego la sitúa después como asesina del rey obligada a servir al tirano que asesinó a su mejor amiga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788410163621",
         "isbn-9788410163645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d1b19cdd6ce519f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8fef9625e086ffef",
+  "origen": "meta-web"
 }

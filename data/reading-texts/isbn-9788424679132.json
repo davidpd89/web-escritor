@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, la historia de Marcos plantea un abandono extremo: vendido a los siete años para cuidar cabras solo entre montañas. Sus más de 10 años en la tierra de los lobos dan el tono, duro y centrado en sobrevivir sin afecto.",
+      "texto": "Jóvenes desde 14 años leen a Marcos, vendido por su padre a un terrateniente para cuidar cabras entre montañas. Vivió más de 10 años solo en tierra de lobos, sin amor ni afecto.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcos tenía siete años al ser vendido como una cabra y subido a un caballo por un desconocido. Esa venta, el abandono prolongado y la falta de afecto hacen dura la lectura juvenil señalada desde 14 años.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Gabriel Janer Manila cuenta en primera persona la vida de Marcos junto al rebaño, apartado de su padre tras ser entregado a un terrateniente. La naturaleza sostiene esa soledad durante más de una década, en 128 páginas.",
+      "texto": "Naturaleza y rebaño sostienen la supervivencia de Marcos durante más de una década de soledad. La voz recuerda dinero entregado al padre y partida antes del anochecer, en una historia de extrema sensibilidad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos), de Ana María Matute, comparte el ámbito juvenil clásico, pero Marcos no viaja como polizón: queda solo cuidando cabras. Los buscadores 2. La espada de las serpientes: Libro 2 (LITERATURA JUVENIL - Narrativa juvenil) anuncia una espada en su título, frente a un conflicto de abandono y lobos.",
+      "texto": "El polizón del Ulises, de Ana María Matute, es clásico juvenil de otra infancia marcada por la ausencia. 31 días para enamorarte avanza con una carta cada día, lejos de cabras, lobos y venta paterna.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467860870",
-        "isbn-9788414363874"
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58803ac2e986501c",
+  "encargo": 2,
+  "fuente_hash": "933d2ff8509cca4b",
   "origen": "meta-web"
 }

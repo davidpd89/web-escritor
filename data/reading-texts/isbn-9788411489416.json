@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alianza Editorial publica El mundo de ayer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig) en 512 páginas. Stefan Zweig aparece aquí dentro de Biblioteca Zweig y la editorial lo incluye en historia.",
+      "texto": "Las memorias de Stefan Zweig interesan a lectores que buscan testimonios personales sobre las crisis políticas del siglo XX. El autor escribe desde su experiencia como austríaco, judío, humanista y pacifista, marcada por el avance de la violencia. El relato reconstruye la desaparición de las certezas culturales de una generación y su enfrentamiento con el totalitarismo.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Eduardo Gil Bera firma la traducción de El mundo de ayer publicada por Alianza Editorial dentro de la Biblioteca Zweig. Esta versión se presenta en tapa dura y conserva el testimonio autobiográfico del escritor sobre las convulsiones políticas de la primera mitad del siglo XX. La identificación del traductor permite distinguirla de otras versiones de la misma obra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "titulo",
-        "numero_paginas",
-        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La experiencia de Zweig como austríaco, judío, humanista y pacifista articula su relato de la crisis europea. Las guerras y el avance de la violencia política aparecen como fuerzas que destruyen las certezas de su generación. El libro reconstruye ese proceso desde la memoria individual, sin separar la vida del autor de los acontecimientos colectivos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fouché: Retrato de un hombre político: 217 se centra en Fouché como hombre político. El mundo de ayer: Memorias de un europeo (Clásicos) comparte obra con esta versión de Alianza Editorial, pero se presenta en Clásicos.",
+      "texto": "El mundo de ayer: Memorias de un europeo ofrece otra edición del mismo testimonio autobiográfico, con una nueva traducción y fotografías del autor. Fouché: Retrato de un hombre político también examina el poder y sus consecuencias históricas, pero mediante la trayectoria de una figura política. El mundo de ayer reconstruye esos cambios desde la experiencia personal de Zweig.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410313835",
-        "isbn-9788495359490",
-        "isbn-9788492649839"
+        "isbn-9788495359490"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94ec892e254fce6b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a8c0b95c0d17ffb0",
+  "origen": "copilot-web"
 }

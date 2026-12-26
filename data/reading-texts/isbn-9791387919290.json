@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Haikyû!! (Novela) nº 01: 1 (Manga Shonen), de Haruichi Furudate, encaja con lectores juveniles que siguen el manga de voleibol y prefieren la historia en forma de novela. Quien busque el manga dibujado página a página o una historia independiente sin conocer la serie puede no encontrar aquí lo que espera.",
+      "texto": "Interesa a lectores juveniles de Haikyû!! que quieren el comienzo en novela, no en manga, en 280 páginas. Shoyo Hinata entra en el instituto Karasuno tras sufrir una derrota aplastante ante Tobio Kageyama en su único torneo de secundaria.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Pequeño Gigante visto en el Campeonato Nacional de Primavera, aún en primaria, inspira a Hinata a jugar al vóley. Jura superar a Kageyama y descubre que su antiguo rival también está en Karasuno, rumbo al campeonato nacional.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 280 páginas se llevan con facilidad y se guardan junto a otros volúmenes de la serie. Es el único formato disponible entre los formatos listados, así que la elección no admite comparar con tapa dura, Kindle o audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Haikyû!! nº 40/45 (Manga Shonen), de Haruichi Furudate, este volumen cuenta la historia en novela en lugar de en viñetas. Frente a El arte de Haikyû!!, de Haruichi Furudate, no recoge ilustraciones, sino el relato narrado de la serie.",
+      "texto": "Haikyû!! (Novela) nº 03: 3 (Manga Shonen) reúne a Nekoma y Karasuno en concentración de verano mirando al Nacional. Esta primera novela presenta antes la derrota en secundaria y la entrada en el instituto del ídolo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411617765",
-        "isbn-9791387919542"
+        "isbn-9791388102158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "971f29bb57152fd5",
+  "encargo": 2,
+  "fuente_hash": "857f5f76a9052830",
   "origen": "meta-web"
 }

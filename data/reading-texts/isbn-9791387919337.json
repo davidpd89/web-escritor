@@ -4,30 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender a dibujar manga y prefiere un volumen corto, de 88 páginas, firmado por Varios autores. No encaja con quien busque leer un manga ya dibujado, porque Cómo dibujar manga nº 02: 2 (Manga Shonen) se plantea como práctica de dibujo.",
+      "texto": "Principiantes del manga que quieren dar vida a personajes propios tienen aquí un punto de arranque accesible. Las explicaciones claras y los trucos se apoyan en dominar primero el cuerpo humano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Planeta Cómic es en tapa blanda y no consta otra opción. Con 88 páginas, se abre junto al cuaderno de dibujo sin ocupar el espacio de un manual grueso.",
+      "modulo": "encaje_documentado",
+      "texto": "Crear personajes como los de las series manga favoritas es el horizonte de esta guía paso a paso. El aprendizaje avanza desde la figura humana hacia la invención, con un tono directo pensado para practicar.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cómo dibujar anime nº 02: 2 (Manga Shonen), de Varios autores, por compartir colección y propósito práctico. Se diferencia en el objeto de aprendizaje que marca el título, manga frente a anime, y en la extensión de 88 páginas de este volumen.",
+      "texto": "Cómo dibujar anime comparte la misma base corporal y el objetivo de inventar personajes desde cero. Cambia el vocabulario visual de referencia y este volumen pone más acento en desbloquear la creatividad durante el proceso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c76a88adeb9e514",
+  "encargo": 2,
+  "fuente_hash": "178f89b85b14c3e0",
   "origen": "meta-web"
 }

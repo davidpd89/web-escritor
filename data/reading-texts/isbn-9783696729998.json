@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque entrar en las matemáticas del azar tiene en Teoría de la probabilidad: Una introducción a las matemáticas del azar una vía de 200 páginas. Lucien Sina firma esa introducción centrada en la probabilidad.",
+      "texto": "Los universitarios de matemáticas desde el tercer semestre encontrarán una introducción rigurosa a la probabilidad. Lucien Sina desarrolla variables aleatorias, distribuciones, esperanza matemática y resultados como el teorema central del límite. Los ejercicios resueltos y las aplicaciones informáticas también resultan útiles para estudiantes de disciplinas afines.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El azar se estudia mediante espacios muestrales, medidas de probabilidad y modelos de distribuciones aleatorias. El recorrido incorpora el teorema de Bayes, la independencia, la covarianza y las funciones generadoras antes de abordar los grandes resultados límite. Los ejemplos de informática y aprendizaje automático conectan la teoría matemática con aplicaciones concretas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Matemáticas para Taeko: Cómo se aprenden (y se deberían enseñar) las matemáticas se ocupa de cómo se aprenden y enseñan las matemáticas. Aquí, en cambio, el centro es la probabilidad, mientras Fundamentos del aprendizaje automático: Una introducción matemática a la teoría estadística del aprendizaje lleva ese lenguaje matemático al aprendizaje automático.",
+      "texto": "Fundamentos del aprendizaje automático comparte con Teoría de la probabilidad una aproximación matemática a los fenómenos inciertos. El primero estudia cómo los algoritmos generalizan a partir de ejemplos limitados; Lucien Sina desarrolla las herramientas probabilísticas que permiten analizar variables, distribuciones y regularidades estadísticas. Ambos se relacionan con aplicaciones informáticas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9783565944484",
-        "isbn-9788413613550"
+        "isbn-9783565944484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea5f240ae8031f18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f5dc23f0463418df",
+  "origen": "copilot-web"
 }

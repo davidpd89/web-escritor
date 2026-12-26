@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee teatro breve y busca una obra en un acto de Fernando Arrabal de 142 páginas. No encaja con quien espera una novela histórica larga, porque es texto dramático incluido en Teatro y Arte y diseño.",
+      "texto": "Quien estudie teatro político español encontrará una obra olvidada de Fernando Arrabal en un acto. Se estrenó en francés el 14 de abril de 1973 en París, con el Magic Circus de Jérôme Savary.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 142 páginas de Editorial Renacimiento, cómoda para lectura en una tarde y para llevar al ensayo. La tapa blanda de esta Biblioteca del Exilio permite marcar réplicas con facilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Franco, Carmen Polo, don Juan, Juan Carlos, don Jaime, don Alfonso, doña Sofia y Felipe niño forman el censo de personajes. La farsa grotesca defiende una futura Tercera República contra dictadura y monarquía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El dueño de las estrellas: 342 (Teatro) comparte la etiqueta de Teatro con La marcha real: Obra teatral en un acto: 11 (Biblioteca del Exilio, Serie Menor), con formato de colección numerada y distinta época dramática. El duque de Aquitania: 367 (Teatro) también es teatro numerado de la misma línea, frente a una pieza en un acto de 142 páginas de Editorial Renacimiento.",
+      "texto": "El rey que fue comparte teatro con monarquía como asunto, situado en 2023 según su presentación. Arrabal escribe desde 1973, con Franco vivo en escena y sátira antifranquista y antimonárquica en clave de esperpento.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498162943",
-        "isbn-9788498160581"
+        "isbn-9788410060715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f67084503c7040e9",
+  "encargo": 2,
+  "fuente_hash": "b2306c40f38d0ee5",
   "origen": "meta-web"
 }

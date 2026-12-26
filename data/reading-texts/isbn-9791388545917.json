@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de Obi-Wan Kenobi y de la saga Star Wars tienen en este volumen de 208 páginas una entrega encuadernada en cartoné. Reúne las seis primeras entregas de Star Wars: Obi-Wan Kenobi (2023) con foco en la ocultación y el vínculo familiar. Encaja con quien busca acción de ciencia ficción ilustrada.",
+      "texto": "Seguidores de Star Wars que quieran la etapa posterior a La venganza de los sith tienen aquí a Obi-Wan oculto. Debe rescatar a la joven Leia Organa sin revelar al Imperio que sigue vivo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de los 12 años, también para seguir el secuestro de la joven Leia Organa. Obi-Wan debe salir de su escondite años después de La venganza de los sith, esquivar a los agentes del Imperio y afrontar a Darth Vader, presentado como su mayor fracaso.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La trama sitúa a Obi-Wan Kenobi vigilando a los hijos de Skywalker tras La venganza de los sith, hasta que el rapto de Leia Organa lo obliga a actuar. Mezcla supervivencia clandestina con el choque pendiente frente a Darth Vader. Su adscripción distópica en el catálogo responde al control imperial sobre la galaxia.",
+      "texto": "Los dos pequeños Skywalker quedan al cuidado lejano de Obi-Wan mientras él permanece escondido. La lectura avanza como rescate y búsqueda de aliados, con el riesgo constante de ser descubierto.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars: Las crónicas Jedi nº 01: 1 (Star Wars: Cómics Tomo Marvel) comparte el marco de la franquicia, pero retrocede miles de años hasta los orígenes de los Jedi. Star Wars Thrawn nº 01 (manga): 1 (Manga Shonen) cambia además el lenguaje gráfico y el foco hacia el ascenso de un estratega imperial.",
+      "texto": "Star Wars Thrawn también se lee en manga y se centra en el origen de un militar temido. Este volumen adapta la serie de Obi-Wan y pone el peso en Leia secuestrada y en Darth Vader.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103216",
         "isbn-9791388102349",
         "isbn-9791388103506"
       ]
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28c3299d7d249247",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "50f74cef0afcaea5",
+  "origen": "meta-web"
 }

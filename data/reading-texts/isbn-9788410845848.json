@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que quiere acercarse a los piratas en un libro de 48 páginas de Blanca Millán. No encaja con quien busca ficción adulta o una historia extensa por capítulos.",
+      "texto": "Para niños que quieren saber cómo era la vida en el barco y qué comían los piratas entre botín y botín. No se queda en leerlo: incluye un juego pirata y pasos para hacer mapa del tesoro, bandera y espada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el ejemplar de 48 páginas de Susaeta Ediciones resiste mejor la lectura repetida y el paso de mano en mano. Su extensión lo hace cómodo para sesiones cortas con público infantil, en casa o en el aula. No consta formato en pantalla, así que se lee y se guarda como libro físico.",
+      "modulo": "como_se_utiliza",
+      "texto": "Primero se recorre la historia, el barco y los grandes tesoros. Después se pasa a la mesa de manualidades con las instrucciones del mapa, la bandera y la espada, además del juego incluido.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El extraordinario libro de los vikingos, de Blanca Millán, comparte autora y planteamiento de la serie. El extraordinario libro de los piratas cambia el escenario histórico hacia el mar y los piratas.",
+      "texto": "El extraordinario libro de los vikingos repite la fórmula de datos, juego y objetos para construir, con escudo y martillo de Thor. El extraordinario libro de la antigua Roma cambia el mar por legionarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370340735",
         "isbn-9788410845855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92d30a077c70ab3a",
+  "encargo": 2,
+  "fuente_hash": "a6edd4df40864a0c",
   "origen": "meta-web"
 }

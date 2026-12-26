@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una vida lejana, de M.L. Stedman, suma 480 páginas. Salamandra lo incluye en familia y crianza, historia y narrativa contemporánea. Esa combinación editorial apunta a una novela extensa con componente histórico y familiar.",
+      "texto": "Amantes de sagas familiares australianas entrarán en Meredith Downs en 1958, granja de ovejas de los MacBride. Phil da un volantazo por un canguro y la familia se hace añicos en una carretera solitaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "480 páginas en castellano componen la única edición registrada de Salamandra, en tapa blanda y con ISBN 9791387640231. Es Una vida lejana, de M.L. Stedman, incluido en familia y crianza, historia y narrativa contemporánea. No constan Kindle, audiolibro ni tapa dura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Una cadena de consecuencias cobra la vida de un hermano y lleva a otro a renunciar a todo por un niño inocente. Matt, el más joven, elige entre amor y deber, sacrificio y felicidad, durante décadas.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Salamandra la presenta en tapa blanda de 480 páginas, también en Kindle y audiolibro, tras el éxito internacional de La luz entre los océanos. Esa novela anterior se tradujo a cuarenta y cinco idiomas, dato que acompaña esta salida.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La luz entre los océanos, de M.L. Stedman, comparte autora con Una vida lejana. Aquel título remite a océanos y este a una vida lejana. La tormenta que desatamos, de Vanessa Chan, ofrece en cambio otra autora dentro de los afines.",
+      "texto": "La luz entre los océanos se presenta como best-seller de farero, esposa y bebé hallado en un bote. Una vida lejana amplía a granja de ovejas en Meredith Downs, accidente con canguro y secretos MacBride durante décadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387928063",
-        "isbn-9788419456694"
+        "isbn-9791387928063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dd9a8e6fa949b4e",
+  "encargo": 2,
+  "fuente_hash": "9b78a28c03a72f74",
   "origen": "meta-web"
 }

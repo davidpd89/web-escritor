@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manga Josei marca el tipo de lectura de Veil nº 07: 7 (Manga Josei), de Kotteri. El título lo identifica como el n.º 07, así que la continuidad de Veil pesa más que empezar una serie nueva.",
+      "texto": "El séptimo volumen de Veil continúa la relación de una pareja a través de escenas cotidianas y paisajes tranquilos. Recomendado desde los 14 años, interesa a lectores de manga romántico que disfruten de una narración visual pausada. Las ilustraciones y los pequeños gestos tienen más peso que los grandes acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Veil nº 07: 7 (Manga Josei) en tapa blanda, sin otro formato citado. Son 128 páginas para esta entrega de Kotteri.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Veil 7 está recomendado desde los 14 años y presenta una relación sentimental mediante situaciones de convivencia y emociones discretas. El contenido descrito se concentra en la intimidad de la pareja y la contemplación de lugares alejados de la ciudad. No se señalan conflictos violentos ni situaciones especialmente perturbadoras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La pareja se aleja del ambiente urbano y comparte momentos que modifican gradualmente su percepción del entorno y de su relación. El relato se construye mediante fragmentos de vida cotidiana, sin presentar una confrontación principal. La atención recae en los cambios emocionales y en la manera en que ambos experimentan los espacios compartidos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Princess Jellyfish nº 01/09: 1 (Manga Josei) comparte la etiqueta Manga Josei, pero abre una serie de Akiko Higashimura. Veil nº 07: 7 (Manga Josei) llega ya al n.º 07 de Kotteri, con una trayectoria previa dentro de Veil.",
+      "texto": "Belles Ruelles también concede importancia a las ilustraciones y a la expresión visual, pero reúne trabajos de distintas artistas en una antología. Veil 7 utiliza esa atención estética para desarrollar la intimidad de una pareja. Alya a veces me susurra en ruso 9 comparte el romance, aunque lo sitúa en un ambiente estudiantil con enredos sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411408578"
+        "isbn-9791043309670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b01d2a6fbb6d4bd8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "600a39e1fed93742",
+  "origen": "copilot-web"
 }

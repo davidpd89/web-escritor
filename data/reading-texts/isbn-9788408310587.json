@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público juvenil que busca romance con misterio, según la clasificación editorial de la novela. El título lo identifica como el 1, así que quien prefiera historias cerradas debe contar con una serie de Myriam M. Lejardi.",
+      "texto": "Interesa a lectoras de romance juvenil en reality que prefieren empezar Reality por el volumen 1 de 2. Remi Evans entra en Trickster por dinero para salvar a su padre y Asher Hall para evitar la cárcel, en 560 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Trickster cruza las condiciones de victoria: Asher gana si Remi renuncia y Remi gana si Asher se enamora de ella. No deberían confiar, pero deben unirse y fingir por un millón de dólares, hasta decidir entre amor y premio.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda como libro de bolsillo de Booket, en castellano, pero su extensión cambia la decisión práctica de compra. Son 560 páginas de romance y narrativa juvenil, así que aunque la cubierta sea flexible, el volumen se notará en el bolso y ocupará bastante en la estantería. No hay Kindle para llevar esa lectura larga en el móvil ni tapa dura para conservarla con más protección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Misha Zhukov debe morir: 2 (Novela), de Myriam M. Lejardi, que lleva el número 2. Frente a esa continuación, No confíes en Asher Hall: 1 (Novela) marca el arranque y pone el foco en Asher Hall.",
+      "texto": "El perdedor: Nueva edición con contenido exclusivo (Romántica) finge un noviazgo tras rivalidad adolescente. No confíes en Asher Hall: 1 (Novela) finge enamoramiento ante cámaras por un millón de dólares.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326939"
+        "isbn-9788419831576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39acf3aa101bfb0c",
+  "encargo": 2,
+  "fuente_hash": "1b240b08034625ff",
   "origen": "meta-web"
 }

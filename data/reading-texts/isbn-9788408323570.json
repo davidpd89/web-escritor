@@ -4,51 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance que siguen a María Martínez y buscan narrativa contemporánea en castellano, como propone Lo que la nieve susurra al caer: Edición limitada a precio especial (Colección Especial). Con 448 páginas de historia sentimental, no encaja con quien busca no ficción histórica o manual práctico.",
+      "texto": "Quienes buscan romances introspectivos encontrarán una historia de identidad personal vinculada a la música y los recuerdos. Hunter y Willow atraviesan momentos de incertidumbre que los llevan a reconsiderar sus aspiraciones y la influencia de sus experiencias anteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una carta inesperada interrumpe la actividad creativa de Hunter y pone en duda su conocimiento de sí mismo. Paralelamente, Willow intenta recuperar unas aspiraciones que parecen haberse desvanecido, dentro de una historia sentimental ambientada en invierno que relaciona el pasado con la posibilidad de cambiar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición limitada a precio especial dentro de la Colección Especial, en libro de bolsillo de Booket. Consta de 448 páginas con fecha de publicación 2026-07-01. El propio título la identifica como edición limitada.",
+      "texto": "La edición limitada de la Colección Especial presenta la historia de Hunter y Willow en un volumen de bolsillo de 448 páginas. Publicada el 1 de julio de 2026, conserva el planteamiento romántico centrado en la composición musical y la búsqueda de identidad.",
       "evidencias": [
         "titulo",
         "edicion",
         "numero_paginas",
         "fecha_publicacion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en Tapa blanda entre los formatos disponibles. Con 448 páginas, el bolsillo permite lectura en transporte y préstamo. La edición es de Booket en castellano.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Cuando no queden más estrellas que contar. Edición especial con cantos decorados, de María Martínez, comparte autora y tono romántico, aunque aquella edición destaca por los cantos decorados y esta por la Colección Especial. Frente a Mensajes en tazas de café (Ficción), de María Martínez, mantiene autora y registro contemporáneo, pero varía escenario y planteamiento.",
+      "texto": "Yo, tú y un quizás comparte con Lo que la nieve susurra al caer la incertidumbre ante los propios sentimientos. En la primera historia pesa la elección de una pareja aparentemente inadecuada; en la segunda, el vínculo sentimental acompaña la recuperación de aspiraciones personales y creativas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408327042",
-        "isbn-9788408326519"
+        "isbn-9788408278672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57f6b644ee5e9edc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "567367e9dbd034cc",
+  "origen": "chatgpt-web"
 }

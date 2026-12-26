@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La narrativa histórica de temática militar es el ámbito de Soldados de Salamina (edición limitada) (Campaña | Libros firmados), de Javier Cercas. Su clasificación como novela histórica militar la sitúa entre las lecturas de ficción para adultos relacionadas con los conflictos bélicos, mientras que su inclusión editorial en narrativa contemporánea amplía ese marco literario.",
+      "texto": "La reconstrucción de un episodio de la Guerra Civil interesa a lectores de ficción histórica con una estructura de investigación. Javier Cercas sigue la huida de Rafael Sánchez Mazas tras un fusilamiento en 1939. Décadas después, un novelista intenta comprender por qué un soldado republicano decidió dejarlo escapar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rafael Sánchez Mazas consigue sobrevivir a una ejecución y esconderse de sus perseguidores. Cuando un soldado lo encuentra, opta por no disparar. Sesenta años más tarde, un escritor investiga aquel gesto y la identidad de sus protagonistas. El misterio histórico conduce a una reflexión sobre las decisiones individuales durante la guerra.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Soldados de Salamina (edición limitada) (Campaña | Libros firmados) identifica esta presentación de Javier Cercas como parte de una campaña de libros firmados. Penguin Bolsillo la publicó en tapa dura, con 232 páginas y texto en castellano. Frente a otras presentaciones de la obra, esta se distingue por su denominación de edición limitada y su vinculación expresa con la campaña.",
+      "texto": "Javier Cercas revisó íntegramente Soldados de Salamina y añadió un epílogo explicativo escrito por él mismo. Esta edición limitada, identificada como parte de una campaña de libros firmados, se publicó en abril de 2025. La presentación es en tapa dura y reúne 232 páginas.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
+        "fecha_publicacion",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El impostor (Best Seller | Ficción) es otra obra de Javier Cercas incluida en el catálogo y situada editorialmente entre la historia y la narrativa contemporánea. Soldados de Salamina (edición limitada) (Campaña | Libros firmados) se diferencia por su clasificación específica como novela histórica militar. La comparación permite distinguir una obra vinculada a la temática bélica de otra presentada dentro de la ficción narrativa general.",
+      "texto": "El impostor también combina investigación y reflexión sobre la memoria, pero examina las falsedades de Enric Marco acerca de su supuesto pasado como deportado. Soldados de Salamina reconstruye un episodio de la Guerra Civil y busca comprender una decisión de clemencia. Ambas cuestionan la relación entre historia documentada y relato personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a83f7cbdbdfeceb3",
+  "encargo": 2,
+  "fuente_hash": "d7734998ce21bc9a",
   "origen": "copilot-web"
 }

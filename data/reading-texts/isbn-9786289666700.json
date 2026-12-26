@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas escritos entre 1974 y 2019 reúne esta segunda edición de Hernán Urbina Joiro, mucho más extensa que sus poemarios por periodos con 362 páginas. Ediciones Voces del Mar la publica en castellano y Amazon la clasifica en Poemas de amor.",
+      "texto": "Recopilación amplia para lectores que sigan a Hernán Urbina Joiro de 1974 a 2019. Ciento ochenta y cuatro poemas de siete poemarios recogen conmociones de Colombia y el mundo. Amor, desamor, poesía social, existencialismo y Caribe colombiano conviven.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuarenta y cinco años de creación se ordenan por poemarios, cada uno con texto autobiográfico previo. Esas introducciones sitúan circunstancias vitales e históricas antes de los versos. La lectura puede ser cronológica o por etapas de vida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Segunda edición en tapa blanda de Ediciones Voces del Mar, con 362 páginas. Incluye prólogo de William Ospina titulado Ese mundo que canta y textos autobiográficos antes de cada poemario. Es la recopilación extensa, frente a selecciones más breves.",
       "evidencias": [
         "titulo",
-        "autores",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía selecta, también de Hernán Urbina Joiro, reúne una selección sin declarar años en su nombre. Poesía escogida 1974-2019: Segunda edición abarca ese periodo completo en 362 páginas.",
+      "texto": "Canciones tempranas cubre solo 1974-1982 desde los nueve años. Poesía selecta reduce el catálogo a cincuenta y dos poemas, con fragmentos no grabados. Aquí están ciento ochenta y cuatro, con prólogo de William Ospina y autobiografía por poemario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786289802719",
         "isbn-9786289651508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d3367b0eefe5caa",
+  "encargo": 2,
+  "fuente_hash": "81861273f33aafde",
   "origen": "meta-web"
 }

@@ -1,46 +1,38 @@
 {
   "id": "isbn-9791388333477",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de poesía en castellano que buscan una propuesta breve. Epigrafitis, de Yuan Fuei Liao, con 126 páginas en tapa blanda, se presta a lecturas fragmentadas; no encaja con quien espera narrativa contemporánea o un poemario extenso de autor clásico.",
+      "texto": "La combinación de epigramas, aforismos y composiciones visuales interesa a lectores de poesía experimental y juegos lingüísticos. Yuan Fuei Liao aprovecha la brevedad para alternar distintas formas expresivas que permiten abordar el pensamiento, la denuncia y los sentimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única presentación listada es tapa blanda. Con 126 páginas, Epigrafitis cabe en el bolsillo y se regala sin ocupar mucho, sin alternativa en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La unión conceptual del epigrama y el grafiti determina una escritura situada entre la tradición literaria y la espontaneidad urbana. Las composiciones cuestionan las convenciones de los géneros mediante variaciones formales que convierten el lenguaje en objeto de reflexión y experimentación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 100 poemas para matar el tiempo, de Manuel Vivanco, que por título sugiere una antología amplia, Epigrafitis, de Yuan Fuei Liao, propone 126 páginas y una sola firma. Ambos están en poesía, pero uno plantea recopilación y el otro obra de autor único editada por Pigmalion.",
+      "texto": "Razos y Epigrafitis cuestionan las convenciones que determinan qué puede considerarse un poema. Lello Voce convierte los elementos paratextuales en materia poética, mientras que Yuan Fuei Liao combina la concisión del epigrama con la irreverencia del grafiti y los recursos de la poesía visual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9791388353260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdcb74936b5aa6fb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ca05e5048e565b67",
+  "origen": "chatgpt-web"
 }

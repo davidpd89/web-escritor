@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La arquitectura de Alejandro Muñoz Miranda entre 2004 y 2026 constituye el objeto de Alejandro Muñoz Miranda: Arquitectura 2004-2026: 14 (Prospectiva). El libro se centra en un arquitecto concreto y en un periodo delimitado de su actividad, dentro de la colección Prospectiva.",
+      "texto": "Arquitectos y estudiantes de Proyectos revisarán doce obras de Alejandro Muñoz Miranda entre 2004 y 2026. Granada y Málaga reúnen vivienda, Gran Vía de Colón y un hotel ante la Alhambra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "General de Ediciones de Arquitectura, S.l. publica Alejandro Muñoz Miranda: Arquitectura 2004-2026: 14 (Prospectiva) en tapa blanda. El volumen tiene 245 páginas en castellano y corresponde a la edición del 26 de octubre de 2026.",
+      "modulo": "esta_edicion",
+      "texto": "Cada obra se documenta con memoria escrita, fotografías y planos redibujados que incluyen cortes y pormenores de construcción. Alberto Campo Baeza y Steven Holl firman textos, en edición bilingüe español e inglés.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Viviendas de alquiler en Málaga y 66 viviendas de Estepona conviven con equipamientos sindicales y empresariales. El conjunto muestra obra construida, no solo proyectos sobre papel.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "TC 177-178 · João Mendes Ribeiro. Arquitectura 2000–2026 (TC Cuadernos), de João Mendes Ribeiro, comparte con Alejandro Muñoz Miranda: Arquitectura 2004-2026: 14 (Prospectiva) el estudio de una trayectoria arquitectónica delimitada por fechas. El primero identifica el periodo 2000–2026 y pertenece a TC Cuadernos; el segundo abarca 2004-2026 y forma parte de Prospectiva.",
+      "texto": "TC 177-178 · João Mendes Ribeiro. Arquitectura 2000–2026 monografía al arquitecto portugués de Coimbra. Alejandro Muñoz Miranda se centra en Granada y Málaga, con planimetría redibujada en español e inglés.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417753863"
@@ -38,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7667604791c6f51",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b5ef00f0f20f41cf",
+  "origen": "meta-web"
 }

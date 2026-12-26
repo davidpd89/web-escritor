@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marta Díaz González firma La espera amorosa: 1 (Singular), un ensayo breve de 184 páginas en castellano. Publicado por Siglo XXI de España Editores el 2026-11-11, el título lo identifica como el n.º 1.",
+      "texto": "Interesa a lectores de ensayo amoroso que siguen la espera de una llamada, un mensaje o una señal. Marta Díaz González parte de Roland Barthes y lee a Annie Ernaux, Alejandra Pizarnik, Anne Carson e Idea Vilariño. Son 184 páginas sobre ausencia y deseo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Siglo XXI de España Editores edita La espera amorosa: 1 (Singular) en tapa blanda con 184 páginas. El registro de los formatos disponibles contempla únicamente esta encuadernación en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Ansiedad, deseo e incertidumbre se rastrean en palabra, tiempo, cuerpo, espacio y delirio. Fragmentos de un discurso amoroso sirve de referencia para resonancias comunes entre autoras distintas. Amor y ausencia configuran así la experiencia del mundo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias de amor explora cómo amor y lenguaje construyeron identidad occidental, sin centrarse en esperar mensajes. El sacrificio de Narciso mira una imagen amada y el sacrificio por ella. Aquí la ausencia del ser querido ordena cuerpo, tiempo y delirio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788432321795",
+        "isbn-9791387624460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af1b259d531c145f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8bb5c82aafcdc902",
+  "origen": "meta-web"
 }

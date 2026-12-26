@@ -4,34 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lector interesado en recorrer toda la producción dramática de Federico García Lorca dispone de un volumen dedicado íntegramente a su teatro. Galaxia Gutenberg reúne ese corpus en 800 páginas dentro de Obras Completas.",
+      "texto": "La trayectoria dramatúrgica completa de Lorca interesa a estudiantes, profesionales del teatro y lectores de literatura española. El recorrido permite conocer tanto las farsas y comedias juveniles como los dramas de madurez, entre ellos Yerma y La casa de Bernarda Alba.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La influencia modernista y los recursos procedentes de la tradición popular conviven en la escritura dramática lorquiana. La sucesión de obras permite observar cómo esa combinación estética se desarrolla desde las primeras comedias hasta la formulación de su visión trágica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los textos teatrales inacabados, las canciones, los apéndices y las versiones alternativas amplían el contenido de esta recopilación. Las 800 páginas reúnen materiales que permiten estudiar la producción dramática más allá de las obras publicadas habitualmente por separado.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) permite leer juntas dos piezas del repertorio dramático de Federico García Lorca. Bodas de sangre: Edición para ESO y Bachillerato presenta ese mismo teatro desde una finalidad educativa y se concentra en una sola pieza.",
+      "texto": "El público. El sueño de la vida concentra la lectura en una vertiente particularmente transgresora de la dramaturgia lorquiana. Teatro completo permite situar esa experimentación dentro de una trayectoria que también comprende farsas, comedias de juventud y tragedias de madurez.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788497933353",
-        "isbn-9788419237767",
-        "isbn-9788481516425"
+        "isbn-9788491045618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38975a9e6177794f",
+  "encargo": 2,
+  "fuente_hash": "c0f4fe831756090c",
   "origen": "chatgpt-web"
 }

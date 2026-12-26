@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan a leer y disfrutan de fantasía infantil con protagonista hada-vampiro, como plantea Empieza a leer con Isadora Moon 2 - ¡Vuela, Isadora, vuela! (Harriet Muncaster). No encaja con quien busca novela juvenil larga, porque son 80 páginas de Harriet Muncaster pensadas para primeros lectores.",
+      "texto": "Desde los 7 años, esta segunda entrega interesa a quienes empiezan a leer historias fantásticas por su cuenta. La amistad entre Isadora y Nova, procedente de otro planeta, introduce una aventura en la que aprender a volar más alto permite aspirar a conocer nuevos lugares.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 80 páginas. La tapa blanda aguanta mejor el uso diario de manos pequeñas; en Kindle se lleva entero en el móvil y ajusta el tamaño de letra.",
+      "modulo": "edad_y_formato",
+      "texto": "El viaje hacia Aurelia se desarrolla en 80 páginas con tipografía grande, oraciones sencillas y dibujos en color. La historia procede de los episodios televisivos emitidos en Clan TV y utiliza capítulos breves adecuados para quienes están adquiriendo autonomía lectora.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Empieza a leer con Isadora Moon 1 - La no fiesta de pijamas (Harriet Muncaster), del mismo sello y autora. Ambos comparten personaje y longitud corta, y este segundo título continúa la serie con 80 páginas en Alfaguara.",
+      "texto": "Empieza a leer con Isadora Moon 1 - La no fiesta de pijamas pertenece a la misma colección de iniciación lectora. Ambas aventuras presentan situaciones fantásticas protagonizadas por Isadora, aunque ¡Vuela, Isadora, vuela! amplía su entorno habitual mediante la amistad con una niña de otro planeta.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791387949730",
@@ -37,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f36bb8da3365c878",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "30ca3cffbbbfb565",
+  "origen": "chatgpt-web"
 }

@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noventa y seis páginas reúnen a María Asensio y Susaeta Ediciones en Susaeta - Don Quijote de la Mancha (Nuevos clásicos juveniles), publicado en octubre de 2026. Resulta adecuada para lectores infantiles que buscan aventuras en castellano dentro de esta colección.",
+      "texto": "Jóvenes lectores desde 10 años entran en Don Quijote con resumen adaptado de las dos partes y humor contra libros de caballerías. Caballero y escudero cobran vida en ilustraciones de Antonio Albarrán.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "categorias",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura · Susaeta Ediciones marca la única presentación disponible de Susaeta - Don Quijote de la Mancha (Nuevos clásicos juveniles), con 96 páginas en castellano. No se contemplan variantes en rústica ni en lectura electrónica.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 10 años, 96 páginas en tapa dura grande de Nuevos clásicos juveniles resumen las dos partes de Cervantes. Ilustraciones divertidas sostienen una primera lectura sin texto íntegro.",
       "evidencias": [
-        "edicion",
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - 20.000 leguas de juegos submarinos (La vuelta al mundo en 80 juegos), de Susaeta Ediciones: Susaeta - 20.000 leguas de juegos submarinos (La vuelta al mundo en 80 juegos), de Susaeta Ediciones comparte el sello de Susaeta Ediciones con Susaeta - Don Quijote de la Mancha (Nuevos clásicos juveniles), aunque se orienta hacia propuestas lúdicas. Frente a Susaeta - 10 luces de Navidad, de Susaeta Ediciones: Susaeta - 10 luces de Navidad, de Susaeta Ediciones, el volumen conserva la misma editorial pero no el mismo enfoque temático.",
+      "texto": "Cuentos para soñar invita a soñar sin esperar a dormir, en clave breve e imaginativa. Don Quijote de la Mancha se centra en cambio en caballero, escudero y crítica humorística a caballerías.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788410848566",
-        "isbn-9791370345945"
+        "isbn-9791370345808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71568e5aec846cf1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "c23e148fdab76819",
+  "origen": "meta-web"
 }

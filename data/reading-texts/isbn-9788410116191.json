@@ -4,54 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance de Sophie Jomain en una edición extensa, de 388 páginas. Quien prefiera relatos breves o historias sin eje romántico encontrará aquí una propuesta centrada en ese género.",
+      "texto": "De 14 a 17 años, Amigo invisible combina romance juvenil y solidaridad durante las fiestas navideñas. La protagonista organiza un intercambio de regalos para estudiantes con dificultades económicas mientras colabora como voluntaria. Su interés por un chico de la biblioteca se mezcla con las dudas sobre el rumbo de su propia vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 14 y los 17 años, Amigo invisible presenta una relación romántica en un contexto de voluntariado navideño. La historia aborda la desigualdad económica entre estudiantes y la incertidumbre personal de su protagonista. El conflicto descrito gira alrededor de las decisiones afectivas y la búsqueda de sentido, sin recurrir a amenazas físicas en su planteamiento.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un intercambio de regalos navideños organiza el encuentro entre solidaridad y expectativas románticas en Amigo invisible. La protagonista se incorpora a una asociación mientras atraviesa un periodo de dudas personales. La presencia de un joven de la biblioteca introduce el interés amoroso dentro de una historia sobre decisiones, vínculos y atención a otros estudiantes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Amigo invisible. Edición especial se presenta en tapa dura, publicada por TBR en castellano. Son 388 páginas, un dato útil para distinguirla de ediciones en otros formatos o con otra extensión.",
+      "texto": "Amigo invisible. Edición especial se presenta en tapa dura, con 388 páginas y traducción de Cristina Zuil. Esta publicación de TBR conserva una historia ambientada en diciembre, alrededor del voluntariado y un intercambio navideño de regalos. La denominación especial identifica esta presentación, aunque sus características documentadas son la encuadernación y la traducción.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de TBR, con 388 páginas de romance juvenil de Sophie Jomain. Conviene si el ejemplar va a circular entre lectores, guardarse como edición especial o releerse, porque las cubiertas rígidas protegen mejor un volumen de esa extensión que una cubierta flexible.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "autores",
-        "titulo"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 31 días para enamorarte: Cada día, una carta y con Un otoño para enamorarnos, también de Sophie Jomain y centrados en el enamoramiento. Frente a ellos, Amigo invisible. Edición especial se distingue por presentarse como edición especial en tapa dura.",
+      "texto": "Cozy love y crímenes navideños y Amigo invisible sitúan el romance en las celebraciones de Navidad. Anouk Filippini incorpora una investigación por asesinato a su historia de adviento. Sophie Jomain desarrolla el vínculo amoroso alrededor del voluntariado y un intercambio de regalos destinado a estudiantes con pocos recursos, con mayor peso de las decisiones personales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408312604",
-        "isbn-9788408325499"
+        "isbn-9788410116214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecae2974b634729a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3c8aaddf8834bea2",
+  "origen": "copilot-web"
 }

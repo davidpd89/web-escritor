@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan un volumen breve de Ray Bradbury, con 136 páginas. Quien prefiera una novela larga o una lectura ajena a ese género encontrará aquí una propuesta distinta a lo que busca.",
+      "texto": "Los diez cuentos marcianos de Ray Bradbury interesan a quienes quieran ampliar la lectura de Crónicas marcianas. Son relatos excluidos de la versión definitiva de aquella obra, con familias emigradas a Marte, exploradores que confunden realidad y visiones y habitantes que empiezan a perder sus vínculos con la Tierra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Sus 136 páginas hacen que el volumen resulte manejable para sesiones cortas o para transportarlo a diario.",
+      "modulo": "encaje_documentado",
+      "texto": "Marte aparece como un territorio donde la colonización transforma tanto a los recién llegados como su percepción de lo humano. Los relatos alternan situaciones de exploración, encuentros con criaturas antiguas y experiencias de aislamiento. La ciencia ficción sirve para examinar la nostalgia, el miedo y los cambios de identidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Marcial Souto selecciona, traduce y presenta diez narraciones que Bradbury dejó fuera de Crónicas marcianas. Su relación personal con el escritor aporta contexto a la recuperación de estos textos. David de las Heras firma las ilustraciones, que ofrecen una interpretación visual de los paisajes y habitantes marcianos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Fahrenheit 451 (novela gráfica), también firmado por Ray Bradbury, aunque aquel suma a Víctor Santos. Frente a Recuerdo: correspondencia seleccionada de Ray Bradbury (Biblioteca Ray Bradbury), este título se sitúa en la ciencia ficción y no en la correspondencia.",
+      "texto": "Bosa, 3036 comparte la estructura de cuentos de ciencia ficción, pero imagina futuros desde las experiencias de autores de Bogotá, mientras Bradbury sitúa sus historias en Marte. Fahrenheit 451 presenta otra forma de inquietud social: una distopía sobre la prohibición de leer, desarrollada como narración continua y adaptada al lenguaje gráfico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408298700",
-        "isbn-9788445017302"
+        "isbn-9786289757903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e872aea0e1b45e63",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cf0ef9bff38291e6",
+  "origen": "copilot-web"
 }

@@ -1,35 +1,31 @@
 {
   "id": "isbn-9788408151456",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Palabras: levanta la solapa convierte el aprendizaje de palabras en un gesto de levantar solapas. Yoyo lo edita en tapa dura con 20 páginas, dentro de infantil. Quien busca un primer libro manipulativo tiene aquí vocabulario, no un cuento con argumento.",
+      "texto": "Pequeñas lectoras que descubren vocabulario nuevo reciben libro de 20 páginas titulado Palabras: levanta la solapa. Sinopsis lo presenta como divertido descubrimiento de montón de palabras, sin edad recomendada indicada.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y 20 páginas definen Palabras: levanta la solapa en Yoyo. La fecha editorial es 2016-10-11 y el mecanismo de solapa forma parte del propio título. No existe versión en tapa blanda ni Kindle entre los formatos disponibles.",
+      "modulo": "como_se_utiliza",
+      "texto": "Solapas del título se levantan mientras se descubre vocabulario nuevo página a página. Evidencias solo documentan ese gesto y contenido de palabras, sin actividades, sonidos ni guía para adultos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Formas y colores: levanta la solapa comparte editorial de solapas y gesto manipulativo, pero enseña formas y colores. Palabras: levanta la solapa cambia ese contenido visual por palabras. La elección entre ambos depende del primer aprendizaje buscado, vocabulario frente a formas y colores.",
+      "texto": "Formas y colores: levanta la solapa cambia vocabulario por formas y colores con mismo gesto de levantar. Mi gran libro de respuestas levanta solapas para responder preguntas sobre cómo funciona, contenido explicativo frente a palabras sueltas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408151463"
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90403aff1fc68ea3",
+  "encargo": 2,
+  "fuente_hash": "a131019210fa58b4",
   "origen": "meta-web"
 }

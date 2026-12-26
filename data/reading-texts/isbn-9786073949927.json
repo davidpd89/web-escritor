@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Valles Tranquilos vuelven con Dolores Redondo en un tercer volumen de 752 páginas. La clasificación en misterio marca el tipo de lectura, dentro de una trilogía ya iniciada.",
+      "texto": "El tercer volumen de Los Valles Tranquilos interesa a lectores de suspense psicológico que cuestiona los límites de la identidad. Dolores Redondo plantea una investigación en la que un escritor sospechoso de varios asesinatos empieza a comportarse como el detective ficticio que él mismo creó.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La coincidencia entre varios asesinatos reales y los descritos en el último libro de Benedict Newman introduce una dimensión metaliteraria en la investigación. Su identificación con Colt Star, personaje de sus novelas, se combina con la difícil responsabilidad familiar que debe asumir Nash Elizondo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las que no duermen NASH: Edición limitada (Colección Especial) comparte los Valles Tranquilos y a Dolores Redondo. Esperando al diluvio (Crimen y misterio) es otro título de crimen y misterio de la misma autora, fuera de esa trilogía numerada.",
+      "texto": "Esperando al diluvio comparte con Todas las noches, todas las ciudades la investigación de una sucesión de asesinatos. La diferencia reside en el planteamiento psicológico de Benedict Newman, que asume la identidad de su propio detective literario mientras permanece bajo sospecha por los crímenes investigados.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788423369492",
-        "isbn-9788423371273"
+        "isbn-9788423370504",
+        "isbn-9788423369492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71f98bbe7a42a052",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c3045f249801ab1f",
+  "origen": "chatgpt-web"
 }

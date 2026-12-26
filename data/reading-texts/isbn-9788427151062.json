@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emily Stimpson Chapman acerca los grandes relatos bíblicos a lectores jóvenes y familias mediante una lectura compartida. La obra recorre el vínculo entre creación y salvación con un tono cercano pensado para acompañar en casa.",
+      "texto": "Se recomienda a lectores jóvenes y familias que quieren grandes relatos bíblicos en narración ágil y cercana. Emily Stimpson Chapman va de creación a salvación, con ilustraciones de Diana Renzina.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ediciones Mensajero publica esta entrega con ilustraciones de Diana Renzina y menciones a santos, papas y Padres de la Iglesia. Reúne 500 páginas en castellano con fecha del 2026-10-01.",
+      "texto": "Tapa dura de Ediciones Mensajero, 500 páginas e ilustraciones de Diana Renzina para disfrutar, recordar y compartir en familia. Santos, papas y Padres de la Iglesia ayudan a conectar episodios.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura · Ediciones Mensajero es la única opción disponible en el catálogo para La historia de todas las historias. Concentra 500 páginas en una encuadernación rígida sin variante digital ni de bolsillo.",
+      "modulo": "lecturas_afines",
+      "texto": "Mi primera Biblia introduce historias más conocidas de la Biblia, según Gillian Doherty. La historia de todas las historias enlaza creación, alianza y salvación con santos, papas y Padres de la Iglesia.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781806074280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80d51246a34f9aac",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a992186f7bc3aa8e",
+  "origen": "meta-web"
 }

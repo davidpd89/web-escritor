@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tamara Blanca firma en Los médicos del cielo una propuesta de 260 páginas pensada para lectores atraídos por la aventura y los relatos. Grupo Editorial Segura la edita en castellano con un recorrido algo más largo que el de otras entregas breves.",
+      "texto": "La experiencia de Maite como enfermera interesa a lectores de ficción espiritual sobre la muerte y el acompañamiento. Tras jubilarse, una parada cardíaca la devuelve a la UCI donde trabajó y la enfrenta a los recuerdos de pacientes fallecidos. Sus cuadernos reúnen encuentros con una figura invisible para otros y experiencias que cuestionan los límites entre la vida y la muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Grupo Editorial Segura sostiene la edición de Los médicos del cielo con 260 páginas desde el 20 de noviembre de 2026. Es el único formato disponible en la ficha para esta obra en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Los médicos del cielo combina una experiencia cercana a la muerte con recuerdos de décadas de trabajo hospitalario. Maite conserva tres cuadernos donde registró apariciones y situaciones relacionadas con pacientes moribundos. El conflicto incorpora a Irene, su nieta estudiante de Enfermería, cuya primera pérdida profesional plantea preguntas sobre la vocación y la capacidad de acompañar a quienes mueren.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas con Jesús y Buda comparte la presencia de figuras religiosas y preguntas espirituales, mientras que Los médicos del cielo sitúa esas inquietudes en la experiencia de una enfermera. La narración utiliza pacientes, apariciones y recuerdos hospitalarios para explorar la muerte. El interés se desplaza de la reflexión espiritual general al acompañamiento de personas en sus últimos momentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798235564817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52641a6f3e62534d",
-  "origen": "gemini-web"
+  "fuente_hash": "e654e20220b8e1e1",
+  "origen": "copilot-web"
 }

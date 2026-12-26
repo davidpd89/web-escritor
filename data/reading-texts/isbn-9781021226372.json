@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía clásica interesados en las traducciones literarias en verso y en las formas métricas tradicionales. La elección de la octava rima la diferencia de las versiones en prosa destinadas a quienes prefieren una lectura narrativa sin exigencias métricas.",
+      "texto": "La Eneyda de Publio Virgilio Maron interesa a estudiosos de la poesía clásica y lectores de traducciones históricas en verso. Gregorio Hernández de Velasco recrea en castellano el estilo y la atmósfera del poema épico de Virgilio. La recuperación del texto permite examinar una interpretación literaria antigua de una obra fundamental de la tradición latina.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Eneida se presenta mediante una traducción castellana que busca conservar las cualidades expresivas del poema latino. El trabajo de Gregorio Hernández de Velasco permite leer la epopeya desde una tradición de versificación diferente de la original. La recuperación editorial responde también al interés por preservar y mantener accesibles textos de importancia cultural.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición presenta la traducción en verso castellano y octava rima, con las revisiones y traducciones complementarias anunciadas en el título. Legare Street Press publica el volumen en tapa blanda, con 544 páginas, en julio de 2023.",
+      "texto": "La traducción en octava rima y verso castellano de Gregorio Hernández de Velasco caracteriza esta recuperación de La Eneyda. Legare Street Press publica el texto en tapa blanda, con 544 páginas, dentro de una iniciativa de conservación de obras consideradas culturalmente relevantes. Su presentación mantiene el interés en una versión histórica del poema.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 544 páginas de poesía en un único volumen físico. La extensión y la composición en verso favorecen un uso que combine sesiones de lectura pausada, anotaciones y relectura de pasajes concretos.",
+      "modulo": "lecturas_afines",
+      "texto": "La Eneyda de Publio Virgilio Maron comparte con ENEIDA Liberada la lectura en castellano del poema épico de Virgilio. La primera recupera la traducción en verso de Gregorio Hernández de Velasco, vinculada a una tradición literaria histórica. ENEIDA Liberada ofrece otra versión castellana, realizada a partir de una traducción inglesa y acompañada de ilustraciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb47ea2bc353f8b9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b2de50bc9a8ba2ac",
+  "origen": "copilot-web"
 }

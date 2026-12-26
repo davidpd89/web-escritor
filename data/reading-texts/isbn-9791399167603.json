@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de clásicos interesados en los enredos matrimoniales encuentran en Emma Woodhouse una protagonista convencida de conocer los sentimientos ajenos. Su empeño por decidir con quién debe casarse Harriet genera malentendidos y la lleva a desatender sus propios afectos.",
+      "texto": "Emma interesa a lectores de clásicos románticos con ironía social y protagonistas que se equivocan al juzgar a los demás. Emma Woodhouse utiliza su posición privilegiada para organizar matrimonios entre sus conocidos. La novela examina cómo sus intervenciones perjudican las relaciones ajenas y le impiden comprender sus propios sentimientos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Emma Woodhouse cree conocer los deseos de sus amistades y decide intervenir en sus relaciones sentimentales. Su intento de encontrar marido a Harriet provoca malentendidos que cuestionan su seguridad personal. La historia utiliza esos errores para examinar las convenciones matrimoniales y la limitada autonomía femenina en la Inglaterra del siglo XIX.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma: Edición especial con cantos tintados comparte la historia sentimental de Emma Woodhouse, aunque presenta el conflicto amoroso desde la relación con un amigo que cuestiona sus opiniones. La publicación de Ediciones Invisibles pertenece a Club Victoria y reúne 544 páginas en cartoné, mientras que la otra presentación se distingue por sus cantos tintados.",
+      "texto": "Emma (Pocket) presenta la misma historia de Emma Woodhouse en otra edición, con su intervención en los matrimonios de la sociedad rural inglesa. Lata Jane Austen reúne Emma con Orgullo y prejuicio y Sentido y sensibilidad. Esta edición independiente permite seguir exclusivamente los errores de una protagonista que confunde su posición social con conocimiento de los sentimientos ajenos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370094430"
+        "isbn-9791387752606",
+        "isbn-9788491058229",
+        "isbn-9788427246348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e900453b6140f6a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ebed23da425f7cdb",
+  "origen": "copilot-web"
 }

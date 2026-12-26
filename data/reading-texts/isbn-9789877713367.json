@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes leen ensayo breve sobre el malestar contemporáneo encuentran en El malestar en la cultura del soglo XXI un texto de 164 páginas firmado por Gabriela Dueñas. Homo Sapiens Argentina lo publica en castellano.",
+      "texto": "Se recomienda a lectores adultos de ensayo psicológico que cuestionan explicaciones solo individuales del malestar. Gabriela Dueñas lee patologías de época como señales de un orden social que produce sufrimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De 164 páginas y encuadernación en tapa blanda, El malestar en la cultura del soglo XXI solo figura en esa edición de Homo Sapiens Argentina. No constan alternativas digitales ni de audio en los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Competencia, rendimiento constante y desvinculación afectan a la subjetividad y a la medicalización de infancia y adolescencia. El enfoque cruza psicoanálisis, epidemiología crítica y derechos humanos hacia salud mental comunitaria.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La salud mental bajo el capitalismo habla de epidemia de sufrimiento psíquico en sociedades capitalistas contemporáneas. El malestar en la cultura del soglo XXI añade medicalización infantil y ética del cuidado colectivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388385438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "361f01c5561216f3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7fe523bfc9b832f8",
+  "origen": "meta-web"
 }

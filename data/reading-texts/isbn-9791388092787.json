@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el desarrollo de la inteligencia artificial general y sus implicaciones científicas y económicas. El enfoque periodístico encaja con quienes buscan comprender la carrera tecnológica, más que con quienes necesitan un manual de programación o una guía de uso de herramientas digitales.",
+      "texto": "Interesa a lectores de crónica tecnológica que siguen la carrera de un billón de dólares por la inteligencia artificial general. Kevin Roose usa más de 150 entrevistas en OpenAI, Anthropic y Google DeepMind.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Laboratorios donde modelos aprendieron a hablar, razonar y programar se cruzan con despachos de la Casa Blanca y luchas de Silicon Valley. Curar enfermedades y crisis climática conviven con temor a la existencia humana.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 432 páginas de ensayo periodístico en castellano. Por su extensión, permite distribuir la lectura en varias sesiones, anotar cuestiones relacionadas con la evolución tecnológica y recuperar argumentos para contrastarlos durante la lectura de otras obras sobre inteligencia artificial.",
+      "modulo": "lecturas_afines",
+      "texto": "La era de la extracción, de Tim Wu, acusa a plataformas tecnológicas de apropiarse de riqueza prometida. La impunidad del poder, de Valentí Puigmartí, va del acero al silicio desde el 11-S.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413619460",
+        "isbn-9788409956500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4e94a412ec76fb6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "818e24280c44552b",
+  "origen": "meta-web",
+  "encargo": 2
 }

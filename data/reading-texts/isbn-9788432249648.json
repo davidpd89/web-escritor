@@ -4,30 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan a Yasunari Kawabata en una edición breve, de 240 páginas. Quien prefiera romance, misterio o una trama de género claramente marcada encontrará aquí una propuesta distinta, centrada en el autor y en esa línea editorial.",
+      "texto": "El reencuentro de antiguos amantes en Kioto interesa a lectores de narrativa psicológica sobre nostalgia y relaciones destructivas. Yasunari Kawabata presenta a Oki Toshio, que busca a Otoko durante el Año Nuevo y encuentra una situación alterada por la presencia de Keiko. La novela relaciona el deseo, la venganza y el paso del tiempo con una mirada melancólica sobre la belleza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Seix Barral es la opción en papel para leer y conservar en casa, con 240 páginas manejables para llevar encima. En Kindle, el mismo título se lee en el móvil o en el lector electrónico sin cargar con el ejemplar físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Oki Toshio viaja a Kioto para escuchar las campanas de Año Nuevo y reencontrarse con Otoko, su antigua amante. Ella vive ahora con Keiko, una joven cuya intervención desencadena un conflicto de celos y venganza. La novela utiliza ese triángulo afectivo para explorar cómo los vínculos pasados pueden transformarse en fuerzas destructivas.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea) y con La casa de las bellas durmientes (Biblioteca Formentor), también de Yasunari Kawabata. Se parecen en autoría y en público adulto; se diferencian en el título concreto y en la colección que acompaña a cada edición.",
+      "texto": "Dientes de león también examina el amor y sus posibles efectos dolorosos, pero concentra el conflicto en una enfermedad y una conversación familiar. La casa de las bellas durmientes desarrolla una meditación más inquietante sobre sexualidad y muerte. Lo bello y lo triste construye su tensión mediante el regreso de un antiguo amante y la aparición de deseos de venganza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432251368",
@@ -37,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6039a93bbe1db4a8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f3f7d126a669b82",
+  "origen": "copilot-web"
 }

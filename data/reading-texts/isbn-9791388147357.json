@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Khalil Gibran firma El profeta (Best Seller | Ficción) en Penguin Bolsillo, con 152 páginas. La ficha lo sitúa entre poesía, religión y espiritualidad y filosofía. Esa mezcla lo distingue de una novela narrativa al uso pese a la mención Ficción del título.",
+      "texto": "Interesa a lectores de clásicos breves de sabiduría que quieren veintiséis ensayos poéticos en 152 páginas. Almustafá, tras doce años en Orfalese, conversa antes de tomar el barco a casa.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El profeta (Best Seller | Ficción), de Khalil Gibran, está en tapa dura, tapa blanda y audiolibro. Penguin Bolsillo firma la edición de bolsillo de 152 páginas en castellano. El audiolibro es la opción escuchada frente a las dos encuadernaciones impresas.",
+      "modulo": "esta_edicion",
+      "texto": "Libro de bolsillo de Penguin Bolsillo en traducción de Blanca González Villegas. Traducido a más de cincuenta idiomas, se presenta como tratado humanista, trascendente y poético del siglo XX.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Amor, trabajo, alegría, Dios, amistad, crimen y belleza se suceden en conversación con un grupo. Cada tema recibe un ensayo breve, no un sistema cerrado de autoayuda.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Siddhartha sigue la búsqueda de un hombre por sentido, verdad y paz interior en viaje espiritual. El profeta detiene a Almustafá en Orfalese para responder por temas, del amor al crimen.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789358483031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ec79cf31e4d82b0",
+  "encargo": 2,
+  "fuente_hash": "0d312b569f989e0c",
   "origen": "meta-web"
 }

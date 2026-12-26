@@ -4,37 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un cómic de aventuras de Minecraft. Minecraft. Diario de un aldeano pringao. Cómic 12: A la caza de la bruja, de Cube Kid, tiene 48 páginas, así que no encaja con quien busca una novela larga sin viñetas.",
+      "texto": "El cómic 12 de Diario de un aldeano pringao interesa a lectores infantiles que siguen las aventuras temporales de Pánfilo y Bagel. Ambos han retrocedido veinte años y buscan a la bruja Gwendoline para regresar al presente. La historia utiliza los cambios del mundo conocido para introducir sorpresas y dificultades en su regreso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 48 páginas se hojean y se guardan como álbum para releer o regalar. En Kindle, el mismo cómic se lleva en el móvil o la tableta sin cargar el ejemplar impreso.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Minecraft. Diario de un aldeano pringao. Cómic 11: La guarida de la Entidad, también de Cube Kid y de la misma serie, mientras este volumen se identifica en su título como el número 12.",
+      "texto": "Minecraft. Diario de un aldeano pringao. Cómic 13 continúa la búsqueda de Pánfilo y Bagel desde la perspectiva de Blurp y Biscote, que atraviesan un portal temporal. Minecraft. Diario de un aldeano pringao. Cómic 11 se centra en el rescate de un dragón secuestrado. A la caza de la bruja desarrolla el problema de regresar al presente desde un pasado transformado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788408312208",
         "isbn-9788408308997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35456a00b4f69ea6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ef0bb3b16942b402",
+  "origen": "copilot-web"
 }

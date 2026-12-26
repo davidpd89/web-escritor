@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wolfgang Amadè Mozart es el personaje del n.º 5 de Personajes del Arte Real, en un volumen de 140 páginas de Ignacio Méndez-Trelles Díaz. Editorial Masonica.es lo incluye en ensayo y lo publica en castellano en tapa blanda.",
+      "texto": "El lector recomendado se interesa por Mozart y su vivencia masónica. Este quinto volumen de Personajes del Arte Real analiza en 140 páginas su paso de Aprendiz a Maestro y el simbolismo ritual de La flauta mágica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Editorial Masonica.es, volumen quinto de la serie Personajes del Arte Real. Su rasgo es el enfoque biográfico y documental sobre correspondencia íntima y socorro mutuo con hermanos como Michael Puchberg.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sitúa a Mozart entre el absolutismo decadente y las luces de la Ilustración, sometido al Antiguo Régimen. Lee su emancipación artística y los ideales de libertad, igualdad y fraternidad en los talleres vieneses y en su música.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas Masónico Universal: Una cartografía histórica y simbólica: 4 (LIBROS PRÁCTICOS), también de Ignacio Méndez-Trelles Díaz, amplía el foco masónico más allá de un solo personaje como Wolfgang Amadè Mozart. Enciclopedia de los ritos masónicos: Historia, estructura y simbolismo de 162 sistemas rituales: 4 (LIBROS PRÁCTICOS) trata ritos y grados, frente a este volumen breve de 140 páginas centrado en Mozart.",
+      "texto": "Atlas Masónico Universal recorre ritos, símbolos e instituciones de toda la francmasonería. Este volumen baja a una sola vida, la de Mozart entre 1756 y 1791, y a cómo su masonería se codifica en partituras.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388300356",
-        "isbn-9791388300387"
+        "isbn-9791388300356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "223e0e4c86deedd9",
+  "encargo": 2,
+  "fuente_hash": "a4c6bd31cef2832f",
   "origen": "meta-web"
 }

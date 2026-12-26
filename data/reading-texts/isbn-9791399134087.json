@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leo Zelada reúne piezas breves de 130 páginas pensadas para quienes leen selecciones corales de verso y prosa breve. La presencia simultánea de poesía y narrativa la acerca a lectores interesados en el cruce de registros más que en una novela lineal.",
+      "texto": "Los aficionados a las antologías que combinan poesía y narrativa tienen aquí una recopilación preparada por Leo Zelada. Su trayectoria comprende tanto la escritura de poemarios, entre ellos Transpoética y Minimal Poética, como la creación novelística.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "titulo",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aebius edita el ejemplar en Tapa blanda, en castellano, con 130 páginas y fecha de publicación 2026-11-03. El catálogo recoge únicamente esta edición impresa bajo el ISBN 9791399134087.",
+      "modulo": "encaje_documentado",
+      "texto": "La convivencia de poesía y narrativa permite alternar dos formas de expresión literaria dentro del mismo volumen. Su extensión de 130 páginas favorece una lectura repartida en sesiones breves, con pausas entre las distintas composiciones.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "idioma",
+        "titulo",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "otros_papeles",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Leo Zelada figura como compilador de la entrega correspondiente a 2026. Su responsabilidad en el volumen es la recopilación literaria, una labor que se distingue de la autoría individual de sus poemarios, como El camino del dragón.",
+      "evidencias": [
+        "titulo",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en el formato antológico con En un mundo raro: Antología de voces LGTBIQ+ en español, aunque aquí el foco recae en la curaduría de Leo Zelada frente a ese repertorio coral. Respecto a Palabras en Sinfonía: Casi Poesía y Relatos, mantiene la mezcla de poema y relato con un marco de compilación anual.",
+      "texto": "Cuentos y poemas para un año cualquiera comparte la combinación de composiciones poéticas y narrativas. Su organización gira alrededor de un año, mientras Antología Mundial de poesía y narrativa reúne ambos géneros bajo la labor recopiladora de Leo Zelada.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788412862225",
-        "isbn-9798397217422"
+        "isbn-9791387883447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "783e3027434dc0e0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f27dc2e051311465",
+  "origen": "chatgpt-web"
 }

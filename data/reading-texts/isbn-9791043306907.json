@@ -1,32 +1,49 @@
 {
   "id": "isbn-9791043306907",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yuma Midori continúa aquí la serie Shojo - La novia maldita, y el título lo identifica como el n.º 9. Quien sigue a la novia maldita y al cazador de demonios necesita los tomos anteriores para situar este punto de la historia.",
+      "texto": "Noveno volumen de 11, desde 10 años, para lectoras de romance medieval con demonios. Nanao vuelve al otro lado de la Barrera de los Cinco Elementos, más preparada y con aliado inesperado.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 10 años, con demonios espeluznantes, acción y dulces escenas de amor en romance medieval. La expulsión tras la Barrera de los Cinco Elementos puede inquietar a quien tema separaciones y monstruos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nanao es expulsada de nuevo tras la Barrera de los Cinco Elementos, donde campan demonios espeluznantes, pero llega más preparada y con un aliado inesperado. Yuma Midori mantiene romance medieval y escenas de amor; traduce Daruma Daruma.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La novia maldita y el cazador de demonios, 8 (Shojo - La novia maldita), este volumen avanza un paso en la misma serie de Yuma Midori. La novia maldita y el cazador de demonios, 10 (Shojo - La novia maldita) marca la continuación inmediata, así que el orden manda más que el parecido temático.",
+      "texto": "La novia maldita y el cazador de demonios, 8 profundiza poderes ocultos mientras Yakô prepara batalla necesitando a su esposa. El noveno separa a Nanao tras la Barrera y le da un aliado inesperado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791043306747",
-        "isbn-9791043309847"
+        "isbn-9791043306747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8a90eebc6f2e055",
+  "encargo": 2,
+  "fuente_hash": "a99e51f30985deab",
   "origen": "meta-web"
 }

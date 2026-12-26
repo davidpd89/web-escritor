@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colleen Hoover abre con Hopeless. Tocando el cielo una secuencia identificada en el título con el número 1. Son 416 páginas de romance juvenil vinculadas a Romper el círculo por la mención de autoría.",
+      "texto": "Lectores juveniles empiezan Hopeless con Sky, de diecisiete años y sin sentimientos románticos previos. Dean Holder, chico malo ingenioso y sensible, sabe de ella más de lo que sospecha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta publica Hopeless. Tocando el cielo: Por la autora de Romper el círculo: 1 en tapa blanda. La edición suma 416 páginas y no registra Kindle ni audiolibro.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Layla: Por la autora de Romper el círculo, de Colleen Hoover, comparte la referencia a Romper el círculo, pero no lleva el número 1 de Hopeless. Tocando el cielo. Primer amor (Heart Bones) (Bestseller), también de Colleen Hoover, nombra un primer amor frente al cielo del título principal.",
+      "texto": "Primer amor presenta almas gemelas y primer amor sin serie anunciada en su presentación. Hopeless. Tocando el cielo es primer volumen de Hopeless: Sky conoce a Dean, surge química innegable y la verdad abre abismos oscuros del pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319375",
         "isbn-9788408319733"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: repite otro bloque",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
-  "fuente_hash": "6644215ed64ba3c4",
+  "encargo": 2,
+  "fuente_hash": "2ab71d9d50862ee8",
   "origen": "meta-web"
 }

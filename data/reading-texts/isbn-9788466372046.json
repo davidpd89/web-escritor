@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un romance en castellano de André Aciman dentro de la colección Best Seller | Ficción. Llámame por tu nombre (Best Seller | Ficción) se mueve en narrativa contemporánea y tiene 280 páginas, por lo que no encaja con quien quiere una historia larga o coral.",
+      "texto": "Primero de dos para lectores de romance de verano en costa de Italia, años ochenta. André Aciman recibe en casa de Elio a Oliver, joven escritor norteamericano que excita su imaginación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tradición familiar de alojar estudiantes o creadores que ayudan a catedrático crea proximidad diaria. Obsesión, miedo, fascinación y deseo intensifican pasión entre Elio y Oliver durante semanas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 280 páginas lo hacen manejable para llevar y para regalo en formato bolsillo de Penguin Bolsillo. En Kindle se lee completo en el móvil y permite subrayar sin añadir peso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Encuéntrame (Literaturas), de André Aciman, comparte autor y tono sentimental pero Llámame por tu nombre (Best Seller | Ficción) es la entrega que inicia ese universo. Frente a Idilio (Literaturas), de André Aciman, coincide en autoría y en el foco romántico, aunque cada uno plantea una relación distinta.",
+      "texto": "Encuéntrame continúa años después, con Elio como pianista a punto de mudarse a París y Oliver como profesor y padre que quizá vuelva a Europa. Llámame por tu nombre se queda en el primer verano en la costa de Italia, cuando Oliver llega como huésped y despierta obsesión y deseo en Elio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420439402",
-        "isbn-9788420476902",
-        "isbn-9791388287121"
+        "isbn-9788420439402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "490f21b703b7e514",
+  "encargo": 2,
+  "fuente_hash": "4db1813830750c8d",
   "origen": "meta-web"
 }

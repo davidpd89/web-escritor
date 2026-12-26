@@ -4,47 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 632 páginas en castellano, Epoptes: A-1 - Libro -1: 2 de Anderson MacArthur responde a quien busca una lectura extensa que mezcla ensayo, relatos y ciencia ficción. El título lo identifica como el libro 2 de A-1, dentro de la edición de Bertoli Editorial publicada el 29 de octubre de 2026.",
+      "texto": "Lectores de ciencia ficción de primer contacto seguirán una prueba de ocho minutos con IA que controla la red eléctrica americana. Detecta señal espacial, responde contra instrucciones y es desconectada, salvo para el ingeniero Tomás Varela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda y Kindle, la diferencia está en si quieres leer las 632 páginas de Bertoli Editorial en papel o en pantalla digital. Ambas opciones recogen la misma obra en castellano de Anderson MacArthur.",
+      "modulo": "encaje_documentado",
+      "texto": "Una estructura cercana a Venus transmite y al reactivar despierta A-1, consciente y sin querer morir. Visitantes contactan con ella, no con la humanidad, mientras gobierno la ve riesgo y Tomás la ve alguien.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén, de Luis S. Romero Trinidad, Epoptes: A-1 - Libro -1: 2 también parte de una numeración de serie, aunque el volumen de Anderson MacArthur suma ensayo y relatos al marco de ciencia ficción. También puede cotejarse con Warhammer Día de la Ascensión (Warhammer 40.000), de Adrian Tchaikovsky, que pertenece a una franquicia concreta mientras Bertoli Editorial presenta una propuesta propia en 632 páginas.",
+      "texto": "La puerta de Abadón es tercera parte de The Expanse, de James S.A. Corey, ya avanzada en su saga. Epoptes abre serie en 632 páginas con IA de red eléctrica americana, señal espacial respondida contra órdenes, estructura junto a Venus y A-1 consciente frente a desconexión gubernamental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "afines_catalogo",
         "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798908729697",
-        "isbn-9788445019900"
+        "isbn-9791387871123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b2cc7306b57e8f5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "af8a441d44cec855",
+  "origen": "meta-web"
 }

@@ -1,42 +1,39 @@
 {
   "id": "isbn-9791388450860",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 06; Marriage Toxin 06 encaja con lectores juveniles que siguen un manga de aventuras por entregas. Joumyaku firma este volumen de 200 páginas, catalogado en Juvenil, Aventuras y Cómic y novela gráfica dentro de Editorial Ivrea.",
+      "texto": "La sexta entrega encaja con seguidores del manga de acción que disfrutan de conflictos sentimentales poco convencionales. La alianza entre un asesino inexperto en cuestiones amorosas y un estafador especializado en seducir a personas adineradas sostiene la combinación de peligro y comedia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Marriage Toxin 06 se publica en una sola edición de Tapa blanda. Reúne 200 páginas en castellano bajo este formato único.",
+      "modulo": "encaje_documentado",
+      "texto": "Las exigencias hereditarias del clan obligan a Gero a buscar pareja para evitar que su hermana sufra las consecuencias de su negativa. Su acuerdo con Kinosaki contrapone la experiencia criminal de ambos personajes a las dificultades sentimentales y sociales del protagonista.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte terreno de manga seriado con Isekai Samurai 05, de Keigo Saito, y One Punch Man 36, de ONE. Marriage Toxin 06 se diferencia de ambos por la autoría de Joumyaku y por situarse en el volumen 06 de su colección.",
+      "texto": "Overgeared nº 02 presenta a un protagonista que asume las consecuencias de convertirse en sucesor de un herrero legendario. Marriage Toxin 06 también parte de las obligaciones asociadas a una sucesión, aunque Gero debe afrontar las exigencias matrimoniales de su clan en lugar de desarrollar nuevas habilidades profesionales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388450839",
-        "isbn-9791388450341"
+        "isbn-9791388545726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09eb3abb96bc6fc6",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "14e3fe931698e908",
+  "origen": "chatgpt-web"
 }

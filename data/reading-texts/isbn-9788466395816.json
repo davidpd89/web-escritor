@@ -4,56 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday), de John Green, pertenece al romance juvenil. Su orientación combina las relaciones sentimentales con la narrativa juvenil contemporánea, mientras que la denominación Black Friday identifica una edición vinculada a una campaña editorial concreta.",
+      "texto": "Desde los 12 años, interesa a quienes buscan una historia de amor adolescente con preguntas sobre la existencia. Hazel y Gus comparten el deseo de aprovechar su tiempo y realizar proyectos personales, con una perspectiva que combina la ironía y la reflexión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El cáncer que padecen Hazel y Gus ocupa un lugar central en una novela recomendada a partir de los 12 años. La enfermedad grave, la incertidumbre ante el futuro y la posibilidad de morir son asuntos que pueden resultar delicados para lectores sensibles a estas experiencias.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El viaje a Amsterdam introduce una búsqueda literaria dentro de la historia sentimental de los protagonistas. El encuentro que Hazel desea mantener con su escritor favorito sirve para plantear preguntas sobre las respuestas que esperamos encontrar en los libros y en otras personas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La denominación edición limitada · Black Friday distingue Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) de otras publicaciones de la obra de John Green. Penguin Bolsillo la presenta como libro de bolsillo de 304 páginas, en castellano, con fecha editorial de octubre de 2026. Su ISBN específico es 9788466395816.",
+      "texto": "La versión castellana cuenta con traducción de Noemí Sobregués Arias y se presenta en una edición limitada vinculada a Black Friday. Publicada el 1 de octubre de 2026, conserva el formato compacto de bolsillo en un volumen de 304 páginas.",
       "evidencias": [
+        "traduccion",
         "titulo",
-        "autores",
         "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) se presenta en tapa blanda, con encuadernación de libro de bolsillo. La edición de Penguin Bolsillo conserva una extensión de 304 páginas y pertenece a una publicación identificada expresamente como edición limitada dentro de la campaña Black Friday.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El teorema Katherine comparte con Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) la autoría de John Green y el tratamiento del romance juvenil. La diferencia está en su presentación: El teorema Katherine incorpora una referencia matemática y el nombre Katherine, mientras que Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) identifica una publicación vinculada a una campaña editorial específica.",
+      "texto": "Un final, de Hollywood comparte la exploración de los vínculos amorosos a través de sus protagonistas. Bajo la misma estrella distingue su recorrido sentimental por la presencia de la enfermedad y por el contraste entre los deseos adolescentes y la incertidumbre vital.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415594314"
+        "isbn-9788419514295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96c4d27669b537cf",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "465c36cfa21a778e",
+  "origen": "chatgpt-web"
 }

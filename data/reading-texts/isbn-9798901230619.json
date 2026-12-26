@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edith Leapyear es la niña fugitiva que da título a la aventura infantil de Kate DiCamillo. La historia se presenta contada por ella misma, un dato que orienta sobre la voz narrativa. Son 240 páginas, una novela infantil ya con recorrido para lectores autónomos.",
+      "texto": "Entre los 9 y los 12 años, la historia de Edith Leapyear interesa a lectores de aventuras con protagonistas rebeldes. La niña relata su propia huida de un hogar para menores y sus intentos de reparar injusticias. El humor convive con situaciones difíciles, como el abandono y el encarcelamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vintage Espanol publica esta historia de Edith Leapyear en tapa blanda. Son 240 páginas, sin otro formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "Edith Leapyear narra sus peripecias en primera persona a lo largo de 240 páginas, recomendadas de 9 a 12 años. La historia incorpora una mula, un bufón, lobos y objetos extraordinarios dentro de una aventura con humor. El relato también aborda la vida en un hogar para niñas abandonadas y una estancia en prisión.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las marionetas del Capitán Spelhorst y La Verdadera Historia de la Niña Fugitiva Edith Leapyear utilizan personajes poco habituales para construir aventuras. El primero reúne cinco marionetas, entre ellas una loba y un rey; el segundo sigue a una niña fugitiva acompañada por encuentros y objetos inesperados. La historia de Edith añade una búsqueda de justicia narrada por la propia protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387748425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa2d5598a865181c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "60957b1c7b47d38a",
+  "origen": "copilot-web"
 }

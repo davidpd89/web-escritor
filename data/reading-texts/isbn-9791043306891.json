@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Masakuni Igarashi llega al tomo que el título identifica como el n.º 7 de Sintonía del corazón a medianoche. Pika Ediciones lo clasifica como cómic juvenil con romance y aventuras.",
+      "texto": "El séptimo tomo de Sintonía del corazón a medianoche continúa la comedia romántica del club de radio escolar. Se recomienda a lectores juveniles que ya siguen las relaciones entre sus cinco protagonistas. Las vacaciones en la playa mantienen el tono humorístico y sentimental de la serie, previsto para mayores de 12 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sintonía del corazón a medianoche, 7, de Masakuni Igarashi, aparece en tapa dura de Pika Ediciones con 192 páginas. Está fechado el 16 de julio de 2026 y su ISBN es 9791043306891. No se listan tapa blanda, Kindle ni audiolibro para este tomo 7.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, este manga combina humor romántico, relaciones adolescentes y vacaciones en la playa. Las aspiraciones de cuatro chicas que quieren trabajar con su voz se entrelazan con la convivencia del club de radioaficionados. Los sentimientos amorosos y las diferencias de personalidad constituyen el principal contenido emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las vacaciones junto al mar sirven de escenario a la continuación de las relaciones del grupo de radioaficionados. La historia combina los proyectos de cuatro aspirantes a profesionales de la voz con la intervención de un compañero especialmente disciplinado. El interés narrativo está en la convivencia y los vínculos románticos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sintonía del corazón a medianoche, 6 precede a este tomo de Masakuni Igarashi, y Sintonía del corazón a medianoche, 8 lo continúa. Sintonía del corazón a medianoche, 9 ya anuncia al club de radioaficionados y una lectura teatral, un paso más adelante en la serie.",
+      "texto": "Sintonía del corazón a medianoche, 6 comparte protagonistas y escenario veraniego, por lo que constituye la lectura inmediatamente anterior. Sintonía del corazón a medianoche, 8 prolonga la comedia romántica e incorpora la búsqueda de una locutora misteriosa. El séptimo volumen ocupa el tramo intermedio de esa continuidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791043306754",
-        "isbn-9791043309656",
-        "isbn-9791043309663"
+        "isbn-9791043309656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b0b51b537a27afa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a7f942753923522b",
+  "origen": "copilot-web"
 }

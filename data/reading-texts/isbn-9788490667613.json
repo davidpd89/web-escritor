@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea que buscan una obra breve acompañada de ilustraciones. Sus 80 páginas ofrecen una experiencia distinta de la lectura de una novela extensa o de un libro dedicado exclusivamente a las artes visuales.",
+      "texto": "Quienes prefieren relatos breves sobre la dificultad de establecer vínculos afectivos encontrarán aquí una historia centrada en la soledad. Tony Takitani crece entre el aislamiento escolar y las ausencias de su padre músico, hasta que un encuentro sentimental modifica su existencia cotidiana.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición incorpora ilustraciones de Ignasi Font al relato de Haruki Murakami. Editorial Planeta publicó el volumen en castellano el 29 de octubre de 2019, con 80 páginas y encuadernación en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La independencia profesional del protagonista contrasta con su escasa experiencia afectiva. El encuentro con una empleada de una editorial aficionada a los vestidos introduce una relación personal en una vida acostumbrada al aislamiento y permite explorar la necesidad humana de compañía.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad y sus muros inciertos comparte la preocupación por los límites que separan a una persona del mundo que habita. Frente a la imagen de las murallas y la posibilidad de franquearlas, Tony Takitani desarrolla esa cuestión mediante el aislamiento cotidiano de un profesional y sus relaciones afectivas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 80 páginas de esta edición ilustrada durante su conservación y manipulación. Su extensión permite leer el relato en pocas sesiones y la presentación física resulta adecuada para quienes desean conservar el trabajo gráfico de Ignasi Font.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078337"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: empieza con una fórmula gastada («La edición en»): abre con el dato propio de este libro",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "915ad1826868fa28",
+  "encargo": 2,
+  "fuente_hash": "6e5e97729fc0b173",
   "origen": "chatgpt-web"
 }

@@ -4,47 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Turpín da nombre a La biblioteca de Turpín, el cómic y novela gráfica de MAX publicado por Brufalo en la Cupula el 2024-05-30. Quien sigue la obra gráfica de MAX en castellano tiene aquí un título centrado en Turpín y en una biblioteca, no una novela en prosa.",
+      "texto": "Nueva generación de lectores infantiles entra con Óscar y Cris en la biblioteca de Turpín, inventor de tinta mágica. Las historias impresas con ella se hacen realidad y hay que buscar la fórmula perdida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "MAX aparece en tapa dura con La biblioteca de Turpín: Brufalo en la Cupula lo edita en castellano con 88 páginas, dentro de cómic y novela gráfica. La ficha de edición dice Tapa dura · Brufalo en la Cupula, con fecha 2024-05-30. Quien busque tapa blanda, Kindle o audiolibro no tiene esas opciones entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Perro negro gigante, caserón alquilado y extranjero enigmático abren el misterio vecinal. Dentro, cada volumen es incógnita: El hombre invisible, Alicia en el País de las Maravillas o Sherlock Holmes.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "categorias",
-        "edicion",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bardín el superrealista: ED. 30o aniversario (Novela grafica) también es de MAX y se presenta como novela gráfica, como La biblioteca de Turpín. La diferencia visible está en el personaje del título, Bardín frente a Turpín, y en que Bardín el superrealista: ED. 30o aniversario (Novela grafica) se anuncia como edición de aniversario.",
+      "texto": "Peter Pank: Edición Integral es parodia punk adulta del underground de los ochenta. La biblioteca de Turpín se dirige en cambio a niños que se meten en libros clásicos con Óscar y Cris.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410264625"
+        "isbn-9788410264809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f7e3cfb5d859c2e",
+  "encargo": 2,
+  "fuente_hash": "8a8a574d3ed9cc91",
   "origen": "meta-web"
 }

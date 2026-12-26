@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Enola Holmes 5 - El caso del pictograma (Ficción juvenil), de Nancy Springer, encaja con lectores que buscan misterio y aventura con marco de novela histórica y protagonista juvenil que resuelve casos. Sus 192 páginas en formato de investigación cerrada no encajan con quien evita las series o prefiere thriller sin componente juvenil.",
+      "texto": "A partir de 9 años, seguidores de Enola Holmes llegan al quinto caso de seis de la serie. La secuestrada es la señora Tupper, su casera medio sorda, y la investigación conecta con la enfermera Florence Nightingale.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 192 páginas resisten mejor el traslado en mochila y la relectura dentro de la saga; en tapa blanda mantiene el formato de la edición de Molino. En Kindle se lleva completo en el móvil y permite retomar la investigación sin cargar con el libro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Enola regresa a casa y halla desaparecida a la señora Tupper, en un misterio indicado a partir de 9 años. El secuestro de una figura casi familiar y la ausencia de su madre aportan la parte más delicada del caso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El pictograma da título a una investigación movida por quién secuestró a la señora Tupper y por qué. Sherlock aparece como hermano con quien Enola discute a menudo, sin desplazarla del centro del caso.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y serie con Las aventuras de Enola Holmes 1 - El caso del marqués desaparecido (Ficción juvenil) y con Las aventuras de Enola Holmes 3 - El caso de los extraños ramos de flores (Ficción juvenil), por lo que repite estructura de caso y ambientación histórica. El título lo identifica como el n.º 5, así que avanza más en la continuidad que el n.º 1 y ofrece otro misterio independiente respecto al n.º 3.",
+      "texto": "Las aventuras de Enola Holmes 1 presenta el inicio de la serie con el marqués desaparecido, frente a este quinto caso centrado en la señora Tupper. Las aventuras de Enola Holmes 3 gira en torno a extraños ramos de flores, otro enigma concreto para la hermana menor de Sherlock.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788427214613",
@@ -38,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1029572af6e19700",
+  "encargo": 2,
+  "fuente_hash": "4e386bd67fc0f9c4",
   "origen": "meta-web"
 }

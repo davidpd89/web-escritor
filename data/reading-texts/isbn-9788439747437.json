@@ -4,50 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una novela de memoria sobre la vejez y la culpa hallan aquí un relato centrado en un anciano aislado en Lisboa. António Lobo Antunes sigue a este empresario de éxito mientras observa el otro lado del Tajo y recuerda a la hija no reconocida que abandonó. El peso de los errores pasados y la cercanía de la muerte marcan el tono del libro.",
+      "texto": "La memoria de un anciano ante la muerte interesa a lectores de narrativa introspectiva y reflexión sobre la vejez. António Lobo Antunes construye la experiencia del protagonista alrededor de sus recuerdos familiares, los objetos de su habitación y el paisaje lisboeta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una ficción introspectiva de 264 páginas articula la propuesta de El tamaño del mundo dentro de la narrativa contemporánea. El contraste entre infancia y vejez, o entre éxito y miseria, sostiene el recorrido por los parques y jardines de su Lisboa natal. La mirada retrospectiva pesa más que la intriga externa.",
+      "texto": "La hija abandonada y las diferencias sociales que marcaron la relación con su madre introducen una dimensión moral en los recuerdos del protagonista. La evocación de los jardines de Lisboa y de la felicidad infantil contrasta con las consecuencias de sus decisiones adultas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Random House publica El tamaño del mundo en tapa blanda de 264 páginas y también cuenta con edición Kindle. La ficha señala la fecha de publicación del 2026-11-05 para esta edición en castellano. Elegir entre papel y lectura digital depende de si se prefiere el ejemplar impreso o el archivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Largo das Almas: Premio Jaén de Novela 2026, de Diego Doncel, El tamaño del mundo reduce el foco colectivo de la Lisboa dictatorial para concentrarse en la intimidad de un anciano. Con Después de treinta inviernos (Novela), de Gabriel R. Cañizares, comparte el peso de un pasado que condiciona el presente, aunque aquí la trama gira en torno a la paternidad no asumida y no a un regreso al pueblo.",
+      "texto": "Después de treinta inviernos comparte la presencia de un pasado que continúa condicionando la existencia del protagonista. En aquella novela, una tragedia permanece ligada al pueblo abandonado; en El tamaño del mundo, la proximidad de la muerte impulsa una revisión de los afectos y las responsabilidades familiares.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370205522",
         "isbn-9791388155512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b3703f73a7aaf20",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "53d104ef83f7fa52",
+  "origen": "chatgpt-web"
 }

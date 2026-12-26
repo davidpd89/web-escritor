@@ -4,30 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que ya leen a Alejandra Pizarnik o quieren entrar en su obra por un volumen de 120 páginas. El título anuncia otros poemas junto a La extracción de la piedra de locura, así que sirve para leer piezas sueltas y volver a ellas. Quien busque una novela o una biografía seguida encontrará poemas.",
+      "texto": "La extracción de la piedra de locura interesa a lectores de poesía que busquen una expresión intensa del afecto y la inquietud. Los versos de Alejandra Pizarnik aparecen asociados al amor, el miedo y una sensibilidad contradictoria. El comentario de A. P. de Mandiargues destaca esa convivencia de ternura y crueldad en su escritura.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se vende solo en tapa blanda, con 120 páginas de poesía de Alejandra Pizarnik. Es ligero para llevarlo encima, abrirlo por un poema concreto y subrayar versos sin cargar con un tomo grueso. Quien lo quiera para regalar o conservar debe contar con una cubierta flexible.",
+      "modulo": "encaje_documentado",
+      "texto": "La poesía de Pizarnik combina imágenes afectivas con una dimensión amenazante que altera las asociaciones habituales entre belleza y consuelo. A. P. de Mandiargues describe sus poemas mediante criaturas pequeñas que necesitan cuidados, pero también sangre. Esa lectura subraya la tensión entre delicadeza, violencia y deseo que caracteriza los versos comentados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa, de Alejandra Pizarnik, anuncia un alcance más amplio que este libro de poemas concreto. En esta noche, en este mundo (Poesía portátil) comparte autora y se presenta como poesía portátil.",
+      "texto": "En esta noche, en este mundo comparte la atención a la sensualidad y al intimismo de Pizarnik mediante una antología breve. Poesía completa permite ampliar el recorrido por su obra lírica. La extracción de la piedra de locura concentra la lectura en una selección de poemas acompañada por una valoración de A. P. de Mandiargues.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788439733423",
@@ -37,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "807a277bcce4a9a5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "35015a2b3a75e208",
+  "origen": "copilot-web"
 }

@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en las aventuras clásicas y la ciencia ficción. Su condición de adaptación y sus 96 páginas lo distinguen de las ediciones íntegras destinadas a quienes buscan una lectura más extensa.",
+      "texto": "Lectores desde 10 años de supervivencia e ingenio acompañan a Ciro Smith y cuatro náufragos con un perro en el Pacífico. Deben reconstruir la civilización desde cero mientras una fuerza invisible vigila.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura favorece la conservación del ejemplar durante las relecturas infantiles. Sus 96 páginas permiten incorporar el libro a una biblioteca familiar sin ocupar demasiado espacio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles) comparte colección y responsable de la adaptación con Susaeta - La isla misteriosa (Nuevos clásicos juveniles). Ambos acercan las aventuras clásicas al público joven, aunque sus títulos plantean escenarios diferentes: un recorrido alrededor del mundo frente a una isla.",
+      "modulo": "edad_y_formato",
+      "texto": "Cinco hombres, un perro y el ingeniero Ciro Smith reconstruyen la civilización tras naufragar en el Pacífico, en 96 páginas ilustradas por Livia Tarquín. Recomendado desde 10 años, en tapa dura de 20 por 21 centímetros de Nuevos clásicos juveniles. La fuerza invisible que vigila añade suspense a la supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles) corre desde Londres en 1872 por una apuesta. La isla misteriosa se detiene en cambio en una isla remota, a sobrevivir y reconstruir desde cero.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370342623"
@@ -38,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee34082ec76ce36b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "213e24b9821638c0",
+  "origen": "meta-web"
 }

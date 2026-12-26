@@ -4,16 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 8 años, diez relatos nuevos recuperan a villanos de Roald Dahl como la señorita Trunchbull o Slugworth. Son 464 páginas de maldades escritas por autores actuales, entre ellos Sara Pascoe y Sharna Jackson.",
+      "texto": "Desde los 9 años, esta colección interesa a lectores que conocen a los villanos de Roald Dahl y disfrutan de sus fechorías. Diez relatos nuevos recuperan personajes como la señorita Trunchbull, Slugworth y los enemigos del famoso zorro. Las historias utilizan el humor cruel, los castigos desmesurados y las trampas como principales recursos narrativos.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 9 años, los diez relatos permiten leer por separado nuevas historias de los antagonistas de Roald Dahl. El volumen reúne 464 páginas, una extensión considerable para esa franja de edad, pero distribuida entre narraciones independientes. La traducción es de Mariola Cortés-Cros y también existen formatos Kindle y audiolibro.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos reúne la obra cuentística de Roald Dahl bajo su nombre. Este volumen, en cambio, encarga diez historias nuevas a otros autores para que Trunchbull, Boggis, Bunce y Bean vuelvan a tramar planes.",
+      "texto": "Cuentos completos comparte con esta colección la estructura de relatos breves vinculados a Roald Dahl, pero reúne textos del propio escritor, incluidos algunos inéditos en español. La terrible señorita Trunchbull y otros relatos de maldades y villanos presenta historias nuevas de otros autores, centradas en personajes como Slugworth y la temida directora escolar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69ad30024af1a064",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e2db27eaac0d7fd9",
+  "origen": "copilot-web"
 }

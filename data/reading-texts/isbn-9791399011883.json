@@ -1,29 +1,39 @@
 {
   "id": "isbn-9791399011883",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de relatos de viajes y reflexiones culturales; puede no resultar atractivo para niños o para quienes buscan ficción. La edición en tapa blanda sugiere un formato cómodo para la lectura prolongada.",
+      "texto": "El Noroeste murciano proporciona el territorio de este libro para lectores de viajes contemplativos y escritura autobiográfica. Antonio Moreno combina descripciones del paisaje con recuerdos y reflexiones personales. La atención a una geografía delimitada permite desarrollar una experiencia de permanencia y observación, distinta del recorrido turístico por numerosos destinos.",
       "evidencias": [
-        "categorias",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La comarca del Noroeste murciano aparece como un espacio físico y también como lugar de reflexión interior. Antonio Moreno relaciona la observación de paisajes y objetos con recuerdos que surgen durante la contemplación. El texto contrapone la experiencia directa de un territorio concreto con la percepción fragmentada del espacio asociada a las tecnologías digitales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al igual que \"Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor)\" de Antonio Moreno, \"Pais del noroeste\" es un texto de no ficción del mismo autor que explora territorio, pero el primero se centra en una región asturiana y en formato de cuaderno, mientras que el segundo ofrece una visión más amplia del noroeste. También guarda relación con \"Alessandro Volta (1745-1827): El triunfo de la electricidad (Divulgación Científica)\" de Antonio Moreno por compartir el enfoque de divulgación, aunque el tema pasa de viajes a biografía científica, lo que marca una diferencia clara de contenido.",
+      "texto": "Ruta del alba comparte la observación detenida del paisaje y la relación entre memoria y territorio, pero se desarrolla durante una estancia en Puerto de Vega, Asturias. Paisajes del camino también presta atención a la mirada del caminante. Pais del noroeste concentra esa experiencia en una comarca murciana y utiliza sus lugares como punto de partida para la introspección.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388381362",
-        "isbn-9791387941017"
+        "isbn-9788419969415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38a30d375371a54e",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "encargo": 2,
+  "fuente_hash": "33d5209ffa7f614c",
+  "origen": "copilot-web"
 }

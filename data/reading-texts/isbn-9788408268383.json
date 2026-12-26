@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa juvenil que ya leyeron el primer Bad Ash y quieren seguir con Alina Not. No encaja con quien evita las sagas, porque el título lo identifica como el n.º 2.",
+      "texto": "Sin miedo es la segunda entrega de Bad Ash y continúa el conflicto amoroso de Ashley Bennet y Cameron Parker. Interesa a quienes han leído Saltan chispas y quieren conocer las consecuencias del acuerdo que cambió sus relaciones en el instituto. Ashley parece alcanzar sus objetivos, pero Cameron descubre que conseguir lo deseado también puede implicar pérdidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 432 páginas se manejan bien para lecturas largas en casa o en transporte. En Kindle, de Booket, pesa menos y permite continuar la serie sin acumular tomos en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Bad Ash 2. Sin miedo desarrolla las consecuencias de una estrategia sentimental que termina enfrentando intereses personales. Ashley se encuentra cerca de cumplir sus expectativas amorosas, mientras Cameron debe asumir el coste de sus decisiones. El conflicto principal consiste en elegir entre conservar una amistad importante o aceptar unos sentimientos que complican los planes iniciales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bad Ash 1. Saltan chispas (Ficción), de Alina Not, comparte autora y romance juvenil, pero aquel abre la historia. Frente a Bad Ash 3. Respira (Novela), también de Alina Not, mantiene editorial Booket y tono de narrativa juvenil y continúa el arco después de Sin miedo.",
+      "texto": "Bad Ash 3. Respira continúa las consecuencias sentimentales de Sin miedo y completa la primera trilogía. La segunda novela plantea la elección entre amistad y amor después del acuerdo de Ashley y Cameron; la tercera profundiza en las rupturas, la autoestima y la responsabilidad afectiva. El conflicto pasa de decidir qué relación conservar a aprender a vivir con las decisiones tomadas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408243274",
         "isbn-9788408268390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ac9e7e65ab1d533",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5b06ac61b83cab76",
+  "origen": "copilot-web"
 }

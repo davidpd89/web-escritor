@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Candace Carrothers y Dainty Books reúnen a Ganso y Nube en 43 páginas infantiles. Probemos Algo Nuevo orienta la historia hacia probar algo distinto, dentro de infantil y autoayuda según Dainty Books.",
+      "texto": "De 2 a 6 años, encaja con peques reacios a probar comidas o actividades y con familias que leen antes de dormir. Tercer título de Ganso y Nube, con 43 páginas firmadas por Candace Carrothers y Dainty Books.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Sirve para conversar en voz alta sobre el temor inicial al agua y a los cambios cotidianos. Las ilustraciones de Adrienne Brown permiten ir desgranando cada paso de Ganso junto a Nube.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre 2 y 6 años resulta cómodo por sus 43 páginas, 141 g y tapa blanda cuadrada de 21,59 × 21,59 cm. Es un álbum breve de una sola sesión, sin tramos largos de texto.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Ganso y Nube: La Semilla Misteriosa, de Candace Carrothers y Dainty Books, repite pareja protagonista con una semilla como centro. Ganso y Nube: Probemos Algo Nuevo desplaza el asunto a probar algo nuevo en 43 páginas.",
+      "texto": "Con Ganso y Nube: La Semilla Misteriosa comparte personajes y tono afectivo, aunque este episodio se centra en el rechazo a nadar. Frente a Ganso y Nube, amplía el arco de superación en torno a un reto concreto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781738633531",
@@ -28,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7a19291dd244369",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3c32499ea458e412",
+  "origen": "gemini-web"
 }

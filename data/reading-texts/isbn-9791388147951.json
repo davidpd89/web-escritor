@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen la trilogía de Veronica Roth y quieren cerrar el arco de ciencia ficción y romance que indica la editorial. No encaja con quien no ha leído los anteriores y busca una historia independiente.",
+      "texto": "Tercer volumen para quienes vienen de Insurgente y quieren ver qué hay más allá de los límites conocidos por Tris. La sociedad de facciones ya está fracturada por violencia, poder y traición.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Con 496 páginas, ocupa más en la estantería y exige marcapáginas para una lectura larga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Valor, lealtad, sacrificio y amor se ponen a prueba en elecciones imposibles fuera del mundo de Tris. La edad recomendada es a partir de 14 años para 496 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 3, por lo que frente a Divergente 1 - Divergente (Best Seller | Ficción) supone el cierre y no el inicio. Frente a Divergente (estuche con: Divergente | Insurgente | Leal | Cuatro) (Best Seller | Ficción), que reúne cuatro libros, este es solo el tercer volumen en libro de bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Con las facciones rotas por violencia, luchas de poder y traición, Tris acepta salir del recinto que marcaba su vida. Lo que encuentra fuera resulta más inquietante y la obliga a decidir entre valor, lealtad, sacrificio y amor.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Divergente 2 - Insurgente intensifica el conflicto entre facciones dentro del mundo cerrado. Divergente 3 - Leal abre en cambio la exploración más allá de los límites que Tris siempre conoció.",
+      "evidencias": [
         "afines_catalogo",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388147999",
-        "isbn-9788427257757",
-        "isbn-9791388147920",
-        "isbn-9791388147937"
+        "isbn-9791388147944",
+        "isbn-9791388147999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "164bfe460c6e1c0a",
+  "encargo": 2,
+  "fuente_hash": "455ef5978bd15c8f",
   "origen": "meta-web"
 }

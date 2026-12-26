@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Helena da nombre a una novela de Lucinda Riley incluida en familia y crianza, misterio y narrativa contemporánea. Sus 480 páginas se presentan sin numeración de saga, en Penguin Bolsillo y con fecha editorial de 2020-11-12. Entre sus afines figuran La habitación de las mariposas (Best Seller | Ficción) y La última canción de amor (Best Seller | Ficción).",
+      "texto": "El regreso a un antiguo amor en Chipre atraerá a quienes disfrutan de novelas sentimentales con secretos familiares. La historia de Helena incorpora también la perspectiva de Alex, un adolescente dividido entre la lealtad hacia su madre y sus dudas sobre su origen.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pandora, la propiedad heredada por Helena, reúne durante el verano las circunstancias que amenazan su estabilidad familiar. El suspense nace de la posibilidad de que William y Alex descubran acontecimientos del pasado que ella ha mantenido ocultos durante años.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La habitación de las mariposas (Best Seller | Ficción) comparte autora y colección, mientras La última canción de amor (Best Seller | Ficción) se anuncia con una estrella del rock desaparecida. Frente a ambas, aquí el título pone el acento en el secreto de Helena.",
+      "texto": "La última canción de amor comparte el recurso de un misterio que permanece oculto durante décadas. Allí la incógnita gira alrededor de una figura desaparecida del rock, mientras El secreto de Helena concentra la tensión en la identidad familiar y el regreso de un antiguo enamorado.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466391191",
-        "isbn-9788466359306"
+        "isbn-9788466391191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d33868e1c565680",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6b326a1bc7600a66",
+  "origen": "chatgpt-web"
 }

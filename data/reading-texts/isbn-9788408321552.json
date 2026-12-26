@@ -4,37 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de colorear personajes de Star Wars. The Mandalorian. Grogu. Cozy Coloring, un cuaderno de 80 páginas para pasar un rato tranquilo con Grogu que no encaja con quien busque una novela o una guía de la saga.",
+      "texto": "Desde los 12 años, Grogu. Cozy Coloring interesa a aficionados de Star Wars que disfrutan coloreando escenas tranquilas. Las ilustraciones muestran a Grogu con el Mandaloriano, droides y animales, además de situaciones relacionadas con la comida. La actividad está planteada para favorecer la concentración y ofrecer un momento de relajación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para colorear sobre la mesa y llevar en la mochila. Sus 80 páginas lo hacen manejable para sesiones cortas y para usar en casa o de viaje.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las escenas de Grogu. Cozy Coloring están recomendadas desde los 12 años y presentan un contenido principalmente amable. Algunas ilustraciones juegan con animales que terminan convertidos en comida, un detalle de humor que puede sorprender a lectores sensibles. La propuesta se centra en colorear personajes y situaciones cotidianas del universo Star Wars.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Grogu. Cozy Coloring utiliza escenas del universo de The Mandalorian como punto de partida para una actividad artística. El protagonismo recae en momentos de convivencia con droides, animales y el Mandaloriano. El libro transforma esos personajes en dibujos que el lector completa mediante el color, con una finalidad de entretenimiento y relajación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Grogu. Cozy Coloring reúne 80 páginas de ilustraciones de Disney preparadas para colorear. Esta presentación en tapa blanda se centra en escenas de Grogu y el Mandaloriano, con espacio para utilizar rotuladores. El contenido pertenece al universo Star Wars y está concebido como una actividad creativa para lectores juveniles y adultos.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pequeña Biblioteca Disney. Grogu quiere a su papá (Star Wars) comparte protagonista y universo, pero está pensado como cuento para primeros lectores, mientras este título propone colorear. Star Wars. Enciclopedia júnior de personajes también gira en torno a los personajes, pero como consulta, no como actividad.",
+      "texto": "Pequeña Biblioteca Disney. Grogu quiere a su papá y Grogu. Cozy Coloring comparten al personaje de Star Wars, pero ofrecen experiencias diferentes. El primero pertenece a una colección de cuentos para acompañar los comienzos de la lectura. El segundo propone colorear escenas de Grogu con el Mandaloriano, droides y animales, mediante una actividad dirigida desde los 12 años.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788408331940",
-        "isbn-9788408271055"
+        "isbn-9788408331940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78a563c4c5a73961",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f435bca2975419c3",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien quiere los ensayos completos de Jaime Gil de Biedma reunidos en un solo volumen de 704 páginas. No encaja con quien busca sus diarios o sus poemas, porque aquí el género anunciado es el ensayo.",
+      "texto": "El pie de la letra reúne los ensayos de Jaime Gil de Biedma y permite seguir la evolución de su pensamiento literario. Interesa a estudiosos de la poesía española del siglo XX y lectores de crítica escrita por poetas. El recorrido abarca desde sus primeras ideas estéticas hasta sus lecturas de Byron, Baudelaire, Eliot y Cernuda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, opción práctica para un libro de 704 páginas que se consulta por partes. No consta Kindle, así que anotar y volver a pasajes concretos se hace sobre el papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La formación intelectual de Jaime Gil de Biedma organiza estos ensayos como una autobiografía construida mediante lecturas y reflexiones críticas. El autor estudia a poetas de distintas tradiciones y recuerda episodios de Oxford, Barcelona y una visita a Picasso. La literatura aparece vinculada a la experiencia personal y a la transformación de sus criterios estéticos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Diarios 1956-1985 (Narrativa), de Jaime Gil de Biedma, por autoría compartida y por reunir escritura no poética. Se diferencia en que este volumen presenta Ensayos completos, mientras que aquel se ordena como diario.",
+      "texto": "Diarios 1956-1985 reconstruye la trayectoria personal de Jaime Gil de Biedma mediante escritos autobiográficos, mientras El pie de la letra sigue su formación intelectual a través de ensayos. Ambos relacionan vida y literatura, pero los diarios registran experiencias, relaciones y dificultades creativas; los ensayos desarrollan juicios sobre autores, obras y tradiciones poéticas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426432483"
@@ -35,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20fad74e5827afdb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "97e1b8546e854a97",
+  "origen": "copilot-web"
 }

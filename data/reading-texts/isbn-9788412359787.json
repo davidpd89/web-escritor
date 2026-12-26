@@ -4,47 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de Aventuras de Blef. Un paquete misterioso: 2, obra infantil de Eva Clemente publicada el 2 de octubre de 2026. Sus 48 páginas encajan con lectores jóvenes interesados en relatos breves de ciencia ficción y aventuras.",
+      "texto": "De 6 a 8 años, Aventuras de Blef propone resolver un robo misterioso en un parque espacial. Interesa a primeros lectores que disfruten buscando pistas y participando en la investigación. Blef e Iki necesitan recuperar una llave desaparecida en el planeta Bligulef, y la historia invita a observar e imaginar posibles respuestas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 48 páginas en castellano, Aventuras de Blef. Un paquete misterioso: 2 se ofrece únicamente en tapa blanda dentro del sello Emonautas, sin alternativa digital ni audiolibro en el catálogo. La ficha registra la edición como Tapa blanda · Emonautas con fecha de publicación 2026-10-02, ISBN 9788412359787 y clasificación general en Infantil y juvenil.",
+      "modulo": "edad_y_formato",
+      "texto": "Aventuras de Blef está recomendado de 6 a 8 años y tiene 48 páginas. La historia combina lectura, observación y participación para investigar el robo de una llave en el planeta Bligulef. Su planteamiento invita a seguir pistas junto a Blef e Iki, con ilustraciones de Eva Clemente que acompañan el misterio espacial.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack, esta entrega de Eva Clemente se reduce a 48 páginas y carece de referencia a tablas del tiempo. Comparte con Leo Luna 3 - Un Halloween flipante (Jóvenes lectores), de Maestra de pueblo, el enfoque seriado dirigido a público infantil.",
+      "texto": "¡Ay, ay, ay, qué aventura en Hawái! y Aventuras de Blef presentan misterios infantiles relacionados con objetos robados. Geronimo Stilton investiga el intento de sustraer un collar valioso; Blef e Iki buscan una llave desaparecida en un parque espacial. Aventuras de Blef incorpora la participación del lector mediante pistas y observación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427222823",
-        "isbn-9791387741341"
+        "isbn-9788408224921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdbd81eb855ac96b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f5f917938221152c",
+  "origen": "copilot-web"
 }

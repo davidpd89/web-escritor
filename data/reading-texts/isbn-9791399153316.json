@@ -4,35 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio de Hayas Cobrizas, de Jean Leroy, pertenece al cómic infantil y plantea un misterio vinculado a Hayas Cobrizas. Su clasificación combina narrativa gráfica, misterio y literatura infantil y juvenil. La lectura se articula alrededor de una incógnita identificada desde el título.",
+      "texto": "A partir de 9 años, Holmes como perro y Watson como oso convienen a niños que empiezan con misterios de Conan Doyle. Miss Hunter llega al 221B de Baker Street por un trabajo con salario desorbitado y melena cortada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El misterio de Hayas Cobrizas tiene 72 páginas encuadernadas en tapa dura. Libros del Zorro Rojo publica este cómic de Jean Leroy en castellano, con fecha editorial de 2026-09-30. El ejemplar lleva el ISBN 9791399153316.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 9 años y en 72 páginas en tapa dura, la adaptación moderna se lee como caso breve ilustrado por Sylvain Diez. La campiña de Hampshire y un guardián autómata de acero dan señales visuales claras para seguir sospechas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes) comparte con El misterio de Hayas Cobrizas el planteamiento de una incógnita dentro de la lectura infantil. Kristyna Litten identifica expresamente la desaparición de una flor como caso central, mientras que Jean Leroy sitúa el misterio en Hayas Cobrizas. La obra de Jean Leroy pertenece además al formato de cómic y novela gráfica.",
+      "texto": "Sarah Holmes pone a una pequeña detective ante las agujas del Big Ben, con intriga, acción y amistad. Eva y Oso Holmes resuelve la desaparición de una flor de agave en el jardín botánico con su abuelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788414065471"
@@ -41,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "863cdfd6b96a5136",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "14981b73249f2856",
+  "origen": "meta-web"
 }

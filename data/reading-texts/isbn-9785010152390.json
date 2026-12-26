@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "I. Andréiev examina los problemas lógicos del conocimiento científico en 432 páginas. Filosofía y ensayo son las adscripciones de Editorial Progreso para este volumen con introducción crítica.",
+      "texto": "El estudio de la epistemología desde el marxismo interesa a lectores con formación filosófica. I. Andréiev examina las relaciones entre dialéctica, lógica formal y matemáticas, además de los criterios de verdad y demostración. Los ejemplos de Lobachevski, Mendeléiev, Planck y Einstein permiten seguir la aplicación de sus argumentos a distintas teorías científicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El tratado de Andréiev, publicado en Moscú en 1984, conserva la traducción de Ceberio. Una introducción crítica de Dmitry Chasovennikov contextualiza las ideas sobre lógica dialéctica y conocimiento científico. El estudio preliminar permite situar la argumentación original dentro del pensamiento soviético de su época.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La construcción del conocimiento científico se estudia desde la dialéctica materialista. Andréiev parte de Kant y Hegel para examinar el desarrollo posterior de estas ideas en Lenin y sus relaciones con la lógica formal. La discusión alcanza la naturaleza del pensamiento, los procedimientos de prueba y la elaboración de teorías capaces de explicar fenómenos científicos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Problemas de la estética: Con una introducción crítica traslada los problemas a la estética, frente al conocimiento científico de I. Andréiev. Dialéctica de lo contingente y de lo necesario: Con una introducción crítica se organiza en torno a esa pareja de conceptos.",
+      "texto": "Dialéctica de lo contingente y de lo necesario comparte con este estudio el análisis filosófico de la ciencia desde el pensamiento soviético. La obra de Pilipenko investiga las relaciones entre azar y necesidad, mientras Andréiev examina los fundamentos lógicos de la demostración científica. Ambos utilizan problemas de distintas disciplinas para desarrollar sus argumentos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9785010151447",
         "isbn-9785010152420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f3fcc5218a73cae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4f04e32e6f4fb20e",
+  "origen": "copilot-web"
 }

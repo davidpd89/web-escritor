@@ -1,43 +1,36 @@
 {
   "id": "isbn-9791399084887",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marrones, de Varios autores y editado por Ediciones Fatcap, se sitúa en arte y diseño con 148 páginas. Su brevedad relativa facilita hojearlo de una sentada o volver a imágenes y textos concretos. Quien busque personajes, trama seguida o instrucciones técnicas paso a paso no encontrará ese planteamiento.",
+      "texto": "Para curiosos por el graffiti que quieren las historias que circulan de mano en mano, no un manual de técnica. Huir de la policía, saltar vallas, correr por túneles y dormir en estaciones forman los marrones. Cada firma esconde una persona distinta: obsesiva, tímida o temeraria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 148 páginas en tapa blanda se hojean con facilidad y se transportan sin el peso de un tomo grande. Para regalar a quien sigue arte y diseño, el ejemplar físico se deja ver y tocar.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Recuerdos, accidentes y huidas contados por quienes los vivieron componen ese lenguaje común del spray. Algunas historias son divertidas, otras absurdas y otras salen mal. El libro lo presenta como códice secreto de una cultura paralela a la ciudad.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Permanencia de lo efimero comparte autoría colectiva y un título breve de tono conceptual. Banksy: I want to be what you saw in me (MISCELANEAS) se diferencia por girar en torno a un nombre propio concreto.",
+      "texto": "Cine México recorre más de un siglo de cine con carteles y archivo en un volumen ilustrado. Marrones reúne anécdotas orales del graffiti, entre cocheras, túneles y miedo a la policía. Uno documenta una industria; el otro, una lengua de la calle.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388127083",
-        "isbn-9789509509504"
+        "isbn-9786072647114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7718a812ae0ebf40",
+  "encargo": 2,
+  "fuente_hash": "5f73d1d7668dd238",
   "origen": "meta-web"
 }

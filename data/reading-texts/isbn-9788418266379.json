@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores juveniles interesados en historias de supervivencia con monstruos encontrarán una narración gráfica que combina ciencia ficción y terror. Chris Grooch incorpora la amistad como otro de los temas centrales de la historia.",
+      "texto": "Interesa a lectores de novela gráfica de horror con monstruos y amistad de supervivencia. Hailey llega a una escuela de verano en un centro comercial abandonado y conoce a Jen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Doce a dieciséis años abarca la recomendación para In Utero, traducido por Marta Sevilla. Doce años después de una explosión desastrosa despiertan criaturas horribles bajo el edificio y dos monstruos dormidos se enfrentan en batalla apocalíptica.",
+      "evidencias": [
+        "edad_recomendada",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato impreso de la novela gráfica de Chris Grooch reúne 248 páginas de narrativa gráfica de ciencia ficción y terror en tapa blanda. La versión castellana publicada por Dibbuks el 14 de octubre de 2026 se identifica con el ISBN 9788418266379.",
+      "modulo": "encaje_documentado",
+      "texto": "Ciencia ficción y horror tras una explosión desastrosa doce años atrás. El conflicto mezcla no encajar con otros niños y quedar atrapada entre monstruos que despiertan bajo el centro comercial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Que lugar esta mas lejos de aquí? 03 (Terror) comparte con la novela gráfica de Chris Grooch el componente de horror. El título de Tyler Boss y Matthew Rosenberg identifica su volumen con el número 03, mientras que la historia de Chris Grooch combina la amenaza de los monstruos con la amistad y la lucha por sobrevivir.",
+      "texto": "Hellstar Remina (Novela gráfica) mezcla ciencia ficción postapocalíptica y sátira del mundo idol con un planeta misterioso. In Utero encierra el peligro bajo un centro comercial y lo ata a Hailey y Jen.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919894"
+        "isbn-9791388545719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c937a1879b466dd5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e91d4c6abbb89ea8",
+  "origen": "meta-web"
 }

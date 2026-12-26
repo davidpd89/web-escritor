@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Capitán Tsubasa, 4 (Shônen - Captain Tsubasa) y quiere el tramo del campeonato nacional con Nankatsu contra Musashi y el gol de Jun Misugi. No encaja con quien busca una lectura sin fútbol ni semifinales.",
+      "texto": "Conviene a lectores de manga desde 10 años que siguen Capitán Tsubasa en el cuarto volumen. La semifinal contra el Musashi se decide con Misugi adelantando a su equipo y ya sin poder correr.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 192 páginas que aguantan el uso en colección y la lectura de las jugadas finales. Pika Ediciones lo edita en tapa dura y ese formato mantiene abiertas las páginas de partido sin que se doblen. No consta Kindle ni tapa blanda para este número.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 10 años como edad recomendada, sus 192 páginas en tapa dura dan un partido completo de campeonato nacional. Traducción de Judith Rodríguez Rubio y cierre de semifinal sostienen lectura seguida de manga shōnen.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitán Tsubasa, 3 abre el Campeonato Nacional con Nankatsu frente a Meiwa. El cuarto volumen entra en semifinales, con Musashi por delante y Tsubasa obligado a marcar al final.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791043309878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83919459bfcfecf3",
+  "encargo": 2,
+  "fuente_hash": "ca952467967e5f92",
   "origen": "meta-web"
 }

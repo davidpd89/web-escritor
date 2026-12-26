@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El terror en formato cómic define Eerie nº 10/27 (Terror), una publicación de Varios autores con 272 páginas. Encaja con lectores interesados en el género y en las obras gráficas, pero no con quienes prefieren relatos sin elementos de terror o novelas escritas únicamente en prosa. El título lo identifica como el n.º 10 de 27.",
+      "texto": "Coleccionistas de terror clásico recuperan los números 47 a 51 de la revista Eerie en tapa dura. Talentos de la Editorial Warren como Esteban Maroto, Doug Moench y Sanjulián firman los relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Eerie nº 10/27 (Terror) ofrece sus 272 páginas en tapa dura y Kindle. La edición física de Planeta Cómic permite conservar el volumen encuadernado y utilizarlo como regalo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro. Ambas opciones corresponden al mismo título de terror.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con indicación de 14 años, el tomo 10 reúne relatos de titanes del terror y portadas originales a todo color. Incluye páginas de texto, columnas de correo y dos juegos de mesa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El archivo reproduce revistas completas, no solo historietas: portadas, correo y juegos acompañan los relatos. Un prefacio de Batton Lash, creador de Supernatural Law, abre el décimo tomo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 09/29: 9 (Terror) comparte con Eerie nº 10/27 (Terror) el género de terror, el formato de cómic y la autoría de Varios autores. La diferencia está en la colección y en la numeración que identifica cada título. Para quien siga publicaciones de terror gráfico, la comparación sirve para distinguir dos series y sus respectivos volúmenes.",
+      "texto": "Eerie nº 20/27 (Terror) recopila historias cortas extrañas y terroríficas de números posteriores. Este tomo 10 vuelve a los números 47 a 51 y conserva correo, portadas y juegos de mesa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406116"
+        "isbn-9788411406512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48f6f407b896278e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5a168905b3b772ba",
+  "origen": "meta-web"
 }

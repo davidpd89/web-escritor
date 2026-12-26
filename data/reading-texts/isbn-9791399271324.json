@@ -1,35 +1,29 @@
 {
   "id": "isbn-9791399271324",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Aranda Prieto titula su ensayo Tiempo Desigual: 99, clasificado en economía y política y actualidad. Quien lee ensayo breve sobre desigualdad temporal encuentra aquí esa propuesta.",
+      "texto": "La distribución desigual del tiempo interesa a lectores de pensamiento social que estudian las consecuencias del capitalismo. Javier Aranda Prieto ofrece un marco para comprender cómo las condiciones económicas determinan la capacidad de organizar el presente y proyectar el futuro.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Última Línea lo edita en tapa blanda con 155 páginas, en castellano y con fecha editorial 2026-09-17. Tiempo Desigual: 99 no figura en Kindle ni en audiolibro en esta ficha. El ISBN 9791399271324 identifica esta edición breve.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La justicia temporal permite relacionar la precariedad cotidiana con la aceleración tecnológica y las transformaciones del trabajo. El ejemplo de dos gemelos que crecen en circunstancias económicas diferentes ayuda a explicar cómo las oportunidades vitales condicionan la experiencia del tiempo.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "titulo",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Generación inquilina: Un nuevo paradigma de vivienda para acabar con la desigualdad (Ensayo), de Javier Gil, pone la desigualdad en la vivienda. Tiempo Desigual: 99 la plantea desde el tiempo, según su título.",
+      "texto": "Generación inquilina y Tiempo Desigual estudian mecanismos de desigualdad asociados al funcionamiento del capitalismo contemporáneo. Javier Gil centra su análisis en la vivienda convertida en activo financiero, mientras que Javier Aranda Prieto examina las diferencias en el acceso al tiempo y al futuro.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399105988"
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a7d337ed8de4aa2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "84d5d36fa7ba1ef9",
+  "origen": "chatgpt-web"
 }

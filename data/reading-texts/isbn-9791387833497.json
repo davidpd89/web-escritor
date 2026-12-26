@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Aristóteles en clave filosófica y política, en una edición de Arpa Editores de 368 páginas en castellano. Sirve para lectura de estudio continuada, con tiempo para volver sobre pasajes. No encaja con quien espera comentarios sobre partidos, elecciones recientes o noticias del día.",
+      "texto": "Para lectores interesados en ciudadanía, poder y fundamentos de una vida común justa. En 368 páginas, Aristóteles compara sistemas de gobierno y pregunta cómo fundar un Estado que evite la discordia civil en la crisis de la polis griega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda resulta práctico para anotar márgenes durante el estudio. En Kindle se lleva con menos peso y permite localizar pasajes con rapidez.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se parece a Política. Aristóteles: 036 por autor y tema, así que la elección depende de la edición que se prefiera. Frente a Acerca del alma: 027, este título se orienta a la política y no al alma.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda Arpa Editores con nueva traducción fluida de Federica Pezzoli y posfacio de Ángel Gabilondo. Acerca complejidad aristotélica a lector actual y reflexiona sobre vigencia presente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Participación política, conflicto social y estabilidad comunitaria se investigan desde Liceo con formas colectivas. Luces y sombras iluminan debates contemporáneos junto a República de Platón.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ética a Nicómaco orienta la vida personal hacia la felicidad plena mediante naturaleza, costumbre y razón. Política (Clásicos) orienta la vida común: compara gobiernos, examina participación y conflicto social y busca estabilidad para la comunidad en crisis.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788424939489",
-        "isbn-9788424939397"
+        "isbn-9788491058113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6905dede1ad1024",
+  "encargo": 2,
+  "fuente_hash": "5e858be11b83ba72",
   "origen": "meta-web"
 }

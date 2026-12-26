@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que siguen a Luis García Montero y buscan un libro de 280 páginas. Quien prefiera poesía del mismo autor o una lectura infantil encontrará otro tipo de propuesta en este título.",
+      "texto": "La mejor edad narra el reencuentro entre un antiguo preso y el juez que lo condenó sin pruebas en 1975. Interesa a lectores de narrativa contemporánea centrada en la culpa, la reparación y las relaciones humanas. Manuel Benítez ha reconstruido su vida junto a Paula cuando Ramón María Zaldívar reaparece movido por el remordimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 280 páginas se leen y se prestan como un volumen manejable para casa o transporte. En Kindle, La mejor edad (Andanzas) se lleva en el móvil o en un lector y permite ajustar el tamaño de letra.",
+      "modulo": "encaje_documentado",
+      "texto": "La condena de Manuel Benítez por el robo de un coche y un atraco condicionó su vida desde 1975, pese a la ausencia de pruebas. Años después, el juez Zaldívar acude al establecimiento que regenta Manuel para conocer las consecuencias de aquella decisión. El encuentro enfrenta la responsabilidad del pasado con la posibilidad de establecer una relación distinta entre ambos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Antología personal (Poesía), de Luis García Montero, pero aquel título se identifica como poesía y este como narrativa contemporánea. También coincide en autoría con Prometeo (Hispánica), frente a la extensión concreta de 280 páginas de La mejor edad (Andanzas).",
+      "texto": "Antología personal y La mejor edad comparten la atención de Luis García Montero a las experiencias que marcan una vida y a su interpretación desde el presente. La antología utiliza una voz poética melancólica para expresar vivencias personales; la novela desarrolla esas cuestiones mediante el encuentro entre un antiguo preso y el juez que lo condenó injustamente. La culpa y las segundas oportunidades articulan el conflicto narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788437508535",
-        "isbn-9788420463056"
+        "isbn-9788437508535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5770ffc3296e8b1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d60ca42fbeb3bd69",
+  "origen": "copilot-web"
 }

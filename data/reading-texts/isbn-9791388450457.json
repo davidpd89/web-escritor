@@ -1,32 +1,28 @@
 {
   "id": "isbn-9791388450457",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kingdom 41 encaja con aficionados a los cómics de ambientación histórica y aventuras. El título lo identifica como el n.º 41, una numeración que interesa especialmente a quienes ya coleccionan la obra y menos a quienes buscan una lectura independiente.",
+      "texto": "Interesa a seguidores de Kingdom en volumen 41 que sigan a Shin, huérfano de guerra y esclavo en Qin. Amigo Hyou fue reclutado como doble de Ei Sei, Rey de Qin, y sueño compartido es unificar siete reinos en China.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 200 páginas de Kingdom 41 se presentan en tapa blanda y en castellano. Esta encuadernación facilita la lectura fuera de casa y reduce el peso acumulado al reunir numerosos volúmenes de una colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Campañas con decenas de miles de soldados y decenas de personajes por reino combinan estrategia, tácticas e instinto. Grandeza, horror, gore y dureza bélica marcan lectura de batallas enormes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Kingdom 42, que comparte autoría con Kingdom 41: Yashuisa Hara. Ambos pertenecen a la misma colección numerada y se distinguen por el volumen que identifica cada título, un dato relevante para mantener el orden de lectura.",
+      "texto": "Kingdom 42 continúa siete reinos hacia 300 a.c. luchando por terreno y guerras civiles. El 41 aún explica origen de Shin, Hyou doble de Ei Sei y proyecto de unificar China.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388487958"
@@ -35,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ef52c96364ee127",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "95e81b8a33e47092",
+  "origen": "meta-web"
 }

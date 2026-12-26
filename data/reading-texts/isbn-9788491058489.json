@@ -4,56 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños y jóvenes lectores de clásicos de aventuras tienen aquí El jardín secreto de Frances Hodgson Burnett en 360 páginas. Penguin Clásicos lo agrupa con clásicos, infantil y familia y crianza. Es una lectura larga frente a cuentos ilustrados breves.",
+      "texto": "A partir de 10 años, lectores de clásico juvenil siguen a Mary Lennox desde India a Inglaterra. Huérfana por cólera, vive con tío en mansión de cien habitaciones y descubre amistad con Dickon y Colin.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ediciones Conmemorativas es la colección que distingue esta versión especial conmemorativa de Penguin Clásicos. Sale en castellano y en tapa dura, con ISBN 9788491058489. Su fecha, 2026-09-10, la separa de ediciones corrientes de Frances Hodgson Burnett.",
+      "texto": "Edición especial conmemorativa en tapa dura de Penguin Clásicos presenta clásico de Frances Hodgson Burnett para guardar. El volumen reúne 360 páginas con Mary Lennox, Dickon, Colin y jardín por revivir.",
       "evidencias": [
+        "edicion",
+        "autores",
+        "numero_paginas",
         "titulo",
-        "editorial",
-        "formato_edicion",
-        "isbn13",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y 360 páginas definen la única presentación de El jardín secreto en Penguin Clásicos. El ISBN 9788491058489 identifica el tomo conmemorativo en castellano. Quien busque Kindle o tapa blanda tendrá que mirar otra edición de Frances Hodgson Burnett.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 10 años encaja por protagonista de esa edad y extensión de 360 páginas en tapa dura. Naturaleza que cobra vida y jardín por revivir piden lectura sostenida, no álbum corto.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
-        "editorial",
-        "isbn13",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ana de las tejas verdes (edición especial conmemorativa) (Ediciones Conmemorativas), de Lucy Maud Montgomery, comparte colección y carácter conmemorativo. Frances Hodgson Burnett aporta aquí El jardín secreto, con sus 360 páginas en tapa dura.",
+      "texto": "Heidi presenta huérfana que conquista montañas en edición ilustrada para nuevos lectores. El jardín secreto lleva huérfana a mansión inglesa cerrada, secretos y jardín que devolver a vida.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491056607"
+        "isbn-9788412991963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79ec801155bc7dfe",
+  "encargo": 2,
+  "fuente_hash": "d52115f14e54b278",
   "origen": "meta-web"
 }

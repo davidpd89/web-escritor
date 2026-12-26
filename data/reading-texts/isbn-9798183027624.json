@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Programación es la materia del tratado de Eugenio Roque de Escobar, presentado como completo en el título. Editorial Regina lo incluye en ciencia y ensayo, con 634 páginas en castellano. La salida está fechada el 30 de octubre de 2026.",
+      "texto": "La evolución de los lenguajes informáticos interesa a estudiantes y técnicos que buscan una formación amplia en programación. El tratado permite relacionar herramientas veteranas como cobol y fortran con lenguajes como Python y Rust, además de conocer sus aplicaciones en diferentes ámbitos tecnológicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "634 páginas en tapa blanda forman la referencia 9798183027624 de Editorial Regina. Tratado Completo de Programación figura en castellano y con fecha 2026-10-30. Kindle y audiolibro no aparecen para el tratado de Eugenio Roque de Escobar.",
+      "modulo": "contenido_y_uso",
+      "texto": "Distribuido en 40 capítulos, el contenido abarca desde los principios algorítmicos hasta la programación de dispositivos y sistemas industriales. Puede utilizarse como material de consulta para relacionar los fundamentos informáticos con las bases de datos, la computación científica y la inteligencia artificial.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tratado Completo de Electrónica Libro I, de Eugenio Roque de Escobar, comparte autor y la fórmula Tratado Completo. La materia cambia de electrónica a programación, y este volumen no lleva Libro I ni Libro II en el título. Aquí son 634 páginas de Editorial Regina.",
+      "texto": "Tratado Completo de Electrónica Libro II - complementa el estudio de la programación mediante el conocimiento de los componentes electrónicos modernos. Ambos permiten comprender tecnologías relacionadas, aunque este tratado se concentra en los lenguajes y algoritmos utilizados para desarrollar soluciones informáticas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9798182990691",
         "isbn-9798182963473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cec2c497db7f5f5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5db189943cfb4dd4",
+  "origen": "chatgpt-web"
 }

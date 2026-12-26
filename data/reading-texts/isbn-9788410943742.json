@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "396 páginas de Mary Beard en La Esfera de los Libros se incluyen en historia y en arte y diseño. Grecia y Roma enmarcan el recorrido consignado en su denominación, con fecha 2026-09-09.",
+      "texto": "Grecia y Roma con esculturas pintadas de colores brillantes interesan a quien imagina la Antigüedad en blanco. Mary Beard y John Henderson recorren villas pompeyanas, desnudez femenina, monumentos y convenciones culturales actuales.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Un nuevo prólogo de Mary Beard distingue este retapado en tapa blanda, con traducción de Jose C. Vales. Mantiene 396 páginas sobre frescos, mosaicos y esplendor cromático de estatuas clásicas para volver al texto con marco actualizado.",
+      "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "fecha_publicacion"
+        "traduccion",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Color, decoración y utilidad de monumentos cuestionan la imagen heredada del mundo clásico. El sentido de la desnudez femenina y las pinturas pompeyanas muestran cómo innovaciones antiguas se volvieron convenciones de nuestra cultura.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La civilización en la mirada comparte autora, Mary Beard, con este volumen de 396 páginas sobre Grecia y Roma. Clásicos Sin Filtros: El Impacto del Mundo Antiguo / Talking Classics: The Shock of the Old plantea que los clásicos siguen importando en la cultura actual.",
+      "texto": "La civilización en la mirada amplía el foco a imágenes que unen civilizaciones y expresan diversidad, más allá de Grecia y Roma. Clásicos sin Filtros defiende que los clásicos siguen importando, en clave de impacto del mundo antiguo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491999287",
@@ -31,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba77c81a715d7688",
+  "encargo": 2,
+  "fuente_hash": "3e6d23e6948bf13b",
   "origen": "meta-web"
 }

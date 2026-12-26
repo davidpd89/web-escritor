@@ -1,44 +1,39 @@
 {
   "id": "isbn-9791388148859",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salvador Moscardó Sánchez firma Boca abajo, clasificado en aventuras y con 212 páginas. El título breve no nombra protagonista ni lugar, así que la referencia para decidir es esa combinación de autor, género y extensión.",
+      "texto": "Los viajes y el tenis vuelven a aparecer en el quinto libro de Salvador Moscardó Sánchez. Puede interesar a lectores de literatura viajera que busquen una obra breve relacionada con experiencias personales y lugares lejanos. La referencia a Nueva Zelanda introduce la posibilidad de viajar mediante la lectura, mientras el autor vincula el libro con su propia trayectoria.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Uno Editorial publica Boca abajo solo en tapa blanda. La edición en castellano tiene 212 páginas y no suma Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Nueva Zelanda aparece como ejemplo de un destino al que también puede llegarse mediante los libros. Salvador Moscardó Sánchez presenta su quinta publicación como parte de una trayectoria en la que se repiten los desplazamientos y el tenis. La premisa relaciona la experiencia viajera con la escritura y con las historias que cada persona conserva antes de contarlas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La piel fría (Hispánica), de Albert Sánchez Piñol, aparece entre las lecturas afines con colección Hispánica en el título. Boca abajo, de Salvador Moscardó Sánchez, se distingue por no llevar colección ni subtítulo y por sus 212 páginas.",
+      "texto": "Que todo ocurra, de Salvador Terceño, y Boca abajo, de Salvador Moscardó Sánchez, son obras narrativas contemporáneas. Boca abajo incorpora viajes, tenis y una referencia a Nueva Zelanda como destino imaginado a través de la lectura. La relación entre ambos títulos se sitúa en la narrativa actual, mientras que los desplazamientos y las experiencias personales caracterizan específicamente la propuesta de Moscardó.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788420412139"
+        "isbn-9791387720957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a43f98d0a07746c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b96a8bd87c499d41",
+  "origen": "copilot-web"
 }

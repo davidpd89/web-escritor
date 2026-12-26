@@ -1,32 +1,36 @@
 {
   "id": "isbn-9788409955091",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adriana Soria firma La teoría del andén, una novela romántica de 234 páginas. El andén del título marca el espacio central que identifica la historia frente a otros romances del catálogo.",
+      "texto": "Un andén en Castellón reúne a una aspirante a Enfermería y a un estudiante de Medicina. Quien disfruta romances de mensajes, videollamadas y cuentas atrás para verse seguirá esa distancia entre ambos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Adriana Soria Talaya pone La teoría del andén, de Adriana Soria, en tapa blanda y en Kindle. El impreso en castellano suma 234 páginas; Kindle es la alternativa digital para esa misma novela romántica publicada el 22 de noviembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "El 23 de septiembre, una pregunta bajo la marquesina del TRAM cambia un lunes de apuntes. La relación crece entre canciones compartidas y conversaciones hasta la madrugada, con horarios y mapas como obstáculo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando te atrevas a sentir también coloca a su protagonista ante una vida sin sentido claro, según su presentación. Aquí el conflicto nace de dos plazas sanitarias y de mantener el vínculo a kilómetros de distancia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81b35298ae79799c",
+  "fuente_hash": "599499315377ca2e",
   "origen": "meta-web"
 }

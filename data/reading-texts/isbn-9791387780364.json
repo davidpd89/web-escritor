@@ -4,33 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nana nº 04/07: 4 (Manga Shojo), de Ai Yazawa, encaja con quien ya sigue la serie y quiere avanzar en 640 páginas. El título lo identifica como el n.º 04, por lo que exige haber leído los volúmenes previos.",
+      "texto": "La cuarta entrega de Nana resulta adecuada para lectores interesados en las contradicciones emocionales de sus protagonistas. La convivencia con Takumi proporciona una aparente tranquilidad que contrasta con los sentimientos que Nana necesita compartir con Shin.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nana nº 04/07: 4 (Manga Shojo), de Ai Yazawa, solo se ofrece en Tapa blanda. La edición de Planeta Cómic, con 640 páginas, se maneja mejor en casa que en trayectos cortos y se guarda junto a los volúmenes previos. El título lo identifica como el n.º 04, por lo que conviene leerlo tras los tres anteriores y antes de los siguientes.",
+      "modulo": "encaje_documentado",
+      "texto": "La distancia entre la estabilidad cotidiana y las preocupaciones íntimas sostiene el conflicto de este volumen. Las confidencias personales adquieren importancia dentro de una historia que sigue las aspiraciones de ambas protagonistas y sus respectivas experiencias en Tokio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 06/07: 6 (Manga Shojo), también de Ai Yazawa, pertenece a la misma serie que Nana nº 04/07: 4 (Manga Shojo), pero más adelante en el orden. La comparación sirve para no saltar volúmenes y mantener la continuidad.",
+      "texto": "Nana nº 06/07: 6 (Manga Shojo) desarrolla una etapa posterior de la relación con Takumi mediante los preparativos matrimoniales. El cuarto tomo se detiene en el comienzo de la convivencia y en las dudas afectivas que persisten pese a la tranquilidad doméstica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387918453"
@@ -39,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd45e68f1fc101b4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9abf501e1020614e",
+  "origen": "chatgpt-web"
 }

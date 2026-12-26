@@ -4,37 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a partir de 6 años para quien sigue la serie Junie B. Jones y quiere historias de aventuras infantiles cortas. No encaja si busca novela juvenil extensa o humor de referencia adulta.",
+      "texto": "De 6 a 8 años, lectores de capítulo breve tienen 96 páginas en tapa dura sobre concurso escolar. Lista de cosas por agradecer para Día del Pavo debe convencer a jurado y ganar premio original.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "genero_amazon",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 96 páginas se manejan con facilidad y aguantan el uso escolar. Es el formato de la colección de Bruño para tener todos los títulos con el mismo aspecto en la estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en serie con Junie B. Jones tiene un hermano monísimo (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones), de Barbara Park y 96 páginas. Aquí el eje es el Día del Pavo y no la llegada del hermano.",
+      "texto": "Junie B. Jones de vacaciones cambia aula y concurso por tiempo fuera de clase. Junie B. Jones y el Día del Pavo concentra humor en lista colectiva de gratitud y reacción del jurado.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788421698488"
+        "isbn-9788421689707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba229d6deb10fe68",
+  "encargo": 2,
+  "fuente_hash": "0b411815871f066a",
   "origen": "meta-web"
 }

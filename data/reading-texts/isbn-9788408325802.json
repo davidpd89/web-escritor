@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia breve de Lev Tolstói sobre la felicidad conyugal, en 160 páginas. No encaja con quien espera una novela larga o un romance actual.",
+      "texto": "Lectores de Tolstói en formato breve seguirán a la joven Masha y a su tutor Serguéi en 160 páginas. Una casa de campo rusa acoge el paso de la pasión inicial a las crisis del matrimonio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable La felicidad conyugal (Clásica) para leerla en pocos días, llevarla en el bolso o meterla en una maleta pequeña. Con 160 páginas no exige atril ni mesa, y se puede prestar sin miedo a perder un tomo voluminoso. Para regalar, es un ejemplar discreto frente a una edición dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La brecha de edad entre Masha y Serguéi no impide el reconocimiento del amor ni la promesa de nupcias. Después, la intimidad construida tropieza con escollos que dan paso a un amor más sereno.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Marta Rebón firma un prólogo sustancioso sobre el contexto sociocultural de la novela. También rastrea ideas del propio Tolstói que pueden seguirse en estas páginas de Austral Editorial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a La felicidad familiar: 233, de Lev Tolstói, porque ambos títulos giran en torno a la felicidad en la pareja o la familia. Se diferencia en que La felicidad conyugal (Clásica) pone el acento en lo conyugal.",
+      "texto": "La felicidad familiar nombra a María Alexándrovna y a Serguéi Mijáilich, diecinueve años mayor, tras perder ella a su madre. Anna Karénina desplaza el matrimonio a la alta sociedad rusa y a una vida en apariencia serena.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387599652",
-        "isbn-9788410907904"
+        "isbn-9791388015878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e853d777993c8f84",
+  "encargo": 2,
+  "fuente_hash": "f8f34cc9ca9a1f03",
   "origen": "meta-web"
 }

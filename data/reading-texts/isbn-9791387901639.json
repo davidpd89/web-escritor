@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La letra mayúscula de Toy Story 5. Primeros lectores en letra MAYÚSCULA sitúa esta obra de Disney en la etapa de descifrado inicial. Sus 32 páginas en tapa dura, publicadas por Libros Disney el 27 de mayo de 2026, ofrecen un recorrido acotado para quienes empiezan a leer por sí mismos.",
+      "texto": "Niños desde los 3 años que empiezan a leer solos siguen a Buzz y Jessie en letra mayúscula. Bonnie recibe una tableta inteligente y los juguetes afrontan esa amenaza moderna con vocabulario sencillo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 32 páginas en tapa dura se indican desde los 3 años, con letra mayúscula para facilitar la lectura. La historia de la tableta de Bonnie se cuenta breve, para primeros lectores y no para lectura seguida larga.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en la tipografía de apoyo con Disney. Aprende a leer con letra MAYÚSCULA - Toy Story. El nuevo juguete: La historia de Toy Story: 5 (Aprendo con Disney), pero prescinde del planteamiento de viñetas de Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney). Frente a Toy Story 5. Gran Libro de la película, reduce de forma notable la extensión.",
+      "texto": "Gatto. Primeros lectores en letra MAYÚSCULA sigue a Nero, gato negro en la supersticiosa Venecia. Comparte mayúscula y brevedad, pero aquí la pandilla de juguetes reacciona ante la tableta de Bonnie.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487704",
-        "isbn-9788419487636",
-        "isbn-9788419487711",
-        "isbn-9791387901653"
+        "isbn-9791387902483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f68f69c585ff5627",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ed91dc4c46a15ee1",
+  "origen": "meta-web"
 }

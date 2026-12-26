@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien investiga la literatura durante la guerra civil y quiere el recuento que ofrece Las armas y las letras: Literatura y guerra civil (1936-1939) (Contemporánea) de Andrés Trapiello. No encaja con quien busca una novela, porque son 672 páginas de ensayo e historia sobre el periodo 1936-1939.",
+      "texto": "Interesa a lectores de literatura y Guerra Civil española que buscan clásico buscado como libro de culto. Andrés Trapiello recorre cientos de escritores entre 1936 y 1939 en 672 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Austral Editorial publica edición actualizada con prólogo actualizado del autor, en tapa blanda y también tapa dura y Kindle. Recupera obra agotada sobre literatura en Guerra Civil con mirada libre y minuciosa.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Célebre y desconocido, audaz y cobarde, perseguido y perseguidor desfilan en semblanzas agudas. Salvación buscada para sí y para su tiempo se cuenta como novela veraz y misericordiosa.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 672 páginas de Las armas y las letras: Literatura y guerra civil (1936-1939) (Contemporánea) pesan, pero se abren bien para consulta y notas. Es el único formato listado de Austral Editorial y conviene para lectura por capítulos.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y mirada histórica con Madrid (Imago Mundi), de Andrés Trapiello, pero Las armas y las letras: Literatura y guerra civil (1936-1939) (Contemporánea) de Andrés Trapiello se centra en literatura y guerra civil entre 1936 y 1939. Frente a Madrid 1945: La noche de los Cuatro Caminos (Imago Mundi), de Andrés Trapiello, amplía el arco temporal y el aparato crítico por sus 672 páginas.",
+      "texto": "Madrid relata historia de ciudad desde inicios hasta hoy en clave personal y literaria de Trapiello. Las armas y las letras se concentra en escritores de Guerra Civil, activistas, silenciosos y silenciados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423358199",
-        "isbn-9788423361885"
+        "isbn-9788423358199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "318b96a4d7860f10",
+  "encargo": 2,
+  "fuente_hash": "263c868b1d4b3aab",
   "origen": "meta-web"
 }

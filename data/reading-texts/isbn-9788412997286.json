@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segador de almas: Los crímenes del agua II, de Samuel Vernal, pertenece a la narrativa de misterio y el título lo identifica como el n.º II de Los crímenes del agua. Se orienta a lectores adultos interesados en una serie de intriga criminal, con una extensión de 408 páginas.",
+      "texto": "El segundo libro de Los crímenes del agua interesa a lectores de novela negra policial con asesinatos rituales. Samuel Vernal sitúa la investigación en Valdegovía, donde aparecen víctimas mutiladas junto a símbolos vegetales. Gorka Larssen y Karmen Ayala deben relacionar los crímenes con leyendas y secretos antiguos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El segador de almas: Los crímenes del agua II se ofrece en tapa blanda y Kindle. La edición impresa de Uzanza Editorial tiene 408 páginas en castellano; Kindle constituye la alternativa digital para leer esta entrega de Samuel Vernal.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El verdugo del agua: Los crímenes del agua I, de Samuel Vernal, pertenece a la misma serie que El segador de almas: Los crímenes del agua II y comparte su vinculación con la intriga criminal. Los títulos identifican respectivamente los números I y II, por lo que El verdugo del agua aparece antes en la numeración de Los crímenes del agua.",
+      "modulo": "encaje_documentado",
+      "texto": "Una mujer aparece muerta en una poza de Valdegovía, sin pies y con un helecho trenzado sujeto a la muñeca. La repetición del ritual lleva a Gorka Larssen y Karmen Ayala a investigar leyendas locales. El caso también amenaza con revelar información que altera la percepción del subinspector sobre su propia vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El verdugo del agua es la primera entrega de Los crímenes del agua y también relaciona asesinatos con símbolos vinculados al entorno acuático. El segador de almas traslada la investigación a Valdegovía y añade leyendas del valle. Ambos siguen a Gorka Larssen y Karmen Ayala ante crímenes de aparente significado ritual.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788412997248"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2a2ae062fbc2ee0",
+  "encargo": 2,
+  "fuente_hash": "fc9b05d89847d74d",
   "origen": "copilot-web"
 }

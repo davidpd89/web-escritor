@@ -1,35 +1,38 @@
 {
   "id": "isbn-9788419431721",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Discípulo: 17 se sitúa entre la narrativa contemporánea y las cuestiones religiosas y espirituales. La obra de Paul Bourget está dirigida a lectores adultos interesados en esta combinación temática, dentro de una edición de Didaskalos en castellano.",
+      "texto": "La responsabilidad de un filósofo ante los actos de su discípulo centra esta novela psicológica de Paul Bourget. Interesa a lectores adultos de ficción que plantea dilemas éticos mediante personajes enfrentados a sus propias ideas. La acusación de asesinato contra Robert Greslou cuestiona las teorías deterministas de Adrien Sixte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Didaskalos publica El Discípulo: 17 en tapa blanda, con 272 páginas en castellano. La edición de Paul Bourget tiene fecha de publicación 2026-11-03 y presenta el número 17 como parte del título.",
+      "modulo": "encaje_documentado",
+      "texto": "Adrien Sixte defiende una explicación determinista de la conducta humana hasta que recibe la confesión de Robert Greslou. El estudiante está acusado de causar la muerte de una joven aristócrata y sus lecturas filosóficas adquieren relevancia en el caso. El conflicto examina la distancia entre formular una teoría y asumir sus consecuencias morales.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de un cura rural comparte el examen de la conciencia y la responsabilidad individual, pero lo desarrolla desde la experiencia religiosa de un sacerdote. El crimen del Padre Amaro también relaciona conducta moral y conflicto personal mediante las tentaciones de un religioso. El Discípulo sitúa ese debate en la influencia de las ideas filosóficas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786316925022",
+        "isbn-9788491053200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a19fda27ec3eee9b",
+  "encargo": 2,
+  "fuente_hash": "be5df0495ca9d693",
   "origen": "copilot-web"
 }

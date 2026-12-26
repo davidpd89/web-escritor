@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Basado en la novela de Timothy Zahn, Star Wars Thrawn nº 01 (manga): 1 (Manga Shonen) encaja con lectores juveniles que siguen la franquicia galáctica en formato manga. Sus 224 páginas, firmadas por Varios autores y publicadas por Planeta Cómic, abren el recorrido del personaje en clave de estrategia militar.",
+      "texto": "Jóvenes seguidores de Star Wars empiezan el manga de Thrawn con su detención en la frontera galáctica. El exiliado chiss llama la atención de Palpatine y asciende ayudado por Eli Vanto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 9 años marcan el inicio recomendado para este primer volumen basado en la novela de Timothy Zahn. El contenido sensible viene del ámbito militar imperial y de la estrategia de Thrawn, sin escenas descritas como explícitas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La acción se apoya en el cálculo táctico más que en el duelo tradicional, siguiendo la detención del chiss Thrawn en la frontera galáctica y su ascenso junto a Eli Vanto. Su clasificación en Cómic y manga > Fantasía y ciencia ficción > Distópica enmarca el relato dentro del universo imperial de Star Wars.",
+      "texto": "Thrawn entra en filas imperiales como genio de estrategia y táctica, observado por Palpatine. Eli Vanto actúa como ayudante en un ascenso que explica el origen del militar temido.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El anclaje en el universo de Star Wars emparenta este tomo con Star Wars: Obi-Wan Kenobi: 1 (Star Wars: Otros), aunque aquí manda el origen de un mando imperial y no una figura Jedi. Frente a Star Wars Clásicos Marvel USA nº 01 (Star Wars: Cómics Tomo Marvel), presenta la secuencia de viñetas propia del manga shonen.",
+      "texto": "Star Wars: Obi-Wan Kenobi devuelve a Obi-Wan como protagonista conocido, frente al origen imperial de Thrawn. Star Wars. Tiempos oscuros pertenece a Leyendas; este manga sigue al exiliado chiss junto a Eli Vanto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,13 +35,13 @@
       "enlaces": [
         "isbn-9791388103506",
         "isbn-9791388545917",
-        "isbn-9791387918255",
         "isbn-9791388102349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39e0df32f640f2c4",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "958f30a8f7f14d11",
+  "origen": "meta-web"
 }

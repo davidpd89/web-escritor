@@ -4,36 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se hace saber, de Ángel Del Río López, se sitúa en el ámbito de la historia y el tiempo libre. Su clasificación temática apunta a lectores interesados en contenidos históricos, mientras que sus 375 páginas permiten distinguirlo de una publicación histórica breve.",
+      "texto": "Interesa a lectores de Madrid que leen bandos municipales como retrato social, en 375 páginas de Ángel del Río López. Pregonero con trompetilla, mirones multados en obras y bando pandémico de José Luis Martínez Almeida marcan recorrido.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se hace saber se publica en tapa blanda, con 375 páginas en castellano. Ediciones la Libreria firma esta edición, publicada el 19 de enero de 2026, cuya encuadernación corresponde al formato impreso recogido para este título.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Normas, colaboración vecinal, convivencia y convocatorias populares muestran carácter y preocupaciones de cada alcalde. Sociedad de cada momento se entiende desde problemas cotidianos de madrileños.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viejos oficios de Madrid comparte con Se hace saber la autoría de Ángel Del Río López y el interés por la historia. El primero se centra en ocupaciones desaparecidas y evoca figuras como el sereno; Se hace saber figura como una obra histórica de 375 páginas, sin esa delimitación temática en su descripción editorial.",
+      "texto": "Viejos oficios de Madrid escucha chuzo del sereno y huele castañas asadas, sin bandos de alcaldes. El gran libro del aguardiente anisado sigue tradición de bebidas espirituosas, lejos de pregonero y plaza.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -43,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46dbcdf0d355378e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c6a11c756926c662",
+  "origen": "meta-web"
 }

@@ -4,49 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando era divertido (edición especial limitada Verano) (Best Seller | Ficción) se dirige a lectores adultos que buscan narrativa contemporánea de Eloy Moreno. Por su clasificación, encaja menos con quienes prefieren una novela de fantasía o una historia de aventuras.",
+      "texto": "Cuando era divertido interesa a lectores adultos de narrativa introspectiva que buscan historias relacionadas con la madurez emocional. Eloy Moreno plantea una lectura cuyo significado depende de las experiencias acumuladas por cada persona. La novela invita a revisar aspectos del pasado que se han evitado y a reconsiderar el valor de las circunstancias presentes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta versión pertenece a la edición especial limitada Verano de Penguin Bolsillo. Su ISBN 9788413148779 permite identificar esta presentación concreta de la obra de Eloy Moreno frente a otras ediciones.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "isbn13",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuando era divertido puede leerse en tapa blanda o en Kindle. La edición de bolsillo de 304 páginas permite conservar y prestar el ejemplar físico; Kindle facilita llevar la novela en un dispositivo de lectura sin ocupar espacio en la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa de Cuando era divertido vincula la comprensión de la historia con una etapa determinada de la vida. El conflicto se presenta como un encuentro con recuerdos o asuntos personales que permanecían fuera de la conciencia cotidiana. Esa revisión puede conducir tanto al malestar como a una valoración distinta de lo que se conserva en el presente.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición especial limitada Verano de Cuando era divertido presenta la novela en formato de bolsillo, dentro del sello Penguin Bolsillo. Conserva una extensión de 304 páginas y también existen versiones Kindle y audiolibro. La denominación comercial distingue esta tirada, aunque los datos facilitados no describen cambios en el texto ni materiales adicionales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viaje comparte autor con Cuando era divertido, aunque su presentación editorial evita describir el argumento y propone una aproximación distinta al lector. Estuche Eloy Moreno: (Contiene: El bolígrafo de gel verde | Tierra | El regalo | Cuando era divertido |Lo que encontré bajo el sofá) (Best Seller | Ficción) incluye la misma obra junto a otros títulos del autor, frente a esta edición individual.",
+      "texto": "Cuando era divertido y El viaje comparten una presentación que reserva al lector la interpretación de la historia. En Cuando era divertido, Eloy Moreno relaciona la lectura con la madurez y con recuerdos que pueden resultar incómodos. El viaje prescinde deliberadamente de una descripción argumental, de modo que la experiencia comienza sin una explicación previa de su contenido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466685382",
-        "isbn-9791388147203"
+        "isbn-9788466685382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79e5e3e5c609a6ef",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "9ea49f813e4443ee",
+  "origen": "copilot-web"
 }

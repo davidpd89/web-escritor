@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren relatos de Clarice Lispector reunidos en un solo volumen. Quien prefiera una única novela continua puede encontrar dispersa una recopilación de 584 páginas.",
+      "texto": "Quien quiera toda la narrativa breve de Clarice Lispector en un solo volumen lo tiene reunido aquí en 584 páginas. Sus relatos vuelven sobre la existencia cotidiana y los interrogantes de la condición humana con voz personalísima.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se tiene el volumen completo para consultar relatos sueltos en papel. En Kindle, sus 584 páginas se llevan en el móvil o en un lector sin cargar el libro físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada relato condensa inquietudes universales sin necesidad de una trama novelesca continua. La lectura permite entrar y salir por piezas emblemáticas de la literatura brasileña y comparar registros de una misma autora.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Agua viva (Contemporánea | Narrativa), también de Clarice Lispector. La diferencia está en el planteamiento de recopilación de cuentos frente a un título individual.",
+      "texto": "Todas las crónicas reúne periodismo del Jornal do Brasil, no ficción breve. La hora de la estrella es una novela corta de miseria anónima; Todos los cuentos abarca en cambio el conjunto de sus relatos en un volumen.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381703"
+        "isbn-9788466381789",
+        "isbn-9788466381697",
+        "isbn-9788410415829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38501aa43f25736f",
+  "encargo": 2,
+  "fuente_hash": "e68815aeb03c80e5",
   "origen": "meta-web"
 }

@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jean-Pierre Gibrat reúne en Matteo. Edición integral: 1 una obra de cómic y novela gráfica con enfoque de novela histórica. El propio título lo identifica como el n.º 1, pensado para quienes prefieren arrancar desde el primer tomo recopilado. Sus 448 páginas ofrecen un volumen denso editado por Norma Editorial.",
+      "texto": "Edición integral 1 para lectores de epopeya histórica europea en cómic. Jean-Pierre Gibrat sigue a Mattéo, hijo de anarquista español enamorado de Juliette. Sus 448 páginas cruzan dos guerras mundiales, revolución bolchevique y Guerra Civil española.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura define la edición de Matteo. Edición integral: 1 en el catálogo de Norma Editorial. Cuenta con 448 páginas en castellano y figura bajo la referencia Tapa dura · Norma Editorial, fechada el 2026-10-23.",
+      "modulo": "encaje_documentado",
+      "texto": "Idealismo y temeridad heredados empujan a Mattéo a una vida nómada entre grandes conflictos. Romántico y cínico, reniega de causas salvo las perdidas. El personaje contradictorio sostiene la primera mitad del siglo XX sin convertirla en lección.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jamás tendré 20 años une a Isabel y Jaime en 1936, costurera y artillero republicano. La balada del norte. Tomo 4 cierra una revolución efímera en su cuarto tomo. Matteo abarca más décadas y países, siguiendo a un solo nómada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982640",
+        "isbn-9788418909504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ae9a9301aea8af8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1e5bae4f5ba45db7",
+  "origen": "meta-web"
 }

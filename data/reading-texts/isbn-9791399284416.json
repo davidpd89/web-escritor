@@ -1,35 +1,37 @@
 {
   "id": "isbn-9791399284416",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stherly-Neilla Idely reúne en Trazarte una propuesta poética breve, pensada para quien busca composiciones cortas en castellano. El volumen de Editorial Letra Eterna S.l se queda en 50 páginas, un recorrido compacto frente a antologías extensas. Conviene a lectores que prefieren piezas concisas de poesía publicada el 2026-11-20.",
+      "texto": "Veintisiete poemas de amor organizados de la A a la Z examinan cómo cambia la percepción de una mujer al sentirse amada. Interesa a lectores de poesía íntima sobre deseo, vulnerabilidad y conocimiento personal. Stherly-Neilla Idely construye el conjunto como un retrato del hombre amado desde la mirada de quien lo desea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trazarte figura en Tapa blanda y Kindle dentro de las opciones de Editorial Letra Eterna S.l. La edición física en castellano suma 50 páginas y se identifica con el ISBN 9791399284416. Quien busque el texto digital cuenta con la variante Kindle junto al ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "La voz poética parte de una relación satisfactoria consigo misma y descubre nuevas contradicciones al compartir su intimidad. Los poemas exploran el deseo, la necesidad de comprensión y el temor a perder a la persona amada. La organización alfabética reúne distintas facetas de ese vínculo y construye un retrato sentimental desde una perspectiva femenina.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sábanas blancas también utiliza el cuerpo y el deseo para explorar la identidad, pero incorpora experiencias de culpa, memoria y violencia. Trazarte concentra su mirada en una relación amorosa y en la vulnerabilidad que aparece durante la intimidad. Sus veintisiete poemas siguen una organización alfabética y retratan al hombre amado desde la perspectiva de una mujer.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410212688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ceebce7858d6bcc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8d74ebc5d8b3a9cb",
+  "origen": "copilot-web"
 }

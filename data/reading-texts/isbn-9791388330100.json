@@ -1,43 +1,48 @@
 {
   "id": "isbn-9791388330100",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el romance contemporáneo de Begoña F. Baílez y quiere una historia de 392 páginas para lectura continuada. No encaja si busca ensayo o guía práctica, porque Un otoño en Ceapaire se presenta en romance y en formato de novela.",
+      "texto": "El bloqueo de un escritor tras una ruptura sentimental da comienzo a este romance contemporáneo entre Noah Lee y Blaise Price. La novela se dirige a lectores adultos interesados en relaciones que nacen de la amistad y se complican por expectativas personales diferentes. Ceapaire, un pueblo de Cabo Cod, sirve de escenario para el acercamiento entre ambos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de 392 páginas funciona para conservar y prestar; en Kindle se lee completo en el móvil y permite ajustar letra para sesiones largas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores mayores de 18 años son el público indicado para esta novela romántica de 392 páginas. La historia incluye una ruptura de pareja, inseguridad profesional y dificultades para afrontar una nueva relación. Noah Lee arrastra un bloqueo creativo relacionado con su anterior vínculo sentimental, mientras la atracción por Blaise Price pone en riesgo una amistad.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ceapaire funciona como refugio para Noah Lee después de abandonar su vida anterior y perder la confianza en su escritura. Allí conoce a Blaise Price, un profesor vinculado al negocio familiar, con quien desarrolla una amistad atravesada por la atracción. El conflicto romántico surge de la distancia entre sus proyectos personales y el temor a perjudicar su relación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Diario de una periodista (ROMANTICA), de Begoña F. Baílez y con Horneando la Navidad, de Begoña F. Baílez, ambas de la misma escritora. Frente a Diario de una periodista, Un otoño en Ceapaire plantea otro escenario estacional, y frente a Horneando la Navidad, mantiene el tono romántico pero con extensión distinta de 392 páginas.",
+      "texto": "Horneando la Navidad también presenta a un protagonista insatisfecho con su situación profesional, aunque sitúa el conflicto en una empresa de dulces y en un contexto navideño. Rivales perfectos desarrolla la atracción entre personajes enfrentados en la Fórmula Uno. Un otoño en Ceapaire parte de una amistad y de las inseguridades de un escritor que intenta recuperar su rumbo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410479845",
-        "isbn-9788410479531"
+        "isbn-9788410479531",
+        "isbn-9788410479418"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "781dbfa46a4bc290",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4b4742a0f8795a25",
+  "origen": "copilot-web"
 }

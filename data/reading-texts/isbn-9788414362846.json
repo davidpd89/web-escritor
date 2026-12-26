@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan un misterio con un profesor de matemáticas en el centro. Quien prefiera historias fuera del instituto o sin un caso por resolver puede no encontrar aquí lo que busca.",
+      "texto": "Resolver problemas de lógica dentro de una investigación criminal puede atraer a jóvenes aficionados a los desafíos matemáticos. También encaja con estudiantes poco motivados por la asignatura, pues las ecuaciones adquieren una función concreta dentro de la búsqueda del responsable de un crimen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El asesinato del profesor de matemáticas (LECTURAS TOP - Juvenil), de Jordi Sierra i Fabra, tiene 168 páginas y cabe en la mochila para leer en trayectos cortos. En Kindle, ese mismo texto de Anaya Infantil y Juvenil se lleva entero en el móvil sin añadir peso al equipaje.",
+      "modulo": "encaje_documentado",
+      "texto": "Una última oportunidad para aprobar matemáticas se transforma en una investigación cuando Adela, Luc y Nico encuentran herido a su profesor. El plazo que termina a las seis de la tarde convierte cada problema resuelto en un avance hacia el esclarecimiento de lo sucedido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y planteamiento escolar con El asesinato de la profesora de lengua (LECTURAS TOP - Juvenil), de Jordi Sierra i Fabra, aunque aquí la víctima es el profesor de matemáticas. Frente a Radiografía de chica con tatuaje, de Jordi Sierra i Fabra, este libro se sitúa en el entorno del instituto y no en una trama nocturna.",
+      "texto": "El asesinato de la profesora de lengua comparte el escenario educativo y la introducción de una amenaza mortal que altera la rutina escolar. En El asesinato del profesor de matemáticas, la investigación depende específicamente de operaciones numéricas, ecuaciones y ejercicios de razonamiento lógico.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788414362839",
-        "isbn-9788424678982"
+        "isbn-9788414362839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72673f4172db1053",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72edd22bfab8a5ff",
+  "origen": "chatgpt-web"
 }

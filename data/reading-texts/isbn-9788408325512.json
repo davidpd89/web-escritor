@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a lectores de narrativa contemporánea y misterio en castellano que sigan la obra de Kim Jiyun en Editorial Planeta. Quienes busquen no ficción o lecturas técnicas pueden pasar de largo ante sus 320 páginas.",
+      "texto": "Quien busca novela coreana reconfortante entra en el local de la señora Jeong Geumnam en Seúl. La Abuela de Hyehwadong esconde mensajes manuscritos en papel de aluminio bajo el arroz de sus dosirak.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ofrece tapa blanda y Kindle para sus 320 páginas en castellano. La tapa blanda encaja en estantería o regalo, mientras que Kindle facilita llevar el texto en el móvil o lector digital; no figura edición en tapa dura ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Jung, madre primeriza al borde del colapso, Hae-young, enfermera marcada por el silencio, y Hae-in, vendedor con un amor oculto, cruzan la tienda. Cada plato y cada nota mueven heridas también presentes en Geumnam.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda relación directa con El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo, de Kim Jiyun: El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo, de Kim Jiyun, con quien comparte autora. La diferencia reside en el motivo central de cada título: recetas vinculadas a la señora Jeong frente a la lavandería de Yeonnam-dong.",
+      "texto": "El misterio de la lavandería de Yeonnam-dong reúne vecinos de Seúl alrededor de un diario anónimo. Aquí el vínculo nace de dosirak y notas bajo el arroz, mientras Hotel Dear Grace pregunta qué olvidar para ser feliz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788410427570",
         "isbn-9788408308409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "738cbe401781af51",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ba4e4197a999f929",
+  "origen": "meta-web"
 }

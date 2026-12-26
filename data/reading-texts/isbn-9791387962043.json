@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wind Breaker 16 (Shônen) se identifica en el título como el número 16 de la serie de Satoru Nii. Es un manga de acción juvenil desde los 12 años que desarrolla una batalla ya iniciada: Wind Breaker lucha por mantenerse como banda frente a los antiguos alumnos del Fûrin, con la intervención de antiguos rivales.",
+      "texto": "El tomo 16 de Wind Breaker continúa la batalla por la supervivencia del Fûrin. Está recomendado desde los 14 años y se dirige a quienes siguen los enfrentamientos entre bandas y las relaciones de lealtad entre sus miembros. La llegada de antiguos rivales de la Shishitôren modifica el equilibrio del combate.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La supervivencia de Wind Breaker como pandilla depende de su enfrentamiento con los exalumnos del Fûrin. La llegada de Shishitôren permite contraatacar, mientras Tsubakino reacciona ante los insultos dirigidos a Umemiya y Kaji se enfrenta a Banjô. El volumen desarrolla varios combates simultáneos dentro de una historia de acción shōnen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada para este volumen de Wind Breaker. La historia contiene peleas entre bandas, amenazas a la continuidad del grupo y enfrentamientos motivados por insultos personales. La intensidad de los combates y la agresividad de algunos personajes pueden resultar delicadas para lectores sensibles a la violencia física.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La aparición de la Shishitôren convierte una situación desfavorable para el Fûrin en una oportunidad de contraataque. Tsubakino reacciona ante las ofensas dirigidas a Umemiya, mientras Kaji se enfrenta a Banjô. El conflicto combina combates individuales y alianzas entre antiguos adversarios, con la continuidad de Wind Breaker en juego.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wind Breaker 17 (Shônen) continúa el conflicto que Wind Breaker 16 (Shônen) desarrolla contra los antiguos alumnos del Fûrin. El número 16 se concentra en la llegada de Shishitôren y los enfrentamientos de Tsubakino y Kaji, mientras el 17 desplaza la atención hacia el objetivo oculto del ataque y las consecuencias de la batalla para Wind Breaker.",
+      "texto": "Wind Breaker 15 desarrolla la defensa del Fûrin mediante los combates de Sakura y Sugishita contra sus antiguos alumnos. El tomo 16 continúa esa batalla, pero introduce el apoyo de la Shishitôren y nuevos enfrentamientos personales. Wind Breaker 17 prosigue la serie con la revelación del verdadero objetivo de los adversarios.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788410305977",
         "isbn-9791387962623",
         "isbn-9788419819635"
       ]
@@ -36,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6015ec9795c8d143",
+  "encargo": 2,
+  "fuente_hash": "62b5e355c7e42e71",
   "origen": "copilot-web"
 }

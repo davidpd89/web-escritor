@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guille detective y el misterio del libro roto (Guille detective #3), de Susanna Isern y Toni Galmés, encaja con lectores infantiles que disfrutan de los misterios y de seguir una serie. El título lo identifica como el n.º 3, así que quien empieza aquí se incorpora a una historia ya en marcha. No encaja con quien busca una lectura larga, porque consta de 40 páginas.",
+      "texto": "Desde los 5 años, el tercer Guille detective interesa a niños que disfrutan buscando pistas en historias de animales. Guille y Trufi investigan quién ha estropeado el ejemplar más antiguo de la biblioteca de su aldea. La ausencia de Cabra Policía, enferma de un resfriado, convierte a los protagonistas en responsables de resolver el caso.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que aguanta bien el uso repetido de un libro infantil de 40 páginas. La encuadernación rígida también lo hace cómodo para leerlo en voz alta y para regalar. Quien prefiere leer en el móvil o escuchar la historia no tiene aquí esa opción.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, Guille detective y el misterio del libro roto presenta una investigación de 40 páginas en formato cuadrado de 25 cm. Las ilustraciones de Toni Galmés acompañan una historia breve con indicios escondidos entre las páginas de un libro. Su extensión permite seguir el caso mediante lectura compartida y observación de las escenas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Magic Animals 6. Misterio en el hotel del lago, de Susanna Isern y Carles Dalmau, comparte autora y misterio, pero Guille detective y el misterio del libro roto (Guille detective #3) se centra en un detective y en un libro roto. Frente a Brigada Felina 1 - Los guardianes de isla Brumosa (Mi primer cómic), de Susanna Isern, también comparte autora, aunque aquel se presenta como primer cómic y este como tercer volumen de una serie de detective.",
+      "texto": "Magic Animals 6 y Guille detective y el misterio del libro roto comparten el misterio como motor de aventuras protagonizadas por personajes infantiles. El primero sitúa su investigación en un hotel del Valle de Blim. El segundo traslada el caso a una biblioteca de animales, donde Guille y Trufi deben interpretar pistas relacionadas con un ejemplar antiguo dañado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448873226",
-        "isbn-9788408286813"
+        "isbn-9788408286813",
+        "isbn-9788408297895"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "397a81eb03946f76",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "08ed61c68b4e5eca",
+  "origen": "copilot-web"
 }

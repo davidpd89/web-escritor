@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica con misterio firmada por Javier Sierra. La cena secreta (Autores Españoles e Iberoamericanos) está en Novela histórica y Misterio y thriller, no en manual práctico ni en infantil.",
+      "texto": "La investigación de un mural de Leonardo da Vinci interesa a lectores de intriga histórica basada en enigmas artísticos. Javier Sierra sitúa la acción en Milán, en 1497, y convierte las sospechas sobre La Última Cena en un caso para un inquisidor experto en códigos. La relación entre pintura, religión y mensajes secretos sostiene el misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 368 páginas de Editorial Planeta en castellano aguantan relectura y préstamo, edición de 2026-09-16. En Kindle, La cena secreta (Autores Españoles e Iberoamericanos) de Javier Sierra se lleva completa en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a La cena secreta (Biblioteca Javier Sierra), de Javier Sierra, es el mismo título de Javier Sierra con otra presentación. Comparado con El maestro del Prado: Edición limitada a precio especial (Colección Especial), de Javier Sierra, mantiene autoría y fondo histórico con otro caso.",
+      "modulo": "encaje_documentado",
+      "texto": "Unas cartas dirigidas al papa Alejandro VI denuncian supuestas irregularidades religiosas en la pintura que Leonardo prepara en Milán. Fray Agustín Leyre debe examinar el mural y averiguar quién envía los mensajes. La novela construye su intriga alrededor de los símbolos pictóricos, las sospechas de herejía y los secretos de la corte de los Sforza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maestro del Prado también explora significados ocultos en pinturas, aunque su recorrido se centra en obras conservadas en el museo madrileño. El plan maestro amplía esa relación entre arte y misterio hacia la influencia de unos maestros instructores en la civilización. La cena secreta concentra la investigación en un mural renacentista y unas cartas cifradas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325796",
-        "isbn-9788408316749"
+        "isbn-9788408316749",
+        "isbn-9788408325789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94352ed87aa54649",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ab922aef4e002820",
+  "origen": "copilot-web"
 }

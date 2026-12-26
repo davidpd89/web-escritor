@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Albert Monteys y John Kennedy Toole firman La conjura de los necios (Sillón Orejero) en una edición de Astiberri Ediciones. Quien busca esa obra en formato de cómic tiene aquí 240 páginas en castellano.",
+      "texto": "La conjura de los necios interesa a lectores adultos de sátira gráfica sobre personajes excéntricos y contradicciones sociales. Ignatius J. Reilly protagoniza una historia ambientada en Nueva Orleans donde su erudición choca con la vida cotidiana. Albert Monteys y John Kennedy Toole figuran como autores de esta edición.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ignatius J. Reilly representa el enfrentamiento entre una visión intelectual grandilocuente y una realidad social que no se ajusta a sus expectativas. La historia reúne personajes extravagantes de Nueva Orleans, desde trabajadores hasta figuras policiales. La sátira utiliza sus encuentros para cuestionar comportamientos, jerarquías y formas de entender la normalidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Astiberri Ediciones publica La conjura de los necios (Sillón Orejero), de Albert Monteys y John Kennedy Toole, en tapa dura con 240 páginas. Es la única opción disponible, en castellano, sin Kindle ni audiolibro para esta edición fechada el 2026-10-01. El ISBN 9791387927141 identifica ese volumen impreso dentro de cómic y novela gráfica.",
+      "modulo": "esta_edicion",
+      "texto": "La conjura de los necios aparece en la colección Sillón Orejero de Astiberri, con Albert Monteys y John Kennedy Toole acreditados como autores. Esta edición de 240 páginas se presenta en tapa dura y está catalogada como cómic. Traslada al formato gráfico una historia originalmente novelística protagonizada por Ignatius J. Reilly.",
       "evidencias": [
-        "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatomía de un esqueleto (Sillón Orejero), de Pep Brocal, comparte la referencia Sillón Orejero en el título. Frente a ese volumen, La conjura de los necios (Sillón Orejero) lleva los nombres de Albert Monteys y John Kennedy Toole.",
+      "texto": "El cantar de Renardo y La conjura de los necios comparten el uso de la sátira para cuestionar comportamientos humanos. Joann Sfar reinterpreta un poema satírico tradicional; la historia de Ignatius J. Reilly utiliza personajes extravagantes de Nueva Orleans para criticar las convenciones sociales. Ambas trasladan materiales literarios al ámbito del cómic desde el humor mordaz.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788410332379"
+        "isbn-9788419737342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8def65b01bbc8b4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "220c26e5f800fc34",
+  "origen": "copilot-web"
 }

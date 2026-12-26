@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucinda Riley firma una novela de 544 páginas incluida por la editorial en narrativa contemporánea y romance. Su clasificación en Vacaciones y festividades la presenta sin numeración de saga.",
+      "texto": "Los lectores adultos de historias familiares encontrarán una novela centrada en los cambios vitales durante la madurez. Posy Montague debe afrontar la posible venta de su hogar, las dificultades de sus descendientes y el regreso de un antiguo amor que conserva secretos del pasado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Admiral House reúne los recuerdos de infancia de Posy y buena parte de su historia familiar, pero su deterioro obliga a plantearse la venta. La reaparición de Freddie introduce una incertidumbre sentimental que vincula las decisiones presentes con acontecimientos todavía desconocidos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de Helena (Best Seller | Ficción), también de Lucinda Riley, comparte colección Best Seller | Ficción sin pertenecer a una saga numerada. La hermana luna (edición limitada · Verano) (Las Siete Hermanas 5): La historia de Tiggy (Campaña | Ahora por menos) sí forma parte de Las Siete Hermanas.",
+      "texto": "La última canción de amor comparte el interés por los secretos conservados durante largos periodos. Su misterio gira alrededor de una figura desaparecida del mundo musical, mientras que La habitación de las mariposas concentra la tensión en una propiedad familiar inglesa y el regreso de un antiguo amor.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788466353809",
-        "isbn-9788466388818",
-        "isbn-9788466381178"
+        "isbn-9788466391191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c72620dc60fb0389",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "004fb1778554ba54",
+  "origen": "chatgpt-web"
 }

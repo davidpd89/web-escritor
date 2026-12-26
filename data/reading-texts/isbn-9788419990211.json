@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ediciones Godot reúne Momentos estelares de la humanidad (NO FICCIÓN) en 256 páginas de Stefan Zweig. Amazon lo sitúa en historia y ensayo, historia, y la editorial añade biografías y memorias, ensayo, historia y juvenil.",
+      "texto": "Waterloo, Bizancio y la expedición del capitán Scott sirven a Stefan Zweig para reconstruir instantes decisivos de la historia. Interesa a lectores que disfrutan de episodios históricos narrados mediante escenas y conflictos personales. El libro también incorpora momentos de creación artística protagonizados por Goethe y Händel.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El desenlace de Waterloo y la muerte del capitán Scott muestran acontecimientos en los que una decisión o una circunstancia adquieren consecuencias históricas. Zweig alterna esos episodios con la composición de la Elegía de Marienbad por Goethe y la recuperación creativa de Händel. El enfoque combina reconstrucción biográfica y narración dramática de instantes decisivos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Momentos estelares de la humanidad: 14 miniaturas históricas precisa catorce miniaturas históricas en su nombre. El mundo de ayer: Memorias de un europeo (Clásicos) cambia ese conjunto histórico por las memorias de un europeo.",
+      "texto": "Momentos estelares de la humanidad: 14 miniaturas históricas también organiza la historia alrededor de instantes decisivos y sus consecuencias. Momentos estelares de la humanidad: Catorce Miniatures Historicas presenta el mismo recorrido en una colección ilustrada. La edición de Godot mantiene el enfoque narrativo sobre episodios como Waterloo, Bizancio y la expedición antártica de Scott.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788441442030",
         "isbn-9788495359926",
-        "isbn-9788410313835"
+        "isbn-9788418933530",
+        "isbn-9788441442030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9b9f5dfa38af445",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7e1c5463ad7fc353",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 456 páginas, esta obra de consulta resulta adecuada para quienes buscan un repertorio amplio sobre la evolución de la cartografía. Su cruce entre ciencias de la Tierra, historia y atlas encaja con lectores que prefieren láminas y referencia frente a una guía práctica de ruta.",
+      "texto": "Aficionados a mapas recorren más de 5000 años de cartografía en orden cronológico. Cartas astrales chinas, mapamundis medievales, fondo marino y superficie lunar se sitúan en su contexto.",
       "evidencias": [
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Navegantes polinesios, líneas de rumbo y dragones acechantes muestran técnicas y creencias al mapear. Escalas, brújulas y símbolos meteorológicos explican cómo se leían esos mapas famosos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de la motocicleta (Transportes): La historia visual definitiva (Enciclopedia visual), de DK responde a la misma lógica de catálogo ilustrado de DK. Mapas: Historia anotada de la cartografía (Mapa a mapa) (Enciclopedia visual), de DK gira en torno a la representación geográfica y los atlas, sin centrarse en un vehículo.",
+      "texto": "El libro de los aviones recorre 800 máquinas legendarias, de pioneros a reactores comerciales, en enciclopedia visual. Mapas cambia aeronaves por más de 5000 años de cartografía: cartas astrales chinas, mapamundis medievales, fondo marino y superficie lunar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241804384"
+        "isbn-9780241837696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42f83f9d13582e11",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ba62aa51d25d59c6",
+  "origen": "meta-web"
 }

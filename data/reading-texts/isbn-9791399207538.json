@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores infantiles que disfrutan de las aventuras fantásticas narradas mediante viñetas. Sus 58 páginas encajan con quienes prefieren lecturas gráficas breves frente a novelas extensas en prosa.",
+      "texto": "De 5 a 8 años, se recomienda a pequeños lectores de fantasía que disfrutan de las aventuras sobre amistad y familia. Es la segunda entrega de La voz de Simas, donde adquieren especial importancia los vínculos de Lucas con su padre y las decisiones que afronta durante el viaje.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 58 páginas del cómic en un volumen de extensión reducida. La lectura en papel permite recorrer las viñetas y apreciar su distribución en cada página sin depender de una pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "Las ilustraciones de Pili Sierra acompañan una aventura de 58 páginas en formato de cómic infantil. Su extensión permite repartir la lectura en sesiones breves, siguiendo el recorrido de Lucas y la libélula Fynn entre las aldeas de Razón y Calma.",
       "evidencias": [
-        "formatos_disponibles",
+        "otros_papeles",
         "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica) comparte el formato de aventura ilustrada para pequeños lectores. Los dinosaurios protagonizan su propuesta, mientras La voz de Simas concede mayor importancia a los secretos familiares y los vínculos afectivos.",
+      "evidencias": [
+        "saga_amazon",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890989642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89912463d6096b90",
+  "fuente_hash": "37a78a2fe8330379",
   "origen": "chatgpt-web"
 }

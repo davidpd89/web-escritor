@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seis páginas que se convierten en palacio de las hadas, con relato, ilustraciones y personajes para jugar. La reina Peperina culpa a los polvos mágicos sueltos del desorden matutino.",
+      "texto": "Niños desde los 5 años que montan escenarios de hadas abren un palacio revuelto por polvos mágicos. La reina Peperina protagoniza el relato y el libro se convierte en palacio para jugar.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cinco años encaja con 6 páginas en tapa dura y un tamaño de 29 × 29 cm para desplegarlo. El relato de la reina Peperina es breve; el uso principal es convertirlo en palacio con personajes.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El castillo medieval (Escenas fantásticas), de Florencia Cafferata, comparte colección y autora, pero entra en Camelot con el rey Arturo. Este volumen se queda en el palacio de la reina Peperina y sus polvos mágicos.",
+      "texto": "Fiesta en la casa de muñecas parte de El Cascanueces, con Clara entre sus juguetes. El castillo medieval monta Camelot con el rey Arturo, mientras aquí se despliega el palacio de la reina Peperina.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370342494",
         "isbn-9791370342517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f870651ac4b69e8",
+  "encargo": 2,
+  "fuente_hash": "d80eacc37af66f4b",
   "origen": "meta-web"
 }

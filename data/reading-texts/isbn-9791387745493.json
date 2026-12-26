@@ -1,42 +1,50 @@
 {
   "id": "isbn-9791387745493",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieren un libro corto de Jaime Siles, de 92 páginas, para leerlo entero y luego volver a textos sueltos. Colvmnae: 1319 pide atención al lenguaje, no seguimiento de una historia. No encaja con quien espera un ensayo que explique la obra ni con quien prefiere narrativa con escenas y personajes.",
+      "texto": "Interesa a lectores de Jaime Siles, catedrático de Filología Latina y traductor de Paul Celan. Colvmnae se publica en Visor Libros con 92 páginas, tras sus premios García Lorca y Reina Sofía.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Visor Libros lo ofrece en tapa blanda, un formato ligero para transportar Colvmnae: 1319 y consultarlo a ratos. Sus 92 páginas hacen que se abra con facilidad y que no ocupe mucho en bolso o mochila. Para quien lo quiera como ejemplar de conservación, conviene asumir que la cubierta flexible se marca más con el uso continuado.",
+      "modulo": "encaje_documentado",
+      "texto": "Poemario breve de un autor con monografías lingüísticas y literarias y traducción de Wordsworth o Martin Walser. Esa trayectoria filológica acompaña la lectura de Colvmnae en 92 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Su par más claro es Himnos tardíos: 1320, de Jaime Siles, porque la numeración, 1319 y 1320, los sitúa uno junto al otro. Compararlos ayuda a decidir si se prefiere empezar por este título o continuar con el siguiente número del mismo autor. La diferencia visible está en el título y en el enfoque que cada nombre sugiere antes de abrirlos.",
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de Visor Libros, numerada 1319 en la colección. La solapa repasa premios desde Música de agua en 1983 hasta el Reina Sofía de Poesía Iberoamérica en 2026.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la piel, la sombra: 1328 es de María Martín Hernández, nacida en 1996 y graduada en Filología Hispánica. Colvmnae pertenece a Jaime Siles, nacido en Valencia en 1951, con larga trayectoria premiada.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387745660"
+        "isbn-9791388563287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c5024a46e18026b",
+  "encargo": 2,
+  "fuente_hash": "b5206cf35b79c11c",
   "origen": "meta-web"
 }

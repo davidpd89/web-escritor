@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manipulación directa con imanes sustituye a la lectura larga en Princesas. Vísteme con imanes 2: Libro magnético, un volumen de Libros Disney de apenas 10 páginas en tapa dura. Resulta adecuado para juego infantil centrado en vestir personajes, no para tramas extensas ni narración continuada. Su brevedad responde a la mecánica física del soporte.",
+      "texto": "Niñas desde los 3 años que visten princesas activas tienen aquí a Vaiana, Bella, Ariel, Mulán, Aurora y Mérida. Unas practican esgrima, otras tiro con arco, bosque o playa, y cada escena pide ropa imantada adecuada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, 10 páginas en tapa dura forman el segundo libro magnético de princesas. Aurora, Blancanieves, Cenicienta, Mérida, Jasmine y Rapunzel se visten una y otra vez.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte mecánica magnética con Princesas. Viste a las princesas con imanes: Libro magnético, aunque se presenta como segunda entrega del motivo de vestuario. Frente a Stitch. Vísteme con imanes: Libro magnético, mantiene el juego de cambiar atuendos pero traslada el foco de Stitch a las princesas de Libros Disney.",
+      "texto": "Princesas. Viste a las princesas con imanes: Libro magnético plantea un vestido para cada ocasión en general. Vísteme con imanes 2 concreta qué hacen Vaiana, Mulán o Mérida: esgrima, tiro con arco, bosque y playa.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418335952",
-        "isbn-9791387901417"
+        "isbn-9788418335952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51f40763a47d2054",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "abc8967180cc89d1",
+  "origen": "meta-web"
 }

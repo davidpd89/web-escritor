@@ -3,42 +3,49 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "Dark academia, venganza y un acosador se cruzan en la Universidad Sorrowsong, reservada a familias poderosas. Ophelia duda entre hacer justicia por sus padres y su unión creciente con Alex.",
+      "modulo": "para_quien",
+      "texto": "Como primer volumen de Universidad Sorrowsong, Nightshade introduce una historia de amor atravesada por una investigación familiar. Interesa a lectores juveniles de dark academia con protagonistas enfrentados por sus orígenes. Ophelia llega a una universidad escocesa para esclarecer la muerte de sus padres y termina acercándose al hijo del hombre al que responsabiliza.",
       "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Ophelia consigue entrar mediante una beca en Sorrowsong, una institución reservada a familias adineradas. Su propósito es investigar el fallecimiento de sus padres, pero la relación con Alex Corbeau-Green pone en conflicto sus sentimientos y sus sospechas. La presencia de un acosador introduce otra amenaza en una trama de secretos y diferencias sociales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Booket data Nightshade (Universidad Sorrowsong, 1): Edición limitada (Colección Especial) el 2027-01-08, en libro de bolsillo de 432 páginas. Constan tapa blanda y Kindle.",
+      "texto": "Nightshade se presenta como edición limitada de la Colección Especial, en formato de bolsillo. Reúne 432 páginas y corresponde al comienzo de Universidad Sorrowsong, una bilogía cuya segunda entrega es Daybreak. Esta presentación permite adquirir por separado el primer volumen de la historia de Ophelia y Alex Corbeau-Green.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "saga_amazon",
+        "afines_catalogo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Daybreak (Universidad Sorrowsong 2) / Daybreak (Sorrowsong University Book 2) se anuncia como desenlace de Nightshade. Estuche Universidad Sorrowsong: Nightshade + Daybreak (Ficción) reúne la bilogía; este volumen abre la historia de Ophelia.",
+      "texto": "Universidad Sorrowsong 2. Daybreak desarrolla el desenlace de la bilogía que comienza con Nightshade. El primer libro establece el conflicto entre Ophelia y la familia de Alex Corbeau-Green, ligado a la muerte de sus padres. La continuación permite seguir las consecuencias de esa investigación y de una relación sentimental marcada inicialmente por la desconfianza.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328018",
-        "isbn-9786073947299"
+        "isbn-9788408324485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "723bf8d3f8eaa9c8",
-  "origen": "meta-web"
+  "origen": "copilot-web",
+  "encargo": 2
 }

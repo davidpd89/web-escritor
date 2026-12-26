@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mechanika: 8 (Fantasy), de José Antonio Bonilla, lleva el número en el título, que lo identifica como el n.º 8. La editorial lo incluye en fantasía y relatos, dato que orienta sobre su forma.",
+      "texto": "Interesa a lectores de historia alternativa y steampunk militar en Polonia de 1919. José Antonio Bonilla enfrenta Bronya bolcheviques de diésel y Metal de Dios a Mechanika polacos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tunguska en 1908 abre la Orden del Acero y cambia Europa antes de la invasión bolchevique. Aleska, familia asesinada por un coloso, busca pilotar blindado y encontrar a la soldado rusa culpable.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mechanika: 8 (Fantasy), de José Antonio Bonilla, llega en Apache Libros con 194 páginas en tapa blanda. Es una edición en castellano de 2026-09-14 y, para ese número 8 que marca el título, no se ofrece tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Ogros (Freder), de Adrian Tchaikovsky, pone a los ogros en primer plano ya desde el título. José Antonio Bonilla titula Mechanika: 8 (Fantasy), con numeración de serie y marca Fantasy entre paréntesis.",
+      "texto": "Dan Diésel 4: El enigma de otro mundo investiga Yellow Rock y posible nave aterrizada en Estados Unidos. Mechanika convierte metal caído en Siberia en guerra de colosos en Polonia 1919.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387689988"
+        "isbn-9788413927558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89b4ef14fdc0e943",
+  "encargo": 2,
+  "fuente_hash": "ec2d557cf5f131c4",
   "origen": "meta-web"
 }

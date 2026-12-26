@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Rosa Montero en piezas breves y en edición de bolsillo de 336 páginas. No encaja con quien busque una novela larga y seguida de la misma autora.",
+      "texto": "Para lectores interesados en la Transición contada mediante crónicas y reportajes de 1978 a 1988. Las 336 páginas reúnen Atocha, el intento de golpe de Estado, Riaño, el juicio por el Nani, la droga, el terrorismo y la gira Rock and Ríos.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Libro de bolsillo Penguin Bolsillo de 336 páginas reúne reportajes publicados en El País con prólogo de autora. Técnicas de ficción hacen que crónicas de urgencia se lean hoy como relatos.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es libro de bolsillo de Penguin Bolsillo, con 336 páginas manejables para llevar en bolso, leer por cuentos sueltos y marcar una pieza. En Kindle se guarda en el móvil, no ocupa estantería y facilita retomar un texto breve en un trayecto. Para subrayar, prestar o regalar, papel; para llevarlo siempre encima, pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Democratización y modernización turbulentos, violencia y esperanza simultáneas marcan década de ochenta. Territorios remotos dentro de España se presentan como gabinete de curiosidades: pasen y vean.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El peligro de estar cuerda (Novela), de Rosa Montero, por compartir autoría. Se diferencia en la forma anunciada, cuentos frente a novela en el título de aquel.",
+      "texto": "El peligro de estar cuerda explora mente y creatividad entre ensayo y ficción. Cuentos verdaderos mira realidad española de Transición mediante crónicas periodísticas convertidas en literatura.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432251252"
@@ -38,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7eafd3e00d5acdd",
+  "encargo": 2,
+  "fuente_hash": "889f72b8d5d66943",
   "origen": "meta-web"
 }

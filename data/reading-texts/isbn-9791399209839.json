@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una aproximación visual a Stephen King desde terror, arte y diseño, firmada por Andrés Antúnez y Julio Peces Ruiz. No encaja con quien busque una novela de Stephen King ni un ensayo extenso. Sus 104 páginas en tapa dura lo hacen manejable como consulta rápida.",
+      "texto": "Fans de Stephen King que quieren comparar todas sus novelas con adaptaciones a cine y TV en una guía ilustrada. Andrés Antúnez ilustra y Julio Peces investiga con anécdotas y curiosidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura de Maldragón Editorial, 104 páginas y 800 gramos, formato de guía visual para consultar. No es novela de King, sino recorrido ilustrado por su obra y sus versiones.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque es comparativo: cada novela de Stephen King frente a su adaptación al cine y la televisión, con investigación, anécdotas y curiosidades. Sirve para contrastar qué cambia entre la página escrita y la pantalla.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en tema de consulta visual y enfoque de referencia sobre hábitat y proyecto con Atlas operativo de nuevos hábitats domésticos, de María José Pizarro Juanas, Oscar Rueda Jiménez, ambos pensados para hojear y buscar datos concretos. Frente a Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos, de Naomi Kuno, comparte formato de manual de 104 páginas en tapa dura, pero Stephen King trata un autor ligado a terror, arte y diseño y no paletas cromáticas.",
+      "texto": "Ghiblipedia reúne más de 200 secretos de Studio Ghibli para fans de animación. El Universo de BTS es homenaje con citas y trivias; esta guía compara libros y pantallas de un solo autor.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788472072954",
-        "isbn-9788425236754"
+        "isbn-9791388177118",
+        "isbn-9788445022405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "608569110f46ab3b",
+  "encargo": 2,
+  "fuente_hash": "b8138c591f0dc9d4",
   "origen": "meta-web"
 }

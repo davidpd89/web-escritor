@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes busquen el relato completo de Toy Story 5. Gran Libro de la película encuentran en esta edición de Disney una extensión mayor que en otros títulos derivados del estreno. Con 96 páginas en tapa dura de Libros Disney, admite lecturas más largas que los formatos pensados para iniciarse.",
+      "texto": "Lectores desde los 6 años que esperan Toy Story 5 siguen a Buzz, Woody y Jessie ante la tableta Lilypad. Bonnie tiene ocho años y el paquete que recibe cambia la hora del juego por la pantalla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La historia de la película se lee como relato seguido, con el conflicto entre juguetes de siempre y dispositivos electrónicos. Sirve para anticipar o revivir Toy Story 5 deteniéndose en qué pasará con la pandilla.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 96 páginas y la indicación desde los 6 años lo sitúan en lectura ya con cierta autonomía. Es el Gran Libro de la película, más extenso que una versión breve para primeros lectores.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte núcleo argumental con Toy Story 5. Primeros lectores en letra MAYÚSCULA, aunque esta edición de 96 páginas ofrece un recorrido más extenso que esa propuesta de iniciación. Respecto a Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), se aparta del formato de viñetas de iniciación.",
+      "texto": "Toy Story 5. Primeros lectores en letra MAYÚSCULA adapta la amenaza de la tableta para quienes empiezan a leer. Este Gran Libro desarrolla la misma llegada de Lilypad con 96 páginas y lectura más seguida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "genero_amazon"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419487704",
-        "isbn-9788419487711",
-        "isbn-9791387901639"
+        "isbn-9791387901639",
+        "isbn-9788419487711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "345b0523e2d414d1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "dfc2bf0321e283e9",
+  "origen": "meta-web"
 }

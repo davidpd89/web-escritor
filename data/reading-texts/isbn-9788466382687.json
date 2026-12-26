@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica esta novela de Carmen Mola como el n.º 4 de la serie Inspectora Elena Blanco. Sus 464 páginas en libro de bolsillo se dirigen a lectores adultos de misterio y thriller que siguen las entregas de la saga.",
+      "texto": "La cuarta investigación de Elena Blanco interesa a lectores de novela negra con crímenes violentos y organizaciones clandestinas. Dos cadáveres encontrados en Madrid y A Coruña presentan mutilaciones semejantes y una relación con bebés. La BAC debe identificar a las madres mientras Elena afronta dificultades con Zárate.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El hallazgo de un cuerpo mutilado dentro de una furgoneta inicia una investigación que se extiende de Madrid a A Coruña. La presencia de un feto relacionado biológicamente con la víctima introduce una conexión familiar perturbadora. Los indicios conducen a una organización difícil de investigar y complican el trabajo de la brigada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta entrega como edición especial limitada Verano dentro de la campaña Ahora por menos. Sale en castellano en libro de bolsillo, con 464 páginas y fecha de publicación editorial del 4 de junio de 2026.",
+      "texto": "Penguin Bolsillo presenta Las madres como edición especial limitada de verano, dentro de la serie Inspectora Elena Blanco. El volumen reúne 464 páginas y corresponde a la cuarta entrega. Esta presentación permite seguir el caso anterior al desenlace de El Clan en un formato de bolsillo.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "idioma",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda, Kindle y audiolibro son las tres opciones para leer las 464 páginas de Las madres (Inspectora Elena Blanco 4) (edición especial limitada Verano) (Campaña | Ahora por menos). Al tratarse de un volumen extenso de misterio, el audiolibro y el Kindle ofrecen alternativas al formato físico en libro de bolsillo de Penguin Bolsillo.",
+      "modulo": "lecturas_afines",
+      "texto": "La Nena precede a Las madres y desarrolla la desaparición de una integrante de la BAC. La cuarta entrega introduce asesinatos relacionados con órganos y bebés, además de una organización clandestina. El Clan continúa esa amenaza y lleva la serie hacia su desenlace con Elena Blanco enfrentada a una red de poder.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "edicion",
-        "editorial"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408333074",
+        "isbn-9788408333197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2421fc7649f4a69e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "36762ee2ef13110c",
+  "origen": "copilot-web"
 }

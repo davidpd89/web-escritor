@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack esenciales del terror reúne en un solo pack una selección de terror vinculada también a clásicos, firmada por Varios autores. Su fecha editorial, 2023-02-22, y ese planteamiento de pack lo separan de un título suelto de un único autor.",
+      "texto": "Cuatro libros de terror clásico interesan a lectores adultos que quieren vampiro, cuentos, fantasmas y horror cósmico en un pack. Polidori, Poe, Henry James y Lovecraft suman 592 páginas en tapa blanda. Lord Ruthven, institutriz con Miles y Flora y archivos de Angell dan registros muy distintos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "592 páginas en tapa blanda componen la presentación de Austral Editorial identificada con 9788445012741. Al no registrarse otro soporte, el volumen completo del pack se concentra en esa única encuadernación.",
+      "modulo": "encaje_documentado",
+      "texto": "Desafío de 1816 junto al lago Leman, siete relatos de Poe, casa de campo con presagio oscuro y documentos sobre sueños y locura ordenan el pack. Gótico, detectivesco, fantasmal ambiguo y cósmico conviven sin un solo tipo de miedo. Infancia inocente también queda puesta en duda por James.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cthulhu 34 comparte el terror y la firma de Varios autores con Pack esenciales del terror. La diferencia está en el planteamiento: un pack de esenciales frente a un título identificado como Cthulhu 34.",
+      "texto": "Eerie 19/27 abre Archivos de EERIE en clave de cómic de terror por entregas. Pack esenciales del terror reúne prosa de Polidori, Poe, James y Lovecraft en cuatro libros. Una opción archiva escalofríos gráficos; la otra funda vampiro, fantasma ambiguo y Cthulhu en texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387995454"
+        "isbn-9788411406505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e49dcd828927e07",
+  "encargo": 2,
+  "fuente_hash": "344dcc76382e4bd2",
   "origen": "meta-web"
 }

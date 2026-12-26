@@ -4,54 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El canto de los grillos (Serie Luciérnagas 2) (edición especial limitada Verano) (Campaña | Ahora por menos) encaja con lectores adultos que buscan ficción de misterio con elementos de terror. Sus 328 páginas permiten abordar una novela de extensión media; no responde a quien prefiera una lectura ajena al suspense o a los temas inquietantes.",
+      "texto": "Quien leyó El brillo de las luciérnagas tiene aquí su continuación en la Serie Luciérnagas de Paul Pen. Un narrador de quince años vive en un faro y teme al hombre grillo del túnel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El thriller sobrenatural se encierra en acantilado, abuelo, hermano y preguntas prohibidas sobre los padres. Una caja aparecida en casa rompe la felicidad previa y activa el secreto familiar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El canto de los grillos (Serie Luciérnagas 2) (edición especial limitada Verano) (Campaña | Ahora por menos) es un libro de bolsillo de Penguin Bolsillo, publicado en junio de 2026. Tiene 328 páginas, está en castellano y se presenta en tapa blanda. El título la identifica como una edición especial limitada de verano y como el n.º 2 de Serie Luciérnagas.",
+      "texto": "La edición especial limitada Verano en bolsillo trae la continuación tras El brillo de las luciérnagas. Son 328 páginas en tapa blanda, Kindle o audiolibro para seguir la Serie Luciérnagas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de esta edición de El canto de los grillos (Serie Luciérnagas 2) (edición especial limitada Verano) (Campaña | Ahora por menos). Sus 328 páginas se presentan en un volumen de bolsillo de Penguin Bolsillo, pensado para llevarlo y leerlo en papel. Es una opción para quien prefiera un ejemplar físico de menor tamaño frente a una edición de mayor formato.",
-      "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El canto de los grillos (Serie Luciérnagas 2) (edición especial limitada Verano) (Campaña | Ahora por menos) puede compararse con Trece historias (Best Seller | Ficción), también de Paul Pen. Ambas obras se relacionan con lo inquietante, aunque la primera se clasifica como misterio y terror, mientras que la segunda reúne trece historias centradas en la proximidad de lo extraño. El estuche de Paul Pen ofrece otra diferencia: contiene El brillo de las luciérnagas y El canto de los grillos en un mismo conjunto.",
+      "texto": "Estuche Paul Pen junta El brillo de las luciérnagas y El canto de los grillos para leer la Serie Luciérnagas desde el inicio. Esta edición suelta en bolsillo, de 328 páginas, sirve si el primero ya está leído y solo falta el faro, el túnel y la caja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395670"
+        "isbn-9788466391153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0170ed45afb198fa",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ea544f365fdcc8a4",
+  "origen": "meta-web"
 }

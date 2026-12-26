@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Koops y Goomarina acompañan a Mario hacia el desenlace de Paper Mario: La Puerta Milenaria. Yukio Sawada concentra humor y acción en 192 páginas, ya cerca de los retos finales de esa aventura.",
+      "texto": "El tomo 34 de Super Mario continúa la aventura de Paper Mario: La Puerta Milenaria cerca de su desenlace. Está recomendado desde los 9 años y cobra sentido después de los volúmenes anteriores. Koops y Goomarina adquieren protagonismo por lo aprendido durante el viaje junto a Mario, entre errores, peligros y situaciones cómicas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Super Mario nº 35 (Manga Kodomo) inicia el viaje temporal con Bebé Mario. Super Mario nº 34 (Manga Kodomo) permanece en cambio en el tramo final de Paper Mario: La Puerta Milenaria junto a Koops y Goomarina.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 9 años, este manga de 192 páginas permite seguir los últimos desafíos de Paper Mario: La Puerta Milenaria. El humor de las equivocaciones convive con escenas de acción y con la evolución de Koops y Goomarina. Al ocupar el puesto 34 de la serie Super Mario, desarrolla conflictos iniciados en entregas anteriores.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Super Mario nº 33 precede directamente a este volumen y desarrolla una fase anterior de Paper Mario. Super Mario nº 35 inicia la aventura de Mario & Luigi: Compañeros en el tiempo, con un viaje temporal y la aparición de Bebé Mario. El tomo 34 funciona como continuación de la primera historia antes de ese cambio de argumento.",
+      "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9791388100178",
         "isbn-9791388103551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c27c3e5c3ce17100",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "28fea8499540477c",
+  "origen": "copilot-web"
 }

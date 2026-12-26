@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer volumen de Escuela para trastornos y enfermedades presenta a Depresión, Insomnio y Cáncer durante su etapa en la preparatoria Lunáticos a Bordo. La historia está orientada al público juvenil desde los 12 años y desarrolla conflictos de convivencia, prejuicios y relaciones escolares mediante personajes identificados con diagnósticos.",
+      "texto": "A partir de 12 años, quien lee ficción escolar con humor negro entra en Lunáticos a Bordo con Depresión, Insomnio y Cáncer. Es la primera de dos entregas de Escuela para trastornos y enfermedades.",
       "evidencias": [
-        "saga_amazon",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de 12 años y los diagnósticos dan nombre a los personajes, incluidos Depresión y Cáncer. Prejuicios, conflictos y ayuda a compañeros hacen delicado el tema de salud personal.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El humor negro y la ficción juvenil se combinan en la preparatoria Lunáticos a Bordo, donde los diagnósticos dan nombre a los personajes. El ingreso de Depresión, Insomnio y Cáncer en el Club de Consejeros convierte los problemas de otros alumnos en el eje de una historia sobre identidad, convivencia y estigmas.",
+      "texto": "El Club de Consejeros obliga a los tres a enfrentar problemas ajenos mientras conviven con sus condiciones. Situaciones absurdas muestran que detrás de cada diagnóstico hay más que una etiqueta.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "EPTYE: Escuela para trastornos y enfermedades 2 continúa con vivir solo y soportarlo, tras este curso en Lunáticos a Bordo. Solo amigos cambia diagnósticos y consejeros por alguien apartado de una vida.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073881852",
+        "isbn-9788419514790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4199ff9ca7a4c6d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b46f790d539659d0",
+  "origen": "meta-web"
 }

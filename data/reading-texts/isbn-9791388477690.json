@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Xavier Camarasa Cachà abre con El Devorador de Virtud: el rostro que despierta: 1 una fantasía extensa. Quien lee fantasía en volúmenes largos tiene aquí 528 páginas y un título identificado con el n.º 1.",
+      "texto": "Para adultos que empiezan una saga de fantasía épica oscura de cuatro volúmenes. Este primero, de 528 páginas, presenta Eldava, un soldado sin recuerdos, una ministra reformista y los hijos del Primer Ministro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "saga_amazon",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Numancia publica El Devorador de Virtud: el rostro que despierta: 1, de Xavier Camarasa Cachà, en tapa blanda como único formato disponible. Son 528 páginas en castellano, una extensión muy superior a la de un volumen breve, con fecha editorial del 18 de noviembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Eldava sale de una época sombría y la Unión impone orden y prosperidad aparentes. Bajo esa calma crecen ambiciones y secretos, y varias vidas convergen en un conflicto donde hacer lo correcto no asegura un resultado justo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pistolero abre también una serie fantástica extensa, la de La Torre Oscura de Stephen King. El Devorador de Virtud reparte el peso entre soldado amnésico, ministra e hijos del Primer Ministro en Eldava.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466392259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7f5d97260556411",
+  "encargo": 2,
+  "fuente_hash": "249a45af21e65f67",
   "origen": "meta-web"
 }

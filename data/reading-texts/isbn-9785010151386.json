@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "288 páginas reúnen los problemas de la educación escolar soviética según A. Makárenko. Editorial Progreso lo incluye en ensayo y añade una introducción crítica a la edición en castellano.",
+      "texto": "Los profesionales de la educación que estudian modelos históricos de disciplina escolar encontrarán las propuestas de Makárenko. El núcleo del volumen procede de cuatro conferencias pronunciadas en 1938 ante responsables educativos, donde el pedagogo sistematiza sus experiencias profesionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La introducción crítica de Dmitry Chasovennikov sitúa las propuestas pedagógicas de Makárenko en su contexto histórico. El volumen conserva la introducción original de los compiladores y la traducción castellana de J. Rodríguez, lo que permite consultar los materiales con dos perspectivas introductorias.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las experiencias en la colonia Gorki y la comuna Dzerzhinski sirven de fundamento para analizar la organización de la enseñanza. Makárenko estudia las normas de funcionamiento colectivo, el uso educativo de recompensas y sanciones y la atención pedagógica a cada individuo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La colectividad y la educación de la personalidad: Con una introducción crítica comparte autor, A. Makárenko, pero desplaza el foco de la escuela soviética a la colectividad. Aquí los problemas escolares son el objeto declarado.",
+      "texto": "La colectividad y la educación de la personalidad comparte la tesis de que una comunidad educativa organizada contribuye a la formación individual. Problemas de la educación escolar soviética desarrolla esa cuestión mediante una exposición metodológica que concreta el funcionamiento disciplinario y la intervención educativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9785010152062"
@@ -28,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9519ff4c5f22019c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d59b5373257a00c1",
+  "origen": "chatgpt-web"
 }

@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alice quiere convertirse en comandante y astronauta, y en este tomo viaja con Inuboshi hacia Tanegashima para ver un lanzamiento espacial. La lectura continúa su vida en el instituto cerca del aniversario de la muerte de sus padres.",
+      "texto": "Se recomienda a lectores desde 14 años que cierran Alice desde el espacio en su tomo 3. Alice quiere ser comandante y viaja con Inuboshi a Tanegashima a ver un lanzamiento espacial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 14 años, con duelo delicado cuando se cumple otro año desde que murieron sus padres. Alice se encuentra indispuesta y decaída antes del viaje a Tanegashima.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Instituto, duelo por los padres y un cohete en Tanegashima componen el conflicto de Alice en 160 páginas. El objetivo de ser astronautas sostiene el viaje pese a los obstáculos para llegar a la isla.",
+      "texto": "Instituto, sueño de astronauta y cohete real se cruzan con obstáculos para llegar a la isla. El objetivo compartido de convertirse en astronautas sostiene el ánimo cuando el duelo pesa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alice desde el espacio núm. 01: 1 y Alice desde el espacio núm. 02: 2 son los tomos previos de Kiko Urino con la misma protagonista y su sueño espacial. El León de marzo Núm. 07: 7 también trata vida escolar y acoso a Hina, pero se centra en Rei y el título Shinjin, no en astronautas.",
+      "texto": "Alice desde el espacio núm 01 y Alice desde el espacio núm 02 preparan sueño e instituto de Alice. Este tomo 3 los lleva a Tanegashima y al aniversario de sus padres.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791387885755",
-        "isbn-9791370520007",
-        "isbn-9791370520496"
+        "isbn-9791370520007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14ff560cf9bb89e9",
+  "encargo": 2,
+  "fuente_hash": "1522950c26e7295e",
   "origen": "meta-web"
 }

@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Tíbet y la teosofía: Apuntes de un filósofo: 10 (BIBLIOTECA MARIA ROSO DE LUNA) relaciona un ámbito geográfico y cultural concreto con una corriente de pensamiento espiritual. Mario Roso de Luna presenta la materia desde una perspectiva filosófica, dirigida a lectores adultos interesados en la teosofía y en los textos de BIBLIOTECA MARIA ROSO DE LUNA.",
+      "texto": "Lectores de teosofía siguen relación entre Henrique José de Souza y Mario Roso de Luna comentando a Alexandra David Néel. Cartas de Rio de Janeiro a Madrid muestran maestro y discípulo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 354 páginas de El Tíbet y la teosofía: Apuntes de un filósofo: 10 (BIBLIOTECA MARIA ROSO DE LUNA) se presentan en tapa blanda. Editorial Delfos publica esta edición en castellano, identificada con el ISBN 9791388308123; el título la señala como el n.º 10 de BIBLIOTECA MARIA ROSO DE LUNA.",
+      "modulo": "esta_edicion",
+      "texto": "Edición Delfos restablece texto original prescindiendo de añadidos de Souza que sobrepasan intención de Roso. Notas al pie y Presentación inicial matizan, frente a edición brasileña con coautoría y epílogo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Comentarios a Mi viaje a Lhasa y Místicos y magos del Tíbet se cruzan con doctrina Eubiose y publicidad de escuela. Verdad buscada entre ciencias, lenguas, historia y religiones guía apuntes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Demanda del Santo Grial: Un viaje iniciático por tierras de Segovia, Sepúlveda, Burgos y Soria comparte con El Tíbet y la teosofía: Apuntes de un filósofo: 10 (BIBLIOTECA MARIA ROSO DE LUNA) la autoría de Mario Roso de Luna y el interés por cuestiones espirituales vinculadas a lugares concretos. La primera sigue un planteamiento iniciático asociado a territorios españoles; la segunda relaciona el Tíbet con la teosofía desde unos apuntes filosóficos.",
+      "texto": "La Demanda del Santo Grial viaja iniciáticamente por Segovia, Sepúlveda, Burgos y Soria. El Tíbet y la teosofía comenta libros tibetanos y correspondencia con Souza sobre añadidos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399169225"
@@ -39,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4df94430b287503",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "fc406fbfadc934b9",
+  "origen": "meta-web"
 }

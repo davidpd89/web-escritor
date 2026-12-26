@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Penguin Clásicos lo edita en libro de bolsillo y lo incluye en clásicos, historia y narrativa contemporánea. Amazon lo coloca en Poesía > Periodos de tiempo > Antigua, clásica y medieval, con 296 páginas.",
+      "texto": "Estudiosos de literatura indígena mesoamericana y lectores de mitos de creación encontrarán el libro sagrado de los mayas k'iche'. Recorre dioses, entorno natural y origen humano hasta mediados del siglo XVI en las tierras altas de Guatemala.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un poema cosmogónico enlaza origen del tiempo y del calendario con la estirpe k'iche' y sus insignias de poder en Tulan Siwan. Lo mítico y lo histórico conviven hasta después de la conquista militar, con riqueza simbólica y reflexión existencial.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Michela E. Craveri traduce al español y firma el prólogo junto a Laura Elena Sotelo, responsable también de edición y cronología. Ambas son doctoras en Estudios Mesoamericanos, y Sotelo investiga en el Centro de Estudios Mayas de la UNAM.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge, este Popol Vuh de Penguin Clásicos no se anuncia como edición bilingüe. Dhammapada (edición bilingüe): con introducción de un profesor de la Universidad de Cambridge comparte esa presentación bilingüe que aquí no consta.",
+      "texto": "Bhagavad Gita dialoga entre dios y hombre sobre acción, devoción y conocimiento en Oriente. Popol Vuh narra en cambio creación, calendario y señores k'iche' desde Guatemala, como relato mítico e histórico de un pueblo.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491050704",
-        "isbn-9788491050711"
+        "isbn-9788491050704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12c542b237e0e3f9",
+  "encargo": 2,
+  "fuente_hash": "fdcb0fbf2a47394a",
   "origen": "meta-web"
 }

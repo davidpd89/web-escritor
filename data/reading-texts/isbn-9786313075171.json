@@ -1,47 +1,51 @@
 {
   "id": "isbn-9786313075171",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del otro lado del arcoíris, de Beatrice Blue, se clasifica en Fantasía e Infantil y juvenil, con el arcoíris como imagen del título. Gato de Hojalata lo publica en castellano para público infantil. Sus 40 páginas marcan una lectura breve frente a una novela infantil extensa.",
+      "texto": "Niños de 3 a 4 años que temen lo desconocido viajan con Lucien por las cuatro estaciones en un solo día. Beatrice Blue escribe e ilustra paisajes deslumbrantes y nuevos amigos con narrativa poética.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gato de Hojalata encuaderna en tapa dura las 40 páginas en castellano de Beatrice Blue. No hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles. La edición lleva fecha 2026-11-05 e ISBN 9786313075171.",
+      "modulo": "esta_edicion",
+      "texto": "Libro álbum en tapa dura de Gato de Hojalata, escrito e ilustrado por Beatrice Blue. Ilustraciones luminosas sostienen una aventura mágica sobre cambio, resiliencia y belleza del mundo.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "40 páginas en tapa dura encajan con lectura compartida de 3 a 4 años. Recorrer primavera, verano, otoño e invierno en un día da estructura clara para abrazar el cambio con asombro.",
+      "evidencias": [
         "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Little Dragons 7. La magia del arcoíris comparte el arcoíris y el público infantil. Se diferencia porque el título afín se identifica con el número 7 de Little Dragons, mientras Del otro lado del arcoíris no muestra número de serie en su título.",
+      "texto": "Empieza a leer con Isadora Moon 2 invita a levantar la varita mágica para primeros lectores. Del otro lado del arcoíris es álbum para 3 a 4 años, con Lucien cruzando estaciones y perdiendo miedo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788408324966"
+        "isbn-9788410190375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb191e001f8b1656",
+  "encargo": 2,
+  "fuente_hash": "8a51e3383b7ab5b8",
   "origen": "meta-web"
 }

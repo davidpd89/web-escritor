@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensar con autonomía frente a la saturación informativa es el eje de El arte de organizar los pensamientos: Sabiduría pausada para un mundo acelerado. Shigehiko Toyama propone ejercicios como dejar madurar las ideas o el olvido selectivo para quienes buscan criterio propio sin depender de impulsos externos.",
+      "texto": "Quienes sienten saturación informativa y buscan criterio propio frente a la prisa encontrarán aquí un ensayo de 256 páginas. Shigehiko Toyama publicó este texto en 1983 con propuestas sobre maduración de ideas y olvido selectivo. Taurus lo edita en tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de 256 páginas en rústica de Taurus es la única edición disponible de El arte de organizar los pensamientos: Sabiduría pausada para un mundo acelerado. Reúne en castellano un ensayo breve y pausado, fechado el 18 de febrero de 2027 en el catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "El arte de organizar los pensamientos se aparta de Cuando no sé lo que quiero al proponer métodos de trabajo mental y no consuelos breves. Frente a Relevante, orientada a ganar visibilidad, este volumen defiende la pausa y la autonomía de criterio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402431684",
+        "isbn-9788413445816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e29eb18310f47ca",
-  "origen": "gemini-web"
+  "fuente_hash": "25de5b95476c1d12",
+  "origen": "gemini-web",
+  "encargo": 2
 }

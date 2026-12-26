@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Teatro en castellano de Ramón María del Valle-Inclán, en este caso Los cuernos de don Friolera: 063 (VdB Teatro SIGLO XX). No encaja con quien busca narrativa o solo Humor sin estructura dramática.",
+      "texto": "Lectores de teatro esperpéntico de Valle-Inclán seguirán a Don Friolera, militar obsesionado con reputación y disciplina. Una nota anónima lo lleva a sospechar de Doña Loreta con Pachequín el barbero.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 122 páginas en la edición de Uvedebe. Ese formato ligero facilita llevarlo a clase, anotar y trabajar el texto.",
+      "modulo": "encaje_documentado",
+      "texto": "Rumores vecinales convierten supuesta infidelidad en obsesión y venganza radical para restaurar dignidad. Asesinar a esposa y amante culmina en eventos trágicos e irónicos sobre hipocresía y absurdo código del honor.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luces de bohemia | Divinas palabras reúne esperpentos citados como vía de teatro crítico por Antonio Buero Vallejo. Don Friolera se ciñe a nota anónima, barbero Pachequín, celos militares y honor grotesco.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466339766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "051513b8163ae957",
+  "encargo": 2,
+  "fuente_hash": "c4450ce8aa968f83",
   "origen": "meta-web"
 }

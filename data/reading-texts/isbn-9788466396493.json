@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star D'Aplièse sigue una pista hasta una librería de antiguo en Londres tras morir Pa Salt. Es el tercer libro de Las Siete Hermanas, serie basada en mitología griega y astrología.",
+      "texto": "La tercera novela de Las Siete Hermanas interesa a lectores de secretos familiares y romances históricos. El recorrido de Star D'Aplièse permite explorar la búsqueda de los propios orígenes y la dificultad de construir una identidad independiente de los vínculos familiares.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dos tiempos se alternan: Star recibe una pista tras morir Pa Salt y Flora MacNichol aparece cien años antes en el Lake District. Londres conecta a Star con una librería de antiguo, mientras Flora queda vinculada a Alice Keppel y a Beatrix Potter.",
+      "texto": "Una librería de antiguo en Londres conecta la investigación contemporánea con la historia de Flora MacNichol. La presencia de Alice Keppel y Beatrix Potter sitúa el conflicto sentimental del pasado en un contexto de convenciones sociales y obligaciones familiares.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Lucinda Riley aparece en Penguin Bolsillo con fecha 2027-02-04, 592 páginas e ISBN 9788466396493. Star D'Aplièse sigue su pista hasta una librería de antiguo en Londres y Flora MacNichol aporta la línea del Lake District, cerca de Beatrix Potter y de Alice Keppel.",
+      "texto": "La búsqueda de los orígenes de Star D'Aplièse llega en una edición limitada de bolsillo de Penguin Bolsillo. Sus 592 páginas permiten acceder en formato compacto a una historia que alterna la investigación familiar con los acontecimientos de la sociedad eduardiana.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las siete hermanas (edición limitada) (Las Siete Hermanas 1): La historia de Maia (Campaña | Ahora por menos) empieza la serie con Maia, mientras que Star protagoniza esta tercera entrega. La hermana perla (edición limitada) (Las Siete Hermanas): La historia de CeCe (Campaña | Ahora por menos) pone el foco en CeCe.",
+      "texto": "Las siete hermanas establece el marco mitológico y astrológico que da unidad a la serie. La hermana sombra desarrolla la búsqueda personal de Star y su dependencia afectiva de CeCe, mientras que La hermana perla continúa el recorrido familiar en la cuarta entrega.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466396486",
@@ -44,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fc4775f6d71ae34",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d0e8acf0705fe59d",
+  "origen": "chatgpt-web"
 }

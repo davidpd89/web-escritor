@@ -4,43 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de cómics de humor y fantasía en el castillo con monstruos que ayudan a Emilio y Margot. No encaja con quien busque una novela larga sin viñetas; son 96 páginas de Kómikids en tapa blanda.",
+      "texto": "Interesa a lectores desde 6 años que siguen a Emilio y Margot en su octavo álbum con monstruos. Las espinacas saben a mousse de chocolate mientras Doña Primores acecha con catalejo.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, y sus 96 páginas lo hacen manejable para manos pequeñas y lectura por episodios. El formato sostiene bien las ilustraciones de castillo y monstruos sin depender del móvil.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 96 páginas en tapa blanda y edad desde 6 años, Olivier Deloye ilustra este octavo álbum en el castillo. Los monstruos hacen que las espinacas sepan a mousse de chocolate, asustan al jardinero y ayudan a engañar al profesor para ir de paseo. Todo se esconde cuando Doña Primores acecha con su catalejo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "otros_papeles",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Emilio y Margot 3 Un jaleo monstruoso y Emilio y Margot 4 ¡Gracias monstruos! comparte título de serie y formato de cómic en castellano. Este volumen es el n.º 8 y mantiene el humor y la fantasía del castillo con monstruos, mientras cada entrega plantea situaciones disparatadas distintas.",
+      "texto": "Emilio y Margot 3 Un jaleo monstruoso convierte fuentes en cascadas de zumo y pone calcetines a estatuas. Anatol Lapifia Vol.3 ¡Nadie A La Vista! cambia el castillo por un colegial que se mete en líos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419183262",
-        "isbn-9788419183422"
+        "isbn-9788412399721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6737cf815fa344a8",
+  "encargo": 2,
+  "fuente_hash": "1a62db035a82ca9c",
   "origen": "meta-web"
 }

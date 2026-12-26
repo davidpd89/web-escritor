@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "80 páginas bastan para Carta de una desconocida (Clásicos ilustrados), de Stefan Zweig, dentro de clásicos y narrativa contemporánea. La colección Clásicos ilustrados marca además el tipo de edición que se va a leer.",
+      "texto": "Una carta anónima que reconstruye años de amor no correspondido sostiene esta novela breve de Stefan Zweig. Interesa a lectores de ficción psicológica sobre vínculos desiguales y obsesión sentimental. La confesión enfrenta el recuerdo persistente de una mujer con la incapacidad del destinatario para reconocerla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cumpleaños de un escritor queda alterado por una carta sin firma que revela una relación desconocida para él. La remitente reconstruye sentimientos iniciados durante su adolescencia y mantenidos durante años. Zweig utiliza esa diferencia entre memoria y olvido para examinar la soledad, la falta de reciprocidad y la obsesión amorosa.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de Clásicos ilustrados, Mendel, el de los libros (Clásicos ilustrados) comparte colección con Carta de una desconocida (Clásicos ilustrados), pero cambia la desconocida por Mendel. Novela de ajedrez (Clásicos ilustrados) mantiene la colección y desplaza el centro hacia el ajedrez que nombra su título.",
+      "texto": "Carta de una desconocida: 21 ofrece otra edición de la misma narración centrada en una confesión amorosa escrita. El Pack Las Mejores Obras de Stefan Zweig también incluye este relato, acompañado de otras novelas cortas y cuentos. Esta edición permite leer por separado la historia de la mujer que recuerda una relación que el destinatario ha olvidado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495359476",
-        "isbn-9788418933547",
-        "isbn-9788418933523"
+        "isbn-9788410067639",
+        "isbn-9788495359476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f82db0202a82f2db",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "92a120ce5fc54d64",
+  "origen": "copilot-web"
 }

@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guilherme Almeida Rosa da Silva sitúa El Castillo de las Ilusiones como Libro II de Metafísica del Uno. Edición del Autor lo publica en castellano dentro de filosofía, con 339 páginas. Su publicación editorial consta el 29 de noviembre de 2026.",
+      "texto": "Segundo volumen de tres, para lectores de filosofía de la mente que vienen del Libro I. Guilherme Almeida Rosa da Silva pregunta cómo surge la multiplicidad sin fundamentos separados para cada cosa.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "editorial",
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición del Autor en tapa blanda, de 339 páginas, también disponible en Kindle. Incluye posfacio práctico, apéndice matemático sobre continuidad y convergencia, glosario y referencias.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Conciencia, Perspectiva, Mente y Manifestación se piensan desde cuerpo, recuerdos e identidad del yo. Salones, espejos y pasadizos del castillo sirven para revisar espacio, tiempo, Ego y libertad relativa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Metafísica del Uno: Libro III - La Prueba de Fuego continúa la serie tras El Castillo de las Ilusiones. A la espera de Dios (Estructuras y Procesos. Religión), de Simone Weil, se sitúa en religión, frente a la metafísica del Uno de Guilherme Almeida Rosa da Silva.",
+      "texto": "Metafísica del Uno: Libro III enfrenta la teoría a sus objeciones más difíciles. Crítica de la razón pura pregunta por mente y mundo en Kant, frente a la multiplicidad y el castillo de este volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786502517819",
-        "isbn-9788413642598"
+        "isbn-9781806982080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcf5d6c63a10ef67",
+  "encargo": 2,
+  "fuente_hash": "13aa424db6f556d6",
   "origen": "meta-web"
 }

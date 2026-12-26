@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La alquimia de la felicidad -tomo 1 se identifica como el primer tomo de la obra de Abu Hamid Muhammad Al-Gazzali. Su temática pertenece a la religión y la espiritualidad, por lo que se dirige a lectores adultos interesados en abordar la felicidad desde ese ámbito.",
+      "texto": "El tomo inicial de La alquimia de la felicidad introduce las enseñanzas religiosas de Al-Gazzali y la tradición sufí. Interesa a lectores que quieran comenzar la obra por sus fundamentos, desde el conocimiento personal hasta las obligaciones del musulmán. Incluye una introducción, el prólogo del autor y los diez primeros libros.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 412 páginas de La alquimia de la felicidad -tomo 1 están reunidas en una edición de tapa blanda. Editorial Yerrahi publica este primer tomo en castellano, con ISBN 9789874662606.",
+      "modulo": "esta_edicion",
+      "texto": "Editorial Yerrahi publicó este primer tomo en agosto de 2024, con 412 páginas. El volumen presenta una introducción sobre Al-Gazzali y la tradición sufí, seguida del prólogo y los apartados dedicados al conocimiento y la adoración. Su división permite estudiar los fundamentos antes de continuar con los siguientes tomos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "isbn13"
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El autoconocimiento, la comprensión del mundo y la existencia después de la muerte forman la primera parte del recorrido espiritual. Al-Gazzali relaciona estas cuestiones con las creencias fundamentales del musulmán. Después examina la purificación ritual, la oración, el ayuno, la limosna, la peregrinación y las prácticas de lectura y recuerdo religioso.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La alquimia de la felicidad - tomo 2 pertenece a la misma obra de Abu Hamid Muhammad Al-Gazzali y mantiene la referencia a la felicidad. La diferencia es el tomo identificado en cada título: La alquimia de la felicidad -tomo 1 señala el primero, mientras que La alquimia de la felicidad - tomo 2 señala el segundo.",
+      "texto": "La alquimia de la felicidad - tomo 2 continúa con normas sobre matrimonio, alimentación, comercio y convivencia, mientras que el primero establece las creencias y prácticas religiosas. La alquimia de la felicidad - tomo 3 desplaza el análisis hacia la purificación del carácter y los deseos. Los tres forman partes sucesivas de una misma exposición espiritual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789874662613",
         "isbn-9789874662620",
+        "isbn-9789874662613",
         "isbn-9789874662637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75e57c6f8573e9cc",
+  "encargo": 2,
+  "fuente_hash": "35ba748e68d4858a",
   "origen": "copilot-web"
 }

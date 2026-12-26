@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance contemporáneo que aceptan 568 páginas y el título lo identifica como el n.º 1 de Quererte. No encaja con quien evita las historias románticas largas.",
+      "texto": "Interesa a lectoras de comedia romántica editorial con choque entre autor exitoso y editora. Violeta Reed enfrenta a William Anderson, escritor de fantasía, con Raquel García en Nueva York.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En televisión, William Anderson se compromete a entregar la romántica más vendida del año. Raquel García, recién llegada a una editorial de Nueva York, debe pulir su manuscrito y frenar los clichés. El trabajo conjunto convierte la corrección en choque constante entre ambos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, como libro de bolsillo de Penguin Bolsillo, con 568 páginas de Violeta Reed. La cubierta flexible facilita abrir Yo también no es te quiero (Quererte 1) (Best Seller | Ficción) en trayectos y llevarlo en un bolso pese a su grosor. No hay formato digital entre los indicados, así que la lectura es en papel.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Quizá sí quiero (Quererte 2) (Best Seller | Ficción), también de Violeta Reed, por la numeración de Quererte en los títulos. Frente a Los finales perfectos no existen, este se presenta dentro de esa secuencia numerada.",
+      "texto": "Quizá sí quiero continúa la bilogía Quererte tras este primer enfrentamiento editorial. Si es perfecto no es amor cambia a una wedding planner romántica en Nueva York en verano. Aquí el reto es escribir romance creíble entre autor de fantasía y editora española.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425371745",
-        "isbn-9788466380096",
-        "isbn-9788466381215"
+        "isbn-9788466381215",
+        "isbn-9788466388788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "beff65c5d156aec3",
+  "encargo": 2,
+  "fuente_hash": "452db59aa568b4c4",
   "origen": "meta-web"
 }

@@ -4,47 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a lectores de narrativa contemporánea en castellano interesados en la obra de José Antonio Garriga Vela. Muntaner, 38: 113 lleva fecha de publicación 2026-11-16 y el título lo identifica como el n.º 113.",
+      "texto": "La Barcelona de los años cincuenta y sesenta interesa a lectores de novelas construidas mediante recuerdos y voces del pasado. José Antonio Garriga Vela sitúa la narración en una vivienda de la calle Muntaner que también funciona como sastrería. La reedición incorpora 38 imágenes relacionadas con el universo personal del autor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Muntaner, 38: 113, obra de José Antonio Garriga Vela, se presenta en tapa blanda con 202 páginas, una medida intermedia dentro del catálogo. Candaya la edita en castellano con fecha 2026-11-16 y ISBN 9788418504969. No constan ediciones alternativas en tapa dura, lectura digital ni audio.",
+      "modulo": "encaje_documentado",
+      "texto": "Un niño crece en un piso de la calle Muntaner rodeado de historias ajenas, recuerdos y presencias difíciles de separar de la imaginación. La novela reconstruye una Barcelona marcada por las aspiraciones incumplidas de sus habitantes. Los personajes y sus memorias forman un relato donde lo cotidiano convive con apariciones y viajes imaginarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda cercanía numérica de catálogo con Caer bajo tierra: 106 y con Arterial: 105, además de compartir apellido de autor con Casinos del sur, de Jesús Garriga Reverter. Frente a esos títulos del catálogo, Muntaner, 38: 113 se sitúa en el sello Candaya con 202 páginas.",
+      "texto": "Si te dicen que caí, de Juan Marsé, comparte el interés por la memoria de Barcelona y la reconstrucción literaria del pasado. Muntaner, 38 concentra esa mirada en una vivienda, sus vecinos y sus recuerdos. La grande, de Juan José Saer, ofrece otra referencia de narrativa literaria contemporánea, aunque desde un contexto hispanoamericano.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418504860",
-        "isbn-9788418504877",
-        "isbn-9781387260355"
+        "isbn-9788410487475",
+        "isbn-9788426428998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "626eff8620738fd5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "c1c45ef40f06064d",
+  "origen": "copilot-web"
 }

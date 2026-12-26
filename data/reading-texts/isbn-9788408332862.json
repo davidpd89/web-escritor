@@ -4,45 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que siguen sagas con un escenario cerrado y engañoso. No es el punto de entrada para quien quiera empezar desde el principio, porque es el segundo volumen.",
+      "texto": "Eversand recibe de nuevo al lector en el segundo de cuatro volúmenes de Victor Dixen, de 416 páginas. Entrar es fácil y escapar es otra historia: ese aviso marca a quien ya leyó La doncella y sigue el misterio violento de la saga.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "saga_amazon",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Victor Dixen sitúa la acción en Eversand, con la idea de que entrar es fácil y escapar es otra historia. Sus 416 páginas continúan una saga, así que la lectura pide seguir el orden de los volúmenes.",
+      "texto": "Escapar de Eversand se plantea como problema central en La prometida, segundo volumen de cuatro. El lugar de apariencias engañosas mantiene el misterio violento señalado para la saga, con la entrada ya hecha y la salida como conflicto.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 416 páginas forman un ejemplar manejable para leer en casa o llevar. En Kindle se lleva entero en el móvil, útil si se leen varios volúmenes seguidos.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "titulo",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Los misterios de Eversand 1. La doncella, de Victor Dixen, porque comparte saga y lugar. Se diferencia de Los misterios de Eversand 3. La esposa, también de Victor Dixen, por ir antes en la serie, como segundo volumen frente al tercero.",
+      "texto": "Los misterios de Eversand 1. La doncella presenta la entrada en Eversand y conviene leerlo antes. La prometida es el segundo volumen de Victor Dixen y desplaza el foco a escapar de ese lugar, antes de La esposa y La hereje.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408331506",
-        "isbn-9788408332886"
+        "isbn-9788408331506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8dd9f3e98b59fd8",
+  "fuente_hash": "d7671fe2715cb6f5",
   "origen": "meta-web"
 }

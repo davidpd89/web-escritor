@@ -4,52 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mario Vargas Llosa y La Fiesta del Chivo marcan la elección de quien busque esta novela en su edición especial conmemorativa. Contemporánea | Narrativa es la colección indicada en el título. Penguin Bolsillo publica el volumen de 528 páginas.",
+      "texto": "La reconstrucción narrativa de la dictadura de Trujillo interesa a aficionados a la ficción histórica de contenido político. El regreso de Urania Cabral a Santo Domingo permite abordar las consecuencias íntimas de un régimen autoritario junto con las circunstancias que precedieron a su desaparición.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El retorno de Urania a la casa paterna se alterna con los acontecimientos políticos de 1961. La estructura conecta el miedo persistente de una mujer con las maniobras de poder que rodean al general Trujillo y al doctor Balaguer, incorporando perspectivas personales e institucionales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial conmemorativa distingue este ejemplar de La Fiesta del Chivo publicado por Penguin Bolsillo. Contemporánea | Narrativa acompaña al título como colección. La fecha editorial consta en 2025-11-12 y la extensión es de 528 páginas.",
+      "texto": "El carácter conmemorativo distingue esta presentación de la novela publicada originalmente en 2000. Penguin Bolsillo recupera la narración sobre el final de la dictadura dominicana en una edición de tapa dura de 528 páginas, pensada para conservar la obra en formato físico.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "528 páginas en castellano tiene el volumen en tapa dura de Penguin Bolsillo. Kindle figura también entre los formatos disponibles para La Fiesta del Chivo. El ISBN del ejemplar impreso es 9788466382694.",
-      "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Tiempos recios (Contemporánea | Narrativa) comparte autor, Mario Vargas Llosa, y colección, pero es otra novela. Cinco Esquinas (Contemporánea | Narrativa) mantiene esa misma colección frente a la edición especial conmemorativa de La Fiesta del Chivo.",
+      "texto": "Tiempos recios comparte con La Fiesta del Chivo el interés por las conspiraciones y los mecanismos del poder político. La primera desarrolla conflictos vinculados a la Guerra Fría, mientras que La Fiesta del Chivo concentra la reconstrucción histórica en el régimen dominicano y las secuelas personales de su violencia.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466360470",
-        "isbn-9788466343121"
+        "isbn-9788466360470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa6752dd0547e10b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7f0849a5b19660b7",
+  "origen": "chatgpt-web"
 }

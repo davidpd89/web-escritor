@@ -1,35 +1,37 @@
 {
   "id": "isbn-9788409902552",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una obra de fantasía e historia con extensión de 596 páginas encuentran en Damián una propuesta firmada por J O'Pater. Su publicación en castellano bajo el sello J. O reúne ambas vertientes en un volumen fechado el 2026-11-23.",
+      "texto": "El inicio de esta saga interesa a aficionados a la fantasía histórica ambientada en la España medieval. Sus 596 páginas combinan persecuciones, secretos religiosos y desplazamientos entre 1210 y 1546, con una mitología sobrenatural vinculada a los frailes capuchinos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge Damián en tapa blanda, con 596 páginas y edición de J. O, y también en Kindle. La edición en castellano fija su fecha de publicación el 2026-11-23.",
+      "modulo": "encaje_documentado",
+      "texto": "Las puertas temporales custodiadas por una orden religiosa sostienen una aventura de iniciación y enfrentamientos clandestinos. El conflicto nace de la responsabilidad que Damián debe asumir al conocer su procedencia, con el sacrificio y la lealtad como motores de sus decisiones.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La caza del unicornio y Damián presentan infancias marcadas por la violencia y los conflictos de poder. En la primera novela, Anne de Bretaña afronta la invasión de su reino; en la segunda, la amenaza procede de una organización que persigue a los custodios de las puertas temporales.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0af743c1ba0f189",
-  "origen": "gemini-web"
+  "fuente_hash": "6249fb4be53b3e6d",
+  "origen": "chatgpt-web"
 }

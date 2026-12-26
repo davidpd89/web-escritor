@@ -4,18 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La misión de devolver una hormiga colorada a su hogar guía a lectores infantiles junto al Bebé Pudé. Su capita roja y su cucharita de plástico verde claro definen a este héroe chiquitito.",
+      "texto": "De 6 a 8 años, para quienes disfrutan de misiones caseras con humor afectivo. Lorena Tercon Arbiza abre la entrega con el Bebé Pudé, su cuchara verde y una hormiga colorada extraviada.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 6 a 8 años, en tapa blanda diminuta de 56 páginas y 77 g (13,97 × 0,33 × 21,59 cm). Cabe en manos infantiles sin esfuerzo y se lee en pocos tramos.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Brujas y dragones 2: La bruja mala del oeste suma otra aventura infantil con llegada de una bruja a Trisol. DIECISIETE. Corazón de robot plantea una misión distinta: encontrar la humanidad perdida.",
+      "texto": "Frente a Brujas y dragones 2: La bruja mala del oeste, de fantasía épica y amenaza de reino, aquí la escala se reduce al patio, Mamá Lola y la Nonna Gertru. Se separa también de DIECISIETE. Corazón de robot por el tono doméstico y el rescate inmediato.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387501877",
@@ -25,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6dd0387ba9e8532",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "754d7128c445a844",
+  "origen": "gemini-web"
 }

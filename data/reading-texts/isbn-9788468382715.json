@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un estudiante de Ciencias Políticas queda atrapado entre intrigas y asesinatos que apuntan a un complot con teorías conspiranoicas y bulos. Sus 184 páginas mantienen la duda de si todo es irreal y de qué puede saberse como cierto.",
+      "texto": "Interesa a lectores desde los 14 años de intrigas con conspiraciones y bulos. Un estudiante de Ciencias Políticas deduce un complot para dominar la sociedad, o quizá todo es irreal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años acompaña asesinatos, teorías conspiranoicas y bulos sin saber qué es cierto. La espiral de intrigas del estudiante de Ciencias Políticas mantiene esa duda entre complot e irrealidad.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Asesinatos y acontecimientos sorprendentes empujan al protagonista a ver un plan de dominación social. La lectura deja abierta la otra opción: que nada sea real y no haya forma de comprobarlo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Círculo Escarlata: 3 (PERISCOPIO), de César Mallorquí, comparte colección Periscopio con La madriguera (Periscopio). Aquí el motor no es una saga numerada, sino un estudiante de Ciencias Políticas ante bulos y un posible complot para dominar la sociedad.",
+      "texto": "El Círculo Escarlata y La Fraternidad de Eihwaz, de César Mallorquí, juegan con sociedades y misterio juvenil. La madriguera cambia ese mundo por Ciencias Políticas, bulos y conspiraciones contemporáneas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468348964",
-        "isbn-9788468372198"
+        "isbn-9788468372198",
+        "isbn-9788423671649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccfdf59753fcc18b",
+  "encargo": 2,
+  "fuente_hash": "bf6493b283585821",
   "origen": "meta-web"
 }

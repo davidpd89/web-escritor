@@ -4,53 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Carlos Andrés convierte a un fantasma de bragas rotas en protagonista de un libro infantil de humor de Nubeocho. Sus 32 páginas en cartón lo destinan a lectores que aún manipulan libros rígidos.",
+      "texto": "De 3 a 6 años, niños que se ríen con monstruos entran en Villa Pesadilla en el segundo libro de Monstruosos. Mario Bolirrojo y Vera la Bombera van al castillo del fantasma y huyen despavoridos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Libro de cartón de Nubeocho: se lee pasando sus 32 páginas, con el fantasma del título como gancho visual. La edición impresa se presenta en ese soporte, no como álbum de papel fino.",
+      "texto": "El cartón duro y manejable permite pasar las 32 páginas con manos pequeñas mientras se lee en voz alta. José Carlos Andrés y Gómez convierten el susto nocturno de Villa Pesadilla en risa.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El fantasma de las bragas rotas, de José Carlos Andrés, consta en tapa dura, Kindle y audiolibro según Nubeocho. La versión impresa se describe como libro de cartón y tiene 32 páginas. Frente a ella, el audiolibro permite escuchar el cuento sin pasar esas páginas de cartón.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Villa Pesadilla se cuenta en 32 páginas de cartón para edades de 3 a 6 años. Ese formato nuevo hace más manejable un álbum de fantasma pensado para transformar miedo en risa.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Max Marea 1 - El tesoro del capitán Alpidespiste (Ficción Kids), de José Carlos Andrés, pasa del fantasma a un tesoro pirata. Comer un lobo (Pequeñológuez), de Cédric Ramadier, mantiene un personaje temible en el título, pero es un lobo.",
+      "texto": "Un vampiro peligrozo comparte colección Monstruosos y nueva edición de cartón con otro monstruo. Max Marea 1 zarpa a una aventura pirata en cómic, frente al fantasma que impide dormir en Villa Pesadilla.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788427255906",
-        "isbn-9788494565304"
+        "isbn-9791388434624",
+        "isbn-9788427255906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b74a5138f130243",
+  "encargo": 2,
+  "fuente_hash": "d1a00c1d57f87b94",
   "origen": "meta-web"
 }

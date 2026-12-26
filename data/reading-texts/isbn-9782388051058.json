@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Constantine John Phipps pasa once días atrapado en el hielo durante el viaje de A Voyage towards the North Pole (1773). Hélène Garnier reescribe su diario en español moderno para Itinerarium Éditions, en 194 páginas.",
+      "texto": "La expedición de 1773 hacia el polo Norte interesa a lectores de historia naval y exploraciones científicas. Constantine John Phipps dirigió el Racehorse y el Carcass por aguas próximas al Spitzberg, donde el hielo inmovilizó los barcos durante once días. Su diario recoge las maniobras para liberarlos, observaciones naturales y mediciones realizadas durante la travesía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Hélène Garnier adapta íntegramente al español actual el diario de navegación de Constantine John Phipps. Esta versión incorpora veinte ilustraciones originales y ocho mapas rediseñados que permiten seguir la ruta del Racehorse y el Carcass hacia el polo Norte. También incluye fragmentos del texto primitivo, glosario, cronología e índice para contextualizar las observaciones científicas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "A Voyage towards the North Pole (1773) es el diario reescrito en 80°48N, Once días atrapados en el hielo: Reescritura integral en español moderno del diario de a bordo: \"A Voyage towards the North Pole (1773)\" de Constantine John Phipps. (Gran Norte). Biografías y memorias, historia y viajes lo clasifican editorialmente.",
+      "texto": "El Racehorse y el Carcass quedaron inmovilizados por la banquisa durante once días cerca de las Siete Islas. Phipps documenta los intentos de liberar los barcos y las mediciones realizadas durante la expedición. El apéndice científico explica instrumentos de navegación, procedimientos para obtener agua dulce y observaciones de animales del Spitzberg.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vuelta al mundo de Francesco Carletti: 1ª reescritura integral en español moderno de los relatos de viaje: \"Ragionamenti del mio viaggio intorno al mondo\" de Francesco Carletti. (Europa Perdida) comparte autora de la reescritura, Hélène Garnier. Phipps se ciñe a once días atrapados en el hielo.",
+      "texto": "La vuelta al mundo de Francesco Carletti y 80°48N, Once días atrapados en el hielo recuperan relatos históricos de navegación mediante versiones en español moderno. El primero sigue el viaje de un mercader florentino iniciado en 1591, mientras el segundo documenta la expedición de Constantine John Phipps hacia el polo Norte en 1773. Ambos incorporan mapas y materiales que ayudan a reconstruir sus itinerarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9782388051041"
@@ -36,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8701dde7af7fff7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2a2df1d27c53524f",
+  "origen": "copilot-web"
 }

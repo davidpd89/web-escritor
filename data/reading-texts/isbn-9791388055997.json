@@ -4,36 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que lee cómic de fantasía y romance en una academia de magia. El título lo identifica como vol6, así que encaja menos con quien no haya leído los volúmenes anteriores.",
+      "texto": "Volumen 6 de la academia de magia: Oriana baila con Vincent, ya futuro duque, para seguidoras de shojo de segunda vida. Lleva vestido lila claro como los ojos de él y se reencuentran con estaturas casi iguales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable Reviviendo mis días en la academia de magia vol6, un tomo de cómic de 164 páginas para leer seguido, llevar encima o guardar junto a los demás volúmenes. Es el único formato disponible, pensado para el papel y para pasar páginas con rapidez. Quien siga la serie en estantería mantendrá así la continuidad de formato.",
+      "modulo": "encaje_documentado",
+      "texto": "El baile concentra el cambio de Vincent, de niño protegido por Oriana a joven que entrelaza sus dedos vuelta tras vuelta. La escena funciona como avance romántico dentro de una serie que conviene seguir en orden.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es con Reviviendo mis días en la Academia de magia vol7, del mismo entorno y con numeración siguiente. Frente a ese tomo, este es el paso previo en la serie que marca el título.",
+      "texto": "Reviviendo mis días en la Academia de magia vol7 continúa con Vincent pidiendo a su padre visto bueno para Oriana. Make 08 the exorcist Fall IN love cambia el baile por batalla contra la reina demonio Asmodeo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388495243"
+        "isbn-9791388495243",
+        "isbn-9791388495045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afd96fafd93e6e74",
+  "encargo": 2,
+  "fuente_hash": "5442d3e7e76a0472",
   "origen": "meta-web"
 }

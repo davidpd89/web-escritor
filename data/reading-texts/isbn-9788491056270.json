@@ -4,34 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores adultos interesados en los clásicos de la literatura universal con elementos de misterio encontrarán en Crimen y castigo (edición especial conmemorativa) (Ediciones Conmemorativas) una novela que reúne ambos intereses. Sus 720 páginas corresponden a una lectura de largo recorrido dentro de la narrativa de Fiódor M. Dostoievski.",
+      "texto": "El remordimiento de Raskólnikov después de asesinar a una usurera sostiene una novela para lectores de ficción psicológica y moral. El estudiante cree que una finalidad humanitaria puede justificar un acto violento. La historia examina cómo esa convicción se desmorona ante una culpa que altera progresivamente su vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Raskólnikov comete un asesinato convencido de que sus objetivos justifican la violencia. Después del crimen, la culpa se convierte en una presencia constante que contradice sus razonamientos iniciales. Dostoievski construye el conflicto alrededor de la distancia entre una teoría moral y sus consecuencias psicológicas para quien intenta aplicarla.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos incorpora Crimen y castigo a sus Ediciones Conmemorativas con una presentación especial en tapa dura y en castellano. Publicada el 19 de noviembre de 2025, reúne la novela en un volumen independiente, a diferencia de los estuches que agrupan varias obras de Fiódor M. Dostoievski.",
+      "texto": "Penguin Clásicos presenta Crimen y castigo en una edición conmemorativa de tapa dura. La traducción de Rafael Cansinos Assens ha sido revisada y modernizada para esta publicación. El volumen incorpora una introducción de David McDuff, especialista en Dostoievski, y reúne la novela en 720 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Estuche Dostoievski (contiene: Crimen y castigo | Memorias del subsuelo | El idiota): Ediciones icónicas incluye la misma novela junto a otras obras del autor. Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento) ofrece una vertiente filosófica de su narrativa, mientras que Crimen y castigo incorpora elementos de misterio.",
+      "texto": "El idiota también examina la relación entre conducta y responsabilidad moral, pero enfrenta la inocencia de su protagonista con una sociedad manipuladora. Crimen y castigo sitúa el asesinato y el remordimiento en el centro del conflicto. Estuche Dostoievski reúne ambas novelas y añade Memorias del subsuelo, dedicada a las contradicciones de un funcionario anónimo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -44,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "583b4d7d296784bf",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "bddc7b95971394de",
+  "origen": "copilot-web"
 }

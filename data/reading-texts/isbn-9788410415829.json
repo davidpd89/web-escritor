@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Clarice Lispector y quiere una lectura breve de narrativa contemporánea dentro de Biblioteca Clarice Lispector. Con 112 páginas en tapa blanda, no encaja con quien busque una novela extensa o un género distinto.",
+      "texto": "Quien quiera una novela breve e intensa de Clarice Lispector encuentra a Macabea, joven del Noreste de rutina vacía. Fue su último libro publicado en vida y condensa en 112 páginas una inocencia herida y una miseria sin nombre.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de La hora de la estrella: 4 (Biblioteca Clarice Lispector) es en tapa blanda, con 112 páginas según Ediciones Siruela. Ese soporte sirve para lectura y conservación en papel sin necesidad de dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "Macabea no se siente infeliz porque no sabe lo que ella es, y esa ceguera sostiene el absurdo del relato. La forma cuidada y las imágenes vigorosas convierten una existencia anodina, sin pensamientos ni afectos, en materia literaria.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Agua viva (Contemporánea | Narrativa) y con Aprendizaje o El libro de los placeres: 6 (Biblioteca Clarice Lispector). La hora de la estrella: 4 (Biblioteca Clarice Lispector) se identifica por su título como entrega numerada de la Biblioteca Clarice Lispector, mientras los otros dos títulos pertenecen a otras entregas de Clarice Lispector dentro del catálogo.",
+      "texto": "La pasión según G. H. también encierra a una mujer en su crisis, pero desde un ático acomodado de Río de Janeiro. Aprendizaje o El libro de los placeres pone el acento en el amor; aquí pesa la pobreza anónima de Macabea.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381703",
-        "isbn-9788410415881",
-        "isbn-9788466381697"
+        "isbn-9788415803584",
+        "isbn-9788410415881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3796ecd630b43a4",
+  "encargo": 2,
+  "fuente_hash": "1537e969675b14c0",
   "origen": "meta-web"
 }

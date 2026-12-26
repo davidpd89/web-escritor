@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller con base en ciencia ficción y sigue a Jorge Volpi. La República (Hispánica) tiene 280 páginas en tapa blanda, por lo que no encaja con quien necesita un ensayo breve o una lectura infantil.",
+      "texto": "La República interesa a lectores de distopías políticas donde la inteligencia artificial sustituye los mecanismos democráticos. Jorge Volpi sitúa la acción en Estados Unidos, a finales de 2026, tras una crisis institucional que permite el ascenso de VM Lively. El relato combina intriga de poder, vigilancia biométrica y manipulación de la realidad mediante algoritmos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda. Para La República (Hispánica), con 280 páginas, facilita la lectura seguida y el transporte sin añadir peso.",
+      "modulo": "encaje_documentado",
+      "texto": "El ascenso de VM Lively plantea una sociedad donde el orden político depende de sistemas capaces de predecir y condicionar comportamientos. Igne Kayris desarrolla una visión tecnológica que encuentra en Nick, una inteligencia artificial, su principal instrumento. Las deportaciones, las purgas institucionales y la vigilancia convierten la novela en una exploración del autoritarismo y de la fragilidad de la verdad pública.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Invasión alienígena también examina cómo el miedo a los extranjeros puede transformarse en instrumento político, pero lo hace mediante un ensayo sobre migración y fronteras. Nada que ocultar comparte la estructura de thriller y el interés por cuestionar las certezas del lector. La República desarrolla esas tensiones en una distopía estadounidense donde los algoritmos intervienen directamente en el ejercicio del poder.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387904708",
+        "isbn-9788425371493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f380715f62daa97c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "462a1997b92b55f8",
+  "origen": "copilot-web"
 }

@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Hernández Mondéjar sitúa Caso: El novato: Serie del inspector Paco López en una extensión de 410 páginas editada por Salamanquesa Ediciones el 18 de noviembre de 2026. Conviene a quienes buscan una novela extensa de intriga policial en español.",
+      "texto": "Para lectores de novela negra procedimental que quieren empezar una serie en Cartagena. Es el caso que inaugura al inspector Paco López, con Hugo, policía en prácticas, mirando lo que otros dan por evidente.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamanquesa Ediciones distribuye este título exclusivamente en Tapa blanda, con 410 páginas y ISBN 9791399322002. Su ficha figura como Tapa blanda · Salamanquesa Ediciones sin variantes digitales.",
+      "modulo": "encaje_documentado",
+      "texto": "Violeta Ramírez, universitaria de veinte años, aparece muerta en un descampado de Cartagena. La presión de autoridades y medios acelera una investigación de sospechosos que ocultan algo y pistas cada vez más turbias.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aguas muertas también parte de un cadáver y de un inspector, Jimmy Perez, en las islas Shetland. Caso: El novato cambia el escenario por Cartagena y suma el contraste entre Paco López veterano y Hugo recién llegado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410424524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "492727266d5f8895",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6e561b73fd0d0942",
+  "origen": "meta-web"
 }

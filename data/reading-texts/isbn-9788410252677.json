@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 10 años, el título lo identifica como el n.º 4 de la serie Instituto Bigg, con una trama situada en el inicio del instituto. Lisa Williamson plantea una entrega seriada pensada para lectores que se asoman a esa etapa escolar y a sus dinámicas cotidianas.",
+      "texto": "Lectores de 10 a 12 años que empiezan instituto siguen cuarto Instituto Bigg con Cleo obsesionada por ser guapa y popular. Brackets y supuesta maldición la obligan a pedir ayuda a compañera.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Carambuco Ediciones edita este volumen de 264 páginas en tapa blanda, con fecha de 2026-10-21 en castellano. El catálogo no registra edición en Kindle ni audiolibro para esta referencia.",
+      "modulo": "edad_y_formato",
+      "texto": "264 páginas en tapa blanda para 10 a 12 años dan novela larga de instituto, traducida por Mónica Rodríguez e ilustrada por Jess Bradley. Buen aspecto frente a pasarlo bien sostiene lectura continuada.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "traduccion",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Atrapados en una partida de ajedrez 2 - Una aventura fantástica para niños a partir de 9 años - Ideal para los apasionados del ajedrez y los juegos., de Arthur Perrier, cambia el tablero lúdico por el entorno del instituto que marca La Reina del Selfie: 4 (Instituto Bigg) | Cuarto título de la serie Instituto Bigg, una novela ideal para lectores a partir de 10 años que empiezan el instituto.. Con Ana de las tejas verdes: Novela Gráfica, de Mariah Marsden, Brenna Thummler, la diferencia es formal: aquí manda la novela en prosa frente a la viñeta.",
+      "texto": "Empezar de cero, novela gráfica de Gale Galligan, muda a Ollie por padre diplomático entre colegios y amigos. La Reina del Selfie se queda en instituto, brackets y popularidad de Cleo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9798189389320",
-        "isbn-9788417708672"
+        "isbn-9791388136429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "457f0e78fb5bd851",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6182355e3c457cf7",
+  "origen": "meta-web"
 }

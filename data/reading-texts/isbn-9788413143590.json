@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue novelas históricas extensas y segundas entregas de una trilogía. Las legiones malditas (Trilogía Africanus 2) (Best Seller | Ficción), de Santiago Posteguillo, tiene 864 páginas y el título lo identifica como el n.º 2 de Trilogía Africanus. No encaja con quien busca relatos autoconclusivos o lecturas breves.",
+      "texto": "El segundo volumen de la Trilogía Africanus interesa a lectores que siguen las campañas militares de Publio Cornelio Escipión. Las legiones malditas continúa la historia iniciada en Africanus y sitúa al protagonista al mando de tropas romanas en Hispania. Sus enfrentamientos con Asdrúbal y Giscón sostienen una novela de guerra, rivalidades y supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre Tapa blanda y Kindle. En tapa blanda, sus 864 páginas sirven para lectura continuada en casa; en Kindle, el mismo texto se lleva entero en el móvil y permite búsquedas. La edición de referencia es Libro de bolsillo · Penguin Bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "El mando de Publio Cornelio Escipión sobre las tropas romanas en Hispania establece el conflicto militar de Las legiones malditas. Con veintiséis años, debe afrontar enemigos vinculados a las guerras anteriores de su familia. La novela reconstruye batallas y conquistas desde la rivalidad con los generales púnicos Asdrúbal y Giscón.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica), de Santiago Posteguillo, que es la entrega anterior de la misma trilogía y comparte autor y periodo romano. También con La traición de Roma (Trilogía Africanus 3) (edición conmemorativa 20.º aniversario) (Histórica), de Santiago Posteguillo, que continúa la historia y exige conocer los hechos del segundo volumen.",
+      "texto": "Africanus y Las legiones malditas son las dos primeras etapas de la Trilogía Africanus. La primera presenta el inicio de la historia de Publio Cornelio Escipión, mientras la segunda desarrolla su mando militar en Hispania. La traición de Roma ocupa el tercer lugar y continúa la trayectoria del protagonista hasta completar la serie.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466681902",
-        "isbn-9788466685009"
+        "isbn-9788466685009",
+        "isbn-9788466681902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c98b19c0fcab684",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "75fe162ac50a8fe5",
+  "origen": "copilot-web"
 }

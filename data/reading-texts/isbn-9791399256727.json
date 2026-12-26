@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sucedió en Asofa (Narrativa) sitúa su propuesta en la ficción de Jorge Fonte Padrón, con 208 páginas publicadas por Milenio Publicaciones. Resulta coherente para quienes buscan una novela o conjunto narrativo de extensión media editado en castellano en octubre de 2026.",
+      "texto": "Amantes de crónica negra canaria novelada llegan a El Hierro en mayo de 1940 tras un crimen comunitario. Jorge Fonte Padrón pone en el centro a Juan Antonio Quintero, conocido como el Toro Suizo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Milenio Publicaciones ofrece esta obra en tapa blanda, con 208 páginas y fecha del 16 de octubre de 2026. No aparecen variantes de tapa dura, Kindle o audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Pasiones prohibidas, viejos resentimientos, silencios y miedo rodean hechos reales transformados en novela. Poder, celos y límites de la condición humana conducen a un final inevitable y sobrecogedor.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La profesora de piano de Montparnasse sitúa a una niña huyendo de nazis en el París ocupado. Sucedió en Asofa se queda en una isla, El Hierro, y en un crimen de 1940 que conmociona a la comunidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467085969"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "266bae93a77211e8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "135cf10bb37c412c",
+  "origen": "meta-web"
 }

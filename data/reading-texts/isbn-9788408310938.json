@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes siguen la línea de misterio de Eva García Sáenz de Urturi encuentran en El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos) una entrega vinculada a sagas y vida familiar. La ficha de Editorial Planeta reúne 384 páginas en castellano dentro de su catálogo de ficción.",
+      "texto": "Interesa a seguidores de Kraken que llegan al cuarto caso de Unai López de Ayala. En Vitoria, en 2022, una llamada anónima le da una semana para hallar el Libro Negro de las Horas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La amenaza afirma que su madre, muerta hace décadas, morirá si no encuentra la joya bibliográfica. La carrera va de Vitoria al Madrid de los bibliófilos trazando un perfil criminal ligado a su pasado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta tirada de Editorial Planeta se distingue por sus cantos decorados y por figurar como SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos). A diferencia de otras propuestas del catálogo en varios soportes, aquí solo figura en tapa blanda con fecha de 2025-11-26.",
+      "texto": "Los cantos decorados distinguen esta edición especial del caso de Kraken en Editorial Planeta. Mantiene las 384 páginas y el pulso entre leyenda, rito y realidad en la Ciudad Blanca.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En comparación con El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos), de Eva García Sáenz de Urturi, comparte acabado ornamental y autoría, pero corresponde a otro tramo de la serie. Frente a Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, se aleja del planteamiento de colección especial de precio reducido.",
+      "texto": "El Silencio de la Ciudad Blanca abre la serie Kraken y presenta el mundo de Unai López de Ayala en la Ciudad Blanca. Este cuarto volumen lo pone contra reloj por el Libro Negro de las Horas, mientras Las Lobas de la Ciudad Blanca se adentra en la Montaña Alavesa y el anonimato digital.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408310884",
         "isbn-9788408322702",
-        "isbn-9788408326649"
+        "isbn-9788408332558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bad0dd5d7de78182",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "93dc6b7f3322a44c",
+  "origen": "meta-web"
 }

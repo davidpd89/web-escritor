@@ -4,33 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "George el Negro, hijo de una bruja, busca acabar con un mal interior mientras Brighid aporta erudición. Carlos J. Sánchez mezcla caballero, capa, dragones y monstruos con forma de hombre.",
+      "texto": "A partir de los 16 años, se recomienda a aficionados a la fantasía caballeresca con elementos oscuros. Las aventuras de George el Negro combinan enfrentamientos contra criaturas monstruosas y una búsqueda personal relacionada con su origen y una maldición que no puede vencer mediante las armas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años y corresponde a una aventura con amenazas sobrenaturales y enfrentamientos violentos. La presencia de monstruos, maldiciones y un mal de origen interior puede resultar inquietante para lectores sensibles a la fantasía oscura.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cuentos y fábulas convierten a George el Negro en leyenda y ocultan su origen como hijo de una bruja. Frente a dragones y adversarios, su enemigo decisivo es una maldición imposible de batir en combate.",
+      "texto": "Tras las leyendas sobre un caballero que combate criaturas y adversarios humanos se esconde una historia desconocida. George el Negro emprende una búsqueda para comprender su condición y encontrar una solución a un mal contra el que sus habilidades de combate resultan insuficientes.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Obscura Editorial publica 310 páginas en tapa blanda y también ofrece Kindle. Carlos J. Sánchez firma la historia de George el Negro y Brighid.",
+      "modulo": "lecturas_afines",
+      "texto": "Entre dos fuegos combina una aventura de carácter épico con elementos de terror medieval. El caballero de la capa negra comparte esa proximidad entre lo caballeresco y lo inquietante, aunque concede especial importancia a una maldición personal y a la diferencia entre el hombre y su leyenda.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418431197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9702301ff773c147",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72a68f2855e5b8fc",
+  "origen": "chatgpt-web"
 }

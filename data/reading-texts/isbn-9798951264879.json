@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que alternan la novela histórica con las aventuras y la ciencia ficción. Su combinación de géneros se aleja de las preferencias de quienes buscan exclusivamente una reconstrucción histórica realista, sin elementos especulativos.",
+      "texto": "Relatos especulativos sobre longevidad y hábitos corporales atraen aquí a lectores que buscan misterio doméstico con giro filosófico. El hallazgo de un manuscrito emparedado desencadena un experimento personal.",
       "evidencias": [
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 292 páginas en castellano, una extensión que permite distribuir la lectura en varias sesiones. La versión Kindle facilita continuarla desde un dispositivo compatible, ajustar el tamaño de letra y recuperar el punto de lectura sin transportar el ejemplar físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Una reforma casera saca a la luz un texto anónimo que trata el organismo como campo de observación y disciplina. El conflicto se desplaza del enigma de autoría al desgaste del tiempo sobre quien aplica sus notas.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Contemos Nuestras Historias Editorial publica esta novela de 292 páginas en tapa blanda y Kindle. Mantiene la estructura en torno al manuscrito cifrado y la cifra recurrente que da título al volumen.",
+      "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "257: Camino a la Inmortalidad comparte con Codex Yuso: El libro que rompe el tiempo el interés por conceptos relacionados con los límites temporales, presentes en sus respectivos títulos. El primero plantea la inmortalidad como horizonte temático, mientras que el segundo señala la alteración del tiempo.",
+      "texto": "Codex Yuso parte de un libro con aura temporal, mientras este título ancla la intriga en una reforma y en rutinas físicas. Frente a Amor Lejano, sustituye el pulso afectivo por una indagación sobre el envejecimiento.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409925599"
+        "isbn-9788409925599",
+        "isbn-9798952810419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2adf88c3fcb5c28c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "08b4368c82361cdf",
+  "origen": "gemini-web"
 }

@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ace of Spades, de David Rubín y Benja Amorín, pertenece al cómic de fantasía y aventuras. La clasificación editorial también lo vincula con la narrativa juvenil, por lo que su propuesta combina relato gráfico y elementos fantásticos. Devir publica esta obra dentro de su catálogo de cómic.",
+      "texto": "A partir de 16 años, para lectores de western raro con póker mágico. David Rubín y Benja Amorín sitúan Sweet Haven, poblado podrido de Arizona, ante Lord Overkill y Morning Bird capturada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ace of Spades tiene 64 páginas encuadernadas en tapa dura. Devir publica el cómic de David Rubín y Benja Amorín en castellano, con fecha editorial de 2026-09-30. El ejemplar corresponde al ISBN 9791370520021.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, violencia, humor negro y nigromante infernal Lord Overkill marcan tono en 64 páginas en tapa dura. Apocalipsis sobre Sweet Haven, Arizona, y baraja robada a Morning Bird, última Guerrera del Azar, alejan lectura infantil.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una sola carta puede cambiar destino de Sweet Haven si mano de póker sale bien contra Lord Overkill. Rescate de Morning Bird capturada y baraja mágica robada mezclan western raro, emoción, decibelios y origen en juego de mesa.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dark souls redemption 02 amplía videojuego en manga original e inédito. Fire force 27 sigue misterio Kusakabe e infernal Mari; Ace of Spades apuesta western, nigromante y carta decisiva.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467976496",
+        "isbn-9788467961331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64b5d0acae7d60a1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "99264318d4a81b33",
+  "origen": "meta-web"
 }

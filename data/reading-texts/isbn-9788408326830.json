@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "528 páginas de romántica juvenil y ficción literaria forman El arte de ser nosotros. Edición de bolsillo con cantos decorados (Colección Especial), de Inma Rubiales. Es una novela extensa para quien sigue su línea juvenil desde 12 años según Amazon.",
+      "texto": "A partir de 16 años, lectoras de romance juvenil seguirán a Logan, hermético tras dolorosa pérdida, y Leah, refugiada en libros e internet. Ella no es su tipo buscado y él es clase de chico que ella evita.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada desde 16 años, con pérdida dolorosa y corazón frío como carga emocional de Logan. Leah busca pasar desapercibida entre libros y comunidad lectora en internet, sin sentirse protagonista.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ser visto como malo y no sentirse protagonista enfrentan dos defensas opuestas. Leah enterrada en libros y Logan inquebrantable funcionan precisamente por no encajar en lo que cada uno buscaba o evitaba.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket reúne esta versión en Colección Especial con cantos decorados, pese a llamarse edición de bolsillo en el título. Son 528 páginas en tapa dura, con audiolibro como otra opción, y la editorial la incluye en romance y novela juvenil.",
+      "texto": "Edición limitada de bolsillo con cantos decorados, en tapa dura de Booket y 528 páginas, distingue esta presentación. La misma novela también consta en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hasta que nos quedemos sin estrellas (edición especial) comparte autora, Inma Rubiales, y allí constan ilustraciones de Vero Navarro y Liam. Este volumen de Booket se distingue por presentarse con cantos decorados dentro de Colección Especial.",
+      "texto": "Hasta que nos quedemos sin estrellas en edición especial ilustra a Liam perdiendo pasión por redes sociales. El arte de ser nosotros opone Logan cerrado por pérdida y Leah lectora que evita a chicos como él.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408326632"
@@ -40,6 +50,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aff531a5beef67d6",
+  "encargo": 2,
+  "fuente_hash": "d6b711552f70db27",
   "origen": "meta-web"
 }

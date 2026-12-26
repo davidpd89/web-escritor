@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren acercarse a los clásicos en un volumen de 222 páginas firmado por Varios autores. Quien busque una novela contemporánea de un único autor encontrará una propuesta distinta en 1+1 Clásicos POP.",
+      "texto": "Quien quiere hacerse con dos clásicos de una selección de 24 títulos puede elegirlos dentro de esta campaña. La propuesta se presenta como edición limitada a precio único, disponible desde el 23 de marzo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "1+1 Clásicos POP, de Varios autores, se ofrece en Tapa blanda en la edición en castellano de Newton Compton Editores, publicada el 2026-03-23. Sus 222 páginas hacen un ejemplar ligero para consultar en casa, llevar de viaje o regalar a quien empieza con los clásicos. Al ser el único formato disponible, la decisión no es entre papel y pantalla, sino si ese volumen físico encaja con el uso que se le va a dar.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos libros por 9,90 €, en tapa dura con guardas impresas, es el centro de la oferta primaveral. No se trata de una obra única, sino de escoger entre grandes escritores del mundo reunidos en colección.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Guardas impresas y tapa dura distinguen estos ejemplares dentro de una edición limitada hasta agotar existencias. El precio único de 9,90 € por dos títulos marca la diferencia frente a comprarlos por separado.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los clásicos que hay que leer al menos una vez en la vida reúne también 24 grandes clásicos, pero en un estuche cerrado. Aquí la gracia está en elegir solo 2 títulos de la selección, no llevarse el conjunto completo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388259586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81d164db50d2439f",
+  "encargo": 2,
+  "fuente_hash": "dc76187ac8fa1f51",
   "origen": "meta-web"
 }

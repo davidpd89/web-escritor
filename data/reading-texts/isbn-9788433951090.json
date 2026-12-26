@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María José Viera-Gallo sitúa Tú también eres extraña dentro de Narrativas hispánicas, la colección de Editorial Anagrama. Es narrativa contemporánea en castellano. Sus 256 páginas marcan una novela de extensión media.",
+      "texto": "Para lectores interesados en exilio contado desde infancia dividida entre dos lenguas. En 256 páginas, niña chilena llega a Roma en 1974 huyendo de dictadura de Pinochet y crece entre maletas y salvoconductos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "idioma",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda componen la edición de Editorial Anagrama. No consta otro formato para Tú también eres extraña (Narrativas hispánicas).",
+      "modulo": "encaje_documentado",
+      "texto": "Novela de formación con humor, ternura y lucidez: hoteles cerca de Termini, conventos, inmigración y apartamentos húmedos. Adultos sueñan regreso y lucha antifascista; hermanas aprenden italiano y disimulan vergüenza de ser distintas.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda Editorial Anagrama de 256 páginas, también en Kindle, dentro de Narrativas hispánicas. La edición presenta relato de identidad en tránsito sin aparato añadido descrito en evidencias.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dónde puedo dejarlo (Narrativas hispánicas), de Alejandra Costamagna, comparte colección con el libro de María José Viera-Gallo. Cambia la autora y el título pasa de la extrañeza a la pregunta por dónde dejarlo.",
+      "texto": "Dónde puedo dejarlo une amistad, desaparición y memoria en años frágiles chilenos. Tú también eres extraña une memoria familiar, Roma de supervivencia y tristeza de no añorar país aún no conocido.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788433949332"
@@ -39,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47d5f1cf6eb2edfb",
+  "encargo": 2,
+  "fuente_hash": "647d68b20904c5d5",
   "origen": "meta-web"
 }

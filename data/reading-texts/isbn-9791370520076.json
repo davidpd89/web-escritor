@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores jóvenes que disfrutan de las historias gráficas donde coinciden fantasía, aventuras y romance. El título lo identifica como el n.º 10, un dato relevante para quienes buscan comenzar una colección desde su primer volumen.",
+      "texto": "Este tramo de La princesa y el rey de las bestias gustará a seguidores de las intrigas entre monarcas. El conflicto adquiere una dimensión política más marcada con la aparición de Fenrir, cuya oposición a Leonhart amenaza la estabilidad del reino.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas y permite disfrutar de la narración gráfica en papel. Su presentación física también facilita incorporar el volumen a una colección de la misma serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores a partir de 14 años encontrarán una entrega con situaciones de cautiverio, abuso de autoridad y rebelión. Las circunstancias de los gorilas prisioneros y las amenazas contra el monarca introducen conflictos más graves que los desacuerdos sentimentales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bolstobas permite explorar las consecuencias del ejercicio abusivo del poder y la capacidad de Sariphi para intervenir. La aparición de una fuerza rebelde amplía el conflicto desde la protección de los ciudadanos hasta la disputa por la autoridad dentro del reino.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La princesa y el rey de las bestias núm. 08: 8 y La princesa y el rey de las bestias núm. 09: 9 comparten serie y autoría con este volumen de Yu Tomofuji. La diferencia entre estas publicaciones reside en la numeración de sus títulos, que permite distinguir las entregas y organizar la lectura.",
+      "texto": "La bestia del rey 14 comparte con esta entrega el peso de los conflictos personales en un entorno monárquico. Rangetsu afronta una decisión entre perdonar y vengarse, mientras Fenrir convierte su enemistad con Leonhart en una amenaza directa contra su posición como gobernante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387885410",
-        "isbn-9791387885854"
+        "isbn-9791387962708"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cdf34e2d9d5e30b",
+  "encargo": 2,
+  "fuente_hash": "72056a4b4ac6748b",
   "origen": "chatgpt-web"
 }

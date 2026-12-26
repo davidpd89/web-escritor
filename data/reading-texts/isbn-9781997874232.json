@@ -4,22 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marga y una compostera protagonizan una aventura de lombricomposta en Monarch Tales, firmada por Jacqueline Cooper. Little Goodbyes Press incluye sus 50 páginas en infantil, en castellano. Consta publicado el 1 de diciembre de 2026.",
+      "texto": "Para niños de 4 a 8 años curiosos por naturaleza, compost y criaturas pequeñas. Marga, lombriz joven, recorre capas de tierra, cartón y cáscaras con su amiga para descubrir de dónde llega alimento.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa dura de Little Goodbyes Press, con ilustraciones de técnica mixta y texturas. Cierra con sección educativa sobre lombricomposta, especies en distintos lugares, alimentación y humus, útil para aula o casa.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como aventura y luego se consulta parte final para conectar capas vistas con compost real. Funciona en proyectos de jardinería, Día de la Tierra o ciencia ambiental, preguntando qué restos caen y quién los transforma.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cuatro a ocho años encaja con 50 páginas ilustradas en tapa dura cuadrada. Extensión mayor que álbum breve permite seguir ecosistema completo y detenerse en explicación final sin perder hilo de Marga.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Candelaria: Una historia sobre el Día de la Marmota (Changing Traditions), de Jacqueline Cooper, gira sobre el Día de la Marmota. Marga y la compostera: Una aventura de lombricomposta (Monarch Tales) pone la lombricomposta en el centro.",
+      "texto": "La Candelaria explica tradición de marmota y sombra en febrero, también naturaleza para pequeños. Marga y la compostera entra bajo tierra a capas de restos y lombrices, con ciencia aplicada a sostenibilidad doméstica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781997874751"
@@ -28,6 +50,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f8ece870f112caa",
+  "encargo": 2,
+  "fuente_hash": "df4b33f6a058324c",
   "origen": "meta-web"
 }

@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kraken, de Antonio Segura, se sitúa en el cómic de terror, según la clasificación editorial de Cartem Cómics. Su publicación en una edición de 176 páginas lo distingue de otros trabajos del autor, como Burton & Cyb (Cómic Gold), identificado editorialmente con la ciencia ficción.",
+      "texto": "Las cloacas de Metrópolis atraerán a aficionados al cómic policial de atmósfera opresiva y elementos monstruosos. La perspectiva del teniente Dante permite recorrer los espacios más degradados de una ciudad donde la corrupción y la violencia condicionan la convivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Kraken funciona tanto como amenaza física para los personajes como representación del deterioro de Metrópolis. Esa doble dimensión convierte los enfrentamientos del teniente Dante en una exploración del miedo colectivo y de las consecuencias de vivir al margen de la ley.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La recuperación del trabajo de Jordi Bernet y Antonio Segura incorpora una historieta que permanecía sin publicar. El aumento del tamaño de reproducción y la inclusión de escritos inéditos de Segura amplían el interés del volumen para quienes conocen la publicación anterior.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Burton & Cyb (Cómic Gold) es una referencia cercana a Kraken por compartir autor, Antonio Segura, y pertenecer ambos al cómic narrativo. La diferencia principal es el género: Kraken figura como terror en la clasificación editorial de Cartem Cómics, mientras que Burton & Cyb (Cómic Gold) aparece vinculado a la ciencia ficción.",
+      "texto": "Hombre integral comparte con Kraken la representación de espacios donde las normas sociales han perdido su eficacia. Hombre sitúa la supervivencia entre ruinas y desiertos, mientras Kraken concentra la degradación colectiva en el subsuelo de una ciudad todavía habitada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370520144"
+        "isbn-9791370520526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be09458cdf14b6ea",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "12c36f51863fdb41",
+  "origen": "chatgpt-web"
 }

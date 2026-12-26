@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Infantil y juvenil un libro de cartón breve sobre el agua para primeros lectores. Agua que baña (Elementos de la Naturaleza), de Patricia Strauch, Mauro Zoladz, con 16 páginas y edición en Libro de cartón · Editorial Kókinos, se presta a lectura compartida. No encaja con quien busca novela juvenil extensa o texto largo.",
+      "texto": "Para niños de 1 a 3 años que se fijan en la lluvia, los charcos y el agua de cada día. Patricia Strauch y Mauro Zoladz lo cuentan con texto poético y rimado: el agua cae del cielo, corre por los ríos, refresca, acaricia y transforma lo que toca.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Agua que baña (Elementos de la Naturaleza) se usa como libro de cartón de Editorial Kókinos para pasar páginas rígidas, señalar y nombrar. Sus 16 páginas permiten la manipulación autónoma y la lectura en voz alta en pocos minutos. La edición en Libro de cartón · Editorial Kókinos está pensada para manos pequeñas.",
+      "texto": "Su ritmo permite leerlo cantado o susurrarlo como una canción, bajando la voz en las escenas de caricia y subiéndola en el juego. En cada página se puede señalar una forma distinta del agua, desde la que cae del cielo hasta la que corre por un río o espera en un charco.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta Tapa dura, que corresponde a Libro de cartón · Editorial Kókinos. Con 16 páginas, el cartón aguanta el uso repetido y el guardado en estantería infantil. No hay edición en tapa blanda, Kindle o audiolibro para este título.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre 1 y 3 años encaja por brevedad: 16 páginas, 16 cm de lado y solo 140 g. Se sostiene y se pasa sin esfuerzo, y su extensión deja repetir la rima completa en una misma sentada, algo útil cuando el niño pide otra vez el mismo álbum.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Fuego que alumbra (Elementos de la Naturaleza), de Patricia Strauch, Mauro Zoladz, comparte autores, editorial Editorial Kókinos y estructura de 16 páginas en libro de cartón. La diferencia está en el elemento tratado: Agua que baña (Elementos de la Naturaleza) se centra en el agua y el otro en el fuego, dentro de la misma serie.",
+      "texto": "Fuego que alumbra comparte serie de cuatro elementos, autores y lenguaje rimado, pero se detiene en la noche, el calor del hogar y la luz en la oscuridad. Agua que baña se mueve más y es más cotidiana: lluvia, ríos y charcos frente a contemplación y misterio.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387686567"
@@ -49,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3affd9aa07d25383",
+  "encargo": 2,
+  "fuente_hash": "8aedbf927104d19e",
   "origen": "meta-web"
 }

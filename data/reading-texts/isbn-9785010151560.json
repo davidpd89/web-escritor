@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "P. Fedoséev desarrolla la relación entre comunismo y filosofía en 736 páginas de Editorial Progreso. El volumen, con introducción crítica, se dirige a quien estudia filosofía y ensayo en esa tradición.",
+      "texto": "Quienes estudian el pensamiento marxista-leninista encontrarán una exposición extensa de su fundamentación filosófica. Las 736 páginas permiten profundizar en las relaciones entre la doctrina política, el método dialéctico y la interpretación materialista de los procesos históricos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El texto publicado en Moscú en 1975 se presenta en castellano mediante la traducción de L. Vládov. La incorporación de un estudio introductorio de carácter crítico, firmado por Dmitry Chasovennikov, proporciona contexto para interpretar los planteamientos del académico soviético.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La cultura y la historia: El problema de la cultura en la teoría marxista de la filosofía y la historia. Con una introducción crítica se concentra en la cultura, mientras P. Fedoséev pone el comunismo frente a la filosofía. Filosofía del optimismo: Con una introducción crítica gira en torno al optimismo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La sociología occidental de los años sesenta constituye uno de los principales interlocutores del ensayo. Fedoséev cuestiona las teorías sobre la convergencia industrial y el revisionismo, al tiempo que examina los conflictos internacionales desde una posición favorable a la coexistencia pacífica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cultura y la historia comparte el interés por interpretar el desarrollo histórico desde el pensamiento marxista. El ensayo de V. Mezhúiev concentra su atención en el significado de la cultura, mientras que Fedoséev desarrolla una exposición filosófica más amplia que incorpora debates políticos y sociológicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9785010152215",
         "isbn-9785010151881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15948b19f5095923",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "892a1585740e061b",
+  "origen": "chatgpt-web"
 }

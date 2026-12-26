@@ -1,44 +1,39 @@
 {
   "id": "isbn-9788410212763",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Acelerador uno presenta composiciones poéticas de María Serna Aguirre en un volumen breve de 92 páginas. Salió al mercado el 2026-10-05 bajo el sello La Consentida Editorial, con un título que remite a una primera entrega o numeración inicial.",
+      "texto": "Acelerador uno interesa a lectores de poesía autobiográfica sobre la enfermedad y sus consecuencias corporales. María Serna Aguirre escribe desde la experiencia de cirugía, quimioterapia y radioterapia. Los poemas relacionan las intervenciones médicas con el deseo, la maternidad frustrada y los vínculos personales que permanecen durante el tratamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reúne 92 páginas en Tapa blanda bajo el sello La Consentida Editorial, en castellano. Esta encuadernación figura como la única vía disponible en el catálogo para el ISBN 9788410212763. No se registran versiones en audiolibro ni en lector electrónico.",
+      "modulo": "encaje_documentado",
+      "texto": "El acelerador lineal utilizado en radioterapia proporciona la imagen central de Acelerador uno: partículas en movimiento mientras la paciente permanece inmóvil. María Serna Aguirre combina lenguaje médico, escenas cotidianas y humor ácido. La escritura funciona como registro de un cuerpo transformado por el tratamiento y de una identidad que necesita reconstruirse.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A solas, de María Jesús Martínez Ramos, Acelerador uno parte de una denominación de arranque que lo separa de un recogimiento enunciado desde la soledad. Con Acaso el grito, de María Barceló Chico, comparte la brevedad propia del poemario, pero cada título marca un punto de partida distinto en su formulación.",
+      "texto": "Sábanas blancas y Acelerador uno exploran el cuerpo como lugar de memoria, deseo y vulnerabilidad. Irene Díaz Lázaro aborda la culpa, la violencia y la búsqueda de una identidad corporal; María Serna Aguirre se concentra en la cirugía y los tratamientos oncológicos. Ambos utilizan la poesía para expresar experiencias físicas difíciles sin separarlas de los vínculos afectivos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410907539",
-        "isbn-9791399121735"
+        "isbn-9788410212688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e272c4ebd496c404",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6ee67f38431bca82",
+  "origen": "copilot-web"
 }

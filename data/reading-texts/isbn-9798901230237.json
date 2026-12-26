@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diego Garijo titula su libro Santo sin redención / The Saint of Zero F*cks, dentro de biografías y memorias y arte y diseño. Quien siga trayectorias personales vinculadas al arte encuentra aquí ese cruce ya anunciado en el título bilingüe.",
+      "texto": "La trayectoria de Diego Garijo interesa a lectores de autobiografías sobre reinvención personal y ruptura de estereotipos. Su experiencia como luchador profesional y artista drag permite conocer dos ámbitos aparentemente distantes desde la perspectiva de quien participa en ambos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Santo sin redención / The Saint of Zero F*cks, de Diego Garijo, llega en tapa blanda de Vintage Espanol con 256 páginas en castellano. La fecha editorial es 2027-03-16 y no hay Kindle ni audiolibro entre los formatos, así que esta biografía vinculada al arte se lee en ese impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La infancia en Guadalajara (México), la migración clandestina y el paso por prisión forman parte de una reflexión autobiográfica sobre la exclusión social. Garijo relaciona su posterior dedicación al deporte, la pintura y el tatuaje con la construcción de una identidad propia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Santo de los Tormentos - La vida de Elliott Smith comparte con Santo sin redención el interés por la creación artística como expresión de la vulnerabilidad. William Todd Schultz aborda la figura de Elliott Smith, mientras Diego Garijo relata en primera persona su transformación mediante distintas disciplinas creativas y deportivas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412544985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77aa45b60c6af8cc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c132b1cca6b15b96",
+  "origen": "chatgpt-web"
 }

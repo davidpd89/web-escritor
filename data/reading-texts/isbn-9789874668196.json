@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "44 páginas bastan para el Estudio sobre la poesía mediúmnica de Allan Kardec, dirigido a quien ya se mueve en el espiritismo y quiere un tema concreto. Trata la poesía de los espíritus y el sonambulismo espontáneo, no una presentación general de la doctrina. Confederación Espiritista Argentina lo publicó en castellano el 11 de diciembre de 2026.",
+      "texto": "Estudiosos del espiritismo de Allan Kardec tienen un opúsculo de 1867 sobre poesía de los espíritus. Examina cómo distinguir memoria del médium e intervención de una inteligencia invisible.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Gustavo Norberto Martínez traduce directamente del francés y añade notas históricas y aclaratorias. La Confederación Espiritista Argentina lo presenta como su edición oficial en español, con artículos de Revista Espírita de 1866 y 1867.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Poesía de los espíritus y sonambulismo espontáneo son los dos asuntos nombrados en Estudio sobre la poesía mediúmnica. Allan Kardec los aborda como instrucción, según consta en el título completo.",
+      "texto": "La improvisación poética en estado sonambúlico se analiza junto a la sintonía fluídica del médium. Kardec responde a críticos y pregunta por qué grandes poetas no siempre dictarían obras maestras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Compilación de oraciones espíritas: Traducción del original francés de 1866 (1.ª edición), aquí el centro es la poesía mediúmnica. Aquella reúne oraciones; esta se ocupa del sonambulismo espontáneo.",
+      "texto": "Compilación de oraciones espíritas recoge textos de 1866 extraídos de El Evangelio según el Espiritismo. Resumen de la ley de los fenómenos espíritas inicia a principiantes, mientras este estudio se concentra en poesía y sonambulismo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786316827173"
+        "isbn-9786316827173",
+        "isbn-9789874848178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9228a8cf73e2f2dc",
+  "encargo": 2,
+  "fuente_hash": "804e63db2ee4757b",
   "origen": "meta-web"
 }

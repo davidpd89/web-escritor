@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica infantil que siguen series de deporte; el título lo identifica como el n.º 3 y Capitán Tsubasa, 3 (Shônen - Captain Tsubasa), de Yoichi Takahashi, tiene 192 páginas. No encaja con quien busca novela sin imágenes o evita el fútbol como tema central.",
+      "texto": "Pensado para lectores de manga desde 10 años que llegan al tercer volumen de Capitán Tsubasa. El Campeonato Nacional arranca con Nankatsu contra Meiwa y duelo entre Tsubasa y Kojiro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda; Capitán Tsubasa, 3 (Shônen - Captain Tsubasa) tiene 192 páginas y la blanda pesa poco y resulta manejable para lectura continuada. No hay versión en dura, Kindle o audiolibro para esta entrega.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 10 años como edad recomendada, sus 192 páginas en tapa blanda concentran un encuentro de expectativas altas. Traducción de Laura Casanovas y rivalidad Tsubasa-Kojiro dan manga shōnen de un solo partido.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitán Tsubasa, 2 reinicia la historia de Tsubasa Ozora en versión manga de la serie animada reciente. El tercer volumen ya está en Campeonato Nacional, con Meiwa enfrente y balanza por inclinar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791043309861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b16d5495dd1466b7",
+  "encargo": 2,
+  "fuente_hash": "208b41107a027ff5",
   "origen": "meta-web"
 }

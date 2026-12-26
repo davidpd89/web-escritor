@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y relatos que prefieren un volumen breve de 96 páginas. Encaja menos con quien busque una novela gráfica larga y continua, por su extensión y su vínculo con los relatos.",
+      "texto": "A partir de 16 años, para lectores de cómic bélico sin batallas heroicas ni consuelo. Óscar Aibar al guion y Fernando de Felipe al dibujo reúnen siete relatos sobre Vietnam desde víctimas, verdugos y testigos que no dejaron barbarie atrás.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura da consistencia a Nacido Salvaje, un tomo de cómic de 96 páginas, y lo hace apto para regalar, conservar y releer sin que la cubierta se doble. Es el único formato disponible, para leer en papel y apreciar el volumen como objeto breve. Quien busque una lectura corta en formato cuidado tiene ahí su motivo principal.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, barbarie, culpa, locura y horror que sigue supurando tras regresar a casa resultan duros. Dibujo visceral y descarnado en 96 páginas en tapa dura mira mente atormentada sin concesiones ni alivio final.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede poner junto a Animales domésticos, otro título breve de cómic en el mismo entorno de catálogo. Nacido Salvaje se distingue por el contraste que sugiere su título frente a lo doméstico.",
+      "modulo": "encaje_documentado",
+      "texto": "Armas callaron en Vietnam, pero mente atormentada sigue en conflicto en víctimas, verdugos y testigos. Secuelas, no combates, ordenan siete relatos sobre culpa y locura que regresan a casa con quienes vivieron barbarie.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde nacen las pesadillas convierte normalidad en obsesión de Adam Ellis. Brasil recorre junglas de sentimientos y canibalismo de almas; Nacido Salvaje se queda en Vietnam, culpa y regreso imposible.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419981233"
+        "isbn-9791388034534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c69f62020505df2",
+  "encargo": 2,
+  "fuente_hash": "adc5dd1f57e45435",
   "origen": "meta-web"
 }

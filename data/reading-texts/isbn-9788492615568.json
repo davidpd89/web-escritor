@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alex Gamsu Jenkins firma ¿Pero qué es esto? en Apa Apa Cómics. 144 páginas reúnen cómic y novela gráfica con relatos y fantasía según la clasificación editorial recogida.",
+      "texto": "¿Pero qué es esto? interesa a lectores de cómic satírico que disfruten del humor grotesco y las imágenes perturbadoras. Alex Gamsu Jenkins transforma situaciones como trabajar en una oficina o consultar el móvil en escenas absurdas. Sus viñetas utilizan cuerpos deformados y colores intensos para representar el malestar de la vida contemporánea.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "APA APA Comics publica ¿Pero qué es esto? en Tapa dura. 144 páginas forman la única edición recogida en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La rutina urbana se convierte en una sucesión de situaciones inquietantes mediante el dibujo de Alex Gamsu Jenkins. El trabajo, la dependencia tecnológica y la preocupación climática aparecen representados con cuerpos que pierden su forma. El cómic combina exageración visual y humor negro para examinar la ansiedad y el aislamiento contemporáneos.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de una ansiosa y ¿Pero qué es esto? utilizan el cómic para representar el malestar psicológico mediante el humor. Beth Evans aborda la ansiedad desde experiencias de la vida adulta; Alex Gamsu Jenkins exagera situaciones laborales y tecnológicas hasta convertirlas en escenas grotescas. El segundo incorpora una crítica visual a la soledad urbana y al miedo climático.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417247010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a0677c40b759afe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3284afffca3307fc",
+  "origen": "copilot-web"
 }

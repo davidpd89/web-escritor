@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinta entrega en tapa dura de la edición Grimorio de Kamome Shirahama, con 416 páginas. Coco parte hacia la Torre de los Libros en busca de un conjuro prohibido para salvar a su madre mientras se prepara el Festival de la Noche de Plata.",
+      "texto": "Quinto volumen de fantasía de aprendizaje en formato integral de 416 páginas. Coco duda entre arriesgarse por su madre o confiar en Qifrey mientras estalla el conflicto en Kusters. Conviene a lectores ya asentados en el sistema mágico de la obra.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Continúa el arco directo de Atelier 04 OF Witch hat ED. Grimorio vol. 4 y amplía el conflicto de Qifrey, don Nornoa y los Sombreros de Ala en 416 páginas. Frente a Atelier OF Witch hat special stories, apuesta por una única línea argumental de larga extensión en vez de relatos cortos.",
+      "modulo": "encaje_documentado",
+      "texto": "El dilema central enfrenta la tentación de la Torre de los Libros con los límites reales de una aprendiz. La llegada del Festival de la Noche de Plata choca con una irrupción de los Sombreros de Ala. Su encuadernación en tapa dura le da porte de volumen mayor.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Atelier OF Witch hat special stories, este tomo empuja un arco largo con fractura entre facciones. Con Witch watch comparte magia cotidiana y humor puntual, pero aquí pesa más la tragedia de Kusters.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388495236",
-        "isbn-9791388055843"
+        "isbn-9791388495236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98613bffb86c8fcb",
+  "encargo": 2,
+  "fuente_hash": "e7ad541895808e32",
   "origen": "gemini-web"
 }

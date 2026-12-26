@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amigo más fiel, de Belén Pidal Martin, pertenece al ámbito infantil y juvenil y tiene una extensión de 36 páginas. El título sitúa la amistad y la fidelidad como referencias de lectura, mientras que su clasificación editorial también lo relaciona con la psicología y el tiempo libre.",
+      "texto": "Para niños que aman animales y cuentos breves de empatía. Belén Pidal Martin sitúa a Lucas en pueblo de La Pampa ante Ágape, caballo herido y abandonado, en 36 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 36 páginas de El amigo más fiel, de Belén Pidal Martin, se presentan en tapa dura, el formato recogido para este título infantil. Rimpompante,editorial publica el volumen en castellano, con el ISBN 9791388150364 para identificar esta edición concreta.",
+      "modulo": "lecturas_afines",
+      "texto": "Los mensajes de Paris presenta a Emily, mariposa con un ala más pequeña. Tractores grandotes con solapas grandotas descubre máquinas de granja; El amigo más fiel sigue ayuda a caballo con doña Octavia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388537660",
+        "isbn-9781806074976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe089737b8096609",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a4cc9159049ffcdb",
+  "origen": "meta-web"
 }

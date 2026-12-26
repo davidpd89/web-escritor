@@ -4,28 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de cómic que buscan historias de misterio y disponen de tiempo para una lectura extensa. Sus 668 páginas encajan menos con quienes prefieren relatos breves o volúmenes gráficos de pocas páginas.",
+      "texto": "Para seguidores de Ken Wakui que quieren su primer éxito en Japón en tomos triples. Tras la caída de Minerva, Kabukichô queda reducido a cenizas y los supervivientes huyen. Tatsuhiko recapacita sobre la humanidad que intentó mantener.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite reunir 668 páginas en un único volumen con encuadernación flexible. Por su extensión, resulta más manejable para sesiones de lectura en casa que para llevarlo habitualmente en desplazamientos cortos.",
+      "modulo": "encaje_documentado",
+      "texto": "Guerra sin ganadores y consecuencias para quien sobrevive marcan esta entrega octava. El orden anterior no se restaura: huir o enfrentar lo ocurrido son las opciones. El golpe de realidad desplaza la acción a la conciencia de Tatsuhiko.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astro Royale 1 (Shônen): Universo Manga comparte autoría con este volumen de Ken Wakui. La diferencia está en el enfoque y la numeración: Astro Royale comienza con su primera entrega, mientras que Shinjuku Swan pertenece al género de misterio y el título lo identifica como el n.º 8.",
+      "texto": "Astro Royale 1 (Shônen): Universo Manga abre sucesión de clan con meteoros y poderes astro. Shinjuku Swan 08 se queda en Kabukichô tras Minerva, sin fantasía y con 668 páginas de tomo triple. Mismo autor, mundos opuestos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791387962845"
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b1a5b3f39d56a16",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "415745f064d5a49b",
+  "origen": "meta-web"
 }

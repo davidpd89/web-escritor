@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Armada soviética entre 1941 y 1945 delimita el asunto de N. Kuznetsov en 400 páginas de historia. Editorial Progreso lo edita en castellano con una introducción crítica, dentro de su línea de historia. Quien busca ese periodo acotado a la Armada, y no a la guerra 1941-1945 en conjunto, encuentra aquí el recorte naval y cronológico ya fijado.",
+      "texto": "Las operaciones navales soviéticas entre 1941 y 1945 interesan a lectores de historia militar y estrategia marítima. N. Kuznetsov relata desde su posición de mando las campañas del Báltico, el Mar Negro y el Norte. Su testimonio incluye los convoyes del Ártico, los desembarcos de Crimea y la defensa de Sebastopol.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La Armada soviética en la guerra recupera el texto publicado en Moscú en 1979 con traducción de Castul Pérez. Dmitry Chasovennikov aporta una introducción crítica que contextualiza el testimonio de N. Kuznetsov. Las fotografías de época acompañan el recorrido por las operaciones de las flotas soviéticas durante la guerra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Tallinn, Odesa y Sebastopol aparecen en el relato de N. Kuznetsov como escenarios de las operaciones navales soviéticas. El autor examina convoyes, desembarcos y acciones de flotillas fluviales desde la perspectiva del mando. Su posición como responsable de la Marina de Guerra condiciona una narración centrada en decisiones estratégicas y campañas militares.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Gran Guerra Patria de la Unión Soviética, 1941-1945: Estudio científico-popular. Con una introducción crítica abarca la guerra en conjunto en los mismos años. El Ejército Soviético: Con una introducción crítica se ocupa del Ejército, no de la Armada.",
+      "texto": "El Estado Mayor General soviético durante la guerra y La Armada soviética en la guerra reúnen testimonios de responsables militares soviéticos. El primero corresponde a las memorias de un general, mientras N. Kuznetsov se centra en las flotas y operaciones marítimas. La Gran Guerra Patria de la Unión Soviética ofrece un estudio histórico colectivo sobre el mismo periodo bélico.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9785010152574",
-        "isbn-9785010156398"
+        "isbn-9785010152512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "004dd5ecac85e9f7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "17844b7a87bda2b0",
+  "origen": "copilot-web"
 }

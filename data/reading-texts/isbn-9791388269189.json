@@ -1,46 +1,41 @@
 {
   "id": "isbn-9791388269189",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Manuel Vidal Cordero firma Hormigas S.A., un libro infantil de 52 páginas sobre hormigas según su título. La extensión breve y la edición de Zahorí Books lo colocan en la divulgación para público infantil.",
+      "texto": "Quien lee desde los 8 años naturaleza en gran formato tiene aquí hormigas contadas por un investigador del CSIC. José Manuel Vidal Cordero explica hormigueros, comunicación, hongos y ejércitos en miniatura.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 52 páginas en tapa dura, ilustradas por Naida Mazzenga, invitan a mirar y volver sobre cada sociedad. Encaja en lectores curiosos que preguntan quién decide y cómo cooperan los insectos.",
+      "evidencias": [
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hormigas S.A., de José Manuel Vidal Cordero, es un volumen infantil de 52 páginas en tapa dura de Zahorí Books. También está en Kindle, con la misma edición en castellano fechada el 2026-09-16 como referencia.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Eclipses: Cuando la luz desaparece (Mentes curiosas, curiosas mentes), de Noemí Fabra, lleva la curiosidad infantil a los eclipses y la luz. Hormigas S.A., de José Manuel Vidal Cordero, la lleva al mundo de las hormigas nombrado en el título.",
+      "texto": "El magnífico libro de las hormigas se apoya en ilustraciones espectaculares para mostrar su universo. Hormigas S.A. añade la mirada de un investigador del CSIC sobre decisiones, comunicación y transformación de ecosistemas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387709693"
+        "isbn-9788410849297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ec49796b79ed2cb",
+  "encargo": 2,
+  "fuente_hash": "744bf60b5fdd9f88",
   "origen": "meta-web"
 }

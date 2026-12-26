@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noni Benegas reúne piezas breves en Gente minúscula de pie (Tierra Firme), un volumen de 121 páginas editado por FCE de España. Conviene a quienes buscan prosa corta centrada en figuras discretas y en el pulso de la narrativa contemporánea.",
+      "texto": "Los lectores de microrrelato y de la poeta Noni Benegas encontrarán piezas breves en 121 páginas, sin cultivar drama ni lírica. Su humor surrealista, de tradición latinoamericana y argentina, observa esta época extraña y se ríe de sí misma incluso entre lágrimas escondidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada texto capta, en palabras de Benegas, el cosmos en un charco y conecta con el sueño sin interpretarlo. La fabulación breve observa esta época extraña entre risa y lágrimas escondidas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "FCE de España ofrece Gente minúscula de pie (Tierra Firme) en tapa blanda, con 121 páginas en castellano. Esta edición corresponde al lanzamiento fechado el 2026-09-22 dentro del catálogo del sello.",
+      "modulo": "lecturas_afines",
+      "texto": "Trece latas de atún comparte piezas breves entre relatos biográficos, ficciones y trazos literarios sin definición de género. Benegas se ciñe al microrrelato, que define como primo del cuento e hijo del aforismo y la máxima, con sueño y fabulación contundente.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073883375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6443d20b277a5570",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3feb071d1dcb9594",
+  "origen": "meta-web"
 }

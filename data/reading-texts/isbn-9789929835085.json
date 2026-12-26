@@ -4,29 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hans Zimmermann da nombre a La historia de Hans Zimmermann, de María Odette Canivell Arzú, clasificada como novela histórica. Quien busca ese género en castellano tiene aquí 370 páginas centradas, según el título, en la historia de ese personaje.",
+      "texto": "Lectores de historia militar recorren 370 páginas por capítulos de locura, infiernos, gris y círculos concéntricos del mal. María Odette Canivell Arzú cierra con epílogo y Pastor Martin Niemöller.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial la Pepita edita La historia de Hans Zimmermann en tapa blanda, con 370 páginas. Consta además en Kindle, sin tapa dura entre los formatos de esta novela de María Odette Canivell Arzú.",
+      "modulo": "encaje_documentado",
+      "texto": "Índice de veinte capítulos ordena descenso, inocencia perdida, tribunal internacional y mito del buen salvaje. Tiempo circular y eterno retorno enmarcan historia de Hans Zimmermann por episodios.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Editorial la Pepita y Kindle, con 370 páginas y epílogo tras capítulo 20. Pastor Martin Niemöller figura al final del índice, tras círculos del mal y tribunal.",
+      "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por quién doblan las campanas, de Ernest Hemingway, se presenta como novela que cambió mundo según BBC. La historia de Hans Zimmermann avanza por capítulos de infierno, mal y tiempo circular.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466392280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b3622c6b6aae535",
+  "encargo": 2,
+  "fuente_hash": "d26530feda603d61",
   "origen": "meta-web"
 }

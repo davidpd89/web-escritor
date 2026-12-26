@@ -4,58 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer relatos clásicos de mercaderes, marinos, genios, califas y princesas en entregas cortas. Quien busque una única novela con un solo argumento puede encontrar aquí una estructura por cuentos.",
+      "texto": "La historia de Shahriar y la narradora condenada interesa a lectores de cuentos tradicionales organizados mediante relatos encadenados. Cada noche, la joven interrumpe una historia para retrasar su ejecución. La selección reúne aventuras de mercaderes, marinos y seres sobrenaturales, con la narración como instrumento de supervivencia.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las mil y una noches (Panorama) reúne cuentos que una joven narra cada noche al sultán Shahriar para aplazar su ejecución. La selección combina aventuras, fantasía y sabiduría popular en relatos independientes.",
+      "texto": "Una condena de muerte convierte el acto de contar historias en la única defensa de una joven ante el sultán Shahriar. La interrupción de cada relato mantiene su curiosidad y aplaza el castigo. Esta estructura permite reunir cuentos de viajes, encuentros con genios y sucesos extraordinarios dentro de un mismo marco narrativo.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la tapa dura de Editorial Alma, en castellano y con 480 páginas. Lleva ilustraciones de Madalina Andronic y parte del texto en español de Vicente Blasco Ibáñez, realizado a partir del trabajo de J. C. Mardrus.",
+      "texto": "Madalina Andronic firma las ilustraciones de esta selección de Las mil y una noches publicada por Editorial Alma. La versión española procede de Vicente Blasco Ibáñez, quien trabajó sobre el texto árabe traducido por J. C. Mardrus. El volumen reúne 480 páginas en tapa dura dentro de la colección Panorama y conserva el marco narrativo de los cuentos contados ante Shahriar.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
         "edicion",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 480 páginas aguantan la lectura por cuentos y el volumen se conserva bien en la estantería. En Kindle, la misma selección se lleva entera en el móvil y se lee un relato en cada rato libre.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los Mil Y Un Dias: Cuentos Persas, Indios, Turcos Y Chinos. Ed., Ilustrada..., de Anónimo, esta edición se centra en los cuentos de Las mil y una noches. Frente a El lazarillo de Tormes (edición adaptada para jóvenes) (Alfaguara Clásicos), de Anónimo, aquí no hay un solo protagonista en una historia continua, sino una narradora que enlaza relato tras relato.",
+      "texto": "Los Mil y un Dias comparte con Las mil y una noches la recopilación de cuentos procedentes de distintas tradiciones orientales. El primero reúne relatos persas, indios, turcos y chinos; el segundo organiza historias de mercaderes, marinos, genios y califas alrededor de una narradora que debe aplazar su ejecución. La diferencia está en el marco narrativo y en la función que cumplen los cuentos dentro de la historia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021230836",
-        "isbn-9791387741365"
+        "isbn-9781021230836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a4d3968c0c75e5e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "33b9787a6a7678c8",
+  "origen": "copilot-web"
 }

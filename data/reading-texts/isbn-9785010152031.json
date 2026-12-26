@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "G. Kursánov dedica 356 páginas a los fundamentos de la teoría leninista de la verdad. Editorial Progreso lo incluye en filosofía y ensayo, con una introducción crítica en esta edición.",
+      "texto": "Dirigido a estudiantes y lectores de filosofía interesados en el debate gnoseológico soviético de posguerra. G. Kursánov sistematiza la verdad objetiva y discute corrientes idealistas con rigor doctrinal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Recupera la traducción de Pérez Castul del volumen editado en Moscú en 1977 dentro de Progreso. Teoría y crítica. Esta entrega en tapa blanda suma 356 páginas y una introducción crítica de Dmitry Chasovennikov.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La verdad desde el leninismo y su contraste con el idealismo moderno forman el eje declarado. Incluye una introducción crítica, dato que marca el modo de presentación de esta edición.",
+      "texto": "El recorrido contrasta la práctica como prueba del saber frente al pragmatismo, la fenomenología de Husserl y el neotomismo. Su enfoque es polémico y conceptual, pensado para ubicar cada postura en su tradición.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos de filosofía marxista-leninista: Parte I. Materialismo dialéctico. Con una introducción crítica amplía el marco general, mientras Veritas se concentra en la verdad. Lógica dialéctica: Ensayos de historia y teoría. Con una introducción crítica traslada el interés a la lógica y su historia.",
+      "texto": "Junto a Lógica dialéctica comparte el archivo teórico de la tradición marxista y el formato con introducción crítica. Se aparta en el foco: mientras aquel reúne ensayos sobre método, aquí manda la discusión sobre la verdad y sus críticos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9785010150792",
         "isbn-9785010156435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82b4889bf1a8bc28",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70fb27e8d56a114a",
+  "origen": "gemini-web"
 }

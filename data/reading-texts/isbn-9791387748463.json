@@ -4,30 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perro Apestoso visita el Museo del Louvre en esta entrega infantil de Colas Gutman. Son 104 páginas con humor y misterio en un museo concreto, el Louvre.",
+      "texto": "Ladrón que roba objetos dentro de cuadros interesa a lectores infantiles de Perro Apestoso y Gatochato en misterio con humor. Pase al Museo del Louvre aparece en cubo de basura y abre visita a cuadros y esculturas. Salvar joyas de Historia del Arte ocupa 104 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Blackie Books publica Perro Apestoso en el Museo del Louvre en tapa dura, con 104 páginas. No figura tapa blanda ni Kindle entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Perro Apestoso en la prehistoria, de Colas Gutman, mantiene al mismo protagonista pero lo lleva a la prehistoria. Perro Apestoso en el Museo del Louvre cambia ese escenario por el Museo del Louvre.",
+      "texto": "Perro Apestoso en la prehistoria quiere conocer antepasados y saber de dónde viene. En el Museo del Louvre resuelve enigma de ladrón imposible dentro de cuadros con Gatochato. Origen y pasado remoto frente a robo de arte en museo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e0972cb39037cbe",
+  "encargo": 2,
+  "fuente_hash": "e9c00edb5f92608f",
   "origen": "meta-web"
 }

@@ -1,47 +1,37 @@
 {
   "id": "isbn-9788426432834",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Londres (Narrativa) se centra en la ciudad de Londres desde una obra vinculada a la literatura de viajes. Virginia Woolf firma este volumen de 96 páginas, publicado por Lumen. Su temática corresponde a lectores adultos interesados en la representación literaria de la ciudad.",
+      "texto": "Los interesados en la historia urbana de Londres encontrarán aquí una mirada literaria a la ciudad de 1931. Sus seis artículos permiten conocer el ambiente londinense mediante observaciones sobre sus habitantes, sus edificios y su pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Londres (Narrativa) tiene 96 páginas en tapa blanda. Lumen publicó esta edición de Virginia Woolf en castellano en enero de 2025, con ISBN 9788426432834. El volumen reúne la obra dedicada a Londres en esa encuadernación.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El Támesis y la arquitectura londinense forman parte de un retrato urbano concebido originalmente para Good Housekeeping. La recuperación del artículo Retrato de una londinense permite leer la serie íntegra y completar su dimensión humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La marca en la pared (Otras Latitudes) permite comparar Londres (Narrativa) con otra obra de Virginia Woolf que utiliza una referencia espacial en su título. Londres identifica una ciudad, mientras que La marca en la pared señala un elemento concreto del entorno. La diferencia para el lector está en la escala del asunto anunciado: un espacio urbano frente a un detalle localizado.",
+      "texto": "La señora Dalloway en Bond Street ofrece otra aproximación literaria al entorno londinense. Su recopilación de cuentos permite acercarse a la ciudad mediante la ficción, mientras Londres reúne observaciones urbanas escritas para una revista.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387922764"
+        "isbn-9791370311742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbd67a45edf20662",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ecfcdd1512f64d98",
+  "origen": "chatgpt-web"
 }

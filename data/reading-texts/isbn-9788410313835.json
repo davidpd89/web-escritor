@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de un europeo es el eje de las 512 páginas de Stefan Zweig en Arpa Editores, dentro de Clásicos. Biografías y memorias, ensayo e historia son los ámbitos que le asigna la editorial, en castellano y en tapa blanda o Kindle. Frente a María Estuardo: 263, aquí el centro es la propia trayectoria de Stefan Zweig.",
+      "texto": "La Europa que Stefan Zweig conoció antes de las guerras desaparece progresivamente en estas memorias. Interesa a lectores de autobiografía e historia cultural que buscan comprender el paso de la Viena imperial al exilio en Brasil. El relato relaciona la experiencia personal del escritor con el nacionalismo, el totalitarismo y la pérdida de libertades.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "José Rafael Hernández Arias firma una nueva traducción de El mundo de ayer para Arpa Editores. El volumen incorpora fotografías poco conocidas de Stefan Zweig y un posfacio de Jordi Amat. Este texto final relaciona la desaparición del mundo europeo descrito por Zweig con problemas políticos y culturales del presente.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El tránsito desde la Viena imperial hasta el exilio brasileño permite seguir la transformación política y cultural de Europa. Zweig describe cómo el nacionalismo y la guerra destruyeron las condiciones de seguridad y libertad que había conocido. Su perspectiva es autobiográfica: los acontecimientos históricos aparecen vinculados a la pérdida de su propio entorno intelectual.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "María Estuardo: 263 es otro título de Stefan Zweig centrado en una figura histórica nombrada. El mundo de ayer: memorias de un europeo: 44 comparte autor y memorias, con otra numeración editorial.",
+      "texto": "El mundo de ayer, de la colección Contemporánea, ofrece otra edición de las mismas memorias sobre la Europa del siglo XX. El món d'ahir presenta la obra en catalán. Esta versión de Arpa incorpora una traducción de José Rafael Hernández Arias, fotografías del autor y un posfacio de Jordi Amat que amplía la lectura histórica.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466378970",
         "isbn-9788495359490",
-        "isbn-9788415689294",
-        "isbn-9788418933578"
+        "isbn-9788477273356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62e90bcba2312c6d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd1a48ba22d8fb10",
+  "origen": "copilot-web"
 }

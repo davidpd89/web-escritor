@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los juegos de búsqueda alrededor de Toy Story. ¿Dónde están los juguetes? (¿Dónde está?) orientan esta propuesta de Disney hacia lectores infantiles que buscan actividades de observación. Sus 48 páginas en tapa dura, editadas por Libros Disney en mayo de 2026, mantienen un formato breve pensado para sesiones cortas.",
+      "texto": "Niños desde los 5 años que conocen a Woody y Buzz los buscan en escenas de Andy, Molly y Bonnie. Cada ilustración esconde personajes y objetos, así que la lectura consiste en mirar con atención hasta encontrarlos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se recorre cada escena buscando al vaquero, al guardián espacial y otros juguetes escondidos. Al final aparecen más personajes y objetos para localizar, en un juego de percepción visual y concentración.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 14 escenas ilustradas en 48 páginas se indican desde los 5 años. El detalle visual exige más atención que un cuento breve, pero no lectura seguida: se puede jugar escena a escena.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Princesas. ¿Dónde están las Princesas? Jardines secretos (¿Dónde está?), de Disney: Princesas., comparte la dinámica de localizar personajes en escenarios ilustrados. La diferencia para quien consulta el catálogo está en el universo: aquí manda el reparto de Toy Story. ¿Dónde están los juguetes? (¿Dónde está?), mientras que Zootrópolis. ¿Dónde están Judy y Nick? (¿Dónde está?) traslada la búsqueda a otro elenco.",
+      "texto": "Zootrópolis. ¿Dónde están Judy y Nick? aplica el mismo busca y encuentra a Madrigueras y la gran ciudad. Aquí los escondites son lugares de amistad de Woody y Buzz, de Andy y Molly a Bonnie.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901202",
         "isbn-9791387901455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d1361cd1a9cb89c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2c9cd6d04db6c7f8",
+  "origen": "meta-web"
 }

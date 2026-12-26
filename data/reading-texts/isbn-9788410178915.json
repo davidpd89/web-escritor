@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El americano tranquilo: 361 encaja con lectores interesados en la narrativa de misterio y en la producción novelística de Graham Greene. Su propuesta de ficción se aparta de las preferencias de quienes buscan testimonios personales, literatura de viajes o textos de consulta.",
+      "texto": "El americano tranquilo interesa a lectores de intriga política que buscan conflictos morales ambientados en la guerra de Indochina. Graham Greene enfrenta las perspectivas de Alden Pyle, un estadounidense idealista, y Thomas Fowler, corresponsal británico. Su rivalidad por Phuong se entrelaza con el asesinato de Pyle y la intervención norteamericana en Saigón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 264 páginas en un volumen físico que puede llevarse durante los desplazamientos habituales. Su extensión permite repartir la lectura de la novela entre varias jornadas y utilizar un marcapáginas para retomarla.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de Alden Pyle convierte los recuerdos de Thomas Fowler en una revisión de sus relaciones personales y políticas. El americano tranquilo utiliza el conflicto de Indochina para cuestionar las consecuencias de intervenir en otro país desde convicciones idealistas. El triángulo con Phuong añade una dimensión de deseo y culpa a la investigación moral.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En busca de un personaje: Dos diarios africanos: 4 (Lateral) comparte autoría con El americano tranquilo: 361, aunque permite conocer la escritura personal de Graham Greene mediante el diario en lugar de la ficción de misterio. La diferencia entre ambas obras reside en la forma literaria desde la que el autor se acerca al lector.",
+      "texto": "En busca de un personaje y El americano tranquilo permiten conocer dos facetas de la escritura de Graham Greene. El primero reúne diarios africanos utilizados para preparar novelas y construir personajes. El segundo transforma sus experiencias como corresponsal en Indochina en una ficción sobre intervención política, rivalidad amorosa y responsabilidad moral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399163681"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da3865357597d161",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "610ae4a7fc9aff30",
+  "origen": "copilot-web"
 }

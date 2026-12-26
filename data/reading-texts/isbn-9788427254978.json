@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jessica Felleman escribe El último beso del verano (Ficción juvenil) como romance y narrativa juvenil para Molino. El beso y el verano del título fijan una historia de vínculo en temporada estival, sin numeración de serie. Sus 352 páginas dan una extensión media a esa ficción juvenil.",
+      "texto": "Desde los 14 años, puede interesar a adolescentes que buscan historias de amor marcadas por decisiones difíciles. Sera Watkins debe afrontar la posibilidad de recuperar una relación sentimental que dejó atrás, mientras su situación médica condiciona sus planes.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Molino publica 352 páginas en tapa blanda, con Kindle y audiolibro también disponibles. El último beso del verano (Ficción juvenil) admite así lectura impresa, en pantalla o escuchada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación a partir de 14 años acompaña una historia con preocupaciones médicas y familiares de considerable peso emocional. El deterioro físico de Sera y las consecuencias de un secreto en la familia de Luke introducen situaciones de vulnerabilidad que pueden inquietar.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El vínculo entre los protagonistas tiene un origen físico además de sentimental: Luke recibió válvulas cardíacas procedentes del corazón de Sera. Esa conexión da un significado particular al reencuentro de dos amigos cuya relación quedó dañada por circunstancias personales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La inevitable conexión de los corazones rotos coincide en explorar las segundas oportunidades sentimentales. El último beso del verano añade a la reconciliación amorosa un componente médico y la presión de aprovechar el tiempo compartido durante las vacaciones.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408331315"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c599ef987b6cf27",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5bcd8235513a7176",
+  "origen": "chatgpt-web"
 }

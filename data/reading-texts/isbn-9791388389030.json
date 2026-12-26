@@ -4,39 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Archivo Criminal es la colección de El asesino está entre nosotros, de Nate Blackwell. La propuesta gira en torno a localizar al asesino entre nosotros, como anuncia el propio título.",
+      "texto": "Aficionados a deducción visual que prefieren descartar rostros a tachar nombres. Una boda reúne 4700 sospechosos, 15 pistas de testigos y un culpable entre invitados en 208 páginas de libro-juego.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El asesino está entre nosotros (Archivo Criminal), de Nate Blackwell, tiene 208 páginas en tapa blanda en Editorial Alma, en castellano. Es el único formato registrado para este título de Archivo Criminal. No consta Kindle, tapa dura ni audiolibro.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesino NO es Moriarty (Archivo Criminal) comparte la colección Archivo Criminal y formula la búsqueda en negativo. El asesino no es Alice: El librojuego con más de 46.600 sospechosos (Voces de hoy) cambia de colección y cuantifica los sospechosos en el título.",
+      "texto": "El asesino NO es Moriarty juega con veinte mil nombres y Holmes; aquí se eliminan caras de invitados a boda. Murdle monta puzle en laberinto con Detective Lógico, frente a observación de multitud ilustrada.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388389023",
-        "isbn-9791388279201"
+        "isbn-9791388389023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e444f4c6b5441f2a",
+  "encargo": 2,
+  "fuente_hash": "3b51f8f30df24d47",
   "origen": "meta-web"
 }

@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isabel Toledo Gómez y Juan Martín García firman a dos voces un volumen breve de 116 páginas que cruza poesía y relatos. Editado por Liber Factory el 19 de octubre de 2026, encaja con quien busca piezas cortas en castellano.",
+      "texto": "Interesa a lectores de poesía familiar entre abuela y nieto de 12 años. Isabel Toledo Gómez incluye obra pequeñita de Juan Martín García, que pidió a una estrella que ella fuera eterna.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Liber Factory fija las 116 páginas de Donde el alma se asoma en castellano. El formato digital prescinde de la encuadernación física registrada en el ISBN 9791388066573.",
+      "modulo": "encaje_documentado",
+      "texto": "Contraste generacional ordena el libro: Juan, con 12 años, escribe cuentos y poemas de fantasía inocente, y su abuela escribe desde atardecer de su vida. Intercambio de pareados y rimas compartidas convierte literatura en juego, tras el deseo a una estrella de que ella fuera eterna. Amor, desamor, lucha, luces y sombras aparecen en hechos del entorno.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología del recuerdo anuncia un recuerdo con dos voces en rima y prosa. Vuela, extraña alma pregunta lecciones poéticas para hijos o amigos, frente a cuentos y poemas de nieto junto a abuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388391477",
+        "isbn-9786076805534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04fbe14a496cc5a4",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "163877a91c9a25e8",
+  "origen": "meta-web"
 }

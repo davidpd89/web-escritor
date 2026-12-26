@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El bosque en floración y otros relatos reúne narrativa breve de Yukio Mishima para lectores adultos interesados en su producción literaria. La presencia de otros relatos junto al texto que da nombre al volumen indica una estructura de recopilación, dentro de la narrativa contemporánea.",
+      "texto": "Interesa a lectores de relatos japoneses traducidos directamente del japonés. Yukio Mishima reúne piezas inéditas en castellano con ancestros, memoria y deseo sin destino. Una abuela, una dama Heian y una estrella de cine marcan registros distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El bosque en floración y otros relatos se publica en tapa blanda, con 288 páginas en castellano. Alianza Editorial edita esta recopilación de Yukio Mishima con fecha del 17 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Colección de relatos donde el pasado habita cuerpos y casas. Cada historia convierte un objeto o vínculo en tensión: fotografía deteriorada, neuralgias, fama que no tapa el vacío. El deseo queda como pregunta común.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alianza Editorial publica 288 páginas en tapa blanda y Kindle. Traducen Yoko Ogihara y Fernando Cordobés, directamente del japonés. Son relatos inéditos en castellano reunidos en un solo volumen.",
+      "evidencias": [
         "editorial",
-        "autores",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Confesiones de una máscara concentra represión e identidad en una novela. Este volumen reparte memoria y deseo entre relatos de tiempos distintos. Anatomía del miedo también reúne cuentos, pero busca lo macabro en lo normal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370093297",
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "376a15c1320766db",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "eb0c92d7ecb44a08",
+  "origen": "meta-web"
 }

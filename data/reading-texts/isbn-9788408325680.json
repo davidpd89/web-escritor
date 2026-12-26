@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quienes disfrutan del misterio en narraciones breves, Agatha Christie reúne 12 relatos protagonizados por Poirot. Las 336 páginas del volumen contienen una colección narrativa con un personaje común, en lugar de presentar una única historia extensa.",
+      "texto": "Los doce casos de Hércules Poirot interesan a lectores de misterio clásico que disfrutan resolviendo enigmas independientes. Agatha Christie organiza las investigaciones como una reinterpretación de los trabajos del héroe mitológico. El detective acepta estos últimos desafíos antes de abandonar su actividad profesional.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Poirot decide resolver doce investigaciones antes de retirarse y las relaciona simbólicamente con las hazañas de Hércules. Cada relato plantea un problema criminal que exige observación y razonamiento. La colección utiliza la mitología como estructura común, mientras la resolución de los casos depende de la capacidad deductiva del detective.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigmático míster Quin comparte con Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) la estructura de colección narrativa organizada alrededor de un personaje recurrente. La diferencia principal reside en el protagonista que da unidad a cada conjunto: míster Quin y Poirot, respectivamente.",
+      "texto": "Parker Pyne investiga también reúne doce casos protagonizados por un investigador, pero cambia el personaje central y sus métodos. Los trabajos de Hércules utiliza la mitología griega para dar unidad a los enigmas de Poirot. Asesinato en el campo de golf comparte detective, aunque desarrolla su investigación en una narración continuada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331520"
+        "isbn-9788467083507",
+        "isbn-9788408318132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcc625ec73690a01",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d662c7b6eaa3374f",
+  "origen": "copilot-web"
 }

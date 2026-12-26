@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791388134371",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de narrativa breve que buscan una obra contenida de Martha Black tienen en Estoy vacía un volumen de 206 páginas publicado por Distrito 93. El título y la adscripción editorial sitúan la propuesta dentro de la ficción actual en castellano sin aportar más detalles argumentales.",
+      "texto": "Interesa a lectores que reconocen depresión, ansiedad y estrés postraumático sin indicios ni motivo aparente. Cristina explota de un día para otro, abraza soledad y llora ante incomprensión ajena en 206 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Distrito 93 edita Estoy vacía en tapa blanda con 206 páginas en castellano, con fecha de publicación del 2026-11-01. No figuran alternativas digitales ni de audio en la ficha de esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Tristeza enraizada en cuerpo, ansiedad en engranaje imperfecto y vacío creciente buscan herramientas que no aparecen. Llanto diario y frases nadie cree, nadie entiende marcan experiencia de chica con depresión.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Casilla vacía, que comparte el adjetivo del título pero responde a la firma de Santiago Mazarrasa, Estoy vacía pertenece a Martha Black y se edita en Distrito 93. Con Biforcazioni-Bifurcaciones. Ediz. bilingue (Liberamens) se distancia por presentarse en castellano en lugar de una propuesta bilingüe.",
+      "texto": "Dugongo trata duelo, migración e identidad desde cuerpo y viaje poético por desarraigo contemporáneo. Las tres vidas de Cate Kay parte de identidad que nadie conoce, no de diagnóstico ansioso-depresivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788875461225",
-        "isbn-9791370092368"
+        "isbn-9788417417925",
+        "isbn-9791387601850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0be987e5b682238c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a35844a06026b992",
+  "origen": "meta-web"
 }

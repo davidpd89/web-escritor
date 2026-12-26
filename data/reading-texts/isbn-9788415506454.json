@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bossier 01, que empiecen los juegos: 1, de Robert Alexander, abre la serie; el título lo identifica como el n.º 1. Sus 180 páginas en Lateo Media presentan ese inicio de los juegos en cómic. Quien quiere entrar en Bossier desde el comienzo tiene aquí la primera entrega.",
+      "texto": "Bossier 01 abre una intriga gráfica sobre una familia vinculada al champán y tres mujeres unidas por secretos. Desde los 16 años, interesa a quienes siguen conflictos de poder donde las relaciones personales importan tanto como el dinero. París y los viñedos de la Champaña sirven de escenario a las deudas de Thibault y a la disputa por el legado familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "180 páginas en tapa blanda componen el volumen de Lateo Media firmado por Robert Alexander. Bossier 01, que empiecen los juegos: 1 no figura en Kindle ni en audiolibro. Queda ese cómic impreso como única vía.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, la historia de Isa, Ana y Masako presenta deudas, secretos comprometidos y riesgos relacionados con la vida nocturna de París. La tensión surge de la desconfianza y de las consecuencias que pueden tener las decisiones familiares. El ambiente de lujo y los conflictos de lealtad sitúan el relato en un terreno más adulto que el de una aventura juvenil convencional.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La herencia empresarial y las relaciones de confianza sostienen el conflicto inicial de Bossier. Isa intenta defender la posición de su familia, mientras Ana esconde su pasado y Masako interviene en momentos decisivos. Las deudas de Thibault introducen una amenaza externa que afecta al equilibrio entre las tres mujeres. La intriga avanza mediante secretos y tensiones familiares.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bossier 02, jugar para ganar: 2 continúa a Robert Alexander con jugar para ganar tras el inicio. Bossier 01, que empiecen los juegos: 1 queda antes, en el arranque de los juegos. Leerlos en orden es pasar de que empiecen los juegos a jugar para ganar.",
+      "texto": "Bossier 02 continúa las tensiones familiares iniciadas aquí, pero agrava el conflicto con la enfermedad del padre de Isa y las deudas colombianas de Thibault. Amber Blake también construye una intriga alrededor de un pasado oculto y relaciones marcadas por la desconfianza, aunque parte de una institución vinculada a abusos y explotación, no de un negocio familiar de lujo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415506461"
+        "isbn-9791388003592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "328eea8905afcc67",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e5e0f8f527d3393d",
+  "origen": "copilot-web"
 }

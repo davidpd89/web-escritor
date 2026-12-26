@@ -4,47 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieren conocer La Isla del Tesoro en cómic, con una lectura de 96 páginas. No encaja con quien busca la novela en prosa, porque esta edición de Robert Louis Stevenson se presenta como cómic.",
+      "texto": "Los lectores infantiles interesados en piratas y mapas del tesoro tienen aquí una versión en cómic de la novela de Stevenson. La historia nació en el verano de 1881, cuando el escritor dibujó una isla para su hijastro de 12 años. El relato surgió como entretenimiento familiar y posteriormente llegó al cine en distintas ocasiones.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Isla del Tesoro Comic: 3 (Cómic Clásico), de Robert Louis Stevenson, salió el 2024-01-01 en Libsa, en castellano y en tapa dura. Sus 96 páginas en cómic se releen por viñetas, y la cubierta rígida protege el lomo cuando el ejemplar pasa de mano en mano en casa. La tapa dura también mantiene planas las páginas al dejar el libro abierto sobre la mesa.",
+      "modulo": "como_se_utiliza",
+      "texto": "El mapa de la isla sirve como punto de partida para comentar el origen de la historia de Stevenson. La lectura en viñetas permite seguir la aventura y después contrastarla con otras versiones gráficas del mismo relato. También puede utilizarse para observar cómo un dibujo creado durante unas vacaciones familiares terminó convirtiéndose en una novela.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla del tesoro (Novela gráfica): 2 (Obras maestras en novela gráfica) comparte historia, autor y formato gráfico, con mapas secretos y piratas tras un cofre lleno de oro. La Isla del Tesoro (cómic) (Austral Cómic) es otra versión en cómic de la misma obra de Robert Louis Stevenson, en otra colección.",
+      "texto": "La isla del tesoro y La Isla del Tesoro son otras versiones gráficas de la historia de Stevenson, centradas en piratas y riquezas escondidas. La Isla del Tesoro Comic comparte ese argumento y lo presenta en 96 páginas. El Club de los Suicidas también contiene intriga y peligro, pero desarrolla su conflicto alrededor de una sociedad secreta.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788410043992",
         "isbn-9788408270898",
-        "isbn-9789361904639",
-        "isbn-9791387952853",
         "isbn-9788416827978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db067b9679062d31",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e1f00166eccdb086",
+  "origen": "copilot-web"
 }

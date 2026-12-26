@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niki Smith construye en Hermanas de verano una novela gráfica de 272 páginas pensada para el público juvenil. Su catálogo cruza narrativa contemporánea y cómic, por lo que encaja con quien busca historias de vínculos familiares en viñetas.",
+      "texto": "Desde los 9 años, Hermanas de verano interesa a lectores de novelas gráficas sobre familia, amistad y cambios difíciles. Kenzie y Quinn mantienen un vínculo muy estrecho pese a las discusiones de sus padres. La estancia con su abuela Diana en los Outer Banks combina actividades en la naturaleza con el temor de que el divorcio termine separándolas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Andana Gráfica publica Hermanas de verano en castellano con encuadernación en tapa blanda y 272 páginas. No constan alternativas digitales ni en cartoné dentro de los formatos disponibles para esta edición.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El divorcio y la posibilidad de que dos hermanastras deban vivir en estados diferentes son los asuntos más delicados para lectores desde los 9 años. La historia presenta discusiones familiares y miedo a perder una relación importante. Los paseos en kayak, los caballos salvajes y el cuidado de un potrillo aportan momentos de convivencia que equilibran la tensión emocional.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "idioma",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kenzie y Quinn afrontan una posible separación mientras pasan una temporada con Diana, su abuela, en Carolina del Norte. El nacimiento de Starling, un potrillo salvaje, introduce una experiencia compartida de cuidado y responsabilidad. El conflicto principal contrapone los cambios legales y familiares del divorcio con el deseo de ambas de seguir considerándose hermanas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rotunda - Nueva edición: Nueva edición (Magnánimos), de Candela Sierra: Rotunda - Nueva edición: Nueva edición (Magnánimos), de Candela Sierra. comparte el medio gráfico en español, pero adopta otro planteamiento de edición y serie. Consumida, de Alison Bechdel: Consumida, de Alison Bechdel. se mueve también en la novela gráfica, con un recorrido distinto al del relato de hermanas de Niki Smith.",
+      "texto": "Creo que nuestro hijo es gay también observa los vínculos familiares y la aceptación desde una perspectiva afectiva, aunque se centra en la mirada de una madre hacia sus hijos. Hermanas de verano presenta el conflicto desde las propias niñas y aborda el temor a que el divorcio rompa su relación. Ambas novelas gráficas exploran cómo se construyen y mantienen los lazos familiares.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419605375",
-        "isbn-9788419940865"
+        "isbn-9788411612272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "974e0b40b2e0fd9c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a60e3294d764ea9c",
+  "origen": "copilot-web"
 }

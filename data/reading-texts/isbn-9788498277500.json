@@ -4,42 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "S-t técnica mixta: (colección de poemas), de Aldo Sanz, se extiende hasta 382 páginas en Editorial Dilema. Esa cifra convierte la colección en una recopilación amplia en castellano, alejada del poemario breve de unas decenas de páginas.",
+      "texto": "Atraerá a aficionados a la poesía experimental que disfrutan explorando las conexiones entre literatura y pintura. Aldo Sanz trabaja con imágenes evocadoras y una expresión fragmentaria que concede importancia a las asociaciones sugeridas por las palabras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Dilema publica S-t técnica mixta: (colección de poemas) en tapa blanda, con 382 páginas en castellano. Aldo Sanz firma ese único impreso entre los formatos disponibles, sin Kindle ni audiolibro.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Poemas de lance (Poesía), de Pablo Montoliu Rico, comparte la colección de poemas como forma. S-t técnica mixta se diferencia por el título técnica mixta y por sus 382 páginas frente a Poemas de lance.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, resulta adecuado para lectores familiarizados con la expresión poética abstracta. La dificultad principal reside en interpretar imágenes alejadas del significado literal, vinculadas a la exploración de la intimidad y a la libertad expresiva del surrealismo.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre lenguaje y percepción visual constituye el eje artístico del poemario. El color, las formas y el silencio funcionan como elementos de una búsqueda expresiva en la que la imagen poética adquiere autonomía respecto a su posible representación pictórica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El poemario incorpora la colaboración de Eloísa Otero y un epílogo firmado por Ildefonso Rodríguez. Estas aportaciones acompañan una colección de 382 páginas, una extensión que permite distribuir la lectura de los poemas en distintos momentos.",
+      "evidencias": [
+        "otros_papeles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La búsqueda de nuevas posibilidades expresivas acerca este poemario a La belleza de la palabra poética. Concha García plantea una reflexión sobre aquello que convierte una palabra en poesía, mientras Aldo Sanz explora esa capacidad mediante su relación con la abstracción pictórica.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387571450"
+        "isbn-9791387753719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efb8f53084ce1857",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "647c64f355446dbe",
+  "origen": "chatgpt-web"
 }

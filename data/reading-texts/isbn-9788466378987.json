@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela de ajedrez (Contemporánea | Narrativa), de Stefan Zweig, suma 96 páginas en Penguin Bolsillo y la editorial la incluye en narrativa contemporánea. Amazon la coloca además en política y en ficción literaria juvenil desde 12 años.",
+      "texto": "Recomendado para lectores de novela corta de 96 páginas sobre ajedrez y totalitarismo. Stefan Zweig la terminó en exilio brasileño antes de su suicidio en 1942, abordando el nazismo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
         "numero_paginas",
-        "editorial",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En un transatlántico, el campeón mundial tosco derrota a pasajeros hasta que un exprisionero de los nazis gana. Revelar cómo aprendió ajedrez indaga entre humanismo y lo inhumano.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una historia crepuscular: 69 y Amok figuran entre las lecturas cercanas de Stefan Zweig. Frente a ellas, Novela de ajedrez (Contemporánea | Narrativa) se presenta en Penguin Bolsillo con tapa blanda, Kindle y audiolibro.",
+      "texto": "Novela de ajedrez- 24 horas en la vida de una mujer- carta de una desconocida reúne más Zweig y nombra a Mirko Czentovic rumbo a Buenos Aires. Pack Las Mejores Obras de Stefan Zweig amplía a dos volúmenes, frente a esta novela sola.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788495359452",
-        "isbn-9788416011681",
-        "isbn-9781021186362"
+        "isbn-9788410067639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c943a05e2e4213c5",
+  "encargo": 2,
+  "fuente_hash": "35d0633d0866993f",
   "origen": "meta-web"
 }

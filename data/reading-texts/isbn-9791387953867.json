@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michael Fiffe entrega en Copra: Libro 2 una segunda entrega de cómic y novela gráfica con peso de aventuras y ciencia ficción. El volumen alcanza las 432 páginas en castellano, una extensión notable frente a grapas breves.",
+      "texto": "El segundo libro de Copra interesa a lectores adultos de cómic superheroico violento y narración experimental. Michel Fiffe reúne a un equipo de mercenarios enfrentado a una fuga carcelaria y a un asesino especialmente peligroso. La obra combina enfrentamientos brutales, drama y recursos visuales psicodélicos procedentes de distintas tradiciones del cómic.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Moztros Producciones edita Copra: Libro 2 en Tapa blanda · Moztros Producciones SL, único formato disponible en el catálogo. Reúne 432 páginas bajo el ISBN 9791387953867, con fecha de publicación 2026-10-15.",
+      "modulo": "encaje_documentado",
+      "texto": "La venganza determina las decisiones de los mercenarios de Copra, que terminan sufriendo la violencia que habitualmente ejercen. El segundo libro encadena una evasión de prisión, la aparición de un asesino y un enfrentamiento decisivo. Su propuesta mezcla acción superheroica con una estética psicodélica y un conflicto de consecuencias personales.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hombre y Copra presentan personajes sometidos a violencia extrema en entornos donde la supervivencia exige enfrentarse a amenazas constantes. El cómic de Antonio Segura sitúa su conflicto en un planeta devastado por guerras y catástrofes. Michel Fiffe desarrolla una historia de mercenarios y venganzas con elementos superheroicos y una puesta en escena psicodélica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387953232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb62d46e52160ecc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6a638ee1df59d48c",
+  "origen": "copilot-web"
 }

@@ -1,32 +1,35 @@
 {
   "id": "isbn-9788409953943",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pilar Cárdenes firma Hábito blanco, una narrativa contemporánea de 319 páginas publicada por Oteaba Auer. El hábito del título anticipa una historia construida alrededor de una prenda o una costumbre identificada por el color blanco.",
+      "texto": "Se recomienda a lectores de novela contemporánea de secreto y reinvención. Nuria, misionera en África, es liberada en 1998 tras un largo secuestro y vuelve bajo presiones para callar. La popularización tecnológica marca ese final de siglo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "319 páginas componen Hábito blanco en tapa blanda, en la edición de Oteaba Auer. Kindle figura como segundo formato para el texto de Pilar Cárdenes.",
+      "modulo": "encaje_documentado",
+      "texto": "Nuria carga un secreto sagrado y desconoce un hecho que la afecta directamente. Esa doble carga cuestiona su dimensión moral y le cierra el lugar anterior. Identidades engañosas, angustia, avances y retrocesos acompañan construir otra existencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón tan blanco (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) gira sobre secreto, matrimonio, asesinato, sospecha y persuasión. Hábito blanco lleva el callar a una misionera liberada en 1998. Aquí pesan secuestro, presión moral e identidades engañosas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466397131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d19f340792f1f91",
+  "fuente_hash": "ca09f6afd35bab93",
   "origen": "meta-web"
 }

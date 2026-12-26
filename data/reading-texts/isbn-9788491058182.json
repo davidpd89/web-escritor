@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen y castigo, Memorias del subsuelo y El idiota forman una selección para lectores adultos interesados en recorrer distintas obras de Fiódor M. Dostoievski. El estuche de Penguin Clásicos suma 1401 páginas y permite abordar su narrativa clásica mediante varias novelas independientes.",
+      "texto": "Tres novelas de Dostoievski reunidas en un estuche interesan a lectores de ficción psicológica y conflictos morales. Crimen y castigo examina la culpa de Raskólnikov, Memorias del subsuelo presenta a un funcionario amargado y El idiota enfrenta la bondad de Mishkin con una sociedad corrupta. El conjunto permite comparar distintas respuestas ante el sufrimiento y la responsabilidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche reúne tres conflictos centrados en la conciencia individual. Raskólnikov intenta justificar un asesinato, el protagonista de Memorias del subsuelo reconstruye su propia amargura y Mishkin descubre las consecuencias de actuar con inocencia entre personas dominadas por intereses. Las novelas abordan la culpa, el resentimiento y la corrupción desde perspectivas diferentes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento) recoge por separado la novela filosófica incluida en el estuche y añade ilustraciones. Lata Dostoievski: Ediciones icónicas comparte el planteamiento de reunir clásicos del autor en una presentación conjunta, aunque contiene dos obras en lugar de las tres de esta selección.",
+      "texto": "Crimen y castigo permite seguir por separado la culpa de Raskólnikov después de asesinar a una usurera. El idiota desarrolla otro conflicto moral mediante un protagonista ingenuo expuesto a la manipulación. Este estuche reúne ambas novelas y añade Memorias del subsuelo, centrada en las contradicciones de un funcionario anónimo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058892",
+        "isbn-9788491057314",
+        "isbn-9788491058175",
         "isbn-9788430628742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90456709a5337aaa",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0d186036169968fb",
+  "origen": "copilot-web"
 }

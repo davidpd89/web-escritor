@@ -1,41 +1,30 @@
 {
   "id": "isbn-9791387925994",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tráfico concentra el contenido de Memento Tráfico 2027-2028, de Lefebvre-El Derecho, pensado para resolver cuestiones de esa materia en el periodo que indica el título. Su extensión de 956 páginas lo sitúa como obra de consulta especializada, no como lectura general sobre derecho.",
+      "texto": "Interesa a operadores jurídicos del tráfico que cruzan lo administrativo, civil, penal y fiscal. En 956 páginas se tratan permisos de conducción, sanciones, seguro de vehículos y valoración de lesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "956 páginas componen el volumen en tapa blanda de Memento Tráfico 2027-2028. No figura Kindle ni audiolibro entre los formatos disponibles, así que la elección se limita a esa edición impresa.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Memento Contrato de Trabajo 2027-2028, también de Lefebvre-El Derecho, este Memento cambia el objeto laboral por el tráfico. Ambos comparten formato de memento y años 2027-2028 en el título, pero atienden materias jurídicas distintas.",
+      "texto": "Memento Transmisiones (ITP y AJD) 2026 se centra en la gestión de un impuesto y sus hechos imponibles. Memento Tráfico abarca conductores, vehículos y circulación: permisos, infracciones, seguro, responsabilidad civil y tipos penales viales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387925987"
+        "isbn-9791387925284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47ac2808f4fccc36",
+  "encargo": 2,
+  "fuente_hash": "08495e1832ce8471",
   "origen": "meta-web"
 }

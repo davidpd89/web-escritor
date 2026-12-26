@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un templo secreto da título a esta aventura infantil de fantasía de Academia Unicornio, con 96 páginas. Quien prefiera cuentos sin secretos ni escenarios mágicos no tiene aquí su lectura.",
+      "texto": "Quien empieza Academia Unicornio en narrativa tiene aquí tres historias fáciles de leer en 96 páginas. Templo escondido, circuito de obstáculos y libro de magia maligna se suceden sin pausa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Junior lo ofrece en tapa blanda y Kindle, con 96 páginas en la edición impresa. El papel sirve para leer en casa; Kindle reduce el equipaje en desplazamientos.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. La venganza de Morticela: Narrativa 3 comparte serie con Academia Unicornio. El templo secreto: Narrativa 1. El título lo identifica como Narrativa 3 frente a Narrativa 1, y cambia el templo secreto por Morticela.",
+      "texto": "Academia Unicornio. El Lago Destellos repite tres historias breves con lago, visiones y amistad rota. El templo secreto pone el acento en explorar secretos y superar una prueba de habilidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408323846"
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d0b3a7fae7dbba7",
+  "encargo": 2,
+  "fuente_hash": "4ec04473d863ca3e",
   "origen": "meta-web"
 }

@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca una novela de misterio de extensión contenida tiene en Un puñado de centeno (Biblioteca Agatha Christie) un volumen de 224 páginas. Forma parte de la narrativa criminal de Agatha Christie publicada en castellano por Booket.",
+      "texto": "Miss Marple protagoniza un misterio para lectores que disfrutan reconstruyendo crímenes mediante pistas aparentemente absurdas. Agatha Christie relaciona la muerte por envenenamiento de Rex Fortescue con unos granos de centeno encontrados en su bolsillo. Otros dos asesinatos convierten la residencia familiar en el centro de la investigación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rex Fortescue muere por efecto de la taxina, una sustancia procedente del tejo, árbol presente en su finca. El centeno hallado entre sus pertenencias introduce una pista desconcertante. Cuando se producen otras dos muertes en la familia, Miss Marple interviene para relacionar los hechos y esclarecer un posible plan criminal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La estructura narrativa permite distinguir Un puñado de centeno (Biblioteca Agatha Christie) de Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie). Ambos pertenecen a la narrativa de misterio de Agatha Christie, pero el segundo reúne expresamente una colección de relatos protagonizados por Poirot.",
+      "texto": "La ratonera también desarrolla un misterio entre personas vinculadas a una misma residencia, pero utiliza el aislamiento por una nevada para aumentar la tensión. Un puñado de centeno parte de un envenenamiento y añade dos asesinatos familiares. Su investigación depende de interpretar indicios materiales y relaciones entre las víctimas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325680"
+        "isbn-9788467085129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1eb70d294529bdce",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "279afe410820745a",
+  "origen": "copilot-web"
 }

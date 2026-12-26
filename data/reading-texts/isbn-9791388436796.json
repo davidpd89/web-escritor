@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viva la vida es la colección de El escondite: 0 (Viva la vida), de Estefanía Pazos, un título infantil de Babidi-bú. Su extensión breve y el asunto del escondite marcan una lectura infantil corta.",
+      "texto": "De 6 a 9 años, los lectores pueden acercarse al vínculo entre Eire y su abuelo mediante un juego de escondite. Los objetos que él le confía adquieren significados que ella comprenderá con el tiempo. La historia permite hablar de los recuerdos familiares y de cómo cambia su interpretación al crecer.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú lo edita en tapa dura con 36 páginas, en castellano, dentro de Viva la vida. El escondite: 0 (Viva la vida) consta solo en ese formato, con fecha editorial 2026-11-02. No hay tapa blanda ni edición digital registradas para este cuento de Estefanía Pazos.",
+      "modulo": "como_se_utiliza",
+      "texto": "El escondite que comparten Eire y su abuelo sirve como punto de partida para comentar los objetos que él le entrega. Durante la lectura se puede observar cómo cada uno adquiere importancia más allá de su utilidad inmediata. La historia permite conversar sobre recuerdos asociados a personas y experiencias familiares.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La relación entre Eire y su abuelo se desarrolla en un álbum ilustrado recomendado de 6 a 9 años. Sus 36 páginas en tapa dura incluyen ilustraciones de Silvia Fernández. La extensión permite seguir el juego del escondite y la acumulación de objetos sin perder el hilo de su significado emocional.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo",
-        "fecha_publicacion",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fini se come su miedo: 0 (La mirada de Daniel) pone una emoción, el miedo, en el centro del título. El escondite: 0 (Viva la vida) pone en cambio un juego, el escondite, y pertenece a Viva la vida frente a La mirada de Daniel.",
+      "texto": "Oli, el Guardián de la Bondad también aborda cuestiones emocionales infantiles, pero se centra en la sensación de no pertenecer y en la identidad personal. El Despertar de Los Príncipes Guerreros introduce un mundo invisible como elemento de fantasía. El escondite utiliza una relación cotidiana entre abuelo y nieta para explorar los recuerdos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388436703"
+        "isbn-9781646915101",
+        "isbn-9781779448552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c99e5d7f321b00f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d67ecff7e555ae5",
+  "origen": "copilot-web"
 }

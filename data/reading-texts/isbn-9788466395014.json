@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elísabet Benavent firma Toda la verdad de mis mentiras, un título construido sobre el contraste entre verdad y mentiras. Penguin Bolsillo lo incluye en romance. Su fecha editorial es el 2026-08-25 y el texto es en castellano.",
+      "texto": "Una despedida de soltera en autocaravana reúne a un grupo de amigos que oculta verdades incómodas. La novela interesa a lectores de historias sentimentales con humor, viajes y conflictos de amistad. Elísabet Benavent utiliza las situaciones imprevistas de la carretera para enfrentar a los personajes con sus propias contradicciones.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El viaje de un grupo de amigos comienza como una celebración, pero sus secretos amenazan la confianza que los mantiene unidos. Las mentiras utilizadas para evitar sentimientos difíciles se convierten en el conflicto central. La estructura de aventura en carretera combina episodios disparatados con tensiones afectivas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Serie Netflix distingue en el título esta salida de Toda la verdad de mis mentiras frente a otras presentaciones del mismo nombre. Penguin Bolsillo la edita como libro de bolsillo. Son 544 páginas en tapa blanda.",
+      "texto": "Los cantos tintados distinguen esta edición especial de Toda la verdad de mis mentiras, publicada por Penguin Bolsillo en agosto de 2026. Se presenta en formato de bolsillo y conserva las 544 páginas de la novela de Elísabet Benavent. Su denominación editorial incluye la referencia a una serie de Netflix.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "edicion",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son los dos formatos registrados para Toda la verdad de mis mentiras en esta ficha. El impreso de Penguin Bolsillo alcanza 544 páginas. No aparece tapa dura entre las opciones disponibles.",
-      "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un verano con Elísabet Benavent. Mi isla · Toda la verdad de mis mentiras: Dos maneras de vivirlo (Best Seller | Ficción) incluye Toda la verdad de mis mentiras junto a Mi isla. Este volumen, en cambio, presenta Toda la verdad de mis mentiras en solitario y con el distintivo serie Netflix.",
+      "texto": "Un verano con Elísabet Benavent. Mi isla · Toda la verdad de mis mentiras incluye esta misma novela junto a Mi isla, que presenta una relación sentimental marcada por un pasado doloroso. Toda la verdad de mis mentiras se concentra en los secretos de un grupo durante un viaje. El pack permite leer ambos conflictos afectivos en un mismo conjunto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466392464"
@@ -49,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57844c4fba01717f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a357fa0e7809ecaa",
+  "origen": "copilot-web"
 }

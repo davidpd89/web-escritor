@@ -4,51 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alina Not abre con A gritos una secuencia romántica juvenil, pues el título lo identifica como el n.º 1. Sus 608 páginas piden asumir una primera entrega extensa antes de pasar al siguiente volumen.",
+      "texto": "El primer volumen de Cómo llamarte amor inicia una bilogía sobre Haley y su relación con un estudiante de pasado problemático. Recomendado desde los 14 años, interesa a lectores juveniles de romance universitario con atracción intensa y advertencias del entorno. La protagonista debe reconsiderar qué entiende por amor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Booket lo presenta como Edición limitada a precio especial dentro de Colección Especial. Es un libro de bolsillo en castellano, con fecha editorial de 2026-10-07.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "608 páginas en tapa blanda es la única presentación disponible de Cómo llamarte amor 1. A gritos. No consta Kindle ni audiolibro para esta edición de Booket.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 14 años y la historia presenta una relación sentimental rodeada de advertencias. Haley se siente atraída por un joven al que sus conocidos consideran problemático y que arrastra conflictos personales. La intensidad emocional y las dudas sobre una relación potencialmente perjudicial constituyen los aspectos más delicados.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Haley llega a la universidad con la intención de descubrir si el amor puede ser diferente de sus experiencias anteriores. Conoce a un estudiante enigmático que despierta su interés, aunque las personas cercanas le aconsejan alejarse. El conflicto enfrenta la atracción con la necesidad de comprender los problemas del joven y sus posibles consecuencias.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Booket publicó esta edición limitada en octubre de 2026 dentro de su Colección Especial. El volumen de 608 páginas corresponde a la primera entrega de la bilogía Cómo llamarte amor. Su presentación de bolsillo permite comenzar la historia de Haley antes de continuar con Cómo llamarte amor 2. En susurros.",
       "evidencias": [
         "titulo",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo llamarte amor 2. En susurros (Novela) continúa directamente la numeración de Alina Not, así que funciona como paso siguiente y no como alternativa independiente. Bad Ash 2. Sin miedo (Novela) pertenece a otra serie de la misma autora y también se presenta como segunda entrega.",
+      "texto": "Cómo llamarte amor 2. En susurros ofrece la conclusión de la relación iniciada en este primer volumen. A gritos presenta la llegada de Haley a la universidad y su atracción por un joven al que rodean advertencias. Liberty Haven 2 también pertenece a una bilogía romántica de Alina Not, pero desarrolla otra historia marcada por secretos y sorpresas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408292296",
-        "isbn-9788408268383"
+        "isbn-9788408292296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5710318d05a29317",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b9e440270c6cf52a",
+  "origen": "copilot-web"
 }

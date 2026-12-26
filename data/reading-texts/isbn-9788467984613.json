@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788467984613",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Black clover 09 (Nuevo pvp) se identifica por su título como el número 09 de Black clover. La obra de Yuki Tabata pertenece al cómic de fantasía juvenil, por lo que su numeración resulta relevante para quien sigue la colección y quiere localizar este volumen concreto.",
+      "texto": "Volumen 09, para lectores de Black Clover que siguen el combate de Asta contra Vetto. Yuki Tabata cierra ese enfrentamiento con Yami entrando ante la bestia de la maldición del sol de medianoche.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Asta asesta un golpe final y el enemigo intenta autoinmolarse llevándose a los Toros Negros. Oscuridad o desesperación rebasarán límites cuando Yami se enfrenta a la bestia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Black Clover 19, de Yuki Tabata, es la comparación más directa con Black clover 09 (Nuevo pvp): ambos pertenecen a la misma serie y comparten autor. Sus títulos los identifican como los números 19 y 09, respectivamente, de modo que la diferencia relevante es su posición numérica dentro de Black Clover.",
+      "texto": "Black Clover 19 persigue elfos que han poseído caballeros, con Yami y Finral en otro combate. Fire Force 11 enfrenta a Shinra con el comandante Burns; aquí el desenlace es contra Vetto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467944754"
+        "isbn-9788467944754",
+        "isbn-9788467937220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82733d148b12bb8b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b52ab228d6d59620",
+  "origen": "meta-web"
 }

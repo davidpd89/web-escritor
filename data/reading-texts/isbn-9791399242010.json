@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TimeVision Corp pertenece a la ciencia ficción de Tavi García y presenta una extensión de 578 páginas. Su título utiliza una denominación empresarial vinculada a la visión temporal, dentro de una obra clasificada también editorialmente entre relatos y ensayo.",
+      "texto": "Novela de conspiración temporal en 2147 para lectores de ciencia ficción de crimen y misterio. Mikael Rodríguez, técnico junior en TimeVision Corp, descubre manipulación del tiempo en 578 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lectores cronales reviven momentos de hace más de cinco minutos como directo y fundan Movimiento del Retorno. Fenómenos extraños sacuden Nueva Tempus mientras Mikael recuerda pasado alterado que otros no recuerdan.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "TimeVision Corp se ofrece en tapa blanda y Kindle. La edición impresa de La Inesperada Editorial tiene 578 páginas en castellano y lleva el ISBN 9791399242010. Kindle aparece como alternativa electrónica para esta obra de Tavi García.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Huida de Peiram: Hijo del Eco Libro 1 comparte con TimeVision Corp la autoría de Tavi García y su relación con la narrativa de ciencia ficción. El título afín identifica una huida vinculada a Peiram y a Hijo del Eco, mientras que TimeVision Corp utiliza el nombre de una corporación como referencia central. La primera obra anuncia expresamente Libro 1; la segunda presenta un título independiente de esa denominación.",
+      "texto": "Huida de Peiram lleva a David desde El Salinero a mundo de gremios y Rey Hueco tras libro negro. Los coleccionistas de recuerdos reúne cuatro personas con herida que no cierra e instantes decisivos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399242034"
+        "isbn-9791399242034",
+        "isbn-9791388042812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f375e06b9fe4f93",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4e7be66042fd76f5",
+  "origen": "meta-web"
 }

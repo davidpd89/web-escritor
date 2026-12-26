@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan un romance en formato manga y disfrutan de historias con humor gamberro. No encaja con quien espera una novela en prosa o un relato sin dibujos, porque Pink & Habanero 1 (Shôjo) es un cómic de Mika Satonaka.",
+      "texto": "Primer tomo shôjo desde 14 años para lectoras de comedia romántica escolar dulce y divertida. Mugi, sin experiencia con chicos, conoce al empezar bachillerato a Kei, guapo y deslenguado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, manejable para leer en casa o llevar en la mochila. Con 192 páginas, se lee en pocas sesiones y se guarda sin ocupar mucho sitio en la estantería.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "14 años y 192 páginas de tira y afloja, nervios y un trabajo secreto después de clases. No hay violencia: lo delicado es descubrir qué hace Kei fuera del instituto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kei pone de los nervios a Mugi hasta que ella descubre su empleo nada corriente. Ese secreto invierte la relación y da a la inexperta protagonista una ventaja sobre el chico seguro.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pink & Habanero 2 (Shôjo) continúa la misma historia y con los mismos autores, así que es la opción lógica para seguir donde termina este primer tomo. Pink & Habanero 3 (Shôjo) avanza más en el romance de Kei y Mugi, mientras este primer volumen sirve para conocer a los personajes desde el inicio.",
+      "texto": "Pink & Habanero 2 ya tiene a Mugi amenazada por acercarse a Kurose. Pink & Habanero 3 continúa el romance; empezar aquí permite ver el descubrimiento que mueve la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387962197",
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ddf4127f8329476",
+  "encargo": 2,
+  "fuente_hash": "3ef13a4d58d22a43",
   "origen": "meta-web"
 }

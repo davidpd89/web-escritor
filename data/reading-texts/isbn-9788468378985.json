@@ -4,33 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para bebés que empiezan con libros de tela y títeres de dedo, con texto sencillo y peluches suaves en cada dedo. Encaja con lectura compartida en regazo; no encaja con quien busca historia con trama o cómic largo.",
+      "texto": "Libro-guante de 6 páginas en tapa dura, pensado para familias que acompañan a bebés con lectura breve y manipulación táctil. Cada dedo incorpora un títere de peluche para dramatizar el texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La ficha indica libro de tela y 6 páginas, aunque en formatos disponibles figura como tapa dura. El guante permite meter los dedos y convertir cada uno en peluche mientras se lee el texto breve.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La familia conejito (Libro guante con títeres de dedo) (Libros para bebés), de Rettore, es el mismo formato de libro-guante de tela de Rettore, pero cambia familia conejito por pequeños peluches. Ambos tienen ilustraciones tiernas y texto sencillo para leer al bebé, en 6 páginas cada uno.",
+      "texto": "Repite el formato de guante textil y lectura compartida de La familia conejito, pero cambia el reparto familiar por personajes de peluche variados. Al ser el único otro título de la colección en la lista, la diferencia está en el motivo de cada dedo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468379005"
@@ -39,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "104e56e920003554",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7f73857280c259da",
+  "origen": "gemini-web"
 }

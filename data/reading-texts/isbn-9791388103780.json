@@ -4,51 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómic de misterio con cuenta atrás y pistas de K sitúa a Mirror Game nº 02 ante lectores que siguen series serializadas de intriga sobrenatural. Quienes entren sin haber leído la entrega anterior o busquen un relato autoconclusivo encontrarán una continuidad exigente.",
+      "texto": "El segundo tomo de Mirror Game interesa a aficionados al suspense construido mediante pistas y recuerdos fragmentarios. La investigación de Seo Jinwoo adquiere una nueva dimensión al introducirse en el ámbito de la magia para esclarecer su propia historia.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 14 años en adelante. La preparación de un espectáculo amenazador por parte de K y la incertidumbre que provoca la pérdida de memoria pueden resultar inquietantes para adolescentes sensibles al suspense psicológico.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Suspense y magia articulan la propuesta de Mirror Game nº 02 mientras Seo Jinwoo intenta recuperar sus recuerdos. Sunny plantea un seguimiento de pistas que enlaza el enigma personal con un nuevo espectáculo de K.",
+      "texto": "La cuenta atrás que acompaña al nuevo espectáculo de K introduce urgencia en la investigación. El conflicto combina la necesidad de interpretar las pistas disponibles con la dificultad de reconstruir una identidad a partir de recuerdos incompletos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rústica con solapas · Planeta Cómic reúne las 192 páginas de Mirror Game nº 02 en una edición en castellano de tapa blanda con fecha de publicación prevista para 2027-01-27. Es el único formato recogido en el catálogo para esta entrega, sin alternativa en cartoné ni edición digital. Quienes prefieran leer en pantalla o coleccionar lomos rígidos no encontrarán otra opción registrada.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Animales humanos nº 03, Mirror Game nº 02 centra la trama en el rastreo de pistas y la magia en vez de una granja. Con Dark spaces: Buenas obras (Thriller) comparte el tono de intriga en viñetas sin coincidir en el argumento.",
+      "texto": "Animales humanos comparte la construcción de una atmósfera amenazadora, aunque sitúa su conflicto en una granja marcada por la crudeza de la naturaleza. Mirror Game desarrolla la inquietud mediante una investigación vinculada a la memoria y al mundo de la magia.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388103537",
-        "isbn-9791387919634"
+        "isbn-9791388103537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da3bade8d8b51aa8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9b7e961c4b9c5b5e",
+  "origen": "chatgpt-web"
 }

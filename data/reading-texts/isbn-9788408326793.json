@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura extensa sobre la Biblia contada desde una mirada escéptica, como Biblia contada para escepticos, la (Especial) de Juan Eslava Galán. No encaja con quien espera un texto devocional o una novela, pues es una obra de 608 páginas encuadrada en Historia y Religión y espiritualidad.",
+      "texto": "Interesa a escépticos que quieren recorrer episodios bíblicos con el estilo desenfadado de Juan Eslava Galán. Pregunta quién escribió la Biblia, qué hay de cierto y cómo se inventa una religión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 608 páginas de Biblia contada para escepticos, la (Especial) de Juan Eslava Galán editada por Booket. Ese volumen en tapa blanda permite marcar pasajes y retomar la lectura por bloques.",
+      "modulo": "esta_edicion",
+      "texto": "Booket publica esta versión especial en tapa blanda, también en Kindle y audiolibro. Sus 608 páginas van de Yavhé y Moisés a Salomón, profetas, Adán y Eva y Caín y Abel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Bendiciones, traiciones y disputas fraternales se cuentan dejando al descubierto secretos del Antiguo Testamento. El enfoque cercano cuestiona el relato sagrado sin convertirlo en tratado teológico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo comparte autor con Viaje a Tierra Santa (Historia) de Juan Eslava Galán y con Historia de Roma contada para escépticos de Juan Eslava Galán. Mientras Viaje a Tierra Santa (Historia) se centra en un itinerario geográfico y Historia de Roma contada para escépticos en Roma, Biblia contada para escepticos, la (Especial) de Juan Eslava Galán aborda la Biblia desde la misma mirada para escépticos.",
+      "texto": "Viaje a Tierra Santa cambia los episodios bíblicos por escenarios recorridos por Eslava Galán. Amor y sexo en España contado para escépticos mantiene el tono, pero sigue la historia española hasta el cibersexo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408257509",
-        "isbn-9788408319849"
+        "isbn-9788408326441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79197bcfcd15a0a2",
+  "encargo": 2,
+  "fuente_hash": "26dd750d19110f57",
   "origen": "meta-web"
 }

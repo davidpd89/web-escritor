@@ -4,51 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que conocen Star Wars y quieren relatos oscuros sobre la Estrella de la Muerte. No encaja con quien busque una novela larga ni con quien no quiera escenas siniestras en un lugar en ruinas.",
+      "texto": "La faceta inquietante de Star Wars es el principal interés para los aficionados a la ciencia ficción de atmósfera oscura. Este cómic convierte los restos de la Estrella de la Muerte en el escenario de una historia marcada por la persistencia de su legado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, la lectura introduce una ambientación siniestra relacionada con las ruinas de la Estrella de la Muerte. El carácter amenazante del escenario y la permanencia de un legado oscuro pueden inquietar a lectores especialmente sensibles a las atmósferas de terror.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Star Wars: Historias de la Estrella de la Muerte propone relatos en cómic sobre el lado oscuro que queda en la estación destruida. La destrucción de Alderaan pesa en ese escenario, presentado como un sitio inquietante aun después de quedar en pedazos.",
+      "texto": "La destrucción de la Estrella de la Muerte no elimina el carácter amenazante del lugar. El planteamiento convierte una construcción reducida a escombros en un espacio de inquietud, donde el pasado de la estación continúa determinando la atmósfera de la narración.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Star Wars: Historias de la Estrella de la Muerte, de Cavan Scott, es cartoné sin sobrecubierta de Planeta Cómic y tiene 104 páginas, un formato que aguanta bien la relectura y la estantería. En Kindle, ese mismo cómic se lleva entero en el móvil para leerlo en ratos cortos o de viaje.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. The High Republic nº 01 comparte autor, Cavan Scott, y el universo Star Wars, pero abre otra etapa con otros personajes y conflictos. Star Wars. Yoda, de Cavan Scott y Marc Guggenheim, también es cómic de Star Wars, aunque gira en torno a Yoda y no a la Estrella de la Muerte.",
+      "texto": "Transformers / regreso al futuro y Star Wars: Historias de la Estrella de la Muerte relacionan elementos tecnológicos con situaciones amenazantes. El primero parte del interés de los Decepticons por una máquina temporal; el segundo explora la inquietud que todavía despiertan los restos de una estación espacial.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788413422961",
-        "isbn-9788411611879"
+        "isbn-9788467948011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a353b94bad7592d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "01e558d07353ba1f",
+  "origen": "chatgpt-web"
 }

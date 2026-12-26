@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por estudiar detenidamente el poema dedicado a Ignacio Sánchez Mejías encuentra respuesta en este volumen glosado. El Paseo Editorial dedica 136 páginas a una edición que acompaña el texto poético de Federico García Lorca con comentarios explicativos.",
+      "texto": "La lectura comentada del Llanto está orientada a quienes desean profundizar en el poema desde distintas disciplinas. Las aportaciones de especialistas vinculados con la filología, la filosofía, el flamenco y otras manifestaciones artísticas amplían las posibilidades de interpretación del texto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La indicación editorial establece los 16 años como edad de referencia. El carácter especializado de las glosas y la presencia de perspectivas filosóficas y taurinas hacen aconsejable valorar la familiaridad del lector adolescente con estos ámbitos culturales.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El poema funciona como punto de encuentro entre diferentes tradiciones interpretativas. La edición preparada por José Javier León reúne comentarios procedentes de ámbitos como la música, el baile y las artes visuales, además de incorporar un colofón de Laura García-Lorca.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romancero gitano: 1 (Literatura ilustrada) comparte la presentación de la poesía de Federico García Lorca mediante una edición enriquecida, en ese caso con ilustraciones de Ricardo Cavolo. Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) amplía el recorrido mediante una selección literaria, mientras que el Llanto recibe aquí un tratamiento monográfico.",
+      "texto": "Romancero gitano, en la versión ilustrada por Ricardo Cavolo, propone también una reinterpretación artística de la poesía lorquiana. La edición glosada de Llanto por Ignacio Sánchez Mejías recurre a comentarios de distintas disciplinas, mientras aquella incorpora la perspectiva visual de un ilustrador.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467036848",
+        "isbn-9791388220265",
         "isbn-9788417858407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "187683bb635834fd",
+  "encargo": 2,
+  "fuente_hash": "6d5aebb63c070805",
   "origen": "chatgpt-web"
 }

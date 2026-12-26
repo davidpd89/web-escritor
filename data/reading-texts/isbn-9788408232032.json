@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien siga la narrativa contemporánea de Javier Sierra y quiera una novela breve de 192 páginas de Editorial Planeta. No encaja con quien busque un ensayo histórico, porque El mensaje de Pandora se presenta como narrativa. Tampoco encaja con quien espere una novela larga, porque la extensión es corta.",
+      "texto": "La carta que recibe Arys al cumplir dieciocho años interesa a lectores de ficción epistolar sobre mitología y crisis humanas. Javier Sierra construye una reflexión sobre las enfermedades, la evolución de la civilización y la capacidad de superar situaciones adversas. El vínculo entre tía y sobrina sostiene una narración de carácter íntimo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Arys recibe desde Atenas una carta en la que su tía recuerda un viaje compartido por el sur de Europa y revela una interpretación de los mitos antiguos. La narración utiliza ese mensaje para relacionar las enfermedades y el origen de la vida con los cambios históricos de la humanidad. Su estructura epistolar combina recuerdos familiares y reflexión científica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura y en Kindle, con 192 páginas. La tapa dura aguanta mejor el regalo y la relectura; en Kindle se lleva entero en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El fuego invisible (Biblioteca Javier Sierra), aunque El mensaje de Pandora es un título más breve de Javier Sierra. Frente a El plan maestro (Biblioteca Javier Sierra), del mismo autor, aquí la extensión es de 192 páginas y no la de una novela larga.",
+      "texto": "La ruta prohibida también revisa interpretaciones de acontecimientos históricos, pero organiza su contenido alrededor de distintos enigmas e investigaciones. El fuego invisible combina conocimientos antiguos y misterio mediante una búsqueda narrativa. El mensaje de Pandora concentra su reflexión en una carta familiar que conecta mitología, ciencia y futuro humano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408293880",
-        "isbn-9788408325789"
+        "isbn-9788408293880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d993e02c0754cc5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6013dc66295d05d1",
+  "origen": "copilot-web"
 }

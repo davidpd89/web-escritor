@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de Hasley interesa a lectores de romance juvenil centrado en la reconstrucción emocional después de una pérdida. La aparición de Harry Beckinsale introduce la posibilidad de establecer una nueva relación sentimental.",
+      "texto": "Hasley continúa tras la muerte de Luke en esta segunda parte, pensada para quien ya leyó la entrega anterior. La llegada de Harry Beckinsale, licenciado en derecho y dos años mayor, introduce una posibilidad de rehacer su vida.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada es a partir de 14 años. Entre los contenidos emocionalmente sensibles destacan la muerte de Luke, el duelo y las dificultades de Hasley para afrontar la ausencia de una persona querida.",
+      "texto": "A partir de 14 años se sitúa una historia marcada por el duelo de Hasley y por la presión materna para dejar atrás el pasado. La muerte de Luke y las palabras que se clavan como puñales pueden resultar duras en pleno duelo adolescente.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,38 +20,37 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conflicto sentimental gira alrededor de la convivencia entre los recuerdos de una relación pasada y las expectativas de futuro. La intervención de la madre de Hasley incorpora la perspectiva familiar al proceso de recuperación de la protagonista.",
+      "texto": "El conflicto no es conquistar a alguien, sino decidir si Hasley puede seguir cumpliendo sueños sin traicionar la memoria de Luke. Harry Beckinsale, con la vida en orden, encarna esa oportunidad frente al recuerdo que permanece.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Montena publica en tapa dura y con 272 páginas la continuación de la historia de Hasley tras la pérdida de Luke. El volumen incorpora ilustraciones de Mmivens y corresponde a la publicación en papel de esta continuación.",
+      "texto": "Mmivens ilustra esta edición en tapa dura de la continuación, publicada por Montena con 272 páginas. El dato decisivo es visual: la historia de Hasley y Harry Beckinsale llega acompañada por ilustraciones, no solo en texto.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Noches blancas: Edición ilustrada por Nuria Riaza (Especial (Ilustrados)) el interés por el deseo de establecer un vínculo amoroso y la presentación ilustrada. La historia de Flor Salvador sitúa ese deseo en el contexto de la recuperación emocional tras una muerte.",
+      "texto": "Noches blancas, de Fiódor Dostoievski, también trata el deseo de amar y ser amado, con ilustraciones de Nuria Riaza. Destino o casualidad, de Guadalupe L., parte de soñar con cambiar de vida, sin el duelo concreto por Luke que mueve a Hasley.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388225314",
         "isbn-9791370094409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8ade1b89924125c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed7aca5c7c25fcc7",
+  "origen": "meta-web",
+  "encargo": 2
 }

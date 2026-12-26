@@ -4,48 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel, firmada por Carmen Suero Rodríguez, se inscribe en Narrativa contemporánea con 174 páginas en castellano y publicación fechada el 2026-11-14. Encaja con quienes buscan un título breve de su autoría dentro de ese registro, con el ISBN 9791388449253 como referencia de ficha.",
+      "texto": "Conmueve a lectoras de duelo padre e hijo con señales invisibles. Javier, volcado en Sandro y trabajo tras pérdida inesperada, recibe carta enigmática de Alba, mujer del pasado, mientras Sandro escribe cartas para canalizar su duelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Avant Editorial edita Ángel en castellano con 174 páginas, fecha del 2026-11-14 y ISBN 9791388449253, limitando el catálogo a tapa blanda. La ficha no incluye edición en Kindle, de modo que la elección queda circunscrita a esa encuadernación.",
+      "modulo": "encaje_documentado",
+      "texto": "Recuerdos y señales entrelazan vínculos, identidad y voz silenciosa como sol tras nubes. Humano e invisible se cruzan en 174 páginas sin convertir enigma de Alba en investigación policial.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El catálogo aproxima Ángel a Basta con vivir (Áncora & Delfín), de Carmen Amoraga, y Cada mes de mayo: 222 (Narrativa), de Carmen López. Frente a esas fichas, la edición de Avant Editorial delimita su extensión en 174 páginas.",
+      "texto": "La Librería de las Horas Muertas reconstruye identidad en librería donde libros salvan vidas. El pozo se sitúa en terror psicológico, tono oscuro frente a carta de Alba y cartas de duelo de Sandro.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423352876",
-        "isbn-9791388263729"
+        "isbn-9791388337338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c35b02d843fe6a98",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "aa5c0f3b4bbc30db",
+  "origen": "meta-web"
 }

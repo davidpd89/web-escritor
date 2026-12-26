@@ -4,19 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos niñas perdidas, un gato metomentodo y un hada bailarina protagonizan este cuento infantil de 44 páginas de María Dolores Miguelez Romero. Una malvada dama y dos caballeros enfrentados completan una aventura breve para niños.",
+      "texto": "De 3 a 9 años, funciona con primeros lectores que disfrutan enredos de hadas, caballeros y mascotas. María Dolores Miguelez Romero invierte el tópico felino mediante un gato empeñado en resolver apuros ajenos.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 44 páginas en tapa blanda y un cuadrado de 21.59 × 21.59 cm (127 g), se maneja sin esfuerzo en manos pequeñas. El rango de 3 a 9 años encaja con una extensión breve y un reparto coral fácil de seguir.",
+      "evidencias": [
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Baby Unicorns 3 - Una aventura con el hada de la nieve, de Vanesa Pérez-Sauquillo Muñoz, también trae un hada y a Nora en la Academia de Lilibel. Valvet: Spanish Versión cambia unicornios por un gato que ayuda a un hada bailarina.",
+      "texto": "Junto a Baby Unicorns 3 comparte fantasía amable y criaturas mágicas pensadas para infancia. La diferencia está en el enfoque: allí manda una academia de unicornios, mientras aquí un gato metomentodo cruza caminos con dos niñas y un hada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -26,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaa5402d017b16b1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8701eeedf67463bf",
+  "origen": "gemini-web"
 }

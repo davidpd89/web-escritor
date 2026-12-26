@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre la Ilustración y el Romanticismo, de 1769 a 1845, Javier Muñoz de Morales Galiana estudia las refundaciones novelescas al español. El arco De Enrique Wanton a Ramón López Soler delimita un trabajo filológico e histórico-literario muy concreto.",
+      "texto": "Las adaptaciones de obras extranjeras realizadas en España entre 1769 y 1845 son el objeto de este estudio de Javier Muñoz de Morales Galiana. Interesa a investigadores de literatura española, traducción e historia de la novela. El autor examina cómo los escritores modificaban sus fuentes y cuestiona la separación entre traducción, imitación y creación original.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De Enrique Wanton a Ramón López Soler suma 464 páginas en tapa blanda de Visor Libros, como número 319 de Biblioteca Filológica Hispana. Javier Muñoz de Morales Galiana publica ese estudio en castellano únicamente en ese impreso, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "El volumen 319 de Biblioteca Filológica Hispana presenta esta investigación en una edición de 464 páginas. Además del análisis de las refundiciones entre la Ilustración y el Romanticismo, incorpora un catálogo de las obras novelescas identificadas para el periodo. Ese repertorio permite localizar los textos estudiados y relacionarlos con sus antecedentes literarios.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caballero En Plaza, de Javier Muñoz de Morales Galiana, comparte autoría con este estudio. La diferencia está en el objeto anunciado: De Enrique Wanton a Ramón López Soler precisa periodo, 1769-1845, y refundaciones novelescas al español.",
+      "texto": "Caballero en Plaza y De Enrique Wanton a Ramón López Soler pertenecen a la obra de Javier Muñoz de Morales Galiana. Este último estudia cómo los escritores españoles transformaron textos extranjeros entre la Ilustración y el Romanticismo. Examina las diferencias entre traducción y recreación literaria e incorpora un catálogo de las refundiciones novelescas del periodo.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
         "autores"
       ],
@@ -37,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d68e8bc947944629",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f434d7dfead2b76",
+  "origen": "copilot-web"
 }

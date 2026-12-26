@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores juveniles de manga y romance, porque el título lo identifica como el n.º 03/06 de Manga Yuri. Quien quiera empezar una historia desde el principio debe tener en cuenta ese lugar en la serie de Yuama.",
+      "texto": "Interesa a lectoras yuri unidas por una novela: el tomo 3 confronta a Shizuku con Kaori. Una conversación sincera reanuda el juego de su relación, aunque los problemas de Kaori amenazan la paz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Planeta Cómic. Con 164 páginas, es un tomo breve para leer de una sentada o llevar en la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "Shizuku confronta a Kaori, le abre su corazón y reanudan el juego de su relación en un verano agridulce unido por la misma novela. La paz y el buen humor chocan con los problemas que Kaori arrastra, todavía sin resolver tras la sinceridad.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie y autoría con Un amor de tinta y espuma nº 04/06: 4 (Manga Yuri), de Yuama, que continúa la numeración. Frente a ese tomo siguiente, Un amor de tinta y espuma nº 03/06: 3 (Manga Yuri) ocupa el paso anterior dentro de los seis.",
+      "texto": "Un amor de tinta y espuma nº 04/06 desvela enfermedad con desmayo ante Ruri, hospital y propuesta de dejar de fingir. Este tomo 3, de 164 páginas, se queda antes: confrontación sincera, corazón abierto y relación reanudada bajo una amenaza difusa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387918224"
@@ -35,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f22dc58e78d83fd",
+  "encargo": 2,
+  "fuente_hash": "25e2c0defb2eadf6",
   "origen": "meta-web"
 }

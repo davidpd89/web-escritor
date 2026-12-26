@@ -1,43 +1,50 @@
 {
   "id": "isbn-9788419243782",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes desean acercarse a Virginia Woolf a través de su producción ensayística y su pensamiento político. Responde a intereses de reflexión intelectual, distintos de los que motivan la lectura de una obra de ficción.",
+      "texto": "Los lectores de pensamiento feminista e historia social encontrarán un análisis de la exclusión femenina en la sociedad inglesa. Virginia Woolf relaciona las restricciones educativas, económicas y políticas impuestas a las mujeres con las estructuras de poder que sostienen la violencia y la guerra.",
       "evidencias": [
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tres Hermanas publica este ensayo en tapa blanda, con 256 páginas en castellano. El formato físico permite subrayar argumentos, incorporar anotaciones personales y recuperar fragmentos durante posteriores consultas.",
+      "modulo": "esta_edicion",
+      "texto": "Olivia de Miguel firma tanto la traducción como el prólogo de este ensayo sobre la desigualdad entre hombres y mujeres. Tres Hermanas incorpora ambos trabajos a su colección Otros Mares, en un volumen de 256 páginas publicado en tapa blanda.",
       "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La exclusión de las mujeres de los espacios educativos, culturales y económicos constituye el punto de partida del ensayo. Woolf examina también el control institucional sobre la autonomía femenina y establece vínculos entre la organización patriarcal de la sociedad y el ejercicio de la violencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres guineas (Narrativa) permite comparar otra presentación editorial del mismo título de Virginia Woolf. Un cuarto propio (Ensayo) comparte autora y naturaleza ensayística, pero constituye una obra distinta para quienes desean ampliar sus lecturas de pensamiento.",
+      "texto": "La libertad y el valor para escribir reúne ensayos sobre la producción literaria femenina y las ideas feministas de Woolf. Tres guineas amplía ese campo de reflexión hacia la participación pública de las mujeres, las restricciones institucionales y su relación con los conflictos bélicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788426432827",
-        "isbn-9788426430984"
+        "isbn-9788466378123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb4fa9c5503205e0",
+  "encargo": 2,
+  "fuente_hash": "ad3697e9836104f4",
   "origen": "chatgpt-web"
 }

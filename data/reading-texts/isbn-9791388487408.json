@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leviathan. Aguas profundas. Vol.05, de Lee Kyungtak y Noh Miyoung, corresponde a la quinta entrega indicada en el título. Editorial Ivrea lo edita con 300 páginas y fecha 2026-10-22. Encaja en quien sigue la serie en formato bunko con cruce de aventuras y ciencia ficción.",
+      "texto": "Quien sigue Leviathan. Aguas profundas en una serie de 9 tomos tiene aquí a Bota y su familia en un barco a la deriva. El mundo sin tierra firme, tras un diluvio de 70 años, los obliga a recolectar recursos frente a monstruos de las profundidades.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bunko en Tapa blanda define la entrega de Leviathan. Aguas profundas. Vol.05 que publica Editorial Ivrea con 300 páginas. Registrada el 2026-10-22 en castellano para la serie de Lee Kyungtak y Noh Miyoung, prescinde de variantes en tapa dura o e-book. Quienes busquen continuidad física en Aventuras, Ciencia ficción y Cómic y novela gráfica cuentan solo con este tomo.",
+      "modulo": "encaje_documentado",
+      "texto": "Un cometa contra la Luna dejó fragmentos de hielo, subida del mar y continentes cubiertos. La aventura combina supervivencia, ataques mortales y la llegada de Kana, arpónista que idolatra al padre de los hermanos.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nausicaa Edición Coleccionista, de Hayao Miyazaki, reúne una civilización esfumada en dos volúmenes completos. Leviathan avanza por tomos y pone el peligro en un océano que ha engullido la tierra firme.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388102752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da0a723f0d5b272e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e0c21a20a8f32081",
+  "origen": "meta-web"
 }

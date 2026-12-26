@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "120 refranes y 120 historias estructuran Dichos y hechos, de Humberto Sprovieri Humby, en 265 páginas. Cada refrán funciona como arranque reconocible para quien busca relatos breves con dicho popular.",
+      "texto": "Quienes leen cuentos breves con viñetas para abrir el libro en cualquier momento y debatir. Humberto Sprovieri Humby reúne 120 relatos en doce partes que contrastan refranes con memoria, dictadura y vida diaria. Resulta útil tanto en casa como en el aula.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Usa cada refrán como detonante narrativo para confirmar, discutir o enmendar lugares comunes sobre herencia, poder o perdón. Alterna conflictos domésticos con episodios de dictadura y corrupción.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crónica del Insecticida: Alegoría del valle, la urna y el imperio de la mentira, de Humberto Sprovieri Humby, abandona el esquema de refrán e historia por una alegoría del valle. Comisuras (cuentos improbables): Cuentos improbables de misterio, ciencia ficción y humor negro añade misterio y humor negro a los cuentos.",
+      "texto": "Frente a Círculos de Sombra y Luz, anclada en un único suceso de barrio, este tomo abre el abanico a doce materias y 120 estampas. Con Crónica del Insecticida comparte el filo moral, pero evita la alegoría entomológica en favor de escenas reconocibles.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789915453910",
-        "isbn-9781971710822"
+        "isbn-9789915453347",
+        "isbn-9789915453910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de9d50986b74ed58",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20301f9dce443c05",
+  "origen": "gemini-web"
 }

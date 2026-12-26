@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "6 misterios piden descartar sospechosos entre casi 600 caras, siguiendo 15 pistas en cada capítulo. Los casos parten de un dónut comido sin permiso, un jersey destrozado y una porción de pizza escondida. Gafas, pelo rizado, bigotes y aletas sirven para eliminar personas, gatos, peces y otros animales en 128 páginas.",
+      "texto": "Niños desde 7 años que disfrutan descartando sospechosos resuelven 6 misterios con 15 pistas por caso. Casi 600 caras de personas, gatos y peces obligan a fijarse en gafas, pelo rizado, bigotes o aletas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 7 años encajan con un interactivo de 128 páginas donde cada capítulo esconde un culpable. Dónut comido, jersey destrozado y última porción de pizza dan casos cercanos para observar y descartar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados) suma 201 acertijos, frente a 15 pistas por capítulo y casi 600 caras. Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio (Libros de deportes) traslada los enigmas al fútbol.",
+      "texto": "La isla de los misterios reúne 201 acertijos para poner a prueba el ingenio en formato de no ficción ilustrada. Aquí cada caso se resuelve descartando sospechosos entre casi 600 caras con 15 pistas visuales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420440095",
-        "isbn-9791387994204"
+        "isbn-9788420440095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f97f17a4c0da6b20",
+  "encargo": 2,
+  "fuente_hash": "ab1ab385a9ca9ca0",
   "origen": "meta-web"
 }

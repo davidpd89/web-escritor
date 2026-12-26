@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de los espíritus y Mi nombre es Emilia del Valle aparecen reunidos en un mismo estuche de Isabel Allende. La propuesta se orienta a adultos interesados en la narrativa familiar que quieran disponer de ambos títulos, con una extensión conjunta de 832 páginas y publicación a cargo de Penguin Bolsillo.",
+      "texto": "El universo familiar de Isabel Allende interesa aquí a quienes desean recorrerlo mediante dos novelas complementarias. El estuche permite alternar la perspectiva multigeneracional de los Trueba con la experiencia individual de Emilia del Valle, una joven dedicada a la escritura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La decadencia de una familia terrateniente y la búsqueda de independencia de una periodista ofrecen dos perspectivas sobre las tensiones sociales latinoamericanas. El recorrido incluye el origen de Emilia en San Francisco en 1866 y su posterior experiencia como corresponsal en Chile.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) comparte una de las obras incluidas en Estuche La casa de los espíritus | Mi nombre es Emilia del Valle (Best Seller | Ficción). La edición especial presenta únicamente La casa de los espíritus y destaca por la firma de Isabel Allende; el estuche añade Mi nombre es Emilia del Valle.",
+      "texto": "Hija de la fortuna pertenece al mismo ciclo familiar que las dos novelas reunidas en este estuche. Su incorporación amplía el recorrido por una historia generacional que abarca más de cien años y permite continuar explorando los vínculos familiares desarrollados por Isabel Allende.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466367912"
+        "isbn-9788466360685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "539fa2637bc967f6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4cfff4e26591eef3",
+  "origen": "chatgpt-web"
 }

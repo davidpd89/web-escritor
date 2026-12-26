@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grecia y sus mitos articulan un libro infantil de aventuras con enigmas, como anuncia el propio título entre paréntesis. Ediciones Usborne lo sitúa también en fantasía y terror dentro de su clasificación editorial.",
+      "texto": "Para niños de 7 a 11 años que quieren aventura griega con acertijos para resolver. Juan y Jara son transportados a la Antigua Grecia en busca de los ojos de Antenea. Monstruos míticos y extrañas criaturas aparecen entre tiras cómicas.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "80 páginas en tapa blanda componen la edición de Ediciones Usborne en castellano. los formatos disponibles recoge únicamente tapa blanda, sin alternativa en tapa dura para este título.",
+      "modulo": "edad_y_formato",
+      "texto": "Son 80 páginas en tapa blanda para 7 a 11 años, aunque la clasificación lo sitúa en 6 a 8 años. La brevedad y las tiras cómicas lo hacen abordable antes que una novela de mitos. Los acertijos alargan cada tramo de lectura.",
       "evidencias": [
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Ulises comparte el mundo griego, pero pone a Ulises en el centro frente al regreso general a la Grecia de los mitos de este volumen. Crónicas de los Reinos Olvidados se aleja de ese escenario mítico griego ya desde su título de reinos.",
+      "texto": "Las aventuras de Ulises narra el regreso a Ítaca entre cíclopes, sirenas y monstruos marinos. Regreso a la Grecia de los mitos mete a Juan y Jara en la búsqueda con acertijos y tiras cómicas. Uno se lee seguido; el otro se juega por el camino.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791256431403",
-        "isbn-9786076943298"
+        "isbn-9791256431403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e26368af957b9cbc",
+  "encargo": 2,
+  "fuente_hash": "041898a969a01ec1",
   "origen": "meta-web"
 }

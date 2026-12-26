@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gatochato acompaña a Perro Apestoso a la biblioteca para conocer a sus antepasados en Perro Apestoso en la prehistoria. Colas Gutman plantea un viaje al pasado remoto en 112 páginas infantiles con humor.",
+      "texto": "Desde 7 años, biblioteca como portal a Prehistoria interesa a lectores de Perro Apestoso y Gatochato. Quiere conocer antepasados, saber de dónde viene y encontrarse con Gran Apestosaurio. Historia para saber quiénes somos ocupa 112 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "otros_papeles",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa dura componen la edición de Blackie Books. Perro Apestoso en la prehistoria no aparece en tapa blanda ni Kindle entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Marcado desde 7 años y en ficción de 6 a 8, trae 112 páginas en tapa dura de 14 por 21 cm. Ilustraciones de Marc Boutavant y traducción de Jan Martí acompañan salto a pasado remoto. Extensión de capítulo breve para leer solo o acompañado.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "genero_amazon",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "otros_papeles",
+        "traduccion",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Perro Apestoso en el Museo del Louvre, de Colas Gutman, comparte protagonista con Perro Apestoso en la prehistoria. La diferencia está en el destino: el Museo del Louvre frente a la prehistoria y el Gran Apestosaurio.",
+      "texto": "Perro Apestoso en el Museo del Louvre contempla cuadros y esculturas con pase encontrado en cubo de basura. En la prehistoria busca antepasados en biblioteca y despierta ante Gran Apestosaurio. Museo y arte frente a origen familiar en pasado remoto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -39,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e0963a59a3bb1d3",
+  "encargo": 2,
+  "fuente_hash": "90665b756d793daa",
   "origen": "meta-web"
 }

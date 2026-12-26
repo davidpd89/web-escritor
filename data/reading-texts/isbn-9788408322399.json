@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 672 páginas, Twisted Lies cierra el recorrido indicado como cuarto volumen de Twisted. Ana Huang queda incluida por Booket en romance, narrativa contemporánea y novela juvenil.",
+      "texto": "El cuarto volumen de Twisted interesa a lectores adultos de romance oscuro con engaños y relaciones de poder. Christian Harper se acerca a Stella Alonso mediante un acuerdo que oculta sus verdaderas intenciones. Una amenaza relacionada con el pasado de ella transforma esa proximidad en una convivencia donde la confianza resulta decisiva.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 17 años, Twisted Lies presenta una relación marcada por la posesividad, las mentiras y una amenaza procedente del pasado. Christian utiliza su capacidad de manipulación para acercarse a Stella, mientras ella atraviesa una situación de vulnerabilidad. La tensión romántica incorpora desequilibrios de poder y dificultades para establecer confianza.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Christian Harper desarrolla una fijación por Stella Alonso, una mujer conocida en redes sociales que vive cerca de él. Cuando una amenaza obliga a Stella a buscar protección, Christian aprovecha la situación para ofrecerle un acuerdo. La historia construye su conflicto sobre la diferencia entre la seguridad que él proporciona y los secretos que podrían destruir su relación.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Twisted Hate (Serie Twisted, 3) (Novela) es el paso previo a este cuarto volumen de Ana Huang. Twisted Love (Serie Twisted, 1) (Novela) marca el inicio, lejos de las 672 páginas de Twisted Lies.",
+      "texto": "Twisted Lies: Él Hará Lo que Sea para Tenerla... Incluso Mentir presenta el mismo romance de Christian y Stella en otra edición y puede leerse independientemente. Twisted Hate corresponde a la entrega anterior y utiliza un pacto sexual entre enemigos. Twisted Lies desarrolla una relación condicionada por la protección ante una amenaza y las mentiras de uno de sus protagonistas.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9786073948043",
         "isbn-9788408322368",
-        "isbn-9788408322344"
+        "isbn-9786073947947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3996f4f2013944e3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6d0fbcb9e105e794",
+  "origen": "copilot-web"
 }

@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen series de ciencia ficción con romance, porque Radio Storm 3 (Distrito Manhwa), de Team S&S, continúa esa línea. Quien prefiera una historia cerrada en un solo volumen puede preferir empezar por otro título, ya que este es el tercer volumen de la serie.",
+      "texto": "Interesa a lectores de manhwa postapocalíptico que siguen Radio Storm y aceptan contenido sensible y explícito. Tercer tomo pone a Sak como posible clave para detener virus que asola su mundo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que conserva el dibujo y la lectura página a página de sus 316 páginas. Quien lea en papel encontrará aquí la edición de Distrito Manga tal como la publica la editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "De vuelta en academia, Sak aceptaría viaje sin retorno si salva a Lima, pero Lima se niega a perderlo. Amor o sacrificio se enfrentan entre ilusiones y mentiras, tras verlo antes como herramienta para sobrevivir.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Radio Storm 4 (Distrito Manhwa), de Team S&S, es la continuación directa de Radio Storm 3 (Distrito Manhwa), de Team S&S, y sigue a los mismos autores. Video Girl Ai nº 09/09: 9 (Manga Shonen), de Masakazu Katsura, comparte el formato de serie dibujada por entregas, pero pertenece a otra serie y a otros autores.",
+      "texto": "Radio Storm 4 cierra saga con Lima escapando de academia y transmisor roto ante Sak. Radio Storm 3 todavía sostiene esperanza de cura del virus y sacrificio voluntario por Lima.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419686978",
-        "isbn-9791387919313"
+        "isbn-9788419686978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09f07709dedff036",
+  "encargo": 2,
+  "fuente_hash": "82694156d90e3923",
   "origen": "meta-web"
 }

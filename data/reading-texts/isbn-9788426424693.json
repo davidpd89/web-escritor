@@ -1,42 +1,37 @@
 {
   "id": "isbn-9788426424693",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía completa encaja con quien quiere toda la poesía de Alejandra Pizarnik en un solo volumen de 480 páginas. Es lectura de fondo para lectores de poesía, no para quien busque novela juvenil o ensayo jurídico.",
+      "texto": "La poesía de Alejandra Pizarnik se reúne aquí para quienes quieran leer su trayectoria lírica sin limitarse a una antología. El volumen incluye tanto los poemarios publicados durante su vida como composiciones recuperadas de manuscritos. Su escritura combina introspección, sensualidad y una elaboración muy concentrada del lenguaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Poesía completa está en tapa blanda de 480 páginas y también en Kindle. La tapa blanda sirve para subrayar y volver atrás, mientras que el Kindle lleva las 480 páginas en el móvil para consultas rápidas.",
+      "modulo": "encaje_documentado",
+      "texto": "Los poemas de Pizarnik exploran la experiencia interior mediante imágenes que alteran la percepción habitual de la realidad. El deseo, el desvelo y la conciencia de sí misma aparecen tratados con una expresión condensada. La recopilación permite observar estos procedimientos a través de los libros publicados y los textos que permanecieron inéditos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El eco de mis muertes (SIN COLECCION), de Alejandra Pizarnik, comparte autora y familia de poesía con Poesía completa. Poesía completa reúne el conjunto poético de la autora y El eco de mis muertes (SIN COLECCION) es una entrega breve del catálogo con otro enfoque.",
+      "texto": "En esta noche, en este mundo ofrece una selección de la poesía de Pizarnik, mientras Poesía completa incorpora también los textos inéditos recuperados de sus manuscritos. El eco de mis muertes propone otro acercamiento a su escritura poética mediante una intervención artística, en lugar de reunir el conjunto de su producción lírica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788439733423",
         "isbn-9788412537154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01a35458bcb2cb9a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b457a9f7c6cb6068",
+  "origen": "copilot-web"
 }

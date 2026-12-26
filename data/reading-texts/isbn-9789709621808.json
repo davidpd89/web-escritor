@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A. C. Montemayor publica Los engranes de electricidad, incluido en fantasía, aventuras, narrativa contemporánea, novela juvenil. Son 408 páginas con la electricidad en el título.",
+      "texto": "Desde 12 años, para lectores de aventura fantástica con protagonista con ansiedad social. A. C. Montemayor sigue a Vance en Konstellatio tras rescatar a Clockwork, un goblin mecánico perseguido.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vance quiere empezar de cero, pero salvar a Clockwork lo lleva a laboratorios con engranes de electricidad viviente. Recuperarlos y liberar goblins choca con la doctora Hildegarde y el doctor Kerze.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cinco semanas en globo, de Julio Verne, es aventura clásica en globo, frente a los engranes de electricidad de A. C. Montemayor. Todos los hombres del rey, de Laura Gallego, comparte el terreno juvenil de fantasía y aventuras que marca la editorial.",
+      "texto": "El prodigio de Tíscar sitúa a Lucas entre leyendas viejas en Andalucía. Aquí la aventura es urbana y mecánica, con soldados, laboratorios y engranes que contienen electricidad viviente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419975157",
-        "isbn-9788467722192"
+        "isbn-9783565926077"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29b81d5a333dd598",
+  "encargo": 2,
+  "fuente_hash": "668c8e444355fc4c",
   "origen": "meta-web"
 }

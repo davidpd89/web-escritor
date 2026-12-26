@@ -4,44 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela romántica de Violeta Reed en castellano y disfruta siguiendo una historia de amor en formato bolsillo. No encaja con quien busque otro género, porque la editorial la incluye en romance.",
+      "texto": "Fans de comedia romántica veraniega en Nueva York conocerán a Hannah, wedding planner que controla cada ceremonia. Logan se cuela en una boda y grita me opongo antes del sí, quiero, justo cuando ella estrena negocio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo se vende en tapa blanda, en libro de bolsillo de Penguin Bolsillo en castellano, así que no hay opción Kindle ni audiolibro para Si es perfecto no es amor (Best Seller | Ficción), de Violeta Reed. Sus 480 páginas dan para una novela romántica completa en un volumen manejable, fácil de llevar en el bolso y de leer fuera de casa. La edición es del 2026-07-09, por lo que quien busque la versión actual en papel la encontrará en este formato.",
+      "modulo": "encaje_documentado",
+      "texto": "Logan fue plantado en el altar y ve las bodas como un paripé, pero acepta un trabajo que lo lleva de ceremonia en ceremonia. Hannah necesita una temporada impecable y no dejará que le arruine ninguna más.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y género con Los finales perfectos no existen, de Violeta Reed, que también gira en torno a las comedias románticas y a los finales. Si es perfecto no es amor (Best Seller | Ficción) es una novela independiente en bolsillo, mientras el otro título pone el foco en Ben Sharp y su visión de esos finales.",
+      "texto": "Yo también no es te quiero enfrenta a editora y escritor en Nueva York por una novela romántica. Hannah y Logan chocan en bodas reales de verano, entre oposición gritada, moto, carisma y negocio recién emprendido.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425371745"
+        "isbn-9788466376877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e0fced8ace36c4b",
+  "encargo": 2,
+  "fuente_hash": "466addf27366bbf7",
   "origen": "meta-web"
 }

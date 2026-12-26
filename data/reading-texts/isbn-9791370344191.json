@@ -4,18 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bosques encantados e ilustraciones grandes a todo color acompañan los cuentos de Hans Christian Andersen. Magela Ronda firma esta entrega de Cuentos fantásticos en Susaeta Ediciones. Las 160 páginas se plantean para todas las edades, con magia y aventura en cada relato.",
+      "texto": "Desde los 8 años, quienes empiezan a leer cuentos clásicos encontrarán una selección de historias de Hans Christian Andersen. Las aventuras y los elementos mágicos aparecen acompañados por ilustraciones de Valeria Vento. El volumen permite conocer distintos relatos del autor mediante una presentación visual que también favorece la lectura en familia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las ilustraciones a todo color tienen un peso importante en esta recopilación de Hans Christian Andersen. Sus 160 páginas se presentan en tapa dura, con unas dimensiones de 24 × 29 cm y una recomendación desde los 8 años. El formato amplio favorece la observación de las imágenes, mientras la estructura de cuentos permite avanzar por historias independientes.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Grimm (Cuentos fantásticos), de Magela Ronda, mantiene ilustraciones y ambientación de bosque. Cambia el repertorio: hermanos Grimm en aquel volumen y Hans Christian Andersen en este.",
+      "texto": "Cuentos de Grimm ofrece una experiencia próxima por su combinación de literatura tradicional, magia e ilustraciones en color. En esta recopilación, las historias proceden de Hans Christian Andersen; en la otra, de los hermanos Grimm. Los dos volúmenes comparten una presentación orientada al público infantil y permiten conocer repertorios diferentes de cuentos clásicos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10b1fde002f74d4d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bc3d2439af67335a",
+  "origen": "copilot-web"
 }

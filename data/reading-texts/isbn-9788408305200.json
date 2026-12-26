@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren Sentido y sensibilidad, Orgullo y prejuicio y Emma de Jane Austen en un estuche. Sus 1448 páginas no sirven a quien busque una lectura única y breve.",
+      "texto": "Tres novelas de Jane Austen reunidas en un estuche permiten recorrer distintas formas de entender el matrimonio y las relaciones sociales. Interesa a lectores de clásicos románticos con conflictos familiares y crítica de las convenciones. Sentido y sensibilidad contrapone dos temperamentos, Orgullo y prejuicio examina las apariencias y Emma muestra los errores de una joven que intenta emparejar a otros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen) suma 1448 páginas en tapa dura de Austral Editorial. El formato está pensado para guardar las tres obras juntas, regalar el conjunto y leer cada volumen por separado en casa. Transportar el estuche entero resulta poco práctico por peso y volumen, así que su ventaja es de conservación, no de movilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Las tres novelas presentan conflictos sentimentales condicionados por las expectativas sociales. Sentido y sensibilidad explora la oposición entre prudencia y emoción mediante dos hermanas; Orgullo y prejuicio retrata las contradicciones de la sociedad rural inglesa. Emma introduce una protagonista acomodada que interviene en las relaciones ajenas y provoca malentendidos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El estuche conmemora el 250 aniversario del nacimiento de Jane Austen y reúne Sentido y sensibilidad, Orgullo y prejuicio y Emma. Austral Editorial presenta los tres volúmenes en tapa dura con cantos decorados. La colección permite conservar juntas las novelas en una edición conmemorativa de 1448 páginas en total.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Jane Austen (edición estuche con: Orgullo y prejuicio | Sentido y sensibilidad) (edición icónica): Ediciones icónicas por reunir obras de Jane Austen en estuche. La diferencia está en incluir también Emma y llegar a 1448 páginas.",
+      "texto": "Sentido y sensibilidad, de la Biblioteca Jane Austen, ofrece por separado la historia de dos hermanas enfrentadas a distintas formas de entender los sentimientos. Emma, en la misma colección, se centra en los malentendidos provocados por una joven que intenta organizar parejas. El estuche añade Orgullo y prejuicio y reúne las tres novelas en una presentación conmemorativa.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9788491057345"
+        "isbn-9788408304852",
+        "isbn-9788467077834"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b6e3529e9fa1aaf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4ef4d3cf4150a998",
+  "origen": "copilot-web"
 }

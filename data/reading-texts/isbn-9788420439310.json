@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Manuel Rivas y busca poder y política en formato ensayo breve de 184 páginas. No encaja con quien busque narrativa de ficción o un cómic, porque la edición de Alfaguara se incluye en ensayo y política y actualidad.",
+      "texto": "Interesa a quien quiere ensayo esperanzado y literario en 184 páginas, no tratado económico. Manuel Rivas defiende lo vulnerable, nuevo contrato con naturaleza y democracia afectiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sociedad, poder, individuo, cultura y creación necesitan cambiar de significado frente a rendimiento industrial. Feminismo, descolonizar imaginación, escucha y humor contra dogmatismo forman programa en forma de defensas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 184 páginas que se leen en pocas sentadas y se prestan bien. Zona a defender (Hispánica) en esa edición de Alfaguara conserva el maquetado original de 2020-11-05.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Contra todo esto: Un manifiesto rebelde (Hispánica) es del mismo autor, Manuel Rivas, y mantiene el enfoque de ensayo sobre poder y política, con otro recorte temático. La revolución de las luciérnagas (Serie ENDEBATE): La esperanza sostenible y el derecho a soñar sin miedo también es de Manuel Rivas y ensayo, pero en formato más breve de serie.",
+      "texto": "La revolución de las luciérnagas (Serie ENDEBATE): La esperanza sostenible y el derecho a soñar sin miedo condensa manifiesto contra negacionismos. Zona a defender despliega defensas una a una, de austeridad fértil a arte de caer.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420431857",
         "isbn-9791387904616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c681e7c1151803b",
+  "encargo": 2,
+  "fuente_hash": "766864fc8c4bdc35",
   "origen": "meta-web"
 }

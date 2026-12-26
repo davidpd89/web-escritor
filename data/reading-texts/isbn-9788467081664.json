@@ -4,35 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Melocotón loco suena a romance de enredo por el apodo que da título a la novela de Megan Maxwell. Ocupa 432 páginas dentro de narrativa contemporánea y romance.",
+      "texto": "Interesa a lectoras de comedia romántica caótica con bombero, embarazo y mentira a los padres. El estudio fotográfico que comparten dos amigas en zona antigua arde y cambia la rutina de una de ellas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El 2026-04-15 Editorial Espasa publica esta edición especial dentro de Biblioteca Megan Maxwell. Llega en tapa dura, en castellano y con 432 páginas de narrativa contemporánea y romance.",
+      "texto": "Tapa dura de Editorial Espasa y 432 páginas distinguen la nueva edición de lujo en Biblioteca Megan Maxwell. Consta también en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "fecha_publicacion",
-        "editorial",
         "titulo",
         "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las ranas también se enamoran. Edición especial. (Biblioteca Megan Maxwell) comparte colección y edición especial con Melocotón loco. Ambas son de Megan Maxwell; esta entrega suma 432 páginas de narrativa contemporánea y romance.",
+      "texto": "Las ranas también se enamoran se anuncia como romance internacional en edición especial. Melocotón loco se anuncia como comedia dulce y caótica, con incendio, bombero, embarazo y enredos por una mentira.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467081657"
@@ -41,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f46c87366bdca6a0",
+  "encargo": 2,
+  "fuente_hash": "695ba232a512286d",
   "origen": "meta-web"
 }

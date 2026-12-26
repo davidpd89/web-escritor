@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el romance y quieren leer la historia completa de corrido. Quien prefiera una novela suelta o no siga romances juveniles encontrará un compromiso largo, porque el pack reúne tres novelas de Alina Not.",
+      "texto": "Desde los 14 años, el pack Bad Ash permite leer seguidas las tres primeras novelas de Ashley Bennet y Cameron Parker. Está pensado para lectores de romance juvenil que quieran seguir una relación desde el enamoramiento inicial hasta sus consecuencias. El conflicto pasa de conquistar a Tyler Sparks a elegir entre la amistad, el amor y el respeto por uno mismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo de Booket, con 1408 páginas en total. Ese volumen pesa en la lectura, así que conviene leerlo en casa y avanzar por las tres entregas reunidas: Saltan chispas, Sin miedo y Respira.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La trilogía Bad Ash está recomendada desde los 14 años y aborda conflictos sentimentales propios de la adolescencia. Aparecen los celos, las relaciones condicionadas por terceras personas, las rupturas y la inseguridad personal. La última novela concede especial importancia a la autoestima de Ashley y a las consecuencias de las decisiones de Cameron.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bad Ash reúne un romance de instituto que evoluciona desde un acuerdo interesado hasta una crisis de identidad y sentimientos. Cameron pretende ayudar a Ashley a conquistar a Tyler, pero sus cálculos alteran las relaciones entre los tres. La trilogía sigue las consecuencias de esa intervención y termina dando protagonismo a la reconciliación personal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bad Ash 1. Saltan chispas (Ficción), de Alina Not, que contiene solo la primera entrega, este pack incluye la trilogía completa en un único volumen. Frente a Bad Ash 2. Sin miedo (Novela), de Alina Not, que continúa la historia, el pack permite empezar desde el principio sin buscar cada título por separado.",
+      "texto": "Bad Ash 1. Saltan chispas ofrece por separado el inicio de la relación entre Ashley, Cameron y Tyler; este pack añade Sin miedo y Respira para seguir sus consecuencias. Ambos parten del mismo enredo sentimental en el instituto, pero el estuche permite leer también la elección entre amistad y amor y la posterior recuperación de la autoestima.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408243274",
-        "isbn-9788408268383"
+        "isbn-9788408243274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fd3878583a98ef4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "777bfa4da7d861f1",
+  "origen": "copilot-web"
 }

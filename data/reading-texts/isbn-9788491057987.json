@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Hamlet, de William Shakespeare, en una edición de 160 páginas. No encaja con quien busca prosa narrativa o una obra breve para niños, porque es un texto teatral clásico.",
+      "texto": "Hamlet interesa a lectores de tragedia clásica atraídos por los conflictos de venganza, poder y traición familiar. El príncipe recibe la visita del espectro de su padre, antiguo rey de Dinamarca, y conoce las circunstancias de su asesinato. La historia combina el misterio de la aparición con las consecuencias políticas y personales del crimen cometido por Claudio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro de bolsillo de 160 páginas, cómodo para llevar y anotar. En Kindle se lleva en el móvil o en un lector y ocupa menos espacio en viajes.",
+      "modulo": "encaje_documentado",
+      "texto": "La aparición de un espectro junto al castillo de Elsinor desencadena una tragedia sobre la justicia y la venganza. Hamlet descubre que Claudio ha obtenido el poder mediante el asesinato de su hermano, el anterior monarca. El conflicto enfrenta los vínculos familiares con la obligación de responder a un crimen que también ha alterado la sucesión del reino.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La versión española de Tomás Segovia se presenta junto al texto original de Hamlet, lo que permite contrastar ambas lenguas. Esta edición incorpora además un epílogo del propio Segovia y una introducción de Alan Sinfield, profesor emérito de la Universidad de Sussex. El aparato complementario ofrece dos perspectivas adicionales para abordar la tragedia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El sueño de una noche de verano, también de William Shakespeare, por compartir autoría. Se diferencia por la pieza elegida: este volumen es Hamlet y el otro se titula El sueño de una noche de verano.",
+      "texto": "Medida por medida y Hamlet comparten el interés por los conflictos de interpretación moral dentro del teatro de Shakespeare. La primera destaca por las cuestiones interpretativas que ha suscitado, mientras Hamlet sitúa el dilema en una venganza exigida por el espectro de un rey asesinado. Esta edición añade el texto original, la versión de Tomás Segovia y un estudio introductorio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467080117"
+        "isbn-9788467073867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "722dac2d5f32d8f8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6be2bee3e80f3ff5",
+  "origen": "copilot-web"
 }

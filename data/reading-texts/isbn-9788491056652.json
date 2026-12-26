@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes prefieren una edición extensa de Sun Tzu en bolsillo disponen aquí de 472 páginas en castellano. El sello Penguin Clásicos reúne esta entrega con fecha del 21 de marzo de 2024.",
+      "texto": "Esta versión de El arte de la guerra interesa a estudiosos del pensamiento estratégico chino y de sus textos clásicos. David Sevillano López traduce directamente del chino y presenta el original junto al castellano. La edición incorpora comentarios de Cáo Cao, notas explicativas y contexto histórico para examinar las ideas de Sun Tzu.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Destaca por su extensión de 472 páginas frente a otras presentaciones breves del mismo autor en el catálogo. Se identifica con el ISBN 9788491056652 y consta como libro de bolsillo de Penguin Clásicos.",
+      "texto": "El arte de la guerra incorpora una nueva traducción bilingüe de David Sevillano López, realizada directamente desde el chino clásico. Incluye la primera versión completa de los comentarios de Cáo Cao, del siglo III. La edición añade introducción histórica, bibliografía y notas explicativas, con el texto original dispuesto junto a la traducción.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "isbn13",
+        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Quien busque un volumen de bolsillo amplio encuentra aquí 472 páginas en castellano, en la única opción listada de tapa blanda. Frente a otras entregas de menor extensión, este registro de Penguin Clásicos reúne un cuerpo extenso bajo el ISBN 9788491056652. Salió al mercado el 2024-03-21 sin alternativa en tapa dura ni formato electrónico en esta ficha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sun Tzu examina la estrategia militar mediante cuestiones como el control de subordinados, el engaño y la elección de tácticas. Los comentarios de Cáo Cao permiten estudiar cómo se interpretaron esas ideas en la tradición china antigua. La introducción y las notas de David Sevillano López relacionan el tratado con su contexto histórico y sus posteriores aplicaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de la guerra comparte el tratado de Sun Tzu, pero esta edición bilingüe añade comentarios de Cáo Cao y una traducción directa del chino clásico. Estuche Estrategia reúne el mismo texto con El Príncipe para ampliar la reflexión sobre poder y decisiones. La edición de Penguin Clásicos se distingue por su aparato crítico y la presentación paralela del original.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388115042",
+        "isbn-9788419467911",
+        "isbn-9788410121614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce6200f6b0b583dc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6f2e9c3e616737e2",
+  "origen": "copilot-web"
 }

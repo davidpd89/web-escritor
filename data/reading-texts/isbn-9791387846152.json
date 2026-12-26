@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El informe Brodie (Hispánica) ofrece narrativa breve de Jorge Luis Borges en una edición de 128 páginas. Su clasificación como literatura mundial y relatos lo sitúa entre las colecciones literarias para adultos. La extensión permite abordar este libro del autor de forma independiente, sin recurrir a una recopilación de todos sus cuentos.",
+      "texto": "Interesa a lectores del Borges tardío que se resigna a ser Borges en once relatos. El otro duelo y Guayaquil ponen a hombres frente a un destino que se repite y prefigura enfrentamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "A veces pelean dos cuchillos que se buscan largamente hasta encontrarse. En Historia de Rosendo Juárez uno se vuelve espejo del otro, y a Brodie el otro le produce horror y fascinación.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Aleph (Hispánica) comparte con El informe Brodie (Hispánica) su pertenencia a la narrativa breve de Jorge Luis Borges. Ambos son libros individuales de relatos publicados por Alfaguara, mientras que Cuentos completos (edición especial en tapa dura) reúne el conjunto de sus cuentos. El informe Brodie ofrece una recopilación concreta de 128 páginas frente al alcance general de Cuentos completos.",
+      "texto": "El Aleph explora inmortalidad, identidad y una esfera donde confluyen tiempos y espacios. El informe Brodie baja a duelos, cuchillos y enemigos que se reflejan, en 128 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387846114",
-        "isbn-9788466392297"
+        "isbn-9791387846114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acc83477ee777124",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2ff4d20b3235a29a",
+  "origen": "meta-web"
 }

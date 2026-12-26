@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, Vaiana. Mi libro para llevar funciona con niños que buscan una lectura breve de aventuras en solo 10 páginas. La historia gira en torno a la cometa que fabrica Vaiana para el festival anual de Motunui, dentro de la clasificación infantil de 3 a 5 años.",
+      "texto": "Niños desde 3 años seguidores de Vaiana esperan si su cometa alzará el vuelo en Motunui. El festival anual de cometas concentra toda la emoción en un solo intento.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Con formato de libro de cartón en tapa dura, este cuento para llevar de Libros Disney está pensado para manejarse y leerse en cualquier lugar. Sus 10 páginas condensan el reto de hacer volar la cometa de Vaiana durante la fiesta de Motunui.",
+      "texto": "Pensado para llevar y leer donde y cuando se quiera, el relato avanza hacia el festival anual de cometas de Motunui. La lectura se ordena como una espera breve: Vaiana ha fabricado su cometa y toca comprobar si consigue alzar el vuelo.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Con 10 páginas en tapa dura, el festival de Motunui se cuenta sin rodeos para lectores desde 3 años. La brevedad pone todo el peso en la cometa fabricada por Vaiana, en el día del festival anual y en si logrará volar.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la fórmula portátil con Stitch. Mi libro para llevar, aunque aquí el protagonismo recae en el festival de cometas de Motunui. Si el lector busca empezar a leer de forma autónoma con texto adaptado, Del revés 2. Voy a leer: Un cuento para leer solo plantea otro enfoque distinto al de este cuento en cartón.",
+      "texto": "Stitch. Mi libro para llevar propone una acampada y un monstruo de la selva, con igual tamaño portátil. Frozen 2. Historias animadas añade figuritas con ventosa para jugar sobre las páginas.",
       "evidencias": [
         "afines_catalogo",
-        "edicion",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387901998",
-        "isbn-9791387901479"
+        "isbn-9788499518992"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5eec4d71087e3dda",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1aaf7e9b4f0a43a7",
+  "origen": "meta-web"
 }

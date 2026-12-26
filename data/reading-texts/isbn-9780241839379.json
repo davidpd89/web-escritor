@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juveniles a partir de 12 años interesados en la historia de los aztecas encuentran en esta enciclopedia visual un recorrido por la vida en la era de un gran imperio. Sus 160 páginas en tapa dura orientan el enfoque hacia el pasado azteca y los lugares y culturas asociados a esa civilización. Quienes busquen una novela o una guía práctica de viaje no hallarán aquí ese formato.",
+      "texto": "Desde 9 años, para jóvenes curiosos por imperios, dioses, guerreros y vida en lago. DK explica fundación junto a Texcoco tras águila sobre cactus y señal de Huitzilopochtli. Son 160 páginas ilustradas en tapa dura.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 9 años, enciclopedia visual juvenil de 160 páginas permite consultar por temas. Objetos originales, templos, cultivos en islas flotantes e infancia azteca se miran y leen. Fuentes indígenas en náhuatl y expertos aportan punto de vista nahua.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK, este título centra su foco en la civilización azteca y en un tramo juvenil desde los 12 años, mientras el volumen griego abarca más de tres mil años de historia y cultura mediterránea. También comparte catálogo con Mapas: Historia anotada de la cartografía (Mapa a mapa) (Enciclopedia visual), de DK, aunque allí manda la evolución de los mapas y no la vida cotidiana de un imperio concreto.",
+      "texto": "Antigua Grecia recorre más de tres mil años de historia, cultura y legado en enciclopedia visual. Mapas: Historia anotada de la cartografía sigue cartas astrales y mapamundis famosos. Los aztecas se ciñe a México, lago, dioses y llegada de españoles.",
       "evidencias": [
-        "afines_catalogo",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241804582",
         "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55f2d6a66f9f077e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a1d769398bb2dc3d",
+  "origen": "meta-web"
 }

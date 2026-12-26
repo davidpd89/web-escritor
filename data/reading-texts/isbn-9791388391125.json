@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narrativa contemporánea y novela juvenil definen la ubicación de esta obra breve de Celia Fernández. Con 146 páginas, Los cuadernos de Gala se lee en una extensión contenida en comparación con novelas más largas del catálogo.",
+      "texto": "Para lectores desde 16 años de duelo íntimo, Celia Fernández pone a Helio ante apartamento de Gala. Encuentra diecisiete cuadernos escritos durante más de veinte años sin decirlo en voz alta.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, el suicidio de Gala abre una lectura de duelo, culpa y heridas ocultas en 146 páginas. Helio lee diecisiete cuadernos de más de veinte años, con pérdida temprana de padres y una relación ambigua con Clemente que desgasta poco a poco.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los cuadernos de Gala se ofrece únicamente en Tapa blanda. El ejemplar reúne 146 páginas en castellano con este formato de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Helio reconstruye exigencia emocional y necesidad de sostener a otros ocultando heridas propias. Fragilidad y dificultad de conocer a quien creemos conocer guían lectura de cuadernos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo convive con títulos de narrativa contemporánea como Limbo (Hispánica) y Nocilla Experience (Hispánica), ambos de Agustín Fernández Mallo, o Aunque caminen por el valle de la muerte, de Álvaro Colomer. El contraste principal reside en el enfoque juvenil de Los cuadernos de Gala frente a la orientación general de esas novelas.",
+      "texto": "Cosas que no quise contarme enfrenta a Carlota a muerte de exmarido y piso inasumible. Los cuadernos de Gala reconstruyen en cambio a amiga muerta, frente a realismo y magia en La idea de volver.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420415918",
-        "isbn-9788420473581",
-        "isbn-9788439732150"
+        "isbn-9791399124774",
+        "isbn-9791388032639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47bda7d3fabd9f2f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4970349edbfdd8f8",
+  "origen": "meta-web"
 }

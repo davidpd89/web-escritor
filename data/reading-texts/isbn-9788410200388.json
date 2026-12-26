@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una biografía en cómic de 128 páginas firmada por Agustin Comotto. Quien prefiera una biografía extensa solo en prosa encontrará aquí un formato gráfico y breve.",
+      "texto": "La trayectoria de Lenin interesa a lectores de biografías gráficas y de historia de las revoluciones políticas. Agustin Comotto reconstruye cómo el dirigente interpretó los acontecimientos de su época y participó en la creación del primer Estado socialista. La narración relaciona sus decisiones personales con una transformación política de alcance internacional.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La formación del primer Estado socialista se examina a través de la vida de Lenin y de su concepción de la acción política. El relato presenta la historia como resultado de decisiones humanas capaces de transformar las instituciones. Agustin Comotto utiliza la trayectoria del protagonista para explicar el surgimiento de una nueva organización del poder.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, la edición de Nórdica Libros protege sus 128 páginas para conservar el álbum, releerlo o regalarlo. En Kindle se lleva Lenin: El hombre que cambió el mundo (Coedición con Capitán Swing) en el móvil o en un lector sin cargar el tomo. Quien valore verlo impreso tiene la primera opción; quien lea en pantalla, la segunda.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación cercana es Los días, de Agustin Comotto, por compartir autoría. Este volumen, en cambio, se centra en Lenin: El hombre que cambió el mundo (Coedición con Capitán Swing).",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis también reconstruye una figura histórica mediante el trabajo gráfico de Agustin Comotto, pero se concentra en la arquitectura y su relación con la ciudad. Lenin estudia una trayectoria política vinculada a la creación del primer Estado socialista. Ambos utilizan una biografía individual para explicar transformaciones que exceden la vida del protagonista.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788467986013"
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faafd1804bf035a6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fd0cbe062dae48f9",
+  "origen": "copilot-web"
 }

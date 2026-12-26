@@ -4,29 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Deterioro leve y nivel amarillo definen este Vol. II de Javier Guillem Saiz y Enrique Rubio Polo Sl. La estimulación cognitiva para adultos se gradúa aquí por ese deterioro leve indicado en el título.",
+      "texto": "Adultos con deterioro cognitivo leve trabajan memoria, atención, lenguaje y funciones ejecutivas en actividades progresivas. Nivel amarillo GDS 3 sirve en casa o con apoyo profesional.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Rubio edita Habilidades mentales RUBIO | Nivel amarillo. Deterioro leve Vol. II | Estimulación cognitiva para adultos: 2 en tapa blanda. Consta de 48 páginas en castellano.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Habilidades mentales RUBIO | Nivel rojo. Deterioro moderado. Vol. II | Estimulación cognitiva para adultos: 2 es el paralelo en nivel rojo y deterioro moderado. Frente a ese grado, este cuaderno se queda en nivel amarillo y deterioro leve.",
+      "texto": "Habilidades mentales RUBIO | Nivel rojo adapta propuestas accesibles a GDS 4 y 5. El nivel amarillo apoya específicamente deterioro leve GDS 3 con cuaderno de 48 páginas y actividades progresivas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788410418592"
@@ -35,6 +26,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ed79849fdb123ec",
+  "encargo": 2,
+  "fuente_hash": "79659676645c30f7",
   "origen": "meta-web"
 }

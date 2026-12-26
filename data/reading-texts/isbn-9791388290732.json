@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alberto Moreno firma Cuarteto inacabado, una narrativa juvenil de Platero CoolBooks. El cuarteto inacabado del título y sus 226 páginas marcan una lectura juvenil de extensión media. Está escrita en castellano.",
+      "texto": "Desde los 16 años, Juan Estremera y su violín interesan a lectores de historias de música y ambición en Madrid. Bruno, Vicky y Selena completan el cuarteto que reconstruye una obra de Salvador Puga.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero CoolBooks edita Cuarteto inacabado, de Alberto Moreno, en encuadernación blanda con 226 páginas. La edición en castellano lleva ISBN 9791388290732 y fecha 2026-11-11. No consta Kindle ni encuadernación dura entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es 16 años para una novela de 226 páginas entre conservatorios y escenarios. Deseo, heridas, conflictos políticos y familiares y un equilibrio frágil entre los cuatro músicos marcan el tono.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reconstruir una pieza incompleta de Salvador Puga estrecha y complica los vínculos de Juan, Bruno, Vicky y Selena. Bruno investiga un amor pasado marcado por conflictos políticos y familiares mientras los ensayos avanzan.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Retroverso. Bajo las lunas de mongo (Flash gordon), de Alberto Moreno, comparte autor con Cuarteto inacabado. Aquel título apunta a lunas, mientras este se anuncia como cuarteto inacabado.",
+      "texto": "Retroverso. Bajo las lunas de mongo traslada a Alberto Moreno a un cataclismo a treinta años luz de la Tierra. Cómo llamarte amor 2. En susurros cierra una bilogía de Alina Not, frente a este cuarteto que investiga a Salvador Puga.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388074394"
+        "isbn-9791388074394",
+        "isbn-9788408292296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa40e720fb213804",
+  "encargo": 2,
+  "fuente_hash": "10bcd50583310e21",
   "origen": "meta-web"
 }

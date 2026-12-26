@@ -4,48 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 04 de Evangelion Anima (novela), de khara, así que presupone seguir esa serie. Su conflicto gira en torno a la Lanza de Longinus y a una Tierra estrangulada frente a una Luna expandida.",
+      "texto": "Lectores de Evangelion Anima llegan al nº 04, cierre de una saga de 4 novelas. khara pone el futuro del mundo en el poder de la Lanza de Longinus, con la Tierra estrangulada y la Luna expandida.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "14 años es la edad recomendada para el nº 04 de Evangelion Anima, cierre de saga de 4 en manga seinen. Calamidades de la Lanza de Longinus estrangulan la Tierra, la Luna se expande y el poder de la lanza decide el futuro del mundo en 296 páginas.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ciencia ficción centrada en una catástrofe planetaria: las calamidades de la Lanza de Longinus afectan a la Tierra mientras la Luna se expande. El destino del mundo depende del poder de esa lanza, sin un caso cerrado por entrega.",
+      "texto": "Tierra y Luna se mueven en direcciones opuestas bajo las calamidades de la Lanza. La novela cierra la línea Anima con una amenaza planetaria, no con un episodio suelto de instituto o combate menor.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo publica en rústica con solapas, con 296 páginas. No consta otra opción entre los formatos disponibles para este n.º 04.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Evangelion Anima (Novela) 03 (Manga novela) es la entrega anterior de khara y comparte serie y formato de novela. Gintama nº 11/26, de Hideaki Sorachi, se sitúa en Edo desde la comedia, lejos del conflicto Tierra-Luna de la Lanza de Longinus.",
+      "texto": "Evangelion Anima (Novela) 03 es la tercera entrega y precede directamente a este cierre. Gintama nº 11/26 cambia a comedia irreverente en Edo; aquí manda el cataclismo de Longinus.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387920333",
         "isbn-9791388100383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ea0174f316d5436",
+  "encargo": 2,
+  "fuente_hash": "1372d7624a6b4275",
   "origen": "meta-web"
 }

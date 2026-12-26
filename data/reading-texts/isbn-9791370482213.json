@@ -1,34 +1,26 @@
 {
   "id": "isbn-9791370482213",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jujutsu Kaisen | Colección Manganime interesa a lectores de aventuras y cómic que buscan contenidos relacionados con Jujutsu Kaisen. La obra pertenece a Colección Manganime y está firmada por RBA Coleccionables España. Su clasificación editorial la vincula con el cómic, la novela gráfica y las aventuras.",
+      "texto": "Para aficionados al manga sobrenatural interesados en la construcción del universo de Gege Akutami. El estudio recorre las experiencias de Itadori Yuji y sus compañeros para examinar el origen de las maldiciones y las consecuencias personales de enfrentarse a ellas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Jujutsu Kaisen | Colección Manganime se presenta en tapa dura, con 144 páginas. RBA Coleccionables publica esta edición en castellano, con fecha editorial de 2026-07-29. El volumen pertenece a Colección Manganime y está dedicado a Jujutsu Kaisen.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El miedo humano, convertido en origen de las amenazas sobrenaturales, permite analizar la dimensión trágica de la serie. El volumen relaciona las pérdidas sufridas por los personajes con sus vínculos de amistad y con una concepción del heroísmo marcada por el sacrificio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia | Colección Manganime: XVIII comparte con Jujutsu Kaisen | Colección Manganime su vinculación con las aventuras y el cómic dentro de Colección Manganime. La diferencia está en la obra protagonista de cada volumen: My Hero Academia en uno y Jujutsu Kaisen en el otro. El título de My Hero Academia incorpora la identificación XVIII.",
+      "texto": "My Hero Academia | Colección Manganime: XVIII comparte el estudio del heroísmo mediante la amistad y las renuncias personales. Jujutsu Kaisen aborda esas cuestiones desde una perspectiva más vinculada al terror sobrenatural, donde las maldiciones y las consecuencias de los enfrentamientos condicionan a sus protagonistas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d58f44f3a062e47e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6ca9232a6d1ce7a7",
+  "origen": "chatgpt-web"
 }

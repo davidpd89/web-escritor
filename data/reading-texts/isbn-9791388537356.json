@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marco, bombero, y Javier, maestro, se conocen en una excursión escolar y forman familia con Magdalena y Fernanda. Martín y Analía completan una historia de 40 páginas sobre amor y compromiso.",
+      "texto": "De 7 a 14 años, conviene a hogares y aulas que buscan historias sobre distintos modelos de familia y acuerdos de crianza. Javier Ramírez Jiménez y Marco Antonio Ruiz Gómez articulan el hogar de Martín y Analía con Marco, Javier, Magdalena y Fernanda.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cubre de 7 a 14 años en 40 páginas de tapa dura, 17 × 24 cm y 309 g, editado el 14 de diciembre de 2026 con ilustraciones de Silvia Fernández. Su brevedad permite abrir debate tras una sola lectura.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viaje mágico de Pol: 0 (Mevés), de Jose Moreno Coca, parte de un niño nacido de un deseo y de un amor que cruza océanos. El amor que tejió nuestra familia: 0 (Mevés) narra a Marco y Javier hasta ser padres de Martín y Analía.",
+      "texto": "Se aparta de La historia de todas las historias por su anclaje doméstico y no bíblico, pero comparte la vocación de transmitir valores en clave accesible. Frente a Azuri, traslada la pregunta por el pertenecer a la construcción cotidiana de un hogar.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388537738"
+        "isbn-9788427151062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "072238690123c7bb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c8745c81f21b062d",
+  "origen": "gemini-web"
 }

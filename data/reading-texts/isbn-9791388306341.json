@@ -4,45 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bolsa Fiódor Dostoievski, firmada por Agustin Comotto, figura en Ocio y aficiones con la referencia a Fiódor Dostoievski en su título. La editorial la vincula a cómic y novela gráfica en su descripción de catálogo.",
+      "texto": "La bolsa dedicada a Fiódor Dostoievski está pensada para lectores interesados en objetos ilustrados de temática literaria. Forma parte de la Serie Comotto, una colección de bolsas de tela que homenajea a distintos escritores. La referencia a Noches blancas identifica la obra asociada al autor representado, mientras Agustín Comotto firma la ilustración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Registrada con el ISBN 9791388306341, la ficha de Bolsa Fiódor Dostoievski figura con 1 página y encuadernación en tapa blanda. Nórdica Libros la publica en español (Tapa blanda · Nórdica Libros) con fecha del 2026-09-28, sin edición digital ni en tapa dura. Ese dato de 1 página conviene tenerlo en cuenta antes de comprar si se espera un volumen extenso.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Los días, de Agustin Comotto: Los días, de Agustin Comotto, este registro de Agustin Comotto se presenta como una pieza de 1 página centrada en la figura de Fiódor Dostoievski. Con Gaudí. La Sagrada Familia y el éxtasis, de Salva Rubio, Agustin Comotto: Gaudí. comparte autoría parcial, pero no el formato breve de una sola página.",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis comparte la intervención gráfica de Agustin Comotto, pero desarrolla una narración sobre el arquitecto y su relación con la ciudad. Bolsa Fiódor Dostoievski utiliza la ilustración como homenaje literario en un objeto de tela. Ambas piezas relacionan dibujo y figuras culturales, aunque una es un libro y la otra un accesorio.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
+        "otros_papeles",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387969332",
-        "isbn-9788467986013"
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e5424ae41fd0806",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5c8dc70b4c86df0e",
+  "origen": "copilot-web"
 }

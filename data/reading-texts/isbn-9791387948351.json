@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 8 a 11 años, Tiara llega a los Golazos perseguida por la maldición de la trenza negra. Todas las páginas llevan ilustración en color y diálogos en bocadillos de cómic.",
+      "texto": "Cuarto de cuatro para niños desde los 7 años que leen fútbol con bocadillos de cómic. Los Golazos quieren fichar a Tiara, jugadora perseguida por la maldición de la trenza negra, y temen contagiarse.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años según ficha y de 8 a 11 en la recomendación editorial, con 140 páginas ilustradas en color. Diálogos en bocadillos y escenas de partido reparten el texto para lectores que se cansan de prosa seguida.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Titanes del Fútbol. El misterio del vestuario prohibido: Libro 7 (LITERATURA INFANTIL - Narrativa infantil), de J. R. Barat, también junta fútbol infantil y misterio. En Golazos, una piedra con mensaje acaba dentro de Priscilla, el sapo vinculado a la abuela de Álex, mientras Tiara carga con su trenza negra.",
+      "texto": "Los Titanes del Fútbol. El misterio del vestuario prohibido también busca risa futbolera en serie avanzada. 444 chistes de fútbol para marcar gol es recopilatorio de chistes; Golazos cuenta partido y maldición.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388346101"
+        "isbn-9791388346101",
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b743282d6f0fe0e",
+  "encargo": 2,
+  "fuente_hash": "b747bd5d9880bc13",
   "origen": "meta-web"
 }

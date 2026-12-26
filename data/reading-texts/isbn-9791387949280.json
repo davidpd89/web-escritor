@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que quieran empezar una trilogía, pues el título lo identifica como el n.º 1 de Trilogía Esprithean. Quien busque una historia cerrada en un solo volumen encontrará aquí una lectura que continúa en otros libros.",
+      "texto": "Inicio de la Trilogía Esprithean, a partir de 16 años, para lectoras de enemies to lovers con poder oculto. Fia Riftborne evita a la Guardia de Sídhe hasta que un recado desata lo que escondía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Riftborne (Trilogía Esprithean 1) (Sin límites) aguanta mejor la relectura y el regalo con sus 472 páginas. Al ser el único formato disponible, la elección se centra en esta edición de Alfaguara.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 16 años, con amenaza de ejecución si Fia rechaza unirse a la Guardia de Sídhe. Su caos interior puede destruir lo que ama y la atracción por Laryk Ashford crece en ese cerco.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Décadas tras una rebelión en la isla de Sídhe, sobrevivir era pasar inadvertida. El ultimátum de Laryk Ashford convierte a Fia en posible arma de quienes le arrebataron todo, y esa coacción alimenta el romance lento.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Duskbound (Trilogía Esprithean 2) (Sin límites), de Parker Lennox, Bree Grenwich comparte autores y trilogía con Riftborne (Trilogía Esprithean 1) (Sin límites), aunque es la segunda entrega y no el inicio. The Ascended (Serie Aesymarean 1) (Sin límites), de Parker Lennox, Bree Grenwich se diferencia por abrir otra serie de los mismos autores.",
+      "texto": "Duskbound sigue a Fia ya capturada y obligada a elegir bando tras conocer verdades sobre los Sídhe. The Ascended también oculta un don, el de Thais con luz estelar, pero lo lleva a pruebas divinas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387949198",
@@ -38,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e11d27686a6618dd",
+  "encargo": 2,
+  "fuente_hash": "59121ce4a68e3b4e",
   "origen": "meta-web"
 }

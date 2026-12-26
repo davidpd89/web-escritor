@@ -1,47 +1,36 @@
 {
   "id": "isbn-9789566402756",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A siete años de ti (Chi) distingue con (Chi) esta presentación de Ashley Poston, de 320 páginas. Titania lo clasifica en romance, con fecha 2026-10-01 en castellano. El título mantiene los siete años de distancia entre el yo y el ti.",
+      "texto": "El romance de Clementine interesa a lectores de historias sentimentales con elementos mágicos y procesos de duelo. Tras perder a su tía, conoce a un hombre en el apartamento heredado y descubre que ambos viven separados por siete años. La posibilidad de enamorarse entra en conflicto con su miedo a sufrir otra pérdida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Titania presenta A siete años de ti (Chi) en tapa blanda de 320 páginas. La fecha recogida es 2026-10-01 y el idioma, castellano. No hay Kindle ni audiolibro entre los formatos disponibles de esta presentación.",
+      "modulo": "encaje_documentado",
+      "texto": "El apartamento de la tía de Clementine funciona como un punto de encuentro entre dos momentos separados por siete años. Allí conoce a un desconocido que despierta sentimientos que había intentado evitar desde su pérdida familiar. La novela utiliza la alteración temporal para examinar el duelo, la vulnerabilidad y las decisiones afectivas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor ha muerto (Best Seller | Ficción), de Ashley Poston, declara muerto el amor frente a los siete años de A siete años de ti (Chi). El jardín de algún día, de Ashley Poston, cambia esa distancia por un jardín futuro.",
+      "texto": "Un amor de novela y A siete años de ti combinan relaciones sentimentales con situaciones que alteran las expectativas de sus protagonistas. Eileen Merriweather disfruta de las historias con finales felices; Clementine conoce a un hombre que vive siete años antes que ella. La segunda introduce un desfase temporal que complica una relación nacida durante el duelo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410391598",
-        "isbn-9788466375610"
+        "isbn-9788410391208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4214d4e964ae77e3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f811b2144cef831c",
+  "origen": "copilot-web"
 }

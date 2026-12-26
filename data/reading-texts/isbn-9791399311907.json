@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Tarín sitúa Esperanza en París dentro de El legado del tiempo, entre novela histórica y misterio, con 409 páginas. El título lo identifica como el n.º 1, así que París marca el arranque de esa serie para quien la empieza.",
+      "texto": "Esperanza en París inicia El legado del tiempo con una historia de espionaje y amor durante la ocupación alemana de la capital francesa. Interesa a lectores de novela histórica que buscan una protagonista civil implicada progresivamente en operaciones clandestinas. Esperanza es una española que toca el piano en un café parisino hasta que un mensaje altera su situación.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lacruz Editorial da a elegir tapa dura, tapa blanda o Kindle en Esperanza en París: 1 (El legado del tiempo), de Miguel Tarín. La referencia impresa es de 409 páginas en castellano, extensión larga para decidir encuadernación o pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "La entrada de las tropas alemanas en París el 14 de junio de 1940 establece el marco de peligro que rodea a Esperanza. Su vida como pianista se complica cuando una nota y un desconocido la acercan a actividades de espionaje. La novela combina decisiones sentimentales, secretos y riesgos políticos, con consecuencias que la saga plantea prolongar entre generaciones.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El prisionero de la planta 15 y Esperanza en París comparten una intriga que se desarrolla alrededor de personajes marcados por circunstancias desconocidas o dolorosas. La primera parte de una desaparición y de un hombre sin pasado; la segunda sitúa a una española en el París ocupado de 1940, donde una nota la introduce en el espionaje. El conflicto histórico y el romance distinguen la novela de Miguel Tarín.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410641419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dca5e0b84f479d1a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d7947c8cc285245b",
+  "origen": "copilot-web"
 }

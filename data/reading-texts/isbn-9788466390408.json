@@ -4,51 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adultos atraídos por el drama bélico en el mar encuentran en La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos) un relato de aventuras náuticas ambientado en abril de 1937. Arturo Pérez-Reverte sitúa el conflicto en un triángulo en el Egeo alrededor de Miguel Jordán Kyriazis y el matrimonio del barón Katelios. Quien busque historias alejadas de la Guerra Civil española o del espionaje naval tiene aquí un foco muy acotado.",
+      "texto": "Seguidores de Arturo Pérez-Reverte en clave náutica hallarán a Miguel Jordán Kyriazis en el Egeo en abril de 1937. Debe atacar el tráfico soviético que ayuda a la República.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina acción en el mar Egeo con intriga sentimental durante la Guerra Civil española, según las rutas de aventuras náuticas y militar y bélica. El marino mercante Miguel Jordán Kyriazis actúa por encargo del bando sublevado contra el tráfico naval procedente de la Unión Soviética. En sus 416 páginas, el tono cruza el combate clandestino con la tensión doméstica de una isla.",
+      "texto": "La misión clandestina se cruza con un triángulo turbio en una isla base: el barón Katelios y su esposa, deseosa de escapar. Mar, guerra civil y deseo comparten la misma costa.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta tirada de Penguin Bolsillo lleva el reclamo de edición limitada vinculada a la Guerra Civil española y al corsario Miguel Jordán Kyriazis, con fecha de publicación prevista el 2027-01-07. El sello reúne en 416 páginas la campaña de bolsillo bajo el título La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos). Frente a otras entregas de la obra del autor en el catálogo, conserva el ISBN 9788466390408 y el formato impreso de bolsillo.",
+      "texto": "Penguin Bolsillo la ofrece en edición limitada de bolsillo, con 416 páginas y también en Kindle y audiolibro. Es la opción manejable para llevar el Egeo de 1937 en el abrigo.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "isbn13",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El capitán Alatriste: (edición pack con: El capitán Alatriste | Limpieza de sangre | El sol de Breda |: 26200 (Best Seller | Ficción), de Arturo Pérez-Reverte, comparte el pulso de aventuras y el protagonismo de Arturo Pérez-Reverte, pero traslada la acción al mar Egeo de abril de 1937. Con El capitán Blood (Zenda-Edhasa), de Rafael Sabatini, Arturo Pérez-Reverte coincide en el motivo marítimo, aunque aquí el encargo naval se entrelaza con un triángulo en una isla del Egeo.",
+      "texto": "El capitán Blood escapa tras ser vendido como esclavo en las colonias caribeñas, acusado injustamente de traición. Jordán no huye: opera encubierto desde una isla y queda atrapado entre Katelios y su mujer.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466356732",
         "isbn-9788435055703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "fadc7621a385a186",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

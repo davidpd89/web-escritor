@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Queronea, de Francisco Martínez-García, encaja con quien busca novela histórica en castellano y prefiere una lectura de extensión media. Sus 276 páginas lo alejan de quien busca un relato breve o una novela muy extensa.",
+      "texto": "Queronea interesa a lectores de novela histórica narrada desde la experiencia íntima de un combatiente derrotado. Francisco Martínez-García sitúa la historia en 338 a. C., durante el enfrentamiento entre las ciudades griegas y Macedonia. La voz de Telaximandros, superviviente del Batallón Sagrado de Tebas, relaciona el amor, la pérdida y el exilio con la destrucción de su mundo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Terra Ignota Ediciones, publicada el 2026-10-01 en castellano, así que la decisión no es entre formatos sino entre comprarlo o no. Sus 276 páginas lo sitúan como una novela histórica de extensión media, cómoda de sostener en sesiones largas y de llevar en una bolsa. Quien busque tapa dura, Kindle o audiolibro no lo encontrará en esta edición.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "categorias",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Telaximandros reconstruye en primera persona su pertenencia al Batallón Sagrado de Tebas y las consecuencias de sobrevivir a su aniquilación. La derrota ante las fuerzas de Filipo II y Alejandro lo conduce al exilio en Eubea, donde su pasado sigue amenazándolo. La novela combina memoria personal, vínculos amorosos y conflicto militar desde la perspectiva de quien ha perdido su comunidad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, Queronea comparte el interés por el pasado, aunque parte de otro autor y de otro planteamiento. Quien busque otra mirada histórica dentro del catálogo puede comparar ambos por época y enfoque antes de elegir.",
+      "texto": "La reina de Tánger también relaciona la supervivencia con la necesidad de ocultar aspectos de la propia vida, aunque parte de una protagonista obligada a mentir. Esperanza en París sitúa su historia en otro contexto de conflicto, la capital francesa de junio de 1940. Queronea retrocede al año 338 a. C. y utiliza la voz de un soldado vencido para examinar el amor y el desarraigo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387643850"
+        "isbn-9788408332220",
+        "isbn-9791399311907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cbfa19e071e07a7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b44760fdcf917cca",
+  "origen": "copilot-web"
 }

@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hannah Grace firma una comedia romántica contemporánea clasificada también en Vacaciones y festividades. Sus 432 páginas la sitúan junto a sus novelas de Maple Hills para quien sigue a la autora en romance actual.",
+      "texto": "Para lectores adultos que disfrutan de las comedias románticas navideñas con protagonistas inicialmente enfrentados. La disputa por el diseño de una muñeca añade un conflicto profesional al acercamiento sentimental entre Clara Davenport y Jack Kelly, dentro de una pequeña comunidad.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas",
-        "afines_catalogo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una acusación de plagio enfrenta a una empresa familiar de juguetes con un fabricante independiente. La necesidad de recuperar la confianza de los habitantes de Fraser Falls obliga a Clara a reconsiderar sus prioridades profesionales y su relación con Jack.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica en libro de bolsillo esta novela de Hannah Grace con fecha editorial de 2026-10-01. Consta como edición limitada · Black Friday dentro de la campaña Black Friday.",
+      "texto": "Gema Pereira Silvestre y Marta Carrascosa Cano firman la traducción castellana de esta comedia romántica. La edición limitada de Black Friday presenta la novela en formato de bolsillo, con una extensión de 432 páginas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "traduccion",
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) se apoya en el hockey y el patinaje, mientras esta novela se clasifica como comedia romántica de vacaciones y festividades. A mil por hora, de Hannah Grace, cambia ese marco por un piloto de F1.",
+      "texto": "Saltan chispas · edición limitada comparte el desarrollo de una relación amorosa entre protagonistas con antecedentes personales complicados. El romance entre los monitores de campamento parte de un reencuentro íntimo, mientras que Cuando caiga la nieve enfrenta a sus protagonistas por la apropiación del diseño de un juguete.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788413145761",
-        "isbn-9788466683449"
+        "isbn-9788466394185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f239ba6a79a5eb48",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9daa3361082f3ccb",
+  "origen": "chatgpt-web"
 }

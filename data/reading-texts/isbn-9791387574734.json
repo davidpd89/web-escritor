@@ -4,39 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Colgada (NEFELIBATA) una historia de Misterio y thriller de Asako Yuzuki publicada por Duomo Ediciones. No encaja con quien evita el thriller y prefiere narrativa contemporánea sin intriga criminal.",
+      "texto": "Quien lee novela japonesa contemporánea sobre soledad seguirá a Eriko, empleada en productos marinos y sin amistades verdaderas. Su fascinación por la bloguera Shôko pasa de seguirla en línea a una relación posesiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Colgada (NEFELIBATA) está en Tapa blanda y suma 416 páginas, volumen con cuerpo para leer en casa. Al ser el único formato disponible, concentra la lectura continuada y el préstamo.",
+      "modulo": "encaje_documentado",
+      "texto": "Eriko tiene apartamento impoluto y trabajo prometedor, mientras Shôko publica comidas preparadas y una casa desordenada. Ese contraste alimenta una amistad que se descontrola cuando Eriko teme perder a quien por fin la mira.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Mantequilla (Historias de hoy), de la misma Asako Yuzuki, comparte autora y sello cercano, pero Colgada (NEFELIBATA) se encuadra en misterio y thriller. Frente a Mantequilla (Novela), que sitúa la acción en un centro de detención con una chef gourmet, mantiene la autoría y cambia caso y escenario.",
+      "texto": "Mantequilla también une comida, obsesión y feminidad en Japón, pero parte de Manako Kajii detenida en Tokio. Colgada no gira en torno a asesinatos, sino a Eriko aferrándose a Shôko como primera amiga.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387869489",
-        "isbn-9791388279690"
+        "isbn-9791387869489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37ccaa285d29e398",
+  "encargo": 2,
+  "fuente_hash": "e0308d0a3c3150e4",
   "origen": "meta-web"
 }

@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de cómics que buscan reflexiones ligeras sobre comunicación y relaciones, presentes en la narrativa de Ella Frances Sanders. No encaja con quien busque información técnica estricta o guías de referencia pura, dado su formato gráfico.",
+      "texto": "Dos libros de Ella Frances Sanders reunidos en un estuche permiten explorar palabras y expresiones sin traducción literal al castellano. El conjunto interesa a lectores de divulgación lingüística que quieran conocer cómo distintas culturas nombran emociones y situaciones cotidianas. Incluye ilustraciones y explicaciones de términos, refranes y frases hechas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El estuche reúne Lost in Translation y Lost in Translation Again en una presentación conjunta de tapa blanda. El primer volumen recoge palabras individuales de distintas lenguas; el segundo añade 52 expresiones entre dichos y proverbios, con sus equivalencias castellanas. Las ilustraciones de Ella Frances Sanders acompañan ambos recorridos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "formatos_disponibles",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La dificultad de traducir ciertos significados culturales articula los dos volúmenes del estuche. Ella Frances Sanders pasa de las palabras que nombran emociones o costumbres a las expresiones populares cuyo sentido no se deduce literalmente. Las transcripciones, las equivalencias castellanas y los dibujos permiten observar cómo cada lengua organiza experiencias compartidas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se empareja con «Lost in translation», de Ella Frances Sanders, manteniendo la misma autora y temática introspectiva en formato cómic. A diferencia de «Lost in translation AGAIN», donde el título ya indica una secuela directa, este estuche agrupa obras previas sin esa continuidad explícita en el nombre.",
+      "texto": "Lost in translation se ocupa de palabras individuales vinculadas a experiencias humanas difíciles de nombrar. Lost in translation AGAIN amplía ese planteamiento hacia los proverbios y las frases hechas de uso cotidiano. Estuche Lost in translation contiene los dos libros, por lo que permite seguir ambos tratamientos del lenguaje sin elegir un volumen independiente.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399205541",
@@ -26,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdd02052931dc6cc",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "encargo": 2,
+  "fuente_hash": "f2214114023be629",
+  "origen": "copilot-web"
 }

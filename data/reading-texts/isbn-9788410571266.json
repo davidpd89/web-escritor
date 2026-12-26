@@ -1,31 +1,36 @@
 {
   "id": "isbn-9788410571266",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monkey Island. La gran aventura gráfica: XIV (Videojuegos legendarios) interesa a lectores que buscan conocer Monkey Island desde su condición de aventura gráfica. El título destaca esta modalidad de videojuego y lo identifica como el n.º XIV de Videojuegos legendarios. RBA Coleccionables España firma la obra.",
+      "texto": "Los aficionados a las aventuras gráficas encontrarán un recorrido por la creación y evolución de Monkey Island. El estudio recupera las peripecias de Guybrush Threepwood y examina la importancia de los diálogos humorísticos y los rompecabezas en la identidad de la saga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Monkey Island. La gran aventura gráfica: XIV (Videojuegos legendarios) tiene 152 páginas en tapa dura. RBA Coleccionables publica esta edición en castellano, con fecha editorial de 2026-06-30. El volumen conserva la identificación XIV dentro de Videojuegos legendarios.",
+      "modulo": "contenido_y_uso",
+      "texto": "El volumen reúne información sobre los protagonistas, los escenarios y las decisiones creativas que dieron forma a los videojuegos. Su recorrido desde las primeras entregas hasta la recuperación moderna de la serie permite conocer la evolución de su diseño narrativo y sus mecánicas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Elder Scrolls. Rol y mundos abiertos amplía el recorrido por diferentes formas de construir aventuras interactivas. Frente al interés de aquel título por el rol y la exploración abierta, Monkey Island estudia una tradición de aventuras gráficas basada en diálogos, humor y resolución de enigmas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410572577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e41d0225b7e62a44",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "985d6324d00c7a0e",
+  "origen": "chatgpt-web"
 }

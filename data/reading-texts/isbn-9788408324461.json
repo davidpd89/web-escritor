@@ -4,56 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "440 páginas de fantasía y romance juvenil firma Natalia Torvisco en En el corazón del monstruo: Edición con cantos tintados (Ficción). Crossbooks la clasifica también como Romantasy, dato que precisa el cruce entre mundo fantástico y relación amorosa.",
+      "texto": "Desde los 16 años, En el corazón del monstruo interesa a lectores de romantasy gótica con relaciones prohibidas y alquimia. Marshel Allen obtiene una oportunidad para estudiar en Golstadt, donde enseña el doctor Viktor Frank. La atracción entre alumna y profesor se desarrolla junto a experimentos relacionados con la muerte y secretos del laboratorio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los experimentos de alquimia de En el corazón del monstruo introducen cuestiones inquietantes sobre la muerte y los límites del conocimiento. La novela está recomendada desde los 16 años y presenta un ambiente académico sombrío, con prácticas consideradas heréticas. Su tratamiento de la ciencia y sus consecuencias aporta una dimensión moral al conflicto.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ambición académica de Marshel Allen impulsa una historia donde el conocimiento puede tener consecuencias peligrosas. Su acceso a Golstadt depende de una beca para estudiantes con pocos recursos, mientras Viktor Frank desarrolla investigaciones controvertidas. El conflicto enfrenta el deseo de aprender con las implicaciones éticas de alterar los límites de la muerte.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados y tapa dura distinguen esta presentación de Crossbooks frente a una edición corriente en castellano. Son 440 páginas con fecha editorial 2026-10-14 y la mención (Ficción) en el propio título.",
+      "texto": "Los cantos tintados distinguen esta presentación de En el corazón del monstruo, publicada en tapa dura. Sus 440 páginas contienen una historia de alquimia y romance oscuro ambientada en la escuela Golstadt. La edición conserva el protagonismo de Marshel Allen y las investigaciones del doctor Viktor Frank.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Crossbooks reserva la tapa dura con cantos tintados a las 440 páginas de En el corazón del monstruo: Edición con cantos tintados (Ficción), ISBN 9788408324461. Kindle ofrece la novela juvenil de fantasía y romance de Natalia Torvisco sin ese acabado en los cantos. No consta audiolibro y la fecha editorial impresa es 2026-10-14.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Piedra y oscuridad: Edición limitada a precio especial (Colección Especial), también de Natalia Torvisco, se presenta en libro de bolsillo frente a los cantos tintados de En el corazón del monstruo. Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción), de Rachel Schneider, comparte ese acabado pero cambia de autora.",
+      "texto": "Piedra y oscuridad y En el corazón del monstruo comparten el romance fantástico construido alrededor de secretos y relaciones conflictivas. La primera incorpora una trama de venganza, mientras la segunda sitúa la atracción prohibida en una escuela de alquimia. Natalia Torvisco utiliza los experimentos de Viktor Frank para añadir cuestiones sobre la muerte y los límites científicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408326991",
-        "isbn-9788408322832"
+        "isbn-9788408326991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05f54dcaf8de19ec",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b357aed0d0bc22e",
+  "origen": "copilot-web"
 }

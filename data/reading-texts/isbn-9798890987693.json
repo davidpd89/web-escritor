@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "320 páginas de Vintage Espanol forman La Magnífica Miss Malone / The Mighty Miss Malone, de Christopher Paul Curtis. La editorial lo incluye en historia, novela histórica e infantil.",
+      "texto": "A partir de los 10 años, La Magnífica Miss Malone interesa a lectores de historias familiares ambientadas en épocas difíciles. La inteligencia de Deza contrasta con las oportunidades que la Gran Depresión niega a su familia en Indiana. El viaje hacia Michigan permite conocer las consecuencias de la pobreza y la discriminación racial desde una mirada infantil.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 10 años, las 320 páginas de La Magnífica Miss Malone desarrollan una historia de separación familiar durante la Gran Depresión. El recorrido de Deza por los campamentos de Hooverville introduce el desempleo, la precariedad y las dificultades de las familias negras estadounidenses. La extensión permite seguir estos conflictos a lo largo de un viaje familiar.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Me llamo Bud, no Buddy (Novela gráfica) / Bud, Not Buddy (Graphic Novel), de Christopher Paul Curtis, comparte autor y es novela gráfica a todo color. La Magnífica Miss Malone / The Mighty Miss Malone consta como novela histórica infantil en 320 páginas.",
+      "texto": "La aprendiz de Botticelli comparte con La Magnífica Miss Malone el protagonismo de una niña cuyo talento choca con las limitaciones de su entorno. La historia de Deza sitúa esos obstáculos en la pobreza de la Gran Depresión y desarrolla una búsqueda familiar entre Indiana y Michigan. La otra obra presenta ese conflicto mediante una novela gráfica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798890989734"
+        "isbn-9791387664992"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bb27e2e81a8d86b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "04bd068cc6e8e588",
+  "origen": "copilot-web"
 }

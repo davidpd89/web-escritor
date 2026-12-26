@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ogro. Acto 01, de Jean Dufaux y Juan Luis Landa, se presenta como cómic o novela gráfica. El título identifica la entrega como Acto 01, una referencia útil para quienes buscan el comienzo de una narración organizada en actos. Su clasificación incluye también la novela histórica.",
+      "texto": "El ogro. Acto 01 interesa a lectores de cómic histórico oscuro que buscan una intriga criminal en plena guerra medieval. Jean Dufaux y Juan Luis Landa sitúan la acción en 1427, cuando Francia sufre hambre, saqueos y enfrentamientos militares. Un asesino de mujeres y niñas aprovecha el caos hasta encontrarse con Juana de Arco, figura que introduce un giro en su trayectoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La guerra de los Cien Años proporciona el escenario de una historia donde la violencia colectiva permite actuar a un asesino conocido como el Ogro. Mientras Carlos VII organiza la resistencia desde Chinon, el criminal recorre territorios devastados sin ser detenido. La aparición de Juana de Arco establece un contraste entre la brutalidad del protagonista y una figura capaz de imponerle respeto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Yermo Ediciones publica El ogro. Acto 01 en tapa dura, con 112 páginas en castellano. Esta edición de Jean Dufaux y Juan Luis Landa tiene el ISBN 9791388029714 y corresponde al formato de encuadernación recogido para el volumen.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Murena nº 13 (BD - Autores Europeos), de Jean Dufaux, permite comparar El ogro. Acto 01 con otra obra del mismo guionista vinculada a la narrativa histórica. Murena nº 13 (BD - Autores Europeos) sitúa sus intrigas de poder y traición en época romana; El ogro. Acto 01 se identifica por su estructura en actos y la participación de Juan Luis Landa. La ambientación romana corresponde expresamente a Murena, no a El ogro.",
+      "texto": "Murena nº 13 también combina intrigas de poder y violencia en un contexto histórico, aunque se desarrolla en época romana. Vincent. Un santo En La Época De Los mosqueteros sitúa su historia en otro periodo de la monarquía francesa. El ogro. Acto 01 utiliza la guerra de los Cien Años como trasfondo de una persecución criminal que desemboca en el encuentro con Juana de Arco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387779788"
+        "isbn-9791387779788",
+        "isbn-9788467938142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba19b50773ffbd91",
+  "encargo": 2,
+  "fuente_hash": "fe7f08d02dbcf945",
   "origen": "copilot-web"
 }

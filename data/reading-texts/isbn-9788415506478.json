@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores juveniles interesados en el cómic y la novela gráfica encuentran aquí la tercera entrega, pues el título lo identifica como el n.º 3. Robert Alexander firma una obra pensada para quienes buscan misterio en formato ilustrado; no responde a lo que busca quien prefiere prosa extensa sin viñetas.",
+      "texto": "Bossier 03 cierra la primera aventura de Isa, Ana y Masako y requiere conocer los conflictos anteriores. Desde los 16 años, interesa a lectores de intrigas empresariales donde las alianzas personales condicionan la supervivencia de un negocio. El traslado a Miami, las revelaciones pendientes y la amenaza sobre Champagne Bossier convierten este volumen en el desenlace de la trama.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 180 páginas en tapa blanda se manejan con soltura para una lectura continuada en papel. Este volumen de Lateo Media resulta práctico para transportar en la mochila y completar la colección en estantería.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, el desenlace de Bossier introduce amenazas, traiciones y situaciones en las que las protagonistas temen por su supervivencia. Miami concentra buena parte del peligro, mientras la crisis de Champagne Bossier eleva las consecuencias de cada decisión. La tensión procede de la violencia potencial y de la pérdida de confianza entre personajes.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La crisis de Champagne Bossier alcanza su resolución mediante una trama de secretos revelados, acuerdos rotos y disputas de poder. Isa, Ana y Masako afrontan las consecuencias de sus decisiones anteriores, mientras Thibault adquiere un papel inesperado. El relato combina suspense empresarial y conflictos personales, con un desenlace que afecta al futuro de las tres protagonistas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bossier 01, que empiecen los juegos: 1 y Bossier 02, jugar para ganar: 2 comparten autoría con Robert Alexander y forman la misma serie de novelas gráficas. A diferencia de los dos primeros volúmenes, Bossier 03, basta de juegos: 3 avanza la continuidad como tercera entrega.",
+      "texto": "Bossier 01, que empiecen los juegos presenta a Isa, Ana y Masako y establece sus vínculos con el negocio familiar. Bossier 02, jugar para ganar agrava el conflicto mediante las deudas de Thibault y la enfermedad del padre de Isa. Esta tercera entrega traslada parte de la acción a Miami y convierte los secretos acumulados en decisiones que determinarán el futuro de Champagne Bossier.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788415506454",
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7eb46d470fe43c3e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "df8ff5a10ebebccf",
+  "origen": "copilot-web"
 }

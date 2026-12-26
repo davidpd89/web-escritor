@@ -33,7 +33,8 @@ import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
-from reading_sinopsis_idioma import codigo_lengua, idioma_de  # noqa: E402
+from reading_sinopsis_idioma import codigo_lengua, idioma_de, titulo_en_castellano  # noqa: E402
+from reparar_en_origen import fecha_publicacion_imposible  # noqa: E402
 from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from cerrojo_build_pesado import pid_vivo  # noqa: E402
@@ -793,7 +794,7 @@ def apply_ficha_completa(book, record, ficha, asins):
         # «Idioma» de la ficha de esta edición (23/12): si no es castellano se anota y la carga siguiente la retira a
         # borrador (reading_quarantine.repair_retire_otra_lengua, que también quita su página). Se conserva el libro.
         lengua = codigo_lengua(ficha.get('idioma'))
-        if lengua and lengua != 'es' and book.get('idioma') != lengua:
+        if lengua and lengua != 'es' and book.get('idioma') != lengua and not titulo_en_castellano(book.get('titulo'), lengua):
             book['idioma'] = lengua
             puestos.append('idioma')
         medidas = ficha.get('dimensiones_cm')
@@ -832,7 +833,9 @@ def apply_ficha_completa(book, record, ficha, asins):
         book['saga_amazon'] = {'nombre': serie.strip()}
         puestos.append('saga')
     fecha = ficha.get('fecha_publicacion')
-    if not book.get('fecha_publicacion') and isinstance(fecha, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha):
+    # 26/12: Amazon rellena con 1900-01-01, 2028-01-01 o 2105-07-17 lo que no sabe (13 libros); el contrato las rechaza.
+    if (not book.get('fecha_publicacion') and isinstance(fecha, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha)
+            and fecha != '1900-01-01' and not fecha_publicacion_imposible({'fecha_publicacion': fecha})):
         book['fecha_publicacion'] = fecha
         book.setdefault('anio_publicacion', int(fecha[:4]))
         book.pop('fecha_publicacion_parcial', None)

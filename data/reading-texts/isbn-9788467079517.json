@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan recuperar los clásicos del misterio de Agatha Christie tienen aquí una obra publicada dentro de Biblioteca Agatha Christie. Su clasificación editorial reúne el componente criminal y su condición de clásico literario.",
+      "texto": "Diez desconocidos aislados en una isla protagonizan un misterio para lectores de suspense con sospechosos encerrados. Agatha Christie utiliza una grabación acusatoria y una canción infantil para organizar una sucesión de muertes. La identidad del asesino permanece ligada a los secretos de los invitados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una invitación anónima reúne a diez personas en una mansión insular y una grabación revela acusaciones contra todas ellas. Tras el primer asesinato, la imposibilidad de confiar en los demás transforma la convivencia en una amenaza. La canción infantil funciona como pista para interpretar la secuencia criminal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen esta presentación especial de Editorial Espasa, publicada el 12 de noviembre de 2025. El volumen reúne 256 páginas en castellano y presenta una encuadernación en tapa dura.",
+      "texto": "La edición especial de Y no quedó ninguno incorpora cantos tintados y reserva la resolución del misterio en un sobre sellado al final del volumen. Este diseño permite leer la investigación sin acceder accidentalmente a su desenlace. La presentación en tapa dura está orientada a conservar la novela como edición de colección.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) comparte la vertiente de misterio de Agatha Christie, pero ofrece una selección de narraciones protagonizadas por Poirot. Y no quedó ninguno (Edición especial cantos tintados) (Biblioteca Agatha Christie) se presenta como un título clásico individual.",
+      "texto": "El asesinato de Roger Ackroyd también dispone de una edición con cantos tintados y solución guardada en un sobre sellado. Y no quedó ninguno añade un escenario insular y diez sospechosos sometidos a una amenaza común. El misterio de las siete esferas comparte el ambiente de reunión en una mansión, aunque comienza con una broma entre amigos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325680"
+        "isbn-9788467083934",
+        "isbn-9788467085082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0b111c6c9c434ff",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "65984a12cea7b135",
+  "origen": "copilot-web"
 }

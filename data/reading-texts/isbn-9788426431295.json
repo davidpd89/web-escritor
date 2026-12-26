@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia universal de la infamia (Narrativa), de Jorge Luis Borges, se sitúa en la narrativa literaria vinculada a los clásicos. La edición de Lumen tiene 128 páginas y está clasificada editorialmente entre la narrativa contemporánea y el ensayo, una combinación que interesa a quien busca la faceta narrativa del autor.",
+      "texto": "Interesa a lectores del Borges que falsea historias ajenas antes de animarse a cuentos propios. Ladrones, rufianes, piratas y traidores desfilan en 128 páginas citadas por Roberto Bolaño.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Historia universal de la infamia (Narrativa) y Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas) permiten acercarse a la narrativa de Jorge Luis Borges. La primera es una edición de Lumen de 128 páginas, mientras que la segunda se presenta como una edición especial conmemorativa. Son dos títulos diferentes del mismo autor, vinculados a su producción literaria.",
+      "modulo": "encaje_documentado",
+      "texto": "Lazarus Morell, Tom Castro, la viuda Ching saqueando en altamar y Kotsuké no Suké forman la galería infame. Hombre de la esquina rosada y Etcétera cierran entre relato celebrado y lecturas incontables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Jorge Luis Borges esencial junta poesía, cuentos completos e Inquisiciones de 1925. Historia universal de la infamia se queda en tergiversar vidas de infames y en el juego irresponsable de un tímido.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380850"
+        "isbn-9788466392297",
+        "isbn-9788466382557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd6f8ab4cc31c248",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3f72f1219948c8e7",
+  "origen": "meta-web"
 }

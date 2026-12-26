@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "160 páginas de biografías y memorias firma Mercedes Halfon en Seré tu espejo, publicado por Las afueras el 8 de marzo de 2027. Su brevedad lo sitúa como una memoria concentrada, frente a autobiografías de varios cientos de páginas.",
+      "texto": "Interesa a lectores de biografía breve, 160 páginas, que se acercan a Grete Stern desde sus fotografías y no desde una cronología exhaustiva. Mercedes Halfon pregunta qué muestran esas imágenes, qué ocultan y qué parte de su vida seguirá sin poder saberse.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial",
         "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda componen la edición de Las afueras en castellano. No hay Kindle ni audiolibro disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El secreto guardado por cada fotografía ordena la mirada sobre Grete Stern en solo 160 páginas. Vida y obra se cruzan entre lo que la imagen revela, lo que calla y aquello que ninguna lectura podrá cerrar del todo.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Efecto Cher presenta un relato mitómano de una diosa del pop, con Daniel María como autor. Rafael Moneo, construir las ideas se centra en un arquitecto y sus ideas, lejos del secreto fotográfico de Grete Stern.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399004670",
+        "isbn-9791387964177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ef1ed73aeb31584",
-  "origen": "meta-web"
+  "fuente_hash": "280f0bb9047f9769",
+  "origen": "meta-web",
+  "encargo": 2
 }

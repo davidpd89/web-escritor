@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados a la narrativa romántica clásica de Jane Austen pueden elegir este volumen para leer la novela por separado. Su publicación como edición especial con cantos tintados también responde al interés por coleccionar distintas presentaciones de la autora.",
+      "texto": "La relación entre Elizabeth Bennet y Fitzwilliam Darcy interesa a lectores de romance clásico con tensión sentimental contenida. La llegada de dos solteros adinerados a Longbourn altera las expectativas matrimoniales de las familias vecinas. Jane Austen utiliza bailes, visitas y diferencias de posición para examinar el peso del orgullo y las convenciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las hermanas Bennet viven en un entorno donde el matrimonio determina buena parte de sus oportunidades sociales. La aparición de Charles Bingley y Fitzwilliam Darcy introduce nuevas expectativas y rivalidades sentimentales. Elizabeth cuestiona las actitudes de Darcy mientras ambos deben enfrentarse a sus prejuicios dentro de una sociedad regida por la apariencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados y la encuadernación en tapa dura caracterizan esta presentación especial de Alianza Editorial. El volumen contiene 480 páginas en castellano y fue publicado el 17 de septiembre de 2026.",
+      "texto": "Orgullo y prejuicio se presenta en una edición especial de tapa dura con cantos tintados. Incluye la traducción de José Luis López Muñoz y las ilustraciones históricas de C. E. Brock. El volumen reúne 480 páginas y combina el texto de Jane Austen con una presentación ilustrada de época.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion",
+        "edicion",
+        "traduccion",
+        "otros_papeles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sentido y sensibilidad (edición especial con cantos pintados) (Campaña edición con cantos tintados) comparte el planteamiento de colección mediante la decoración de los cantos, aunque contiene una novela diferente. Estuche Jane Austen (Contiene: Orgullo y prejuicio | Sentido y sensibilidad) (Campaña edición con cantos tintados) reúne ambas obras en una misma presentación.",
+      "texto": "Cumbres Borrascosas comparte con Orgullo y prejuicio el conflicto entre sentimientos intensos y relaciones difíciles, aunque presenta un amor de carácter más destructivo. Orgullo y prejuicio desarrolla la atracción mediante convenciones sociales, malentendidos y contención. Estuche Jane Austen reúne esta novela con Sentido y sensibilidad para ampliar la lectura de sus conflictos matrimoniales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058311",
+        "isbn-9791370093044",
         "isbn-9788491058304",
-        "isbn-9788491057345",
-        "isbn-9788408305200"
+        "isbn-9788408305200",
+        "isbn-9788491058311"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6d7069a65c2e98c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2738b2e9dda843f3",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "716 páginas de meditaciones se detienen en los arcanos mayores del Tarot. Herder Editorial lo sitúa entre filosofía, religión y espiritualidad y ensayo, con una extensión que marca una lectura pausada por piezas.",
+      "texto": "Estudiosos de hermetismo cristiano dispuestos a 716 páginas hallarán meditaciones sobre arcanos mayores de taroco o tarot. Mística, gnosis y magia se leen con ciencias cabalísticas, alquimia y astrología en nueva edición castellana.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Símbolos de taroco o tarot se sitúan en sabiduría universal de misterio católico. Reflexión teológica se separa de abstracción positivista y literatura esotérica superficial, según presentación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge comparte el terreno espiritual, pero ofrece un texto bilingüe sánscrito-español. Los arcanos mayores del Tarot: Meditaciones organiza en cambio su materia como meditaciones en castellano.",
+      "texto": "Bhagavad Gita muestra caminos de acción, devoción y conocimiento en diálogo divino-humano. Dhammapada concentra ética budista milenaria en bilingüe, frente a cartas y hermetismo cristiano.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "idioma"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491050711",
         "isbn-9788491050704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c0d33b886445f21",
+  "encargo": 2,
+  "fuente_hash": "0098ae6b09feb616",
   "origen": "meta-web"
 }

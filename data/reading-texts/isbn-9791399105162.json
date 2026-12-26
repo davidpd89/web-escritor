@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cristina Leyva firma Vamos a ser fuego para público juvenil, en una novela de 144 páginas. Esa brevedad lo distingue de las sagas juveniles extensas y lo deja como lectura cerrada en un solo volumen breve.",
+      "texto": "Gabriela forma en 2050 una banda clandestina contra una IA que domina la música. Interesa a lectores juveniles que quieran persecuciones, acordes prohibidos y una amistad que se vuelve amor.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vamos a ser fuego, de Cristina Leyva, está únicamente en tapa blanda, con 144 páginas en castellano. No figura Kindle ni tapa dura entre los formatos disponibles para esta novela juvenil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Doce años marca el mínimo para seguir a Gabriela y sus amigos en 2050. Lo delicado está en las persecuciones del poder y en el miedo del grupo, sin que la historia se plantee como terror.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una canción prohibida funciona como chispa de libertad en un mundo gris. La lectura mezcla distopía musical, tenacidad y compañerismo, con el secreto inicial creciendo hasta desafiar a la industria controlada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciudad infinita también se dirige a lectores juveniles, pero su título pone el foco en una ciudad. Vamos a ser fuego, de Cristina Leyva, se anuncia desde el fuego y se resuelve en 144 páginas.",
+      "texto": "Lady Marian traslada el deseo de entrar en un mundo prohibido a un videojuego virtual decadente. La estrategia del parásito apuesta por una amenaza que observa sin dejarse ver, más inquietante que la banda de Gabriela.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491226390"
+        "isbn-9788419621375",
+        "isbn-9788491825234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9387dde5832d6ee8",
+  "encargo": 2,
+  "fuente_hash": "6aab6b766503e41b",
   "origen": "meta-web"
 }

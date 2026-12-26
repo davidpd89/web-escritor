@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta versión encaja con lectores jóvenes y adultos aficionados a las aventuras caballerescas, los encantamientos y los conflictos sentimentales dentro de mundos fantásticos. Resulta menos adecuada para quienes prefieren relatos históricos realistas, pues incorpora sucesos imposibles, criaturas voladoras y poderes mágicos.",
+      "texto": "Las aventuras de Orlando interesan a lectores que quieran acercarse a dos relatos del Renacimiento italiano en un mismo volumen. La historia sigue a un caballero de Carlomagno cuyo amor por Angélica acaba conduciéndolo a la locura. El recorrido incluye hechizos, castillos encantados y viajes imposibles, junto con conflictos de lealtad y amistad.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Orlando pertenece a la corte de Carlomagno y su enamoramiento de Angélica termina afectando a su razón. El relato transforma ese conflicto sentimental en una sucesión de aventuras con castillos encantados, criaturas voladoras y desplazamientos imposibles. La fantasía renacentista permite combinar las pruebas caballerescas con las consecuencias de una pasión desmedida.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Gadir Editorial reúne las obras de Matteo Maria Boiardo y Ludovico Ariosto en una versión accesible de 152 páginas con ilustraciones de Eugenia Ábalos. Publicada en castellano el 11 de noviembre de 2026, esta edición en tapa blanda acerca ambos clásicos a lectores de distintas edades.",
+      "texto": "Orlando enamorado y Orlando furioso se reúnen en un volumen de 152 páginas con ilustraciones de Eugenia Ábalos. La versión presenta conjuntamente las historias de Matteo Maria Boiardo y Ludovico Ariosto, dos autores del Renacimiento italiano. Gadir Editorial publicó esta presentación el 11 de noviembre de 2026, dentro de la colección El Bosque Viejo.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
+        "otros_papeles",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "idioma",
+        "editorial",
         "fecha_publicacion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne ambas obras en un volumen de 152 páginas, con una extensión manejable para acercarse a la literatura caballeresca. El formato físico permite alternar la lectura del relato con las ilustraciones de Eugenia Ábalos que acompañan esta versión.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orlando furioso (Clásica), de Ludovico Ariosto, comparte una de las obras que forman parte de Orlando enamorado, Orlando furioso (El Bosque Viejo). La diferencia es que este último reúne también la aportación de Matteo Maria Boiardo en una versión ilustrada que permite abordar conjuntamente ambas historias caballerescas.",
+      "texto": "Orlando furioso desarrolla por separado la historia de Ludovico Ariosto, mientras este volumen incorpora también Orlando enamorado, de Matteo Maria Boiardo. Ambas obras pertenecen a la tradición caballeresca del Renacimiento. Acero y magia comparte la presencia de héroes y aventuras, pero se centra en el aprendizaje de un protagonista en lugar de la locura amorosa de Orlando.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788467050486"
@@ -48,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4ab0a8be93bb734",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c84e810f9641b88b",
+  "origen": "copilot-web"
 }

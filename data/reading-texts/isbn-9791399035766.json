@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la relación entre narrativa contemporánea y literatura de viajes. Su planteamiento literario responde menos a quienes buscan una guía turística destinada a organizar desplazamientos y visitas.",
+      "texto": "Asakusa y un café casi vacío sostienen una novela de obsesión para lectores de Angélica Liddell. Una gaijin sale tras siete días de hotel y coincide con un único cliente sin compartir idioma.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Templos, prostitutas, mendigos y espíritus hambrientos conviven con Hiroshima, Nagasaki y Okinawa en las calles. El deseo nace de espera, silencio e incienso, y la belleza despierta terror y violencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 456 páginas de la obra en un volumen con cubiertas flexibles. El formato permite realizar anotaciones directamente sobre el papel y evita la rigidez de las cubiertas propias de una encuadernación en tapa dura.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos atados a la pata de un lobo comparte con El Silk Road la autoría de Angélica Liddell. El primero se presenta como una obra de cuentos desde su título, mientras que El Silk Road combina la narrativa contemporánea con la temática de los viajes.",
+      "texto": "Pido el fin de la vida reflexiona sobre deseo y muerte desde Yukio Mishima, sin la escena sostenida del café Silk Road. Cuentos atados a la pata de un lobo reparte la violencia en relatos familiares, no en una obsesión en Asakusa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788433949394",
         "isbn-9791399035711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33c54bad922aae20",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "61416ce5017b1204",
+  "origen": "meta-web"
 }

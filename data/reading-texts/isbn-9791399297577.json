@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en estudiar el pensamiento de María Zambrano mediante una publicación colectiva. Su carácter monográfico responde a un interés filosófico específico, más que a la búsqueda de una introducción panorámica a distintas corrientes de pensamiento.",
+      "texto": "Interesa a lectores de filosofía que vuelven a María Zambrano desde su artículo sobre la esperanza europea. El monográfico, de 250 páginas, parte del contexto de la Segunda Guerra Mundial y del saber vivir en el fracaso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 250 páginas en un volumen manejable para el estudio filosófico. Su formato permite incorporar anotaciones al ejemplar y recuperar pasajes durante posteriores sesiones de consulta.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque gira sobre cansancio de la lucidez, amor a lo imposible y abandono de un saber peculiar europeo. Leer hoy a Zambrano se plantea desde esa tensión entre esperanza y fracaso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Leer hoy a María Zambrano: (Monográfico) comparte con Nietzsche: Resonancias y epígonos (Ópera académica) la autoría colectiva y el interés por figuras del pensamiento filosófico. La elección depende del objeto de estudio: el primero se centra en María Zambrano y el segundo aborda la influencia intelectual de Friedrich Nietzsche.",
+      "texto": "Nietzsche: Resonancias y epígonos sigue la influencia de otro filósofo en el pensamiento contemporáneo. Dialéctica de la estetización se centra en arte y vida, mientras este monográfico se concentra en Zambrano y la esperanza europea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425454967"
+        "isbn-9788425454967",
+        "isbn-9788425454257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8daee06386b6f6e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b0e6daa0c1aa1b0b",
+  "origen": "meta-web"
 }

@@ -4,51 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brevedad de 205 páginas y meditación sobre el tiempo y la pérdida orientan la obra a lectores de narrativa introspectiva; no encaja con quien busca intriga de acción o trama lineal.",
+      "texto": "La dimensión introspectiva de esta novela interesa a lectores adultos que prefieren explorar emociones antes que grandes acontecimientos. Virginia Woolf convierte una situación familiar aparentemente sencilla en una reflexión literaria sobre la memoria, las pérdidas y la percepción del tiempo.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La posibilidad de visitar un faro durante una estancia familiar junto al mar sostiene una premisa de apariencia cotidiana. El interés narrativo se desplaza hacia el significado emocional de esa expectativa y las cuestiones que plantea sobre la permanencia de los recuerdos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Rosetta Edu edita el 2026-11-08 un ejemplar de 205 páginas en castellano y tapa blanda dentro de Clásicos en español, con ISBN 9781836472568. Se distingue por figurar como Nueva traducción al español: 82 sobre la novela de Virginia Woolf. En el registro editorial aparece adscrito a clásicos, familia y crianza y narrativa contemporánea.",
+      "texto": "La nueva traducción de Joel Ramos distingue esta publicación de Al faro, integrada en la colección Clásicos en español de Rosetta Edu. El volumen reúne 205 páginas en tapa blanda de la novela familiar en la que Virginia Woolf reflexiona sobre la memoria y el paso del tiempo.",
       "evidencias": [
+        "traduccion",
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne 205 páginas en Rosetta Edu, y el catálogo añade Tapa dura, Kindle y Audiolibro. La decisión gira en torno a la encuadernación de esta traducción o la escucha narrada.",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La señora Dalloway (VINTAGE), de Virginia Woolf trabaja la conciencia en una franja temporal acotada, pero Al faro: Nueva traducción al español: 82 (Clásicos en español) ancla la tensión en la casa costera y el faro. Frente a Flush (edición ilustrada): Biografía de un perro, de Virginia Woolf, Iratxe López de Munáin, prescinde del enfoque biográfico canino y del componente ilustrado.",
+      "texto": "Flush propone una aproximación a la condición humana mediante una perspectiva narrativa singular y una reflexión sobre el afecto. Al faro aborda también la dimensión emocional de la existencia, aunque lo hace alrededor de una experiencia familiar marcada por la memoria y el transcurso del tiempo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788426406040",
-        "isbn-9791387788810"
+        "isbn-9788419990921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb3643faca17e00a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "866b1468264b7126",
+  "origen": "chatgpt-web"
 }

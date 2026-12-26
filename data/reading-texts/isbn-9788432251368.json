@@ -4,56 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yasunari Kawabata firma Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea) para lectores de narrativa contemporánea interesados en su prosa. Austral Editorial publica el volumen en castellano con fecha 2026-09-09.",
+      "texto": "La extraña enfermedad de Inako interesa a lectores de narrativa japonesa introspectiva sobre amor, culpa y pérdida. Yasunari Kawabata concentra la novela en una conversación entre Kuno y la madre de la joven después de su internamiento. Ambos intentan explicar por qué Inako deja de percibir a las personas y objetos que ama.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Inako padece una alteración que vuelve invisibles para ella determinados elementos ligados a sus afectos. Kuno atribuye el problema a la intensidad de su amor, mientras la madre lo relaciona con la muerte del padre de la joven. La novela transcurre durante un solo día y utiliza el diálogo en una posada cercana al asilo Ikuta para confrontar ambas interpretaciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Austral Editorial distingue Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea) con un prólogo de Alejandra Kamiya y encuadernación en tapa blanda. Reúne 176 páginas bajo el sello Austral Editorial.",
+      "texto": "Dientes de león se publica con un prólogo de Alejandra Kamiya y traducción de Tana Oshima. Esta edición de Austral presenta la novela póstuma de Yasunari Kawabata en 176 páginas. La obra conserva su estructura concentrada en una jornada y en la conversación sobre la enfermedad de Inako, acompañada ahora por el texto introductorio.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "traduccion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 176 páginas en español es la única presentación de Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea). Austral Editorial no recoge aquí edición en tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de las bellas durmientes (Biblioteca Formentor), de Yasunari Kawabata comparte autoría, pero Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea) llega en Austral Editorial con prólogo de Alejandra Kamiya. Frente a La flaqueza del bolchevique: Prólogo de Alberto Olmos (Contemporánea), de Lorenzo Silva, este título mantiene la autoría de Yasunari Kawabata y 176 páginas.",
+      "texto": "La casa de las bellas durmientes también relaciona intimidad y muerte, pero desarrolla una reflexión perturbadora sobre la sexualidad. Lo bello y lo triste aborda el amor desde un reencuentro marcado por nostalgia y destrucción. Dientes de león concentra esas tensiones en una conversación sobre la enfermedad de una joven y las posibles responsabilidades afectivas de quienes la rodean.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432249655",
-        "isbn-9788423367313"
+        "isbn-9788432249648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a95ec63fccd37ea",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9b8e81d5738160f7",
+  "origen": "copilot-web"
 }

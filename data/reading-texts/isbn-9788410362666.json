@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doctor Doom ataca con un rayo que anula la gravedad para llevarse la Torre de los Vengadores en un cuento de 32 páginas. Quien busca una historia breve de equipo, con un solo enemigo claro, tiene ese conflicto desde el inicio.",
+      "texto": "Peques a partir de 3 años que conocen a los Vengadores y a Doctor Doom. El villano lanza un rayo antigravedad para robar la Torre y los superhéroes deben trabajar en equipo.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cuento de 32 páginas en tapa dura o Kindle, desde los 3 años, para una lectura compartida con principio y fin. Una sola amenaza, el rayo antigravedad de Doctor Doom, ordena la historia.",
+      "evidencias": [
         "numero_paginas",
-        "genero_amazon"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Misión contra Rhino: Cuento, de Marvel, cambia los Vengadores por el superequipo de Spidey y a Doctor Doom por Rhino. Los Vengadores. La hora del Doctor Doom: Cuento (Marvel. Los Vengadores) centra el trabajo en equipo en recuperar la Torre.",
+      "texto": "Spidey y su superequipo. Mi libro para llevar es un cuento breve para leer donde se quiera. La hora del Doctor Doom desarrolla más la misión: los Vengadores deben trabajar en equipo contra el rayo antigravedad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362499"
+        "isbn-9788410362604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a3c6d4459640cc7",
+  "encargo": 2,
+  "fuente_hash": "87454e86f64d0bf4",
   "origen": "meta-web"
 }

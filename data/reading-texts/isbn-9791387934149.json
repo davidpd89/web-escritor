@@ -1,43 +1,40 @@
 {
   "id": "isbn-9791387934149",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Japón (VIAJES), de Natasha Penot, un volumen de viajes en tapa dura editado por Cinco Tintas. No encaja con quien quiere narrativa de ficción ambientada en Japón y no un libro incluido en tiempo libre, viajes.",
+      "texto": "Para amantes de Japón a partir de 18 años que prefieren un libro objeto para mirar en casa. Son 290 páginas en tapa dura, 1820 gramos, con más de 300 fotografías contemporáneas y archivo inédito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Japón (VIAJES) circula en Tapa dura y consta de 290 páginas, formato resistente para consulta frecuente y para regalo. Al ser la única edición listada, es la que sirve tanto para mesa como para estantería de viajes.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido junta templos entre bosques, ciudades modernas con tradiciones ancestrales, artesanía, moda y gastronomía. Izanagi e Izanami aparecen en el origen mítico del archipiélago, y una lista de reproducción acompaña el ambiente tradicional y moderno.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Costa amalfitana (VIAJES), de la misma Natasha Penot, comparte colección, editorial Cinco Tintas y enfoque de viajes, cambiando Italia por Japón. Con Nueva York (VIAJES), también de Natasha Penot, mantiene el formato de guía visual pero sobre destino distinto.",
+      "texto": "Costa amalfitana (VIAJES) cambia templos y archipiélago por una costa escarpada del sur de Italia. Japón 8 incluye rutas detalladas, mapas y consejos de expertos, un uso más práctico que este volumen de más de 300 fotografías.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387934156",
-        "isbn-9791387934132"
+        "isbn-9791387934156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f66c70d493179654",
+  "encargo": 2,
+  "fuente_hash": "92b74100e92974f5",
   "origen": "meta-web"
 }

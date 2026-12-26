@@ -4,27 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reúne dos intereses lectores: la especulación propia de la ciencia ficción y las historias de aventuras. Sus 490 páginas encajan con quienes buscan una lectura extensa, frente a quienes prefieren narraciones breves o ficción estrictamente realista.",
+      "texto": "Kláiner existe en varios tiempos tras los Bajíos de la Muerte, en el tramo final de la saga. Es para quien viene de El cazador es la presa y Deberes cortesanos y sigue a Ibyra en coma.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 490 páginas bajo una cubierta rígida que protege el volumen durante su conservación y uso continuado. Por su extensión y encuadernación, resulta más apropiada para leer en casa que para llevar un libro ligero durante los desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "La flota de Yajim avanza hacia Iratembe mientras Volkenskap pierde estabilidad. Al mismo tiempo, un vacío nacido de la Urdimbre pone en peligro el Cilindro Maestro, y ese cierre de la historia se abre a un comienzo nuevo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deberes cortesanos (El hueco al final del mundo) y El cazador es la presa (El hueco al final del mundo) son títulos relacionados por autoría y denominación de colección. Las tres obras pertenecen a Rodolfo Martínez, aunque La incierta forma del futuro (El hueco al final del mundo) constituye un título diferenciado dentro de ese conjunto.",
+      "texto": "Deberes cortesanos devuelve a Ibyra a Iratembe tras Volkenskap, antes del coma y del crisol de plasma naranja. El cazador es la presa presenta a Kláiner como Hereje frente a los verjóngers.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399256123",
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c384c926a6b41c30",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ee4856ca443ad8cd",
+  "origen": "meta-web"
 }

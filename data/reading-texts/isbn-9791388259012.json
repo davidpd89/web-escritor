@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Faith Hogan sitúa Una librera como amiga (GRANDES EMOCIONES) en la narrativa contemporánea, con una librera como eje del título. Quien busca una novela extensa tiene aquí 384 páginas.",
+      "texto": "Lectoras de ficción contemporánea de duelo y familia elegida acompañarán a Joy hasta una librería de Ballycove, en Irlanda. Su marido Yves murió tras decirle que tenía una hija y dejó un cuadro para una desconocida.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Newton Compton Editores ofrece Una librera como amiga (GRANDES EMOCIONES), de Faith Hogan, únicamente en tapa dura. Son 384 páginas en castellano de narrativa contemporánea, sin otro formato en la lista de disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Joy debe entregar en persona ese cuadro en la dirección indicada, donde la reciben Robyn, dueña de la librería, y Fern, su madre. Entre té, cajas por abrir y libros que ordenar, tres mujeres tejen respuestas temidas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La educación de Harriet Hatfield, de May Sarton, parte de perder a Vicky tras treinta años compartidos y empezar de nuevo. Faith Hogan convierte el duelo de Joy en viaje a Ballycove y en vínculo con Robyn y Fern.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388211126"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c982640f5ece201",
+  "encargo": 2,
+  "fuente_hash": "b54da7a36ed7f5a7",
   "origen": "meta-web"
 }

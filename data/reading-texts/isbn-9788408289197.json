@@ -4,43 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "H.G. Wells sitúa La isla del doctor Moreau en una isla ligada al doctor Moreau, entre terror y ciencia ficción. Quien lee clásicos de H.G. Wells con ese cruce de géneros tiene aquí su título.",
+      "texto": "Edward Prendick y su llegada a una isla de los Mares del Sur interesan a quien sigue la ciencia sin ética en Wells. El puma, la llama y los conejos del cargamento anticipan los experimentos del doctor Moreau.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "H.G. Wells tiene La isla del doctor Moreau en tapa dura con Austral Editorial, en castellano y con 224 páginas, entre terror, clásicos y ciencia ficción. La edición consta como Tapa dura · Austral Editorial, de 2024-06-26. Además de ese impreso, los formatos disponibles incluyen Kindle, así que hay papel en tapa dura y lectura digital.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "categorias",
-        "edicion",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hombre invisible, también de H.G. Wells, comparte autor con La isla del doctor Moreau y un título centrado en una figura singular, el hombre invisible frente al doctor Moreau. Se diferencian en el escenario nombrado: la isla de La isla del doctor Moreau no aparece en El hombre invisible.",
+      "texto": "El hombre invisible traslada el abuso científico a un investigador que se oculta y mata, sin isla ni animales de por medio. Grandes novelas sitúa a Moreau junto a la invasión marciana y el viaje temporal para comparar esos riesgos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491055419"
+        "isbn-9788491055419",
+        "isbn-9791370310257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91047e9beb96bd79",
+  "encargo": 2,
+  "fuente_hash": "6a13cdec3016dbc9",
   "origen": "meta-web"
 }

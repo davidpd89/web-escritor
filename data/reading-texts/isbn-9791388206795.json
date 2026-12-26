@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eleusis lleva la firma de Stephen Maldon y fecha 2026-09-14 en Avant Editorial. Quien busca otro título de una sola palabra de ese autor, posterior en fecha a otros registros suyos del catálogo, encuentra aquí esa pista.",
+      "texto": "Interesa a lectores de ciencia ficción de colonia teocrática, robots e inteligencias artificiales. Stephen Maldon cruza a Nau, informática que revive robot amnésico, con inquisidor Tewyn y Kami.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Avant Editorial ofrece tapa blanda y Kindle para Eleusis. La edición impresa tiene 278 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Eleusis nació utopía de sincretismo religioso y hoy vive bajo dictadura teocrática. Odhiys y exsacerdotisa Solveig avanzan entre poderes ocultos mientras verdad sobre dominadores amenaza planeta.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tundra comparte autoría con Eleusis, porque Stephen Maldon firma ambos títulos de una sola palabra. Ardora, de Carla Costa, también se presenta con una sola palabra, pero cambia la autora y, con ello, la referencia para quien sigue a Stephen Maldon.",
+      "texto": "Tundra destierra humanidad de la Tierra por inteligencias artificiales a estaciones y colonias hostiles. Eleusis concentra conflicto en un planeta religioso, con robot llegado del espacio e inquisidor en transformación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387532581",
-        "isbn-9788412792393"
+        "isbn-9791387532581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bed4b09ea566145",
+  "encargo": 2,
+  "fuente_hash": "82e49e545a450acf",
   "origen": "meta-web"
 }

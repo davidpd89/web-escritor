@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En 80 páginas de ficción infantil, «Toy Story 5. Disney presenta» encaja con quienes buscan aventuras de Toy Story 5 como Agente Stitch 4. Doble desafío: Narrativa, de Disney: Agente Stitch 4.. Libros Disney lo edita en tapa blanda y también en Kindle.",
+      "texto": "Niños desde los 6 años intrigados por Toy Story 5 leen cómo Bonnie, ya con ocho años, recibe a Lilypad. Los juguetes esperaban un muñeco nuevo y se enfrentan a una tableta inteligente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El relato se sigue de principio a fin, parando en la duda de si el juego dejará paso a la pantalla. No es libro de actividades: su uso es leer la llegada de Lilypad y cómo reaccionan los juguetes de Bonnie.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 80 páginas e indicación desde los 6 años, queda por encima del cuento breve en extensión. El relato de Bonnie y Lilypad se cuenta sin letra mayúscula de primeros lectores, para niños que ya leen textos seguidos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Toy Story 5 (Disney-Pixar. La historia completa): Con actividades educativas en el interior (Aprendo con Disney), de Disney: Toy Story 5 (Disney-Pixar., se apoya en el mismo arco de Toy Story 5 pero prescinde del enfoque explícito de actividades educativas. También queda por debajo en extensión de Toy Story 5. Gran Libro de la película, de Disney: Toy Story 5.",
+      "texto": "Toy Story 5. Gran Libro de la película cuenta también el regreso de Buzz, Woody y Jessie en una nueva aventura. Esta versión Disney presenta se centra en Bonnie, que ya tiene ocho años, y en la tableta Lilypad que llega en un paquete.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487711",
-        "isbn-9791387901653"
+        "isbn-9791387901653",
+        "isbn-9788419487711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce4d3082e5713986",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "932aa954aec3cc20",
+  "origen": "meta-web"
 }

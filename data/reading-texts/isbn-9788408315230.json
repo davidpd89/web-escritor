@@ -4,51 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los clásicos de temática romántica y en las ediciones especiales para conservar. Se aleja de lo que busca quien prefiere una novela romántica de publicación reciente o una edición de bolsillo.",
+      "texto": "Coleccionistas de ediciones limitadas tienen cantos decorados y detalles florales para Catherine y Heathcliff. Los páramos desolados de Yorkshire acogen celos, locura y venganza en un amor imposible más allá de la muerte.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Austral Editorial distingue el volumen por sus cantos decorados y su encuadernación en tapa dura. Tiene 416 páginas en castellano y está concebida como una presentación especial del clásico de Emily Brontë.",
+      "texto": "Austral Editorial presenta acabados de lujo, detalles florales y cantos decorados en edición limitada. La tapa dura de 416 páginas convierte el clásico de Emily Brontë en pieza de biblioteca.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una presentación orientada a la conservación y al regalo, con el atractivo visual de los cantos decorados. Sus 416 páginas forman un volumen físico más apropiado para la biblioteca personal que para quien prioriza la ligereza.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres Borrascosas: 5 (Clásicos Universales) ofrece otra edición de la misma obra de Emily Brontë, frente a la presentación limitada con cantos decorados de este volumen. Estuche Hermanas Brontë (Contiene: Cumbres borrascosas y Jane Eyre) (Campaña edición con cantos tintados) amplía la lectura con una obra adicional de Charlotte Brontë.",
+      "texto": "Cuentos góticos reparte el escalofrío entre Goethe, Shelley, Poe, Stoker y otros nombres. Estuche Hermanas Brontë ofrece dos novelas juntas, frente a este volumen único con cantos decorados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057819",
-        "isbn-9788466246217",
-        "isbn-9788491058403"
+        "isbn-9788491058403",
+        "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b90dc5a9960b76a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2fa6790de570f0c9",
+  "origen": "meta-web"
 }

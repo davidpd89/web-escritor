@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo, tú y un quizás: Serie tú y yo, 2, de María Martínez, encaja con lectores juveniles que buscan romance y narrativa contemporánea. El título lo identifica como el n.º 2 de la serie, por lo que quien empiece por aquí encontrará una entrega que continúa la historia.",
+      "texto": "La segunda entrega de la serie tú y yo interesa a lectores juveniles de romances entre personalidades opuestas. La relación entre Ren y Jisoo parte de una amistad de infancia y evoluciona alrededor de sentimientos difíciles de aceptar, aspiraciones personales y vulnerabilidades ocultas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ren y Jisoo mantienen un vínculo que se remonta a su infancia, aunque sus maneras de afrontar la vida son distintas. El conflicto sentimental enfrenta el deseo de explorar nuevas posibilidades con las inseguridades personales y el temor a asumir una relación que desafía determinadas expectativas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Yo, tú y un quizás: Serie tú y yo, 2, de María Martínez, ofrece sus 512 páginas en un libro de bolsillo para una lectura larga. El ejemplar ligero resulta cómodo para leer en casa y para llevarlo en la mochila.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cuando no queden más estrellas que contar. Edición especial con cantos decorados, de María Martínez, comparte autora y el romance contemporáneo, con otra historia y otra presentación. Lo que la nieve susurra al caer: Edición limitada a precio especial, de María Martínez, mantiene la misma autoría y el mismo terreno, con otro argumento.",
+      "texto": "Lo que la nieve susurra al caer y Yo, tú y un quizás presentan el amor como un sentimiento capaz de superar circunstancias adversas. La primera sitúa esa posibilidad en una ambientación invernal, mientras la segunda desarrolla la transformación del vínculo entre dos amigos de infancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408327042",
         "isbn-9788408323570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f51ee5543d16d144",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c16b79ba8ca5911c",
+  "origen": "chatgpt-web"
 }

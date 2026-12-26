@@ -4,35 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de humor y cómic a los que les divierte una misión imposible: crear el pedo perfecto, con el doctor Petardo y la científica Buscatruenos. Sus 144 páginas dan más recorrido que un álbum breve y permiten seguir la aventura con gag continuo. No encaja con quien evita el humor escatológico o busca un cuento tranquilo sin bromas de pedos.",
+      "texto": "Lectores desde 7 años de humor escatológico seguirán misión de crear pedo perfecto. Doctor Petardo, científica Buscatruenos, Mosquita 13 y perro Jueves enfrentan sabotaje de Robapedos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable un cómic de 144 páginas para leer, releer y llevar en la mochila sin el peso de una cubierta rígida. Su flexibilidad ayuda a abrirlo bien para seguir las viñetas sin forzar el lomo. Si va a circular mucho entre lectores infantiles, conviene asumir que las esquinas se marcarán antes.",
+      "modulo": "edad_y_formato",
+      "texto": "144 páginas en tapa blanda, ilustradas por Òscar Julve, encajan con cómic desde 7 años. Errores, desastres y chismes jugosos acompañan experimento de dos científicos alocados.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "otros_papeles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, por el humor infantil en viñetas. Se diferencia porque aquí la misión gira en torno a crear el pedo perfecto.",
+      "texto": "Chorigato 3 - Secuestro de Kaka en las Siete Gataratas sigue a mitad gato, mitad ladrón y desastre. La Fábrica de Pedos pone sabotaje de Robapedos contra experimento científico imposible.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388154355"
+        "isbn-9791387724993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c0a744fc55f6e75",
+  "encargo": 2,
+  "fuente_hash": "3ecdd038087d6145",
   "origen": "meta-web"
 }

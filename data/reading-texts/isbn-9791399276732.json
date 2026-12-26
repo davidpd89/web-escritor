@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Moreno Arenas reúne una selección dramática en Teatro escogido, publicada en castellano con 416 páginas. La edición corre a cargo de Alhulia S.l Artes Graficas, con fecha 2026-10-01. Adecuada para quienes leen dramaturgia reunida en un solo tomo.",
+      "texto": "La dramaturgia breve y transgresora de José Moreno Arenas interesa a estudiantes de teatro y lectores de escritura escénica. La selección incorpora una introducción de José Luis González Subías que permite conocer la evolución creativa del dramaturgo antes de abordar sus textos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "idioma",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se edita en Tapa blanda por Alhulia S.l Artes Graficas, reuniendo 416 páginas en castellano. Su identificador es el ISBN 9791399276732 y no figuran ediciones en tapa dura ni audiolibro. Es la única opción recogida.",
+      "modulo": "encaje_documentado",
+      "texto": "La selección combina el estudio de una trayectoria dramatúrgica con la lectura directa de sus composiciones. Los formatos breves permiten observar una escritura que cuestiona las convenciones y busca incomodar al receptor mediante planteamientos escénicos alejados de la corrección convencional.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teatro sin fin comparte con Teatro escogido la posibilidad de conocer la producción dramática de un autor mediante un volumen recopilatorio. La obra de Alejandro Jodorowsky reúne sus textos teatrales, mientras que la selección de José Moreno Arenas presta atención a su dramaturgia breve e incorpora un estudio introductorio.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499080789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c6ea51fe4492155",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "086bb6b9bf2755bc",
+  "origen": "chatgpt-web"
 }

@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juanjo Romero presenta un caso del inspector Castro en Más noches que la luna, identificado en el título como 3 de La cambra. Es misterio en 110 páginas, una extensión breve para una novela de inspector.",
+      "texto": "Conviene a lectores de novela negra valenciana en formato breve y directo. El tercer caso de Castro cruza desaparición de Macarena, cuerpo en la playa del Saler y poder constructor.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lletra Impresa Edicions publica Más noches que la luna: Un caso dels inspector Castro: 3 (La cambra) solo en tapa blanda. Son 110 páginas en castellano, con ISBN 9791399125481 y fecha 2026-11-03. Kindle, audiolibro y tapa dura quedan fuera de los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone investigación que se salta protocolos y recorre esferas altas y ambientes turbios. Empresarios, abogados, club sadomasoquista, Carmen, Cabanyal y depósito de cadáveres marcan su mapa.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aguas turbulentas sitúa pasado siniestro y presente oscuro en Edimburgo, lejos de Valencia y sus barrios. Donde lloran los demonios (Serie César Giralt, 2) carga culpa, venganza y monstruos en segunda entrega.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370310318",
+        "isbn-9788423370894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aba487d6e307173a",
+  "encargo": 2,
+  "fuente_hash": "b8f3006eebc1fb9f",
   "origen": "meta-web"
 }

@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El final del hombre: Serie Sofía Luna, 1 (Crimen y misterio), de Antonio Mercero, encaja con lectores adultos que quieren empezar una serie de misterio por su primera entrega. Quien busque un libro autoconclusivo sin continuidad de personajes puede preferir otro título del autor.",
+      "texto": "El final del hombre interesa a lectores de novela negra que quieren comenzar la serie de la inspectora Sofía Luna. Su primer caso tras el reconocimiento legal de su identidad como mujer investiga el asesinato de Jon Senovilla. La trama combina secretos familiares, prejuicios sociales y las dificultades de la protagonista dentro de la policía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El final del hombre: Serie Sofía Luna, 1 (Crimen y misterio), de Antonio Mercero, circula en libro de bolsillo de Booket, con 464 páginas que corresponden a la primera entrega de la serie. En tapa blanda conviene para leer la entrega completa en orden y marcar dónde queda la trama. En Kindle, el texto entero cabe en el móvil y facilita seguir la serie sin llevar varios volúmenes.",
+      "modulo": "encaje_documentado",
+      "texto": "El asesinato de Jon Senovilla, encontrado con un cuchillo medieval en el abdomen, desencadena una investigación de la inspectora Sofía Luna. La colaboración con Laura, antigua pareja de la protagonista, añade tensiones personales al caso. El relato relaciona las mentiras del entorno de la víctima con el rechazo que Sofía afronta en su trabajo y su familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caso de las japonesas muertas (Best Seller), de Antonio Mercero, comparte autor y tono de misterio, pero no es la primera entrega de la Serie Sofía Luna. El final del hombre (Best Seller), de Antonio Mercero, recoge la misma historia en otra edición de bolsillo.",
+      "texto": "El caso de las japonesas muertas y El final del hombre forman las dos entregas de la serie Sofía Luna. La primera novela presenta a la inspectora y su investigación sobre Jon Senovilla. La segunda desarrolla una cadena de asesinatos de turistas japonesas en Madrid y añade un conflicto relacionado con el padre de Sofía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466357401",
-        "isbn-9788466357418"
+        "isbn-9788466357418",
+        "isbn-9788466357401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aeba370418761b2e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "826f09dfacb94b0f",
+  "origen": "copilot-web"
 }

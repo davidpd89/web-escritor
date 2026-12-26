@@ -3,31 +3,37 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, edición de Planeta Cómic con 296 páginas. Ese formato de tomo ligero favorece la lectura por entregas y el almacenamiento en estantería de manga.",
+      "modulo": "para_quien",
+      "texto": "Interesa a seguidores de El puño del cielo azul: el tomo 6 lleva a Kenshirô a Shanghái en 296 páginas. Fan Guang Lin cae herido y una técnica secreta del Hokuto Shinken obra un milagro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "saga_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a El puño del cielo azul (Souten no Ken) nº 04/14: 4 (Manga Seinen) y a El puño del cielo azul (Souten no Ken) nº 05/14: 5 (Manga Seinen), es la misma obra de Tetsuo Hara en otro número de la colección. La diferencia es el punto de la saga: el título lo identifica como el n.º 06/14, por lo que retoma la trama donde dejan los anteriores.",
+      "modulo": "encaje_documentado",
+      "texto": "Acción y drama se cruzan entre banquete, hospital y conquista de Shanghái por el mariscal Zhang. El general Luo Hu Cheng eleva la amenaza mientras el poder de Kenshirô se vuelve milagro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El puño del cielo azul nº 07/14 enfrenta por fin a Kenshirô con el mariscal Zhang y revela legado del Hokuto Sôkaken. Este tomo 6 prepara ese choque con Fan herido, técnica secreta y llegada de Luo Hu Cheng.",
+      "evidencias": [
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919122",
-        "isbn-9791387920241"
+        "isbn-9791388102127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0c7e7830071c525",
+  "encargo": 2,
+  "fuente_hash": "19d07ae6d271c975",
   "origen": "meta-web"
 }

@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan fantasía con componente romántico y prefieren las historias de romance oscuro. El título lo identifica como el n.º 4 de Crueles Niños Perdidos, por lo que resulta menos adecuado para quienes desean comenzar una serie desde su primera entrega o buscan romance de tono ligero.",
+      "texto": "Quien siga Crueles Niños Perdidos llega aquí al tomo 4 de 4, con Peter Pan y Nunca Jamás en guerra. Nikki St. Crowe cierra la serie con una narradora ya instalada junto a los Niños Perdidos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 222 páginas y permite conservar esta entrega junto a otros volúmenes de Crueles Niños Perdidos. La edición Kindle facilita continuar la lectura en el móvil o en un lector electrónico sin transportar los ejemplares físicos de la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras creer derrotados a sus enemigos, aparece un hada de alas doradas y corazón oscuro que quiere a Peter Pan y la isla. Está dispuesta a destruir a quien se interponga, incluso a los de su propia sangre.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al oeste de la maldad (DARK ROMANCE) comparte autora y orientación hacia el romance oscuro con Los príncipes fae (Crueles Niños Perdidos 4) (DARK ROMANCE). La diferencia para el lector está en que este último presenta explícitamente personajes fae y se identifica como una entrega numerada de Crueles Niños Perdidos.",
+      "texto": "Al oeste de la maldad comparte autora y romance oscuro sobre un cuento conocido, allí Dorothy Gale en Oz. Este cierre cambia Oz por Nunca Jamás y el viaje de Dorothy por una guerra junto a Peter Pan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788415955429"
@@ -35,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f421d9cedd73da72",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c3e91fa73eeed726",
+  "origen": "meta-web"
 }

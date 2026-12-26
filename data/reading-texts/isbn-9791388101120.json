@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica de terror que siguen a Junji Ito. No encaja con quien busca un manual o una novela sin imágenes, porque es una novela gráfica en tapa dura de 240 páginas editada por Planeta Cómic.",
+      "texto": "Lectores de Junji Ito que prefieren relatos breves encuentran ocho piezas reunidas en este volumen. Futón, Espectros de madera, Miss Disección o La mujer que susurra permiten entrar y salir del miedo sin seguir una trama larga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 240 páginas que protegen mejor las ilustraciones y aguantan la relectura. Fragmentos del mal (Novela gráfica) en este formato conserva el contraste del dibujo y sirve también para colección y regalo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años marcan la edad indicada para estas historias cortas de terror. Títulos como Tomio y el jersey rojo de cuello alto o Una separación lenta anuncian imágenes corporales y pesadillas que pueden impresionar a lectores sensibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada relato plantea una amenaza distinta y se cierra en pocas páginas, sin protagonista común. Esa estructura de antología hace que el sobresalto cambie de objeto: madera, cabello, disección o una voz que susurra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Black Paradox (Novela gráfica), del mismo Junji Ito, comparte autor y formato de novela gráfica, aunque cambian los argumentos. Frente a Gyo (Novela gráfica), también de Junji Ito, mantiene el terror gráfico pero con historias fragmentarias en lugar de una trama larga única.",
+      "texto": "Black Paradox también es terror de Junji Ito, pero sigue a cuatro personas unidas por una web de suicidios. Aquí no hay grupo ni arco continuado: son historias independientes que se leen como fragmentos sueltos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388100161",
-        "isbn-9791387779450"
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "316296d8639213a9",
+  "encargo": 2,
+  "fuente_hash": "541e58bf972df385",
   "origen": "meta-web"
 }

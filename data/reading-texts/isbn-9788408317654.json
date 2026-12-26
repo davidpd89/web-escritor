@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beethoven centra este libro de cartón de Séverine Cordier, pensado para primeros contactos con arte, música y fotografía. Sus 14 páginas y las 7 melodías del título lo sitúan en una escucha breve, sin historia larga que seguir.",
+      "texto": "Desde 1 año, Mi primer Beethoven interesa a familias que desean acercar la música clásica a niños pequeños mediante sonidos. Séverine Cordier reúne siete fragmentos, entre ellos Para Elisa, la Sinfonía nº5 y el Himno de la alegría. Cada composición se acompaña de una ilustración y un botón para escucharla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Mi primer Beethoven incorpora en esta versión ampliada una melodía adicional y grabaciones de duración duplicada. Las ilustraciones de Séverine Cordier se han actualizado y el volumen puede regularse en dos niveles. También presenta cartón reforzado, pilas AAA sustituibles y una actividad nueva para localizar un ratoncito verde.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Con 7 melodías anunciadas en Mi primer Beethoven. Con 7 melodías (Libros con sonido), el uso pasa por escuchar mientras se pasan las páginas de cartón. Timun Mas Infantil lo publica en castellano como libro sonoro, no como álbum para leer de corrido.",
+      "texto": "Las siete composiciones de Mi primer Beethoven se escuchan pulsando los botones distribuidos por las dobles páginas. Las imágenes permiten asociar cada fragmento con una escena y buscar un ratoncito verde oculto. El sistema de sonido facilita repetir las piezas y alternar la escucha con la observación de las ilustraciones.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Mis animales de la música clásica. Con 7 melodías (Libros con sonido), también de Séverine Cordier, aquí el eje es Beethoven y no los animales. Mis primeros instrumentos de la música clásica. Con 7 melodías (Libros con sonido) comparte formato sonoro, pero cambia el compositor por instrumentos.",
+      "texto": "Mis animales de la música clásica y Mi primer Beethoven presentan fragmentos musicales mediante botones e ilustraciones para niños pequeños. El primero organiza las piezas alrededor de animales, mientras el segundo reúne composiciones de Beethoven. Ambos incorporan siete melodías y permiten escuchar fragmentos mientras se exploran las imágenes.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320487",
-        "isbn-9788408320494"
+        "isbn-9788408320487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54db902275d1d281",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7d5304166dbac655",
+  "origen": "copilot-web"
 }

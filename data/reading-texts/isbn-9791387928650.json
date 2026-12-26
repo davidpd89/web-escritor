@@ -4,50 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los seguidores de la fantasía ligada a librerías y animales con memoria hallan en Las nueve vidas del gato del escritor una historia con núcleo emocional. Kentaro Utsugi sigue a Kinnosuke, un gato que en su tercera vida convivió con un escritor célebre y recala en la librería Hokuto-do junto a Lulu, Kinu, Kaa y Chibi. El vínculo con una joven aspirante a escritora vertebra el relato.",
+      "texto": "Kinnosuke, gato en su novena vida tras pertenecer a un escritor en la tercera, llega a la librería Hokuto-do. Allí viven Lulu, Kinu, Kaa y Chibi, también mascotas de escritores famosos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una fábula fantástica de foco recogido, articulada en torno a los secretos de un local que permanece abierto y sin novedades, define esta entrega de Fantasía. Para acceder a los enigmas de la librería, el protagonista debe exponer su propia existencia junto a su antiguo dueño. El conflicto entrelaza memoria literaria y amparo ante la adversidad.",
+      "texto": "La librería apenas tiene clientes, nunca cierra y no se queda sin libros aunque no lleguen nuevos. Para conocer su secreto, Kinnosuke debe contar su vida con aquel escritor y ayudar a una joven clienta.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra distribuye Las nueve vidas del gato del escritor en Tapa blanda, con 240 páginas, y también en Kindle. La edición en castellano de 2027-02-04 permite elegir entre el volumen físico de extensión breve y la lectura en pantalla. No figura edición en audiolibro entre las opciones indicadas.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a La leyenda de las mujeres gato (Sin límites), que juega con el tiempo y los motivos felinos desde un registro legendario, Las nueve vidas del gato del escritor reduce el alcance a la intimidad de la librería Hokuto-do. Frente a Alas de Ónix. Edición especial limitada con cantos decorados: Serie Empíreo, 3 (Colección Especial), prescinde de la épica bélica y el sistema de sagas de gran escala. Su fantasía se apoya en el secreto doméstico más que en la batalla.",
+      "texto": "La leyenda de las mujeres gato también juega con gatos y tiempo, pero desde una leyenda. Alas de Ónix lleva a Violet Sorrengail al Colegio de Guerra Basgiath, sin librería Hokuto-do.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388277665",
-        "isbn-9788408331889"
+        "isbn-9791388277665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "388a730b5414ec2f",
-  "origen": "gemini-web"
+  "fuente_hash": "aa1c1fae6f475b25",
+  "origen": "meta-web"
 }

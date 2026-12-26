@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Galera protagoniza este relato de supervivencia bajo el régimen talibán en Afganistán, dirigido a lectores de drama contemporáneo con conflicto político y familiar. Su extensión de 384 páginas sostiene un arco centrado en el aislamiento y la búsqueda de salida.",
+      "texto": "María Galera, mallorquina que conoce a Nasrad en Londres, se convierte al islam y lo acompaña a Afganistán. Lectores de novela contemporánea siguen su encierro bajo el régimen talibán con dos hijos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta tirada limitada en formato de bolsillo con versión actualizada y revisada por Reyes Monforte. El sello la integra en su campaña de precio reducido e incorpora disponibilidad en tapa blanda, Kindle y audiolibro.",
+      "texto": "Penguin Bolsillo recupera la historia en edición limitada de bolsillo, actualizada y revisada por Reyes Monforte. Sus 384 páginas incluyen el contacto con Cinco Lunas tras el tercer embarazo.",
       "evidencias": [
-        "editorial",
         "edicion",
-        "autores",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Matrimonio mixto, conversión religiosa y consecuencias de la guerra articulan el conflicto de María Galera y Nasrad en Afganistán. El enfoque combina el testimonio periodístico ligado al programa Cinco Lunas con el seguimiento íntimo de la maternidad en cautiverio.",
+      "texto": "Afganistán, guerra y falta de documentación convierten el matrimonio en una situación de atrapamiento. El enfoque sigue la petición de ayuda y el amor familiar frente a leyes y costumbres desconocidas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La infiel también pone a Sara, profesora en Madrid, ante maternidad y duelo, sin Afganistán ni régimen talibán. La diva comparte autora, Reyes Monforte, frente al viaje de María Galera desde Londres.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466391566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6727887901668258",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

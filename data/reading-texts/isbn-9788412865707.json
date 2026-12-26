@@ -4,52 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Señorita Pasadomañana protagoniza el juego del Tiempo en este título infantil de fantasía de Adina Rosetti. Omini lo publica en castellano con 60 páginas, una extensión corta dentro del catálogo infantil. El título no lo numera como entrega de una serie.",
+      "texto": "De 3 a 8 años, para niños impacientes por hacerse mayores y familias que leen en voz alta. La Señorita Pasadomañana recurre a la Bruja Nunca y desordena horas, semanas y estaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El juego del Tiempo da título a la historia de la Señorita Pasadomañana, planteada como relato infantil de fantasía. Se lee como un volumen único de 60 páginas, sin que el título lo presente como parte numerada de una serie.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Omini concentra La Señorita Pasadomañana y el juego del Tiempo en un único tomo en tapa dura de 60 páginas. La publicación editorial indicada es el 7 de octubre de 2026. Kindle y audiolibro quedan fuera de los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como cuento seguido y da pie a jugar a ordenar el día: qué va antes, qué después, qué recuerdos guarda la Señora Ayer y qué pompas prepara la Señorita Mañana. El caos del Tiempo permite hablar de esperar sin sermón.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sesenta páginas en tapa dura y formato grande de 21 por 28 cm, pensado para compartir mirando las páginas. La edad indicada va de 3 a 8 años, aunque el texto largo pide acompañamiento en los más pequeños.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Coraline (edición ilustrada) comparte el terreno fantástico infantil, pero su edición se anuncia como ilustrada. Frente a ese volumen, el de Adina Rosetti se identifica por el juego del Tiempo y por su extensión de 60 páginas.",
+      "texto": "Clásicos Disney. Cuento de Navidad comparte lectura familiar y un tiempo que se revisita, pero con Mickey y sus amigos en clave navideña. Alas de fuego 2 es novela gráfica de dragones para lectores mayores, con aventura seriada en vez de cuento cerrado.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418637032"
+        "isbn-9788419487827",
+        "isbn-9788427223523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd8cda09d8303b1f",
+  "encargo": 2,
+  "fuente_hash": "edaf157927484ef4",
   "origen": "meta-web"
 }

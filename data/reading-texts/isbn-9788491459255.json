@@ -1,43 +1,53 @@
 {
   "id": "isbn-9788491459255",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amanda Gummer nombra a los Primeros lectores en Vamos al médico (Primeros lectores), así que la etapa lectora viene marcada desde la cubierta. El asunto es una visita al médico, planteada en solo 5 páginas. Picarona lo publica para público infantil.",
+      "texto": "De 3 a 5 años, niños que van por primera vez al médico comparten este álbum con padres o cuidadores. Amanda Gummer, especialista en primera infancia, supervisó unas páginas ilustradas por Marion Cocklico sobre cuidar el cuerpo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "5 páginas en tapa dura componen la edición de Picarona, fechada el 2026-10-19. Es un volumen muy breve frente a un álbum extenso y no tiene tapa blanda. Tampoco figuran Kindle ni audiolibro.",
+      "modulo": "esta_edicion",
+      "texto": "Marion Cocklico ilustra un álbum supervisado por la Dra. Amanda Gummer y pensado para primeras visitas médicas. Lengüetas, pestañas y ruedas forman parte del objeto, no un añadido posterior a la lectura.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Las lengüetas se levantan, las pestañas se mueven y las ruedas giran mientras se habla de ir al médico. Ese juego manual acompaña la idea de que la visita no da miedo y forma parte de hacerse mayor.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cinco páginas bastan para una primera aproximación médica entre los 3 y los 5 años. La brevedad deja el peso en manipular lengüetas y ruedas con un adulto, más que en seguir una historia larga.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bob Esponja: Una aventura pirata. Primeros lectores coincide en dirigirse a primeros lectores. Se separa por el escenario anunciado: una aventura pirata frente a la visita al médico de Amanda Gummer.",
+      "texto": "Crecer explora con Míriam Tirado la crisis de hacerse mayor en un álbum ilustrado. Cuentos para criar con sentido común reúne relatos de Armando Bastida, frente a la visita médica interactiva de Vamos al médico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408311294"
+        "isbn-9788417605278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6830f358974e4beb",
+  "encargo": 2,
+  "fuente_hash": "b18c237e980b7a26",
   "origen": "meta-web"
 }

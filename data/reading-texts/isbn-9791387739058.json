@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "432 páginas de Ali Hazelwood en Tubolsillo, adscritas a fantasía, romance y novela juvenil, con fecha editorial 2025-06-05. Amazon la sitúa en Juvenil desde 12 años, entre Fantasía y ciencia ficción y Romántica, y los afines la conectan con Alfa y Mortal & Inmortal: Dos romances paranormales.",
+      "texto": "Misery Lark acepta casarse con un licántropo para sellar la paz entre dos especies enemigas. La novela interesa a lectores de romance paranormal que busquen matrimonios pactados, desconfianza inicial y secretos personales. Lowe Moreland dirige la manada que debe acogerla, mientras ella persigue un objetivo ajeno al acuerdo político.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El padre de Misery utiliza a su hija para negociar una alianza entre vampiros y licántropos. Lowe acepta el matrimonio, pero sospecha que ella oculta sus verdaderas intenciones. La convivencia en territorio enemigo enfrenta la obligación política con los intereses privados de Misery, mientras la relación entre ambos empieza a cambiar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alfa continúa el terreno de fantasía y romance de Ali Hazelwood, frente a las 432 páginas de esta entrega. Jaque mate al amor (Novela romántica) cambia la fantasía por romance juvenil.",
+      "texto": "Alfa continúa el universo de Novia con otra relación entre personajes de distinta naturaleza, pero sitúa a una híbrida perseguida bajo la protección de un jefe de manada. Novia parte de un matrimonio diplomático entre enemigos tradicionales. Mortal & Inmortal también mezcla atracción y peligro sobrenatural, aunque reúne dos romances independientes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419988799",
-        "isbn-9791387739225"
+        "isbn-9791388108341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "098cb8ca8d346426",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "63f0ef053807c105",
+  "origen": "copilot-web"
 }

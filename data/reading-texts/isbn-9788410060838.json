@@ -1,54 +1,38 @@
 {
   "id": "isbn-9788410060838",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angel Ruiz plantea El rey de la farándula como una pieza breve de 60 páginas que dialoga con el teatro y las artes escénicas o visuales. Ediciones Antígona la publica en castellano con fecha 2026-10-22, pensada para quienes leen dramaturgia corta vinculada a Arte y diseño.",
+      "texto": "El Siglo de Oro en clave de cabaré barroco conviene a lectores de teatro que buscan una pieza breve y directa. Un personaje entre actor y confidente de Felipe IV dialoga con el público sin cuarta pared.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion",
-        "idioma",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ficción y episodios documentados se entrelazan para mirar el esplendor y el ocaso de una época. Textos áureos conviven con músicas de Monteverdi, José Marín o Juan Arañés, entre ironía, descaro y emoción.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Antígona edita El rey de la farándula exclusivamente en Tapa blanda, con 60 páginas en castellano. Al no figurar variantes digitales ni de audio, la edición Tapa blanda · Ediciones Antígona de 2026-10-22 concentra todo el recorrido del texto.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "En comparación con El agua de Valencia (TEATRO), de Daniel Tormo, El rey de la farándula comparte la forma dramática pero se concentra en un pliego breve de 60 páginas bajo Ediciones Antígona. Respecto a 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga, la diferencia visible en ficha está en la autoría individual y el cruce con arte y diseño.",
+      "texto": "La segunda esposa, de Pedro Calderón de la Barca, es un auto sacramental del Siglo de Oro. Seis personajes en busca de autor, de Luigi Pirandello, rompe también la escena, pero desde 1921 y sin el cabaré musical en torno a Felipe IV.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410060739",
-        "isbn-9788410060340"
+        "isbn-9788498164350",
+        "isbn-9781021185068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bad23164b3b2770",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "74c2925c2fecd4ca",
+  "origen": "meta-web"
 }

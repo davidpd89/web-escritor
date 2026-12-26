@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público interesado en las publicaciones de Guillermo Pérez Villalta encontrará Desde lo alto de una escalera dentro del ámbito artístico. Este título forma parte de las publicaciones de arte y diseño de Ediciones Atalanta, S.l.",
+      "texto": "Aficionados a pintura contemporánea recorrerán más de medio siglo de trayectoria del autor. Obras representativas permiten mirar geometría, composición, belleza y vacío en 232 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Guillermo Pérez Villalta firma Desde lo alto de una escalera, publicado como volumen artístico de 232 páginas con encuadernación en tapa dura. La versión en castellano de Ediciones Atalanta, S.l., fechada el 14 de octubre de 2026, corresponde al ISBN 9791399218008.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Geometría, composición, belleza y vacío ordenan revisión de más de medio siglo de pintura propia. Análisis de obras representativas conecta procesos creativos con historia del arte y tradición. Pintura entendida como conciencia, imaginación y diálogo constante guía mirada sobre universo creativo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las escalas de la pintura europea analiza papel de escala en evolución de pintura europea, con mirada histórica amplia. Desde lo alto de una escalera revisa trayectoria propia durante más de medio siglo: geometría, composición, belleza, vacío y procesos creativos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788484806691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3880aa2c070a655b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ca33cd3595e59d06",
+  "origen": "meta-web"
 }

@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos a los que les gusten la fantasía y la novela histórica y quieran empezar Los registros de Latro por su primer volumen. El título lo identifica como el n.º 1, así que conviene empezar por aquí y no por entregas posteriores.",
+      "texto": "La Grecia antigua de Latro atraerá a lectores interesados en la fantasía mitológica y los enigmas de identidad. Su incapacidad para conservar los recuerdos exige atención a las circunstancias que rodean al protagonista y a la naturaleza de los seres que encuentra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La amnesia de Latro convierte cada despertar en un nuevo problema de orientación y supervivencia. Su capacidad para ver divinidades y criaturas imperceptibles para otros mortales introduce una dimensión sobrenatural en una sociedad marcada por la guerra.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas se leen con comodidad en casa durante una novela extensa. En Kindle se lleva entero en el móvil y resulta más práctico para seguir una saga de varias entregas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los registros de Latro: 1, de Gene Wolfe, es la referencia más cercana dentro del catálogo, porque comparte autor y serie con El soldado de la niebla: 1 (Los registros de Latro), de Gene Wolfe. Quien compare ambas ediciones debe fijarse en que este título presenta la obra como el primer volumen de Los registros de Latro.",
+      "texto": "Historia de dos almas. Cruces comparte el interés por una verdad cuyo acceso está condicionado. En aquella novela, el misterio parte de unos manuscritos cuya lectura está prohibida; aquí, de la imposibilidad de Latro de retener sus propias experiencias.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399187328"
+        "isbn-9791388042256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae8310aa837e99f6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b9032ac9017aac62",
+  "origen": "chatgpt-web"
 }

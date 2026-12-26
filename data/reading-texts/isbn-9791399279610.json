@@ -1,48 +1,40 @@
 {
   "id": "isbn-9791399279610",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charlie, Charlie, de Andres Carrasco Romero, se orienta al público juvenil interesado en historias de terror y misterio. La obra combina ambas clasificaciones y se presenta como una narración de 220 páginas publicada por Fuerte Letra.",
+      "texto": "Para lectores juveniles de terror sobrenatural, Andres Carrasco Romero convierte broma con lápices cruzados en casa de Andrés. Algo esperaba desde 1932, cuando Charlie desapareció en Sanatorio de la Marina junto a Verónica.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Charlie, Charlie se publica en tapa blanda, con 220 páginas en castellano. Fuerte Letra presenta esta edición de Andres Carrasco Romero, identificada con el ISBN 9791399279610 y fechada el 22 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Voces, sombras y mensajes de número sin remitente acercan a Andrés y amigos a verdad del juego. Libro prohibido advierte que lo revelado exige algo a cambio; espíritus buscan ser recordados, no liberados.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A ciegas: 51 (Noches Negras), de Josh Malerman, comparte con Charlie, Charlie, de Andres Carrasco Romero, su vinculación con el terror y la intriga. La primera utiliza la ceguera como referencia central de su título, mientras que Charlie, Charlie presenta una denominación repetida y está clasificada también como lectura juvenil de misterio.",
+      "texto": "Los mensajeros de la oscuridad pone a Charlie Parker a investigar desaparición de hijo tras crimen atroz. Charlie, Charlie juega en cambio con lápices y sanatorio de 1932, frente a thriller de adviento en 25 días hasta Navidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387690458"
+        "isbn-9788411078030",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1007b05017e9e592",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cc99f8691ad91356",
+  "origen": "meta-web"
 }

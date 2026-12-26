@@ -3,26 +3,43 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Montena publica en castellano este volumen oficial de 160 páginas con cubierta rígida. Su contenido gráfico reúne más de trescientas ilustraciones conceptuales, además de imágenes procedentes de la producción cinematográfica.",
+      "modulo": "para_quien",
+      "texto": "Para fans de Kpop Demon Hunters que quieren entrar entre bastidores de su caza de demonios en 160 páginas. Jessica Yoon figura como autora en un recorrido desarrollado por Nucleus Studios con el equipo creativo.",
       "evidencias": [
-        "editorial",
-        "idioma",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Más de trescientas ilustraciones conceptuales, fotogramas en distintas fases y diseños finales distinguen este tapa dura oficial. Comentarios de guionistas, directores, artistas y animadores acompañan la preproducción reunida por Tracey Miller-Zarneke.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La creación artística de la película se examina desde las distintas disciplinas que intervienen en una producción animada. El proyecto, desarrollado por Nucleus Studios junto al equipo creativo, recoge aportaciones de profesionales del guion, la dirección y la animación.",
+      "texto": "El proceso de creación se muestra desde ilustraciones de preproducción hasta fotogramas del proceso de animación y diseños finales. Las aportaciones de creadores explican cómo se hizo la película récord de premios.",
       "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kpop Demon Hunters. Fan Book Oficial, de Jessica Yoon, ofrece curiosidades, juegos, acertijos y más de 50 pegatinas. Kpop Demon Hunters. Libro Oficial de Retos pone a prueba conocimiento con retos, sin arte de producción.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073882996"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47d49e942615dbce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "806c1ae947c4fe43",
+  "origen": "meta-web"
 }

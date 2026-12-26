@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tamaki y Amane (Manga Josei), de Fumi Yoshinaga, presenta a sus dos protagonistas desde el título y ocupa 224 páginas de lectura dibujada. Va dirigido en la práctica a quien ya lee manga y acepta seguir la historia en viñetas; quien busque solo texto, sin dibujo, o una novela al uso no es su lector.",
+      "texto": "Interesa a lectoras de manga josei que prefieren historias de amor entre familia, amigas y amantes. Fumi Yoshinaga reúne relatos en época actual, periodo Meiji, años 70 y posguerra en 224 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en Tapa blanda se hojean y releen mejor sobre una mesa que de pie en un trayecto. Figura únicamente ese formato físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada época cambia el vínculo: una madre descubre el beso de su hija, dos estudiantes se separan por matrimonio concertado y una mujer enferma conoce a un niño vecino. En posguerra, un soldado desmovilizado regenta un puesto con su antiguo superior y oculta un secreto.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ooku: Los Aposentos Privados, vol. 10 comparte autora, Fumi Yoshinaga, y lectura dibujada por volúmenes. Tamaki y Amane se presenta en cambio con dos nombres propios y la etiqueta Manga Josei en el título.",
+      "texto": "Ooku: Los Aposentos Privados, vol. 10 cierra un drama épico de ciencia ficción e historia japonesa sobre roles de género. Tamaki y Amane reduce la escala a relatos íntimos en cuatro épocas distintas. Ooku: Los Aposentos Privados, vol. 9 mantiene esa ambición histórica seriada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399277777"
+        "isbn-9791399277777",
+        "isbn-9788418739989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c549a5c9ae0121a",
+  "encargo": 2,
+  "fuente_hash": "e332eaa31843e346",
   "origen": "meta-web"
 }

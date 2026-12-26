@@ -4,34 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El 737 es el objeto de estudio de este manual bilingüe de Facundo Conforti, concebido para hispanohablantes interesados en formación aeronáutica. Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes combina la identificación técnica del modelo con un planteamiento lingüístico en español e inglés.",
+      "texto": "Hispanohablantes que se inician en el 737 y flojean en inglés estudian cada lección en español y luego en la página siguiente en inglés. Conocer ya la temática ayuda a fijar el vocabulario técnico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 198 páginas de Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes se presentan en tapa blanda. Aviation Bookstore LLC publica este manual de Facundo Conforti en castellano, con fecha del 2026-10-01 e ISBN 9798182727754.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes comparte con Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes el enfoque aeronáutico bilingüe de Facundo Conforti. La diferencia principal está en el avión tratado: el primero se centra en el Cessna 172 y el segundo introduce el 737.",
+      "texto": "Cessna 172 Manual del Piloto aplica el mismo método bilingüe a un avión ligero de escuela. Introducción a 737 traslada esas páginas enfrentadas a un reactor comercial, con 198 páginas de lecciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9798182842693"
@@ -40,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56703750f620b07a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6b0ec1b256dbd6fd",
+  "origen": "meta-web"
 }

@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791387501761",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a leer solos y prefieren un relato corto protagonizado por una mosca. No encaja con quien busque una lectura extensa, porque La mosca tiene 40 páginas.",
+      "texto": "De 5 a 8 años, La mosca utiliza el humor para cuestionar una escuela donde todo está excesivamente controlado. La entrada de un insecto altera las normas del Colegio San Pulcro y permite hablar del juego, los errores y la experimentación como formas de aprendizaje. El álbum también ofrece a los adultos una mirada irónica sobre la disciplina escolar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La mosca, de Maestra de pueblo, está en tapa dura, con 40 páginas en castellano, un álbum corto que aguanta las manos pequeñas, la relectura en el aula y el ir y venir en la mochila. La edición es de Triqueta Verde, con publicación el 2026-09-24, y la editorial la incluye en infantil. Como el único formato disponible es la tapa dura, quien lo busque para regalar o para la biblioteca infantil lo encuentra así y no en tapa blanda ni en digital.",
+      "modulo": "esta_edicion",
+      "texto": "La mosca reúne el texto de Maestra de pueblo y las ilustraciones de Puño en un álbum de 40 páginas encuadernado en tapa dura. El componente visual acompaña la transformación del Colegio San Pulcro, desde su orden inicial hasta el descontrol provocado por un insecto. La edición presenta una historia breve donde el humor gráfico forma parte de la reflexión sobre la escuela.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "formato_edicion",
+        "otros_papeles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 40 páginas de este álbum permiten compartir la historia con niños de 5 a 8 años en sesiones breves. El contraste entre la disciplina del Colegio San Pulcro y el caos causado por una mosca facilita comprender el conflicto mediante situaciones visuales y humorísticas. Su formato ilustrado también permite comentar cómo se aprende al jugar, equivocarse y experimentar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Leo Luna 3 - Un Halloween flipante (Jóvenes lectores), de Maestra de pueblo, La mosca se centra en un único animal y en un relato más breve, con 40 páginas. Frente a Maestra de pueblo. Borrón y cuenta nueva (Ficción), de Maestra de pueblo, Cristina Picazo, comparte autora, pero este libro se dirige a lectores infantiles y no a la ficción para un público mayor.",
+      "texto": "Leo Luna 3 también desarrolla una historia humorística en un colegio, pero utiliza Halloween y la identidad secreta de un extraterrestre como motores del conflicto. Maestra de pueblo. Borrón y cuenta nueva comparte el interés por el entorno educativo, aunque se presenta como una obra de ficción sobre una etapa de cambio. La mosca aborda la disciplina escolar mediante un álbum infantil centrado en el juego.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387741341",
@@ -44,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5feab0a2523fa940",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bf10186a473ad2ef",
+  "origen": "copilot-web"
 }

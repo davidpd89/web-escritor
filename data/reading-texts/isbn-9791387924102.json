@@ -4,16 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, los récords de selecciones y torneos como la Copa Mundial de la FIFA 2026 ordenan esta guía de Miguel Trujillo Fernández. Pregunta, por ejemplo, qué futbolista ganó tres Balones de Oro femeninos consecutivos.",
+      "texto": "Aficionados al fútbol desde 12 años que coleccionen récords tienen la edición 2027 actualizada. Pregunta por Brasil, debutantes en la Copa Mundial de la FIFA 2026 y tres Balones de Oro femeninos seguidos.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 12 años, 224 páginas en tapa dura funcionan como guía ilustrada de consulta sobre selecciones y torneos internacionales. Estadísticas, curiosidades, récords e historias, de la Copa Mundial de la FIFA 2026 a la Eurocopa Femenina de la UEFA, se leen por entradas y preguntas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guinness World Records 2026. Fútbol comparte el interés por marcas futbolísticas. World Football Records 2027 incorpora datos de torneos como la Eurocopa Femenina de la UEFA y la Copa Africana de Naciones.",
+      "texto": "Guinness World Records 2026. Fútbol selecciona 100 récords del fútbol masculino y femenino. World Football Records 2027 actualiza selecciones y torneos como la Eurocopa Femenina de la UEFA.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d86588a08701134e",
+  "encargo": 2,
+  "fuente_hash": "0ad894501366271e",
   "origen": "meta-web"
 }

@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la biblioteca de Alice Kellen y quiere dos novelas juntas en un solo volumen de 976 páginas. No encaja si busca un título único breve, porque Pack Nosotros en la luna + El mapa de los anhelos (Biblioteca Alice Kellen) reúne dos historias de romance y narrativa contemporánea.",
+      "texto": "Las historias de Rhys, Ginger y Grace interesan a lectores adultos de romance contemporáneo sobre distancia, duelo e identidad. El pack reúne Nosotros en la luna y El mapa de los anhelos, dos novelas independientes. Una desarrolla una relación mediante correos electrónicos y la otra parte de la pérdida de una hermana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, formato que soporta mejor las 976 páginas para relectura y préstamo. Al ser libro de bolsillo de Booket, resulta más manejable que llevar dos tomos separados de Alice Kellen.",
+      "modulo": "encaje_documentado",
+      "texto": "Nosotros en la luna relaciona el encuentro de Rhys y Ginger en París con una amistad mantenida a distancia mediante mensajes. El mapa de los anhelos sigue a Grace después de la muerte de su hermana y utiliza un juego de instrucciones para impulsar su búsqueda personal. El pack permite leer ambos conflictos sentimentales de forma independiente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autora y universo con El mapa de los anhelos (Biblioteca Alice Kellen), de Alice Kellen, que aquí viene incluido dentro del pack. Frente a Donde todo brilla (Novela), de Alice Kellen, este pack no es una novela suelta sino la suma de dos títulos en 976 páginas dentro de Biblioteca Alice Kellen.",
+      "texto": "Nosotros en la luna desarrolla el vínculo entre Rhys y Ginger después de un encuentro en París, mientras El mapa de los anhelos combina duelo y búsqueda personal. El pack reúne ambas novelas sin convertirlas en una saga. Todo lo que somos juntos pertenece a otra historia de Alice Kellen y funciona como cierre de una bilogía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408283850",
-        "isbn-9788408268154"
+        "isbn-9788408318934",
+        "isbn-9788408268154",
+        "isbn-9788408321194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ba195f21e9a4060",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89105d11b2158481",
+  "origen": "copilot-web"
 }

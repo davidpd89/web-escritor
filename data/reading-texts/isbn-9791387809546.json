@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magicornia 5 - El libro extraordinario coloca a Ana Punset dentro de Universo Unicornia, con el título identificándolo como el n.º 5. Montena lo clasifica en fantasía, aventuras e infantil, y lo fecha el 2026-05-21. 128 páginas marcan una extensión breve para seguir esa línea de Magicornia.",
+      "texto": "La quinta aventura de Magicornia sigue a Lucas cuando una lámpara empieza a conceder deseos con consecuencias inesperadas. Interesa a niños desde los 7 años que disfrutan de la magia con humor y problemas que resolver. Los capítulos cortos y las ilustraciones de Diana Vicedo facilitan la lectura autónoma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 7 años cumplidos, el texto sencillo y los capítulos breves permiten seguir los problemas que provoca la Lámpara de los Deseos. Las ilustraciones de Diana Vicedo aparecen a lo largo de la historia y ayudan a visualizar los objetos mágicos y los monstruos. La extensión es de 128 páginas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9791387809546 identifica la edición de Montena en tapa blanda de Magicornia 5 - El libro extraordinario. Ana Punset consta en castellano con 128 páginas, dentro de Universo Unicornia. Kindle, audiolibro y tapa dura no aparecen entre sus formatos.",
-      "evidencias": [
-        "isbn13",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Unicornia 5 - Un campamento en las nubes: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte Universo Unicornia con Magicornia 5 - El libro extraordinario. Ana Punset cambia el libro extraordinario por un campamento en las nubes en ese título afín.",
+      "texto": "Rescatadoras de Unicornios 10 - Viaje al País de los Gigantes comparte el universo de Unicornia y las aventuras mágicas, pero sigue a Paula, Claudia y Sara. En El libro extraordinario, Lucas ocupa el centro de la historia y el conflicto nace de los deseos concedidos por una lámpara.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419421418"
+        "isbn-9791387973063",
+        "isbn-9788419501295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac52d62b0519fa4e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c674521b995fdeb9",
+  "origen": "copilot-web"
 }

@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La señora Dalloway (VINTAGE) corresponde a lectores adultos interesados en los clásicos de la narrativa contemporánea. Virginia Woolf firma esta obra, cuyo título identifica a la señora Dalloway como figura central de referencia. La edición pertenece a VINTAGE y consta de 224 páginas.",
+      "texto": "La exploración de la conciencia atraerá a lectores adultos de novelas psicológicas con una marcada dimensión introspectiva. Los recuerdos sentimentales de Clarissa Dalloway contrastan con el sufrimiento de un veterano de guerra, dos experiencias individuales que transcurren por las calles del Londres de posguerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La señora Dalloway (VINTAGE) ofrece tapa dura y Kindle. La edición impresa de Newton Compton Editores tiene 224 páginas y está publicada en castellano desde julio de 2026. Su ISBN es 9791387788810.",
+      "modulo": "encaje_documentado",
+      "texto": "Los preparativos de una fiesta proporcionan el hilo conductor de una jornada en la que Clarissa revisa las decisiones de su juventud. En paralelo, Septimus Warren Smith experimenta las consecuencias psicológicas de la guerra. El contraste entre ambas vidas permite explorar la distancia entre las apariencias sociales y el sufrimiento íntimo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orlando (Contemporánea | Narrativa) comparte con La señora Dalloway (VINTAGE) la pertenencia a la narrativa de Virginia Woolf y la identificación de una figura mediante el título. Orlando presenta un nombre propio, mientras que La señora Dalloway incorpora un tratamiento y un apellido. La segunda se publica en la edición VINTAGE de Newton Compton Editores, con 224 páginas.",
+      "texto": "La habitación de Jacob comparte el interés por los límites del conocimiento de la identidad individual. La señora Dalloway aborda esa cuestión mediante el contraste entre dos experiencias personales durante una jornada londinense, marcada por los recuerdos de juventud y las consecuencias de la guerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788490623831"
+        "isbn-9791370092818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9eff75634bc801c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8014e106146077c1",
+  "origen": "chatgpt-web"
 }

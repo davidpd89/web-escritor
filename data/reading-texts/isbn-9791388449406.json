@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca una historia de 276 páginas publicada por Avant Editorial bajo el título Océano y encuadrada en Romance. Encaja con lectoras y lectores que siguen a Margarita Barbáchano Gracia y quieren una novela en castellano en tapa blanda; no encaja con quien busca ensayo o poesía.",
+      "texto": "Océano interesa a lectores de historias amorosas que abarcan décadas y relacionan los sentimientos con cambios históricos. Leonardo y Amanda viven encuentros y separaciones entre Chile, España y Francia, mientras la música de Quilapayún acompaña su trayectoria. La novela reflexiona sobre el amor juvenil y su persistencia cuando se aproxima la vejez.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda. Con 276 páginas, se lee en pocos días y resulta fácil de llevar en bolso o mochila. El formato en tapa blanda permite subrayar y prestar el ejemplar sin depender de dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "La relación de Leonardo y Amanda se desarrolla a ambos lados del Atlántico, entre despedidas y nuevas oportunidades de encuentro. Las dictaduras y las transiciones democráticas forman el contexto de una historia donde también pesan la amistad y el paso del tiempo. La música de Quilapayún conecta las etapas de un vínculo que desemboca en París cuarenta años después.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), ambos se encuadran en romance, pero Océano es obra de Margarita Barbáchano Gracia con 276 páginas y título propio, mientras el otro parte de citas a ciegas. Con 25 citas y un café (ACTUAL) comparte el motivo de los encuentros, aunque aquel se presenta con etiqueta ACTUAL y este se presenta como Océano en edición en tapa blanda.",
+      "texto": "Océano comparte con El olor del fin del mundo la importancia de una relación amorosa sometida a circunstancias que dificultan su continuidad. Océano extiende el vínculo entre Leonardo y Amanda durante cuarenta años, con escenarios europeos y latinoamericanos marcados por cambios políticos. El olor del fin del mundo concentra su conflicto en un amor prohibido atravesado por deseo, culpa y supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9791399120578"
+        "isbn-9786287832237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90ed81ba61398c12",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d8957bebc416a301",
+  "origen": "copilot-web"
 }

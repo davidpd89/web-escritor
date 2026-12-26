@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pasajera del Orient Express, escrita por Jacinta Cremades y editada por Grijalbo, despliega 320 páginas en castellano. Responde a quienes buscan ficción ambientada en trenes históricos y relatos de época.",
+      "texto": "Para lectoras de novela en doble época con viaje entre París y Estambul en tren. En 320 páginas, Flavie Sardou, escritora controlada por su madre y su editor, encuentra en cabina el diario de Louise, viajera de hace un siglo con un secreto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo dispone de este título en tapa blanda, con 320 páginas, y en Kindle. La edición en papel marca la extensión de 320 páginas, mientras Kindle ofrece el acceso electrónico desde 2026-09-17.",
+      "modulo": "encaje_documentado",
+      "texto": "Jaula de oro contemporánea y secreto pasado comparten recorrido en Orient Express promocional. Dos protagonistas en épocas distintas luchan por ser libres frente a control y enigma.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La avenida de las ilusiones (Novela histórica) coincide en el peso del marco histórico, pero abandona el escenario ferroviario de La pasajera del Orient Express. 6:01 comparte la referencia horaria y el pulso narrativo con un planteamiento distinto.",
+      "texto": "La mujer que desafió a Phileas Fogg sigue a Nellie Bly periodista en vuelta al mundo decimonónica. La pasajera del Orient Express cruza escritora actual con diarista secreta en mismo tren.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425375033",
-        "isbn-9781678189235"
+        "isbn-9788412543278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ded62d828b6281e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2f0354ad1394c52e",
+  "origen": "meta-web"
 }

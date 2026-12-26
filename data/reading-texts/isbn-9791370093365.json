@@ -4,33 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Haydn, Mozart y Beethoven concretan el estilo clásico estudiado por Charles Rosen en la colección Sendas. La lectura se ordena en torno a esos tres compositores nombrados en el título.",
+      "texto": "El análisis musical de Haydn, Mozart y Beethoven interesa a estudiantes de musicología y lectores con conocimientos de teoría musical. Charles Rosen examina cómo evolucionaron las relaciones entre ritmo, armonía y melodía durante el clasicismo. El estudio recorre desde el Opus 33 de Haydn hasta los últimos cuartetos de Beethoven, atendiendo a las decisiones compositivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Charles Rosen aparece en Alianza Editorial, dentro de Sendas, en tapa blanda de 616 páginas y en Kindle. La edición en castellano sobre Haydn, Mozart y Beethoven está fechada el 2026-10-15.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) comparte ensayo sobre arte. Varios autores tratan la estetización y la vida, frente al estilo clásico de Haydn, Mozart y Beethoven en Charles Rosen.",
+      "texto": "Dialéctica de la estetización y El estilo clásico comparten el análisis de cómo se construye la experiencia artística. El primero estudia las relaciones entre arte y vida desde una perspectiva filosófica. Charles Rosen concentra su investigación en la organización interna de la música de Haydn, Mozart y Beethoven, especialmente en las funciones del ritmo, la armonía y la melodía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788425454257"
@@ -39,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48a572a269a259b7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9bf8d660c7600725",
+  "origen": "copilot-web"
 }

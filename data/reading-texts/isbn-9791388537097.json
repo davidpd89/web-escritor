@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marco y Marina se pierden en el bosque y encuentran unos huevos misteriosos, en un cuento de 40 páginas de Paula Zurdo. La búsqueda de sus padres y el regreso a casa sostienen la aventura en EL EQUILIBRIO DE MORFEO.",
+      "texto": "De 6 a 9 años, sirve a lectores que disfrutan de búsquedas en el bosque con hallazgos mágicos y criaturas. Paula Zurdo plantea el recorrido de Marco y Marina tras dar con unos huevos en medio de su búsqueda.",
       "evidencias": [
-        "titulo",
         "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cubre de 6 a 9 años en 40 páginas de tapa dura, 24 × 17 cm y 309 g, con ilustraciones de Mariana Llaguer y Aida Ruiz. Publicado el 7 de diciembre de 2026, resuelve el viaje en una extensión corta.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La leyenda del lazo infinito también sitúa a un niño, Daniel, en un bosque con criaturas extraordinarias. Aquí son dos hermanos, Marco y Marina, y el misterio parte de unos huevos encontrados mientras buscan a sus padres.",
+      "texto": "Comparte con El secreto del volcán el gusto por maravillas escondidas en paisajes singulares, aunque aquí manda la pérdida de los hermanos en el bosque. A diferencia de MONEY Academy 1. MONEY Academy y la fuente de la eterna riqueza, no tiene vocación financiera.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388099489"
+        "isbn-9788408280422",
+        "isbn-9791388238246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fda42913498d48a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c725a447cec8c8c7",
+  "origen": "gemini-web"
 }

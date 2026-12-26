@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga seinen interesados en continuar una serie de Naoki Urasawa. El título lo identifica como el n.º 10 de una serie de 20, por lo que responde menos a las necesidades de quienes buscan iniciarse en la colección o leer un cómic independiente.",
+      "texto": "Desde 12 años, lectores de Yawara en nº 10 verán fin de su breve etapa universitaria y búsqueda de trabajo. Entrenada por abuelo Jigoro para ser campeona olímpica, ella sueña moda, amor y estudios.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, este tomo contiene 320 páginas de manga en castellano. La edición física permite apreciar la distribución de las viñetas sobre el papel y conservar el volumen junto al resto de la colección numerada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 12 años, con presión familiar de Jigoro y deseo de vida adolescente normal. Entrevistas laborales resultan más difíciles que medalla de oro olímpica para Yawara.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Futura estrella de judo según abuelo frente a joven que aspira lejos de entrenamientos y competiciones. Trabajo tras universidad traslada combate del tatami a entrevistas que no supera.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yawara! nº 11/20 comparte autoría y colección con este volumen, aunque su numeración corresponde al tomo siguiente. Pineapple Army nº 01/08: 1 (Manga Shonen) también pertenece a la producción de Naoki Urasawa, pero ofrece el comienzo de otra serie identificada como manga shonen, frente a la orientación seinen de este libro.",
+      "texto": "Yawara! nº 11/20 abre Campeonato Mundial de Judo para Yawara. El nº 10 se queda en entrevistas, fin universitario y choque con Jigoro, que la quiere primera campeona olímpica femenina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411409049",
         "isbn-9791388101427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8fe9902e88317df",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "a4556e5142507df8",
+  "origen": "meta-web"
 }

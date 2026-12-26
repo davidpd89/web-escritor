@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788408329695",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Felipe Pigna firma 76, una obra histórica de 512 páginas editada por Editorial Planeta el 2026-10-21. Su extensión extensa y el año marcado en el título apuntan a quienes buscan un desarrollo amplio de ese periodo.",
+      "texto": "El primer año de la dictadura argentina iniciada en 1976 centra esta investigación de Felipe Pigna. Interesa a lectores de historia política y derechos humanos que busquen comprender la relación entre el golpe militar, la represión y las decisiones económicas. El autor utiliza testimonios, entrevistas y documentación desclasificada para reconstruir los acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Quinientas doce páginas reúne la edición impresa de 76 bajo el sello Editorial Planeta, disponible tanto en tapa blanda como en Kindle. El ISBN 9788408329695 identifica el lanzamiento fechado el 2026-10-21.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Felipe Pigna examina cómo el golpe de 1976 permitió establecer un programa económico acompañado de violencia estatal organizada. El estudio analiza la participación de sectores civiles y militares, pero también la respuesta de sindicatos, estudiantes, artistas y organizaciones de derechos humanos. Las entrevistas y los archivos sirven para contrastar decisiones políticas y experiencias de resistencia.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desobedientes también aborda la dictadura argentina y sus consecuencias, pero reúne testimonios de familiares de responsables de la represión que reclaman memoria y justicia. 76 reconstruye el comienzo del régimen mediante documentación histórica y entrevistas a protagonistas de distintos ámbitos. Su alcance incluye la política económica, la violencia estatal y las resistencias sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789878231297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39a149aea8443725",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f1fa5cf0a645b313",
+  "origen": "copilot-web"
 }

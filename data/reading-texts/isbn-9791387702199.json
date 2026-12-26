@@ -4,31 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee libros ilustrados breves, de 40 páginas, como El jardín de los errores (Ilustrados), de María Márquez. No es la opción para quien busque una novela larga o una lectura para adultos.",
+      "texto": "La historia de Mei interesa a lectores infantiles que están aprendiendo a afrontar las equivocaciones y sus consecuencias. Ambientada en el Japón tradicional, utiliza un jardín secreto como metáfora del aprendizaje. El accidente en un santuario y el encuentro con una anciana permiten tratar la culpa, la paciencia y la reparación sin convertir el error en un castigo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Bookolia es en tapa dura y tiene 40 páginas, pensada para abrirse muchas veces y mirar las ilustraciones con calma. La cubierta rígida aguanta mejor el uso infantil, el préstamo entre hermanos y el guardado de pie en la estantería. También funciona bien como regalo, porque se presenta como un álbum breve y resistente.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Oficios de otros tiempos: 13 (Akipoeta), también de María Márquez, por compartir autoría. Este título se presenta como ilustrado y gira en torno a un jardín y a los errores, según su título.",
+      "texto": "Oficios de otros tiempos también acerca a los niños experiencias de generaciones anteriores mediante imágenes y lenguaje literario. Sin embargo, utiliza poemas sobre profesiones desaparecidas, mientras El jardín de los errores desarrolla una narración simbólica ambientada en Japón. La historia de Mei se concentra en la culpa y el aprendizaje emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388223099"
@@ -37,6 +23,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1a942ecd049bf9b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "15b40e8402f263a0",
+  "origen": "copilot-web"
 }

@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Solarpunk: 223 (Teatroautor), de Ruth Rubio Fernández, se presenta como una obra teatral vinculada a la ciencia ficción. Su pertenencia a Teatroautor la sitúa entre los textos dramáticos, mientras que el término solarpunk identifica su orientación temática dentro de la ficción especulativa.",
+      "texto": "Para lectores de teatro cómico y ciencia ficción, Ruth Rubio Fernández imagina luz solar privatizada. Todo el país lleva una semana a oscuras mientras compañías energéticas y Gobierno celebran recuperación económica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fundación Sgae edita Solarpunk: 223 (Teatroautor) en tapa blanda, con 112 páginas en castellano. El volumen de Ruth Rubio Fernández pertenece a la colección Teatroautor y está identificado con el ISBN 9788480489690.",
+      "modulo": "encaje_documentado",
+      "texto": "Una ministra tránsfuga se reúne con Úrsula, de la Red Roja de escritores que diseñan conflictos futuros. Julio, teleoperador de Ibersolar en pañales, y Lola, youtuber de La Línea de la Concepción, completan el choque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "LA SUSTITUTA: Fernando cree que la IA le ha quitado su trabajo. La IA piensa que no (Economía y Empresa), de Sixto Arias y Óscar F. Rodríguez, permite comparar Solarpunk: 223 (Teatroautor) con otra obra que incorpora elementos tecnológicos. LA SUSTITUTA plantea un conflicto laboral entre Fernando y la IA, mientras que Ruth Rubio Fernández sitúa su texto teatral bajo el concepto solarpunk.",
+      "texto": "R. U. R., de Karel Capek, dio nombre a los robots preguntando qué significa ser humanos. Solarpunk privatiza en cambio el sol y usa un cuento infantil como dato, frente a Hámster tras colonización intergaláctica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370205171"
+        "isbn-9791388581045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab15e58204b3080c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "40cb981ecff46faa",
+  "origen": "meta-web"
 }

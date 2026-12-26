@@ -4,41 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeñas manitas sitúa esta entrega de La ovejita que vino a cenar en 10 páginas de cartón de Steve Smallman. La casa encantada del título marca el escenario, dentro de Vacaciones y festividades según Amazon.",
+      "texto": "De 0 a 3 años, La ovejita y la casa encantada ofrece una aventura de Halloween con pestañas y mecanismos. Interesa a familias que buscan un cuento manipulativo con sustos tratados desde el humor. Estofado, el lobo y Tortilla visitan una casa embrujada donde las sorpresas forman parte del juego.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Diez páginas de cartón con mecanismos componen esta entrega de Pequeñas manitas de Steve Smallman en Beascoa. El recorrido lleva a la ovejita a la casa encantada dentro de La ovejita que vino a cenar, en un volumen breve pensado para manipular página a página.",
+      "modulo": "esta_edicion",
+      "texto": "La ovejita y la casa encantada pertenece a la línea de libros de cartón con mecanismos de La ovejita que vino a cenar. Sus diez páginas incorporan pestañas que permiten interactuar con las ilustraciones. Esta presentación adapta las aventuras de Estofado, el lobo y Tortilla a la manipulación de los más pequeños.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "autores",
-        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Las pestañas y mecanismos de La ovejita y la casa encantada permiten participar físicamente en el recorrido por la casa embrujada. El adulto puede acompañar la lectura mientras el niño manipula las partes móviles y observa las ilustraciones. Los sustos de Estofado, el lobo y Tortilla sirven como situaciones de juego compartido.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La ovejita y la casa encantada está recomendada de 0 a 3 años y tiene diez páginas de cartón. Las pestañas y los mecanismos están concebidos para manos pequeñas. El contenido presenta sustos en una casa embrujada, pero los trata como una aventura humorística protagonizada por Estofado, el lobo y Tortilla.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ovejita va al espacio (La ovejita que vino a cenar. Libro de cartón con mecanismos) (Pequeñas manitas) usa el mismo formato breve, pero Estofado y el lobo miran el espacio. Caja metálica con cinco cuentos (La ovejita que vino a cenar): Incluye las historias de la ovejita, los lobos, el cocodrilo, el tigre y la patita (Cuentos infantiles) reúne en cambio cinco aventuras en una lata.",
+      "texto": "La ovejita va al espacio y La ovejita y la casa encantada comparten protagonistas y formato de cartón con mecanismos. La primera lleva a Estofado y al lobo a una aventura espacial; la segunda los sitúa con Tortilla en una casa embrujada. Ambas permiten manipular pestañas, pero la historia de la casa utiliza los sustos propios de Halloween.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788448875435",
-        "isbn-9788448874278"
+        "isbn-9788448875435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba8216efd80cc678",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f03b6a065c9efd3e",
+  "origen": "copilot-web"
 }

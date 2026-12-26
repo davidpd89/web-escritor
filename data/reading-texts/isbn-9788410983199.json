@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julio Verne firma Dos años de vacaciones en Clásicos de la literatura, con 256 páginas de aventuras juveniles. El título anuncia una duración larga de vacaciones como punto de partida para lectores jóvenes de clásicos.",
+      "texto": "Jóvenes lectores de Julio Verne siguen a quince estudiantes de ocho a catorce años desde Auckland, Nueva Zelanda. Se embarcan en la goleta Sloughi para seis semanas de vacaciones en el mar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Con la tripulación en tierra, el barco mal amarrado navega a la deriva empujado por viento tempestuoso. Semanas en el océano terminan encallando en una isla desierta donde empieza la aventura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dos años de vacaciones (Clásicos de la literatura), de Julio Verne, consta en RBA Libros en tapa dura de 256 páginas, Kindle y audiolibro. La edición en castellano del 8 de abril de 2026 permite elegir entre el clásico impreso en tapa dura y la escucha completa.",
+      "modulo": "esta_edicion",
+      "texto": "Ilustrada e inspirada en la original del siglo XIX de Pierre-Jules Hetzel, en tapa dura de RBA Libros. Sus 256 páginas también están en Kindle y audiolibro para seguir la deriva del Sloughi.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viaje alrededor de la luna (Clásicos de la literatura), de Julio Verne, comparte colección y autor con Dos años de vacaciones. La diferencia está en el destino del título: la luna frente a unas vacaciones de dos años, y frente al África Austral de Aventuras de tres rusos y tres ingleses en el África Austral (Clásicos de la literatura), de Julio Verne.",
+      "texto": "Aventuras de tres rusos y tres ingleses en el África Austral mide meridianos en Sudáfrica con adultos. Dos años de vacaciones deja a escolares solos en isla desierta, frente a Cinco semanas en globo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410989238",
-        "isbn-9788410983038"
+        "isbn-9788467722192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f932de2bb1b334e",
+  "encargo": 2,
+  "fuente_hash": "d32c7f4ea9924405",
   "origen": "meta-web"
 }

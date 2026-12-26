@@ -4,48 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trono de cristal se dirige a lectores juveniles que buscan fantasía y quieren comenzar una serie. El título identifica esta edición especial limitada como el n.º 1, mientras que su género la diferencia de las novelas de ambientación realista. No responde a la búsqueda de una obra ajena a la fantasía.",
+      "texto": "Celaena, asesina de dieciocho años presa en Endovier, abre Trono de cristal con un trato de libertad. Quien empiece la saga la verá representar al príncipe en un torneo a muerte.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las minas de sal de Endovier dan paso a luchar contra asesinos y ladrones peligrosos del reino. Ganar o perder el torneo le daría la libertad a Celaena, pero también la acerca a descubrir su destino y a poner a prueba su corazón.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial limitada de Trono de cristal reúne 492 páginas en un volumen de tapa dura publicado por Editorial Hidra. Está editada en castellano y su disponibilidad se limita a las existencias. El ISBN 9788410163621 identifica esta presentación frente a otras ediciones de la obra.",
+      "texto": "Cantos pintados a color identifican esta edición especial limitada en tapa dura, hasta fin de existencias. Abre Trono de cristal con 492 páginas y la presentación de Celaena.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
         "sinopsis_editorial",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Trono de cristal se ofrece en tapa dura, con 492 páginas en un único volumen. La encuadernación rígida permite incorporarlo a una colección física de ediciones especiales y presentarlo como regalo. Es una opción de lectura en papel, con el espacio de almacenamiento que requiere este formato.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "saga_amazon",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trono de cristal se relaciona directamente con Corona de medianoche (EDICIÓN ESPECIAL LIMITADA): Edición limitada hasta fin de existencias: 2 (Trono de cristal), de Sarah J. Maas. Comparten serie y autoría, pero el título de Trono de cristal lo identifica como el n.º 1, frente al n.º 2 de Corona de medianoche.",
+      "texto": "Corona de medianoche continúa con Celaena ya campeona del rey, atrapada en intrigas y misterios del castillo de cristal. Heredera de fuego la muestra después obligada a servir al tirano que asesinó a su mejor amiga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410163638"
+        "isbn-9788410163638",
+        "isbn-9788410163645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e47144078c277ace",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "466e527c62aa4330",
+  "origen": "meta-web"
 }

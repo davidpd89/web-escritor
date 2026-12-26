@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Eyre: Edición especial con cantos tintados reúne la novela de Charlotte Brontë en una presentación de Alianza Editorial. Su inclusión editorial entre los clásicos y el romance la sitúa como una lectura de ficción literaria para adultos, con una extensión de 620 páginas.",
+      "texto": "La relación entre Jane Eyre y Rochester interesa a lectores de romance clásico con secretos y conflictos de conciencia. La atracción nace en Thornfield Hall, donde Jane trabaja como institutriz y debe defender su independencia. La novela combina tensión sentimental, una mansión de ambiente inquietante y decisiones que enfrentan el deseo con la libertad personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Thornfield Hall concentra el misterio que amenaza la relación entre Jane y Rochester. La protagonista llega para trabajar como institutriz y encuentra una casa marcada por silencios y secretos. El conflicto romántico adquiere una dimensión moral cuando Jane debe decidir cuánto está dispuesta a sacrificar de su autonomía por amor.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados son el rasgo distintivo de Jane Eyre: Edición especial con cantos tintados. Alianza Editorial publicó esta versión en castellano el 10 de septiembre de 2026, con 620 páginas y encuadernación en tapa dura. La presentación especial permite identificarla frente a otras ediciones de la novela de Charlotte Brontë.",
+      "texto": "Los cantos tintados distinguen esta edición especial de Jane Eyre, publicada por Alianza Editorial el 10 de septiembre de 2026. La traducción corresponde a Elizabeth Power y las ilustraciones de época son de F. H. Townsend. El volumen presenta la novela en tapa dura y conserva su desarrollo a lo largo de 620 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "traduccion",
+        "otros_papeles",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Hermanas Brontë (Contiene: Cumbres borrascosas y Jane Eyre) (Campaña edición con cantos tintados) comparte la presencia de Jane Eyre y el acabado de cantos tintados. La edición de Alianza Editorial se centra en la novela de Charlotte Brontë, mientras que el estuche reúne también Cumbres borrascosas, de Emily Brontë.",
+      "texto": "Sentido y sensibilidad, de Jane Austen, también relaciona las decisiones amorosas con las normas sociales y la autonomía femenina. Jane Eyre añade el misterio de Thornfield Hall y una relación marcada por secretos. Estuche Hermanas Brontë reúne esta novela con Cumbres borrascosas, otra historia donde la pasión entra en conflicto con las convenciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058403",
+        "isbn-9788408304852",
         "isbn-9791399083491",
-        "isbn-9791370093044"
+        "isbn-9788491058403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c6c1cc7296c4f49",
+  "encargo": 2,
+  "fuente_hash": "771dca884ee12b50",
   "origen": "copilot-web"
 }

@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeña Osa no puede dormir es una lectura infantil centrada en un personaje que tiene dificultades para conciliar el sueño. Alicia Acosta y Ester García plantean desde el título una situación cotidiana reconocible para los niños, dentro de una obra de 32 páginas publicada por Nubeocho.",
+      "texto": "A partir de 3 años, niños de cuento antes de dormir acompañan a Pequeña Osa, que debe hibernar hasta la primavera. Papá Oso empieza una historia y cada amigo que llega se queda a escucharla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nubeocho publica Pequeña Osa no puede dormir en tapa dura, con 32 páginas en castellano. Esta edición de Alicia Acosta y Ester García lleva el ISBN 9791388132742 y tiene fecha de publicación del 19 de octubre de 2026.",
+      "modulo": "edad_y_formato",
+      "texto": "Tejón, Marmota, Ardilla y Lirón entran por turnos en los brazos de Papá Oso y el cuento recomienza. Son 32 páginas encadenadas, con repetición clara para los más pequeños de la casa.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡A dormir, pequeña ballena!, de Bàrbara Castro Urío, comparte con Pequeña Osa no puede dormir la presencia de un animal protagonista y el tema del descanso. La primera formula una invitación a dormir dirigida a una ballena, mientras que Alicia Acosta y Ester García presentan a una osa pequeña que tiene dificultades para hacerlo.",
+      "texto": "La pequeña linterna que necesitaba descansar también es cuento para dormir sobre descanso y calma. Pequeña Osa no puede dormir convierte la interrupción en estructura: cada visita reinicia el relato de Papá Oso.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388269264"
+        "isbn-9781997229186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59ef38f893d0aeb1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5b56601b518ab08f",
+  "origen": "meta-web"
 }

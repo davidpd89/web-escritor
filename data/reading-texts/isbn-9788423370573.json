@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de filosofía y divulgación científica interesados en qué nos hace humanos, como plantea David Bueno Torrens en El arte de ser humanos (Ciencias Humanas y Sociales). Sus 304 páginas piden lectura reflexiva. No encaja con quien busque ficción o un libro de arte ilustrado.",
+      "texto": "La influencia de las experiencias artísticas sobre el cerebro interesa a docentes y lectores de divulgación neurocientífica. David Bueno relaciona disciplinas como la música y la poesía con el desarrollo intelectual, emocional y social, prestando atención a sus posibles aplicaciones educativas.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, en libro de bolsillo de 304 páginas. Ese tamaño facilita llevarlo encima y leer por capítulos cortos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El concepto de Homo artisticus sirve para examinar la creatividad como una característica de la condición humana. Mediante ejemplos y explicaciones científicas, el autor relaciona la interpretación cerebral de las manifestaciones artísticas con el aprendizaje, las emociones y la formación del pensamiento crítico.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El cerebro infantil: Las raíces invisibles del futuro explicadas desde la neuroeducación (Imago Mundi), de David Bueno Torrens, por compartir autoría. Aquí el foco se amplía al arte de ser humanos.",
+      "texto": "El cerebro infantil examina la importancia de las primeras etapas vitales en la configuración del cerebro desde la neuroeducación. El arte de ser humanos aborda el desarrollo cerebral desde otra perspectiva, centrada en la participación de las experiencias artísticas en el aprendizaje y la formación personal.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0330b03ced5046d5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a7c0d0c73ef01fcd",
+  "origen": "chatgpt-web"
 }

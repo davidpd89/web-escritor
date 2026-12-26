@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a James Joyce en relatos clásicos, en castellano y en una edición de 288 páginas de Austral Editorial. Al tratarse de relatos, la lectura se puede repartir por piezas y retomar sin recordar una única trama extensa, algo útil si se lee a ratos o se alterna con otros libros. Quien busque una novela larga y continua, o una primera lectura infantil o juvenil, encontrará un planteamiento distinto: piezas breves de un autor clásico para público adulto.",
+      "texto": "Dublineses se recomienda a lectores de narrativa breve que disfrutan de retratos urbanos construidos mediante personajes relacionados. James Joyce reúne quince historias situadas en el Dublín de comienzos del siglo XX. La ciudad proporciona continuidad al conjunto, desde las experiencias infantiles de los primeros relatos hasta la narración final, Los muertos.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dublineses, de James Joyce, se puede elegir en tapa dura de Austral Editorial, con 288 páginas, o en Kindle. La tapa dura protege mejor el volumen si se quiere conservar, regalar o releer relatos sueltos con el libro apoyado en casa, y aguanta mejor el uso repetido que una cubierta blanda. El Kindle conviene si se prefiere leer una pieza en el móvil o en lector electrónico durante un trayecto, sin cargar el ejemplar impreso ni ocupar espacio en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Los quince relatos de Dublineses componen una visión colectiva de la ciudad mediante episodios protagonizados por personas que aparecen, desaparecen y vuelven a cruzarse. Joyce organiza el recorrido desde perspectivas infantiles hasta experiencias posteriores de la vida urbana. La estructura permite leer historias individuales y, al mismo tiempo, reconocer una continuidad social y espacial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Exiliados (Contemporánea | Narrativa), de James Joyce, por compartir autor. Dublineses se diferencia por estar clasificado como relatos, frente a esa otra obra del mismo autor.",
+      "texto": "Exiliados también sitúa conflictos personales en Dublín, pero utiliza una pieza teatral centrada en una pareja y sus antiguas relaciones. Ulises profundiza en la vida interior mediante una novela de experimentación formal. Dublineses construye su retrato de la ciudad con quince narraciones conectadas por espacios y personajes, sin depender de un único protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466378161"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ef0ae924f6f2e20",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a186637aadaf88de",
+  "origen": "copilot-web"
 }

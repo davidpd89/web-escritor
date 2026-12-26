@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791387810863",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "512 páginas de romance firma Carla Martí en Dar el salto, publicado por Contraluz. Su extensión lo sitúa entre las novelas románticas largas del catálogo frente a lecturas breves del mismo género.",
+      "texto": "La competición de salto ecuestre sirve de escenario para lectores de romance con rivalidad, ambición y relaciones prohibidas. Carla Martí enfrenta a Elizabeth Vaux, una amazona decidida a batir un récord, con Rainer Keller, un antiguo campeón marcado por su última competición. Su colaboración profesional deriva en una atracción difícil de contener.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Contraluz pone Dar el salto en tapa blanda y en Kindle, sin tapa dura registrada. Carla Martí firma una edición impresa de 512 páginas identificada por 9791387810863. La fecha editorial que consta es 2026-09-17.",
+      "modulo": "encaje_documentado",
+      "texto": "Elizabeth necesita un entrenador para alcanzar una marca deportiva y acaba trabajando con Rainer, que lleva años apartado de la competición. Él acepta el encargo pese a los recuerdos dolorosos que le provoca regresar a ese entorno. La novela desarrolla la tensión entre sus objetivos profesionales y una relación que amenaza con superar los límites acordados.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juego de dos, de Ali Hazelwood, comparte el terreno romántico con Dar el salto. Carla Martí plantea su historia en 512 páginas, mientras el título afín sugiere una dinámica centrada en dos personas.",
+      "texto": "Escápate conmigo también desarrolla una relación romántica en un contexto de presión profesional, pero sigue a una dibujante de manga agobiada por una entrega. Dar el salto traslada esa tensión al deporte ecuestre y añade el conflicto entre entrenadora y alumno invertido: una joven amazona y un antiguo campeón que debe prepararla. Ambos relatos vinculan atracción y exigencias laborales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387810450"
+        "isbn-9791387918958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30f8a5cfece90532",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "81cc48094b53686b",
+  "origen": "copilot-web"
 }

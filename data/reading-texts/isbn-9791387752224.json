@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Watson se presenta como un clásico narrativo de Jane Austen para lectores adultos. Sus 96 páginas y su pertenencia a Clásicos ilustrados identifican una publicación breve dentro del catálogo de Editorial Alma.",
+      "texto": "El fragmento inacabado de Los Watson interesa a lectores que estudian la evolución narrativa de Jane Austen. Emma Watson regresa a una familia de recursos limitados después de haberse criado lejos de ella. El contraste entre su educación anterior y las circunstancias de sus parientes permite examinar cómo la posición económica y las expectativas matrimoniales condicionan su futuro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Watson se presenta en tapa dura como parte de la colección Clásicos ilustrados de Editorial Alma. Esta edición de la obra de Jane Austen tiene 96 páginas en castellano, una extensión breve dentro de las publicaciones de la autora. El volumen está identificado con el ISBN 9791387752224 y su publicación editorial corresponde al 14 de octubre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Emma Watson debe reconstruir su lugar dentro de una familia que apenas conoce y cuyas posibilidades económicas son reducidas. La sociedad de la Regencia inglesa convierte el matrimonio y el prestigio en factores decisivos para su futuro. La obra desarrolla ese conflicto desde la perspectiva de una joven educada en circunstancias diferentes a las de sus parientes.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los Watson se publica en una edición ilustrada de tapa dura de Editorial Alma, con traducción de Concha Cardeñoso. Giselfust firma las ilustraciones que acompañan el texto. El volumen reúne 96 páginas de una narración que Jane Austen dejó inconclusa, centrada en las dificultades familiares y sociales de Emma Watson.",
+      "evidencias": [
         "edicion",
-        "editorial",
-        "autores",
+        "traduccion",
+        "otros_papeles",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lady Susan (Clásicos ilustrados) y Los Watson (Clásicos ilustrados) son obras diferentes de Jane Austen publicadas dentro de la misma colección. Los Watson tiene 96 páginas en tapa dura y pertenece a Editorial Alma; Lady Susan ofrece otra narración de la autora bajo el mismo sello de Clásicos ilustrados.",
+      "texto": "Lady Susan comparte con Los Watson el examen de las expectativas matrimoniales y las relaciones de poder dentro de las familias. Lady Susan utiliza cartas para mostrar las maniobras de una madre que pretende dirigir el futuro de su hija. Los Watson presenta una narración inacabada sobre una joven que regresa a un hogar marcado por las dificultades económicas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752132"
@@ -46,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d1daf20f90d6362",
+  "encargo": 2,
+  "fuente_hash": "202cea994016e555",
   "origen": "copilot-web"
 }

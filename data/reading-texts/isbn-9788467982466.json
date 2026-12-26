@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elden Ring. El libro de arte oficial. Volumen 3 se identifica como libro de arte oficial y como Volumen 3. Quien sigue Elden Ring y busca material visual de esa obra tiene el volumen señalado en el título, firmado por Vario Artistas.",
+      "texto": "Jugadores de Elden Ring que coleccionan sus libros de arte llegan al Volumen 3 de 3, con 320 páginas. Complementa los dos anteriores con arte de la expansión Shadow of the Erdtree.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial publica las 320 páginas en tapa dura. Es el único formato disponible, sin tapa blanda, Kindle ni audiolibro para este Volumen 3.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Escenarios nuevos, enemigos, armas y armaduras creados para Shadow of the Erdtree llenan este Volumen III, pensado para maravillar y aterrar con arte conceptual. Reproduce el mismo contenido que la edición original japonesa y complementa los dos volúmenes anteriores.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Arte De Cuphead, de Eli Cymet, Tyler Moldenhauer, comparte la condición de libro de arte vinculado a un videojuego nombrado en el título. Elden Ring. El libro de arte oficial. Volumen 3 se diferencia por llevar Volumen 3 y la autoría de Vario Artistas.",
+      "texto": "El arte de Junji Ito Collection comparte libro de arte conceptual oscuro con bocetos y comentarios. Elden Ring se centra en escenarios y equipo de una expansión jugable, sin comentarios de autor señalados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467943207"
+        "isbn-9780241859223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec879ae8cc7c585e",
+  "encargo": 2,
+  "fuente_hash": "a5ad7a9fc4638856",
   "origen": "meta-web"
 }

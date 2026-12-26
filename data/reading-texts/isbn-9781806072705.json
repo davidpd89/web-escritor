@@ -4,35 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a bebés y niños pequeños que exploran los libros mediante el tacto y la escucha. Su propuesta sensorial y navideña se distingue de los cuentos destinados a niños que ya practican la lectura autónoma.",
+      "texto": "Para bebés y niños pequeños en fechas invernales, este cartón de 10 páginas de Lara Bryan apuesta por el estímulo sensorial. Ediciones Usborne lo publica en tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El niño toca las superficies sensoriales para activar los sonidos asociados a los personajes del invierno. La actividad termina con una escena musical en la que suenan todos los personajes juntos.",
+      "texto": "Se recorre palpando las texturas suaves de cada figura invernal para activar sus sonidos, hasta reunir todo el coro en la última página. Funciona como lectura compartida para acompañar con movimiento.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de cartón, presentada en tapa dura, contiene 10 páginas con elementos táctiles y sonoros. Su estructura rígida facilita la manipulación durante el juego y las sesiones de lectura acompañada.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Los abrazos del abuelo (¡Me encantan los abrazos!), también de Lara Bryan. Ambos títulos remiten al contacto físico, aunque No le hagas cosquillas al muñeco de nieve (Toco y escucho) centra su propuesta en la exploración sonora de personajes navideños y el otro presenta los abrazos familiares.",
+      "texto": "Mantiene la cercanía afectiva de Los abrazos del abuelo y la misma autoría, pero cambia el vínculo familiar por un juego sonoro de temporada invernal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b4243a9ba7e3c16",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f83fc7342e348d05",
+  "origen": "gemini-web"
 }

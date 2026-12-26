@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Pildoras de papel (Poesía) de Ana Patricia Moya, 134 páginas en tapa blanda de Huerga y Fierro Editores. Encaja con lectores de poesía y novela juvenil breve; no encaja con quien quiera guía de viajes.",
+      "texto": "La observación crítica de la realidad cotidiana interesa a lectores de poesía construida mediante escenas y apuntes breves. Ana Patricia Moya emplea estas pequeñas composiciones para examinar aquello que puede quedar oculto tras las interpretaciones interesadas de los acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 134 páginas. Con esa paginación, la rústica mantiene el libro manejable para lectura diaria.",
+      "modulo": "encaje_documentado",
+      "texto": "La escritura fragmentaria permite concentrar la atención en situaciones concretas y en aquello que revelan sobre el entorno. El planteamiento poético contrapone la observación directa a las versiones elaboradas para disimular determinados aspectos de la realidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Fábulas urbanas, también de Ana Patricia Moya y en afines. Pildoras de papel (Poesía) y Fábulas urbanas comparten autora, pero uno se encuadra en poesía y otro en narrativa contemporánea.",
+      "texto": "Las amigas muertas comparte con Pildoras de papel una aproximación crítica a experiencias que pueden pasar inadvertidas. Las amigas muertas examina el desgaste de los vínculos personales, mientras que Pildoras de papel recurre a escenas breves para cuestionar las representaciones distorsionadas de la realidad.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399121742"
+        "isbn-9791399253610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7adcaa6a340ebb8e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0231039a37cdee8b",
+  "origen": "chatgpt-web"
 }

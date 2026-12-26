@@ -1,32 +1,39 @@
 {
   "id": "isbn-9788414074190",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michelle Romo une tarot y gatos místicos en Tarot de los gatos místicos, publicado por Patas. Son 95 páginas en castellano sobre tarot con gatos como motivo del título. La extensión breve lo separa de manuales largos de tarot sin ese componente felino.",
+      "texto": "Desde los 12 años, interesa a quienes sienten curiosidad por el simbolismo del tarot y las ilustraciones de gatos. Michelle Romo transforma los personajes y motivos tradicionales de la baraja Rider-Waite en composiciones felinas que conservan la referencia a sus arquetipos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Michelle Romo publica Tarot de los gatos místicos en Patas únicamente en tapa blanda, con fecha 2026-10-15. El libro tiene 95 páginas en castellano sobre tarot y gatos místicos. Audiolibro y Kindle quedan fuera de esta edición de Patas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La reinterpretación gráfica de los arquetipos tradicionales constituye el eje del conjunto. Las figuras felinas aparecen acompañadas de motivos vegetales, planetarios y fantásticos dentro de un estuche que reúne 78 cartas y un libro de consulta para acompañar su exploración.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas y coronas + cartas y Tarot de los gatos místicos presentan barajas acompañadas de materiales explicativos y dotadas de una identidad temática propia. La primera recurre al imaginario de la fantasía romántica, mientras Michelle Romo adapta los arquetipos de Rider-Waite mediante personajes felinos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411723893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8a32de114dee457",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b3b32a3a3a104308",
+  "origen": "chatgpt-web"
 }

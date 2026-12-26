@@ -4,47 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las distopías políticas, la vigilancia institucional y las consecuencias de perder la libertad individual. Se aleja de quienes buscan ciencia ficción centrada en la exploración tecnológica o la aventura, pues el conflicto gira alrededor del control de la conciencia y la intimidad.",
+      "texto": "Quien vuelve a George Orwell o lo lee por primera vez seguirá a Winston Smith bajo vigilancia absoluta. Pensamiento, memoria, lenguaje y vida privada quedan controlados por el régimen totalitario.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Distopía de 1949 sobre manipulación política, censura y pérdida de libertad. La maquinaria de poder se mira desde un hombre atrapado, no desde una rebelión abierta ni una aventura futurista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Plutón Ediciones presenta el texto íntegro en un volumen de 384 páginas con ilustraciones de Alexis Chan. La encuadernación es de tapa dura y sus dimensiones son de 13,5 × 18,5 cm. Incorpora además cantos tintados y un marcapáginas de hilo integrado.",
+      "texto": "Plutón Ediciones presenta texto íntegro ilustrado por Alexis Chan, con traducción de Isobel Richardson. Cantos tintados, marca páginas de hilo y formato de 13,5 x 18,5 cms distinguen el volumen.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conserva las ilustraciones de Alexis Chan junto al texto completo de la novela y los acabados decorativos del volumen. Sus dimensiones de 13,5 × 18,5 cm permiten transportar una edición de 384 páginas relativamente compacta, mientras que el marcapáginas de hilo facilita retomar la lectura entre sesiones.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción) comparte la obra de referencia de George Orwell, pero presenta la historia mediante el lenguaje de la novela gráfica. Esta edición mantiene el texto íntegro acompañado de ilustraciones. Estuche 1984 + Rebelión en la granja (ediciones singulares) ofrece, en cambio, dos obras del mismo autor reunidas en un estuche.",
+      "texto": "1984. La novela gráfica adapta la misma distopía a viñetas, lectura visual frente a novela íntegra. Rebelión en la granja condensa a George Orwell en una fábula política breve y contundente.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466352062",
-        "isbn-9788445022917"
+        "isbn-9791387952877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cc72e5461f73266",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8f383280449333d6",
+  "origen": "meta-web"
 }

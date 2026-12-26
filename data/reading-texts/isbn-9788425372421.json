@@ -3,31 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Grijalbo edita las 688 páginas de esta novela histórica de Ildefonso Falcones. Su clasificación en herencia cultural la coloca junto a sus otros títulos históricos, con historia como materia editorial declarada.",
+      "modulo": "encaje_documentado",
+      "texto": "Dalmau vive entre familia obrera y Emma, por un lado, y mentor burgués católico, por otro. Su talento para capturar almas miserables en lienzo choca con ofertas que buscan comprar también su conciencia.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ante El elefante de marfil (Novela histórica), de Nerea Riesco, el parecido está en la novela histórica. La diferencia inmediata es la autoría de Ildefonso Falcones y su cercanía a La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados).",
+      "texto": "Saga La Catedral del Mar reúne en estuche la línea medieval de Arnau y sus herederos. La catedral del mar, con cantos pintados, aísla el primer volumen; este pintor es historia independiente de 1901.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466388177",
-        "isbn-9788425374593"
+        "isbn-9788466390637"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "bd29633b542dde34",
+  "encargo": 2,
+  "fuente_hash": "74666b9ed6c88d8c",
   "origen": "meta-web"
 }

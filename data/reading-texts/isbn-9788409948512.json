@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José, joven gallego que emigra a Cuba, protagoniza un cuento breve sobre tres huevos sin pagar y una deuda reclamada treinta años después. Quien busca humor y picardía popular en la Galicia de la emigración tiene aquí esa disputa en pocas páginas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Codicia y astucia se enfrentan cuando el tabernero convierte el precio de tres huevos en una fortuna según sus cuentas. La intervención del diablo desplaza el pleito hacia lo absurdo dentro de un relato corto.",
+      "texto": "Interesa a lectores de cuento corto humorístico y picardía popular gallega. José emigra a Cuba tras comerse tres huevos sin pagar y regresa treinta años después adinerado a saldar la deuda.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "24 páginas tiene el impreso en tapa blanda de José Manuel. Kindle ofrece la misma extensión breve de El Pleito de los Huevos: Un Cuento Corto en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "El tabernero convierte el precio de tres huevos en una fortuna según sus cuentas, treinta años después de la emigración de José a Cuba. La disputa se vuelve pleito absurdo donde hasta el diablo interviene, entre codicia y astucia popular.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clara del Pas, la reina del helado (Narrativas hispánicas) sigue ascenso social y secretos de una mujer. Persuasión: Edición especial con cantos tintados, de Jane Austen, gira en torno a un ex no olvidado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370094447",
+        "isbn-9788433952295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f495f27bc962f115",
+  "fuente_hash": "aafb59ad6b1fc122",
   "origen": "meta-web"
 }

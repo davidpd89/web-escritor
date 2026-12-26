@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Rossetti firma este volumen de poesía de 80 páginas publicado por Huerga y Fierro Editores en 2018. Su extensión breve lo sitúa entre los poemarios cortos de la autora, frente a antologías colectivas más amplias.",
+      "texto": "El lado doloroso del amor constituye el centro de Punto umbrío, un poemario de Ana Rossetti. Interesa a lectores de poesía amorosa que busquen una exploración de los momentos difíciles de la entrega sentimental. La imagen del desierto y las sombras sirve para expresar experiencias que acompañan al deseo de amar sin reservas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La disposición a entregarse al amor se enfrenta aquí con la posibilidad de atravesar experiencias dolorosas. El poemario utiliza imágenes de oscuridad y desierto para representar esa dimensión menos luminosa del sentimiento. La tensión no procede de una trama narrativa, sino del contraste entre entrega emocional y sufrimiento.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Señales Y Muestras: Prólogo de Manuel Rico (POESIA) comparte autora y formato de poemario breve, con prólogo de Manuel Rico. Punto umbrío (Poesía) aparece sin ese prólogo señalado y con ocho páginas más.",
+      "texto": "Señales y Muestras permite recorrer distintas etapas de la poesía de Ana Rossetti, con atención a la mezcla de tradición literaria, cultura pop e ironía. Punto umbrío concentra su expresión en las zonas dolorosas del amor. Almenara ofrece una perspectiva colectiva sobre la poesía contemporánea de Andalucía y Marruecos, en lugar de un único conflicto sentimental.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788492799039"
+        "isbn-9788492799039",
+        "isbn-9788410073951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "179146d0ed50a2ad",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3b93e16dc3919fc0",
+  "origen": "copilot-web"
 }

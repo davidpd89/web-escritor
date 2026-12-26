@@ -1,46 +1,49 @@
 {
   "id": "isbn-9788410557789",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de los dinosaurios de Dougal Dixon encaja con quien busca un título incluido en Infantil y juvenil y Divulgación científica centrado en dinosaurios. No encaja con quien quiere ficción narrativa larga, porque consta de 30 páginas en tapa dura.",
+      "texto": "De 6 a 9 años, lectores de dinosaurios que quieren aspecto, comportamiento y extinción con ilustraciones realistas. Dougal Dixon, paleontólogo, narra surgimiento y evolución con pop-ups y lengüetas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El mundo de los dinosaurios está disponible en Tapa dura, con 30 páginas que permiten pasar páginas con ilustraciones a doble página sin que se doblen. Al ser la única opción, se guarda bien y resiste el uso en lectura compartida.",
+      "modulo": "como_se_utiliza",
+      "texto": "Solapas, lengüetas y pop-ups despliegan dinosaurios con ilustraciones realistas mientras se lee cómo surgieron, evolucionaron, se comportaban y se extinguieron. Grandes hallazgos y formación de fósiles se siguen tocando cada mecanismo con cuidado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura de 30 páginas, 26 × 1.6 × 26.3 cm, para 6 a 9 años en mesa amplia. Dougal Dixon, paleontólogo, combina aspecto y comportamiento con pop-ups y lengüetas que piden manos cuidadosas pese a la edad indicada.",
+      "evidencias": [
         "numero_paginas",
-        "formato_edicion"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros), de Hélène Druvert coincide con El mundo de los dinosaurios de Dougal Dixon en el enfoque de fauna y en la inclusión en Divulgación científica para Infantil y juvenil. El de Dougal Dixon tiene 30 páginas sobre dinosaurios en tapa dura, mientras el de Druvert amplía el repertorio a fauna general con otro tratamiento visual.",
+      "texto": "El universo usa más de 100 solapas revisadas por un astrofísico para galaxias y exoplanetas. El mundo de los dinosaurios usa pop-ups y lengüetas para fósiles, hallazgos y extinción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387664763"
+        "isbn-9788410555495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c5d5eb2eb2e6d52",
+  "encargo": 2,
+  "fuente_hash": "29395486ccac303c",
   "origen": "meta-web"
 }

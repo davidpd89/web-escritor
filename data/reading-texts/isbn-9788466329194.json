@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte firma en Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción) una entrega de novela situada en la órbita histórica y de aventuras, con el título identificándola como el n.º 6. Esta edición de Penguin Bolsillo reúne 336 páginas en tapa blanda.",
+      "texto": "La sexta aventura del capitán Alatriste traslada la serie a los enfrentamientos navales del Mediterráneo. Corsarios de Levante interesa a quienes siguen al personaje y quieren leer sus peripecias entre las costas de Berbería y Constantinopla. Los abordajes, saqueos y encuentros con piratas sustituyen el escenario urbano por un conflicto marítimo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Mediterráneo de la expansión española sirve de escenario a esta entrega de las aventuras del capitán Alatriste. La acción se desarrolla entre operaciones de desembarco, ataques corsarios y enfrentamientos con piratas. La presencia de esclavos y saqueos sitúa las peripecias del protagonista dentro de un mundo marítimo marcado por la violencia y los intereses militares.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, comparte el mismo autor y el sello de bolsillo, aunque Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción) figura como el n.º 6 en su título. Con El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción), de Arturo Pérez-Reverte, Carlota Pérez-Reverte, coincide en el universo de ficción de Pérez-Reverte, pero incorpora la firma conjunta en esa referencia.",
+      "texto": "El capitán Alatriste permite conocer el comienzo de la serie antes de llegar a Corsarios de Levante, su sexta entrega. La primera novela presenta al espadachín y su entorno histórico, mientras que Corsarios de Levante desplaza la acción hacia las rutas marítimas del Mediterráneo. La isla de la mujer dormida también desarrolla aventuras en el mar, pero durante la Guerra Civil española.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490626603",
-        "isbn-9788466329149"
+        "isbn-9788466329149",
+        "isbn-9788466390323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6204d108f3498a81",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "688873433af48125",
+  "origen": "copilot-web"
 }

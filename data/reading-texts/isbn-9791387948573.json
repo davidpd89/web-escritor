@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que aprenden a leer en español e inglés, en el nivel 1 que anuncia el título. Sus 24 páginas lo hacen breve; no encaja con quien ya lee textos largos o busca lectura solo en un idioma.",
+      "texto": "De 5 a 7 años, Valiente se recomienda a niños que empiezan a leer en español e inglés mediante historias breves. Es el segundo libro de una colección de nueve, todavía en nivel inicial. La amistad entre Ana y un perro que busca hogar proporciona una situación sencilla para practicar ambos idiomas con dificultad progresiva.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Valiente / Brave, de Maria Grau I Saló, está en tapa blanda en la edición de Editorial el Pirata, con publicación el 17 de agosto de 2027. Sus 24 páginas en formato bilingüe español-inglés y nivel 1 se manejan bien en sesiones cortas de primeros lectores, pasando del texto en un idioma al otro dentro del mismo ejemplar; para un uso diario muy intensivo, la tapa blanda pedirá más cuidado que una cubierta rígida.",
+      "modulo": "edad_y_formato",
+      "texto": "Valiente ofrece 24 páginas en tapa blanda para practicar la lectura bilingüe entre los 5 y los 7 años. Ocupa el segundo puesto de una serie de nueve libros con dificultad creciente y pertenece al nivel principiante. La historia de Ana y el perro permite trabajar vocabulario relacionado con animales, amistad y hogar en español e inglés.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Daniel, El Bombero comparte con Valiente el nivel inicial de lectura bilingüe, aunque ocupa el primer lugar de la colección y presenta rescates realizados por un bombero. El Dragón que No Tenía Fuego pertenece al cuarto volumen y aumenta la dificultad hasta el nivel intermedio. Valiente mantiene una historia cotidiana centrada en la relación entre Ana y un perro.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387948597",
+        "isbn-9791387948566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1523b6719ef8707c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "64e874335d55f27e",
+  "origen": "copilot-web"
 }

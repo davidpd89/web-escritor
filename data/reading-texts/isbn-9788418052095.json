@@ -4,42 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La ciudad y los perros, de Mario Vargas Llosa, en una edición de 160 páginas vinculada al cómic y la novela gráfica. No encaja con quien busque una edición extensa solo en texto.",
+      "texto": "La ciudad y los perros pertenece a la narrativa literaria de Mario Vargas Llosa y se sitúa entre sus obras de ficción contemporánea. Es una lectura para adultos interesados en su trayectoria novelística. La edición de Reservoir Books figura con 160 páginas, mientras que la descripción bibliográfica recoge otra extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La ciudad y los perros, de Mario Vargas Llosa, tiene tapa dura de Reservoir Books, Kindle y audiolibro. La tapa dura protege sus 160 páginas, vinculadas al cómic y la novela gráfica, si se va a hojear a menudo, prestarlo o regalarlo; el Kindle lo deja en el móvil para leer sin cargar el volumen. El audiolibro permite seguirlo en escucha durante trayectos, pero renuncia al componente gráfico que sí se aprecia en papel o en pantalla.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La ciudad y los perros, Los cachorros (Láurea), también de Mario Vargas Llosa, pone el acento en los cachorros de su título. Le dedico mi silencio (Contemporánea | Narrativa) comparte autoría y se presenta desde el silencio.",
+      "texto": "Los cachorros y La ciudad y los perros permiten explorar dos títulos de ficción de Mario Vargas Llosa. También puede continuarse con La Fiesta del Chivo, otra obra de su narrativa contemporánea. La comparación se basa en su pertenencia a la bibliografía del autor, no en una equivalencia argumental documentada.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788466379779",
-        "isbn-9791387975685"
+        "isbn-9791387975685",
+        "isbn-9788466382694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6563bf29c053c1f",
-  "origen": "meta-web"
+  "fuente_hash": "e3539d9eaa0a34f4",
+  "origen": "copilot-web"
 }

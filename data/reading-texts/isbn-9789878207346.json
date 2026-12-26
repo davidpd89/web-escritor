@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patricia Suárez reúne 26 cuentos de perros y gatos en Cuentos brillantes: 26 cuentos de perros y gatos / Brilliant Tales: 26 Stories About Dogs and Cats. El número y los animales quedan claros desde el título.",
+      "texto": "De 7 a 10 años, Cuentos brillantes interesa a niños que disfrutan de historias sobre perros, gatos y sus familias. Patricia Suárez reúne 26 relatos sobre travesuras, lealtad y afecto entre personas y animales. Las narraciones exploran distintas experiencias de convivencia con mascotas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa dura reúnen los 26 cuentos de perros y gatos de Patricia Suárez. Editorial Guadal S.a. fecha Cuentos brillantes: 26 cuentos de perros y gatos / Brilliant Tales: 26 Stories About Dogs and Cats el 2027-04-20. No figuran tapa blanda ni Kindle entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuentos brillantes reúne 26 historias de perros y gatos en un volumen de 64 páginas para edades de 7 a 10 años. Su estructura de relatos permite leer episodios independientes sobre mascotas y sus relaciones con las personas. La edición se presenta en tapa dura.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos del mundo para ir a dormir y Cuentos brillantes reúnen varias historias que pueden leerse por separado. El primero propone relatos de distintas procedencias geográficas; el segundo concentra sus 26 cuentos en perros, gatos y sus vínculos con las personas. La colección de Patricia Suárez utiliza las travesuras y la lealtad animal como temas recurrentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408314592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62103f3f8257f6e7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cecf9989379c5292",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia y valores se dirige a lectores jóvenes interesados en la dimensión filosófica de la actividad científica. Su planteamiento como ensayo lo distingue de los manuales destinados al aprendizaje de disciplinas científicas concretas.",
+      "texto": "La influencia de los valores en la investigación interesa a estudiosos de filosofía de la ciencia y tecnociencia. Javier Echeverría Ezponda examina cómo las decisiones científicas responden también a intereses económicos, políticos, sociales y ecológicos. Su propuesta supera el análisis del conocimiento para estudiar las acciones de los investigadores y los conflictos que condicionan su trabajo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 221 páginas en castellano y permite incorporar anotaciones manuscritas durante la lectura. La versión Kindle facilita la consulta desde dispositivos electrónicos y permite ajustar el tamaño de la letra.",
+      "modulo": "esta_edicion",
+      "texto": "Publicada originalmente en 2002, Ciencia y valores incorpora en esta edición un epílogo que amplía su planteamiento filosófico. Javier Echeverría Ezponda relaciona su teoría de los valores con la Estimativa de Ortega y Gasset y examina sus implicaciones ontológicas. El añadido permite leer la propuesta inicial junto con una revisión de sus antecedentes intelectuales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las decisiones científicas se examinan a partir de los intereses y principios que orientan la investigación. Javier Echeverría Ezponda incorpora factores jurídicos, militares, económicos y sociales al análisis de la tecnociencia. Su interpretación ontológica, apoyada en Frege, entiende los valores como funciones que necesitan una relación para concretarse, no como cualidades propias de los objetos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciencia y valores comparte autoría con La revolución tecnocientífica, también de Javier Echeverría Ezponda. Mientras el primero sitúa los valores en relación con la ciencia, el segundo presenta desde su título una perspectiva centrada en la transformación tecnocientífica.",
+      "texto": "La revolución tecnocientífica también examina la transformación de la ciencia y su vinculación con intereses militares, económicos y sociales. Ciencia y valores profundiza en los criterios que orientan esas actividades y en los conflictos entre distintas prioridades. Ambos trabajos permiten estudiar la tecnociencia contemporánea, aunque uno destaca su evolución histórica y el otro desarrolla una teoría filosófica de la acción científica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399212495"
@@ -35,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e114867de36783a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e8bb3abda9d59d7a",
+  "origen": "copilot-web"
 }

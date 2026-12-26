@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Nana en orden y quiere romance en manga shojo, con la edición en castellano de Planeta Cómic. No encaja con quien busca novela en prosa o relato autoconclusivo, porque consta como cómic y novela gráfica en tapa blanda.",
+      "texto": "La segunda entrega de la edición en 21 tomos de Nana atraerá a lectores de historias sobre independencia y amistad. Las diferencias de carácter entre Nana Komatsu y Nana Oosaki permiten explorar dos maneras de afrontar las relaciones sentimentales y construir una vida en Tokio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda, con 192 páginas en castellano de Planeta Cómic. Ese volumen de Ai Yazawa, publicado el 2017-02-21 como tomo 2, se guarda fácil junto al resto de la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "La llegada a una gran ciudad y la decisión de compartir vivienda establecen las bases del vínculo entre las protagonistas. Sus personalidades contrapuestas generan una dinámica narrativa centrada en las aspiraciones individuales y el apoyo mutuo ante las dificultades.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 01/21: 1 (Manga Shojo), de Ai Yazawa, es el tomo anterior de la misma serie que Nana nº 02/21: 2 (Manga Shojo), con misma autora y editorial, por lo que comparten tono y público. Nana nº 02/07: 2 (Manga Shojo) también corresponde al segundo tomo de Nana, de Ai Yazawa, pero en otra edición distinta a la de Nana nº 02/21.",
+      "texto": "Nana nº 04/07: 4 (Manga Shojo) retoma la convivencia como elemento de conflicto, esta vez dentro de una relación sentimental con Takumi. El segundo tomo de la edición en 21 volúmenes sitúa el foco en el piso compartido por las protagonistas y el nacimiento de su amistad.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491460084",
-        "isbn-9788411619011"
+        "isbn-9791387780364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c96277f6df20238",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "25ce06293ddcce6e",
+  "origen": "chatgpt-web"
 }

@@ -1,49 +1,40 @@
 {
   "id": "isbn-9791399269178",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía es el género de No consigo, de Miguel Albero, publicado por Bajamar Editores. El volumen reúne 92 páginas en castellano y se presenta como una publicación poética independiente, sin indicación de pertenencia a una serie en su título.",
+      "texto": "No consigo interesa a lectores de poesía introspectiva que reconocen en los intentos fallidos una forma de identidad. Miguel Albero distingue entre los fracasos superados y aquellos deseos que siguen resistiéndose al esfuerzo. La propuesta invita a examinar las propias limitaciones mediante una lista de objetivos incumplidos, convertida en retrato personal.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No consigo tiene una edición de 92 páginas en tapa blanda, publicada por Bajamar Editores. Es el formato recogido para este poemario de Miguel Albero, con texto en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La persistencia de los objetivos inalcanzados constituye el núcleo de No consigo. Miguel Albero plantea que la identidad se reconoce mejor en aquello que todavía se intenta sin éxito que en los logros acumulados. La imagen de un inventario personal de fracasos transforma una experiencia cotidiana en una reflexión sobre el tiempo, la voluntad y la percepción de uno mismo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "autores",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con No consigo su adscripción a la poesía. La diferencia identificable está en la presentación: el título de Manuel Vivanco anuncia expresamente 100 poemas, mientras que No consigo, de Miguel Albero, se identifica mediante un título breve y una extensión de 92 páginas.",
+      "texto": "La rima es mi remo también utiliza la poesía para examinar heridas personales y procesos de reconstrucción, pero incorpora el amor y la expresión urbana. El silencio una piel comparte la atención a una experiencia íntima que se revela progresivamente. No consigo centra su reflexión en los deseos incumplidos que persisten y terminan definiendo la imagen que cada persona tiene de sí misma.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9788494853548",
+        "isbn-9781971710815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fba72d037f3eb84",
+  "encargo": 2,
+  "fuente_hash": "50a3acb6ab9435f5",
   "origen": "copilot-web"
 }

@@ -1,47 +1,40 @@
 {
   "id": "isbn-9791388306334",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para público infantil y juvenil que busque fantasía breve o de extensión media con un título de aire fabuloso. La canción del saltamontes, escrita por Julia Kahrs, figura en el catálogo bajo fantasía e infantil y juvenil. Se publicó el 2026-10-19 en castellano.",
+      "texto": "Desde los 10 años, La canción del saltamontes interesa a lectores de fantasía con misterios y protagonistas incomprendidos. Myrthel adquiere la capacidad de comunicarse con animales después de una avalancha. Su ingreso en Skoklefald introduce un ambiente amenazador donde otros jóvenes comparten la experiencia de poseer facultades que los adultos rechazan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nórdica Libros publica La canción del saltamontes en tapa blanda con 336 páginas y también en formato Kindle. Ambas opciones corresponden al ISBN 9791388306334 en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 10 años, La canción del saltamontes desarrolla su aventura fantástica a lo largo de 336 páginas. El sanatorio de Skoklefald concentra buena parte del conflicto y aporta una atmósfera inquietante. La historia combina situaciones de peligro, humor y reflexiones sobre la pérdida y la aceptación personal, con traducción de Ana Flecha Marco.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a MÁGICAS 2 - La canción secreta de las sirenas: (Libros para niñas de 7, 8 y 9 años) (Jóvenes lectores), de María Lozano Cano, La canción del saltamontes no figura en la ficha como numerada y alcanza 336 páginas. Con A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, comparte el terreno de fantasía para lectores jóvenes, pero aquí la firma es de Julia Kahrs.",
+      "texto": "Harry Potter y el misterio del príncipe comparte con La canción del saltamontes la presencia de jóvenes vinculados a capacidades extraordinarias y amenazas difíciles de afrontar. Harry regresa a Hogwarts para cursar sexto, mientras Myrthel llega a Skoklefald después de revelar su don. La novela de Julia Kahrs incorpora además el duelo y la incomprensión adulta como conflictos centrales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387741389",
-        "isbn-9788410558595"
+        "isbn-9788419275851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8da3fd75fa77470",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "97126d5eb6f95165",
+  "origen": "copilot-web"
 }

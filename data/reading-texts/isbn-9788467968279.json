@@ -4,36 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al manga de ciencia ficción que disfrutan siguiendo las aventuras de unos mismos protagonistas durante varios volúmenes. Al tratarse de la cuarta entrega, resulta menos adecuado para lectores que prefieren relatos autoconclusivos o quieren comenzar la serie desde su origen.",
+      "texto": "Para lectores de Katsuhiro Otomo que avanzan por orden y llegan al cuarto tomo tras el ecuador del tercero. Kaneda y Tetsuo alcanzan uno de los puntos más intensos de sus aventuras, en 400 páginas en gran formato y a todo color.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una narración gráfica de ciencia ficción que continúa las peripecias de Kaneda y Tetsuo. Su estructura corresponde a una historia desarrollada por entregas, con personajes recurrentes y una trama que se prolonga más allá de este volumen. El gran formato y el color forman parte de la presentación visual.",
+      "texto": "Kaneda y Tetsuo concentran el conflicto en esta cuarta entrega intermedia, de 400 páginas. Sin ser arranque ni desenlace, funciona como tramo de escalada: viene del ecuador del tercer tomo y deja la historia a las puertas de la recta final.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 400 páginas se presentan en tapa blanda, con una edición de gran formato en color. La superficie de lectura permite apreciar los detalles del dibujo y detenerse en la composición de las viñetas. Por sus características, es un volumen pensado tanto para la lectura en papel como para conservar la colección.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Akira color 03 (Nuevo pvp): 3 comparte con este volumen la presentación en gran formato y color de la obra de Katsuhiro Otomo. Akira color 05 (Nuevo pvp): 5 introduce el tramo próximo al desenlace. La cuarta entrega se sitúa entre ambas y continúa las aventuras de Kaneda y Tetsuo.",
+      "texto": "Akira color 03 deja la historia en su ecuador, con Kaneda, Tetsuo y compañía en gran formato y color. Akira color 04 continúa desde ahí en 400 páginas y sube la intensidad antes de que Akira color 05 encare la recta final.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788467968262",
@@ -43,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "942174594e4904e6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "144c64f9c37e7820",
+  "origen": "meta-web"
 }

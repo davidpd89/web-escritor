@@ -1,47 +1,40 @@
 {
   "id": "isbn-9788491876533",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pálido criminal (Serie Negra), de Philip Kerr, pertenece a la narrativa de misterio para adultos. Su inclusión en Serie Negra lo sitúa entre las lecturas de intriga criminal, con una extensión de 352 páginas en la edición de RBA Libros.",
+      "texto": "Para lectores de novela negra histórica, segunda entrega de Bernie Gunther de Philip Kerr en Berlín nazi. Reinhard Heydrich recurre al investigador privado pese a su odio hacia los nazis.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pálido criminal (Serie Negra) se publica en tapa blanda, con 352 páginas en castellano. RBA Libros presenta esta edición de Philip Kerr con el ISBN 9788491876533, dentro de Serie Negra.",
+      "modulo": "encaje_documentado",
+      "texto": "Mientras Hitler prepara una guerra, un psicópata asesina y viola a muchachas jóvenes de apariencia aria. Las altas esferas no toleran esa ofensa y Gunther colabora para atraparlo, con traducción de Isabel Merino Sánchez.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Réquiem alemán (Serie Negra), de Philip Kerr, comparte con Pálido criminal (Serie Negra) la pertenencia a Serie Negra y la orientación hacia la intriga. Réquiem alemán aparece descrita como un thriller histórico, mientras que Pálido criminal se presenta como una obra de misterio, sin que su clasificación concrete una ambientación histórica.",
+      "texto": "Violetas de marzo abre la serie con collar de diamantes y matrimonio asesinado en 1936. Pálido criminal pone a Gunther a trabajar para Heydrich, mientras El lado oscuro de la quinta duda de la muerte accidental de un abuelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370315801"
+        "isbn-9791370310578",
+        "isbn-9791370313241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fa2e18b876b0a85",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "867d6ebbc33610e2",
+  "origen": "meta-web"
 }

@@ -1,48 +1,49 @@
 {
   "id": "isbn-9788410695726",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Equipo Todolibro dedica Mascotas a público infantil dentro de Tira y escucha, con 10 páginas en tapa dura. Todolibro lo publica en castellano y el tema queda limitado a las mascotas.",
+      "texto": "Pequeños desde 3 años con mascotas en casa deslizarán ventanitas para saber más de sus animales preferidos. Juegos y actividades ocupan 10 páginas de aprendizaje casi sin darse cuenta.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mascotas (Tira y escucha), de Equipo Todolibro, se vende solo en tapa dura con 10 páginas en castellano. Todolibro lo fecha el 2026-06-22 y lo clasifica en infantil y juvenil. Tapa blanda, Kindle y audiolibro separado no están disponibles.",
+      "modulo": "como_se_utiliza",
+      "texto": "Deslizar las ventanitas de cada página revela datos de mascotas y da paso a juegos y actividades propuestas. El título Tira y escucha suma gesto y sonido a esa exploración en 10 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Diez páginas en tapa dura para desde 3 años piden deslizar, mirar y jugar en ratos cortos. Mascotas cercanas, no fauna lejana, hacen que cada ventanita se relacione con animales conocidos en casa.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El bosque (Tira y escucha), de Equipo Todolibro, comparte serie y gesto de tirar y escuchar. Frente al bosque de aquel título, aquí el contenido son las mascotas, en las 10 páginas de Mascotas.",
+      "texto": "La granja, también Tira y escucha, hace tirar lengüetas para oír a vaca, cerdo y oveja. Mascotas acerca el mecanismo a animales preferidos de casa y añade juegos y actividades entre ventanitas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410695702"
+        "isbn-9788410695696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4f05aa22284e09c",
+  "encargo": 2,
+  "fuente_hash": "cc351c66670e8fc6",
   "origen": "meta-web"
 }

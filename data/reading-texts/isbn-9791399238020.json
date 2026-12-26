@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El punk de Ramones. El ataque relámpago del punk: 24 (Elepé) guía este estudio breve de Raúl Tamarit. Con 160 páginas en el sello Efe Eme, responde a lectores interesados en la memoria discográfica de la banda.",
+      "texto": "Interesa a lectores de punk que desmenuzan Ramones, el disco de 1976 que abrió puertas al punk rock. Raúl Tamarit repasa ensayos, portada, grabación y cada canción con Joey, Johnny, Dee Dee y Tommy Ramone. Una segunda parte sigue su impacto en España.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato de Ramones. El ataque relámpago del punk: 24 (Elepé) en el catálogo. Esta edición de Efe Eme consta de 160 páginas en castellano y lleva fecha de publicación 2026-11-11.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Orígenes neoyorquinos, primeros conciertos y personalidades de los cuatro miembros explican un fenómeno irrepetible. Después, músicos españoles de finales de los setenta y comienzos de los ochenta reciben esa influencia en rock y punk. El álbum se lee canción a canción.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prince & Purple Rain. 40 Aniversario homenajea Purple Rain en su 40 aniversario, lejos del punk de 1976. De gira con los ramones mira a la banda en gira y mito popular, sin detenerse en cada canción del debut. Aquí España recibe el impacto en segunda parte.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448043698",
+        "isbn-9788412481655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26cc9ab08bbc9b98",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "be48891af352bb5d",
+  "origen": "meta-web"
 }

@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee memorias en primera persona y quiere un libro de 320 páginas de Maruja Torres. No encaja con quien busca manual práctico o ficción, porque la editorial lo sitúa en biografías y memorias.",
+      "texto": "La mirada humorística sobre el envejecimiento interesa a quienes disfrutan de las memorias alejadas de la solemnidad. Maruja Torres convierte sus hábitos diarios y recuerdos personales en reflexiones sobre la adaptación a una etapa vital marcada por las pérdidas y una mayor conciencia del tiempo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda como libro de bolsillo de Booket, con 320 páginas. Ese formato de bolsillo facilita llevar Cuanta más gente se muere, más ganas de vivir tengo (Biografías y Memorias) en el bolso y leerlo a ratos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aceptar los cambios asociados al paso de los años constituye el núcleo de estas reflexiones autobiográficas. La autora recurre a la observación de sus propias costumbres y a la autocrítica humorística para examinar las contradicciones de una existencia que adquiere nuevas perspectivas durante la vejez.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cuanta más gente me jode, más buenos momentos tengo (Voces de hoy) porque comparte autora, Maruja Torres, y tono memorialístico. Se diferencia en que Cuanta más gente se muere, más ganas de vivir tengo (Biografías y Memorias) tiene 320 páginas y se encuadra en biografías y memorias en formato de libro de bolsillo.",
+      "texto": "Recuérdame bailando comparte la exploración de la fragilidad de la existencia desde una experiencia personal. Su relato se articula alrededor de la historia de una hermana, mientras que Cuanta más gente se muere, más ganas de vivir tengo examina el envejecimiento propio mediante la ironía y la evocación autobiográfica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388279096"
+        "isbn-9788408323778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e923896d6bbb51d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eb535d1a4d491546",
+  "origen": "chatgpt-web"
 }

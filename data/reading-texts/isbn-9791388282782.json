@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee teatro de Jimena Coppolino y busca una obra breve para leer o poner en escena. Sus 80 páginas piden una lectura concentrada, no una novela larga. Quien busque narrativa extensa o argumento desarrollado en prosa encontrará aquí otro tipo de texto.",
+      "texto": "Público teatral interesado en memoria feminista escucha a Dedé contar a Patria, Minerva y María Teresa Mirabal. Jimena Coppolino reconstruye a las Mariposas asesinadas bajo Trujillo en República Dominicana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de 80 páginas, manejable para llevar a un ensayo o a clase. Ese formato facilita subrayar y pasar páginas durante la lectura en voz alta. Como obra corta, se lee en una sola sesión sin necesitar otro soporte.",
+      "modulo": "encaje_documentado",
+      "texto": "La cuarta hermana viva constituye a las muertas en palabras, actos y jardín. Contar a quien cuenta convierte dolor organizado en lucha e inspiración para generaciones y pueblos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La soledad de los cuerpos celestes reúne a tres hermanas tras morir su madre en la casa familiar. La armadura es comedia de enredo con familia noble venida a menos, frente a testimonio de Dedé Mirabal.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387644895",
+        "isbn-9791399237573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96cd6e7ab5318505",
+  "encargo": 2,
+  "fuente_hash": "0b7cc721af7d075d",
   "origen": "meta-web"
 }

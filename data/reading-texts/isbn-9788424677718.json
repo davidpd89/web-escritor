@@ -4,35 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de primeros capítulos que disfrutan con El pequeño dragón Coco en el espacio (El petit drac Coco) de Ingo Siegner y aventuras cortas de fantasía. No encaja con quien busca novela juvenil extensa, porque son 72 páginas en tapa blanda con historia cerrada.",
+      "texto": "De 6 a 8 años, El pequeño dragón Coco en el espacio interesa a primeros lectores de aventuras con extraterrestres. Coco, Matilda y Óscar encuentran una nave averiada en la Isla de los Dragones y deciden ayudar a su piloto. La misión introduce un viaje espacial motivado por la amistad y la necesidad de devolver al visitante a su hogar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 72 páginas de La Galera se manejan bien en manos pequeñas y aguantan la mochila del cole. Al estar solo en ese formato, no hay versión para llevar entero en el móvil ni para escucha.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 6 y los 8 años, El pequeño dragón Coco en el espacio ofrece una aventura de 72 páginas. La historia parte de una nave extraterrestre que no puede despegar y desarrolla una misión de ayuda entre amigos. La traducción de Katinka Roses Becker acompaña una lectura infantil centrada en un conflicto concreto y su resolución.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El pequeño dragón Coco y el castillo encantado (El petit drac Coco) del mismo Ingo Siegner, este título lleva la acción al espacio. Ambos comparten 72 páginas en tapa blanda y fantasía infantil, y cambian escenario de aventura.",
+      "texto": "El pequeño dragón Coco y el castillo encantado y El pequeño dragón Coco en el espacio comparten protagonistas y aventuras extraordinarias. El primero sitúa a Coco y Matilde ante un castillo oscuro y una niebla sobrenatural. El segundo cambia el misterio por una misión de rescate espacial, con una nave averiada y un joven extraterrestre perdido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788424676995"
@@ -41,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52e40f1a73e85969",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7e95f41014f676c3",
+  "origen": "copilot-web"
 }

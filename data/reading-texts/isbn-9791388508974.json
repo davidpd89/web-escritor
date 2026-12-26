@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791388508974",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inextricable, de Miriam Ubago Ruiz, encaja con quien lee fantasía en castellano y busca una novela de 402 páginas. La extensión indica una historia con desarrollo amplio, no una lectura de una tarde. Quien no lea fantasía o prefiera libros cortos puede dejarla para otro momento.",
+      "texto": "Con una escuela de alumnos con habilidades especiales como escenario, atrae a seguidores de fantasía juvenil con intriga de pasadizos y enigmas. Miriam Ubago Ruiz sigue en 402 páginas a Harriet y Denver. Ofrece una aventura de extensión media.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para una novela de 402 páginas. La edición es de Diversidad Literaria, en castellano. No hay otra opción de formato para comparar.",
+      "modulo": "encaje_documentado",
+      "texto": "Un pergamino hallado en la Academia Starfear destapa rutas secretas y la sombra de Zerman, obligando a la protagonista a colaborar con la sección Onix. El conflicto pone a prueba alianzas y confianza.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La quinta estrella comparte la premisa de un centro formativo para jóvenes con dones, pero aquí la trama se articula en torno a un pergamino y una amenaza concreta. Frente a Escuela de mitos y magia cambia el tono: este título privilegia la pesquisa grupal sobre el autodescubrimiento solitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409939435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63bc5b11eafc5af6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "536d00612af1b8f3",
+  "origen": "gemini-web"
 }

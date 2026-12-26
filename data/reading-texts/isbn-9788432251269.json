@@ -1,42 +1,37 @@
 {
   "id": "isbn-9788432251269",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patrick Radden Keefe presenta a un joven impostor, una tragedia familiar y una ciudad devorada por la corrupción. Biblioteca Formentor acoge este volumen de 496 páginas de Seix Barral.",
+      "texto": "Quien lee periodismo de investigación narrativo sigue a los Brettler tras la caída de Zac, de diecinueve años. Decía ser hijo de un oligarca ruso y murió en el apartamento de un hombre dudoso.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Seix Barral lo publica en tapa blanda con 496 páginas. Es el único formato recogido para El hijo del oligarca: Un joven impostor. Una tragedia familiar. Una ciudad devorada por la corrupción (Biblioteca Formentor).",
+      "modulo": "temas_y_enfoque",
+      "texto": "Londres aparece como capital de dinero sucio, corrupción y violencia bajo el brillo global. Patrick Radden Keefe cruza esa indagación con el amor parental y la fantasía aspiracional de Zac.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No digas nada: Una Historia Real De Crimen Y Memoria En Irlanda Del Norte (Best Seller | Ficción), de Patrick Radden Keefe, comparte autor. Aquel título sitúa crimen y memoria en Irlanda Del Norte, mientras El hijo del oligarca anuncia impostor y corrupción.",
+      "texto": "Koljós de Emmanuel Carrère entrelaza familia e historia de los siglos XX y XXI en un libro total. Aquí una familia concreta, los Brettler, guía la entrada a la corrupción londinense contemporánea.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466356091"
+        "isbn-9788433949097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97549fb020a1e5b3",
+  "encargo": 2,
+  "fuente_hash": "fd9730f3337ee841",
   "origen": "meta-web"
 }

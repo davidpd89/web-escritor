@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de poesía confesional y simbólica encuentran en Pingüino volador una voz que traduce el desajuste emocional en la figura de un ave sin vuelo. Óscar Tercero Jiménez repasa amor, desamor, envejecimiento y frustración en 96 páginas editadas por Olé Libros.",
+      "texto": "Desde los 16 años, Pingüino volador interesa a lectores de poesía sobre emociones difíciles de expresar. Óscar Tercero Jiménez utiliza un pingüino incapaz de volar como imagen de los límites personales. Los poemas recorren el amor, la frustración y el envejecimiento hasta convertir el deseo de volar en una afirmación de voluntad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pingüino volador está recomendado a partir de los 16 años y aborda el desamor, la frustración y el paso del tiempo. La voz poética expresa sentimientos intensos mediante la imagen de un animal cuyas alas no le permiten volar. El contenido emocional puede resultar cercano a lectores que atraviesan conflictos de identidad o dificultades para comunicar lo que sienten.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este poemario construye su recorrido a partir de un polluelo que aprende a nombrar lo que siente hasta lanzar un grito al Ártico. La obra reúne piezas sobre amor, desamor, pensamiento crítico, envejecimiento y frustración dentro de la poesía.",
+      "texto": "El pingüino funciona como figura de alguien que posee capacidades que no siempre sabe utilizar. Desde su infancia afronta emociones que intenta comprender y expresar mediante poemas. La obra combina experiencias amorosas, pensamiento crítico y frustración para construir una reflexión sobre los límites personales y el deseo de superarlos.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con un hilo alegórico más marcado que el refugio urbano de Ciudad, este conjunto ordena sus emociones en torno a un solo personaje. Se acerca a la intimidad de El corazón escribe en fragmentos, aunque concentra el pulso en el motivo del vuelo frustrado.",
+      "texto": "Entre el amor y la pena comparte con Pingüino volador una poesía centrada en la necesidad de expresar sentimientos. El poemario de Óscar Tercero Jiménez amplía esa preocupación hacia el envejecimiento, la frustración y el pensamiento crítico. La figura del pingüino que desea volar proporciona continuidad simbólica a las distintas partes.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410167841",
-        "isbn-9789403949161"
+        "isbn-9791399291759"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95e3a4f04b23a5dd",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7c0e3bf95ae9c50a",
+  "origen": "copilot-web"
 }

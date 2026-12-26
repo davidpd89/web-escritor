@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los piratas del cole protagonizan una aventura infantil en la que deben ayudar a un pez escapado de un mural escolar. El pez que perdió su brillo: Los piratas del cole: 2, de Cecilia Solana, combina un misterio inicial con una búsqueda fantástica; el título lo identifica como el n.º 2 de la serie.",
+      "texto": "De 4 a 8 años, para primeros lectores de aventuras marinas breves: Cecilia Solana entrega en 106 páginas la segunda entrega de Los piratas del cole. Editorial Balduque sitúa la búsqueda de un pez escapado del mural entre el patio, los delfines y un pelícano.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El pez que perdió su brillo: Los piratas del cole: 2 cuenta con una edición de 106 páginas en tapa blanda. Editorial Balduque publica este volumen de Cecilia Solana en castellano, con el ISBN 9788412882742.",
+      "modulo": "edad_y_formato",
+      "texto": "Tapa blanda de 17 por 24 centímetros y 200 gramos, ajustada a manos pequeñas en la franja de 4 a 8 años. Sus 106 páginas admiten capítulos cortos para lectura compartida y un salto rápido entre escenas de aula y mar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "isbn13"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El faro del retorno, este segundo título articula una búsqueda de pistas en patio y agua en lugar de un álbum centrado en el afecto. Conserva el imaginario costero, pero apuesta por la expedición coral.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413434902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c76a033c422e50f",
-  "origen": "copilot-web"
+  "fuente_hash": "2fef041dc824f0c0",
+  "origen": "gemini-web"
 }

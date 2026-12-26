@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como librarse de los hijos: Guía para padres desesperados gira en torno al humor sobre la crianza desde el propio subtítulo. Michaël Escoffier firma esta obra editada por Editorial Eccomi con fecha de publicación 2026-10-26.",
+      "texto": "Interesa a familias con niños de 4 a 8 años que se ríen de la crianza agotadora. Michaël Escoffier firma un falso manual con soluciones absurdas e imposibles para recuperar la paz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Eccomi S.l. ofrece Como librarse de los hijos: Guía para padres desesperados en tapa dura con 36 páginas en castellano. No figuran otras encuadernaciones para el ISBN 9791388217173.",
+      "modulo": "edad_y_formato",
+      "texto": "4 a 8 años y 36 páginas en tapa dura dejan chiste visual y lectura compartida breve. Amandine Piu ilustra protestas, energía infinita y padres al borde de un ataque de nervios. El humor es disparatado e irreverente.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Necesito tanto tanto hacer caca busca risa rimada y pedos desde los 3 años. Como librarse de los hijos convierte el cansancio parental en falso manual absurdo. Una ensalada inquietante mezcla terror del conejito Jasper con humor.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948191",
+        "isbn-9788491459699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f96ea0e754b5d04",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8b4291e0a2aed9cb",
+  "origen": "meta-web"
 }

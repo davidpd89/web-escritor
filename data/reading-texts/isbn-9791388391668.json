@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Margarita olvida nombres, fechas y objetos, repite preguntas y se resiste a depender de sus hijas. Juan Antonio Hernández Mayor sigue a esa familia siete años después de la muerte de Rafael.",
+      "texto": "A partir de 16 años, resulta cercano a quienes busquen ficción realista sobre el deterioro de la memoria y las tensiones entre hermanas. Juan Antonio Hernández Mayor desarrolla en 228 páginas el proceso de Margarita tras la muerte de Rafael. Pide sensibilidad ante el cuidado.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación desde los 16 años acompaña una historia de olvidos progresivos, preguntas reiteradas y conflictos sobre la tutela de una madre. No hay escenas gráficas, pero el desgaste doméstico es constante.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Nombres olvidados, fechas confundidas, objetos fuera de sitio y preguntas repetidas marcan el deterioro de Margarita. Sus hijas, unidas por una casa y por la muerte de Rafael siete años atrás, discuten cuánto pueden decidir por ella.",
+      "texto": "La resistencia de Margarita a perder autonomía choca con las decisiones que sus hijas deben asumir en una casa compartida. El conflicto mide cuánto puede intervenir la familia sin anularla.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "228 páginas en tapa blanda forman Marina y Doña Margarita, de Juan Antonio Hernández Mayor, en Editorial Cuadranta. Está fechado el 2026-11-03, en castellano y sin Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Con Maldita ignorancia comparte el peso de las culpas y silencios familiares, pero aquí el eje es el acompañamiento ante el olvido. Frente a Quiero vivir mi vida cambia el arco vital: este título se detiene en la madurez tardía y la dependencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388225277",
+        "isbn-9791399337631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d566448308ddbfc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d02616488b660e3",
+  "origen": "gemini-web"
 }

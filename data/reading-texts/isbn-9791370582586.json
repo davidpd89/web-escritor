@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca wonder woman 02 se dirige a lectores de cómic que siguen las entregas dedicadas a Wonder Woman. El título identifica este volumen como el n.º 02 de Biblioteca wonder woman, con George Perez, Len Wein, Bob Mcleod y Chris Marrinan entre sus autores. La numeración permite situarlo dentro de la colección.",
+      "texto": "Del 15 al 24 de la segunda serie, más su primer Annual, recogen el segundo año de George Perez con la Princesa Amazona. Temiscira se abre a visitantes mientras Zeus busca nuevo hogar para los dioses olímpicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Biblioteca wonder woman 02 reúne 320 páginas en tapa blanda, con presentación bunko de Panini DC. El volumen está publicado en castellano y fechado el 2027-01-28. Esta edición se identifica mediante el ISBN 9791370582586.",
+      "modulo": "encaje_documentado",
+      "texto": "Circe en versión post-Crisis, un asesinato investigado en Boston y un encuentro con Superman marcan a Diana. El Annual reúne además a autores legendarios de DC en historias de la serie.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca los nuevos titanes 01 contiene The New Teen Titans 1-8 con George Perez. Biblioteca wonder woman 02 lo muestra actualizando a Diana entre Temiscira, Circe y la policía de Boston.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370582036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5ba532f9431d7df",
-  "origen": "copilot-web"
+  "fuente_hash": "8c3992f3fdc0a918",
+  "origen": "meta-web"
 }

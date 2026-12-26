@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores adultos que buscan un repaso sintético de la trayectoria española en bolsillo tienen en Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) una puerta de entrada de 256 páginas. Arturo Pérez-Reverte firma esta entrega de Penguin Bolsillo pensada para quienes prefieren una visión panorámica antes que una monografía exhaustiva. Si se busca un estudio académico especializado por periodos, su extensión de bolsillo resulta más breve.",
+      "texto": "Noventa y un capítulos y un epílogo reúnen la interpretación personal de Arturo Pérez-Reverte sobre la historia de España. Interesa a lectores de divulgación histórica que buscan una narración crítica y subjetiva. El recorrido comienza en los orígenes históricos del país y termina con la Transición, utilizando el humor y la ironía como recursos narrativos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Con sello Penguin Bolsillo y fecha del 2026-06-04, esta impresión de 256 páginas se identifica como edición especial limitada Verano vinculada a la campaña de historia del catálogo. El ISBN 9788466390965 corresponde a la tirada en castellano bajo Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos). A diferencia de otras ediciones del catálogo, fija su salida en junio y limita el selector a tapa blanda.",
+      "texto": "Una historia de España se presenta en una edición especial limitada de bolsillo vinculada a la campaña Verano. Sus 256 páginas conservan la estructura de 91 capítulos y un epílogo. Esta presentación permite acceder al recorrido histórico y a los comentarios personales de Arturo Pérez-Reverte en un volumen de formato reducido.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "isbn13",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Arturo Pérez-Reverte recorre los principales acontecimientos de la historia española hasta el final de la Transición mediante una interpretación deliberadamente subjetiva. Combina lecturas, experiencia personal y observaciones críticas sobre el pasado. El enfoque utiliza la ironía para cuestionar comportamientos colectivos y examinar continuidades en la sociedad española.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, que dramatiza un episodio naval concreto, este volumen se plantea como síntesis de historia. Con Enviado Especial / Special Correspondent, de Arturo Pérez-Reverte, comparte la mirada periodística y de no ficción del autor, pero desplaza el foco desde la crónica contemporánea hacia el recorrido histórico general.",
+      "texto": "Enviado Especial / Special Correspondent también recoge la perspectiva personal de Arturo Pérez-Reverte sobre acontecimientos históricos, pero parte de su trabajo como reportero de guerra. Una historia de España ofrece un recorrido mucho más amplio por el pasado nacional. Su estructura de capítulos breves y su tono irónico sustituyen la experiencia testimonial por la interpretación histórica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
+        "titulo",
         "autores"
       ],
       "enlaces": [
         "isbn-9786073875196",
-        "isbn-9788490626603"
+        "isbn-9788420470078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1c62724b39d0eb5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e1f826fcf7865944",
+  "origen": "copilot-web"
 }

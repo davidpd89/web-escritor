@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos del averno anuncia relatos de terror en el propio título de Enmanuel Van Frieden. Quien prefiere piezas breves frente a una novela larga tiene aquí 144 páginas en ese formato.",
+      "texto": "Aficionados al terror clásico breve tienen veinte relatos de vampiros, fantasmas y demonios. Enmanuel Van Frieden alterna caserón familiar, carretera bajo lluvia, relojero obsesionado y nave sobre la bahía de Gijón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos del averno, de Enmanuel Van Frieden, consta en tapa blanda y en Kindle. Editorial Letra Minúscula publica el impreso en castellano con 144 páginas de relatos y terror. No constan tapa dura ni audiolibro, así que los cuentos se leen en papel o en digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Muertos que se levantan, objetos con pasado inquietante y visitantes de otros planetas cambian de cuento en cuento. Una reunión secreta cada siglo y Dios en huelga amplían el averno a fantasía y ciencia ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de misterio y terror reúne trece relatos de Edgar Allan Poe sobre lo sobrenatural. Cuentos del averno suma veinte piezas actuales, de un vampiro bajo la luna a una nave sobre Gijón.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491058458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "011c1fa0d8f7faf2",
+  "encargo": 2,
+  "fuente_hash": "4fa67f6b24c2601f",
   "origen": "meta-web"
 }

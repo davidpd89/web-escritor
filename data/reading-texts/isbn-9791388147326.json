@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonia Scott 2 marca el lugar de esta novela de Juan Gómez-Jurado dentro de su serie. Con 552 páginas, se sitúa entre mujeres detectives y procedimientos policíacos para lectura adulta.",
+      "texto": "Es el segundo volumen de Antonia Scott, de tres, para quien ya viene del primero y quiere continuar la persecución. Antonia, que solo se teme a sí misma, se enfrenta a la Loba Negra, alguien capaz de vencerla, y por primera vez está asustada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La amenaza no es un caso aislado, sino una rival que se acerca y altera la seguridad habitual de Antonia Scott. El conflicto se concentra en ese duelo: una protagonista casi sin miedo descubre a alguien más peligroso que ella.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo reúne Loba Negra (Antonia Scott 2) (edición especial serie Amazon Prime) (Best Seller | Ficción) en castellano, con 552 páginas. La mención a Amazon Prime y a Antonia Scott 2 distingue esta presentación de Juan Gómez-Jurado.",
+      "texto": "Penguin Bolsillo ofrece esta entrega en tapa blanda dentro de la edición especial vinculada a la serie de Amazon Prime. Con 552 páginas, mantiene el orden de la trilogía Antonia Scott y se sitúa entre el primer volumen y el tercero.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edicion",
         "titulo",
-        "autores",
         "numero_paginas",
-        "editorial"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 1 - Una herencia peligrosa abre otra serie de Juan Gómez-Jurado, esta vez junto a Bárbara Montes. Loba Negra (Antonia Scott 2) (edición especial serie Amazon Prime) (Best Seller | Ficción) continúa en cambio una línea adulta de mujeres detectives y procedimientos policíacos.",
+      "texto": "Amanda Black 1 - Una herencia peligrosa también abre una serie de misterio de Juan Gómez-Jurado, pero está pensada para niños. Loba Negra, en cambio, es thriller adulto y continúa una historia previa con una antagonista que acorrala a Antonia.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "genero_amazon"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788417921378"
@@ -39,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5fe07520199f0a8",
+  "encargo": 2,
+  "fuente_hash": "56ee27ef81853b24",
   "origen": "meta-web"
 }

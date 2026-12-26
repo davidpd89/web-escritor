@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791388310287",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Azuri (Meves), de Tamara de Martín, reúne 36 páginas en Babidi-bú. Su extensión breve marca una lectura infantil, distinta de una novela larga de aventuras.",
+      "texto": "Interesa a niños de 6 a 9 años ante cuentos de identidad y aceptación. Azuri, cuervo triste por no sentirse identificado con familia ni demás, viaja alrededor del mundo buscando quién es.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bu Libros publica Azuri (Meves) con 36 páginas y encuadernación en tapa dura. No consta otra opción entre los formatos disponibles para esta obra.",
+      "modulo": "edad_y_formato",
+      "texto": "De 6 a 9 años se recomienda este álbum de 36 páginas en tapa dura, ilustrado por Alex Olive. El viaje de Azuri alrededor del mundo, sus nuevas amistades y aprender a aceptarse caben en lectura compartida breve.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ellah y la lluvia infinita: 0 (Suricatos 08.0) sigue a Ellah, hada que busca su lugar en el mundo mágico. El secreto del volcán lleva a Alba a Lanzarote y a criaturas en un volcán.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388238246",
+        "isbn-9791388436147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bedda36ab6d0f38b",
+  "fuente_hash": "662f62e1be4487ce",
   "origen": "meta-web"
 }

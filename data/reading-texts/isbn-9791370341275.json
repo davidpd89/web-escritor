@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piratas protagonizan este volumen de Libros para llevar de Susaeta Ediciones, en 10 páginas de cartón. Quien busca piratas para un lector infantil sin un relato largo encuentra ese tema acotado.",
+      "texto": "Piratas propone desde los 3 años una experiencia sonora ambientada en una travesía por el océano. Interesa a niños que disfrutan de las historias de barcos y personajes piratas con elementos interactivos. Los diez sonidos acompañan las escenas de navegación y permiten participar mientras avanza la aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Piratas se miran página a página en este Libros para llevar de 10 páginas de cartón. Cada vuelta mantiene el tema pirata que nombra el título, sin cambiar a la granja ni a la selva. El adulto puede nombrar a los piratas y dejar que el niño los señale antes de seguir.",
+      "texto": "La travesía de los piratas se sigue mientras se escuchan los diez sonidos incorporados al libro. El niño puede relacionar los efectos sonoros con las escenas de navegación y repetirlos durante la lectura. Las expresiones marineras que aparecen en la presentación permiten acompañar la actividad con intervenciones orales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta - Piratas (Libros para llevar) sale en libro de cartón en tapa dura, con 10 páginas y fecha 2026-09-09. Susaeta Ediciones lo ofrece solo como objeto impreso de Libros para llevar. No figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 3 años y el volumen reúne 10 páginas con diez efectos sonoros. El formato de 23 × 26 cm pertenece a la línea Libros para llevar. Su extensión concentra la actividad en una aventura marítima breve, con sonidos que acompañan a los personajes piratas.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Mundo mágico (Libros para llevar) comparte colección, pero su mundo es mágico y no pirata. Susaeta - Piratas (Libros para llevar) se diferencia de Susaeta - La granja (Libros para llevar) por cambiar la granja por piratas.",
+      "texto": "Susaeta - La granja y Piratas utilizan diez sonidos para acompañar la observación de sus páginas. La granja se centra en reconocer las voces de animales como la vaca, mientras que Piratas desarrolla una travesía marítima con personajes aventureros. Susaeta - Mundo mágico mantiene la interacción sonora, pero la traslada a criaturas como el unicornio.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370341244",
@@ -49,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90ae349d1a72a612",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "39566df5c48a0f28",
+  "origen": "copilot-web"
 }

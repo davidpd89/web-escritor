@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nerea Pascual firma una novela incluida en romance y novela juvenil. Cuando el cielo se vuelva amarillo (Novela) se dirige por esa clasificación a lectoras y lectores juveniles interesados en romance.",
+      "texto": "Relación con fecha de caducidad basada en Charlie y Nerea interesa a lectoras juveniles desde 14 años de romance emotivo. Lola, en último año de instituto e insegura, se cruza con Nico, que vive presente por futuro incierto. Carpe diem real ocupa 336 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket edita 336 páginas en libro de bolsillo y en castellano. Cuando el cielo se vuelva amarillo (Novela) no figura en Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde 14 años, pone a Lola ante futuro incierto de Nico y una relación con fecha de caducidad. Inseguridades, zona de confort y muerte como tema juvenil piden lectora capaz de sostener amor difícil. Base en historia real de Charlie y Nerea añade peso emocional.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Persona perfecta en momento perfecto choca con futuro incierto y relación nada fácil. Lola quiere conquistar mundo pero teme salir de confort; Nico disfruta presente intensamente. Aprender significado simple del amor ordena canto a vida y amor.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hasta que el calendario nos separe, también de Nerea Pascual, plantea veinticuatro planes ligados a la Navidad. Cuando el cielo se vuelva amarillo (Novela) se presenta en cambio como romance y novela juvenil en edición de Booket.",
+      "texto": "Hasta que el calendario nos separe propone veinticuatro planes para volver a creer en magia navideña. Cuando el cielo se vuelva amarillo pone caducidad a relación de Lola y Nico desde historia real. Calendario de diciembre frente a presente intenso por futuro incierto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -40,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e0d21b62fa83af4",
+  "encargo": 2,
+  "fuente_hash": "36e4a2c4c0a3389d",
   "origen": "meta-web"
 }

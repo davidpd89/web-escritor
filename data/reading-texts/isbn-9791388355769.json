@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 01, por lo que constituye un punto de entrada a The Amazing Digital Circus 01. Su público es juvenil, especialmente lectores de narrativa gráfica interesados en la combinación de ciencia ficción y humor.",
+      "texto": "El primer The Amazing Digital Circus interesa a lectores juveniles de manga sobre mundos virtuales y humor inquietante. Sakura presenta a Pomni, atrapada con otras cinco personas en un entorno controlado por una inteligencia artificial. La imposibilidad de escapar y la pérdida de recuerdos introducen tensión psicológica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Ivrea reúne las 200 páginas de este volumen de Sakura en una publicación en tapa blanda. Aunque conserva el título inglés The Amazing Digital Circus 01, el contenido de esta edición está en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Pomni habita un avatar dentro de Amazing Digital Circus, donde Caine y Bubble imponen actividades a los participantes. El sistema censura sus palabras y modifica sus recuerdos, impidiendo que encuentren una salida. El conflicto combina la supervivencia en un entorno artificial con el miedo a perder la identidad y la cordura.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The amazing digital circus vol.02 comparte el universo virtual de The Amazing Digital Circus 01 y presenta a una persona atrapada en el avatar de Pomni. Ambos títulos pertenecen al mismo universo narrativo, pero su numeración distingue los respectivos volúmenes dentro del circo digital.",
+      "texto": "The amazing digital circus vol.02 continúa el encierro virtual de Pomni y los demás participantes bajo el control de Caine. El primer volumen establece las reglas del entorno, la censura y la amenaza de perder los recuerdos. Ambos combinan situaciones absurdas con el deterioro psicológico provocado por la falta de libertad.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a92fcb39b26ba5e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f71e64aecf40bcdd",
+  "origen": "copilot-web"
 }

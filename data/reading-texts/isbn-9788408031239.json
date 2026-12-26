@@ -4,40 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La marca del meridiano, de Lorenzo Silva, figura como una novela de misterio y thriller para público adulto. Dentro del catálogo del autor aparece relacionada con La niebla y la doncella y Las fuerzas contrarias, títulos vinculados a Bevilacqua y Chamorro. Su clasificación sitúa la lectura en la narrativa de intriga.",
+      "texto": "El séptimo caso de Bevilacqua y Chamorro interesa a lectores de novela policial con conflictos éticos. El asesinato de un guardia civil retirado obliga al brigada Bevilacqua a investigar la muerte de un antiguo amigo y mentor. La trama ambientada en Cataluña relaciona corrupción policial, delincuencia y lealtades personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta publica La marca del meridiano en tapa dura. Esta edición de Lorenzo Silva tiene 400 páginas en castellano, corresponde al ISBN 9788408031239 y lleva fecha de publicación del 26 de agosto de 2026. La encuadernación indicada para este volumen es de cubierta rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "Un guardia civil retirado aparece asesinado y expuesto públicamente en un puente, lo que convierte el caso en una investigación personal para Bevilacqua. Las pesquisas revelan vínculos con dinero ilícito y corrupción dentro de las fuerzas policiales. El conflicto examina cómo el deber y los afectos condicionan las decisiones ante una conducta criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La niebla y la doncella: Serie Bevilacqua y Chamorro. Edición limitada a precio especial (Colección Especial) comparte con La marca del meridiano la autoría de Lorenzo Silva y su vinculación con el misterio. La primera se identifica expresamente con la serie Bevilacqua y Chamorro, mientras que La marca del meridiano figura como novela de misterio y thriller. Esta última cuenta con una edición de Editorial Planeta en tapa dura de 400 páginas.",
+      "texto": "La niebla y la doncella y La marca del meridiano presentan investigaciones de Bevilacqua marcadas por asuntos personales y dilemas profesionales. La primera revisa un asesinato cuyo sospechoso fue absuelto; la segunda investiga la muerte de un antiguo guardia civil vinculado al protagonista. El caso de Cataluña añade corrupción policial y explotación criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423369997"
@@ -46,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4970235d8c12e7a",
+  "encargo": 2,
+  "fuente_hash": "a9ecd388f5a4fdbb",
   "origen": "copilot-web"
 }

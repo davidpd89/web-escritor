@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una costilla sobre la mesa: 14 (Libros Inútiles), de Angélica Liddell, encaja con lectores de poesía que siguen la serie Libros Inútiles. Quien espere teatro acotado o manual encontrará un libro de 239 páginas con registro poético.",
+      "texto": "Lectores de poesía mística sin siglo de oro encuentran a Angélica Liddell en clave confesional. Santa Teresa de Jesús y San Juan de la Cruz sirven de espejo para una escritura del siglo XXI.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 239 páginas, formato habitual de la colección. La tapa blanda permite lectura pausada y marcas personales.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo incomprensible manda sobre el relato: no hay anécdota que seguir, sino espacios apenas transitados en castellano. La lectura avanza por intensidad y misterio, más cerca de la oración que del poema narrativo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Guerra interior: 38 (Libros robados), de Angélica Liddell, Una costilla sobre la mesa: 14 (Libros Inútiles) comparte autora pero pertenece a Libros Inútiles y no a Libros robados. Con Dicen que nevers es mas triste: 31 (Libros robados), de Angélica Liddell, coincide en autoría y en poesía, cambiando de serie.",
+      "texto": "Veo una vara de almendro. Veo una olla que hierve se presenta como laude, lápida y canto litúrgico para soportar el día. Una costilla sobre la mesa pone el acento en lo confesional que se vuelve mística.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495291790",
-        "isbn-9788495291905"
+        "isbn-9788495291998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2af87a678582df10",
+  "encargo": 2,
+  "fuente_hash": "9b3c423fb474d66f",
   "origen": "meta-web"
 }

@@ -1,42 +1,37 @@
 {
   "id": "isbn-9791370482190",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ranma 1/2 | Colección Manganime: XVII interesa a lectores juveniles de cómic, novela gráfica y aventuras. El volumen está dedicado a Ranma 1/2 dentro de Colección Manganime, una línea identificada expresamente en el título. Este lo identifica como el n.º XVII de la colección.",
+      "texto": "Quienes quieran conocer la trayectoria creativa de Rumiko Takahashi encontrarán un recorrido por dos de sus series. Ranma ½ e Inuyasha sirven para estudiar la combinación de aventuras, relaciones sentimentales y situaciones cómicas que caracteriza su producción.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ranma 1/2 | Colección Manganime: XVII se presenta en tapa dura y tiene 144 páginas. RBA Coleccionables publica esta edición en castellano, con fecha editorial de 2026-07-15. La encuadernación corresponde al volumen XVII de Colección Manganime.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La identidad y las relaciones amorosas se estudian a través de los recursos humorísticos empleados por Takahashi. El volumen también examina la presencia de elementos del folclore japonés y su integración en las aventuras y los conflictos de sus personajes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Doraemon | Colección Manganime: XIV comparte con Ranma 1/2 | Colección Manganime: XVII su pertenencia a Colección Manganime y su vinculación con las aventuras y el cómic. La diferencia está en la obra protagonista de cada volumen: Doraemon en uno y Ranma 1/2 en el otro. Los títulos los identifican como entregas XIV y XVII, respectivamente.",
+      "texto": "Sailor Moon - Colección Manganime: XV permite ampliar el conocimiento de series que transformaron distintas vertientes del manga japonés. Mientras aquel volumen se centra en la evolución del género magical girl, Ranma 1/2 presta especial atención a los enredos amorosos, la comedia y la identidad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370482169"
+        "isbn-9791370482176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "570e3a0784005a81",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c9bf49e272ec3d94",
+  "origen": "chatgpt-web"
 }

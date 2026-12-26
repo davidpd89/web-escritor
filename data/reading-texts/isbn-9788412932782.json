@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en los clásicos donde confluyen fantasía y terror encontrarán ambos géneros en la clasificación editorial de El caso de Charles Dexter Ward: Ediciones Letra Grande. El volumen de H. P. Lovecraft tiene 386 páginas.",
+      "texto": "El lector recomendado prefiere una novela de Lovecraft en letra grande y lectura cómoda. Charles Dexter Ward, joven de Providence obsesionado con su pasado familiar, sigue a un antepasado que practicaba artes oscuras en el siglo XVIII.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Escrita entre 1927 y 1928, mezcla intriga y elementos sobrenaturales hasta los límites de la locura y lo inexplicable. Ward se adentra en conocimiento prohibido del que no podrá escapar ileso, en 386 páginas de letra grande.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caso de Charles Dexter Ward y otros relatos: 88 (NUEVA FONTANA) comparte la narración que da nombre a este libro, pero anuncia también otros relatos. La diferencia entre ambos títulos reside en la presentación individual de la obra o su incorporación a una selección narrativa.",
+      "texto": "En las montañas de la locura lleva una expedición científica a la Antártida a descubrir lo que no debió encontrarse. Charles Dexter Ward se queda en Providence y en un antepasado del siglo XVIII, con edición en letra grande.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416827879"
+        "isbn-9788491058991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37fc3b5bfcd3bfc1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fd61d0503a5bb14f",
+  "origen": "meta-web"
 }

@@ -4,55 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La montaña mágica (edición especial) (Best Seller | Ediciones Conmemorativas) se dirige a lectores adultos de narrativa clásica que buscan una novela extensa de Thomas Mann. Sus 1056 páginas exigen una dedicación distinta de la que requiere una narración breve, por lo que encaja menos con quien busca lecturas de corta duración.",
+      "texto": "Lectores de Thomas Mann dispuestos a 1056 páginas siguen a Hans Castorp, joven ingeniero en un sanatorio de los Alpes suizos. Visita a su primo y la estancia corta se dilata hasta relativizar el tiempo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta presentación de La montaña mágica se identifica expresamente como edición especial dentro de Ediciones Conmemorativas. Penguin Bolsillo la publicó el 2024-03-05 en castellano y con encuadernación de tapa dura, bajo el ISBN 9788466373326.",
+      "modulo": "encaje_documentado",
+      "texto": "Envuelto en una manta en el balcón, Hans reflexiona sobre vida, muerte y amor. El sanatorio retrata la Europa de principios del siglo XX y la condición humana en una forma de vida suspendida.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formato_edicion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición especial de Penguin Bolsillo. En un volumen de 1056 páginas, la cubierta rígida aporta protección durante el almacenamiento y las relecturas, aunque el tamaño de la obra hace menos cómodo transportarla que un libro breve.",
+      "modulo": "esta_edicion",
+      "texto": "El centenario de la publicación original motiva edición especial de lujo en tapa dura de Penguin Bolsillo. Ocupa el nº 1 en Ficción médica y mantiene el texto completo de Hans Castorp en 1056 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "edicion",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "mas_vendidos_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La muerte en Venecia · La engañada: 54 (Piteas) comparte con La montaña mágica la autoría de Thomas Mann y su pertenencia a la narrativa literaria. En defensa de la democracia: Escritos políticos (Edhasa Literaria), también de Thomas Mann, ofrece un contraste de género: reúne escritos políticos en lugar de presentarse como novela.",
+      "texto": "Confesiones del estafador Félix Krull parodia la Bildungsroman con un timador sin escrúpulos. La montaña mágica encierra en cambio a Hans Castorp en un sanatorio alpino, frente a dos pasiones tardías en La muerte en Venecia · La engañada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419311542",
+        "isbn-9788466352864",
         "isbn-9789992083291",
-        "isbn-9791370310431",
-        "isbn-9788435011907"
+        "isbn-9791370310431"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3a8d5f62b668892",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "92d4d174aac014b4",
+  "origen": "meta-web"
 }

@@ -4,46 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de la economía contada en viñetas vertebra Homo Economicus: Una breve historia de la economía, de Daniel Cohen, con etiquetas editoriales de cómic y novela gráfica, biografías y memorias y juvenil. Con 192 páginas en Garbuix Books, encaja con quien busca conceptos económicos apoyados en secuencialidad gráfica.",
+      "texto": "Desde los 14 años, Homo Economicus acerca la historia de la economía mediante una narración gráfica. Interesa a jóvenes y adultos que quieran entender cómo han cambiado la producción, el dinero y las aspiraciones humanas. Aude Massot adapta las ideas de Daniel Cohen y conecta los primeros avances agrícolas con los problemas del capitalismo actual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años marcan la edad recomendada para esta explicación ilustrada de la evolución económica. El contenido incluye cuestiones abstractas, como las finanzas contemporáneas, y problemas colectivos relacionados con el deterioro ambiental. Su dificultad procede de los conceptos históricos y económicos, no de una trama de violencia o terror.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Garbuix Books reúne las 192 páginas de Homo Economicus: Una breve historia de la economía como única opción del catálogo. Su ficha en castellano corresponde al ISBN 9788419393838 y fecha de publicación 2026-10-07.",
+      "modulo": "encaje_documentado",
+      "texto": "Homo Economicus recorre la evolución de la economía desde la aparición del arado hasta la digitalización y las finanzas modernas. Daniel Cohen relaciona los cambios en la producción y el capitalismo con los deseos humanos y la búsqueda de felicidad. Aude Massot traslada este recorrido histórico al lenguaje de la novela gráfica, combinando explicación económica y narración visual.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Como ser millonario: Una historia verídica. Tú también puedes serlo, de Antonio Prieto: Como ser millonario: Una historia verídica., Homo Economicus: Una breve historia de la economía aborda el dinero desde una síntesis histórica en viñetas de 192 páginas en lugar de un testimonio individual. También difiere de Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley, de Fernando Domínguez Pinuaga: Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley, de Fernando Domínguez Pinuaga., por su resolución en formato gráfico de Garbuix Books.",
+      "texto": "Diccionario del (des)orden económico internacional examina los cambios del sistema económico mundial, mientras Homo Economicus amplía la perspectiva desde los orígenes agrícolas hasta la era digital. Ambos permiten comprender transformaciones económicas, pero el primero se concentra en el orden internacional y el segundo las explica mediante una narración gráfica histórica.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409859313",
-        "isbn-9788498756197"
+        "isbn-9791370381295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4a8b88ce0ec07da",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9b266eb777c08a9f",
+  "origen": "copilot-web"
 }

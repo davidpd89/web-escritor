@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, Spidey entra en acción con su superequipo para frenar una travesura de Rhino. Son 10 páginas de cartón de Libros Disney, dentro de la franja de 3 a 5 años, con una aventura completa y muy breve para leer de una sentada.",
+      "texto": "Pequeños desde 3 años que piden héroes siguen a Spidey y sus amigos contra el plan de Rhino. El superequipo entra en acción en una aventura única y muy directa.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Mi libro para llevar anuncia su uso en el título: un cuento breve para leer donde sea. Spidey y su superequipo. Mi libro para llevar se resuelve en 10 páginas de cartón, sin figuritas ni actividades añadidas.",
+      "texto": "El cuento para llevar se lee de una vez, siguiendo si el superequipo detiene a Rhino. No hay actividades añadidas: Spidey y sus amigos entran en acción frente al plan travieso de Rhino.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Diez páginas en tapa dura bastan para plantear el plan travieso de Rhino y la respuesta de Spidey con su superequipo. Para 3 años, esa medida mantiene un solo conflicto, unos amigos en acción y ninguna subtrama que seguir.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Misión contra Rhino: Cuento, de Marvel, comparte a Rhino como antagonista. La diferencia está en el formato para llevar y en las 10 páginas de cartón de este volumen.",
+      "texto": "Spidey y su superequipo. Aventura pirata cambia a Rhino por una aventura pirata en formato pequeño de cartón. Los Vengadores. La hora del Doctor Doom sube el rival a Doctor Doom frente a los Vengadores.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362499"
+        "isbn-9788410362666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51b26e9c32dbef1d",
+  "encargo": 2,
+  "fuente_hash": "04e04ca8b82738ce",
   "origen": "meta-web"
 }

@@ -4,45 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libsa publica Orgullo y Prejuicio: 2 (Clásicos Universales) en tapa dura y 480 páginas para quien busca romance clásico de Jane Austen. Quien prefiera tapa blanda o lectura digital no verá esas opciones entre los formatos.",
+      "texto": "La confrontación entre Elizabeth Bennet y Fitzwilliam Darey interesa a lectores de romance clásico con crítica de las jerarquías sociales. Jane Austen utiliza sus defectos de carácter para mostrar cómo los prejuicios y la arrogancia dificultan reconocer los sentimientos. La relación se desarrolla dentro de convenciones matrimoniales que ambos deben cuestionar.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias",
-        "autores",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "480 páginas en tapa dura hacen de este Orgullo y Prejuicio de Jane Austen un ejemplar para leer en casa, conservar en la estantería o entregar como regalo sin que se doble la cubierta. Libsa lo sitúa en Clásicos Universales, así que el formato acompaña esa presentación de colección. Al no haber Kindle ni audiolibro entre las opciones, quien lea en trayectos tendrá que cargar el volumen completo y no podrá buscar texto ni subrayar en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Elizabeth Bennet juzga con dureza a Fitzwilliam Darey, cuya posición social y actitud orgullosa alimentan los malentendidos. La novela utiliza ese enfrentamiento para examinar la tensión entre las expectativas de la sociedad y las decisiones individuales. El romance avanza mediante la revisión de los prejuicios que condicionan la percepción mutua.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio (Biblioteca Jane Austen) presenta la misma novela de Jane Austen en otra colección. Emma (Biblioteca Jane Austen) cambia de título manteniendo autora y colección indicada.",
+      "texto": "Orgullo y prejuicio ofrece la misma novela en la colección Clásicos románticos, con el conflicto entre Elizabeth Bennet y un pretendiente cuya arrogancia alimenta los malentendidos. Lata Jane Austen incorpora esta historia junto a Emma y Sentido y sensibilidad. La edición independiente de Clásicos Universales permite concentrarse en el enfrentamiento entre orgullo personal, prejuicios y normas matrimoniales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370311353",
         "isbn-9788491057345",
-        "isbn-9788467077834",
-        "isbn-9788408304982"
+        "isbn-9788491058229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5576b118f7cb313",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5321ff2fe1730710",
+  "origen": "copilot-web"
 }

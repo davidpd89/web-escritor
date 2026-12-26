@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera novela de Ariadna García de Prado, autora de Palencia con relatos breves y concursos literarios en su trayectoria. Antes, en 2025, difundió historias en una red social; esta edición suma 118 páginas.",
+      "texto": "Lectores de romance contemporáneo breve, de 118 páginas, encuentran la primera novela de Ariadna García de Prado. La autora de Palencia pasó de relatos y concursos a publicar en una red social en 2025.",
       "evidencias": [
-        "autores",
+        "genero_amazon",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Palencia, relatos breves desde pequeña y concursos literarios forman el camino hasta esta primera novela. En 2025 Ariadna empezó a publicar historias en una red social, paso previo a este libro de 118 páginas.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Después de todo, nosotros, de Sara Maren, figura entre las lecturas afines de romance del catálogo. La cicatriz que aprendió a latir se distingue por ser la primera novela de Ariadna García de Prado tras publicar en una red social en 2025.",
+      "texto": "Dulce Pasion Gitana se presenta como una visión del amor. El invierno entre nosotros sugiere un romance de temporada fría, mientras La cicatriz que aprendió a latir se apoya en el debut de Ariadna tras las redes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409950294"
+        "isbn-9781387441631",
+        "isbn-9786073862172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1dc6b191624d6d0",
+  "encargo": 2,
+  "fuente_hash": "6fd974e8ce017417",
   "origen": "meta-web"
 }

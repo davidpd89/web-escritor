@@ -1,43 +1,50 @@
 {
   "id": "isbn-9788410553903",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en el océano en formato de enciclopedia breve. Quien busque una guía extensa para adultos encontrará aquí solo 16 páginas pensadas para una primera aproximación.",
+      "texto": "De 6 a 9 años, Enciclopedia del océano interesa a niños que disfrutan investigando animales marinos mediante solapas. Camilla de la Bédoyère explica las mareas, los arrecifes y las migraciones de distintas especies. Las más de 200 ventanas permiten explorar desde el interior de una ballena azul hasta las aguas profundas del planeta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Enciclopedia del océano se hojea con facilidad y sus 16 páginas aguantan el uso repetido por manos infantiles sin desarmarse en pocas lecturas. Es el único formato disponible para esta edición de Camilla de la Bédoyère en Ediciones SM. Su brevedad lo hace práctico para mirar, cerrar y volver otro día, más como consulta visual breve que como lectura seguida.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las más de 200 solapas de Enciclopedia del océano permiten consultar datos levantando pequeñas ventanas distribuidas por sus páginas. El recorrido incluye corrientes marinas, arrecifes, especies animales y regiones polares. Cada apertura añade información sobre el funcionamiento del medio acuático, por lo que puede explorarse por temas sin seguir una lectura continua.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 6 y los 9 años, Enciclopedia del océano reúne 16 páginas de gran formato, de 26 × 32,9 cm. La tapa dura y las numerosas solapas acompañan una propuesta de consulta visual sobre animales y fenómenos marinos. La extensión reducida se compensa con más de 200 elementos desplegables que amplían la información.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Construye y descubre insectos y otros bichos (Actividades y destrezas), donde también figura Camilla de la Bédoyère, por acercar la naturaleza a público infantil. Enciclopedia del océano se diferencia al centrarse en el océano frente a insectos y otros bichos.",
+      "texto": "Atlas ilustrado con solapas y Enciclopedia del océano utilizan ventanas desplegables para presentar conocimientos de forma interactiva. El atlas recorre edificios, animales y lugares de distintas regiones. Camilla de la Bédoyère concentra sus más de 200 solapas en el medio marino, desde las corrientes hasta las migraciones y la anatomía de grandes especies.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788428569552"
+        "isbn-9781806074983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e407459b0de1e37",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "280a5e336a98d76f",
+  "origen": "copilot-web"
 }

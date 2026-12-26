@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado como cuento para leer solo de 32 páginas en ficción literaria, Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo atiende a quienes buscan una lectura autónoma corta de Disney. Libros Disney publicó esta edición en tapa dura el 2026-09-30.",
+      "texto": "Niños desde los 5 años que empiezan a leer solos tienen aquí a Jack Skelleton, rey de Halloween, descubriendo la Navidad. Fascinado, planea suplantar a Santa Clavos y repartir alegría a su macabra manera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, 32 páginas en tapa dura de Voy a leer usan textos cortos, fáciles y adecuados para iniciarse. Jack rompe su rutina suplantando a Santa Clavos sin destruir la esencia de la festividad.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Enredados. Voy a leer: Un cuento para leer solo, Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo conserva el enfoque de lectura autónoma pero cambia el universo por el de Pesadilla antes de Navidad. Respecto a Pesadilla antes de Navidad. El diario de Sally, condensa la experiencia en 32 páginas en lugar de un volumen de formato extenso.",
+      "texto": "Frozen. Voy a leer: Un cuento para leer solo sigue a Anna tras el invierno eterno de Elsa en Arendelle. Pesadilla antes de Navidad cambia nieve por Jack suplantando a Santa Clavos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901790",
-        "isbn-9791387901882"
+        "isbn-9791387901462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f5524c50b2c5f82",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d9e4b7766b9f6ab4",
+  "origen": "meta-web"
 }

@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía dispuestos a una novela de 824 páginas de China Miéville. El título lo identifica como Bas-Lag 1, así que no encaja igual para quien evite empezar una serie larga.",
+      "texto": "Lectores de fantasía urbana oscura empezarán Bas-Lag por su primer volumen, de tres, en Nueva Crobuzon. Humanos, mutantes y razas arcanas se apiñan bajo chimeneas, entre fábricas, fundiciones y una brutal milicia que gobierna desde hace mil años.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La estación de la calle Perdido (Bas-Lag 1) suma 824 páginas de China Miéville en un volumen grueso, más cómodo para leer en casa, marcar pasajes y ver cuánto falta. Esa misma extensión hace que el papel pese en la mochila y se resienta si se dobla para leer en transporte. El Kindle encaja para seguir la novela en el móvil o en un lector, cambiar de postura sin sujetar todo el tomo y llevar también la continuación sin añadir peso.",
+      "modulo": "encaje_documentado",
+      "texto": "Un extraño con bolsillos llenos y demanda inalcanzable libera algo impensable sobre la ciudad. Marginados huyen de legisladores y delincuentes mientras edificios extraños se vuelven campo de caza y ya es tarde para escapar.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La cicatriz (Bas-Lag 2), de China Miéville, segundo volumen según su descripción. Frente a Abrazando la revolución, de Carla Bataller Estruch, aquí manda la continuidad de serie y la autoría de China Miéville.",
+      "texto": "La cicatriz es Bas-Lag 2 y traslada la acción a buque de exiliados y ciudad pirata oceánica. La estación de la calle Perdido se queda en Nueva Crobuzon, fábricas, ríos viscosos y terror liberado por un extraño.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419260741",
-        "isbn-9788412354393"
+        "isbn-9788419260741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12f38f377183869c",
+  "encargo": 2,
+  "fuente_hash": "0b048a1e421fd4e7",
   "origen": "meta-web"
 }

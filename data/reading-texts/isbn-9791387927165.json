@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles de cómic y novela gráfica y de humor que busquen un volumen de 208 páginas de Bill Watterson. También encaja con quien prefiera leer en viñetas y volver a páginas sueltas. No encaja con quien busque una novela en prosa sin dibujos o una historia larga con capítulos.",
+      "texto": "Desde los 9 años, los aficionados al humor gráfico encontrarán una selección de las historietas de Calvin y Hobbes. También interesa a seguidores de Bill Watterson que quieran conocer los criterios creativos del dibujante mediante sus explicaciones sobre la serie.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, que protege sus 208 páginas ante relecturas frecuentes y el manejo por manos infantiles. La cubierta rígida también sirve para conservarlo o regalarlo con mejor presencia. A cambio, pesa más que un tomo blando para llevar en la mochila.",
+      "modulo": "esta_edicion",
+      "texto": "El décimo aniversario de Calvin y Hobbes motivó la publicación original de esta recopilación en 1995. El volumen incorpora una introducción del propio dibujante, comentarios sobre las historietas y descripciones de sus personajes. La traducción corresponde a Francisco Pérez Navarro.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las historietas independientes permiten que los niños a partir de 9 años lean pequeñas secuencias sin completar todo el volumen de una vez. Sus 208 páginas en formato de tapa dura reúnen también historias desarrolladas a lo largo de varias tiras.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, por ser también un tomo de cómic. Se diferencia en autoría, con Bill Watterson, y en los personajes que nombra su título.",
+      "texto": "En la cima del mundo comparte con El último libro de Calvin y Hobbes la estructura de recopilación de historietas breves. Lincoln Peirce reúne material publicado diariamente en prensa y en internet, mientras que Bill Watterson recupera secuencias seleccionadas por su importancia dentro de la serie.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388154355"
+        "isbn-9788427216440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45d2b1a0b0f43d05",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a5276743e98823f3",
+  "origen": "chatgpt-web"
 }

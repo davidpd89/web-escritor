@@ -3,44 +3,34 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Carla Tabora firma una aventura infantil de 46 páginas titulada El secreto en el río: 2 (Natura en letras). El título lo identifica como el n.º 2, así que conviene comprobar el orden dentro de Natura en letras antes de entregarlo a un lector infantil.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, las 46 páginas de El secreto en el río ofrecen una historia infantil ambientada entre las raíces del manglar. Carla Tabora firma también las ilustraciones y el volumen se presenta en tapa dura. La extensión permite compartir la lectura con un adulto, mientras el tapir mágico introduce una forma imaginativa de acercarse a la naturaleza.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tiliabooks edita el 2026-09-10 El secreto en el río: 2 (Natura en letras) en tapa dura, con 46 páginas en castellano. Su ISBN 9791399184747 corresponde a esa única presentación infantil de Carla Tabora, sin tapa blanda ni Kindle registrados.",
-      "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "autores",
-        "formatos_disponibles"
+        "otros_papeles",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La letra B desaparece: 1 (Letras con cuento), de Carla Tabora, comparte autora con El secreto en el río: 2 (Natura en letras). Cambian la colección y el foco: Letras con cuento frente a Natura en letras y un río en el título.",
+      "texto": "La letra B desaparece también utiliza un recurso imaginativo para introducir aprendizajes infantiles, pero se centra en las letras y los colores. Mochi y sus amigos comparte la presencia de una criatura extraordinaria y la amistad como punto de partida. El secreto en el río sitúa esa experiencia en un manglar y relaciona el encuentro con un tapir mágico con la observación de la naturaleza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412635881"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "b5e9ca41e6cc649a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "102bad2f02ff6c3f",
+  "origen": "copilot-web"
 }

@@ -4,34 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The amazing digital circus vol.02 continúa una historia juvenil de ciencia ficción y humor en formato de cómic. El título identifica esta entrega como vol.02 y la trama parte de una persona atrapada en Amazing Digital Circus bajo la apariencia virtual de Pomni. Sakura Glitch y Productions Gooseworx firman esta obra ambientada en un juego virtual.",
+      "texto": "Interesa a quien sigue The amazing digital circus y busca su volumen 02, de 200 páginas. Pomni es el avatar de una persona atrapada en ese extraño juego virtual. Editorial Ivrea lo publica en tapa blanda.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "The amazing digital circus vol.02 tiene 200 páginas en tapa blanda, con presentación bunko. Editorial Ivrea publica esta edición en castellano, identificada mediante el ISBN 9791388487927.",
+      "modulo": "encaje_documentado",
+      "texto": "Una persona queda encerrada en Amazing Digital Circus con la forma de Pomni, una mujer como avatar. El conflicto parte de ese encierro en un juego virtual extraño, sin salida planteada en la presentación. Es el volumen 02 de la serie.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Amazing Digital Circus 01 comparte con The amazing digital circus vol.02 el universo de Amazing Digital Circus y su estructura por volúmenes. El primero lleva la numeración 01 y el segundo se identifica como vol.02; este último presenta el conflicto de Pomni, atrapada en una identidad virtual. Ambos permiten seguir la misma propuesta de ficción digital en entregas diferenciadas.",
+      "texto": "The Amazing Digital Circus es el volumen anterior de Sakura y presenta ese encierro. Este segundo tomo, ya como vol.02, continúa con Pomni dentro del juego virtual. Gintama cambia ese encierro digital por otro manga de Hideaki Sorachi.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388355769"
@@ -40,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bf9d87e8f5032db",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cde570df3cb74fe3",
+  "origen": "meta-web"
 }

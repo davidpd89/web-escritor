@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Víctor, escritor aficionado a la novela histórica, investiga tras recibir una misteriosa bolsa de un librero en El Griego, de Pablo Salieti. Son 188 páginas de misterio, conspiración y reflexión filosófica.",
+      "texto": "El Griego interesa a lectores de misterio conspirativo que disfrutan de investigaciones con preguntas filosóficas. Pablo Salieti presenta a Víctor, un escritor aficionado a la historia que recibe una bolsa misteriosa de manos de un librero. Ese objeto desencadena una búsqueda relacionada con conocimientos ocultos y certezas aceptadas.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una bolsa entregada por un librero altera la vida de Víctor y lo conduce hacia una investigación sobre una verdad supuestamente oculta. Su interés por la novela histórica conecta la búsqueda con preguntas sobre el pasado. El relato combina conspiración y reflexión filosófica para cuestionar la relación entre conocimiento, historia y realidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma del Salón Victoria, de Antonio Puente Mayor, también plantea un enigma por resolver. El Griego se diferencia porque la investigación de Víctor parte de una bolsa entregada por un librero y cuestiona los límites entre historia y realidad.",
+      "texto": "El enigma del Salón Victoria y El Griego comparten el planteamiento de un misterio, aunque la novela de Pablo Salieti añade una conspiración vinculada a una verdad histórica oculta. El espía de Gibraltar pertenece a la novela histórica, mientras El Griego utiliza el interés de su protagonista por ese género como punto de partida de una investigación contemporánea.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788425374425",
         "isbn-9788491890256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6f5145a288643ed",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "688d116fb8ee8635",
+  "origen": "copilot-web"
 }

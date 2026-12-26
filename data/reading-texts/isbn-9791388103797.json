@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen manga sobre baile, competición y superación entre jóvenes. No encaja con quien busque una historia cerrada, porque el título lo identifica como el n.º 08 y la trama queda abierta a la batalla.",
+      "texto": "Desde los 14 años, el octavo volumen de Wandance interesa a seguidores del manga sobre danza urbana y competición. Kabo acepta participar en una batalla de breaking propuesta por Kabeya, pero dispone únicamente de tres semanas para prepararse. Los ensayos nocturnos en el parque y tres desafíos pendientes introducen una presión temporal concreta.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura gira en torno al breaking y a una cuenta atrás de tres semanas hasta una batalla. Los ensayos ocurren de noche en el parque, donde se reúne el grupo de B-Boys. El protagonista acepta la invitación y debe superar tres pruebas antes del evento.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas se llevan con facilidad y se leen de una sentada. La edición es rústica sin solapas con s/cub. y corresponde a Planeta Cómic.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años y el conflicto se centra en la exigencia de una competición de breaking. Kabo debe superar tres pruebas antes de enfrentarse a otros bailarines, con un margen de preparación de tres semanas. La presión por rendir, el esfuerzo físico y los ensayos nocturnos forman parte de la experiencia representada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kabo entra en una nueva etapa competitiva cuando Kabeya lo invita a participar en una batalla de breaking. El parque nocturno se convierte en espacio de entrenamiento para los B-Boys, mientras el plazo de tres semanas condiciona la preparación. La historia organiza la tensión alrededor de tres desafíos previos y de la proximidad del enfrentamiento.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y serie con Wandance n? 07 (Manga Shonen), por lo que conviene leerlo en orden para seguir la competición. Frente a Wandance nº 01: 1 (Manga Seinen), este octavo volumen parte de una trama ya en marcha y no sirve como punto de entrada.",
+      "texto": "Wandance n? 07 comparte con Wandance nº 08 la intensidad de las competiciones de baile, pero se centra en una final de concurso. Wandance nº 01 presenta el comienzo de una historia donde la danza y el amor freestyle se relacionan. El octavo volumen desplaza la atención hacia el breaking, los entrenamientos nocturnos y una preparación limitada a tres semanas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410492011",
@@ -46,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0f6ae9fe08fa9ae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bb7f770648c87ca7",
+  "origen": "copilot-web"
 }

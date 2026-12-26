@@ -4,45 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prosa completa (Narrativa) encaja con quien quiere leer la prosa reunida de Alejandra Pizarnik con 320 páginas. Interesa a lectores de ensayo y de narrativa contemporánea, no a quien busque novela juvenil ligera o guía de viajes.",
+      "texto": "La prosa reunida de Alejandra Pizarnik interesa a estudiosos de su obra y lectores de crítica literaria y escritura experimental. El volumen incorpora textos creativos y ensayísticos, incluidos materiales publicados originalmente en revistas. Su organización permite examinar las conexiones entre la narrativa, la reflexión crítica y la poesía de la autora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Prosa completa (Narrativa), de Alejandra Pizarnik, circula en tapa blanda con 320 páginas en castellano, edición de Lumen de 2016. El grosor de 320 páginas permite anotaciones al margen y lectura en mesa sin el volumen de una biblioteca en tapa dura. Es el acabado previsto en estos datos para reunir su prosa.",
+      "modulo": "esta_edicion",
+      "texto": "Ana Nuño firma el prólogo de una recopilación que ordena cronológicamente los textos en prosa de Pizarnik. El volumen recupera materiales de crítica literaria aparecidos en publicaciones periódicas poco accesibles. También reúne escritos editados anteriormente por separado en Argentina y España, permitiendo leerlos como un conjunto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los textos de Pizarnik muestran las relaciones entre creación literaria y reflexión crítica dentro de su producción en prosa. La recopilación permite observar cómo determinados procedimientos expresivos atraviesan sus escritos narrativos, ensayísticos y poéticos. La ordenación temporal facilita seguir esas correspondencias a lo largo de su trayectoria.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La condesa sangrienta, de Alejandra Pizarnik, comparte autoría con Prosa completa (Narrativa) y aparece en el mismo catálogo afín. Prosa completa (Narrativa) reúne prosa variada de la autora y La condesa sangrienta concentra un solo texto con tono más oscuro.",
+      "texto": "Una traición mística selecciona relatos de Pizarnik y concentra la atención en su vertiente narrativa, mientras Prosa completa incorpora también ensayos y crítica literaria. Poesía completa reúne su producción lírica y permite ampliar las conexiones entre géneros que Ana Nuño examina en el prólogo de la recopilación en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399205589",
-        "isbn-9788496509726"
+        "isbn-9788426424693",
+        "isbn-9788426431059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43d401e42818a6c1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "94dd34c4d86ab511",
+  "origen": "copilot-web"
 }

@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en un volumen de La Bella Varsovia de 88 páginas, breve para leer por poemas y releer. Es una opción de extensión corta frente a narrativa de varios cientos de páginas. Quien busque una novela extensa o un libro infantil encontrará otro encaje.",
+      "texto": "La habitación de las ahogadas interesa a lectores de poesía sobre identidad femenina y reinterpretación de mitos. Alana S. Portero reúne voces de Safo, Erina, Sylvia Plath y figuras como Ofelia y Gorgona. El poemario construye un espacio simbólico donde las experiencias de otras mujeres ayudan a examinar la identidad propia.",
       "evidencias": [
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para llevar sus 88 páginas, marcar poemas en papel y prestarlo sin mucho volumen. Kindle conviene para leer en pantalla, viajar ligero y guardar el texto junto a otros libros. Para volver a un poema concreto, el papel permite hojear; la pantalla permite buscar y ajustar letra.",
+      "modulo": "encaje_documentado",
+      "texto": "La habitación de las ahogadas utiliza figuras literarias y mitológicas para establecer un diálogo entre distintas experiencias femeninas. Los poemas presentan la habitación como un lugar que puede proteger o encerrar según quién determine sus límites. Esta reescritura profunda de un libro anterior desarrolla una reflexión sobre la identidad, la memoria y la posibilidad de recuperar una voz propia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cosamala figura entre las lecturas afines y comparte autoría con este libro. La mala costumbre (Biblioteca Breve) también aparece como afín, así que la comparación sirve para seguir con la misma firma en otro título.",
+      "texto": "La mala costumbre y La habitación de las ahogadas comparten la exploración de la identidad femenina y las dificultades para habitar un espacio propio. La novela sigue una experiencia personal desde la infancia hasta la juventud en Madrid. El poemario utiliza voces de escritoras y personajes míticos para desarrollar esa búsqueda mediante imágenes simbólicas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251436",
         "isbn-9788432242120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2931104de13832a4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c5555a1e6334d16a",
+  "origen": "copilot-web"
 }

@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Principito: Ediciones icónicas pertenece a la fantasía infantil y juvenil, dentro de los clásicos de Antoine de Saint-Exupéry. Esta versión de Penguin Clásicos se presenta como libro de bolsillo, con una extensión de 104 páginas.",
+      "texto": "Desde los 7 años, El Principito acerca a los lectores infantiles preguntas sobre la amistad y la responsabilidad hacia los demás. La conversación entre un piloto aislado en el Sahara y un visitante inesperado permite abordar cuestiones filosóficas mediante situaciones concretas. También admite una lectura compartida con adultos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Clásicos publica El Principito: Ediciones icónicas en tapa blanda, dentro de su presentación como libro de bolsillo. La edición tiene 104 páginas en castellano y fecha de publicación del 2026-06-04.",
+      "modulo": "edad_y_formato",
+      "texto": "Con una recomendación desde los 7 años, esta versión reúne el relato en 104 páginas y utiliza la traducción de Bonifacio del Carril. El episodio del aviador que debe reparar su motor en el Sahara introduce una narración que alterna acontecimientos y reflexiones. Su extensión permite leerla por sesiones y comentar los diálogos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Principito Pop-up conserva la historia completa y añade ilustraciones desplegables que permiten interactuar con sus escenas. El Principito de lujo con cantos pintados prioriza las acuarelas originales y los acabados físicos. Ediciones icónicas presenta una versión más breve, traducida por Bonifacio del Carril, para seguir el relato sin elementos móviles.",
+      "evidencias": [
+        "afines_catalogo",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418797453",
+        "isbn-9788498386707",
+        "isbn-9788408317449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59e71d8c9f2a000c",
+  "encargo": 2,
+  "fuente_hash": "6e173ca29402bb77",
   "origen": "copilot-web"
 }

@@ -4,49 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spidey y su superequipo protagonizan este libro con solapas de Marvel pensado para público infantil. Sus 24 páginas plantean una lectura breve centrada en el equipo, no una aventura larga por capítulos.",
+      "texto": "Gusta a peques desde los 3 años que buscan sorpresas escondidas en cada página. La misión pide ayudar a Spidey y sus colegas a atrapar villanos recorriendo la ciudad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Las solapas forman parte del propio título y marcan cómo se recorre ¡Equipo Spidey!. Se lee levantándolas dentro de un volumen infantil de 24 páginas de Libros Disney.",
+      "texto": "Se levantan más de 40 solapas para descubrir qué se oculta tras ellas durante la misión. El gesto de destapar convierte la persecución de villanos en búsqueda activa, página a página.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Disney publica esta entrega en tapa dura, sin otra opción entre los formatos disponibles. El volumen suma 24 páginas y se identifica como libro con solapas.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 3 años, 24 páginas en tapa dura y 380 g aguantan abrir solapas una y otra vez sin desarmarse al primer tirón. Su gracia está en manipular y descubrir sorpresas, no en seguir un cuento largo de corrido.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Aventura pirata. Pequecuentos comparte equipo y autoría de Marvel con este libro con solapas. La diferencia visible está en el planteamiento: aventura pirata frente a una presentación del equipo con solapas.",
+      "texto": "Spidey y su superequipo. Cine en casa: Cuento y proyector proyecta imágenes de varias historias del equipo. Spidey y su superequipo. Libro con 10 sonidos suena al tocar pestañas; aquí manda levantar solapas para atrapar villanos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362406"
+        "isbn-9788418610660",
+        "isbn-9788418610769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bbc85987c92e317",
+  "encargo": 2,
+  "fuente_hash": "156e8a8fd5cdea5c",
   "origen": "meta-web"
 }

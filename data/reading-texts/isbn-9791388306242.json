@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791388306242",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que ya sostienen una lectura de 310 páginas de Katarzyna Wasilkowska. No encaja con quien busque un cuento muy breve para leer de una vez, porque ¡Ya voy, ya voy! tiene esa extensión.",
+      "texto": "Interesa a lectores a partir de 10 años ante historias de salud mental y tecnología. Katarzyna Wasilkowska presenta a Lula, estudiante que no descuida responsabilidades, con tareas en el Castillo de cristal y una bestia interior desatada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Ya voy, ya voy!, de Katarzyna Wasilkowska, está en tapa blanda y en Kindle, con 310 páginas en la edición de Nórdica Libros. En papel, un lector infantil o juvenil puede llevarlo en la mochila, ver cuánto ha avanzado y dejarlo a mano para seguir al día siguiente. En Kindle ocupa menos espacio en viajes o en la mochila, aunque la lectura pasa a depender de una pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 10 años se recomienda esta novela de 310 páginas traducida por Katarzyna Moloniewicz y Abel Murcia. La extensión permite seguir deberes, perro, cena y presión del ciberespacio sobre Lula.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caballero Nacho y el príncipe feliz (Fora de col·lecció) presenta a un príncipe que busca silencio en una habitación azul. El secreto del volcán lleva a Alba a Lanzarote y a criaturas escondidas en un volcán.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419913982",
+        "isbn-9791388238246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9c908011fb2b515",
+  "fuente_hash": "454dfd67bb0603dc",
   "origen": "meta-web"
 }

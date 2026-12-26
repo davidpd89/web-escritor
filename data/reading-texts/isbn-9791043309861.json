@@ -1,44 +1,48 @@
 {
   "id": "isbn-9791043309861",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capitán Tsubasa continúa con el título identificado como el n.º 2 en Shônen - Captain Tsubasa, de Yoichi Takahashi. Pika Ediciones lo clasifica como cómic y novela gráfica, aventuras e infantil y juvenil, en 144 páginas.",
+      "texto": "Interesa a lectores infantiles de Captain Tsubasa que siguen el reinicio de Tsubasa Ozora a todo color. Es el segundo volumen, con las jugadas largas del anime condensadas en manga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pika Ediciones publica Capitán Tsubasa, 2 (Shônen - Captain Tsubasa) en tapa dura de 144 páginas. No constan tapa blanda ni Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 10 años como edad recomendada, el contenido delicado se limita a la rivalidad futbolística y a jugadas imposibles de los magos del balón. Sus 144 páginas a todo color hacen este segundo volumen más breve que otros tomos de la serie.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Versión manga de la reciente serie animada, condensada y a todo color, frente a tomos en blanco y negro. Reinicia la historia de Oliver Atom para entrar desde el principio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitán Tsubasa, 1 (Shônen - Captain Tsubasa), de Yoichi Takahashi, precede en numeración a Capitán Tsubasa, 2 (Shônen - Captain Tsubasa). Capitán Tsubasa, 3 (Shônen - Captain Tsubasa) queda como paso siguiente en esa misma serie.",
+      "texto": "Capitán Tsubasa, 1 presenta ese mismo reinicio del nuevo anime sobre los magos del balón. Este segundo volumen continúa las jugadas condensadas a color antes del Campeonato Nacional.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791043309878",
         "isbn-9791043309731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9eb72725acf755a",
+  "encargo": 2,
+  "fuente_hash": "3777239f935c06b9",
   "origen": "meta-web"
 }

@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Penguin Bolsillo publicó El balneario (Best Seller | Ficción), de Carmen Martín Gaite, con fecha 2025-10-09 y 192 páginas. La editorial lo incluye en narrativa contemporánea y relatos, datos que lo sitúan entre lecturas adultas breves de la autora.",
+      "texto": "La alternancia entre sueño y realidad interesa a quienes disfrutan de relatos centrados en la percepción subjetiva. La experiencia de Matilde en un balneario permite explorar la identidad y la soledad desde una perspectiva psicológica que también incorpora las presiones sociales de la posguerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Diez relatos componen un volumen cuyo texto principal recibió el Premio Café Gijón de novela corta 1954. Las narraciones comparten una atención especial a la intimidad de los personajes y a las limitaciones que condicionaban la experiencia femenina en la sociedad española de posguerra.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las ataduras (Best Seller | Ficción) coincide en autora, Carmen Martín Gaite, y marca editorial con El balneario (Best Seller | Ficción), aunque este último suma 192 páginas. Ritmo lento....CCC: 14 se aparta por su referencia CCC: 14 frente a la identificación Best Seller | Ficción de El balneario (Best Seller | Ficción).",
+      "texto": "Las ataduras coincide en examinar las restricciones sociales que afectan a la autonomía personal mediante narraciones breves. El balneario añade a esa preocupación una dimensión onírica en su relato principal, donde la percepción de Matilde introduce incertidumbre sobre los acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466381833",
-        "isbn-9788423327423"
+        "isbn-9788466381833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b586be7e7b33e61",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5166e9d454a6a46b",
+  "origen": "chatgpt-web"
 }

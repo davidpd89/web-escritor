@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan fantasía juvenil con componentes románticos y de aventuras tienen en Rebecca Yarros una lectura que reúne esos intereses. Editorial Planeta incluye expresamente este volumen entre sus novelas juveniles.",
+      "texto": "Tercero de Empíreo, para quien sigue a Violet Sorrengail tras casi dieciocho meses en Basgiath. Ya no hay tiempo de entrenar: viaje fuera de Aretia busca aliados de tierras desconocidas que peleen por Navarre en 896 páginas.",
       "evidencias": [
-        "autores",
-        "editorial",
+        "titulo",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Batalla empezada, enemigos acercándose a murallas e infiltrados en filas impiden saber en quién confiar. Violet debe salvar dragones, familia, hogar y a él guardando secreto peligroso, mientras Navarre necesita ejército, poder, magia y verdad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Planeta ofrece tapa dura coleccionista enriquecida y limitada de 896 páginas. Incluye cantos tintados, póster e ilustraciones desplegables de Judit Mallol, mapa a color, cinta y firma digital.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de Ónix. Edición especial limitada con cantos decorados: Serie Empíreo, 3 (Colección Especial) ofrece otra presentación de la misma entrega. Ambas pertenecen a Empíreo, aunque este volumen se comercializa como una edición coleccionista enriquecida, mientras que el otro destaca por sus cantos decorados.",
+      "texto": "Alas de Hierro en cantos decorados vuelve a segundo año y continuación de Alas de sangre. Alas de ónix coleccionista avanza a viaje por aliados, ejército, poder y magia para Navarre.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331889"
+        "isbn-9786073950664",
+        "isbn-9788408326472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c6577794e8cbb2d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "7b16c28b055b32ca",
+  "origen": "meta-web"
 }

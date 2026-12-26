@@ -1,32 +1,37 @@
 {
   "id": "isbn-9791388449031",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contradicciones es una obra de fantasía de Jaume V.Bisbal cuyo título sitúa la oposición entre ideas o situaciones como referencia central. La clasificación editorial la vincula con la ficción fantástica. El concepto de contradicción constituye el elemento identificativo de esta propuesta narrativa.",
+      "texto": "Viaje especulativo de 298 páginas, convence a quien busca fantasía filosófica donde conviven mística y física cuántica. Sigue a un guerrero espiritual ante dilemas sobre la vida, la muerte y la solidez de lo real.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Contradicciones puede adquirirse en tapa blanda o Kindle. La edición impresa de Avant Editorial contiene 298 páginas en castellano y está fechada el 18 de noviembre de 2026. Kindle ofrece la alternativa digital de esta obra de Jaume V.Bisbal.",
+      "modulo": "encaje_documentado",
+      "texto": "Un guerrero espiritual recorre territorios donde la ciencia cuántica y la magia desdibujan lo real para el lector adulto y reflexivo. El conflicto nace cuando las certezas sobre la vida y la muerte se agrietan ante lo imposible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Fragmentos de un instante comparte el cruce entre cosmos y mitología, pero aquí el trayecto se concentra en una sola figura errante. Frente a KYUBI, abandona el registro juvenil y el romance para priorizar la especulación metafísica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399292329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "971922c5fcab7060",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e1b29b7e304f8897",
+  "origen": "gemini-web"
 }

@@ -1,37 +1,41 @@
 {
   "id": "isbn-9788410557598",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Océano, de Elena Selena, pertenece a la literatura infantil y tiene una extensión de 10 páginas. Su formato breve encaja con momentos de lectura cortos y con quienes prefieren libros de pocas páginas. No responde a la búsqueda de una narración infantil extensa.",
+      "texto": "Entre los 3 y los 5 años, está pensado para niños interesados en el océano y las imágenes tridimensionales. Las cinco composiciones desplegables de Elena Selena presentan el paisaje submarino desde una perspectiva artística que estimula la observación y la imaginación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Océano se presenta en tapa dura, con 10 páginas en castellano. Esta edición de Ediciones SM reúne una extensión muy breve en una encuadernación rígida, una combinación práctica para conservar el libro y manejarlo durante lecturas compartidas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada apertura permite descubrir una composición submarina construida mediante elementos de papel que adquieren volumen. La exploración puede acompañarse de conversaciones sobre las formas, los detalles visibles y las sensaciones que despierta cada paisaje.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El formato de tapa dura y las 10 páginas organizan la experiencia alrededor de cinco desplegables. Para niños de 3 a 5 años, sus dimensiones de 22 por 27 centímetros ofrecen una superficie de observación que permite compartir el descubrimiento de las escenas marinas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La increíble casa del bosque (Álbumes ilustrados) comparte autoría con Océano: ambos son libros de Elena Selena. La diferencia identificable está en sus títulos: uno remite a una casa en el bosque y el otro al océano. Océano cuenta con 10 páginas y pertenece a la literatura infantil.",
+      "texto": "La increíble casa del bosque traslada la imaginación visual a un entorno habitado por animales que preparan una fiesta navideña. Frente a esa historia de encuentros y transformaciones, Océano organiza el descubrimiento alrededor de cinco composiciones artísticas inspiradas en los paisajes submarinos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788414065266"
@@ -40,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "994a400ad9463f4e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "784a38fa72f38acb",
+  "origen": "chatgpt-web"
 }

@@ -1,35 +1,44 @@
 {
   "id": "isbn-9788467055214",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Austral Singular acoge esta Ilíada de Homero en 464 páginas de Editorial Planeta. Amazon la clasifica en Poesía y la editorial en historia y poesía, con fecha 2019-03-12.",
+      "texto": "Quien quiera la Ilíada en la traducción clásica de Segalá, corregida por él, tiene además estudio de Javier de Hoz. Aquiles persigue heroicidad y venganza en una Troya situada en el siglo XIII a.C.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Ilión, rica y estratégica, es el escenario de una edad heroica de riqueza, gloria e individualismo. El poema sigue la cólera de Aquiles hasta la muerte o la esclavitud de un mundo refinado.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Segalá en su última versión corregida y Javier de Hoz, de la Universidad Complutense, contextualizan el poema compuesto en el siglo VIII a.C. Está en tapa dura, Kindle y Audiolibro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La Ilíada, sin colección en el título, contrasta con el Austral Singular de estas 464 páginas. Odisea. Edición limitada con cantos decorados cambia Ilíada por Odisea y añade cantos decorados.",
+      "texto": "Estuche Ilíada & Odisea reúne los dos poemas con cantos decorados y acabados de lujo. La Ilíada de Abada Editores va a edición bilingüe con notas, un aparato mayor que el estudio de Javier de Hoz.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408322108",
         "isbn-9791387521455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "004a60d2b4fc6bc6",
+  "encargo": 2,
+  "fuente_hash": "a085b29189c41464",
   "origen": "meta-web"
 }

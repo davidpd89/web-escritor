@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y me fui a soñar (Un día amanecí...) es una lectura infantil vinculada también al ámbito de la autoayuda. Valentina Sosa Briceño utiliza el acto de soñar como referencia central del título y lo integra en la denominación Un día amanecí... La obra tiene 44 páginas y comparte esa denominación con otros libros de la autora.",
+      "texto": "De 3 a 12 años, niña cansada que regresa a cama interesa a familias para hora de dormir y aula inicial. Viaje onírico sin límites termina con risas, besos y ladridos que devuelven a familia y mascotas. Rimas e ilustraciones de color ocupan 44 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 44 páginas de Y me fui a soñar (Un día amanecí...) se presentan en tapa blanda. Gisela Cappellín Asesoría Editorial publica esta obra de Valentina Sosa Briceño en castellano. La edición corresponde al título dedicado a soñar dentro de Un día amanecí...",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee antes de dormir o en aula para entender sueño como crear y explorar universos propios. Rimas ligeras e ilustraciones con paisajes espaciales, camellos alados y casas al revés se miran página a página. Al despertar, niña feliz sigue soñando despierta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Marcado de 3 a 12 años y en ficción de 3 a 5, trae 44 páginas en tapa blanda ilustrada por autora. Amplitud de edad choca con álbum breve de rimas para pequeños. Textos e ilustraciones de Valentina Sosa Briceño firman serie Un día amanecí.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "otros_papeles",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Y me fui a caminar (Un día amanecí...) pertenece al mismo conjunto de títulos de Valentina Sosa Briceño que Y me fui a soñar (Un día amanecí...). Ambos comparten la fórmula Un día amanecí... y una extensión de 44 páginas. La diferencia está en la actividad que identifica cada libro: caminar en uno y soñar en el otro, con dos puntos de partida distintos dentro de la misma propuesta infantil.",
+      "texto": "Y me fui a caminar pertenece a misma serie Un día amanecí, con niña que sale a caminar según título. Y me fui a soñar regresa a cama, viaja en sueño y despierta con familia, mascotas y amigos. Camino despierto frente a universos oníricos con camellos alados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -43,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da32ce1e41df0cf7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d3706f0ce6589b3f",
+  "origen": "meta-web"
 }

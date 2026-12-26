@@ -1,33 +1,38 @@
 {
   "id": "isbn-9791387641740",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Steve Sem-Sandberg titula El Océano una novela histórica incluida también en narrativa contemporánea. El océano del título actúa como espacio central anunciado, sin otro protagonista nombrado en la portada. Sus 272 páginas sitúan esa historia en una extensión media.",
+      "texto": "El retiro de Rousseau en 1765 interesa a lectores de novela histórica centrada en conflictos intelectuales y personales. Steve Sem-Sandberg reconstruye cuarenta y cinco días de aislamiento en la isla de San Pedro, donde el filósofo busca refugio tras la condena de sus libros. La narración combina observación botánica, vigilancia política y recuerdos perturbadores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Impedimenta ofrece El Océano, de Steve Sem-Sandberg, en tapa blanda y en Kindle. La edición impresa suma 272 páginas en castellano. No hay audiolibro entre los formatos de esta novela.",
+      "modulo": "encaje_documentado",
+      "texto": "Jean-Jacques Rousseau intenta abandonar la escritura y dedicarse a clasificar plantas mientras permanece refugiado junto al lago de Bienne. La aparente tranquilidad de la isla contrasta con la vigilancia de sus habitantes y el peso de sus conflictos anteriores. La novela desarrolla una tensión principalmente psicológica, donde la persecución pública y la memoria privada impiden encontrar descanso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el viento hable comparte el interés por personajes condicionados por un contexto histórico de silencio, aunque su presentación sitúa el conflicto en un país marcado por esa circunstancia. El Paso del Diablo también recurre a una ambientación histórica, pero parte de la llegada de una novia por correspondencia a Texas. El Océano concentra su tensión en el aislamiento de Rousseau y su enfrentamiento con el pasado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781625044204",
+        "isbn-9788408311638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d76a2a4fca088cd5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd74a4c3a603b939",
+  "origen": "copilot-web"
 }

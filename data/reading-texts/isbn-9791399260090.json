@@ -4,22 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ilustracion lemuriana se sitúa en el ámbito del ensayo filosófico y político, con especial vinculación a las cuestiones de poder. Federico Fernandez Giordano firma esta publicación de Holobionte, cuya clasificación temática reúne filosofía, pensamiento político y ensayo.",
+      "texto": "Lectores de teoría política releen aceleracionismo desde perspectiva crítica, queer y transgresora con Federico Fernandez Giordano. CCRU, K-feminismo de Sadie Plant, Nick Land y realismo especulativo dan referencias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ilustración Lemuriana responde con ironía a Ilustración Oscura defendiendo aceleración intrínseca a transformación política y social. Ocultismo cibernético y realismo especulativo reivindican potencial subversivo y emancipador.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Ilustración oscura: Comprender el pensamiento neorreaccionario es una referencia cercana a La ilustracion lemuriana por la presencia de la Ilustración en ambos títulos y su relación con el pensamiento político. La obra de Arnaud Miranda identifica expresamente el pensamiento neorreaccionario como objeto de estudio; la de Federico Fernandez Giordano utiliza la denominación lemuriana dentro del ámbito del ensayo filosófico y político.",
+      "texto": "La Ilustración oscura comprende galaxia neorreaccionaria y política de Donald Trump según Arnaud Miranda. La ilustracion lemuriana responde desde aceleracionismo queer y Sadie Plant.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788430629459"
@@ -28,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a28d8a6835a1444",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c3beafb121e1a71c",
+  "origen": "meta-web"
 }

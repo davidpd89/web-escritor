@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en una autobiografía donde el maratón sirve como metáfora de la existencia. No encaja igual con quien busque un manual de entrenamiento, porque el centro está en desafíos, sacrificios y logros personales de Piergiorgio Galli.",
+      "texto": "Corredores aficionados y lectores de testimonios breves encuentran en 208 páginas una lectura de acompañamiento. Piergiorgio Galli vincula etapas de su vida laboral y familiar con la resistencia del maratón. Funciona mejor como relato cercano que como manual técnico.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el deporte junto a la profesión y las pasiones personales, con la determinación y la autoconciencia como ejes. Su enfoque desplaza el éxito desde llegar primero hacia encontrar fuerza para seguir adelante.",
+      "texto": "Utiliza la distancia larga como espejo de renuncias, constancia y aprendizaje frente al cansancio. El enfoque privilegia la introspección y el ánimo cotidiano sobre la estadística deportiva. Sitúa el mérito en la continuidad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 208 páginas quedan en un ejemplar más resistente para conservar o regalar. En Kindle, la misma autobiografía se lleva en el móvil o en un lector para leer fuera de casa sin cargar el libro físico.",
+      "modulo": "lecturas_afines",
+      "texto": "La voz del desierto comparte la metáfora del deporte extremo como escuela de vida, pero cambia el asfalto por el raid. Frente a Drive: Memorias, rebaja el foco mediático de élite para quedarse en una escala íntima.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466685528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9b333ca6e5449cb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "da20c1a6b3f7ef46",
+  "origen": "gemini-web"
 }

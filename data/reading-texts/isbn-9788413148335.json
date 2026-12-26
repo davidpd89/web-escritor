@@ -3,29 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Roma soy yo inicia la serie de tres novelas sobre Julio César escrita por Santiago Posteguillo. Interesa a lectores de ficción histórica que quieran conocer sus primeros enfrentamientos con el poder romano. El juicio contra Dolabela permite seguir al futuro dirigente antes de sus grandes campañas militares, cuando todavía intenta abrirse camino en la política.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Juicio a Dolabela, sicarios de senadores y amor por Cornelia, su primera esposa, mezclan política, calle y vida privada. El foco está en los orígenes de Cayo Julio César antes del mito.",
+      "texto": "En la Roma del año 77 a.C., un proceso por corrupción enfrenta a un joven Julio César con el senador Dolabela. El acusado dispone de influencia política, abogados y recursos violentos para protegerse. Santiago Posteguillo combina ese conflicto judicial con intrigas senatoriales, enfrentamientos armados y la relación de César con Cornelia.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maldita Roma (Serie Julio César 2): La conquista del poder de Julio César (Best Seller | Ficción) sigue a este arranque del 77 a.C. Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica) también abre una serie romana de Santiago Posteguillo, pero de otra trilogía.",
+      "texto": "Maldita Roma continúa la trayectoria de Julio César iniciada en Roma soy yo y desplaza el recorrido hacia su conquista del poder. Los tres mundos lleva después la serie hasta la campaña de las Galias. Roma soy yo se ocupa de sus comienzos políticos y permite seguir la evolución del personaje desde el primer volumen.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387871024",
-        "isbn-9788466681902"
+        "isbn-9791388147302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92e6bf51fe16946e",
-  "origen": "meta-web"
+  "origen": "copilot-web",
+  "encargo": 2
 }

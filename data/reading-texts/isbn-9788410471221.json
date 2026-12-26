@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The walking dead n? 07/08 (Terror) corresponde a una entrega avanzada de la colección de Robert Kirkman y Charlie Adlard; el título la identifica como el n.º 07/08. Su pertenencia a una serie de zombis y su clasificación como terror la sitúan entre las lecturas de horror gráfico, con una extensión de 616 páginas.",
+      "texto": "Interesa a lectores que ya siguen The Walking Dead y llegan al séptimo integral de ocho. Robert Kirkman y Charlie Adlard llevan la supervivencia zombi a su recta final en 616 páginas.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "The walking dead n? 07/08 (Terror) se ofrece en tapa blanda y Kindle. La edición impresa de Planeta Cómic reúne 616 páginas en castellano y lleva el ISBN 9788410471221; Kindle constituye la alternativa digital. La publicación editorial del volumen físico está fechada el 16 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Supervivencia y responsabilidad sustituyen comercio y necesidades superfluas tras la epidemia apocalíptica. La edición integral añade páginas inéditas a color, bocetos y análisis de portadas de cada capítulo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Walking Dead nº 05/08: 5 (Terror) pertenece a la misma colección de zombis que The walking dead n? 07/08 (Terror), con Robert Kirkman y Charlie Adlard como autores de ambos volúmenes. Sus títulos los identifican como las entregas 05/08 y 07/08, respectivamente. Damn Them All nº 01: 1 (Terror) comparte con este último la participación de Charlie Adlard y la temática de terror, pero pertenece a otra serie, escrita junto a Simon Spurrier.",
+      "texto": "The Walking Dead nº 05/08 va dos integrales antes, también con bocetos y páginas a color. Damn Them All nº 01 abre otra serie de terror de Charlie Adlard, sin la continuidad zombi ya avanzada aquí.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410471184",
@@ -43,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41c5850f4c8d62ec",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "70b1972eab45070d",
+  "origen": "meta-web"
 }

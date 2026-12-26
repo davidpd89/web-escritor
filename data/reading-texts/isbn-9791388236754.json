@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "James Joyce y las 816 páginas definen Ulises (Narrativa) en Galaxia Gutenberg. La editorial lo sitúa entre clásicos y narrativa contemporánea, con una extensión muy superior a una novela breve.",
+      "texto": "Ulises interesa a lectores de narrativa experimental que buscan una exploración minuciosa de la conciencia y el lenguaje. James Joyce desplaza la atención desde los acontecimientos externos hacia pensamientos, emociones y percepciones íntimas. Sus 816 páginas requieren disposición para una lectura extensa donde la forma de narrar tiene tanto peso como lo narrado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La experimentación formal de Ulises transforma la novela en un espacio de observación de la vida interior. Joyce utiliza recursos narrativos que permiten representar pensamientos y sensaciones sin subordinarlos a una sucesión convencional de acontecimientos. La lectura propone atender al funcionamiento del lenguaje y a la conciencia de los personajes como elementos centrales de la experiencia literaria.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Galaxia Gutenberg lo publica en Tapa blanda con 816 páginas en castellano. Esa Tapa blanda es el único formato recogido para Ulises (Narrativa).",
+      "modulo": "esta_edicion",
+      "texto": "Ulises recupera la traducción de José Salas Subirat, la primera realizada al español y durante treinta años la única disponible. Su creatividad verbal influyó en escritores posteriores y conserva un valor histórico propio. Esta edición de Galaxia Gutenberg presenta la novela en 816 páginas, permitiendo leer una versión que marcó la recepción hispánica de Joyce.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dublineses, de James Joyce, comparte autor con Ulises (Narrativa). Exiliados (Contemporánea | Narrativa), también de James Joyce, se presenta con Contemporánea en el título, mientras Ulises lleva Narrativa entre paréntesis.",
+      "texto": "Dublineses también explora experiencias humanas vinculadas a una ciudad, pero lo hace mediante quince relatos que componen un retrato colectivo. Exiliados examina deseos y lealtades personales a través de la tensión teatral. Ulises desarrolla una experimentación narrativa más extensa, centrada en los movimientos de la conciencia y las posibilidades expresivas del lenguaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408309475",
-        "isbn-9788466378161"
+        "isbn-9788466378161",
+        "isbn-9788408309475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9dff0d0dc3f482e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "57665349563cd8fa",
+  "origen": "copilot-web"
 }

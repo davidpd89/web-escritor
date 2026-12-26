@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Concebido para el público infantil sin edad acotada en Amazon, Princesas. Viste a las princesas con imanes: Libro magnético propone vestir a las Princesas Disney según distintos escenarios. Libros Disney lo publica en tapa dura con 10 páginas, centrado en la combinación de atuendos más que en un relato largo.",
+      "texto": "Niñas de 3 a 4 años que juegan a vestir tienen aquí Princesas Disney con piezas imantadas. Pueden poner la ropa adecuada a cada escenario o inventar looks nuevos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 3 a 4 años, 10 páginas en tapa dura y 406 g forman un libro magnético para manipular en mesa o suelo. Las piezas imantadas se ponen y quitan una y otra vez, sin gastar pegatinas ni depender de leer texto.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la mecánica de piezas imantadas con Princesas. Vísteme con imanes 2: Libro magnético, de Disney, aunque esta entrega se centra en vestir a las princesas según el escenario. En contraste con Disney. Princesas. Cuentos de 3 minutos para ir a dormir, de Disney, prioriza el montaje repetido frente a la lectura narrativa.",
+      "texto": "Stitch. Vísteme con imanes: Libro magnético viste a Stitch, Lilo y Ángel, siempre tramando algo. Princesas. Viste a las princesas con imanes se centra en un vestido para cada ocasión.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901424",
-        "isbn-9791387901530"
+        "isbn-9791387901417"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "967a7a7601619ab1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e71458f9761762f2",
+  "origen": "meta-web"
 }

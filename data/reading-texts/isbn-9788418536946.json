@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AB IPSO FERRO acoge como número 9 Más allá de la bruma: 9 (AB IPSO FERRO), libro de poesía de Álvaro Mata Guillé publicado por Ars Poetica. Quien siga esa serie lo sitúa por el 9 del título, y quien busque poesía en volumen breve tiene aquí 94 páginas.",
+      "texto": "Más allá de la bruma interesa a lectores de poesía simbólica que exige detenerse en las imágenes y sus asociaciones. Álvaro Mata Guillé utiliza referencias a monasterios, piedras, árboles y fenómenos atmosféricos para explorar una realidad marcada por el odio y las tragedias familiares. La voz poética busca pequeñas posibilidades de luz entre esas sombras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "94 páginas reúne Ars Poetica en tapa blanda para Más allá de la bruma: 9 (AB IPSO FERRO). Ese formato impreso es el único de los disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La poesía de Álvaro Mata Guillé representa el mundo mediante conversaciones con la niebla, el humo y elementos naturales. Los símbolos religiosos y las imágenes de fantasmas construyen una realidad donde la experiencia contemporánea aparece vinculada a un lenguaje antiguo. La tensión entre resentimiento y esperanza sostiene una escritura de asociaciones indirectas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antologia Poetica-Machado reúne poesía de Antonio Machado en forma de antología, frente al volumen unitario de Álvaro Mata Guillé. Más allá de la bruma: 9 (AB IPSO FERRO) además se inserta como n.º 9 en AB IPSO FERRO.",
+      "texto": "Lo Bonito de Pensar también relaciona poesía, silencio y experiencias difíciles de expresar, aunque presenta las palabras como espacio de refugio. Epigrafitis comparte una aproximación poética que cuestiona las clasificaciones inmediatas. Más allá de la bruma utiliza imágenes de monasterios, piedras y niebla para representar el odio, la memoria familiar y una esperanza tenue.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788476401552"
+        "isbn-9791388333477",
+        "isbn-9786280264639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04300353d1e445e8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "17019ba60991e22b",
+  "origen": "copilot-web"
 }

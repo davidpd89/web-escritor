@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica y ficción ambientada en Madrid, como anuncia el título. Mario Escobar firma una lectura de 384 páginas; quien prefiera no ficción o textos breves encontrará otro tipo de libro.",
+      "texto": "Interesa a lectores de novela histórica de librerías y Guerra Civil española. Bárbara, joven alemana huida de Berlín tras victoria nazi, abre pequeña librería en Madrid en 1934, durante Segunda República.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La librera de Madrid (Best Seller | Ficción) se puede elegir en tapa blanda o en Kindle, y la decisión depende de dónde se lean sus 384 páginas. En papel es la edición de Penguin Bolsillo en libro de bolsillo, práctica para prestar, subrayar o entregar como regalo a un lector de novela histórica de Mario Escobar. En Kindle se sigue en el móvil o en un lector sin cargar el volumen, útil para trayectos y ratos cortos fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "La librería como lugar para soñar un futuro libre choca con el estallido de la Guerra Civil y una espiral de odio que Bárbara ya conoce de Berlín. Su amor por las letras y por un joven republicano la mantiene aferrada a un país que la obligará a luchar por su vida otra vez.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo en libro de bolsillo reúne 384 páginas de novela con 400.000 ejemplares vendidos y traducción en quince países. Formatos en tapa blanda, bolsillo y Kindle facilitan llevar Madrid de 1934.",
+      "evidencias": [
         "edicion",
-        "categorias",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es La guardiana de libros (Best Seller | Ficción), también de Mario Escobar y con los libros en el título. Canción de cuna de Auschwitz (Best Seller | Ficción) comparte autor, pero cambia el escenario que anuncia.",
+      "texto": "La guardiana de libros protege biblioteca en Berlín de 1933 frente a destrucción nazi. La librera de Madrid traslada defensa de libros a Bárbara exiliada que abre librería antes de Guerra Civil.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413149721",
         "isbn-9791387652975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff1505a04f8c4dcc",
+  "encargo": 2,
+  "fuente_hash": "318be9c5bcf618c4",
   "origen": "meta-web"
 }

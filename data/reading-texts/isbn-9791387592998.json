@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Christopher de Hamel firma un volumen sobre manuscritos medievales clasificado en Historia, Edad Media y Arte y diseño. Sus 688 páginas lo sitúan en una lectura extensa y especializada sobre ese periodo.",
+      "texto": "Aficionados a códices medievales recorren doce manuscritos ilustrados con Christopher de Hamel. Bibliotecario de la Biblioteca Parker de Cambridge, sigue reyes, santos, escribas, ladrones y coleccionistas durante mil años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Cantos pintados y carácter limitado definen la presentación de Atico de los Libros para Grandes manuscritos medievales (edición limitada con cantos pintados): 27. Christopher de Hamel firma esta versión en castellano, fechada el 2026-10-19. El 27 forma parte literal del título registrado.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "688 páginas en tapa dura componen el único formato registrado para Christopher de Hamel. No figuran Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Cantos pintados y traducción de Claudia Casanova distinguen esta edición limitada en tapa dura. Sus 688 páginas recogen el viaje de Christopher de Hamel por doce manuscritos medievales ilustrados.",
+      "evidencias": [
+        "traduccion",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Doce volúmenes sirven para seguir política occidental, propietarios y viajes del conocimiento por Europa. De Hamel mezcla libro de viajes e historia detectivesca al rastrear códices por tiempo y geografía.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Museología: Una mirada a la historia de los museos: 118 también recorre historia cultural, aunque centrada en museos. Codex Vestigio: El tatuaje: memoria, identidad y poder a través de la historia cambia los manuscritos medievales por el tatuaje como objeto histórico.",
+      "texto": "Románico la palabra de dios busca mensajes de canteros medievales en las piedras. 100 oficios para el recuerdo recorre labores rurales españolas, frente a manuscritos que pasaron por reyes, ladrones y bibliotecarios.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387592707",
-        "isbn-9788409902088"
+        "isbn-9791370205515",
+        "isbn-9791388220289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d9345301096d4a5",
+  "encargo": 2,
+  "fuente_hash": "9d577103e5b8ce1f",
   "origen": "meta-web"
 }

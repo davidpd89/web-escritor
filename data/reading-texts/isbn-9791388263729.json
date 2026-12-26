@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 112 páginas de narrativa contemporánea, Cada mes de mayo: 222 (Narrativa) presenta una extensión breve dentro del catálogo. Carmen López firma esta entrega fechada el 2026-10-15, identificada con el número 222 en su título.",
+      "texto": "A partir de 16 años, para quien busca autoficción basada en hechos reales sobre una niña comprada. Esperanza llega en brazos de su abuela a una casa que no es hogar y de adulta busca la historia oculta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editado como Tapa blanda · Loto Azul, Cada mes de mayo: 222 (Narrativa) cuenta con 112 páginas y una única modalidad en el catálogo. Editorial Loto Azul publica esta edición en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 16 años, con compra de una niña, depresión de la madre tras perder a su pequeño y un infierno doméstico. El relato es duro y emotivo, aunque contado con sencillez, y gira hacia encontrarse consigo misma.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Novela breve de 112 páginas de búsqueda de verdad: cada paso hacia lo que nadie contó a Esperanza la acerca a su pasado y su futuro. El conflicto es identidad y origen, no un misterio con culpable único.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las chicas del Norte, de Keyi Sheng, Cada mes de mayo: 222 (Narrativa) coincide en la etiqueta de narrativa contemporánea y reúne 112 páginas. Respecto a Cien cuyes (Premio Alfaguara de novela 2023) (Hispánica), de Gustavo Rodríguez, el título de Carmen López carece de esa mención en su cabecera y mantiene una extensión corta.",
+      "texto": "Las naranjas no son la única fruta es autobiografía de infancia a adolescencia en Jeanette Winterson. Cada mes de mayo parte de una transacción por Esperanza bebé y de la adulta que deshace ese secreto familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399130812",
-        "isbn-9788420465630"
+        "isbn-9788426432339"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc9948d86144fad3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "441b7692f117670f",
+  "origen": "meta-web"
 }

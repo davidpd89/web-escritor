@@ -4,33 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en el duelo, los cambios profesionales y las relaciones familiares. Aunque la gastronomía ocupa un lugar en la historia, su propósito es narrativo y emocional, distinto del de un recetario o un manual de cocina.",
+      "texto": "Para quien busca novela de 240 páginas sobre duelo, comida sencilla y barrio, también en audiolibro. Akiko deja editorial tras traslado, reabre izakaya materno y convive con gato Taro y ayudante Shima.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela propone una lectura intimista sobre la reconstrucción personal después de una pérdida familiar. El entorno del restaurante y las relaciones vecinales sirven para explorar la soledad, la memoria de la madre y la formación de nuevos vínculos afectivos.",
+      "texto": "Reconstrucción tras muerte materna mediante sopas y sándwiches con ingredientes frescos y naturales. Secretos de familia apenas conocida, vecinos peculiares y soledad se trabajan en escenas cotidianas del local.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 240 páginas en un volumen de extensión moderada para la lectura en papel. La edición Kindle permite leer la novela en el móvil o en un lector electrónico compatible, con opciones de ajuste del tamaño de letra.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por las relaciones familiares con Dime, niña bonita (Narrativa), de Laura Galve. Yoko Mure aborda la reconstrucción personal tras la muerte de la madre, mientras que Laura Galve sitúa el conflicto familiar en el abandono materno y la convivencia con un padre que recurre al alcohol.",
+      "texto": "Al faro reúne familia y casa junto al mar ante excursión que quizá no se cumpla. Dime, niña bonita endurece marcha materna con padre refugiado en alcohol y abuela que lo protege a cualquier precio.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -41,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64fbb668697ca224",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "11ec26cb3cfa4bab",
+  "origen": "meta-web"
 }

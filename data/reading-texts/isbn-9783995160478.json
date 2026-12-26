@@ -1,31 +1,39 @@
 {
   "id": "isbn-9783995160478",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En 5.º de Primaria, este cuaderno de Marina Soler junta Matemáticas, Lengua, Inglés y Conocimiento del Medio para practicar sin separar asignaturas. Incluye ejercicios, juegos y todas las soluciones explicadas en 156 páginas.",
+      "texto": "Interesa a niños de 5.º de Primaria que hacen fichas sin esfuerzo y tropiezan en el examen. Porcentajes, escalas e inglés que cuenta historias en pasado llegan con Rodolfo. Conocimiento del Medio trabaja con fuentes de verdad en 156 páginas.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Refuerzo 4.º de Primaria. Multiasignatura: Matemáticas, Lengua, Inglés y Conocimiento del Medio en un cuaderno: ejercicios que hacen pensar, juegos y todas las soluciones explicadas repite las cuatro materias y a Marina Soler en el curso previo. La diferencia aquí es el nivel de 5.º de Primaria y sus 156 páginas.",
+      "modulo": "como_se_utiliza",
+      "texto": "238 ejercicios exigentes se reparten en dieciséis bloques de las cuatro asignaturas. Rodolfo comete los fallos típicos del alumnado, y 16 juegos traen la rejilla resuelta. Las soluciones explican el acierto y el error, con reto para preparar 6.º.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Refuerzo 4.º de Primaria llega hasta el 99.999 con fracciones y división por dos cifras. Refuerzo 3.º de Primaria repasa a diario, antes de porcentajes, escalas y fuentes de verdad.",
+      "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783995160461"
+        "isbn-9783995160461",
+        "isbn-9783995165008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4ec99b9a9e0ee66",
+  "encargo": 2,
+  "fuente_hash": "4eaa9ec8b8d2f992",
   "origen": "meta-web"
 }

@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Azcona reúne aquí Cuando el toro se llama Felipe y Memorias de un señor bajito en un volumen de 240 páginas. Quien busque humor en ficción adulta tiene ese doble título como referencia; quien prefiera una sola novela larga encontrará otro planteamiento.",
+      "texto": "Don René se desespera porque su hijo nace en Logroño y no en Sevilla o alrededores. Interesa a quien quiera dos narraciones de Rafael Azcona: una fábula taurómaca y las memorias de Juliano Fernández en la España de los cincuenta.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Juliano Fernández acumula trabajos, noviazgos y fenómenos paranormales con ironía fina. Antes, la imposibilidad de ser torero por el lugar de nacimiento empuja el disparate, de modo que el volumen alterna obsesión familiar y peripecia de pícaro de posguerra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pisito: 70 (Ficción), también de Rafael Azcona, comparte autoría con este volumen doble. Frente a ese título único, Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción) agrupa dos piezas bajo una misma cubierta.",
+      "texto": "El pisito reduce el conflicto a Rodolfo, Petrita y una casa inalcanzable tras catorce años de noviazgo, mientras aquí se suman dos narraciones largas y los oficios de Juliano Fernández. El repelente niño Vicente es una fábula sin animales sobre niños insufribles del nacionalcatolicismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418998904"
+        "isbn-9788418998904",
+        "isbn-9788418998867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58d7a259042b15eb",
+  "encargo": 2,
+  "fuente_hash": "f0ef11f5b8648940",
   "origen": "meta-web"
 }

@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca clásicos largos de aventuras y venganza. El conde de Montecristo - Estuche (13/20), de Alexandre Dumas, consta de 1456 páginas y la editorial lo incluye en Clásicos y Aventuras. No encaja con quien prefiere lecturas breves o contemporáneas sin ambientación histórica.",
+      "texto": "Una conspiración, una fuga y una identidad secreta reúnen los ingredientes que buscan los lectores de aventuras clásicas. El recorrido de Edmond Dantès desde su encarcelamiento hasta la preparación de una venganza se desarrolla en una extensa narración de 1456 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda. Con 1456 páginas en un solo volumen de Alianza Editorial, la edición en tapa blanda ocupa y pesa, pero reúne la obra completa. La edición indicada es Tapa blanda · Alianza Editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "El secreto de un tesoro transforma las posibilidades del protagonista tras su encierro en el castillo de If. Su regreso a Marsella abre una etapa narrativa donde la riqueza, el ingenio y una personalidad cuidadosamente adoptada se convierten en instrumentos contra quienes provocaron su desgracia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con El Conde de Montecristo, de Alexandre Dumas, mismo título y autor, con idéntica trama central y distinta presentación editorial. Frente a Los tres mosqueteros (cómic) (Austral Cómic), de Alexandre Dumas, comparte autor y fondo de aventuras, pero cambia formato y número de páginas.",
+      "texto": "Los tres mosqueteros, en su versión de cómic, ofrece una aproximación visual a las aventuras de capa y espada. El conde de Montecristo desarrolla una peripecia mucho más extensa, cuyo interés reside en la preparación de una venganza y en la transformación de su protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788417928926",
-        "isbn-9788418395574",
         "isbn-9788408286172",
-        "isbn-9788419087867"
+        "isbn-9788418395574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2baf278ad6aa010",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "10713b10ab472e87",
+  "origen": "chatgpt-web"
 }

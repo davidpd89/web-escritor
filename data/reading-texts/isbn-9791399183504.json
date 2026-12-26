@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kitsune, yokai y fantasmas japoneses ocupan las entradas ilustradas de Matthew Meyer. Quien consulta criaturas por su origen, sus poderes y sus costumbres tiene aquí el cuarto volumen de su enciclopedia de yokai.",
+      "texto": "Cuarto volumen de una enciclopedia de yokai, pensado para lectores atraídos por la mitología nipona. Matthew Meyer reúne en 232 páginas más de cien entradas con origen, hábitos y dibujo de cada criatura.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cada entrada combina ilustración e historia extraída de textos clásicos japoneses sobre una criatura. La boda del zorro organiza así yokai, fantasmas y kitsune por origen, poderes y costumbres.",
+      "texto": "Recorre fantasmas, zorros y espíritus tomados de fuentes clásicas japonesas, ligando cada ficha a una ilustración. El enfoque funciona como repertorio de consulta antes que como relato continuo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Quaterni edita La boda del zorro: Un compendio del folclore japonés (NOVELA HISTÓRICA Y AVENTURAS) solo en tapa blanda, con 232 páginas. El carácter ilustrado queda en ese volumen impreso, sin Kindle listado.",
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Antigua Grecia en su vocación de catálogo visual, pero cambia el registro histórico por el bestiario sobrenatural. A diferencia de Atlas de la noche, no organiza mapas celestes sino fichas de tradición oral.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241837610",
+        "isbn-9788410318823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e5e427da5ad9b3c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9df7174770e4fc96",
+  "origen": "gemini-web"
 }

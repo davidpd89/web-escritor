@@ -4,28 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars. Rebels nº 02 (manga): 2 (Star Wars: Manga) continúa la línea Rebels en manga, y el título lo identifica como el n.º 02. Planeta Cómic lo edita en castellano con 176 páginas.",
+      "texto": "Segundo manga de Rebels interesa a lectores infantiles de Star Wars que siguen a Ezra desde Lothal. Se une a tripulación del Espíritu contra el Imperio mientras Kanan duda por entrenamiento Jedi incompleto. Adoptarlo como padawan lo pone a instruirse en la Fuerza en 176 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic presenta este manga de Star Wars. Rebels en tapa blanda y 176 páginas. No hay otro formato entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Rebels nº 01 (manga): 1 (Star Wars: Manga) es el paso anterior dentro de la misma línea Rebels en manga. Star Wars. Rebels nº 02 (manga): 2 (Star Wars: Manga) avanza al número siguiente de esa serie.",
+      "texto": "Star Wars. Rebels nº 01 (manga): 1 (Star Wars: Manga) presenta Universo Star Wars también en manga, como arranque de la serie. El nº 02 ya pone a Ezra en el Espíritu y a Kanan como maestro que instruye en la Fuerza. Dudas del maestro pesan tanto como combatir al Imperio.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a54388846f2fad2",
+  "encargo": 2,
+  "fuente_hash": "ee81173349673be1",
   "origen": "meta-web"
 }

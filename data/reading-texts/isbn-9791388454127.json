@@ -1,41 +1,37 @@
 {
   "id": "isbn-9791388454127",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela histórica de Facundo Gómez Romero y disfrutan del tiempo libre como tema de lectura. No encaja con quien busca un ensayo o un manual, porque Jugadoras se presenta como novela.",
+      "texto": "La historia del fútbol femenino interesa aquí tanto a aficionados al deporte como a lectores de novela histórica. Facundo Gómez Romero recupera episodios del pasado mediante personajes femeninos que desafían las restricciones sociales de sus respectivas épocas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 244 páginas se llevan con facilidad y se prestan para la lectura tranquila en casa o fuera de ella. En Kindle, el mismo texto de Jugadoras viaja entero en el móvil sin cargar con el ejemplar físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Desde Buenos Aires y Copenhague hasta el Mundial de fútbol de México de 1971, la narración enlaza distintas generaciones de mujeres. Su estructura coral combina sucesos documentados con ficción para explorar el deporte como espacio de libertad en contextos históricos cambiantes.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La leyenda de la Peregrina, de Carmen Posadas, Jugadoras comparte el marco de una novela con protagonismo femenino sugerido por su título. Frente a Dos payadores, de Vicho Plaza, se diferencia por la autoría y por el título, que apunta a otro ambiente y a otras protagonistas.",
+      "texto": "La leyenda de la Peregrina comparte una construcción narrativa que relaciona distintas trayectorias femeninas mediante un elemento común. En aquella novela es una perla la que conecta las historias de sus propietarias; en Jugadoras, ese vínculo lo establece la práctica del fútbol.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789560116253",
         "isbn-9788467067132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57fca73f0a454cd8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "da0e5a622223ba06",
+  "origen": "chatgpt-web"
 }

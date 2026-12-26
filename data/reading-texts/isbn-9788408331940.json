@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños a partir de 3 años que disfrutan de las aventuras espaciales y los cuentos sobre relaciones familiares. El vínculo entre padre e hijo ocupa el centro de la historia, frente a las batallas galácticas que pueden buscar los lectores de mayor edad.",
+      "texto": "A partir de 3 años, encaja con peques que entran en la lectura y ya reconocen al Mandaloriano y a Grogu. Abre la colección de cuentos de la galaxia en un formato breve para leer en compañía.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 32 páginas que permiten organizar la lectura compartida en sesiones breves. La cubierta rígida protege el cuento durante las sucesivas lecturas y su manipulación por parte de los pequeños.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 32 páginas en tapa dura y 788 g, resulta un librito compacto pero denso en peso para su tamaño. A partir de 3 años funciona como primer acercamiento narrativo antes que como lectura autónoma larga.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo y autoría con Star Wars. Enciclopedia júnior de personajes, centrada en los protagonistas de la galaxia. Este cuento aborda las relaciones familiares mediante una aventura dirigida a niños a partir de 3 años.",
+      "texto": "Frente a Star Wars. Atlas galáctico, de consulta cartográfica, aquí manda el lazo afectivo entre dos viajeros. Con Star Wars. Enciclopedia júnior de personajes comparte universo, pero sustituye fichas por cuento.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "620f627688a3ab1a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3b5304bc1401a4f2",
+  "origen": "gemini-web"
 }

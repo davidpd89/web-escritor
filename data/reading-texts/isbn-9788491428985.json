@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "48 páginas bastan para acompañar al Ratoncito Pérez y al Hada de los Dientes en una recogida nevada. Nacho Golfe sitúa la misión de la Agencia Dental Mágica en torno a dientes de leche escalofriantes y al Diente del Yeti.",
+      "texto": "Interesa a niños desde los 6 años que siguen la Agencia Dental Mágica en su sexto libro. El Hada de los Dientes y el Ratoncito Pérez piden ayuda con un diente de yeti nevado. Nacho Golfe firma esta aventura de dientes de leche escalofriantes.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Seis años y 48 páginas en tapa blanda dejan una aventura nevada breve. Recoger dientes de leche escalofriantes es la misión, esta vez con abrigo para el yeti. El formato grande, 29 × 21.5 cm, se lee bien compartido.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Baby Unicorns 1 - Un mundo lleno de unicornios bebés comparte público infantil y criaturas mágicas con Agencia Dental Magica 6 - El Diente del Yeti. Aquí el encargo concreto es ayudar al Ratoncito Pérez y al Hada de los Dientes en la nieve.",
+      "texto": "Animal Jack 2 la montaña mágica también sube a un escenario de altura. Baby Unicorns 1 llena un mundo de unicornios bebés, sin dientes de leche ni yeti. Atrapados en una partida de ajedrez 2 ya pide a partir de 9 años.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387744410",
+        "isbn-9798189389320",
         "isbn-9788419868718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb9b9dce9abc6e62",
+  "encargo": 2,
+  "fuente_hash": "07f0e175863f9c0e",
   "origen": "meta-web"
 }

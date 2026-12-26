@@ -4,32 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un álbum infantil de Oliver Jeffers sobre las prisas y la amistad, pensado para leer con niños. Con 32 páginas, no es la opción para quien busca una novela larga o una lectura juvenil por capítulos.",
+      "texto": "Niños y adultos que siempre van corriendo se miran en el cumpleaños de Bridget, que quiere celebrarlo con amigos. Royal, Rodney y Regis están muy liados con excusas absurdas, hasta lavarse el pelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Andana Editorial es en tapa dura, adecuada para que un niño pase las páginas de este álbum sobre las prisas y la amistad sin doblar las cubiertas. Con 32 páginas, se lee en voz alta de una vez y aguanta mejor guardarlo en una mochila o dejarlo en una estantería infantil. Como regalo, la tapa dura mantiene el álbum presentable tras varias lecturas compartidas.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El niño y el pingüino: Pequeña biblioteca (Àlbums Locomotora), de Oliver Jeffers, por compartir autor y formato de álbum. Se diferencia en el asunto anunciado: aquí son las prisas y la amistad.",
+      "texto": "El niño y el pingüino presenta en cartón a dos amigos que se conocen y viajan juntos. Voy muy liado pone la amistad en riesgo por prisas y listas de tareas interminables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387883362"
@@ -38,6 +23,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51d50790446d766a",
+  "encargo": 2,
+  "fuente_hash": "0a19e0d0a5a65f22",
   "origen": "meta-web"
 }

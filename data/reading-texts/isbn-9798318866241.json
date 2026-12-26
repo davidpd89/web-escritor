@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ivory, el elefante que vive en la biblioteca, olvida nombres y encargos aunque todos repitan que los elefantes nunca olvidan. En 56 páginas, Alicen Flosi sitúa ese conflicto junto a la Srta. Kassie, la bibliotecaria infantil.",
+      "texto": "De 4 a 8 años, sirve a menores que conviven con olvidos propios o ajenos y a adultos que leen en voz alta. Alicen Flosi sitúa el relato en una sala infantil con traducción de Diana Herrera.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
+        "edad_recomendada",
         "autores",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Libros, juegos y manualidades forman parte de la vida de Ivory en la biblioteca junto a sus amigos. La ayuda a Ryan para estudiar para un examen del colegio permite leer en voz alta esa escena y hablar de los olvidos de Ivory.",
+      "texto": "Acompaña lecturas compartidas en casa o en el aula para conversar sobre los límites de la memoria y la ayuda a compañeros. La proximidad del cumpleaños de la Srta. Kassie y el repaso con Ryan dan pie a preguntas sencillas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Entre 4 y 8 años encaja por su formato cuadrado de 21,59 × 21,59 cm, 56 páginas y 159 g. Admite tanto tapa dura como tapa blanda sin cansar en sesiones breves.",
+      "evidencias": [
+        "edad_recomendada",
+        "medidas_y_peso",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Bosque Feliz: Buenas Calificaciones: 1, de James Malloy, sigue a una niña entristecida por sus calificaciones que entra en un bosque mágico. Ivory permanece en la biblioteca, preocupado por recordar el color y la tarta favoritos de la Srta. Kassie.",
+      "texto": "Frente a Bim Bam Bum, orientado a prelectores en cartón, este cuento desarrolla un conflicto de olvido y examen escolar. Con Bluey. Pack cambia los juegos de búsqueda por una trama centrada en el vínculo con la bibliotecaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798183041507"
+        "isbn-9788413434650",
+        "isbn-9788448875282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3793757e0ca615c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7e04aa02743f9b00",
+  "origen": "gemini-web"
 }

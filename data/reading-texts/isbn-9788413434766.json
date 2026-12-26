@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álbum ilustrado pensado para lectura compartida en la infancia, Noche de Luna (Premio Compostela) gira en torno a Pablo y su deseo de ver bajar la Luna. Guia Risari y Paolo Domeniconi apuestan por una prosa poética y un trabajo lumínico de aire contemplativo.",
+      "texto": "Noche de Luna está recomendado desde los 5 años para niños que disfrutan de cuentos ilustrados sobre la naturaleza y la imaginación. Pablo contempla el cielo nocturno y desea que la Luna descienda para que otras personas puedan verla de cerca. La historia se centra en el deseo de compartir una experiencia de belleza con los demás.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Kalandraka Editora publica esta edición en castellano con 28 páginas y la mención Premio Compostela integrada en el título. Texto e ilustración se articulan en torno a la espera nocturna y la curiosidad compartida.",
+      "texto": "Noche de Luna reúne el relato poético de Guia Risari y las ilustraciones de Paolo Domeniconi en un álbum de tapa dura publicado por Kalandraka. El tratamiento de la luz en las imágenes acompaña la contemplación del cielo nocturno y el descenso de la Luna. Texto e ilustraciones desarrollan el deseo de Pablo de compartir con los demás aquello que contempla.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura define la edición de Kalandraka Editora para Noche de Luna (Premio Compostela), con 28 páginas en castellano pensadas para la lectura compartida. La ficha Tapa dura · Kalandraka del 2026-11-05 (ISBN 9788413434766) articula texto e ilustración de Guia Risari y Paolo Domeniconi en un formato único.",
+      "modulo": "edad_y_formato",
+      "texto": "La lectura comienza desde los 5 años y se desarrolla en 28 páginas ilustradas. El texto poético de Guia Risari se combina con imágenes de Paolo Domeniconi centradas en la luz y la atmósfera nocturna. La extensión permite compartir el cuento y detenerse en las escenas que muestran la contemplación y el descenso de la Luna.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuento de don Quijote y Noche de Luna utilizan un lenguaje literario acompañado de ilustraciones para acercarse al público infantil. El primero presenta personajes cervantinos mediante composiciones rimadas y juegos de palabras; el segundo desarrolla una narración poética sobre Pablo y la Luna. El humor y la adivinanza caracterizan uno, mientras que la contemplación nocturna organiza el otro.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413434711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e96621a7e957c48e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "23b94dbe423248ff",
+  "origen": "copilot-web"
 }

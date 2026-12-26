@@ -4,27 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren acercarse a Yves Saint-Laurent en un libro breve de divulgación, de 128 páginas y firmado por Varios autores. Permite una primera aproximación en ratos cortos y hojearlo como ejemplar de consulta. No encaja con quien busca una biografía extensa, una novela o un estudio técnico detallado.",
+      "texto": "Interesa a lectores de moda que buscan una vida y una marca en formato breve. Yves Saint Laurent aparece difuminando lo masculino y lo femenino con nuevas siluetas. Pierre Bergé y la maison completan el retrato en 128 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura funciona como ejemplar de consulta y regalo, con 128 páginas. En Kindle se lleva en el móvil o lector sin cargar el volumen.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Chanel (Divulgación) porque ambos son libros breves de divulgación firmados por Varios autores y centrados en un nombre propio. Se diferencian en la figura que encabeza cada título, Yves Saint-Laurent frente a la del libro afín. Para elegir, manda el interés por una u otra trayectoria y el uso como consulta o regalo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Lujo, elegancia y libertad se leen como búsqueda personal y como estrategia de casa. El enfoque une colecciones que sacudieron convenciones con una firma que siguió como referente tras su muerte. Creatividad y emoción pesan más que el detalle técnico de taller.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chanel presenta a Gabrielle «Coco» Chanel reescribiendo la feminidad desde simplicidad y practicidad. Yves Saint-Laurent se centra en cruzar códigos masculinos y femeninos y en un lujo accesible y moderno. Dos rupturas distintas: depurar frente a mezclar.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "307e7110db5ea85a",
+  "encargo": 2,
+  "fuente_hash": "7d9dfbd366bb9b12",
   "origen": "meta-web"
 }

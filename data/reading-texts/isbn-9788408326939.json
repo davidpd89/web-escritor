@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores de Romance y novela juvenil que siguen historias con misterio, ya que la editorial incluye Misha Zhukov debe morir: 2 (Novela) en arte y diseño, misterio, romance y novela juvenil. No encaja con quien quiere una novela autoconclusiva o sin vínculo romántico, porque el título lo identifica como el n.º 2.",
+      "texto": "Interesa a lectoras de romance juvenil en reality de supervivencia con venganza pendiente. Es el volumen 2 de 2 de Reality: Carrie Brennan ganó fama besando a Misha Zhukov grabándose.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Dieciséis años es la edad recomendada para este cierre de Reality, de 464 páginas. Carrie Brennan se grabó besando a Misha Zhukov y ganó dinero, fans y oportunidades mientras el músico las perdía; el reality reabre esa deuda ante cámaras.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, y para Misha Zhukov debe morir: 2 (Novela) son 464 páginas en libro de bolsillo de Booket. Ese formato pesa poco, se guarda en la mochila y permite subrayar sin preocuparse por la cubierta.",
+      "modulo": "encaje_documentado",
+      "texto": "Reality de supervivencia interactivo, ¡1, 2 o 3!, con tesoro contrarreloj y romance envenenado. Carrie y Misha se conocieron un año antes en un beso grabado por fama; ahora venganza e instinto de supervivencia compiten en cada prueba.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El perdedor: Nueva edición con contenido exclusivo (Romántica) comparte autora, Myriam M. Lejardi, y enfoque en romance juvenil, pero aquel no forma parte de una numeración de saga. Con No confíes en Asher Hall: 1 (Novela) coincide en autora y en la mezcla de romance y misterio, aunque ese es el arranque de otra serie.",
+      "texto": "No confíes en Asher Hall: 1 (Novela) abre Reality con un millón de dólares, cárcel y padre enfermo como motores. Misha Zhukov debe morir: 2 (Novela) sustituye ese premio por tesoro y una deuda de fama entre influencer y músico.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419831576",
         "isbn-9788408310587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e002223a2c452cf",
+  "encargo": 2,
+  "fuente_hash": "ef69ee4709ce63af",
   "origen": "meta-web"
 }

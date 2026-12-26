@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cruce entre misterio y reconstrucción histórica define La tabla de Flandes (Best Seller | Ficción), novela de 416 páginas de Arturo Pérez-Reverte. Editada por Penguin Bolsillo el 25 de marzo de 2021 en formato de bolsillo, encaja con quien busca intriga apoyada en el pasado antes que una crónica documental.",
+      "texto": "La tabla de Flandes interesa a lectores de misterios que exigen seguir pistas artísticas y razonamientos de ajedrez. Una restauradora investiga un secreto escondido en una pintura flamenca del siglo XV. La resolución conecta decisiones tomadas cinco siglos atrás con una investigación contemporánea en la que intervienen un anticuario y un jugador de ajedrez.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una partida de ajedrez representada en un cuadro antiguo organiza el misterio de La tabla de Flandes. La investigación combina restauración artística, historia europea y deducción lógica, con movimientos del tablero que adquieren significado fuera de la pintura. El relato alterna el peso de un secreto del siglo XV con sus consecuencias cinco siglos después.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte: Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte, centrada en la acción marítima, este título desplaza el foco hacia el enigma y la ambientación histórica. Con La isla de la mujer dormida (Best Seller | Ficción), de Arturo Pérez-Reverte: La isla de la mujer dormida (Best Seller | Ficción), de Arturo Pérez-Reverte comparte la presencia del sello Penguin Bolsillo y el peso narrativo de la trama, pero sin el marco de episodio naval.",
+      "texto": "La tabla de Flandes y Cabo Trafalgar pertenecen a la narrativa de Arturo Pérez-Reverte, aunque la primera desarrolla un misterio basado en la interpretación de una pintura. Su investigación combina ajedrez, restauración artística y secretos del siglo XV, con una estructura de pistas que exige relacionar acontecimientos separados por cinco siglos. El interés reside en la resolución intelectual del enigma.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466329194",
-        "isbn-9788466390323"
+        "isbn-9788490626603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e64bc56d2a97e07",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2ba60f27e879e158",
+  "origen": "copilot-web"
 }

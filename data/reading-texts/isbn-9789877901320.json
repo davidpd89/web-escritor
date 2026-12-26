@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De la duda (ZONA DE TRADUCCIONES) se dirige a lectores adultos interesados en el pensamiento filosófico y el ensayo. Por su planteamiento conceptual, encaja menos con quienes buscan una narración de ficción o un libro de instrucciones prácticas.",
+      "texto": "Lectores de filosofía densa y crítica del lenguaje hallan aquí un ensayo de 168 páginas. Vilem Flusser examina la duda como palanca para revisar sistemas heredados más allá de la academia habitual.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Interzona publica De la duda (ZONA DE TRADUCCIONES) en castellano, con encuadernación de tapa dura y 168 páginas. La edición está fechada el 23 de noviembre de 2026 y pertenece a la colección identificada en el título como ZONA DE TRADUCCIONES.",
+      "texto": "Zona de Traducciones reúne este ensayo de 168 páginas en tapa dura bajo el sello de Interzona. Con 270 gramos de peso declarados, presenta la obra de Vilem Flusser en un tomo compacto pensado para lectura de estudio.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para De la duda (ZONA DE TRADUCCIONES), con 168 páginas en castellano. La encuadernación rígida resulta apropiada para conservar el volumen y consultar de nuevo sus páginas; su extensión permite transportarlo sin manejar un tomo especialmente voluminoso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cruza epistemología, fenomenología y forma idiomática para tratar la incertidumbre como método de refundación racional. El razonamiento cuestiona bases racionalistas y atiende a la circularidad de lo que se conoce.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El drama de la materia: Tecnopolíticas alquímicas explora vínculos materiales desde una clave tecnopolítica, mientras aquí pesa el cruce entre lengua y duda. El arte de la guerra adopta el tratado estratégico clásico, lejos de la especulación ontológica de Flusser.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399236453",
+        "isbn-9791370093730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22dff62ca1409529",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5661f181ac69154e",
+  "origen": "gemini-web"
 }

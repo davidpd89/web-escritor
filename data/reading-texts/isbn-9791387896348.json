@@ -1,46 +1,41 @@
 {
   "id": "isbn-9791387896348",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Geografía. Libros V-VII se dirige a lectores adultos interesados en la geografía histórica y en los textos de Estrabón. Sus 432 páginas reúnen los libros identificados en el título, dentro de una edición vinculada editorialmente con la historia y el ensayo. No responde a la búsqueda de una guía turística actual ni de una novela de aventuras.",
+      "texto": "Lectores de clásicos griegos siguen Geografía. Libros V-VII de Estrabón por península Itálica, Sicilia y norte y este de Europa. Tercer tomo suma información física, histórica y etnográfica en 432 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Descripciones prácticas y coordenadas matemáticas se quedan cortas ante mirada ecléctica y poliédrica del mundo. Territorios itálicos, sicilianos y europeos se conocen con historia y etnografía además de geografía física.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Geografía. Libros V-VII puede leerse en tapa dura o en Kindle. La edición física de Gredos reúne 432 páginas en castellano y ofrece una encuadernación rígida para conservar el volumen y consultarlo repetidamente. Kindle permite llevar la obra en un dispositivo de lectura compatible sin transportar el libro físico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Geografía II. Libros III-IV, de Estrabón, es una comparación directa para Geografía. Libros V-VII porque ambos títulos pertenecen a la obra geográfica del mismo autor. La diferencia está en los libros identificados: uno corresponde a III-IV y el otro a V-VII. También figura Geografía de Iberia (Ars Brevis), de Estrabón, cuyo título delimita expresamente el ámbito geográfico a Iberia.",
+      "texto": "Geografía II. Libros III-IV es el volumen anterior de Estrabón, con libros III y IV frente a V, VI y VII de este tercer tomo. Geografía de Iberia se concentra en un solo territorio; Libros V-VII recorre territorios vastos con información física, histórica y etnográfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410989801",
-        "isbn-9791387896317"
+        "isbn-9791387896317",
+        "isbn-9788410989801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9c874b310400faf",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1b550b886796ea36",
+  "origen": "meta-web"
 }

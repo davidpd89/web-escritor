@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beatrix Potter presenta a dos ratoncitos malvados en un cuento para infancia; no encaja con quien busca animales sin conflicto o una recopilación completa. Sus 72 páginas permiten una lectura pausada en varias tandas.",
+      "texto": "Para niños desde los 6 años que disfrutan de cuentos ilustrados con animales curiosos y situaciones cómicas. Beatrix Potter presenta a dos ratones que entran en una casa de muñecas y descubren que su apariencia resulta engañosa. La visita termina provocando un desastre que convierte la curiosidad de los protagonistas en el centro del humor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para sus 72 páginas y aguanta el uso repetido; no consta tapa blanda entre los formatos disponibles. Beatrix Potter queda en un volumen físico suelto, fácil de guardar junto a otros cuentos.",
+      "modulo": "edad_y_formato",
+      "texto": "Los dos ratoncitos y su incursión en una casa de muñecas protagonizan un cuento de 72 páginas recomendado desde los 6 años. Las ilustraciones acompañan una aventura breve basada en objetos cotidianos que no funcionan como esperan los animales. Julia Viejo firma la traducción española de esta historia de Beatrix Potter.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El sastre de Gloucester, de Beatrix Potter, comparte autora y cuento independiente, aunque cambia los ratoncitos por un sastre; El cuento de Peter Conejo también aísla un personaje animal. Beatrix Potter se diferencia aquí por el dúo malvado anunciado en El cuento de Los dos ratoncitos malvados.",
+      "texto": "El cuento de Peter Conejo también utiliza la desobediencia animal como origen del conflicto, pero traslada la travesura al huerto del señor McGregor. El cuento de Los dos ratoncitos malvados concentra la acción en una casa de muñecas y juega con las apariencias de sus objetos. El sastre de Gloucester comparte el estilo de cuento clásico ilustrado de Beatrix Potter.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388154362",
@@ -37,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dd67ac8e924c382",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f9a98a50575c9ea0",
+  "origen": "copilot-web"
 }

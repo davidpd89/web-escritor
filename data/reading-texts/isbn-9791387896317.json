@@ -1,42 +1,41 @@
 {
   "id": "isbn-9791387896317",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en geografía antigua y en la obra de Estrabón. El título lo identifica como Geografía II. Libros III-IV, así que encaja menos con quien busque una introducción general sin continuidad.",
+      "texto": "Lectores de Estrabón abren Geografía II. Libros III-IV por Iberia, Galia y norte de Italia en 224 páginas. Segundo volumen mezcla geografía física con historia y etnografía ecléctica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 224 páginas de Geografía II. Libros III-IV, de Estrabón, un volumen pensado para consultar, conservar y releer junto a otros tomos. Al ser el único formato disponible, la decisión pasa por el uso en papel: mesa de estudio, estantería y consultas repetidas. Para llevarlo a diario pesa más que una edición blanda, pero aguanta mejor ese trato continuado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Iberia, Galia y norte italiano se examinan más allá de listados y coordenadas de geografía matemática. Información física, histórica y etnográfica da forma poliédrica y dinámica de conocer mundo antiguo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Geografía. Libros V-VII, del mismo autor, Estrabón, y con numeración posterior en el título. Frente a Geografía de Iberia (Ars Brevis), este tomo se distingue por cubrir los libros III-IV.",
+      "texto": "Geografía. Libros V-VII continúa la obra de Estrabón con libros posteriores a III y IV. Geografía de Iberia aísla un territorio en volumen breve; Libros III-IV junta varios territorios con información física, histórica y etnográfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410989801",
-        "isbn-9791387896348"
+        "isbn-9791387896348",
+        "isbn-9788410989801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f92d5466d6c91a44",
+  "encargo": 2,
+  "fuente_hash": "f48400e125bd5947",
   "origen": "meta-web"
 }

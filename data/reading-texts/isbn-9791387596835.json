@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un bibliotecario que empieza a escribir después de perder a su padre protagoniza El libro lleno, de Alejandra Queizán. La novela se dirige a lectores adultos interesados en historias donde la creación literaria altera la identidad del protagonista y reabre decisiones relacionadas con un amor de juventud no correspondido.",
+      "texto": "Aficionados a la metaficción psicológica tienen en estas 288 páginas una novela de Alejandra Queizán. Un bibliotecario golpeado por la muerte de su padre construye un alter ego en Suiza, Thomas Davies, cuya vida empieza a interferir en la suya.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Thomas Davies es el personaje que inventa un bibliotecario en crisis y cuya vida transcurre en Suiza. El libro lleno construye su conflicto alrededor de la influencia que ese personaje ejerce sobre quien lo escribe, hasta desdibujar los límites entre ficción y realidad. La memoria, la identidad y las oportunidades perdidas sostienen esa relación entre creador y creación.",
+      "texto": "La escritura funciona como detonante de crisis y ajuste de cuentas con un amor juvenil no correspondido. El conflicto crece cuando las decisiones del protagonista se entrelazan con un entramado que supera su control.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Adn Editorial Grupo Anaya publica El libro lleno en tapa blanda, con 288 páginas en castellano. La novela de Alejandra Queizán también está disponible en Kindle, con la historia del bibliotecario y su personaje Thomas Davies como contenido narrativo.",
+      "modulo": "lecturas_afines",
+      "texto": "La Ciudad y sus Muros Inciertos comparte el peso de los cercos interiores y la memoria, aunque con otra arquitectura simbólica. En ruta desplaza la introspección hacia un itinerario espiritual y estético muy distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073946520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a39500a2aafa0dea",
-  "origen": "copilot-web"
+  "fuente_hash": "caeb3d0ee21ed643",
+  "origen": "gemini-web",
+  "encargo": 2
 }

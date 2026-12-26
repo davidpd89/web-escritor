@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lorena Delgado firma La casa de acogida de Choco dentro de la franja infantil de Editorial Letra Minúscula. El volumen reúne 60 páginas publicadas el 2026-10-22. Sus vínculos con familia y crianza orientan la lectura hacia hogares que buscan relatos breves sobre cuidados.",
+      "texto": "De 3 a 8 años, para familias que hablan de acoger y despedirse de una mascota. Lorena Delgado presenta a Choco, perrito blanco con manchas negras hallado en caja. Sofía y Sergio lo acogen mientras protectora busca adopción.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Editorial Letra Minúscula fija el recorrido en 60 páginas. El registro digital en Kindle comparte el mismo título y fecha del 2026-10-22 sin añadir páginas declaradas en la ficha.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se comparte en familia y se conversa sobre emociones, empatía y adopción responsable. La llegada de familia adoptante permite hablar de despedidas y nuevos comienzos. Javier Fernández Muñoz ilustra un cuento pensado para preguntar y responder.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El tramo de 3 a 8 años cubre escucha compartida y lectura inicial con apoyo. Sesenta páginas ilustradas en tapa blanda y Kindle dan tiempo a juegos y cariño. La despedida duele, pero se plantea como cuidar pensando en Choco.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Koa conoce los diferentes roles ayuda a Sergio a conseguir batería con familia unida. El Gran Libro de Papá Noel recoge consejos de elfos antes de su visita. La casa de acogida de Choco se centra en acoger, adoptar y soltar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f33c98bdc02ccae4",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5ac0556f80030288",
+  "origen": "meta-web"
 }

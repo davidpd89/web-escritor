@@ -1,44 +1,42 @@
 {
   "id": "isbn-9788410552449",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Saldaña firma Dulces sueños, un título infantil en castellano publicado por Ediciones SM. Con 40 páginas, su extensión es la de un álbum breve para una lectura completa en una sentada, no la de un cuento largo por capítulos. El propio título centra la propuesta en el momento de dormir.",
+      "texto": "Interesa a familias con niños de 1 a 2 años que buscan ritual de noche tranquilo. Carmen Saldaña sitúa a cuatro animalitos despiertos en el Bosque de los Sueños, en 40 páginas.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "categorias",
-        "idioma",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura forman la única edición de Ediciones SM recogida para Dulces sueños. No consta otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Uno a dos años y tapa dura de 20 cm encajan con lectura compartida antes de dormir. El libro se transforma en lámpara, dato que lo distingue de un álbum nocturno corriente.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Laila y Blanca. Artistas de los sueños comparte con Dulces sueños el territorio del sueño en el título, aunque nombra a Laila y Blanca como protagonistas. Rosa, sueños risueños y el gato Rosalino: 4 cuentos para dormir: el dinosaurio Hilario · el troll Pol · la dragona Ramona · el unicornio Arconio: 3 (Recopilatorios de Rosa y el gato Rosalino) se diferencia porque reúne 4 cuentos para dormir.",
+      "texto": "Buenas noches, osito presenta a un osito que tiene que dormir. Dulces sueños reparte el insomnio entre cuatro animalitos y una lechuza sabia, con transformación en lámpara.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399038132",
-        "isbn-9791399320046"
+        "isbn-9791370344306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98459e8e0c5e6803",
+  "encargo": 2,
+  "fuente_hash": "34c0ab5c1e71f4de",
   "origen": "meta-web"
 }

@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El inspector Amundsen llega a Lillehammer en el título de Tatiana Galofre, incluido por Editorial Adarve en misterio y narrativa contemporánea. Sus 134 páginas lo sitúan como novela de misterio breve, con inspector y lugar nombrados desde la portada.",
+      "texto": "Lillehammer en 1973 y el error del Mosad atraen a quien busca thriller policial con raíz histórica. En 134 páginas, dos familias quedan unidas por décadas de violencia, memoria y decisiones heredadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Adarve encuaderna en tapa blanda las 134 páginas de El inspector Amundsen en Lillehammer. No aparece Kindle ni audiolibro entre los formatos disponibles para el misterio de Tatiana Galofre.",
+      "modulo": "encaje_documentado",
+      "texto": "El crimen se lee en clave psicológica dentro de un paisaje noruego gélido y claustrofóbico. Oslo, el bar El barón rojo y las montañas conectan salones aristocráticos y reuniones clandestinas con ecos de Múnich en 1972.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Silencio de la Ciudad Blanca mezcla leyenda, rito y realidad en su serie Kraken, con una ciudad muy presente. Este relato, más breve y cerrado, apoya el misterio en un hecho real de 1973 y en la fatalidad entre generaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408310884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "082495ec31dd5fb7",
+  "encargo": 2,
+  "fuente_hash": "0773e3615c3513f4",
   "origen": "meta-web"
 }

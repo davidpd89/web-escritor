@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Burton & Cyb (Cómic Gold), de Antonio Segura, pertenece al cómic de ciencia ficción y figura en la línea Cómic Gold. Su clasificación como ficción literaria dentro de cómic y manga lo sitúa en la narrativa gráfica, con una edición de Devir de 248 páginas.",
+      "texto": "Burton & Cyb interesa a aficionados a la historieta espacial irreverente y a la ciencia ficción satírica. Antonio Segura y José Ortiz construyen las aventuras del dúo alrededor de una visión pesimista de la expansión humana por el universo, con abundante acción y humor negro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Reservado a lectores a partir de 18 años, el cómic combina agresividad visual y situaciones tratadas con irreverencia. La violencia deliberadamente exagerada, cercana a la caricatura animada, forma parte de su manera de construir el humor.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las aventuras del dúo recuperan una vertiente de la ciencia ficción española publicada originalmente en Zona 84 y Comix Internacional. El volumen reúne por primera vez la totalidad de la serie, con las páginas restauradas desde sus materiales originales y contenidos complementarios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hombre integral (José Ortiz): 1 comparte con Burton & Cyb (Cómic Gold) la autoría de Antonio Segura y una vinculación con la ciencia ficción. La diferencia está en el planteamiento documentado: Hombre integral sigue a un superviviente entre ruinas, desiertos y tribus, mientras que Burton & Cyb se presenta como una obra de ciencia ficción de la línea Cómic Gold.",
+      "texto": "Hombre vol. 1 de 2 comparte con Burton & Cyb una interpretación pesimista del futuro de la humanidad. Hombre explora la supervivencia tras el derrumbe de la civilización, mientras las peripecias espaciales de Burton & Cyb desarrollan esa visión mediante la sátira y la acción desenfrenada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370520526"
+        "isbn-9788419972965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7c1d299581b44b6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1a99f2df29a8ca28",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y misterio que buscan una obra de 464 páginas de Javier Sierra. Quien prefiera novelas breves o sin componente histórico puede encontrarla larga.",
+      "texto": "El enigma de La Última Cena interesa a lectores de Javier Sierra que disfrutan investigando símbolos religiosos y secretos del arte. La novela sigue al inquisidor Agustín Leyre durante una misión en la corte de los Sforza. Esta publicación incorpora además un dossier sobre otros misterios relacionados con Leonardo da Vinci.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La cena secreta (Biblioteca Javier Sierra), de Javier Sierra, viene en libro de bolsillo de Booket, en tapa blanda, pese a sus 464 páginas de novela histórica y misterio. Ese tamaño ayuda a llevarlo en la mochila, aunque el grosor se nota al leer con una mano. No hay otro formato disponible, así que la lectura en el móvil queda fuera.",
+      "modulo": "encaje_documentado",
+      "texto": "En enero de 1497, unas denuncias anónimas ponen bajo sospecha el mural que Leonardo da Vinci está realizando en Milán. La ausencia de halos y la supuesta presencia del pintor entre los apóstoles desencadenan una investigación religiosa. Agustín Leyre debe interpretar las pistas y averiguar qué identidad se oculta detrás de las cartas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El fuego invisible (Biblioteca Javier Sierra) comparte autor, Javier Sierra, y colección con La cena secreta (Biblioteca Javier Sierra). El maestro del Prado: Edición limitada a precio especial (Colección Especial) también es de Javier Sierra, pero se presenta en una edición especial distinta.",
+      "texto": "El plan maestro también relaciona el arte con conocimientos ocultos, pero desarrolla una investigación sobre maestros instructores y su influencia histórica. El ángel perdido combina enigmas procedentes de la historia, la ciencia y la mitología. La cena secreta delimita el misterio a una pintura de Leonardo da Vinci y a los mensajes que rodean su creación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408293880",
-        "isbn-9788408316749"
+        "isbn-9788408325789",
+        "isbn-9788408325833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe2fb9f8a2bd79eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4fc7a30eda879da5",
+  "origen": "copilot-web"
 }

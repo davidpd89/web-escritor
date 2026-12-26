@@ -4,50 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a La Vecina Rubia y buscan romance en castellano. No encaja con quien prefiere no ficción o thrillers sin componente sentimental.",
+      "texto": "Para lectores que han seguido la Saga Verano y buscan el cierre de Laux, Sara, Lucía y la narradora. La enfermedad de Lucía, un sueño que se escapa, ocultar la verdad y decidir entre pareja o maternidad marcan esa etapa de madurez compartida.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La adolescente rubia de dieciséis años se ha convertido en mujer y en La Vecina Rubia, personaje anónimo que la acompaña siempre. El conflicto central es si quiere seguir siéndolo y sostener ese peso mientras sus tres amigas también cambian y toman decisiones distintas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición limitada a precio especial dentro de la Colección Especial, en libro de bolsillo de Booket. Consta de 432 páginas y fecha de publicación 2026-07-01. Se distingue por ese etiquetado de edición limitada.",
+      "texto": "Booket lo publica en libro de bolsillo como edición limitada de Colección Especial, con 432 páginas para cerrar la Saga Verano. Solo consta en tapa blanda, así que es una entrega para completar la serie en papel y en ese formato concreto de colección.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda en los formatos disponibles. Con 432 páginas, el formato de bolsillo facilita llevarlo en bolso y lectura a ratos. Es edición de Booket en castellano.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Mi querida Lucía: Edición limitada a precio especial (Colección Especial), de La Vecina Rubia, comparte autora, editorial y tipo de edición limitada, cambiando protagonista y trama. Frente a El hombre ideal, de La Vecina Rubia, mantiene autora y registro romance contemporáneo, pero aquel título no indica edición limitada en su denominación.",
+      "texto": "El hombre ideal se presenta con un secreto que no puede permanecer oculto, en clave de intriga. La chica del verano pone el peso en cuatro amigas inseparables, veranos y atardeceres, enfermedad, maternidad y anonimato, cerrando la Saga Verano con finales felices para valientes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448049591",
-        "isbn-9788448049638"
+        "isbn-9788448049591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2e1aa25a5192708",
+  "encargo": 2,
+  "fuente_hash": "224c0b311d76a453",
   "origen": "meta-web"
 }

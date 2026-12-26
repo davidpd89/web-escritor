@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragon Quest: The Hero Avan and the Dark Lord of Hellfire nº 08: 8 (Manga Shonen), de Riku Sanjo, Yusaku Shibata, encaja con quien sigue en castellano una saga de manga shonen de fantasía y aventuras. Con 200 páginas y publicación de Planeta Cómic en tapa blanda, entra en cómic y novela gráfica. No encaja con quien no quiera continuidad, pues el título lo identifica como el n.º 08.",
+      "texto": "El tomo 8 de Dragon Quest: The Hero Avan and the Dark Lord of Hellfire continúa una crisis provocada por la liberación del Señor Oscuro. Recomendado desde los 14 años, interesa a seguidores de fantasía de acción con amenazas mágicas y enemigos ocultos. Aván queda expuesto a un asesino cuando su protección empieza a fallar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "idioma",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Son 200 páginas en castellano de Planeta Cómic, en tapa blanda, el formato habitual de colección para estantería. No hay Kindle ni audiolibro listados para este número.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Dragon Quest: The Hero Avan and the Dark Lord of Hellfire nº 09: 9 (Manga Shonen), este título es la entrega anterior de la misma obra de Riku Sanjo y Yusaku Shibata. Frente a Dragon Quest The Adventure of Dai nº 06/25: Los discípulos de Aván I: 6 (Manga Shonen), comparte universo Dragon Quest y edición de Planeta Cómic en tapa blanda, pero con protagonistas distintos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para este volumen de Dragon Quest. La liberación de un enemigo poderoso y el ataque de un asesino contra Aván introducen peligro físico y tensión sobrenatural. El conflicto incluye amenazas directas al protagonista y la ruptura de un hechizo protector, elementos que pueden inquietar a lectores sensibles.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Señor Oscuro consigue escapar del hechizo del Tiempo Congelado mientras Aván permanece escondido bajo la protección de Matriv. La aparición de un asesino introduce una segunda amenaza justo cuando la magia que condicionaba el enfrentamiento se deshace. El misterio sobre el origen de una energía desconocida añade incertidumbre a la supervivencia del héroe.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Quest: The Adventure of Dai nº 11 también presenta una situación de peligro en territorio enemigo, pero sigue a Dai y Popp ante una trampa mortal. The Hero Avan and the Dark Lord of Hellfire 8 concentra la amenaza en la liberación del Señor Oscuro y un ataque contra Aván. El tomo 9 continúa el conflicto con el poder de Roka.",
+      "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410492684",
-        "isbn-9788491747116"
+        "isbn-9791387780906",
+        "isbn-9791387920838",
+        "isbn-9788410492684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55e19f6ea045a73b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1eb7676621313337",
+  "origen": "copilot-web"
 }

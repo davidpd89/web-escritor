@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte reúne en 464 páginas una novela de misterio y thriller que la propia ficha vincula a la narrativa contemporánea y a la novela histórica. Encaja con quienes buscan intrigas documentales o literarias dentro del catálogo del autor.",
+      "texto": "Dos investigaciones sobre libros antiguos conducen a Lucas Corso por archivos, librerías y bibliotecas de coleccionistas. El club Dumas interesa a lectores adultos de intriga literaria con documentos históricos y enigmas bibliográficos. El protagonista debe autentificar un manuscrito de Los tres mosqueteros y estudiar un volumen relacionado con una muerte ocurrida en 1667.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a El club Dumas (Best Seller | Ficción), esta edición especial de 464 páginas mantiene el mismo núcleo argumental pero incorpora la marca de colección Hispánica. En comparación con La tabla de Flandes (Best Seller | Ficción), también de Arturo Pérez-Reverte en el catálogo, la ficha la sitúa bajo Novela > Misterio y thriller.",
+      "modulo": "encaje_documentado",
+      "texto": "Lucas Corso recibe dos encargos que convierten su trabajo como buscador de libros en una investigación peligrosa. Uno exige comprobar la autenticidad de un manuscrito; el otro, descifrar la historia de una obra destruida junto a su impresor. La novela utiliza documentos, colecciones privadas y libros perseguidos para desarrollar un misterio sobre el valor y los secretos de los textos.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición especial del 30.º aniversario de El club Dumas es limitada y numerada. Incorpora un prólogo nuevo de Arturo Pérez-Reverte y nuevas ilustraciones, además de presentar la novela en tapa dura. La conmemoración recupera una obra adaptada al cine por Roman Polanski con el título La novena puerta.",
+      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
-        "afines_catalogo"
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El problema final también construye un misterio mediante referencias a la literatura detectivesca, pero sitúa la investigación en una isla aislada y utiliza a un actor como investigador improvisado. El club Dumas traslada el enigma al comercio de libros antiguos. La autenticidad de manuscritos y los secretos de una obra perseguida organizan la investigación de Lucas Corso.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788490628348",
-        "isbn-9788466357869"
+        "isbn-9788466355278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63d4f0a05ea55e62",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1e01cd93910d93a0",
+  "origen": "copilot-web"
 }

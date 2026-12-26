@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rocio Bonilla firma 20 páginas infantiles en libro de cartón para Editorial Flamboyant, con fecha 17 de septiembre de 2026. COLECCIÓN CARTONÉS ROCIO BONILLA sitúa el volumen entre los cartonés de la autora en castellano.",
+      "texto": "Pequeños de 0 a 3 años curiosos por lo que hacen los adultos tienen 20 páginas mudas de cartón. Las profesiones se descubren mediante juego e imaginación, reconociendo acciones familiares en imágenes.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Hojas de cartón y solo 20 páginas hacen que la lectura avance por paso de láminas gruesas de Rocio Bonilla. El formato tapa dura consignado acompaña a ese cartón de Editorial Flamboyant.",
+      "texto": "Cada secuencia se recorre señalando herramientas, gestos y cambios de escena, inventando en voz alta qué trabajo aparece. Sirve para imitar oficios y ampliar vocabulario cotidiano sin depender de frases escritas.",
       "evidencias": [
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cartón grueso, tapa dura y solo 20 páginas responden a atención breve entre 0 y 3 años. Su tamaño de 16 cm y peso pensado para manipularlo permiten abrirlo en el suelo o en el regazo.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
         "formatos_disponibles",
-        "editorial"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un amigo peludo (CARTONES DE ROCIO BONILLA) comparte autora, cartón y extensión de 20 páginas. Babymoni: ¡Soy Feliz!: 5 (Babymoni en Español) cambia a Babymoni en Español y pone el foco en sentimientos felices.",
+      "texto": "Un amigo peludo usa mismo recurso mudo para contar llegada de un animal al hogar con humor. De mayor quiero ser... desplaza la mirada a profesiones y a imaginarse adulto mediante el juego.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387614546",
-        "isbn-9788000079806"
+        "isbn-9791387614546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf651c0b799852dd",
+  "encargo": 2,
+  "fuente_hash": "c574033f921d10fa",
   "origen": "meta-web"
 }

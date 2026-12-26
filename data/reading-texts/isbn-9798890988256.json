@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Janie Es Diferente / Just Jaime (Emmie & Amigos) se dirige al público infantil que disfruta de las historias contadas mediante viñetas. Por su naturaleza gráfica, responde menos a las preferencias de quienes buscan novelas compuestas exclusivamente por texto.",
+      "texto": "Interesa a lectoras de 9 a 12 años que siguen Emmie & Amigos y reconocen una amistad que se enfría. Es el tercer tomo: Janie siente que su grupo la deja de lado y Maya, su mejor amiga, empieza a verla demasiado infantil.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disfrutar de las 256 páginas en papel y consultar las viñetas durante la relectura. Es un formato manejable para alternar la lectura en casa con los desplazamientos.",
+      "modulo": "edad_y_formato",
+      "texto": "De 9 a 12 años, novela gráfica de 256 páginas disponible en tapa dura, tapa blanda y Kindle, un grosor manejable para leer en varias tardes. El conflicto es cercano a esa edad: burlas por cómo viste Janie, gustos que ya no encajan y dramas de los doce años.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emmie es invisible (Emmie & sus amigos 1) y Brianna se supera (Emmie & sus amigos 4) pertenecen al mismo universo editorial de Terri Libenson. Comparten autoría y público infantil con Janie Es Diferente / Just Jaime (Emmie & Amigos), aunque sus títulos sitúan a personajes distintos en primer plano.",
+      "texto": "Brianna se supera concentra el miedo de Bri en una fiesta, un idioma por aprender y un discurso ante mucha gente. Janie Es Diferente / Just Jaime mira en cambio la grieta íntima entre Janie y Maya, entre burlas del grupo popular y la aceptación de una misma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387741624",
         "isbn-9791387949099",
-        "isbn-9791387741501",
-        "isbn-9791387741624"
+        "isbn-9798890989758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3ec5b2ae3abb3fc",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "929a60ba10d0eb12",
+  "origen": "meta-web"
 }

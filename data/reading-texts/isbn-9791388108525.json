@@ -4,48 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La transformación de Evie Sage de asistente a aprendiz de El Villano interesa a lectores juveniles que buscan protagonistas cada vez más implicadas en los conflictos de un reino fantástico. Su aprendizaje incluye el manejo de una daga, la traición y las alianzas con adversarios, tratados desde una perspectiva humorística.",
+      "texto": "La segunda entrega de Asistente del villano continúa la historia de Evie Sage para lectores desde los 14 años. La protagonista debe proteger la mansión de El Villano mientras la magia de Rennedawn se deteriora y el rey amenaza sus planes. El romance y el humor acompañan su aprendizaje de nuevas habilidades para afrontar enemigos y conspiraciones.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las amenazas contra Rennedawn y el aprendizaje de Evie incluyen conspiraciones, traiciones y el manejo de una daga. La recomendación comienza a los 14 años. El peligro fantástico se combina con atracción romántica hacia El Villano y un tratamiento humorístico de las actividades malvadas, dentro de una historia donde la protagonista asume responsabilidades crecientes.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El deterioro de la magia de Rennedawn convierte la protección de la mansión de El Villano en el conflicto central de esta fantasía romántica. La amenaza del rey amplía el problema desde la seguridad de la organización hasta la supervivencia del propio reino.",
+      "texto": "Evie Sage debe asumir tareas propias de El Villano cuando su jefe queda temporalmente incapacitado. La alteración de la magia vuelve vulnerable su residencia y facilita las amenazas del rey. La novela convierte el ascenso de asistente a aprendiz en un conflicto de lealtad, iniciativa y supervivencia, atravesado por la atracción hacia su superior.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Faeris publica el 18 de marzo de 2027 una edición especial limitada en castellano de la aventura en la que Evie Sage asume responsabilidades durante la ausencia de su jefe. El volumen consta de 488 páginas y se presenta en tapa dura.",
+      "texto": "La edición especial limitada de Aprendiz del villano se presenta en tapa dura y reúne 488 páginas. Cuenta con traducción de Nerea Gilabert Giménez y corresponde al segundo volumen de la serie Asistente del villano, formada por tres entregas. Su contenido continúa la historia de Evie Sage y el deterioro de la magia de Rennedawn.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "traduccion",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asistente del villano (edición especial limitada) comparte el planteamiento de una organización fantástica tratada con humor laboral. Aprendiz del villano (edición especial limitada) desplaza ese planteamiento hacia la defensa de la organización, mientras que Aliada del villano (Romantasy) comparte la combinación de comedia romántica y mundo fantástico.",
+      "texto": "Asistente del villano comparte con Aprendiz del villano el romance humorístico entre Evie Sage y su jefe, dentro de un entorno de fantasía. La primera entrega establece esa relación laboral; la segunda obliga a Evie a proteger la mansión y afrontar la crisis mágica de Rennedawn. El cambio de responsabilidades marca la evolución entre ambos volúmenes.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388108112",
-        "isbn-9791387739645"
+        "isbn-9791388108112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1566c7edcb2148a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cfa1b3e023f489b9",
+  "origen": "copilot-web"
 }

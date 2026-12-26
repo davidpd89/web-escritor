@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dion, presentado como esclavo, centra esta novela histórica de Pedro Rubén Piñol García. Quien lee ficción histórica articulada en torno a un personaje nombrado tiene ese foco desde el título.",
+      "texto": "La segunda mitad del siglo I, vista desde una mansión romana, interesa a lectores de novela histórica doméstica. Un esclavo griego culto debe enseñar a los hijos de un romano cruel bajo la vigilancia de su esposa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dion, el esclavo, de Pedro Rubén Piñol García, tiene 264 páginas en tapa blanda de Avant Editorial. La novela histórica se lee en ese volumen en castellano fechado el 2026-10-31, único formato frente a una edición digital o en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Costumbres, creencias, penas y sueños de los habitantes se entrelazan con personas de su entorno social. Un acontecimiento importante de la naturaleza rompe esa existencia continuada y cambia la vida de todos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las cenizas de la reina 2ªed investiga la vida sentimental de Fernando VII y sus cuatro esposas en el contexto de su época. Aquí el foco baja a una mansión del siglo I, donde un esclavo griego enseña a los hijos de su amo bajo supervisión de la esposa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410051522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1545f726bc681e88",
+  "encargo": 2,
+  "fuente_hash": "271bd05ba17c7db4",
   "origen": "meta-web"
 }

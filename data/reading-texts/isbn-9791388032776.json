@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Barón Rampante: 5, de Sara Colaone, adapta a novela gráfica una historia de Italo Calvino protagonizada por Cosimo Piovasco di Rondò, un muchacho de doce años. Su decisión de permanecer en los árboles desencadena aventuras con bandidos, piratas y personajes históricos. La combinación de ilustraciones, fantasía y rebeldía juvenil determina el tipo de lectura.",
+      "texto": "Desde los 12 años, esta novela gráfica acerca a Cosimo Piovasco di Rondò, que se niega a bajar de los árboles. Sara Colaone adapta a Italo Calvino con ilustraciones en 144 páginas ambientadas en Ombrosa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es 12 años para seguir a Cosimo desde que protesta por los caracoles. Hay ladrones de fruta, el bandido Gian dei Brughi, un ataque contra piratas turcos y rebeliones de la época.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La negativa de Cosimo Piovasco di Rondò a regresar al suelo organiza las aventuras de El Barón Rampante: 5. Sara Colaone traslada a imágenes el relato de Italo Calvino, situado en Liguria durante la Ilustración. Desde los árboles del bosque de Ombrosa, el protagonista conoce a Gian dei Brughi, se relaciona con Viola y participa en acontecimientos vinculados a Napoleón.",
+      "texto": "Subirse a un árbol a los doce años se convierte en una promesa de no pisar jamás el suelo. Desde el bosque de Ombrosa, Cosimo conoce a Viola, a Napoleón y a Gian dei Brughi en tiempos de la Ilustración.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Barón Rampante: 5 cuenta con tapa dura y Kindle. Ediciones Siruela publica la adaptación ilustrada de Sara Colaone en castellano, con 144 páginas e ISBN 9791388032776. La tapa dura corresponde a la edición impresa de esta novela gráfica y Kindle ofrece su alternativa digital.",
+      "modulo": "lecturas_afines",
+      "texto": "Odisea adapta gráficamente a Ulises de regreso a Ítaca, con desplazamiento continuo frente a la vida fija entre ramas de Cosimo. The Legend Of Zelda Twilight Princess 7 sigue a Link marcado por un error pasado, en un mundo de aventura distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467942361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "585fda13c698ccc3",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "504d8155f73c5690",
+  "origen": "meta-web"
 }

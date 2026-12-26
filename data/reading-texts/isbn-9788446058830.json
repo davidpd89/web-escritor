@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la ciencia explicada en formato visual y temático. El libro de la geografía: 39 (El libro de...) es obra de Varios autores y se incluye en Divulgación científica, por lo que no encaja con quien busque relato de ficción o monografía académica especializada.",
+      "texto": "Divulgación panorámica para lectores que quieren geografía física y humana en un solo volumen. Pregunta por fondo marino, catástrofes, diseño urbano, género de espacios e IA climática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 352 páginas, lo que favorece la consulta y el apoyo gráfico en mesa. El libro de la geografía: 39 (El libro de...) se sostiene mejor así por uso continuado y conservación.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Explica placas tectónicas, volcanes y corrientes, y cómo clima y topografía influyeron en migración humana. Suma rutas comerciales, industrialización, urbanización y retos medioambientales con tecnología.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatomía. Estructuras y sistemas pertenece a la misma línea de obras colectivas de Varios autores y comparte el enfoque divulgativo por bloques. El libro del clima (Ensayo) también es de Varios autores y se centra en otro ámbito de la ciencia, mientras El libro de la geografía: 39 (El libro de...) se centra en geografía.",
+      "texto": "El libro del clima une científicos y activistas como Thomas Piketty y Margaret Atwood sobre crisis climática. Anatomía. Estructuras y sistemas mira el cuerpo; este volumen mapea paisajes y acción humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388023286",
-        "isbn-9788426423344"
+        "isbn-9788426423344",
+        "isbn-9791388023286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "807d26f49de8e728",
+  "encargo": 2,
+  "fuente_hash": "ea3eebced3c3571f",
   "origen": "meta-web"
 }

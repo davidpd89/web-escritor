@@ -4,33 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores infantiles interesados en resolver misterios relacionados con lugares reales encontrarán en La misteriosa dama de los Fueros una investigación situada en Pamplona. Pampilón, Siria y Saira Garay deben averiguar por qué ha desaparecido la figura del Monumento a los Fueros, con ayuda de las Hijas de Iruña. El caso enlaza las pesquisas con la historia de mujeres de distintas épocas y continúa las aventuras de Planeta Pamplona.",
+      "texto": "De 7 a 14 años, dama del Monumento a los Fueros desaparecida interesa a lectores de misterio en Pamplona. León Pampilón y hermanas Siria y Saira Garay vienen de resolver secuestro de san Fermín. Hijas de Iruña de distintas épocas ayudan en 192 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Marcado de 7 a 14 años, aunque ficción de 6 a 8 en ficha, trae 192 páginas en tapa blanda cuadrada de 21 cm. Calles de Pamplona e historia de mujeres piden lector que sostenga aventura larga. Planeta Pamplona continúa tras san Fermín.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas de La misteriosa dama de los Fueros se publican en tapa blanda. Ediciones Eunate presenta esta edición en castellano de la obra de Idoia Saralegui San Sebastián. El volumen pertenece a las aventuras de Planeta Pamplona y está fechado el 18 de noviembre de 2026.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Hermanas Coscorrón. Agencia de investigación. El misterio de la biblioteca secreta comparte con La misteriosa dama de los Fueros una investigación protagonizada por personajes vinculados familiarmente. Anna Cabeza sitúa el misterio en torno a una biblioteca secreta; Idoia Saralegui San Sebastián lo desarrolla en Pamplona, con Siria y Saira Garay investigando la desaparición de una figura del Monumento a los Fueros. La segunda historia incorpora además referencias a las mujeres de la historia local.",
+      "texto": "Hermanas Coscorrón. Agencia de investigación. El misterio de la biblioteca secreta parte de desapariciones que preocupan al director de la Biblioteca Parlanchina. La misteriosa dama de los Fueros pierde la estatua que corona el Monumento en Pamplona y suma Hijas de Iruña históricas. Biblioteca frente a ciudad e historia de mujeres.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -41,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6eda9cacf66f684b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "dffb07c017e750e6",
+  "origen": "meta-web"
 }

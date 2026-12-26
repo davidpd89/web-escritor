@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen las aventuras de fantasía en manga y ya van por la serie de Koji Inada. Quien no conozca los tomos anteriores puede perderse, porque el título lo identifica como el n.º 9 dentro de una serie de 25.",
+      "texto": "A partir de los 8 años, el noveno tomo de Dragon Quest interesa a lectores de fantasía con torneos y poderes especiales. Dai necesita un arma capaz de soportar la fuerza de un caballero del dragón y viaja con Popp al Reino de Romos. El encuentro con Maam y una amenaza oculta convierten la competición en una prueba peligrosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 8 años, Dragon Quest combina enfrentamientos fantásticos con una amenaza encubierta durante un torneo de artes marciales. Dai busca una espada resistente al poder de un caballero del dragón, mientras una trampa pone en riesgo su misión. La violencia pertenece al contexto de combates y poderes extraordinarios, con peligro para los protagonistas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 304 páginas propias de un tomo de manga para leer seguido. Ese formato se guarda bien en la estantería junto a los demás números y se lleva con facilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Dai ha aprendido a controlar el poder de su emblema, pero necesita una espada que resista la fuerza de sus adversarios. Junto a Popp acude al torneo del Reino de Romos, donde vuelve a encontrarse con Maam. La búsqueda de un arma y la competición de artes marciales quedan atravesadas por una emboscada todavía oculta.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest The Adventure of Dai nº 07/25: 7 (Manga Shonen), de Koji Inada, es un tomo anterior de la misma serie, por lo que ayuda a situar la historia antes de este n.º 9. Dragon Quest: The Adventure of Dai nº 11/25 (Manga Shonen), de Koji Inada, continúa después y no conviene leerlo antes si se sigue el orden de la serie.",
+      "texto": "Dragon Quest: The Adventure OF Dai continúa la historia con una reunión de reinos y una ofensiva del Ejército Oscuro, ampliando el conflicto más allá de la búsqueda personal de Dai. Dragon Quest The Adventure of Dai nº 07 pertenece a una etapa anterior de sus aventuras. El noveno tomo se concentra en el Torneo de Artes Marciales de Romos y la búsqueda de la espada del campeón.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411611367",
         "isbn-9791387780906",
         "isbn-9791387920838",
         "isbn-9791387920852"
@@ -38,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "972b98c232230e94",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "195d0b965be87d37",
+  "origen": "copilot-web"
 }

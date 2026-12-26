@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de infantil que siguen la serie Anna Kadabra y buscan una guía temática de Halloween de Pedro Mañas, David Sierra Listón. No es novela histórica ni ensayo: es un volumen breve de 80 páginas para lector infantil.",
+      "texto": "Desde los 7 años, los seguidores de Anna Kadabra pueden preparar Halloween con actividades inspiradas en su universo mágico. La guía combina curiosidades sobre la celebración, relatos de miedo y propuestas para organizar una fiesta. Incluye manualidades, disfraces y recetas vinculadas al Club de la Luna Llena.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La guía de Anna Kadabra funciona como cuaderno de actividades para organizar una celebración de Halloween. Sus propuestas permiten preparar invitaciones, elaborar adornos, elegir disfraces y cocinar recetas para la fiesta. También contiene relatos de miedo y datos sobre la tradición que pueden leerse independientemente de las manualidades.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Guía secreta de Halloween está recomendada desde los 7 años y reúne 80 páginas de lectura y actividades. El contenido alterna relatos, curiosidades y trabajos manuales, por lo que no exige una lectura seguida. Las historias de miedo forman parte de la temática festiva y pueden inquietar a niños sensibles.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 80 páginas de Destino Infantil & Juvenil se manejan fácil y sirven para regalo. En Kindle, el mismo contenido se lleva en el móvil y ocupa poco, útil para lecturas cortas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gran zootel, de Pedro Mañas, Susanna Isern, Begoña Oro, Diego Arboleda, que reúne varias voces en una historia coral, Anna Kadabra. Guía secreta de Halloween mantiene la autoría de Pedro Mañas, David Sierra Listón y el foco en una sola serie. Con Enciclopedia de Medicina fantástica (Trampantojo), de Pedro Mañas, comparte autor pero cambia de género, de guía de Halloween a compendio temático.",
+      "texto": "Anna Kadabra. El Gran Libro de Anna Kadabra desarrolla una aventura del Club de la Luna Llena relacionada con un viaje al reino de Oz. Anna Kadabra. Guía secreta de Halloween utiliza ese mismo universo para proponer disfraces, manualidades, recetas y relatos de miedo. La diferencia está entre seguir una historia y preparar actividades para una celebración.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418702938",
-        "isbn-9791387501679"
+        "isbn-9788408328933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c552233b21af66b8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "15cea89ebf2cf97a",
+  "origen": "copilot-web"
 }

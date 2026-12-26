@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mat y su gato Mi protagonizan esta entrega de PRIMEROS LECTORES, de M. Carme Roca, pensada para quien empieza a leer solo. Sus 52 páginas y la letra ligada marcan una lectura breve de aventuras cotidianas.",
+      "texto": "Interesa a primeros lectores desde los 3 años que leen en letra ligada con rimas. Mat y su gato Mi viven aventuras breves, y este primer volumen gira en torno a una mochila voladora.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La letra ligada recorre toda la colección MATNÍFICO y se combina con juegos de palabras y rimas. Esos recursos acompañan la aventura de Mat y Mi para trabajar la comprensión lectora durante la lectura.",
+      "texto": "Juegos de palabras y rimas acompañan la letra ligada para facilitar la comprensión. Mat y Mi sostienen escenas cortas que se pueden releer en voz alta marcando las rimas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tres años y 52 páginas en tapa blanda dejan una lectura por entregas cortas. La letra ligada y las rimas piden acompañamiento al principio, aunque el texto busca primeros lectores.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MATNÍFICO: Un gato hechizado: 2 (PRIMEROS LECTORES. MATNÍFICO) continúa con Mat y Mi en la misma colección de M. Carme Roca. Frente a ese segundo volumen, este abre la serie y presenta al niño y a su gato.",
+      "texto": "MATNÍFICO: Un gato hechizado continúa a Mat y Mi en el segundo volumen de la colección. Colegio de poderes secretos 5 - El laberinto mágico es para jóvenes lectores mayores, sin letra ligada ni rimas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468383781"
+        "isbn-9788468383781",
+        "isbn-9788419688378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc88988b414308c6",
+  "encargo": 2,
+  "fuente_hash": "b99edffaf156e2fe",
   "origen": "meta-web"
 }

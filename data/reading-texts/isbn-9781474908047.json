@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en el espacio que todavía disfrutan libros breves para mirar y comentar en compañía. El espacio (A ver, a ver), de Anna MILBOURNE, tiene 30 páginas en Ediciones Usborne y se sitúa en infantil y divulgación científica. No encaja con quien busca una historia larga con capítulos ni un libro de texto extenso sobre el espacio.",
+      "texto": "Jóvenes lectores de espacio viajan entre estrellas, visitan la luna y entran en estación espacial. Anna MILBOURNE recorre sistema solar con agujeros y solapas para sentirse astronautas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura de Ediciones Usborne, resistente para manos infantiles, lectura compartida y regalo. Sus 30 páginas se consultan en papel, abriéndolo sobre una mesa o en el regazo. No consta edición digital, así que no se lee en el móvil desde los formatos disponibles.",
+      "modulo": "como_se_utiliza",
+      "texto": "Mirar por agujeros y levantar solapas descubre interior de estación espacial y recorrido por sistema solar. Cosas que admirar y comentar fomentan interacción y diálogo en 30 páginas.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con A orillas del mar (A ver, a ver), de Anna MILBOURNE, por compartir autora y serie indicada en el título. Se diferencia de En el castillo (A ver, a ver) en el tema que anuncia cada título, el espacio frente al castillo.",
+      "texto": "En el castillo explora estancias medievales con solapas y agujeros de historia. A orillas del mar busca tortugas y nutrias bajo algas; El espacio sube a luna y estación espacial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781474996495",
-        "isbn-9781474935692"
+        "isbn-9781474935692",
+        "isbn-9781474996495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b46d86cc31e4552e",
+  "encargo": 2,
+  "fuente_hash": "009b1dec9694f610",
   "origen": "meta-web"
 }

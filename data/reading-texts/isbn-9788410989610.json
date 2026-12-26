@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rey Lear (Clásicos de la literatura), de William Shakespeare, llega en 208 páginas de RBA Libros. Quien busca esa tragedia teatral en castellano tiene aquí una edición identificada como clásico.",
+      "texto": "El rey Lear interesa a lectores de tragedia familiar donde los afectos se confunden con el poder y la obediencia. El monarca decide distribuir su reino según las declaraciones de amor de sus tres hijas. Esa exigencia pone en marcha una crisis que combina el deterioro de los vínculos familiares con la pérdida de autoridad política.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "RBA Libros lo ofrece en tapa dura con 208 páginas y también en tapa blanda. La elección impresa es entre esas dos encuadernaciones, sin Kindle citado.",
+      "modulo": "encaje_documentado",
+      "texto": "La decisión de Lear de medir el cariño de sus hijas mediante palabras convierte una cuestión familiar en un conflicto de sucesión. Su incapacidad para distinguir la sinceridad de la conveniencia facilita la traición y precipita su caída. La tragedia examina el orgullo paterno, la fragilidad de la confianza y el daño que provoca confundir amor con sumisión.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Macbeth (Clásicos de la literatura), de William Shakespeare, comparte colección y autor con El rey Lear (Clásicos de la literatura). Cambia el protagonista que nombra el título: Macbeth allí, el rey Lear aquí.",
+      "texto": "Macbeth y El rey Lear relacionan el ejercicio del poder con una caída personal, aunque sus conflictos nacen de decisiones diferentes. Macbeth busca la corona después de escuchar una profecía y recurre al asesinato; Lear ya gobierna cuando decide repartir sus dominios entre sus hijas. Una obra explora la ambición criminal y la otra, la traición familiar y la pérdida de autoridad.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410989634"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fe87b7b61f5bf0a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "74364374d6d12a22",
+  "origen": "copilot-web"
 }

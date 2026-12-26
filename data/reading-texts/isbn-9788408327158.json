@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina siguiendo recetas de varios chefs y quiere un recetario de referencia de Planeta Gastro. No es un libro de técnica breve ni de una sola cocina; pide tiempo para 264 páginas de elaboraciones.",
+      "texto": "Para aficionados a la alta cocina que quieren una selección de aniversario en un solo volumen. Reúne 100 recetas de diez años de Planeta Gastro, con nombres como Joan Roca, Carme Ruscalleda y Andoni Luis Aduriz.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura en edición de Planeta Gastro, con 264 páginas pensadas para consulta en encimera. El libro de Varios autores titulado 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) aguanta mejor manchas y apertura plana que un formato digital; está planteado para regalo y para tener a mano mientras se cocina.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye 100 recetas emblemáticas elegidas entre los títulos publicados en diez años, en 264 páginas de tapa dura. Sirve como muestrario de autores del catálogo y como recetario de celebración, no como manual de una sola cocina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría coral con Dulces caseros (Gastronomía y cocina), de Varios autores y con Festival de tapas (Gastronomía y cocina), de Varios autores. Frente a esos monográficos de un solo tipo de plato, 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) reúne recetas variadas por el aniversario de Planeta Gastro.",
+      "texto": "Dulces caseros (Gastronomía y cocina) se limita a 50 postres españoles para hacer en casa. Festival de tapas (Gastronomía y cocina) busca sorprender invitados con tapas, frente a esta antología de alta cocina contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370310547",
@@ -40,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a73de3767848ae4",
+  "encargo": 2,
+  "fuente_hash": "3e799e2628d30324",
   "origen": "meta-web"
 }

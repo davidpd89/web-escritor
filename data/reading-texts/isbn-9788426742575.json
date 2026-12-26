@@ -4,42 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desarrollo práctico de interfaces gráficas sobre LVGL y ESP32 firmado por Tomás Domínguez Mínguez, pensado para ingenieros y programadores de sistemas embebidos. Marcombo lo publicó el 2026-10-03 con 352 páginas orientadas a la implementación técnica.",
+      "texto": "Makers, estudiantes y desarrolladores con un ESP32 ya funcionando encontrarán aquí el paso a una pantalla cuidada. El libro trabaja menús, botones, iconos y pantallas táctiles para proyectos electrónicos, industriales y maker.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Marcombo distribuye este manual en Tapa blanda con 352 páginas en castellano, sin alternativa en tapa dura, Kindle ni audiolibro. La ficha identifica el volumen como edición impresa única.",
+      "modulo": "contenido_y_uso",
+      "texto": "Recorre widgets, botones, etiquetas, menús desplegables, calendarios y teclados virtuales, además de estilos, layouts, eventos y temporizadores. Los ejercicios se apoyan en pantallas reales, especialmente la CYD, para aplicar cada pieza en interfaces completas.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Desarrollo de agentes de IA con Claude Code (INFORMATICA), de Eden Marco, el libro de Tomás Domínguez Mínguez baja al hardware embebido y al renderizado LVGL en 352 páginas. Con CriterIA: Piense antes de pedirle a la IA (INFORMATICA), de Camilo Chacón Sartori se separa en el propósito: aquí prima la ejecución en ESP32 sobre la reflexión de uso.",
+      "texto": "Inteligencia artificial con Python también es guía práctica paso a paso, pero orientada a modelos y aprendizaje automático. Aquí el problema es visual y de hardware: componer pantallas embebidas que se entiendan al tocarlas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426742698",
-        "isbn-9788426742483"
+        "isbn-9788426742803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbcdfe75d4e49e68",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "031f3b0f2046b218",
+  "origen": "meta-web"
 }

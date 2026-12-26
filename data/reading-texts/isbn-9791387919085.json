@@ -4,28 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patlabor nº 02 es el título que identifica este volumen de Masami Yuuki dentro de Manga Shonen. Quien siga Patlabor en orden tiene aquí el número 02, con 520 páginas.",
+      "texto": "La segunda entrega de Patlabor puede interesar a lectores juveniles de manga sobre robots y cuerpos policiales. La aparición del Brocken obliga a Izumi y sus compañeros a afrontar sus limitaciones mediante un entrenamiento dirigido por una sargento especialmente exigente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "520 páginas en tapa blanda de Planeta Cómic forman la única edición disponible. No hay Kindle ni audiolibro para Patlabor nº 02.",
+      "modulo": "encaje_documentado",
+      "texto": "La superioridad inicial del Brocken pone en cuestión la preparación de los integrantes de Patlabor. El conflicto tecnológico se complementa con las dificultades del equipo para aceptar la disciplina impuesta por Kumagami y superar el orgullo herido tras su enfrentamiento con el nuevo adversario.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Patlabor nº 04: 4 (Manga Shonen), de Masami Yuuki, es la comparación directa por serie, autor y colección. Este volumen es el nº 02, así que en orden de lectura va antes que el nº 04.",
+      "texto": "Patlabor nº 04 continúa los enfrentamientos relacionados con nuevos adversarios dentro de la colección. Mientras Patlabor nº 02 centra su conflicto en el Brocken y la preparación del equipo policial, la cuarta entrega introduce al Griffon como una amenaza cuya capacidad de actuación resulta difícil de contener.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -35,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "428709cd9d3168eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7a9bd2ad92437528",
+  "origen": "chatgpt-web"
 }

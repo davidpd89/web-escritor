@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca Rook: Exodus nº 01: 1 (Ciencia ficción) de Geoff Johns, Jason Fabok, Brad Anderson en clave de cómic y novela gráfica. La editorial lo incluye en ciencia ficción y novela juvenil, por lo que no encaja con quien no quiere ciencia ficción en viñetas.",
+      "texto": "El inicio de Rook: Exodus interesa a aficionados a la ciencia ficción gráfica sobre catástrofes ambientales y supervivencia planetaria. Su protagonista debe afrontar el deterioro de un mundo terraformado donde el control humano sobre la naturaleza se ha convertido en una fuente de conflicto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de lectura comienza a los 14 años. La destrucción ambiental, el abandono de quienes carecen de recursos para escapar y los enfrentamientos por el dominio del planeta introducen situaciones de violencia y desamparo que pueden resultar delicadas para algunos lectores.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y en Kindle. La Tapa dura de Planeta Cómic, con 200 páginas, protege mejor Rook: Exodus nº 01: 1 (Ciencia ficción) de Geoff Johns, Jason Fabok, Brad Anderson y queda estable en estantería para relectura; el Kindle permite llevar esas 200 páginas en el móvil y cambiar tamaño de letra en trayectos.",
+      "modulo": "encaje_documentado",
+      "texto": "El fallo de la infraestructura que sostiene Éxodo desencadena una crisis en un planeta diseñado para mantener la naturaleza bajo control. La desigualdad en el acceso a la evacuación y la disputa por el poder obligan a Rook y sus compañeros a decidir entre escapar o enfrentarse a sus adversarios.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "autores",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hyde Street nº 01 y Rook: Exodus nº 01 presentan el comienzo de nuevas líneas narrativas centradas en sus respectivos personajes. La primera se orienta hacia el terror, mientras la segunda desarrolla un conflicto de supervivencia relacionado con la terraformación y el deterioro ambiental.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388101793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83700a4c744a8e65",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6cc3e51909f51975",
+  "origen": "chatgpt-web"
 }

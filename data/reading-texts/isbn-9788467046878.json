@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romancero gitano, con solo dos palabras en el título, es el poemario de Federico García Lorca editado por Austral Editorial. Ocupa 144 páginas, por lo que se lee como un libro poético breve y cerrado.",
+      "texto": "El estudio detallado del Romancero gitano hace que esta publicación encaje con lectores interesados en la interpretación literaria. Los comentarios y las anotaciones permiten profundizar en la estética del poemario y en la representación simbólica de Andalucía planteada por el propio Lorca.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La pena ocupa un lugar central en la concepción que Lorca tenía de su poemario. Las figuras y referencias culturales remiten a una Andalucía interior, construida mediante significados simbólicos que trascienden la descripción pintoresca de sus paisajes y costumbres.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Christian De Paepe aporta un análisis de la organización del poemario, acompañado de anotaciones sobre sus temas y recursos estilísticos. La publicación incorpora asimismo una introducción de Esperanza Ortega, documentación complementaria y comentarios dedicados a los romances.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) junta dos títulos en un mismo volumen, frente a este Romancero gitano solo. Romancero gitano: 1 (Literatura ilustrada) incorpora a Ricardo Cavolo junto a Federico García Lorca.",
+      "texto": "Romancero gitano: 1 (Literatura ilustrada) ofrece una interpretación del mismo poemario mediante el trabajo gráfico de Ricardo Cavolo. La publicación de Austral desarrolla otra forma de aproximación a los versos, basada en el análisis crítico, las anotaciones y los materiales documentales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788437601144",
-        "isbn-9788417858407",
-        "isbn-9788446035350"
+        "isbn-9788417858407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1604fe023fd3d587",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "310d7f369d289d5f",
+  "origen": "chatgpt-web"
 }

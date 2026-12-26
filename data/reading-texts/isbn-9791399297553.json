@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "474 páginas convierten La lengua de oro de Luis Carlos Hernández en una lectura extensa de Misterio y thriller. Ápeiron Ediciones la publica en castellano, con fecha 2026-10-15. Quien decide entre novelas del sello por extensión encuentra aquí un volumen mucho más largo que uno breve.",
+      "texto": "La lengua de oro interesa a lectores de intriga con personajes vinculados al periodismo y la investigación privada. P. García dirige un periódico madrileño y su esposa, Karen Fulwider, fue sargento de policía en Nueva York. La experiencia policial de Karen y su trabajo actual como guardaespaldas aportan un contexto profesional relacionado con la seguridad y la protección de figuras públicas.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "474 páginas alcanza Ápeiron Ediciones en tapa blanda para La lengua de oro. Es el único formato disponible, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "El matrimonio formado por un director de periódico y una antigua policía constituye el punto de partida de La lengua de oro. Karen Fulwider combina la investigación privada con la protección de figuras públicas, mientras P. García trabaja en el ámbito periodístico madrileño. La premisa reúne dos profesiones relacionadas con la obtención de información y la exposición a situaciones delicadas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La chica del puente, de Marc Sans, comparte Ápeiron Ediciones y marco de misterio. Se diferencia por autor y título: chica del puente frente a lengua de oro de Luis Carlos Hernández.",
+      "texto": "La chica del puente y La lengua de oro presentan personajes cuya actividad profesional está relacionada con la investigación. En la primera, el sargento Joan Par recibe un caso mientras afronta una pérdida personal. En la segunda, Karen Fulwider aporta experiencia policial y trabaja como investigadora privada, junto a un marido que dirige un periódico madrileño.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399297546"
@@ -41,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0abdcebe5d25fdc1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c959d79916127d6",
+  "origen": "copilot-web"
 }

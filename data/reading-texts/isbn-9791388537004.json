@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oliver tiene dos años y se detiene cada día a mirar el cielo, en un cuento de 40 páginas de Perla Sanz. Amaneceres, cambios de color y un arcoíris acompañan el paso de las estaciones en LA CASITA ESDRUJULA.",
+      "texto": "De 4 a 8 años, conviene a familias que buscan detenerse en cambios de luz, nubes y arcoíris con niños pequeños. Perla Sanz toma a Oliver, de dos años, como excusa para mirar el firmamento a lo largo del año.",
       "evidencias": [
-        "titulo",
         "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ajustado de 4 a 8 años, ofrece 40 páginas en tapa dura de 17 × 24 cm y 209 g, ilustradas por Odi Mori y fechadas el 7 de diciembre de 2026. El formato compacto admite lecturas breves en cualquier estación.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo mirar un eclipse solar (LA CASITA ESDRUJULA) comparte colección y mirada hacia el cielo, aunque se centra en un eclipse. Miro al cielo (LA CASITA ESDRUJULA) sigue en cambio la rutina diaria de Oliver a lo largo del año.",
+      "texto": "Se acerca a Cómo mirar un eclipse solar en el interés por el cielo, pero aquí no hay evento astronómico puntual sino rutina estacional. Frente a Las aventuras de lois por el mundo, cambia el desplazamiento por una mirada quieta.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388436888"
+        "isbn-9791388436888",
+        "isbn-9791388646089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2022fc8bf1f7d96",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e957470c9f10ba2b",
+  "origen": "gemini-web"
 }

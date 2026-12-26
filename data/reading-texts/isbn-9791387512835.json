@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mientras espero se aparta del romance en la clasificación de Suma de Letras: autoayuda, biografías y memorias y viajes. Elísabet Benavent firma un libro de 232 páginas fechado el 2026-09-17.",
+      "texto": "Entre el diario personal y las notas de viaje, Mientras espero interesa a lectores de escritura íntima y reflexiva. Elísabet Benavent convierte las pausas entre desplazamientos, obligaciones y mensajes en momentos para atender a la propia voz. No plantea una trama novelesca, sino una exploración de la experiencia cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "232 páginas tiene Mientras espero en su impreso en tapa dura de Suma de Letras. Kindle completa la pareja de formatos registrados para el título. No consta tapa blanda en esta ficha, fechada el 2026-09-17.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La espera aparece como una oportunidad para reconocer pensamientos que suelen quedar ocultos por las tareas diarias. Las habitaciones de hotel, los aeropuertos y los momentos de soledad proporcionan el marco de esa observación. El enfoque combina impresiones personales con una invitación a escuchar la propia conciencia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una niña buena también aborda la necesidad de escuchar los propios deseos, pero lo hace mediante una novela sobre una antigua actriz que intenta recuperar su carrera. Mientras espero traslada esa búsqueda al diario personal y a las pausas de un viaje. La primera desarrolla conflictos mediante personajes; la segunda privilegia la reflexión íntima.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491296898"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: repite otro bloque",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "c0222ef346613c9c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3a33cc900f3de196",
+  "origen": "copilot-web"
 }

@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Oliva plantea en El laberinto de piedra (Novela histórica) una ficción de largo aliento en castellano, con 600 páginas bajo el sello de Grijalbo. Su extensión y enfoque histórico encajan con lectores habituados a tramas densas dentro de la narrativa histórica.",
+      "texto": "La construcción de El Escorial en 1563 atraerá a aficionados al misterio histórico y las intrigas religiosas. A lo largo de 600 páginas, la investigación de varias muertes permite recorrer el asentamiento de trabajadores y religiosos reunidos alrededor del proyecto arquitectónico de Felipe II.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo publica esta obra en Tapa dura y Kindle, con 600 páginas en la edición impresa fechada el 2026-10-01. Quien busque el volumen físico de referencia en estantería tiene la Tapa dura; Kindle ofrece la alternativa digital del mismo título.",
+      "modulo": "encaje_documentado",
+      "texto": "Tello del Saz aporta al misterio la experiencia de un antiguo sicario que intenta abandonar su pasado mediante la vida religiosa. Su conocimiento de la violencia se convierte en una herramienta para investigar los crímenes del monasterio, donde convergen los intereses imperiales, la fe y la codicia.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Amazonas: Las reinas guereras (Narrativas Históricas), de Javier Pellicer, El laberinto de piedra (Novela histórica) comparte el marco de ficción histórica pero concentra su ficha en la edición de Grijalbo de 600 páginas. Con Dragón: La frontera de piedra quedó atrás..., pero la historia continúa (Narrativas Históricas), de José Zoilo, coincide en el cruce entre relato histórico y continuidad, aunque cada obra parte de un foco distinto.",
+      "texto": "La catedral de los muertos comparte con El laberinto de piedra la combinación de intriga criminal y ambientación histórica. La particularidad de la novela de Javier Oliva reside en situar los asesinatos durante las obras de El Escorial y confiar su esclarecimiento a un aspirante a religioso con experiencia militar.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788435065429",
-        "isbn-9788435065597"
+        "isbn-9791388015830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "593265d769ec1e42",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "db8cb02f847a0195",
+  "origen": "chatgpt-web"
 }

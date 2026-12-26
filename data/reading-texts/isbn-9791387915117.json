@@ -3,29 +3,35 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El recorrido articula monumentos urbanos, paisajes costeros y servicios esenciales para moverse por el territorio. Combina fichas de visita con un apartado de informaciones prácticas y cartografía, entre la que sobresale un plano desplegable de Dublín. El enfoque prioriza la planificación operativa sobre el ensayo o la crónica extensa.",
+      "modulo": "para_quien",
+      "texto": "Quienes planeen combinar unos días en Dublín con excursiones por Irlanda encontrarán información para organizar ambas etapas. La cartografía reúne un plano desplegable de la capital y mapas que permiten preparar desplazamientos hacia otros enclaves turísticos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Anaya Touring publica Dublín e Irlanda (GUIARAMA COMPACT) en tapa blanda con 168 páginas y un rediseño de cubierta. El volumen reúne en un solo cuerpo de consulta los mapas y la sección práctica previstos para la edición en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El Trinity College y la Guinness Storehouse representan la vertiente urbana de una guía que también concede espacio al patrimonio natural. Los acantilados de Moher y la península de Dingle amplían el recorrido hacia los paisajes costeros de la isla.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Egipto comparte con Dublín e Irlanda el propósito de facilitar la preparación de un viaje breve. La guía egipcia parte del legado de una civilización antigua, mientras que la irlandesa combina instituciones culturales de la capital, paisajes naturales y recorridos insulares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387915094"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "9ed4e6577903875d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "101cb7a4543c5b79",
+  "origen": "chatgpt-web"
 }

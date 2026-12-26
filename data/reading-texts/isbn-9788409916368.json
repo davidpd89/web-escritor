@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sagra y las plumas de Quetzal une fantasía y novela juvenil en 402 páginas de Carlos Atienza Domeque. Publicado el 2026-11-19 en castellano, es una lectura juvenil extensa, no un cuento breve.",
+      "texto": "De 12 a 17 años, Sagra y las plumas de Quetzal interesa a lectores de fantasía juvenil con mundos mágicos y secretos familiares. Enzo Dannentel posee un libro cambiante que solo él puede interpretar, mientras desconoce parte de su pasado. La desaparición de Félix conduce a una búsqueda que relaciona hechicería, conflictos entre reinos y preguntas sobre su identidad.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores",
-        "fecha_publicacion",
-        "idioma"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Carlos Atienza Domeque ofrece Sagra y las plumas de Quetzal en papel blando de 402 páginas y en Kindle, ambas opciones en castellano desde el 2026-11-19. No consta tapa dura ni audiolibro para esta novela juvenil de fantasía.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 12 y los 17 años, la novela presenta una aventura fantástica de 402 páginas con secuestros, amenazas de guerra y enfrentamientos mágicos. La desaparición de Félix introduce una preocupación personal que acompaña a Enzo y Martina durante su viaje. El contenido combina peligro y conflictos de identidad sin describir escenas explícitas en su presentación.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un libro cuyas páginas se transforman conecta la infancia olvidada de Enzo con el mundo de Sagra. El secuestro de Félix impulsa a Enzo y Martina a atravesar una jaula de hielo hacia unos reinos amenazados por una hechicera. Las Plumas de Quetzal vinculan la misión de rescate con una leyenda que podría alterar el desenlace de la guerra.",
+      "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pueblo de la Alfombra también pertenece a la fantasía de mundos imaginarios, mientras que Sagra y las plumas de Quetzal organiza su aventura alrededor de un rescate y una identidad desconocida. ¡Ups! He Invocado A un Demonio de Tinta comparte la presencia de magia y criaturas extraordinarias. La novela de Carlos Atienza Domeque incorpora además una guerra entre reinos y un libro que cambia continuamente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445018743",
+        "isbn-9781834430775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a21e08b7575189d",
-  "origen": "meta-web"
+  "fuente_hash": "f3b0b23e429924ce",
+  "origen": "copilot-web"
 }

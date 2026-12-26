@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que quieren contar historias y buscan una guía breve de 128 páginas. No encaja con quien espere una novela de Jordi Sierra i Fabra, porque el título plantea escribir, no seguir una ficción.",
+      "texto": "Aprender los fundamentos de la escritura narrativa es el objetivo de esta guía para jóvenes que desean contar historias propias. Jordi Sierra i Fabra relaciona la imaginación con la técnica, la constancia y los hábitos lectores, ofreciendo una primera aproximación al oficio literario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar en la mochila y consultar mientras se escribe. Sus 128 páginas hacen que el ejemplar impreso no resulte voluminoso para ese uso.",
+      "modulo": "encaje_documentado",
+      "texto": "La décima entrega de la colección Chic@Genial dedica sus páginas al desarrollo de la creatividad literaria. Su planteamiento combina la exploración de la fantasía con la necesidad de adquirir conocimientos técnicos y mantener una disciplina que permita transformar las ideas en narraciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato de la profesora de lengua (LECTURAS TOP - Juvenil) y El asesinato del profesor de matemáticas (LECTURAS TOP - Juvenil) comparten autor, Jordi Sierra i Fabra, y público juvenil. La diferencia está en el planteamiento: aquellos títulos anuncian casos de asesinato y este se orienta a contar historias.",
+      "texto": "El asesinato de la profesora de lengua permite observar cómo una amenaza de muerte puede convertirse en el punto de partida de una historia juvenil. ¡Escribir, qué pasada! cambia la posición del lector: en lugar de seguir un conflicto narrativo ajeno, lo anima a desarrollar sus propias historias mediante la imaginación y la técnica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788414362839",
-        "isbn-9788414362846"
+        "isbn-9788414362839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e030e263e03f0cc3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "87cb8f009950220b",
+  "origen": "chatgpt-web"
 }

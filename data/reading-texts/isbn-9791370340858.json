@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gatos dan tema a este libro infantil de Blanca Millán en Susaeta Ediciones. Sus 48 páginas lo colocan como volumen breve y temático, en la línea de otros títulos extraordinarios de la autora.",
+      "texto": "Para niños desde 7 años que conviven con un gato o quieren entenderlo mejor. Además de cómo se conocieron gatos y humanos hace miles de años, explica preparar la casa, elegir platos y juegos y descifrar su lenguaje secreto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta Ediciones presenta en tapa dura las 48 páginas de Susaeta - El extraordinario libro de los gatos, de Blanca Millán. La edición en castellano está fechada el 19 de junio de 2026. Es un volumen infantil breve y temático, centrado en los gatos desde el título.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee por curiosidades, como la gata que viajó al espacio, y se consulta para preparar la casa ante una llegada. También ayuda a elegir platos y juegos según lo que necesita el animal.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, con 48 páginas en tapa dura para leer curiosidades como la gata que viajó al espacio y volvió sana. Mide 29,1 por 34,2 centímetros, pesa 771 gramos y está escrito e ilustrado por Blanca Millán.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "categorias"
+        "medidas_y_peso",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gran libro de nuestro huerto (DIVULGATIVA) comparte autora, Blanca Millán, pero sustituye los gatos por el huerto. La comparación sirve para elegir entre animal doméstico y cultivo como tema infantil.",
+      "texto": "El extraordinario libro de la antigua Roma comparte edad y planteamiento visual, pero mira a una civilización pasada. El extraordinario libro de los piratas se orienta más a disfrazarse y buscar tesoros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788482895826"
+        "isbn-9791370340735",
+        "isbn-9788410845848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d0537ad0fcdb20e",
+  "encargo": 2,
+  "fuente_hash": "d57366d26ec8a4cc",
   "origen": "meta-web"
 }

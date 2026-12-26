@@ -3,29 +3,35 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Helicópteros, planeadores, dirigibles y reactores se ordenan mediante fotografías detalladas, datos técnicos y perfiles de constructores. El recorrido combina cronología de ingeniería con anécdotas de diseño en 320 páginas.",
+      "modulo": "para_quien",
+      "texto": "La evolución de más de 800 aeronaves interesa a aficionados a la aviación y lectores de historia tecnológica. DK reúne planeadores, helicópteros, dirigibles y aviones comerciales, con fotografías y datos sobre sus características. El recorrido permite relacionar los cambios en los motores y el diseño con las distintas etapas del transporte aéreo.",
       "evidencias": [
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los primeros planeadores y los reactores comerciales actuales delimitan un recorrido por la transformación de la aeronáutica. La enciclopedia combina imágenes de máquinas concretas con información sobre motores, fabricantes y avances técnicos. Su enfoque visual permite observar diferencias entre tipos de aeronaves y seguir la evolución de sus capacidades.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Mapas: Historia anotada de la cartografía (Mapa a mapa) (Enciclopedia visual), comparte la vocación documental ilustrada pero concentra el archivo en máquinas voladoras y propulsión. En comparación con Los aztecas (Civilizaciones antiguas para niños): La vida en la era de un gran imperio (Enciclopedia visual juvenil), no trata de sociedad antigua ni está enfocado al público juvenil.",
+      "texto": "La luna comparte el formato de historia ilustrada que relaciona avances científicos, tecnología y acontecimientos históricos, aunque estudia la exploración del satélite terrestre. Antigua Grecia también utiliza recursos visuales para explicar una evolución prolongada. El libro de los aviones aplica ese tratamiento documental a máquinas, motores y constructores aeronáuticos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241839379",
-        "isbn-9780241804582"
+        "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ed3c0ab6283ae965",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -1,48 +1,37 @@
 {
   "id": "isbn-9791388211041",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Erich Kästner escribe Sobre la quema de libros en un volumen de 128 páginas de Navona Editorial. El asunto queda concentrado en esa quema de libros que nombra el título, sin desvíos temáticos.",
+      "texto": "Lectores de ensayo breve sobre censura encontrarán cuatro textos escritos entre 1946 y 1965. Erich Kästner presenció en Berlín la quema de 1933 y oyó anunciar su propio nombre.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sobre la quema de libros, de Erich Kästner, lleva ISBN 9791388211041 y fecha 2026-10-13. Navona Editorial lo ofrece en tapa blanda de 128 páginas y en Kindle, sin audiolibro. El ensayo queda así en papel o en digital, en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Destruir intelecto y pensamiento crítico como dominación política centra la reflexión. Resistencia frente a represión y legado imposible de aniquilar se apoyan en la advertencia de Heinrich Heine.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "isbn13",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deseo de ser libres, de Sofia Gonzalez Gomez, comparte la preocupación por la libertad que sugiere la quema de libros. Erich Kästner pone el foco en los libros quemados, en 128 páginas publicadas por Navona Editorial.",
+      "texto": "El periódico de la democracia recorre 50 años de España mediante El País; aquí cuatro textos miran censura nazi y posguerra. Cuatro fronteras reinterpreta geopolítica europea con recorrido histórico y humano más amplio.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370330743"
+        "isbn-9788417951665",
+        "isbn-9788439747161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1106877bb428e684",
+  "encargo": 2,
+  "fuente_hash": "f923d32204d6ae3e",
   "origen": "meta-web"
 }

@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cristina, hija de Lavrans: I. La corona (Colección de Literatura Clásica) encaja con lectores de novela histórica interesados en la dimensión familiar de la narrativa clásica. Sus 386 páginas y la numeración del título responden mejor a quienes desean iniciar una lectura en varios volúmenes que a quienes buscan un relato breve.",
+      "texto": "Inicio de trilogía para lectores de novela histórica centrada en conciencia y familia. Cristina crece en Jørundgaard, en la Noruega de comienzos del siglo XIV. El encuentro con Erlend Nikulaussøn enfrenta deseo, honor y confianza de Lavrans.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 386 páginas permite iniciar una colección física y conservar los sucesivos volúmenes juntos. Kindle facilita alternar la lectura en casa y durante los desplazamientos, con la posibilidad de ajustar la tipografía sin cargar con el ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Historia de amor y crecimiento en un mundo de labores rurales, leyes y celebraciones religiosas. Fe cristiana y antiguas creencias nórdicas conviven alrededor de Cristina. Cada elección arrastra culpa, lealtad y consecuencias para su casa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Stauros ofrece el texto íntegro del volumen publicado originalmente en 1920. Carlos M. Larroque traduce directamente del noruego y conserva la estructura en tres partes. Nota editorial, presentación y aclaraciones históricas acompañan la lectura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cristina, hija de Lavrans: II. La esposa: 2 comparte autoría y protagonista nominal con este volumen de Sigrid Undset. La diferencia relevante para el lector es el orden: la numeración de ambos títulos sitúa la presente obra antes de la dedicada a la esposa, por lo que constituye el punto de partida de la lectura.",
+      "texto": "Cristina, hija de Lavrans: III. La cruz regresa a Jørundgaard con la familia ya transformada por los años. La corona se queda en infancia, primer amor y choque con las expectativas. Descubrir el deseo frente a asumir lo que ese deseo costó.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786316925626"
+        "isbn-9786316925626",
+        "isbn-9786316925633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad254c684e18581b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "68f27d4f5c42f090",
+  "origen": "meta-web"
 }

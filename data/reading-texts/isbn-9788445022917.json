@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran reunir en 560 páginas los dos títulos que anuncia el estuche de George Orwell. No encaja con quien busque solo una de las obras en un volumen ligero.",
+      "texto": "Recomiendo este estuche a quien quiere juntas las dos novelas políticas de Orwell en tapa dura. Rebelión en la granja y 1984 se leen como fábula de cerdos y Londres vigilado por el Gran Hermano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial lo presenta en tapa dura, con 560 páginas en total para los dos títulos del estuche. La cubierta rígida protege un conjunto grueso pensado para guardar y regalar. Solo consta este formato en papel, sin lectura en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Granja de los Jones y Ministerio de la Verdad muestran dos corrupciones del poder, animal y estatal. Winston Smith reescribe historia mientras los cerdos imponen astucia, codicia y prepotencia.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1984 (Áncora & Delfín), este estuche añade el segundo título que figura en su nombre. Con Dentro de la ballena: Escritos sobre política y literatura (1936-1946) comparte autor, pero ese otro volumen reúne escritos.",
+      "texto": "1984 conmemora 75 aniversario de publicación original en Reino Unido en 1949, edición suelta. Subir a respirar presenta a George Bowling cuarentón y bases imaginativas de ambas novelas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423365050",
-        "isbn-9788434440494"
+        "isbn-9788499890920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d679705573ffb44a",
+  "encargo": 2,
+  "fuente_hash": "f91f7a50dbac9c4d",
   "origen": "meta-web"
 }

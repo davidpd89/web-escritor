@@ -4,52 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chicago en verano marca el pulso de esta entrega de Liz Tomforde, vinculada a la serie Windy City. El relato junta a un lanzador titular de béisbol y padre soltero con la hija de su entrenador, dedicada a la repostería.",
+      "texto": "El tercer volumen de Mile High combina romance deportivo y paternidad soltera para lectores desde los 16 años. Kai Rhodes, jugador de béisbol en Chicago, necesita ayuda para cuidar de su hijo y acaba contando con Miller Montgomery. La relación se desarrolla durante un verano en el que ella también intenta consolidar su carrera como repostera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 16 años, Perdiendo el control trata una relación sentimental adulta condicionada por la crianza de un niño. Kai afronta dificultades para conciliar su carrera deportiva con la paternidad, mientras Miller debe decidir cuánto implicarse en una familia de la que pronto tendrá que separarse. La atracción romántica convive con responsabilidades familiares.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Romántica juvenil vinculada a la ficción literaria según Amazon, centra el conflicto en el cuidado del hijo de Kai Rhodes durante una estancia temporal. La tensión nace de la convivencia entre Miller Montgomery y el deportista antes de que termine el verano.",
+      "texto": "La llegada de Miller Montgomery como cuidadora del hijo de Kai Rhodes altera la rutina de un padre dedicado al béisbol profesional. Ella aspira a progresar en la alta repostería y considera temporal su estancia en Chicago. El conflicto sentimental surge cuando la cercanía con Kai y su hijo empieza a cuestionar sus planes de marcharse al terminar el verano.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Montena publica en tapa dura y castellano esta edición especial de 480 páginas, fechada el 2027-01-28. En el catálogo convive con otras entregas de Liz Tomforde ambientadas en el entorno de Windy City y el deporte.",
+      "texto": "Perdiendo el control cuenta con una edición especial en tapa dura y traducción de Noemí Risco Mateo. Ocupa el tercer lugar de los cinco volúmenes registrados de Mile High. Esta entrega se centra en Kai Rhodes, un jugador de béisbol que cría solo a su hijo, y en Miller Montgomery, una repostera cuya estancia en Chicago tiene fecha de finalización.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "afines_catalogo"
+        "edicion",
+        "traduccion",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Jugando fuerte (edición especial) (Windy City 2) (Lo más visto), aquí el vínculo gira en torno al béisbol y al cuidado infantil en lugar de un noviazgo fingido. Con A mil por hora comparte el cruce entre competición y romance, aunque el título de Hannah Grace sitúa el conflicto en la conducción en pista.",
+      "texto": "Jugando fuerte comparte con Perdiendo el control el romance ambientado en el deporte profesional de Chicago y una convivencia que modifica los sentimientos de sus protagonistas. En Jugando fuerte, el baloncesto y un noviazgo fingido impulsan la relación; en Perdiendo el control, el béisbol y el cuidado de un niño acercan a una repostera y un padre soltero durante el verano.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388417764",
-        "isbn-9788466683449"
+        "isbn-9791388417764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "981db80757fdc876",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e4724d56f552ec40",
+  "origen": "copilot-web"
 }

@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bosque sin frontera: 133 (PALABRAS MAYORES) es un libro de poesía de Miguel Rosales Jaldo integrado en la colección PALABRAS MAYORES. El título lo identifica con el n.º 133 de esa colección y utiliza el bosque y la ausencia de fronteras como referencias expresivas. Su contenido pertenece al ámbito de la creación poética.",
+      "texto": "El bosque entendido como paisaje emocional interesa a lectores de poesía introspectiva sobre la pérdida y la incertidumbre. Los poemas admiten interpretaciones distintas según las experiencias personales y el momento vital desde el que se aborden.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 100 páginas de Bosque sin frontera: 133 (PALABRAS MAYORES) se presentan en tapa blanda. Alhulia, S.l. publica el volumen en castellano, con fecha editorial del 19 de noviembre de 2026. La edición conserva la identificación de la colección PALABRAS MAYORES en su título.",
+      "modulo": "encaje_documentado",
+      "texto": "La imagen del bosque funciona como representación simbólica de los estados interiores, sin corresponder a un territorio físico determinado. El poemario explora la dificultad de expresar ciertas emociones y concede espacio a la duda, la espera y la búsqueda de sentido.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mudez de los lagartos comparte la exploración poética de la experiencia íntima, aunque centra su búsqueda de identidad en el cuerpo, el deseo y la herida. Bosque sin frontera recurre a un paisaje simbólico para expresar la desorientación emocional y la esperanza.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399261721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd8d1ed4b80f54ff",
-  "origen": "copilot-web"
+  "fuente_hash": "650a2d0ee8f292d5",
+  "origen": "chatgpt-web"
 }

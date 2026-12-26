@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer el recuerdo de un año contado por André Aciman en 448 páginas de Alfaguara. No encaja con quien busque una novela romántica, porque este libro se presenta como biografías y memorias. Tampoco encaja con quien espere una trama inventada, porque el centro es el recuerdo.",
+      "texto": "Interesa a lectores de memorias de André Aciman adolescente exiliado en Roma, 1960. Llega de Alejandría con madre, hermano pequeño y treinta y dos maletas y baúles, padre en Egipto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Apartamento usado antes como burdel, estatus perdido y cabeza de familia adolescente marcan desarraigo. Literatura leída en habitación abre Roma y redefine hogar frágil y luminoso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 448 páginas. La tapa blanda sirve para la lectura pausada; en Kindle se lleva entero en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Encuéntrame (Literaturas), aunque Mi año romano se apoya en la memoria y no en la ficción. Frente a Idilio (Literaturas), también de André Aciman, aquí el centro es un año romano recordado y no una historia romántica inventada.",
+      "texto": "Idilio inventa cuatro novelas cortas de amor, de un hotel en la costa amalfitana a una monja y un aristócrata del siglo XVII. Mi año romano vuelve a un hecho recordado: la huida de Alejandría, las treinta y dos maletas y baúles y el apartamento romano antes usado como burdel.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420439402",
         "isbn-9788420476902"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: empieza con una fórmula gastada («Esta edición de»): abre con el dato propio de este libro",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "ab9d969aa684b7dd",
+  "encargo": 2,
+  "fuente_hash": "3d495ae0fc075c8f",
   "origen": "meta-web"
 }

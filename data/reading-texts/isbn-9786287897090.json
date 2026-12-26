@@ -4,35 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica y aventuras en castellano, con entrega de 190 páginas en tapa blanda de Debolsillo como Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi. No encaja con quien busca no ficción, teatro o ensayo, porque la edición se incluye en narrativa contemporánea y novela histórica.",
+      "texto": "Lo seguirán lectores del segundo Aléxandros que acompañan conquista de Asia de Alejandro Magno. Valerio Massimo Manfredi corta nudo gordiano en Anatolia y derrota a Darío en 190 páginas. Egipto y oráculo de Amón revelan origen divino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
         "sinopsis_editorial",
-        "idioma"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda según los formatos disponibles, con 190 páginas en edición de Debolsillo. Ese formato aligera el transporte del volumen y permite avanzar rápido en la trama.",
+      "modulo": "encaje_documentado",
+      "texto": "Quien deshaga nudo gordiano dominará confín del mundo según dicen en Anatolia. Tropas victoriosas avanzan a Egipto tras vencer a Darío, rey de persas. Luchas, estrategias, traiciones y amor se suceden en conquista asiática.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Aléxandros I: El Hijo del Sueño / Aléxandros I: Child of a Dream, el título lo identifica como el n.º II y continúa la misma serie de Valerio Massimo Manfredi. Frente a Aléxandros III: El Confín del Mundo / Aléxandros III: The Ends of the Earth, mantiene autor y colección pero corresponde a otra etapa del recorrido.",
+      "texto": "Aléxandros III aspira a una sola nación bajo mando de Alejandro, sueño poco compartido. Aléxandros I es primer volumen de trilogía sobre Alejandro Magno. Este segundo se detiene en nudo gordiano, Darío y Amón.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786287897106",
@@ -42,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21baf47fd962a67c",
+  "encargo": 2,
+  "fuente_hash": "8589bd47ecd6e0ab",
   "origen": "meta-web"
 }

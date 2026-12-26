@@ -4,35 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toy Story llega aquí como manga dentro de Manga Kodomo, en una edición infantil de cómic y novela gráfica. Planeta Cómic lo publica en castellano con Varios autores como firma colectiva.",
+      "texto": "Para niños desde los 8 años que conocen a Woody y Buzz y quieren leerlos en manga. La versión abarca las dos primeras películas de Disney Pixar en un solo tomo. Celos por el juguete nuevo y rescate ante un coleccionista marcan las dos partes.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial",
-        "idioma",
-        "autores"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic reúne Toy Story (Manga) (Manga Kodomo) en un tomo en castellano de 264 páginas en tapa blanda, fechado el 2026-06-03. Esa extensión lo sitúa como un cómic infantil largo dentro de Manga Kodomo, no como un álbum breve de pocas páginas. Entre los formatos disponibles solo figura tapa blanda, sin edición en tapa dura para este título.",
+      "modulo": "edad_y_formato",
+      "texto": "Son 264 páginas en tapa blanda, marcadas desde los 8 años y en cómic de 6 a 8 años. Al reunir dos películas, es más largo que un manga infantil breve. Encaja si ya lee viñetas con soltura.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "idioma",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sonic 1 también es un cómic de aventuras con un protagonista muy reconocible, pero su arranque es Sonic corriendo para proteger el mundo de villanos. Toy Story (Manga) (Manga Kodomo) se distingue por trasladar Toy Story al manga infantil de Manga Kodomo.",
+      "texto": "Sonic 1 sigue a Sonic corriendo para proteger el mundo de villanos nuevos y de siempre. Toy Story (Manga) se queda en la caja de juguetes de Andy, entre celos y misión de rescate. Uno es velocidad y villanos; el otro, amistad entre juguetes.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -42,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "576b9bd996f6da45",
+  "encargo": 2,
+  "fuente_hash": "8279786dac26264d",
   "origen": "meta-web"
 }

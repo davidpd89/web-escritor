@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen manga de romance y humor en el instituto. Quien no siga la serie puede encontrar difícil entrar, porque el título lo identifica como el n.º 7.",
+      "texto": "El séptimo tomo de Alya a veces me susurra en ruso interesa a lectores que siguen el romance y las rivalidades escolares de la serie. Alya y Kuze continúan su campaña para el Consejo Estudiantil, mientras sus adversarios preparan estrategias para derrotarlos. La competición proporciona nuevos enredos dentro de una historia de humor y relaciones adolescentes.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 192 páginas en la edición de Pika Ediciones. Esa encuadernación aguanta mejor la relectura, el préstamo y el regalo dentro de la colección. Al ser un volumen de manga, la tapa dura también protege las páginas cuando se guarda junto a otros tomos de la serie.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya) es el mismo manga de SunSunSun, con romance y enredos en el instituto. Este volumen es anterior en la serie, así que conviene leerlo antes que el noveno.",
+      "modulo": "encaje_documentado",
+      "texto": "La campaña electoral de Alya y Kuze introduce un conflicto basado en la competencia entre estudiantes. Sus rivales recurren a distintas estrategias para intentar ganar las elecciones del Consejo Estudiantil. La narración combina esa disputa con los enredos románticos de los protagonistas, utilizando el entorno escolar como escenario de enfrentamientos y situaciones humorísticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alya a veces me susurra en ruso, 8 continúa la campaña con la presentación pública de la candidatura y un debate contra dos rivales. El séptimo tomo desarrolla la fase anterior, cuando Alya y Kuze deben afrontar las estrategias de sus adversarios. Alya a veces me susurra en ruso 9 aborda las consecuencias de ese debate y una nueva colaboración entre ambos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791043306877",
         "isbn-9791043309670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "406f7c125267d065",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e37bd30beb212f66",
+  "origen": "copilot-web"
 }

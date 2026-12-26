@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectura del Génesis (Ensayo), de Marilynne Robinson, corresponde a lectores adultos interesados en el ensayo y en contenidos de religión y espiritualidad. Quienes busquen ficción narrativa o guías prácticas no encontrarán aquí ese formato.",
+      "texto": "Lectura del Génesis interesa a lectores de interpretación bíblica que buscan una reflexión moral más allá de una confesión religiosa concreta. Marilynne Robinson examina relatos como los de Caín y Abel, Noé, Abraham y Sara para explorar la bondad y las contradicciones humanas. Sus comentarios recuperan detalles narrativos que modifican la comprensión habitual de estas historias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda y Kindle, este volumen de 312 páginas de Galaxia Gutenberg admite tanto la lectura en papel como la consulta portátil. El formato Kindle facilita llevarlo en el móvil o lector electrónico, mientras la tapa blanda resulta más cómoda para anotar.",
+      "modulo": "esta_edicion",
+      "texto": "Lectura del Génesis incorpora la traducción completa al castellano del texto bíblico según la Biblia del Oso. Esta inclusión permite consultar los episodios originales mientras se leen los comentarios de Marilynne Robinson. La edición reúne en 312 páginas el análisis de la autora y el texto de referencia, desde la Creación hasta las historias de José y sus hermanos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La bondad constituye el eje de la interpretación que Marilynne Robinson hace del Génesis. La autora revisa episodios como la expulsión del paraíso, el diluvio, la Torre de Babel y los conflictos familiares de Jacob y Esaú. Su enfoque combina lectura literaria y reflexión moral para encontrar significados que puedan discutirse desde distintas tradiciones de fe.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Gilead- rústica (Narrativa), de Marilynne Robinson, mantiene la misma firma y un trasfondo espiritual, pero cambia el registro narrativo por el ensayo. Frente a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, conserva el marco ensayístico con un enfoque temático diferente.",
+      "texto": "Gilead también examina la fe y la bondad, pero utiliza una carta ficticia de un reverendo a su hijo para desarrollar esas cuestiones. María, la construcción de un mito estudia cómo los relatos religiosos se relacionan con tradiciones culturales anteriores. Lectura del Génesis se concentra en interpretar episodios bíblicos concretos y acompaña el análisis con el texto íntegro de referencia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388236761",
-        "isbn-9791388032585"
+        "isbn-9791387799847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f277f657ac082195",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "15636a0e7695a612",
+  "origen": "copilot-web"
 }

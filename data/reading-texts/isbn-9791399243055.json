@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Domingo firma un ensayo sobre el paso de la verdad al relato, publicado por Círculo de Tiza. Política y actualidad acompaña a Ensayo en su clasificación, con 200 páginas en castellano. El título lo identifica como el n.º 1 de Cuéntame un cuento: De la verdad al relato.",
+      "texto": "Primer volumen de una serie que arranca con una fábula sobre la Verdad y la Mentira. Carmen Domingo reúne este planteamiento en 200 páginas orientadas a quienes leen ensayo breve de tema social.",
       "evidencias": [
-        "autores",
-        "categorias",
         "titulo",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9791399243055 identifica el ejemplar blando en castellano de Carmen Domingo. Círculo de Tiza lo fecha el 2026-11-24, con 200 páginas. No hay Kindle ni audiolibro registrados junto a esa encuadernación.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra contrapone la comodidad de las apariencias al rechazo que provoca la franqueza sin filtros. El enfoque usa la alegoría inicial como prisma para pensar el trato social con la mentira.",
       "evidencias": [
-        "isbn13",
-        "formatos_disponibles",
-        "idioma",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "99 fraudes desmonta engaños concretos en clave de denuncia, sin el marco alegórico ni el arranque fabular de este volumen. Ambos abordan el engaño, pero aquí manda el contraste entre fábula y aceptación social.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26ccb1a06c92650e",
-  "origen": "meta-web"
+  "fuente_hash": "aaad8bc7aa427c49",
+  "origen": "gemini-web"
 }

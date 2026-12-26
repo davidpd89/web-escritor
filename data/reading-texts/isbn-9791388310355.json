@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis quiere tener la edad de su nieto Miguel y, tras una noche de magia, pasa a llamarse Sito. Las 152 páginas lo siguen con los amigos de Miguel, su afición por la pintura y Rosa.",
+      "texto": "Lectores de 10 a 14 años ante un abuelo que amanece con la edad de su nieto Miguel. María del Carmen Mestre convierte a Luis en Sito, obligado a adaptarse a amigos nuevos y a una vida escolar distinta. Su afición por la pintura lo lleva hasta Rosa, que cambia su destino.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento cincuenta y dos páginas en tapa blanda de 14 por 20 centímetros, ilustradas por JinJoy. La edad indicada va de 10 a 14 años, aunque Amazon lo clasifica de 9 a 12 en desarrollo personal y social. Es novela para leer seguida, no álbum breve.",
+      "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "edad_recomendada",
         "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manuel y sus amigas, las letras mágicas: 0 (La casita esdrújula), de Manuel Urdiales García, parte de un baúl con letras mágicas. Aquí la magia cambia la edad de Luis y lo convierte en Sito junto a Miguel.",
+      "texto": "El Lightstick Mágico mezcla música, magia y K-pop para salvar el mundo en clave middle-grade. El lago de los cisnes adapta un ballet célebre para peques. Aquí la magia es doméstica: un deseo nocturno rejuvenece al abuelo y lo mete entre amigos de Miguel.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388537271"
+        "isbn-9791387948276",
+        "isbn-9781806072842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a09f9c1db1b216b",
+  "encargo": 2,
+  "fuente_hash": "8fca97739eba9c29",
   "origen": "meta-web"
 }

@@ -4,48 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heredera de fuego se dirige a lectores juveniles interesados en la fantasía y en seguir una serie de libros relacionados. El título lo identifica como el n.º 3 de Trono de cristal, por lo que responde menos a quien busca una lectura independiente o ajena al género fantástico.",
+      "texto": "El tercer tomo de Trono de cristal envía a Celaena Sardothien más allá del mar, a Wendlyn. Quien siga la saga verá a Chaol arriesgar su futuro al sacarla de la corte del rey.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Celaena busca en Wendlyn respuestas para destruir al rey que asesinó a su mejor amiga. Mientras tanto, una amenaza se prepara para asaltar los cielos y puede volverla contra sus seres queridos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Heredera de fuego se presenta en una edición especial limitada hasta fin de existencias, publicada por Editorial Hidra. El volumen contiene 576 páginas en castellano y está encuadernado en tapa dura. Su ISBN es 9788410163645, que permite identificar esta edición concreta.",
+      "texto": "Cantos pintados a color marcan esta edición especial limitada en tapa dura, hasta fin de existencias. Es el tomo 3 de Trono de cristal y suma 576 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "edicion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible de Heredera de fuego es la tapa dura, con 576 páginas reunidas en un volumen físico. Este formato permite conservar la edición especial limitada en una colección y utilizarla como regalo, aunque ocupa más espacio que una edición digital.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "saga_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Heredera de fuego puede compararse con Corona de medianoche (EDICIÓN ESPECIAL LIMITADA): Edición limitada hasta fin de existencias: 2 (Trono de cristal), también de Sarah J. Maas. Ambas pertenecen a Trono de cristal y comparten el tratamiento de edición limitada; sus títulos las identifican como entregas distintas de la serie.",
+      "texto": "Corona de medianoche mantiene a Celaena como campeona del rey, atrapada en intrigas y misterios del castillo de cristal. Una corte de alas y ruina cambia de saga y de protagonista, con un juego de engaño y una guerra por el poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410163638"
+        "isbn-9788410163638",
+        "isbn-9788408328582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f3b7b1314588df2",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cbc55c6b3c3e09c2",
+  "origen": "meta-web"
 }

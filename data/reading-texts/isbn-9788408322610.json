@@ -3,33 +3,47 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Cantos decorados y estuche definen esta edición limitada de Austral Editorial del 2026-06-03. Incluye Ilíada y Odisea juntas en 960 páginas, frente a volúmenes sueltos de cada poema.",
+      "modulo": "para_quien",
+      "texto": "Quien lee Homero completo en un estuche tiene aquí Ilíada y Odisea con cantos decorados en 960 páginas. Cólera de Aquiles, persecución de gloria y regreso del héroe con digresiones se leen en traducción de Luis Segalá como dos caras de la cultura occidental.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Ilíada avanza inexorable hacia el desenlace de una cólera; la Odisea digresa entre cuentos y leyendas. Guerra, gloria, esclavitud y gozo narrativo conviven en hexámetros de cohesión distinta.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "El estuche limitado reúne 960 páginas en tapa dura con acabados de lujo y cantos decorados. La traducción de Luis Segalá unifica ambos poemas para guardarlos como piezas de biblioteca.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Odisea. Edición limitada con cantos decorados comparte cantos decorados, pero contiene solo Odisea. Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) también junta ambos, en Ediciones Conmemorativas y no en este estuche de Austral Editorial.",
+      "texto": "Pack Homero ofrece los mismos poemas en bolsillo conmemorativo, más manejable para llevar. Este estuche cambia portabilidad por presencia: cantos decorados y dos volúmenes para conservar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408322108",
-        "isbn-9788427255982",
         "isbn-9788491058144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddff97c73d4b8ec2",
+  "encargo": 2,
+  "fuente_hash": "e6f6db624b955d3c",
   "origen": "meta-web"
 }

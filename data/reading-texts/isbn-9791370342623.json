@@ -4,34 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de viajes son el eje de Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles), una adaptación de Consuelo Delgado destinada al público infantil. Sus 96 páginas ofrecen una extensión contenida para acercarse a un clásico juvenil. Por su orientación aventurera, encaja menos con quien busca relatos centrados en el romance o el terror.",
+      "texto": "Niños desde 10 años que disfrutan carreras contra el reloj siguen a Phileas Fogg y Passepartout desde el Londres de 1872. La apuesta pone en juego toda su fortuna por dar la vuelta en ochenta días.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como clásico juvenil ilustrado por Valeria Vento, en 96 páginas de tapa dura grande. La cuenta atrás de los ochenta días permite leer por etapas del viaje y comentar plazos.",
+      "evidencias": [
+        "otros_papeles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles) se presenta en tapa dura, con 96 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca infantil y utilizarlo para lecturas repetidas. Su extensión también facilita repartir la lectura en sesiones breves.",
+      "modulo": "edad_y_formato",
+      "texto": "Apuesta, fortuna en juego y carrera frenética encajan desde 10 años en esta versión breve. Son 96 páginas ilustradas, lejos de una edición íntegra larga para adultos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - La isla misteriosa (Nuevos clásicos juveniles) comparte con este libro la orientación aventurera y la adaptación de Consuelo Delgado. La diferencia está en el tipo de aventura anunciado: una isla misteriosa frente a una vuelta al mundo. Ambos pertenecen a la colección Nuevos clásicos juveniles.",
+      "texto": "Susaeta - La isla misteriosa (Nuevos clásicos juveniles) deja a cinco hombres y un perro reconstruyendo civilización tras naufragar. La vuelta al mundo en 80 días se mueve en cambio sin parar, contra el reloj y por una apuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370342616"
@@ -40,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3afe3d6b7ec6743e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "36a020fc2ed27dce",
+  "origen": "meta-web"
 }

@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El eco de mis muertes (SIN COLECCION) encaja con lectores de poesía que buscan a Alejandra Pizarnik en formato muy breve de 16 páginas. Con esa extensión se lee en una pausa, no para quien busque novela extensa o biografía larga.",
+      "texto": "Los fragmentos de Aproximaciones interesan a lectores de Alejandra Pizarnik que quieran explorar su poesía mediante imágenes. Santiago Caruso interpreta visualmente los versos escritos entre 1956 y 1958, centrados en el tránsito hacia la muerte y la relación entre palabra y cuerpo. El formato desplegable convierte la lectura en una experiencia visual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El eco de mis muertes (SIN COLECCION) circula en tapa blanda de 16 páginas. Ese cuadernillo se guarda en cualquier bolso y sirve como regalo pequeño; no figura en estos datos en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La selección poética de Pizarnik se organiza alrededor de imágenes de tránsito, desaparición y transformación del lenguaje en materia corporal. Las pinturas de Santiago Caruso desarrollan esas asociaciones mediante una interpretación gráfica. El libro desplegable relaciona fragmentos de Aproximaciones con una representación visual de la muerte.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En esta noche, en este mundo (Poesía portátil), de Alejandra Pizarnik, comparte autora y familia de poesía con El eco de mis muertes (SIN COLECCION). En esta noche, en este mundo (Poesía portátil) pertenece a una colección portátil y El eco de mis muertes (SIN COLECCION) es un cuaderno breve del catálogo.",
+      "texto": "En esta noche, en este mundo reúne una selección de poemas de Pizarnik para una lectura centrada en sus versos, mientras El eco de mis muertes incorpora las pinturas de Santiago Caruso. Poesía completa ofrece un recorrido más amplio por la producción lírica de la autora, sin limitarse a los fragmentos de Aproximaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788439733423"
+        "isbn-9788439733423",
+        "isbn-9788426424693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c17381123b64766",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ffaca7609e9469b",
+  "origen": "copilot-web"
 }

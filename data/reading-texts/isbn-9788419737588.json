@@ -4,27 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa gráfica vinculada a las biografías y las memorias. La combinación de estos ámbitos lo aleja de las preferencias de quienes buscan exclusivamente ficción narrativa en prosa.",
+      "texto": "Interesa a lectores de novela gráfica sobre duelo y fútbol que siguen una fotografía de penalti. Manuel Marsol usa películas, canción legendaria y fallo de Roberto Baggio en Mundial 94.",
       "evidencias": [
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para sus 352 páginas. Es un formato orientado a conservar el volumen en la biblioteca personal, proteger sus cubiertas durante las relecturas o entregarlo como regalo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Una fotografía detiene penalti, portero a contrapié y balón en el aire, pero quien chuta ha muerto y no se sabe si fue gol. Manuel Marsol sigue esa estela con películas, una canción legendaria y fallo de Roberto Baggio en final del Mundial 94. La pregunta infantil es si ser querido sigue vivo en el misterio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cielo en casa (MISCELANEA) y Historia de un gato: El nuevo libro de Laura Agustí (Lumen Gráfica) coinciden en su proximidad a la narrativa gráfica. La obra de Laura Agustí anuncia desde su título una historia centrada en un gato, mientras que la de Manuel Marsol se sitúa también en el ámbito de las biografías y las memorias.",
+      "texto": "Historia de un gato presenta nuevo libro de Laura Agustí elogiado por sentido único de la estética, en clave íntima animal. Bocuse novela a Paul Bocuse, creador de Nouvelle Cuisine, como leyenda culinaria en su centenario. El cielo en casa usa penalti fotografiado y Baggio para hablar de duelo, no de biografía cerrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426410542"
@@ -33,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31b5be1f912b8c55",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b5df8169356b279a",
+  "origen": "meta-web"
 }

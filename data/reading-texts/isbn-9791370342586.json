@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - Ana Frank (Nuevos clásicos juveniles) está pensado para lectores jóvenes que buscan una aproximación breve de 96 páginas. Rebeca Equipo Susaeta Vélez firma esta edición en castellano publicada por Susaeta Ediciones.",
+      "texto": "Desde los 10 años, este libro acerca la vida de Ana Frank y el diario que escribió mientras permanecía escondida de los nazis. Interesa a lectores infantiles que comienzan a conocer la persecución de los judíos durante el siglo XX. La historia permite relacionar una experiencia personal con un episodio de violencia histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta Ediciones ofrece Susaeta - Ana Frank (Nuevos clásicos juveniles) en tapa dura, con 96 páginas en castellano. El catálogo registra Tapa dura · Susaeta Ediciones como único formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 10 años y el volumen tiene 96 páginas ilustradas por Marina Ruiz. Su extensión permite introducir la biografía de Ana Frank sin abordar directamente un texto histórico largo. La persecución nazi y la necesidad de vivir escondida son los contenidos que requieren mayor acompañamiento durante la lectura.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "formatos_disponibles"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ocho mujeres que cambiaron el mundo también presenta figuras femeninas reales, pero reúne trayectorias de distintos ámbitos. Ana Frank concentra la atención en una niña cuya escritura quedó vinculada a la persecución nazi. Thomas Edison: la revolución de la luz comparte el enfoque biográfico para jóvenes, aunque aborda una vida relacionada con los avances científicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370345785",
+        "isbn-9781087644523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e866bd6351dbeb8b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "dfbd409a67df937a",
+  "origen": "copilot-web"
 }

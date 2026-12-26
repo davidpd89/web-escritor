@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias de animalitos para pequeños lectores - Tomo I abre la serie de Rubin Editorial antes de Historias de animalitos para pequeños lectores - Tomo II. Meteorito lo incluye en infantil y Amazon en animales y mascotas sin indicar edad, con 324 páginas en tapa blanda y Kindle, una extensión larga para pequeños lectores.",
+      "texto": "De 6 a 12 años, atrae a lectores que piden piezas breves y autónomas sobre fauna, viajes y amistad. Rubin Editorial agrupa en este primer tomo parte de una antología de 136 cuentos repartidos en dos entregas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial",
-        "sinopsis_editorial",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como repertorio de un cuento por noche o para alternar lectura compartida y solitaria en distintos momentos del curso. Al ir dividido en piezas cortas, permite retomar el libro sin perder el hilo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado de 6 a 12 años, alcanza 324 páginas en rústica de 630 g y 19.99 × 19.99 cm, publicado el 10 de diciembre de 2026 con edición Kindle. Su densidad exige tratarlo como fondo de estantería más que como álbum ligero.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historias de animalitos para pequeños lectores - Tomo II continúa la misma serie de Rubin Editorial con Tomo II. El miedo también juega, también de Rubin Editorial, cambia los animalitos por el miedo.",
+      "texto": "Continúa de forma natural en Historias de animalitos para pequeños lectores - Tomo II con el mismo reparto de relatos breves sobre fauna. Frente a Anatomía del miedo, cambia el registro macabro por travesuras y vínculos de cuidado.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786316730534",
-        "isbn-9786316730657"
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e565d89050e1e6c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "42f32ed131ca311a",
+  "origen": "gemini-web"
 }

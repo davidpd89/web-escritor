@@ -1,47 +1,40 @@
 {
   "id": "isbn-9791387934132",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Nueva York (VIAJES) de Natasha Penot y quiere una guía en castellano de 290 páginas sobre la ciudad. Quien no esté interesado en viajes encontrará poco que le retenga.",
+      "texto": "Para amantes de Nueva York a partir de 18 años que quieren recorrerla en fotografías y no con una guía de bolsillo. El tomo suma 290 páginas, tapa dura y más de 300 imágenes contemporáneas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nueva York (VIAJES) de Natasha Penot está en Tapa dura, 290 páginas, edición Tapa dura · Cinco Tintas en castellano. La tapa dura resiste el uso como libro de consulta y protege el ejemplar en desplazamientos. Publicación editorial: 2026-09-21.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque va del bullicio de Times Square a Central Park y al encanto bohemio de Brooklyn. Arquitectura, arte, moda, música, cafeterías y mercados muestran pluralidad cultural, resiliencia y diversidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Costa amalfitana (VIAJES) es de la misma autora, Natasha Penot, y comparte colección y temática de destinos, pero cambia Nueva York por la costa italiana. Japón (VIAJES) también es de Natasha Penot y mantiene el planteamiento de guía de viaje, con distinto ámbito geográfico.",
+      "texto": "Japón (VIAJES) mantiene el formato fotográfico pero cambia barrios por templos, bosques y estaciones. Nueva York de cerca 10 se orienta a paseos, mercados y restaurantes de barrio para moverse por la ciudad.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387934156",
-        "isbn-9791387934149"
+        "isbn-9791387934149",
+        "isbn-9788408330295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cdd266cc428820a",
+  "encargo": 2,
+  "fuente_hash": "09551f7d7d0fd8b2",
   "origen": "meta-web"
 }

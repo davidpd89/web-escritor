@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9783662741955",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Los métodos numéricos se explican aquí para estudiantes universitarios de matemáticas, física, informática e ingeniería. El manual separa las técnicas de álgebra lineal y análisis matemático, y desarrolla conceptos como estabilidad, precisión y robustez. Incluye ejemplos programados en Python y materiales interactivos de Jupyter.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La versión española corresponde a la segunda edición alemana de Einführung in die Numerische Mathematik, publicada por Springer en 2024. Dandy Rueda Castillo y Stefan Frei firman la traducción. El volumen conserva el enfoque teórico y aplicado, con demostraciones detalladas, ejemplos en Python y cuadernos interactivos disponibles en GitHub.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La precisión, la eficiencia, la robustez y la estabilidad se estudian como propiedades diferentes de los algoritmos numéricos. Thomas Richter, Henry Von Wahl y Thomas Wick combinan fundamentos matemáticos con implementaciones en Python. También incorporan aplicaciones de modelización relacionadas con el aprendizaje automático y las redes neuronales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fundamentos del aprendizaje automático y Introducción a la matemática numérica comparten el estudio matemático de los algoritmos. Lucien Sina se ocupa de cómo generalizar predicciones a partir de datos limitados; Richter, Von Wahl y Wick desarrollan métodos de cálculo y sus propiedades de precisión y estabilidad. El segundo incorpora ejemplos en Python y aplicaciones relacionadas con redes neuronales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9783565944484"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "encargo": 2,
+  "fuente_hash": "243efc3f9fffefac",
+  "origen": "copilot-web"
+}

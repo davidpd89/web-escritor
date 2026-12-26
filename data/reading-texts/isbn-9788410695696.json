@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que miren la granja como escenario encuentran aquí un Tira y escucha de Equipo Todolibro en castellano. Son 10 páginas en tapa dura de Todolibro, fechadas el 2026-06-22. El contenido nombrado es la granja, sin otro tema añadido en el título.",
+      "texto": "Pequeños desde 2 años que imitan animales tirarán lengüetas para oír a la vaca, el cerdo y la oveja. El libro de cartón con sonidos tiene 10 páginas para repetir cada granja sonora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La granja (Tira y escucha) queda en tapa dura de 10 páginas, en castellano, en la edición de Todolibro del 2026-06-22. Equipo Todolibro no lo ofrece en tapa blanda. Kindle y audiolibro tampoco figuran entre los formatos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada lengüeta se tira y suena el animal de la granja dibujado en la página. Vaca, cerdo y oveja se aprenden por gesto, imagen y sonido, en orden libre.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cartón de 20 × 20 cm y 10 páginas, recomendado desde 2 años, soporta tirones y babas de lectura en el suelo. Animales de granja muy reconocibles ayudan a anticipar qué sonido viene.",
+      "evidencias": [
+        "medidas_y_peso",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mascotas (Tira y escucha), de Equipo Todolibro, comparte serie, firma y gesto de tirar y escuchar con La granja (Tira y escucha). La diferencia práctica es el escenario que se nombra, mascotas frente a granja. Ambos se presentan como títulos infantiles de la misma fórmula.",
+      "texto": "El bosque pone búho, zorro y ciervo tras lengüetas sonoras en cartón ilustrado. La granja se queda con vaca, cerdo y oveja, sonidos más imitables para desde 2 años.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788410695726"
+        "isbn-9788410695702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebddace8747d7c4e",
+  "encargo": 2,
+  "fuente_hash": "5fa2ae235cc71238",
   "origen": "meta-web"
 }

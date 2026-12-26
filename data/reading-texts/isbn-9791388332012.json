@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Felíx Teira Cubel escribe para quien quiere claves de lectura sobre Goya sin partir de una biografía extensa. Forma parte de una colección de divulgación dirigida por Javier Fernández López.",
+      "texto": "A lectores interesados en aproximaciones divulgativas firmadas por autores reconocibles les encaja dentro de una colección dirigida por Javier Fernández López. El proyecto defiende la escritura humana frente a enciclopedias anónimas o textos generados por máquinas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Goya es el centro y el enfoque es de comprensión, según anuncia el propio título. La colección se presenta como divulgación firmada por autores reconocibles, frente a textos anónimos o generados por máquinas.",
+      "texto": "Defiende la lectura pausada como freno a la brusquedad de las redes sociales y a la automatización textual. Parte de la postura de Comuniter S.l., Editorial sobre la responsabilidad de quien firma.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Comuniter S.l., Editorial lo edita en tapa blanda con 154 páginas. Esa extensión breve define la presentación disponible de Goya, claves para comprender a un genio.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la mirada sobre la mediación tecnológica de Cine por Dentro, aunque allí pesa el oficio audiovisual y la producción. Frente a Superficies vivas, desplaza el interés desde el paisaje medido hacia la divulgación de autor.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399335804",
+        "isbn-9791399213676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82eb63fa24e0391d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "53ff8a978dbf42d3",
+  "origen": "gemini-web"
 }

@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 298 páginas, El acantilado de cristal de Alberto Muriel Pina se sitúa en el terreno del misterio y el thriller. Llegó a librerías en castellano el 2026-10-02 a través de Platero CoolBooks.",
+      "texto": "Para lectores de thriller de grupo cerrado que disfrutan secretos entre amigos. Berto, Sara y seis acompañantes celebran una despedida en jet privado, un espacio de lujo que se vuelve trampa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero CoolBooks publica El acantilado de cristal en tapa blanda y reúne 298 páginas. Esta edición impresa concentra la disponibilidad registrada del libro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es 16 años y el contenido gira en torno a miedo, secretos y salir con vida del avión. El diario universitario de Sara Castillo añade una capa íntima y tierna frente al suspense.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los juegos de la celebración rompen la confianza y obligan a cada pasajero a ocultar o revelar su pasado. La respuesta puede estar dieciocho años atrás, en decisiones que el tiempo no borró.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El robo del galileo acompaña a El acantilado de cristal en el catálogo como referencia de misterio, mientras que El puzle de cristal: 2 comparte el eco de cristal en el título. Frente a una entrega numerada como El puzle de cristal: 2, este volumen de Platero CoolBooks se presenta sin numeración de serie en su cabecera.",
+      "texto": "Intriga en Estambul ofrece misterio cozy en los años veinte con Jane Wunderly, tono más ligero. La abadía de hielo pone a una guía ante su primer grupo en La Rioja; aquí el encierro es aéreo y entre íntimos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388290817",
-        "isbn-9788408205692"
+        "isbn-9791387664961",
+        "isbn-9791387629878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a51948f33a9cd7dc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e36a0735b325b4ac",
+  "origen": "meta-web"
 }

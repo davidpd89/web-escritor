@@ -4,54 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los misterios con rivalidad entre autores y de reconstruir una historia poco a poco. Quien busque un romance sin investigación o una novela sin estructura diaria encontrará otra propuesta.",
+      "texto": "Desde los 16 años, Crimen antes de Navidad interesa a lectores juveniles de misterio con una estructura de calendario. Ally Carter propone reconstruir un crimen mediante una nueva ventana cada día de diciembre. La rivalidad entre Maggie Chase, escritora de misterio, y Ethan Wyatt, autor de thrillers, introduce una relación conflictiva entre dos profesionales del género.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada es a partir de 16 años. La trama gira en torno a resolver un crimen antes de Navidad, con la tensión propia de una investigación y la rivalidad entre Maggie Chase y Ethan Wyatt. Quien prefiera una lectura navideña sin delito ni enfrentamiento entre autores encontrará aquí otro tono.",
+      "texto": "A partir de 16 años, la lectura gira alrededor de un crimen que debe resolverse antes de Navidad. La estructura de ventanas diarias dosifica la información y mantiene la incertidumbre sobre el caso. La tensión entre Maggie Chase y Ethan Wyatt añade enfrentamientos personales a una historia cuyo elemento potencialmente delicado es la investigación criminal.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Crimen antes de Navidad, de Ally Carter, propone una lectura por entregas durante diciembre que avanza hasta esclarecer el delito. La historia enfrenta a Maggie Chase y a Ethan Wyatt, dos autores de misterio y thriller con una relación tirante.",
-      "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Crossbooks viene en rústica con solapas y suma 480 páginas, así que acompaña la lectura diaria durante diciembre y permite señalar cada entrega. En Kindle, el mismo texto se lleva entero en el móvil para seguir la historia fuera de casa. Quien lo quiera para regalo o para releerlo encontrará más cuerpo en la edición en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Maggie Chase y Ethan Wyatt son escritores de misterio con una relación marcada por el desprecio de ella y la indiferencia de él. La novela utiliza esa rivalidad como punto de partida para una investigación criminal. Su presentación en ventanas diarias permite reconstruir los acontecimientos de forma progresiva y vincula la resolución del caso con la llegada de Navidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ladrona con clase (Ficción Young Adult), de Ally Carter, comparte autora y público joven, aunque su eje no es un crimen por resolver en diciembre. Frente a ese título, Crimen antes de Navidad, de Ally Carter, ordena la lectura por días y enfrenta a dos autores de misterio y thriller.",
+      "texto": "Ladrona con clase comparte con Crimen antes de Navidad la autoría de Ally Carter y su orientación hacia lectores juveniles de intriga. La nueva novela enfrenta a Maggie Chase y Ethan Wyatt, dos escritores rivales, dentro de un misterio que se reconstruye abriendo una ventana cada día de diciembre. La lectura combina la investigación criminal con una relación marcada por el desprecio y la indiferencia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788427200777"
@@ -60,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cafc6d171cbe77ef",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6f760edbaebb42a7",
+  "origen": "copilot-web"
 }

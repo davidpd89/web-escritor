@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mira, toca y encuentra. Perrito (Imagina), de ImageBooks, encaja con los primeros lectores que aún miran, tocan y buscan con las manos. Quien busque un cuento largo con texto seguido no encontrará aquí ese tipo de lectura.",
+      "texto": "Desde el nacimiento hasta los 3 años, propone una lectura acompañada para descubrir texturas, formas y colores. Las pequeñas búsquedas del perrito y las rimas ofrecen a las familias una actividad compartida antes de dormir o durante otros momentos tranquilos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para manos pequeñas y para el uso repetido. Sus 6 páginas lo hacen un volumen breve, fácil de manejar en la lectura compartida.",
+      "modulo": "como_se_utiliza",
+      "texto": "El adulto puede mover la marioneta de dedo mientras lee las rimas y acompaña al perrito en la búsqueda de los objetos desaparecidos. El bebé participa explorando las superficies y señalando los elementos que empieza a reconocer.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El volumen mide 13 centímetros de lado y contiene seis páginas que combinan fieltro y papel troquelado. Su extensión y sus elementos táctiles permiten realizar actividades breves adaptadas a la capacidad de atención de los menores de tres años.",
+      "evidencias": [
+        "medidas_y_peso",
         "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a ¡GUAU! ¡GUAUUU! Escucha a las mascotas (Imagina), de ImageBooks, comparte la serie, la autoría y el juego con los animales, pero aquel añade pestañas y efectos sonoros. Frente a Mini enigmas, de ImageBooks, coincide en la invitación a buscar, mientras que este último propone acertijos para resolver.",
+      "texto": "¡GUAU! ¡GUAUUU! Escucha a las mascotas también introduce a los pequeños en el reconocimiento de animales, aunque mediante pestañas que activan sonidos. Mira, toca y encuentra. Perrito centra la participación en las texturas, las búsquedas visuales y el movimiento de su marioneta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399150261",
-        "isbn-9791387708771"
+        "isbn-9791399150261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cf92fc144ef5f78",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2de2807faf88962a",
+  "origen": "chatgpt-web"
 }

@@ -4,46 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Sentido y sensibilidad (edición coleccionista) de Jane Austen, con 400 páginas y edición de Molino en tapa dura incluida en romance. No encaja con quien quiere narrativa contemporánea actual o con quien evita los clásicos extensos en formato físico.",
+      "texto": "Desde los 12 años, Sentido y sensibilidad interesa a lectores de romance clásico sobre dos maneras opuestas de afrontar el amor. Elinor y Marianne Dashwood deben rehacer su vida después de la muerte de su padre. Sus diferencias de carácter permiten examinar los riesgos de ocultar los sentimientos y de actuar sin medir sus consecuencias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 400 páginas en la edición de Molino. Ese acabado sostiene mejor el uso coleccionista y el regalo, y mantiene el bloque de texto sin depender de batería.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 12 años, la novela presenta duelo familiar, dificultades económicas y decepciones sentimentales. Marianne se implica en una relación con John Willoughby, cuya conducta resulta poco fiable, mientras Elinor reprime su propio sufrimiento. El conflicto refleja una sociedad donde las posibilidades de las mujeres dependen en gran medida del matrimonio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Elinor y Marianne Dashwood afrontan la pérdida de estabilidad familiar mediante actitudes sentimentales opuestas. Marianne expresa abiertamente sus emociones y Elinor intenta controlarlas para respetar las convenciones sociales. La novela examina cómo ambas respuestas pueden provocar sufrimiento dentro de un sistema matrimonial condicionado por la posición económica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Sentido y sensibilidad se publica en una edición coleccionista de tapa dura con traducción de Sara Abaunza Urionabarrenetxea y Ana María Rodríguez. Recupera el prólogo original de Austin Dobson y las ilustraciones de Hugh Thomson procedentes de la edición de 1896. El volumen reúne 400 páginas y acompaña el regreso cinematográfico del clásico en 2026.",
+      "evidencias": [
         "edicion",
-        "editorial"
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a «Emma», de Jane Austen, comparte autora, editorial Molino y encuadre en clásicos, pero cambia la historia y el reparto. Respecto a «Emma (Biblioteca Jane Austen)», ambos son de Jane Austen en romance, mientras Sentido y sensibilidad (edición coleccionista) ofrece otra trama con 400 páginas en tapa dura.",
+      "texto": "Estuche Jane Austen reúne Sentido y sensibilidad con Orgullo y prejuicio, dos novelas que examinan cómo las convenciones sociales condicionan el amor. Sentido y sensibilidad contrapone las respuestas emocionales de Elinor y Marianne ante la pérdida económica y sentimental. El estuche permite ampliar esa perspectiva con otra historia centrada en prejuicios y decisiones matrimoniales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9788408304982"
+        "isbn-9788491058304",
+        "isbn-9788408305200",
+        "isbn-9791370311353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d706db883992e9b7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "18d08e6a0fe58634",
+  "origen": "copilot-web"
 }

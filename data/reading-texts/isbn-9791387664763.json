@@ -4,52 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fauna asombrosa con troquelados presenta Animal, de Hélène Druvert, dentro de Libros para los que aman los libros. Sus 46 páginas y su clasificación infantil lo sitúan como álbum visual para mirar animales, no como cuento narrado.",
+      "texto": "A partir de 8 años, para niños que observan animales de cerca con solapas. Hélène Druvert va de insectos a gigantes de mares y tierra, con nacimientos, metamorfosis, esqueletos y caparazones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Troquelados para admirar una fauna asombrosa definen el uso visual de Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros). Hélène Druvert propone recorrer sus 46 páginas mirando a través de los recortes, dentro de una colección infantil de Ediciones Maeva.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Maeva presenta Animal en tapa dura con 46 páginas, en castellano. No consta Kindle ni tapa blanda entre los formatos disponibles para esta obra de Hélène Druvert en Libros para los que aman los libros.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Árboles (Libros para los que aman los libros) comparte colección Libros para los que aman los libros y observación de la naturaleza. Piotr Socha se centra en Árboles, frente a la fauna asombrosa con troquelados de Hélène Druvert.",
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Maeva lo presenta en tapa dura, traducido por Ana Belén Fletes Valera. Documental animado con troquelados permite ver comunicación, reproducción, camuflaje y supervivencia en 46 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edicion",
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se levanta solapa y se mira por troquelado para descubrir especie escondida en cada escena. Caza, defensa, seducción y comunicación se comparan entre criaturas habituales y fauna singular.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 8 años, 46 páginas en tapa dura con solapas y troquelados para mirar despacio. Formato de documental animado deja observar insectos y gigantes de mares y tierra, y comparar metamorfosis, caparazones, caza, camuflaje y comunicación.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El magnífico libro de los lobos sigue huellas de taigas heladas a desiertos. Dinosaurios guía por tiempo geológico y animales prehistóricos; Animal troquela fauna actual de insectos a gigantes marinos.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417108595"
+        "isbn-9791388306198",
+        "isbn-9788410849624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85ce723ef1dd6dfc",
+  "encargo": 2,
+  "fuente_hash": "b69c980f8cfc9088",
   "origen": "meta-web"
 }

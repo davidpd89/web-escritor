@@ -4,46 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joukje Akveld firma La pelota como libro de cartón infantil de 20 páginas en Editorial Kókinos. Su presentación lo vincula también a autoayuda, un dato que lo separa de un simple álbum de objetos.",
+      "texto": "De 2 a 4 años, La pelota interesa a niños que empiezan a reconocer emociones durante el juego compartido. Joukje Akveld utiliza una pelota que pasa de unas manos a otras para representar celos, orgullo y miedo. Las formas sencillas y los colores intensos permiten relacionar cada situación con un sentimiento reconocible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La pelota, de Joukje Akveld, se usa pasando las 20 páginas de un libro de cartón de Editorial Kókinos, ISBN 9791387686574. Su clasificación infantil y su vínculo editorial con autoayuda marcan una lectura breve centrada en el objeto que nombra el título. La edición en castellano lleva fecha 2026-10-14.",
+      "texto": "Las escenas sucesivas de La pelota permiten observar cómo cambia una emoción cuando el objeto pasa entre distintos personajes. Durante la lectura, se pueden identificar los gestos y colores asociados a la alegría, el enfado o la frustración. La secuencia visual facilita conversar sobre lo que ocurre cuando alguien comparte, pierde o recupera un juguete.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "isbn13",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y páginas de cartón definen las 20 páginas de La pelota en Editorial Kókinos. Joukje Akveld no consta en Kindle ni audiolibro; la experiencia queda en el objeto impreso.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 2 y los 4 años, La pelota ofrece 20 páginas ilustradas en formato cuadrado de 21 cm. Su estructura de escenas breves permite seguir el movimiento de un objeto y los sentimientos que provoca. La traducción de Sven Tuytens acompaña una propuesta visual basada en formas simples y contrastes de color.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emociones y La pelota ayudan a reconocer sentimientos durante la infancia mediante situaciones ilustradas. El primero organiza su contenido alrededor de 19 emociones diferentes. Joukje Akveld utiliza un único objeto que cambia de manos para mostrar celos, orgullo, miedo y frustración dentro de una secuencia de juego.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388410109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6db063fc16a8af9f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f09d3e7907742e5e",
+  "origen": "copilot-web"
 }

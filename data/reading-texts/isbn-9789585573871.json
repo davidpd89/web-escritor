@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Isaacs firma María Ed. Especial / Maria, una novela de romance recogida por Penguin Clásicos. Quien busque un clásico romántico en edición especial tiene aquí esa referencia concreta, con el nombre de María como centro del título.",
+      "texto": "Interesa a lectores de clásicos románticos hispanoamericanos que buscan el amor de Efraín y María entre naturaleza virgen y exuberante. Jorge Isaacs fue calificado por Rubén Darío como novela romántica por antonomasia en Hispanoamérica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "368 páginas componen la versión en tapa dura de Penguin Clásicos. También constan tapa blanda y audiolibro, de modo que puede leerse en cualquiera de las dos encuadernaciones impresas o escucharse.",
+      "modulo": "encaje_documentado",
+      "texto": "La epilepsia de María obliga a Efraín a viajar a Europa a estudiar medicina y regresar demasiado tarde. Emma, su hermana, revive con él los últimos momentos de María, fiel a amor y recuerdo.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cielo sobre el Kilimanjaro, de Anne Jacobs, sitúa romance en África Oriental a comienzos del siglo XX. Últimos días en Berlín, de Paloma Sánchez-Garnica, opone amor y esperanza a odio y furia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466389440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22159a64e3f90fef",
-  "origen": "meta-web"
+  "fuente_hash": "32c1d1ccf1b30358",
+  "origen": "meta-web",
+  "encargo": 2
 }

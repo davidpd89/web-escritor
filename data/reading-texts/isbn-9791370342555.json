@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canción de Navidad da título a este volumen infantil de Olga M. Yuste en Nuevos clásicos juveniles. Susaeta Ediciones lo sitúa en Fantasía e Infantil y juvenil, con 96 páginas.",
+      "texto": "Lectores desde 10 años entran en la Inglaterra victoriana de Charles Dickens y su Navidad transformadora. Pobreza conocida de niño y espíritu navideño se cuentan en 96 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "96 páginas en Tapa dura definen Susaeta - Canción de Navidad (Nuevos clásicos juveniles). Susaeta Ediciones indica 2026 como año de publicación de esta edición.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 10 años, tapa dura de 20 × 21 centímetros y 478 gramos, con 96 páginas ilustradas por Toni Rodríguez. La Inglaterra victoriana de Charles Dickens, con pobreza conocida de niño, se ofrece en versión juvenil de Nuevos clásicos juveniles. Es lectura navideña autónoma y cerrada en pocas sesiones.",
       "evidencias": [
+        "edad_recomendada",
+        "medidas_y_peso",
         "numero_paginas",
-        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - El cascanueces comparte autora, Olga M. Yuste, con Susaeta - Canción de Navidad (Nuevos clásicos juveniles). Ambos llevan Susaeta en el título, pero solo el segundo añade Nuevos clásicos juveniles entre paréntesis.",
+      "texto": "La Bella y la Bestia, de Olga M. Yuste, se queda en cuento clásico sin marco histórico concreto. Canción de Navidad sitúa en cambio la transformación del corazón en la Inglaterra victoriana de Dickens, marcada por la pobreza. Ambos son clásicos juveniles breves, pero uno pide entrar en época y contexto social.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791370340247"
+        "isbn-9788467729733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3a1b632033bfdbd",
+  "encargo": 2,
+  "fuente_hash": "dbee73f6885eabd8",
   "origen": "meta-web"
 }

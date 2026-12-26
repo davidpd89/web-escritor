@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía de aventuras con reliquias y rivalidades. Tomb Raider King nº 02, de SAN.G, sigue a Jooheon en una subasta secreta en Las Vegas. No encaja con quien busque una historia autoconclusiva, porque continúa la trama del primer número.",
+      "texto": "Lectores juveniles de manhwa de acción siguen el nº 02 de Tomb Raider King hasta Las Vegas. Jooheon compite en subasta secreta por reliquias poderosas contra postores ricos y el presidente Kwon.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "12 años marca la recomendación para una subasta secreta con archienemigo y reliquia de clase divina. La tensión viene de competir con ingenio y astucia, no de terror gráfico descrito.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tomb Raider King nº 02, de SAN.G, propone una aventura de fantasía con ingenio y astucia. El título lo identifica como el n.º 02, y su próximo destino es Las Vegas, donde aparecen poderosas reliquias en una subasta secreta. El conflicto central es competir con otros postores adinerados, incluido el presidente Kwon.",
+      "texto": "Igualar probabilidades frente a dinero exige astucia más que fuerza en Las Vegas. Una reliquia divina puede aparecer entre las poderosas, y Kwon convierte la puja en duelo personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de 320 páginas. Ese formato resulta cómodo para seguir la subasta y las escenas de acción sin depender de una pantalla. La edición es rústica con solapas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Tomb Raider King nº 01: 1 (Manhwa), de SAN.G y Yuns, esta segunda entrega traslada la acción a Las Vegas. El primer número presenta a Jooheon y el punto de partida, mientras este desarrolla la pugna por las reliquias. Para seguir la rivalidad con el presidente Kwon conviene leerlos en orden.",
+      "texto": "Tomb Raider King nº 01 presenta el webtoon de acción sobrenatural y a Jooheon desde el inicio. Lector omnisciente nº 06 sube peligro con nuevas reglas; aquí el escenario es una subasta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388101694",
         "isbn-9791387921958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3618c7b28c76373b",
+  "encargo": 2,
+  "fuente_hash": "bffed0b4b82a7aef",
   "origen": "meta-web"
 }

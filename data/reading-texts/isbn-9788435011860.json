@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea de Mercè Rodoreda en una lectura de 256 páginas. Quien prefiera tramas de época o relatos de género encontrará aquí otro tipo de libro.",
+      "texto": "Lectores de Rodoreda realista seguirán relaciones amorosas de Celia con soledad y nostalgia. Mundo interior femenino sostiene 256 páginas traducidas por Sergio Fernández Martínez.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 256 páginas resultan manejables para leer en casa y conservar. En Kindle, el mismo texto se lleva entero en el móvil para leer fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Novela realista posterior a técnica iniciada en La Plaza del Diamante, según presentación editorial. Relaciones amorosas de Celia, soledad y nostalgia caracterizan personaje central y mundo interior femenino.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Viajes y flores (Edhasa Literaria), también de Mercè Rodoreda, por lo que quien conoce su voz encontrará aquí la misma firma. La calle de las Camelias (Edhasa Literaria) se presenta como una obra independiente dentro de la misma colección.",
+      "texto": "Viajes y flores usa viajes imaginarios y flores inventadas en madurez literaria de Rodoreda. La calle de las Camelias mantiene realismo y relaciones de Celia con soledad nostálgica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788435011853"
@@ -35,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50a5a785f7d0d655",
+  "encargo": 2,
+  "fuente_hash": "efab814e03312d34",
   "origen": "meta-web"
 }

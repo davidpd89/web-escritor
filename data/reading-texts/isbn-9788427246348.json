@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, esta presentación de la novela de Jane Austen se destina a jóvenes interesados en los clásicos románticos. Sus 432 páginas permiten anticipar la extensión de la lectura antes de comenzar.",
+      "texto": "El rechazo de Lizzy al matrimonio por interés interesa a lectores de romance clásico sobre las diferencias sociales. Su madre pretende casar a sus cinco hijas con hombres ricos, mientras ella defiende la elección sentimental. La relación con Darcy comienza marcada por la soberbia que Lizzy le atribuye y permite examinar cómo los prejuicios y las primeras impresiones condicionan el amor.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Las ilustraciones originales y el prólogo complementan el texto narrativo de Jane Austen en esta presentación para coleccionistas. Molino reúne estos contenidos en un volumen en castellano con encuadernación en tapa dura.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Orgullo y Prejuicio: 2 (Clásicos Universales) contiene la misma novela de Jane Austen en otra colección editorial. Lata Jane Austen (contiene: Orgullo y prejuicio | Emma | Sentido y sensibilidad) amplía la selección con otras novelas de la autora, mientras que la presentación de Molino contiene una única obra.",
+      "modulo": "encaje_documentado",
+      "texto": "La familia Bennet considera el matrimonio una vía para asegurar el futuro económico de sus hijas. Lizzy cuestiona esa prioridad y rechaza inicialmente a Mr. Darcy por su comportamiento. La novela desarrolla el conflicto mediante los juicios que ambos personajes forman sobre el otro y la tensión entre las expectativas familiares y la elección sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El 250 aniversario del nacimiento de Jane Austen sirve de marco a esta edición coleccionista de Molino. Incluye un prólogo de George Saintsbury y las ilustraciones realizadas por Hugh Thomson para la edición de 1894. Estos materiales históricos acompañan el texto en un volumen de tapa dura de 432 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "editorial",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Jane Austen reúne Orgullo y prejuicio con Sentido y sensibilidad, de modo que permite comparar dos historias sobre las expectativas matrimoniales. Esta edición coleccionista se concentra únicamente en la relación entre Lizzy y Mr. Darcy. Su diferencia está en los materiales complementarios: el prólogo de George Saintsbury y las ilustraciones de Hugh Thomson.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256750",
+        "isbn-9788491058304",
         "isbn-9788491057345",
-        "isbn-9788491058229",
-        "isbn-9788466246187"
+        "isbn-9788408305200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17222a1afc910c03",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1ea1c39b4f47e8ce",
+  "origen": "copilot-web"
 }

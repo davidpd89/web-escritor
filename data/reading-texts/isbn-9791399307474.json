@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la serie de Rosa y Rosalino y buscan un cuento de verano con la caracola Lola y el gato Rosalino. No encaja con quien busca una novela juvenil extensa, porque son 28 páginas en tapa blanda de Valcar Ediciones.",
+      "texto": "Para pequeños de 2 a 4 años que sienten curiosidad por las conchas y los animales que encuentran en la playa. La historia de Lola, una cangrejita ermitaña que necesita cambiar de refugio conforme crece, introduce el respeto por la fauna marina y su entorno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 28 páginas de Rosa, la caracola Lola y el gato Rosalino: Un cuento de verano de Rosa y Rosalino: 7 funcionan para leer en voz alta y pasar páginas con niños. En Kindle se lleva en el móvil para tenerlo a mano en vacaciones.",
+      "modulo": "como_se_utiliza",
+      "texto": "Buscar a Lola entre las conchas ilustradas permite convertir la lectura en una actividad de observación. Las familias también pueden repetir la canción sobre la protección solar y comparar los tamaños de las caracolas para identificar cuál resulta adecuada para el animal.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El paisaje costero se representa mediante ilustraciones a doble página que muestran el pueblo, las rocas y el mar. Sus 28 páginas de papel, encuadernadas en tapa blanda, permiten compartir una historia breve durante las vacaciones con niños que todavía no leen solos.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rosa, la mariposa Mimosa y el gato Rosalino propone otro acercamiento infantil a la naturaleza mediante una aventura primaveral. El cuento de Lola traslada los descubrimientos al verano y aborda un problema medioambiental concreto: la presencia de residuos plásticos en la playa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399307467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01a86eb3be4578fb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "16d4f0e14823ae7c",
+  "origen": "chatgpt-web"
 }

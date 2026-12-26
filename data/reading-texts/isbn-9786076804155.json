@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Cepeda Juárez firma Aún hay tiempo, clasificado por la editorial en relatos y ubicado en Novela > Contemporánea y literaria > Literatura mundial. Son 175 páginas en tapa blanda, publicadas el 29 de noviembre de 2026, una extensión contenida junto a Cuando tiemble la Tierra, del mismo autor en el catálogo.",
+      "texto": "Novela de raíz poética para lectores de pérdida, errores y segundas elecciones. Fernando Cepeda Juárez entrelaza narrativa y simbolismo con fuego, niebla, caminos y estaciones. Sus personajes afrontan lo hecho y lo que dejaron de hacer cuando aún podían elegir, entre recuerdos, encuentros y silencios.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los personajes afrontan lo hecho y también lo que dejaron de hacer pudiendo elegir. El pasado permanece, pero no decide necesariamente el final si queda capacidad de reconstruirse.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando tiemble la Tierra comparte autor, Fernando Cepeda Juárez, con Aún hay tiempo. Antología del recuerdo: versión prosa también es suya, mientras que Aún hay tiempo consta en la ficha como relatos y con 175 páginas.",
+      "texto": "Antología del recuerdo: versión prosa revisita textos antiguos desde otra mirada. Laura y Elena: La elección parte de una pérdida, frente a encuentros, silencios y estaciones simbólicas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786076805534",
         "isbn-9786076803820",
-        "isbn-9786076804339"
+        "isbn-9786076805534",
+        "isbn-9786076803943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9c798e652908635",
+  "encargo": 2,
+  "fuente_hash": "3c18b26f76697373",
   "origen": "meta-web"
 }

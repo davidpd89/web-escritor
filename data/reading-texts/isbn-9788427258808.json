@@ -4,34 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan del romance deportivo y de las relaciones sentimentales nacidas de la rivalidad. Encaja menos con quienes prefieren historias amorosas sin competición o novelas deportivas en las que el rendimiento del equipo sea el único centro de interés.",
+      "texto": "Sin reglas abre la serie Game On y está recomendado desde los 16 años. La rivalidad entre Vega Torres y Álex Llorente, capitanes del Atlántida BCN, ofrece un romance deportivo construido sobre la competición y la dificultad de colaborar. Interesa a lectores de historias sentimentales entre personajes enfrentados.",
       "evidencias": [
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, Sin reglas desarrolla la atracción entre dos deportistas que compiten por mantener su liderazgo. La tensión procede de sus enfrentamientos y de la obligación de entrenar juntos tras una mala temporada. El conflicto sentimental se combina con competitividad y dificultades para confiar.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un romance juvenil entre dos rivales deportivos obligados a colaborar. Vega Torres y Álex Llorente comparten responsabilidades de liderazgo, pero sus respectivos caracteres dificultan la cooperación durante los entrenamientos conjuntos. El conflicto sentimental nace de la necesidad de confiar en alguien a quien consideran un competidor.",
+      "texto": "El Atlántida BCN reúne a sus equipos masculino y femenino después de una temporada problemática. Ese cambio obliga a Vega y Álex a colaborar pese a su rivalidad como capitanes. La novela utiliza el entrenamiento compartido para desarrollar un romance basado en el enfrentamiento inicial y la confianza progresiva.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Molino en tapa blanda tiene 256 páginas. Su extensión permite repartir la novela en varias sesiones de lectura sin manejar un volumen especialmente grueso. La encuadernación flexible facilita llevar el ejemplar en la mochila para leer fuera de casa.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Vecinos en prácticas (Romántica), también de Cristina Prieto Solano, comparte el interés por las relaciones sentimentales entre personajes cercanos. En esta obra, el conflicto surge al entrenar juntos dos capitanes rivales, mientras que Vecinos en prácticas (Romántica) aborda la convivencia con un amigo del que la protagonista está enamorada en secreto.",
+      "texto": "Vecinos en prácticas comparte con Sin reglas el interés por las relaciones románticas que parten de una situación complicada. En la primera, la convivencia universitaria y un enamoramiento secreto sostienen el conflicto; en Sin reglas, la rivalidad deportiva entre Vega y Álex convierte la colaboración obligatoria en el origen de la tensión.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -42,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddb67f7ea87a708f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d805dde20f8b06c1",
+  "origen": "copilot-web",
+  "encargo": 2
 }

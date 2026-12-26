@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La abadía de Northanger, de Jane Austen, pertenece a los clásicos de narrativa y presenta una vinculación editorial adicional con el terror. El título sitúa una abadía concreta como referencia de la obra. Esta combinación permite identificarla como una lectura clásica relacionada también con elementos propios del terror.",
+      "texto": "Las sospechas de Catherine Morland sobre una abadía convierten La abadía de Northanger en una historia romántica con humor gótico. Interesa a lectores de clásicos que disfrutan de protagonistas imaginativas y malentendidos sociales. La afición de Catherine a las novelas góticas influye en su interpretación de los acontecimientos durante su estancia en la residencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La abadía de Northanger se ofrece en tapa dura y Kindle. La edición impresa de Austral Editorial tiene 352 páginas en castellano y está fechada el 2024-10-16. Kindle constituye la alternativa digital incluida entre los formatos de esta obra de Jane Austen.",
+      "modulo": "encaje_documentado",
+      "texto": "Catherine Morland, de diecisiete años, conoce a Henry Tilney durante su estancia en Bath. El padre de él cree equivocadamente que la joven posee una fortuna y la invita a Northanger. Allí, las lecturas góticas de Catherine alimentan sospechas sobre secretos familiares. La novela combina el interés romántico con una crítica de las apariencias y de la imaginación aplicada a la realidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emma también presenta una protagonista cuyas interpretaciones de los demás provocan conflictos, aunque sus errores nacen de intentar organizar parejas. La abadía de Northanger traslada los malentendidos a una residencia donde Catherine imagina secretos inspirados por novelas góticas. Ambas historias utilizan el humor para examinar cómo las expectativas personales deforman la percepción de otras personas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387877347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e91b65c8c57a98cd",
+  "encargo": 2,
+  "fuente_hash": "07cf26cd5f0d87f7",
   "origen": "copilot-web"
 }

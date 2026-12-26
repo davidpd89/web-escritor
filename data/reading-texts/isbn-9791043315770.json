@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tsubasa y sus amigos ya están en secundaria y aspiran a un tercer título nacional consecutivo con el instituto Nankatsu. El manga shônen de Yoichi Takahashi se lee como fútbol escolar por torneos.",
+      "texto": "A partir de 10 años, este manga de 144 páginas en tapa dura sirve a seguidores de fútbol juvenil. Yoichi Takahashi sitúa a Tsubasa en secundaria ante el cruce con Otomo, con 266 g. Alcanzó el nº 909 en Fútbol el 25 de diciembre de 2026.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los 10 años, su tensión se concentra en la presión competitiva y el reencuentro con excompañeros. Sin violencia explícita, exige seguimiento de reglas y partidos encadenados.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El instituto Nankatsu, ya en secundaria, busca primero el torneo de la prefectura antes de pensar en un tercer título nacional seguido. El Otomo reúne a antiguos jugadores del Nankatsu SC, de modo que Tsubasa se mide con excompañeros en 144 páginas de manga shônen.",
+      "texto": "Plantea el paso previo a un tercer título nacional mediante una eliminatoria regional decisiva. El conflicto nace de medir al instituto Nankatsu frente a un rival integrado por antiguos jugadores del Nankatsu SC. Exige seguir la táctica de partido en partido.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitán Tsubasa, 1 (Shônen - Captain Tsubasa) y Capitán Tsubasa, 4 (Shônen - Captain Tsubasa) pertenecen a la misma serie de Yoichi Takahashi. Este tomo se distingue por el salto a secundaria y la fase previa de prefectura contra el Otomo.",
+      "texto": "Respecto a Capitán Tsubasa, 1, de Yoichi Takahashi, arranca ya en etapa de secundaria con la rivalidad asentada. Con Capitán Tsubasa, 3, mantiene el tono deportivo y cambia el tramo del campeonato.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791043309731",
-        "isbn-9791043309885"
+        "isbn-9791043309878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c498991b3b71800e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2aea8b4f6385d5e6",
+  "origen": "gemini-web"
 }

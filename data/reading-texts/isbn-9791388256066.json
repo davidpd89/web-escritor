@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil interesados en Filosofía que quieran conversar sobre expectativas de familia, amistades y maestros a partir de La patata y el sentido de la vida (Trampantojo). No encaja con quien busque una historia de aventuras al uso, porque Birte Müller plantea el dilema de salirse del plato y el papel asignado.",
+      "texto": "Niños de 3 a 11 años que sienten expectativas de familia, amistades y maestros miran a una patatita. Birte Müller pregunta qué pasa cuando una patata se sale del plato esperado.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura ilustrada por Birte Müller, con traducción de Christina Sánchez Krellenberg, para tramo amplio de 3 a 11 años. Puré, estofado o frita en olla y sartén dan imágenes concretas a una pregunta filosófica.",
+      "evidencias": [
+        "formatos_disponibles",
+        "otros_papeles",
+        "traduccion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El Cisne de Popper: 6 (Filonimal) y a El Perro de Diógenes: 5 (Filonimal) porque los tres pertenecen a Filosofía para infancia con animales que interrogan una idea. La patata y el sentido de la vida (Trampantojo) parte de expectativas cotidianas de familia y colegio, mientras que los de Alice Brière-Haquet plantean dudas clásicas con cisnes y perros.",
+      "texto": "El Perro de Diógenes pregunta si es mejor vida de rey o de perro en clave Filonimal. La patata y el sentido de la vida pregunta en cambio qué se espera de una patata y qué ocurre fuera del plato.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412994971",
         "isbn-9788412994957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18c35b0cf781bf06",
+  "encargo": 2,
+  "fuente_hash": "7b398e51c61932de",
   "origen": "meta-web"
 }

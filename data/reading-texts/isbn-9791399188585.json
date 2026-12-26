@@ -3,26 +3,37 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "contenido_y_uso",
-      "texto": "Reúne entradas en mayúscula para alimentos e ingredientes y en minúscula para recetas, con una primera parte que repasa Algunas palabras al lector. La selección atiende a lo más ameno y a recetas factibles hoy, y sirve para consultar, cocinar y leer como memorias gastronómicas.",
+      "modulo": "para_quien",
+      "texto": "Selección culinaria con humor y memoria de viaje: Alexandre Dumas reúne entradas sobre ingredientes y platos desde su curiosidad enciclopédica. Resulta útil para aficionados a la cocina que disfrutan de la digresión literaria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 220 páginas pesan poco y se abren bien en la encimera. En Tapa dura resiste mejor el uso frecuente y luce como regalo para quien colecciona libros de cocina de Gadir Editorial.",
+      "modulo": "contenido_y_uso",
+      "texto": "Abre con una breve historia de la cocina y distingue en el repertorio las voces en mayúscula de las recetas en minúscula. Sirve tanto para curiosear anécdotas como para adaptar elaboraciones francesas al fogón actual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Impresiones de Viaje... recoge crónicas de desplazamiento de Dumas, mientras Diccionario de cocina filtra ese bagaje a través de la mesa. El Conde de Montecristo privilegia la intriga novelesca sobre el apunte de despensa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021276650",
+        "isbn-9788417928926",
+        "isbn-9788413626703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4c890853d1d45dc",
-  "origen": "meta-web"
+  "fuente_hash": "3b5ce06cb08e59a6",
+  "origen": "gemini-web"
 }

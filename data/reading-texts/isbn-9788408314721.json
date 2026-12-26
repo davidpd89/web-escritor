@@ -4,27 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guía mágica presenta el mundo de Academia Unicornio en 48 páginas de fantasía infantil. Quien espere una novela de aventuras con una trama larga encontrará un formato distinto, el de guía.",
+      "texto": "Quien colecciona datos de Academia Unicornio tiene aquí su guía oficial en 48 páginas. Escuela, jinetes, compañeros mágicos y criaturas de Isla Unicornio se presentan para fans de Netflix.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas se consultan y se hojean con más resistencia al uso continuado. Kindle sirve para llevar la guía en un dispositivo sin cargar el libro físico.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. Bajo la luna de las hadas: Cuento comparte serie con Academia Unicornio. La guía mágica. Aquel se anuncia como cuento bajo la luna de las hadas; este se anuncia como guía mágica.",
+      "texto": "Academia Unicornio. Bajo la luna de las hadas cuenta una aventura de Isabel y Río con flores estelares. La guía mágica no narra una misión: ordena secretos y datos del mundo para consultar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408323822"
@@ -33,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1aa3282c87573e1b",
+  "encargo": 2,
+  "fuente_hash": "75d5cebaefc16fdd",
   "origen": "meta-web"
 }

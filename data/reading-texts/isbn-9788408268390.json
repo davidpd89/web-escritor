@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa juvenil que siguen la serie Bad Ash y quieren continuar con el volumen 3. No encaja con quien busca una historia autoconclusiva, porque el título lo identifica como el n.º 3 y forma parte de una saga.",
+      "texto": "Respira cierra la trilogía inicial de Bad Ash y ocupa el tercer puesto de una serie de seis entregas. Interesa a lectores que conocen las decisiones sentimentales de Ashley Bennet y Cameron Parker y quieren seguir su evolución. La separación obliga a ambos a afrontar sus errores antes de plantearse una posible reconciliación.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, libro de bolsillo de Booket, sus 496 páginas se llevan en la mochila y permiten subrayar y prestar. En Kindle, el mismo texto en castellano de Bad Ash 3. Respira (Novela) ocupa menos sitio y se lee entero en el móvil. Los dos formatos recogidos son Tapa blanda y Kindle para esta edición de Alina Not.",
+      "modulo": "encaje_documentado",
+      "texto": "La ruptura entre Ashley y Cameron convierte Respira en una historia sobre identidad y responsabilidad emocional. Ashley debe recuperar una autoestima que había subordinado a sus relaciones, mientras Cameron intenta asumir las consecuencias de su comportamiento. El romance queda condicionado por la necesidad de que ambos aprendan a relacionarse consigo mismos de otra manera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bad Ash 1. Saltan chispas (Ficción), de Alina Not, comparte autora y romance juvenil, pero aquel es el inicio de la serie. Frente a Bad Ash 2. Sin miedo (Novela), también de Alina Not, mantiene género, editorial Booket y tono de narrativa juvenil y es la entrega inmediatamente anterior a Respira.",
+      "texto": "Bad Ash 2. Sin miedo enfrenta a Ashley y Cameron con una elección entre amistad y amor, mientras Bad Ash 3. Respira muestra las consecuencias personales de esa decisión. La segunda entrega se centra en los vínculos que pueden perderse; la tercera desplaza la atención hacia la autoestima, la culpa y la posibilidad de recuperar una relación después de reconocer los propios errores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408243274",
         "isbn-9788408268383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ae64b1763667862",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "393d9683a2c3fb25",
+  "origen": "copilot-web"
 }

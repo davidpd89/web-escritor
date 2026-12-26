@@ -1,45 +1,39 @@
 {
   "id": "isbn-9791387644918",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mosso, de Luis Miguel González Cruz, es teatro en 134 páginas publicado por Uvedebe. La figura nombrada en el título concentra la pieza, sin subtítulo que amplíe el asunto. Quien lee obras teatrales breves en volumen tiene aquí esa extensión y ese único foco nominal.",
+      "texto": "El conflicto entre deber policial y deseo personal interesa a lectores de teatro psicológico y político. La relación entre Pep y Ágave introduce cuestiones de lealtad profesional, responsabilidad individual y las consecuencias de investigar el pasado de una persona cercana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Uvedebe publica El mosso en tapa blanda, con 134 páginas en castellano. No consta otra encuadernación para la obra de Luis Miguel González Cruz.",
+      "modulo": "encaje_documentado",
+      "texto": "La amnesia de Ágave convierte su identidad en el principal interrogante dramático. La investigación de sus vínculos con el FRAP introduce una dimensión política en la relación sentimental, sometida además a la intervención de distintos cuerpos policiales.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tábano, de Juan Manuel Brun, también se presenta con un título breve de una sola figura. El mosso, de Luis Miguel González Cruz, nombra a su personaje con el término mosso frente al tábano del otro.",
+      "texto": "Bodas de sangre comparte con El mosso el conflicto dramático entre los deseos íntimos y las obligaciones sociales. Federico García Lorca sitúa esa tensión alrededor de una celebración matrimonial, mientras la relación entre Pep y Ágave queda condicionada por una investigación policial y el pasado terrorista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388581014"
+        "isbn-9791388389054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6866990f384ea71",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4778b725ddadcdea",
+  "origen": "chatgpt-web"
 }

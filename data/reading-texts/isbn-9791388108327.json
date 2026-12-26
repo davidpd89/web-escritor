@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, Adversaria del villano se sitúa entre las lecturas juveniles que combinan fantasía y romance. Su autora, Hannah Nicole Maehrer, también cultiva la comedia romántica dentro de universos fantásticos.",
+      "texto": "Seguidoras de Evie Sage que ya pasaron por asistente, aprendiz y aliada llegan a adversaria. Una profecía apunta a Evie mientras compite con el rey Benedict por artefactos que paren la amenaza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada de 14 años, con traición necesaria, magia amenazada y reputación de malvada. Trystan se acerca más de lo profesional mientras Evie podría volverse amenaza para el reino.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Evie no recuerda candidatarse a adversaria, pero la magia de El Villano sigue eligiéndola. Su jefe actúa como héroe de otra historia justo cuando ella asume su era de villana.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aliada del villano (Romantasy) comparte con Adversaria del villano la combinación de fantasía y romance, con un componente de comedia expresamente identificado en la primera. Asistente del villano (edición especial limitada) añade referencias a los cuentos tradicionales y al humor de oficina dentro de la producción de Hannah Nicole Maehrer.",
+      "texto": "Aliada del villano se presenta como comedia romántica grumpy x sunshine en mundo de fantasía. Adversaria del villano sube la apuesta a profecía, artefactos y posible amenaza mayor para Rennedawn.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387739645",
-        "isbn-9791388108112"
+        "isbn-9791387739645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0851dbafcc008990",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3b8ab2dd9e973d17",
+  "origen": "meta-web"
 }

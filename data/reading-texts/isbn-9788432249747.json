@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Mendoza sitúa La intriga del funeral inconveniente en Biblioteca Breve, con la intriga y el funeral ya en el título. Seix Barral lo publica en castellano con 256 páginas, una extensión contenida para quien siga a Eduardo Mendoza en esa colección.",
+      "texto": "El regreso del detective sin nombre interesa a lectores de misterio humorístico y sátira criminal ambientada en Barcelona. Eduardo Mendoza convierte el despido de un periodista por una noticia funeraria en el comienzo de una investigación financiera. La novela recupera al investigador de El misterio de la cripta embrujada y combina engaños, suplantaciones y situaciones absurdas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ramoncito Valenzuela pierde su empleo tras publicar una breve noticia sobre un funeral aparentemente irrelevante. El incidente termina relacionado con operaciones financieras y una conspiración que involucra al detective sin nombre. La investigación avanza entre identidades falsas, delitos mal ejecutados y personajes interesados en impedir que se conozca la verdad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Seix Barral lo edita en tapa blanda con 256 páginas. También consta en Kindle y en audiolibro.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cómo cazar a tu asesino, de Bella Mackie, también pone un crimen en el título. La intriga del funeral inconveniente (Biblioteca Breve) lo firma Eduardo Mendoza y desplaza el reclamo al funeral.",
+      "texto": "La ciudad de los prodigios también retrata Barcelona mediante la sátira, pero sigue el ascenso económico y criminal de Onofre Bouvila entre 1888 y 1929. La intriga del funeral inconveniente concentra ese humor en una investigación detectivesca desencadenada por una noticia insignificante. Su estructura de misterio permite recorrer una red de engaños financieros y suplantaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410257382"
+        "isbn-9788432251344",
+        "isbn-9788432240669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cad8f3eb8011ca3e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "608fb9d8b9036938",
+  "origen": "copilot-web"
 }

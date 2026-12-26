@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wolfgang Korn sigue un forro polar rojo para explicar la gran globalización a lectores juveniles. El título lo identifica como el n.º 8 de Las Tres Edades / Nos Gusta Saber, publicado por Ediciones Siruela. Sus 144 páginas lo hacen una entrada breve a economía y política internacional desde un objeto cotidiano.",
+      "texto": "Desde los 12 años, es una lectura para jóvenes que quieran comprender cómo funciona el comercio internacional. Wolfgang Korn utiliza el recorrido de un forro polar rojo para explicar las conexiones entre producción, consumo y circulación de mercancías. El enfoque acerca la globalización a objetos presentes en la vida diaria.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Wolfgang Korn llega en Ediciones Siruela con tapa blanda y Kindle para La vuelta al mundo de un forro polar rojo. La referencia impresa, de 144 páginas en castellano, pertenece a Las Tres Edades / Nos Gusta Saber y lleva el 8 en el título. Tapa dura no consta para seguir esa pequeña historia de la gran globalización.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 12 años, aborda cuestiones económicas y sociales relacionadas con la fabricación, compra y eliminación de productos. Sus 144 páginas permiten introducir conceptos de comercio mundial sin recurrir a un tratado especializado. La reflexión sobre las consecuencias del consumo puede suscitar debates críticos.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un forro polar rojo sirve para seguir las conexiones que unen distintos lugares mediante el comercio mundial. El libro explica qué ocurre antes y después de comprar un producto y cómo esos procesos forman parte de la globalización. La exposición combina divulgación económica y reflexión sobre los hábitos de consumo.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El regreso de China: La batalla con Estados Unidos por el nuevo orden mundial (GEOPOLÍTICA) también mira la economía mundial, pero desde la rivalidad entre China y Estados Unidos. Wolfgang Korn, en cambio, sigue el recorrido de un forro polar rojo.",
+      "texto": "El fin del mundo tal y como lo conocíamos también examina la globalización, pero se concentra en los cambios recientes del orden económico y sus consecuencias futuras. La vuelta al mundo de un forro polar rojo explica sus mecanismos mediante un producto cotidiano y se dirige a jóvenes. Escapar del capitalismo comparte la mirada crítica sobre el sistema económico, aunque plantea alternativas a su funcionamiento.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788411005241"
+        "isbn-9788423440689",
+        "isbn-9791399229981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "713103c481b6db56",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5b69f0db190fd9d7",
+  "origen": "copilot-web"
 }

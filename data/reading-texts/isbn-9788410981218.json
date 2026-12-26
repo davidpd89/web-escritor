@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren un volumen de filosofía reunido en torno a Sócrates, Platón y Aristóteles, firmado por Varios autores. No encaja con quien busca un ensayo de un solo autor actual, porque son 400 páginas de divulgación filosófica en tapa blanda.",
+      "texto": "Conviene a quien empieza en filosofía y quiere tres nombres ordenados sin perder rigor. Sócrates, Platón y Aristóteles se presentan en apenas un siglo de preguntas fundacionales. Sus 400 páginas funcionan como introducción accesible y mapa de legado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de RBA Libros, sin Kindle para consultar en el móvil. Sus 400 páginas sobre Sócrates, Platón y Aristóteles forman un tomo de consulta doméstica: se abre por la parte que interese, se marca con notas y se guarda junto a otros libros de filosofía. Quien lo quiera para leer fuera a diario tendrá que cargar con ese volumen en papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pensamiento crítico callejero, teoría de las Ideas y sistematización del conocimiento marcan tres gestos distintos. Atenas, la Academia y campos como lógica, ética, política y metafísica ordenan el recorrido. El enfoque compara modos de preguntar, no solo doctrinas sueltas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Filosofía. Ideas, teorías y escuelas, de Varios autores, en el enfoque divulgativo, pero este ómnibus se ordena alrededor de Sócrates, Platón y Aristóteles. Frente a Las nuevas preguntas: moral, ética y tecnología, también de Varios autores, el centro pasa de la tecnología a esos tres nombres clásicos.",
+      "texto": "Las nuevas preguntas: moral, ética y tecnología mira si el avance técnico supera nuestra comprensión de sus consecuencias. Este ómnibus vuelve a Sócrates, Platón y Aristóteles para fundar las preguntas. Dilema contemporáneo frente a origen occidental del pensar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388155499",
-        "isbn-9791388023309"
+        "isbn-9791388155499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc2a468bc60b3de3",
+  "encargo": 2,
+  "fuente_hash": "8802041c6a7379fe",
   "origen": "meta-web"
 }

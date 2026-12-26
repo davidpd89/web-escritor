@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren un libro breve. Tiene 112 páginas, una extensión que permite leerlo en pocas sesiones y volver sobre él con facilidad. Quien busque una novela larga o una lectura infantil o juvenil no encaja con este perfil.",
+      "texto": "La casa de las bellas durmientes interesa a lectores adultos de narrativa psicológica sobre sexualidad, vejez y muerte. Yasunari Kawabata presenta una posada donde ancianos pasan la noche junto a jóvenes narcotizadas, bajo estrictas normas de silencio. La experiencia de Eguchi plantea preguntas incómodas sobre el deseo y la vulnerabilidad de las mujeres dormidas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Seix Barral es ligera por sus 112 páginas y fácil de llevar encima. En Kindle, esa misma brevedad se lee en el móvil sin ocupar espacio en el bolso. Para regalo, el papel conserva el gesto de entregar el libro físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Eguchi visita un establecimiento sin identificación donde los clientes ancianos comparten habitación con muchachas sedadas. La prohibición de hacer preguntas convierte el silencio en parte esencial de la experiencia. El relato construye su inquietud mediante una situación de desigualdad y ausencia de consentimiento consciente, relacionada con la sexualidad y la proximidad de la muerte.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es con Lo bello y lo triste (Biblioteca Formentor), también de Yasunari Kawabata. Comparten autoría y colección, así que sirven para seguir leyendo al mismo autor dentro de Biblioteca Formentor. Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea), de Yasunari Kawabata, mantiene la autoría pero cambia de colección y añade el prólogo que indica el título.",
+      "texto": "Dientes de león también examina una relación afectiva condicionada por la vulnerabilidad de una joven, pero desarrolla su conflicto mediante una conversación sobre su enfermedad. Lo bello y lo triste relaciona deseo y destrucción a partir de un reencuentro sentimental. La casa de las bellas durmientes desplaza esas tensiones hacia la vejez y el contacto con mujeres narcotizadas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432251368",
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7070307a7a4cd97",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5ca3bd989cf98ba0",
+  "origen": "copilot-web"
 }

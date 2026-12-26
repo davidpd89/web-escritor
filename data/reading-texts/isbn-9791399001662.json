@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne R. Aband presenta Vuelta al hogar en Ediciones Letra Grande, dentro de la narrativa contemporánea. Son 260 páginas articuladas alrededor del regreso al hogar que anuncia el título.",
+      "texto": "Paula regresa a su pueblo natal a los 49 años tras la muerte de su padre y el final de su matrimonio. Interesa a lectores adultos de romance contemporáneo sobre reconstruir una vida y recuperar vínculos antiguos. El reencuentro con Jairo coincide con disputas familiares por la herencia y la posibilidad de continuar la labor de su padre.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "260 páginas en tapa blanda forman la edición en castellano de Vuelta al hogar: Ediciones Letra Grande, fechada el 29 de mayo de 2026. Anne R. Aband no tiene versión en Kindle ni audiolibro en esta referencia, identificada por el ISBN 9791399001662.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de su padre obliga a Paula a reconsiderar su relación con el pueblo que abandonó y con la vida que llevaba en la ciudad. Su hermano aparece interesado en la herencia, mientras el regreso de Jairo despierta sentimientos anteriores. La novela combina el duelo, las tensiones familiares y una segunda oportunidad sentimental con la decisión de quedarse o marcharse.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "titulo",
-        "fecha_publicacion",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una bruja por Navidad también comienza con una herencia que obliga a una mujer a regresar a un entorno relacionado con su pasado, pero incorpora brujería y una estancia navideña. Vuelta al hogar desarrolla el conflicto desde el duelo y las relaciones familiares. Paula debe decidir qué hacer con el legado paterno mientras recupera el contacto con Jairo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387990466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a87b7845b3c2fb1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6db2439e75d84c1a",
+  "origen": "copilot-web"
 }

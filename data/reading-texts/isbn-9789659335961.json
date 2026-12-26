@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doña Gracia protagoniza la novela histórica de Aaron Nommaz, subtitulada La mujer que le recordó el camino a su pueblo. El conflicto une a esa mujer con su pueblo y con el camino que les recordó. Magen Publishers la incluye también en biografías y memorias y en religión y espiritualidad.",
+      "texto": "Interesa a lectores de novela histórica sobre Inquisición y exilio judío en la Europa de Carlos V. Aaron Nommaz sigue a Doña Gracia, mujer riquísima que arriesga su flota mercante para sacar judíos hacia Solimán el Magnífico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Convertirse al catolicismo o arriesgarse a la hoguera marca el conflicto de partida. Frente a Carlos V, el sultán otomano garantiza libertad religiosa y Doña Gracia financia campañas contra potencias europeas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Magen Publishers ofrece Doña Gracia: La mujer que le recordó el camino a su pueblo en tapa blanda y en Kindle. Aaron Nommaz firma una edición impresa de 313 páginas en castellano. No hay audiolibro entre los formatos de esta novela histórica.",
+      "modulo": "lecturas_afines",
+      "texto": "El rabino sitúa a Michael Kind entre legado judío familiar y Nueva York contemporánea. Doña Gracia retrocede cinco siglos, a puertos europeos, Inquisición y refugio otomano como salida colectiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416240203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16b9389d1236a09d",
+  "encargo": 2,
+  "fuente_hash": "c3941831651039ad",
   "origen": "meta-web"
 }

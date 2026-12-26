@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan del cómic de terror y de la obra de Suehiro Maruo. No encaja con quien busque un cómic infantil ni una lectura suave, porque el libro se incluye en terror.",
+      "texto": "Lectores adultos de manga de horror y morbo, no sensibles, encuentran historias cortas escabrosas y violentas de Suehiro Maruo. Son 216 páginas de distopías oscuras y profundidades del alma.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, en castellano, con 216 páginas y edición de Moztros Producciones. El tamaño da espacio a las páginas dibujadas de Suehiro Maruo sin convertir el volumen en un tomo pesado. Funciona para leerlo seguido en casa y para guardarlo en la estantería junto a otros cómics de terror.",
+      "modulo": "encaje_documentado",
+      "texto": "Recopilación de relatos breves donde horror y morbo se representan con sensibilidad sublime según la editorial. La advertencia es clara: no apta para lectores sensibles ante violencia escabrosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Lunatic Lovers, de Suehiro Maruo, New National Kid (Suehiro Maruo) comparte autor y terreno del terror en cómic. Quien ya conozca al autor encontrará aquí otra obra suya, con su propio título y su propio volumen.",
+      "texto": "Lunatic Lovers pregunta si hay belleza en el horror en manga para adultos de Suehiro Maruo. New National Kid reúne en cambio sus historias cortas más violentas y distópicas en un volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388484261"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eaba290d5ca15d5",
+  "encargo": 2,
+  "fuente_hash": "2f0b25425c789a7f",
   "origen": "meta-web"
 }

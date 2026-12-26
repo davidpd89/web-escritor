@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro Macarro reúne piezas breves en Anatomía de un adiós para quienes buscan prosa contenida en torno a las despedidas. Sus 96 páginas en castellano, editadas por La Gran Belleza Editorial, privilegian la condensación frente al desarrollo de novela extensa.",
+      "texto": "Interesa a lectores adultos de novela breve en diario sobre una ruptura tras años de convivencia. Pedro Macarro recorre 96 páginas entre la marcha de alguien y la posibilidad de despedirse, con deseo y humor a deshora.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Gran Belleza Editorial ofrece Anatomía de un adiós en tapa blanda de 96 páginas y en Kindle. La edición impresa fija el recuento de páginas del volumen, mientras que el formato electrónico replica el texto en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto no es la separación, sino el intervalo posterior: seguir escribiendo a quien ya no está. Duelo, deseo, ternura y humor inoportuno conviven en entradas de diario hasta cerrar el adiós.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de un comienzo también es de Pedro Macarro y habla de equilibrio con pasos lentos y baile. Aquí el movimiento es inverso: no empezar, sino aprender a despedirse de una convivencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409967629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e87949ba797bf0e",
-  "origen": "gemini-web"
+  "fuente_hash": "16ae1a0440469001",
+  "origen": "meta-web"
 }

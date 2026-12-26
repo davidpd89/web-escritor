@@ -4,38 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estrella del desierto (Novela negra), de Michael Connelly, encaja con quien busca misterio en forma de novela negra. Sus 368 páginas piden una lectura seguida, así que no encaja con quien prefiera relatos breves o lecturas infantiles.",
+      "texto": "Quien sigue a Renée Ballard la ve recuperar su placa un año después de dejar la policía. Reconstruye la Unidad de Casos Abiertos y suma a Harry Bosch como investigador voluntario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que aguanta bien la relectura de sus 368 páginas y el regalo. Al ser la única opción de los formatos disponibles, la decisión es entre comprarlo así o esperar a otra edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Bosch persigue su ballena blanca: el psicópata que asesinó a una familia entera y sigue libre. Ballard le ofrece recursos del departamento a cambio de trabajar juntos pese a viejos resentimientos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El veredicto (Novela negra), también de Michael Connelly, comparte autor y misterio, aunque cada título plantea un caso distinto. Frente a El abogado del Lincoln (Novela negra), del mismo autor, se acerca al thriller legal, mientras Estrella del desierto (Novela negra) se presenta como novela negra.",
+      "texto": "El abogado del Lincoln se centra en Mickey Haller y el thriller legal. Estrella del desierto cambia tribunales por la División de Robos y Homicidios, con Ballard mandando y Bosch buscando a un asesino familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387739546",
-        "isbn-9791387739355"
+        "isbn-9791387739546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f0ff474e9f24efa",
+  "encargo": 2,
+  "fuente_hash": "15a4fb3761c0aec2",
   "origen": "meta-web"
 }

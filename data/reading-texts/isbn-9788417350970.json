@@ -1,49 +1,41 @@
 {
   "id": "isbn-9788417350970",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno surrealismo está vinculado al surrealismo como corriente artística y pertenece a la oferta de ocio de Boncahier. La autoría figura como Varios autores y el título delimita su temática frente a otros cuadernos dedicados a diferentes movimientos y referencias del arte.",
+      "texto": "Para quien escribe planes, pensamientos o esbozos y quiere una agenda con inspiración surrealista. Las páginas en blanco van orladas con motivos elegantes, lejos de una libreta lisa sin marco.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Boncahier presenta Cuaderno surrealismo en tapa blanda, con una extensión de 144 páginas en castellano. La edición, atribuida a Varios autores, se publicó el 2026-10-01. El volumen pertenece a la oferta editorial de ocio y aficiones dedicada al surrealismo.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye 144 páginas en blanco en tapa blanda para plasmar planes, pensamientos o dibujos del natural. Sirve como agenda o cuaderno personal, con el surrealismo como inspiración visual y no como texto para leer.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuaderno inspiracion gaudi ofrece una comparación con Cuaderno surrealismo por su relación con referentes artísticos dentro del formato de cuaderno. El título Cuaderno inspiracion gaudi toma como referencia a gaudi, mientras que Cuaderno surrealismo se identifica con un movimiento artístico. Ambos figuran bajo la autoría de Varios autores en la oferta de Boncahier.",
+      "texto": "Cuaderno cubismo cambia el marco surrealista por una agenda inspirada en el cubismo para citas y organización diaria. Cuaderno frida khalo se apoya en un mundo onírico de plantas y monitos, con uso de diario o compañera de viaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417350963"
+        "isbn-9788417350994",
+        "isbn-9788417350956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb091c59314194c3",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b1c17811d07d0a4f",
+  "origen": "meta-web"
 }

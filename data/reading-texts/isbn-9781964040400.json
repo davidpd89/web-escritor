@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fin de los tiempos constituye el asunto central de LOS ÚLTIMOS: Una Historia Del Fin de Los Tiempos, de David di Marco y Lo de Davi. La obra combina una temática vinculada a la religión y la espiritualidad con una clasificación editorial que también la relaciona con la ciencia ficción.",
+      "texto": "Lectores de thriller cristiano apocalíptico tienen 300 páginas con ateo influencer y pastor seguro de salvación. Ricardo Méndez transmite desde Jerusalén mientras José Ramírez duerme lejos del inicio del fin.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Era digital, profecías, rapto esperado y terror en directo chocan en dos hombres opuestos. Creyente con respuestas y escéptico burlón quedan atrapados en mismo caos cuando reloj se queda sin tiempo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "LOS ÚLTIMOS: Una Historia Del Fin de Los Tiempos tiene 300 páginas y se presenta en tapa blanda. ZOE Distributions LLC publica esta edición en castellano el 17 de septiembre de 2026, con el ISBN 9781964040400.",
+      "modulo": "lecturas_afines",
+      "texto": "NO TEMAS: La Paz de Dios para Navegar las Tormentas de la Vida recorre Escrituras contra temor cotidiano. LOS ÚLTIMOS convierte fin de tiempos en thriller con cámara en vivo y púlpito desprevenido.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781956218527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29dbea01ac03db57",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1e8496790f59bef6",
+  "origen": "meta-web"
 }

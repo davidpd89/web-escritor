@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años según su clasificación juvenil, Planeta Manga nº 07: 7 (Universo Planeta Manga) continúa series e incorpora Brain, de Nil Valderrama. Planeta Cómic suma 144 páginas con Amor en Píxels, Awaken, Gray Paradigma, Valentine y Pigüi.",
+      "texto": "El lector recomendado tiene a partir de 14 años y prueba series de manga en revista. El número 7 estrena Brain, de Nil Valderrama, y continúa Amor en Píxels, Awaken, Gray Paradigma, Valentine y Pigüi en 144 páginas.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, Brain parte de un kaiju destruido por Estados Unidos y un niño capaz de controlar sus restos. El ejército busca el arma biológica definitiva y un agente infiltrado investiga los planes militares.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Brain, de Nil Valderrama, parte de un kaiju enorme abatido por Estados Unidos y de un niño vinculado a sus restos. Junto a ese seinen conviven Amor en Píxels, Awaken, Gray Paradigma, Valentine y Pigüi.",
+      "texto": "Es número de antología para encontrar lectura nueva y seguir favoritas, no tomo cerrado de una serie. Mezcla seinen nuevo de kaiju con capítulos de Blanca Mira y Clara Martínez, Andrea Dalia, Suneia y Ricardo Vílbor e Inthegras.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga nº 06: 6 (Universo Planeta Manga) es el número anterior de la misma cabecera. Manga Issho nº 08: 8 (Universo Planeta Manga) es antología de manga europea de más de 300 páginas, frente a las 144 de este número 07.",
+      "texto": "Manga Issho nº 08 reúne antología europea internacional en más de 300 páginas para todos los gustos. Planeta Manga nº 07 se queda en 144 y estrena Brain, con niño que controla restos de kaiju.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388102486",
-        "isbn-9791388100048"
+        "isbn-9791388102486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96e487f40856e8cb",
+  "encargo": 2,
+  "fuente_hash": "70ef9c864b08db83",
   "origen": "meta-web"
 }

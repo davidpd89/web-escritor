@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Penguin Bolsillo incluye El cuarto de atrás (edición limitada) (Best Seller | Ficción), de Carmen Martín Gaite, en narrativa contemporánea y novela histórica. Sus 176 páginas lo dejan como la opción breve de la autora para quien busca esa doble adscripción social e histórica.",
+      "texto": "Quienes disfrutan de novelas que desdibujan los límites entre autobiografía y ficción encontrarán aquí una estructura conversacional. El encuentro nocturno entre una escritora y un desconocido permite recuperar experiencias personales y examinar las restricciones impuestas a las mujeres durante la posguerra española.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La visita inesperada de un hombre durante una noche de insomnio abre un espacio para la evocación del pasado. La conversación de la protagonista, identificada como C, articula recuerdos, interrogantes sobre la identidad y reflexiones literarias dentro de una narración de carácter autobiográfico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "176 páginas y fecha 2025-07-17 definen esta edición limitada de Penguin Bolsillo en libro de bolsillo. El mismo título circula también como El cuarto de atrás: 42 (Colección Escolar de / Literatura), de modo que colección y extensión separan ambas presentaciones.",
+      "texto": "La tirada limitada de Penguin Bolsillo, publicada el 17 de julio de 2025, presenta la novela en 176 páginas. Recupera una obra que obtuvo el Premio Nacional de Narrativa en 1978 y cuya estructura entrelaza recuerdos personales, ficción y reflexión sobre la escritura.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "fecha_publicacion",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre visillos (Best Seller | Ficción), de Carmen Martín Gaite, comparte colección Best Seller | Ficción y clasificación en narrativa contemporánea y novela histórica. El cuarto de atrás: 42 (Colección Escolar de / Literatura) se diferencia por su marco escolar, mientras esta edición limitada se queda en 176 páginas.",
+      "texto": "Entre visillos desarrolla la búsqueda de autonomía femenina mediante una historia de ficción. El cuarto de atrás aborda las limitaciones que condicionaron a las mujeres durante la posguerra desde una perspectiva autobiográfica, incorporando además reflexiones sobre la memoria y el proceso de creación literaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466381802",
-        "isbn-9788418245886"
+        "isbn-9788418245886",
+        "isbn-9788466381802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cdd5bbf7dc41d37",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b7afdfae084fa15a",
+  "origen": "chatgpt-web"
 }

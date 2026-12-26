@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El movimiento espírita de 1862 es el centro de este libro de Allan Kardec. Su contenido se dirige a lectores interesados en la organización de las sociedades espíritas, sus reuniones y las cuestiones que debatían sus integrantes. Incluye intervenciones pronunciadas en Lyon y Burdeos.",
+      "texto": "Estudiosos de movimientos heterodoxos del siglo XIX tienen en Allan Kardec 148 páginas en tapa blanda y Kindle. Ushuaia Ediciones agrupa discursos y normas de sociedades incipientes.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ushuaia Ediciones publica el 26 de octubre de 2026 esta versión en castellano de Viaje espírita en 1862: El nacimiento de un movimiento que quiso transformar la sociedad. El volumen incorpora un prólogo fechado en 2026 y reúne materiales relacionados con las reuniones y la organización del movimiento espírita.",
+      "texto": "Añade un prólogo fechada en 2026 a las crónicas, instrucciones y reglamento redactados tras las reuniones de Lyon y Burdeos. Ofrece un recorte documental breve frente a tratados extensos.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "idioma",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Las reuniones espíritas de Lyon y Burdeos permiten conocer las preocupaciones del movimiento desde sus propios discursos y documentos organizativos. Allan Kardec incluye respuestas a preguntas planteadas en los grupos y un proyecto de reglamento para pequeñas sociedades espíritas. El enfoque combina intervenciones públicas e instrucciones destinadas a sus integrantes.",
+      "texto": "El volumen reúne discursos de Lyon y Burdeos, instrucciones para grupos y un proyecto de reglamento que ordenan dudas y prácticas de 1862. Muestra cómo un movimiento incipiente pasaba del debate público a la rutina asociativa. El enfoque es documental y organizativo, útil para entender su estructura interna.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 148 páginas de Viaje espírita en 1862: El nacimiento de un movimiento que quiso transformar la sociedad se ofrecen en tapa blanda y Kindle. La edición impresa de Ushuaia Ediciones utiliza encuadernación flexible; Kindle es la alternativa digital para leer los discursos, las instrucciones y el proyecto de reglamento reunidos por Allan Kardec.",
+      "modulo": "lecturas_afines",
+      "texto": "Con Resumen de la ley de los fenómenos espíritas comparte la pedagogía fundacional de Kardec, pero cambia la exposición doctrinal por actas y pautas de reunión. Frente a Compilación de oraciones espíritas, desplaza la práctica devocional hacia la organización comunitaria.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "sinopsis_editorial",
-        "autores"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786316827173",
+        "isbn-9789874848178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0066167d292c0857",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1b073cf9ac97ad3f",
+  "origen": "gemini-web"
 }

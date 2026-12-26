@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un niño encuentra un pincel y, aunque sus mamás le dan papel y pinturas, necesita la ayuda de Gata para crear arte. Lawrence Schimel lo cuenta como historia sobre la creatividad en la edición en castellano de La Maleta Ediciones, un libro de cartón de 16 páginas publicado el 15 de diciembre de 2026.",
+      "texto": "De 3 a 6 años, interesa a peques que se lanzan a pintar en cuanto ven un pincel. Sus mamás aportan papel y colores, pero el impulso creativo llega con Gata, en una escena doméstica muy reconocible.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Las 16 páginas de cartón de ¡Pintamos! se leen siguiendo el pincel encontrado, el papel y las pinturas que aportan sus mamás y la intervención de Gata. Al ser un libro de cartón de La Maleta Ediciones en tapa dura, la secuencia breve se presta a contarla señalando cada elemento antes de llegar a la creación final.",
+      "texto": "Gata convierte el hallazgo del pincel en un momento compartido de creación. La lectura se presta a mirar qué hace cada personaje antes de que aparezca la obra, y a hablar después de cómo nace una idea al pintar.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 16 páginas y recomendación de 3 a 6 años, funciona como cuento breve para leer de una sentada. El tamaño cuadrado de 14.8 × 14.8 cm acompaña bien una historia centrada en papel, pinturas y un pincel.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "sinopsis_editorial",
-        "titulo"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Jugamos!, de Lawrence Schimel, presenta a una niña que se pregunta cómo encontrar un amigo cuando sus papás se paran a hablar con amigos y su perro se une a ellos. ¡Pintamos! mantiene el formato infantil breve, pero cambia esa espera social por un niño con un pincel, papel, pinturas y la ayuda de Gata para crear arte.",
+      "texto": "No es hora de jugar comparte edad y vida cotidiana, pero cambia la pintura por la rutina de acostarse y un perrito que altera los planes. ¡Jugamos! también parte de una situación familiar, aunque allí el problema es encontrar compañía para jugar.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388372179",
         "isbn-9791388372148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b655fc9593b5ab6f",
+  "encargo": 2,
+  "fuente_hash": "2de50f69b271007a",
   "origen": "meta-web"
 }

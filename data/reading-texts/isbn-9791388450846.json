@@ -1,48 +1,36 @@
 {
   "id": "isbn-9791388450846",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cosmos 05, de Ryuhei Tamura, pertenece al manga de ciencia ficción; el título lo identifica como el n.º 05. Su clasificación combina narrativa gráfica y elementos propios de la ciencia ficción, dentro de una serie publicada por Editorial Ivrea.",
+      "texto": "Los lectores de manga de ciencia ficción con poderes cotidianos encontrarán a Kaede Mizumori, estudiante que ve cuándo alguien miente. Rin Homura, colegiala e investigadora de la agencia de seguros extraterrestre Cosmos, quiere reclutarlo aunque él prefiere pasar desapercibido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cosmos 05 se publica en tapa blanda, con 200 páginas en castellano. Editorial Ivrea presenta este volumen de Ryuhei Tamura con el ISBN 9791388450846 y fecha de publicación del 22 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Kaede quiere pasar desapercibido pese a detectar mentiras, pero una aseguradora extraterrestre lo necesita. Es el tomo 5 de una serie abierta en Japón, publicada desde 2023 en Sunday GX.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "DramaQueenn 04, de Kuraku Ichikawa, comparte con Cosmos 05 el formato de cómic y la temática de ciencia ficción. Los títulos identifican volúmenes numerados de obras distintas: DramaQueenn 04 incorpora además una orientación juvenil, mientras que Cosmos 05 se presenta como manga de ciencia ficción.",
+      "texto": "Black Paradox comparte ciencia ficción en manga, aunque Junji Ito lo lleva al terror. Cosmos se mueve en drama escolar y de agencia, con mentiras visibles y clientes extraterrestres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387981648",
-        "isbn-9791388450426"
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1be479ee13ffc24",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "416e5385fe3050dc",
+  "origen": "meta-web"
 }

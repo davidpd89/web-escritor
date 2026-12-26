@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado al público infantil que disfruta de las aventuras fantásticas y las situaciones imaginativas. Sus 160 páginas encajan con una lectura repartida en varias sesiones, más que con quienes buscan cuentos muy breves o historias exclusivamente realistas.",
+      "texto": "De 6 a 9 años, la undécima aventura de Mirabella interesa a pequeños lectores aficionados a las travesuras mágicas. La protagonista intenta escapar de un castigo mediante un encantamiento que reduce su tamaño, convirtiendo un desacuerdo familiar en una aventura fantástica.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de 160 páginas en tapa dura facilita la conservación del libro durante las lecturas infantiles repetidas. La cubierta rígida protege el volumen cuando se guarda en la estantería y permite utilizarlo como regalo en formato físico.",
+      "modulo": "edad_y_formato",
+      "texto": "La historia parte de una situación cotidiana, la visita de unos vecinos y un castigo, para introducir un conflicto relacionado con la magia. Cuenta con 160 páginas, se recomienda entre los 6 y los 9 años y puede leerse tanto en tapa dura como en Kindle.",
       "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isadora Moon 1 - Isadora Moon va al colegio comparte la presencia de una protagonista cuyos padres pertenecen a distintas familias de seres mágicos. Mirabella combina la herencia de brujas y hadas, y su aventura se centra en las consecuencias de utilizar un hechizo para desobedecer un castigo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388277290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f5f1e3ef9dc1291",
+  "encargo": 2,
+  "fuente_hash": "c62030b37934090e",
   "origen": "chatgpt-web"
 }

@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía y la referencia a «Ordesa» presentan Una sola vida: El nuevo libro de poesía del aclamado autor de «Ordesa», de Manuel Vilas. Sus 440 páginas lo hacen un volumen poético extenso.",
+      "texto": "La poesía autobiográfica de Manuel Vilas interesa a quienes buscan una expresión directa de la experiencia íntima. El poeta recupera un modelo de inspiración renacentista para examinar su propia trayectoria y establecer conexiones con las vivencias de sus lectores.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "440 páginas en tapa blanda reúne Una sola vida: El nuevo libro de poesía del aclamado autor de «Ordesa», de Manuel Vilas. Lumen lo publicó en castellano el 2022-09-15. La cifra importa: es un volumen de poesía extenso, de más de cuatrocientas páginas, en encuadernación flexible.",
+      "modulo": "encaje_documentado",
+      "texto": "La invitación a compartir simbólicamente una semana con el poeta establece una relación de confidencia con el lector. El amor, la muerte y la pérdida forman parte de una escritura que convierte la experiencia individual en materia de reflexión compartida.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, cuantifica su contenido en 100 poemas. Zeta: 392 (Voces / Literatura), de Manuel Vilas, comparte autor con Una sola vida, pero no se presenta como libro de poesía en el título.",
+      "texto": "Islandia ofrece otra aproximación literaria a la intimidad sentimental mediante la reconstrucción de una relación desde su desenlace. Una sola vida amplía esa exploración personal al conjunto de una trayectoria biográfica y emplea la poesía como vehículo expresivo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483933930",
-        "isbn-9789560116741"
+        "isbn-9788423371549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6453567fe2ce4792",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ce84ff16802eb17f",
+  "origen": "chatgpt-web"
 }

@@ -4,40 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perdido es el problema del protagonista de El unicornio perdido (Camino misterioso), dirigido a público infantil. Susaeta Ediciones lo publicó en castellano el 13 de febrero de 2026.",
+      "texto": "Un unicornio perdido en el bosque protagoniza esta búsqueda dirigida a niños pequeños que disfrutan siguiendo recorridos visuales. El camino brillante funciona como guía mientras el personaje intenta regresar a casa. La incertidumbre sobre si encontrará la salida sostiene el misterio durante las diez páginas de cartón.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Seguir el Camino misterioso en busca del unicornio perdido permite preguntar en cada página si ya apareció o si hay que seguir avanzando. La búsqueda se resuelve en 10 páginas de cartón, así que el suspense se mantiene dentro de un recorrido corto. Repetirla cambia el juego: ya se sabe dónde estaba el unicornio.",
+      "texto": "El adulto puede señalar el sendero luminoso y pedir al niño que lo siga visualmente mientras avanza la lectura. La pregunta central es si el unicornio conseguirá encontrar su hogar. El recorrido permite detenerse en la dirección del camino y anticipar qué ocurrirá al llegar al final.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El unicornio perdido (Camino misterioso) consta con 9791370340414 en Tapa dura, como Libro de cartón · Susaeta Ediciones. Son 10 páginas en castellano con fecha editorial del 13 de febrero de 2026. No figura otra presentación para ese código.",
-      "evidencias": [
-        "titulo",
-        "isbn13",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llama detective (Camino misterioso) comparte Camino misterioso, pero su protagonista es una llama detective frente al unicornio perdido. La sirena curiosa (Camino misterioso) conserva la colección y cambia el centro a una sirena curiosa.",
+      "texto": "La llama detective comparte el camino misterioso como elemento visual, pero lo utiliza para plantear una investigación. El unicornio perdido convierte ese recorrido en una búsqueda de regreso a casa desde el bosque. La sirena curiosa mantiene la incógnita sobre el destino del sendero, aunque traslada la exploración al fondo marino.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -48,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d78e6b6f5d61a072",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f922c66b8dfbbbe4",
+  "origen": "copilot-web"
 }

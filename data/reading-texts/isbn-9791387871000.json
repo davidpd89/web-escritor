@@ -4,52 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patricia Cornwell firma Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), donde el título lo identifica como el n.º 25. Sus 352 páginas se inscriben en el misterio y las aventuras según la editorial.",
+      "texto": "Entrega avanzada de Kay Scarpetta para lectores al día con su nuevo trabajo en Virginia. Junto a una vía de tren aparece una mujer mutilada y las pistas conducen a su propio vecindario, cerca del Pentágono.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Al posible asesino en serie del Pentágono se suma una catástrofe en un laboratorio ultrasecreto en el espacio. Kay debe supervisar una autopsia telemática en gravedad cero para la Comisión del Día del Juicio Final.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial película acompaña a este ejemplar de Penguin Bolsillo publicado el 2026-07-09 en castellano. Consta de 352 páginas y aparece catalogado como Libro de bolsillo · Penguin Bolsillo.",
+      "texto": "Penguin Bolsillo lo ofrece en bolsillo con traducción de Eduardo Iriarte Goñi y 352 páginas. La presentación destaca SCARPETTA en Amazon Prime, con Nicole Kidman y Jamie Lee Curtis como protagonistas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son los formatos disponibles para Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), con 352 páginas en la edición impresa. No se registra tapa dura ni audiolibro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La jota de corazones (Doctora Kay Scarpetta 3) (Best Seller | Ficción), de Patricia Cornwell, conserva la misma protagonista que Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), aunque el título lo identifica como el n.º 3 y no como el n.º 25. Con Identidad desconocida (Doctora Kay Scarpetta 10) (Best Seller | Ficción), de Patricia Cornwell, cambia la distancia respecto al tramo tardío de la serie.",
+      "texto": "El libro de los muertos instala a Scarpetta en Charleston y la lleva a Roma por una tenista muerta. Cruel y extraño, cuarta entrega, duda de un ejecutado; Autopsia mezcla Pentágono y espacio.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388147227",
-        "isbn-9791388147135"
+        "isbn-9791388147142",
+        "isbn-9791387871918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56069eda6f2b5287",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "efc1a810fd9463f4",
+  "origen": "meta-web"
 }

@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de ensayo y política actual interesados en la clase media, en 192 páginas de Antonio Gómez Villar. Quien busque una novela o un manual práctico encontrará una pregunta ensayística, no una trama.",
+      "texto": "Lectores de ensayo político sobre malestar social tienen 192 páginas de Antonio Gómez Villar. Pregunta qué hacer con una clase media que fue promesa de ascenso y hoy se percibe rota.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Qué hacemos con la clase media? (Ensayo), de Antonio Gómez Villar, consta en tapa blanda con 192 páginas. Para un ensayo breve, ese formato sirve para subrayar argumentos, llevarlo a un debate y releer un capítulo sin cargar un volumen grueso. La cubierta flexible se marca antes que una rígida, así que conviene guardarlo entre libros o en una funda si va en mochila.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Desclasamiento, emociones y contradicciones se recorren del SEAT 600 a Cuéntame cómo pasó y a la sociedad low cost. Busca alianzas para transformación social frente a recuperar estatus y pasado idealizado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un ecologismo del 99%: ¿Quién tira del freno de emergencia? comparte autor, Antonio Gómez Villar, y la forma de pregunta en el título. ¿Qué hacemos con la clase media? (Ensayo) se diferencia por centrar esa pregunta en la clase media.",
+      "texto": "Un ecologismo del 99% comparte autor y estrategia ante crisis, allí climática y frente a la internacional reaccionaria fósil. Este ensayo pone el foco en clase media, orfandad y deseo de ascenso perdido.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425453649"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4eb2573bf25b8348",
+  "encargo": 2,
+  "fuente_hash": "e3ad0557d8d2422b",
   "origen": "meta-web"
 }

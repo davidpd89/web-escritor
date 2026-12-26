@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias de la canaricultura encaja con lectores interesados en la ficción histórica y la cría de canarios. Su planteamiento mediante relatos responde menos a quienes buscan una novela extensa con una única trama o un manual práctico de ornitología.",
+      "texto": "Quien cría canarios y quiere conocer su pasado encuentra aquí relatos, no un manual de cuidados. Cada capítulo noveliza un episodio de más de quinientos años de avicultura menor, desde las Islas Afortunadas hasta hogares de todo el mundo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición de 178 páginas adecuada para conservar en una biblioteca dedicada a la canaricultura o regalar a aficionados a esta actividad. La versión Kindle facilita la lectura de los relatos por separado desde un dispositivo electrónico.",
+      "modulo": "encaje_documentado",
+      "texto": "Jaulas y plumas sirven de hilo para recorrer la conquista doméstica del canario junto a quien lo alimenta. Los gorjeos caseros permiten hablar también de lo oscuro y lo radiante de la naturaleza humana, en piezas breves de ficción histórica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a los cuentos viscerales de 7 Mejores Cuentos - Uruguay, ambientados en las márgenes del Río de la Plata, estos relatos miran un animal doméstico a lo largo de siglos. Las negras, de Yolanda Arroyo Pizarro, comparte el gesto de contar desde quienes no contaban, aunque su centro es humano y revolucionario.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786582140327",
+        "isbn-9788417417826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77a31a65e11318a0",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cc027c581c9c34a1",
+  "origen": "meta-web"
 }

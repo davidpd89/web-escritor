@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Dulces caseros (Gastronomía y cocina) de Varios autores que buscan Cocina de postres para casa con recetas breves. No encaja con quien busca una novela, un relato largo o un libro de cocina salada extenso, porque consta de 120 páginas centradas en dulce.",
+      "texto": "Para cocineros caseros que quieren repostería española de celebración y de capricho. Reúne turrones, churros, torrijas, pastas almendradas, monas de Pascua, buñuelos de Cuaresma y dulces de convento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye 50 delicias en 120 páginas, explicadas paso a paso y con pequeños trucos. Sirve tanto para meriendas familiares como para fechas señaladas, con ingredientes de proximidad.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 120 páginas de Dulces caseros (Gastronomía y cocina) de Varios autores quedan a mano en la encimera y se hojean mientras se cocina. En Kindle, el mismo contenido de RBA Libros se lleva entero en el móvil para consultar la lista de ingredientes en la compra.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Dulces veganos: 4 (Cocina Saludable), de Varios autores, en que ambos son de Varios autores y giran en torno al dulce, pero Dulces caseros (Gastronomía y cocina) no limita la propuesta a lo vegano. Frente a Festival de tapas (Gastronomía y cocina), de Varios autores, comparte editorial de cocina práctica de RBA Libros, pero uno va a postre casero y el otro a salado para compartir.",
+      "texto": "Festival de tapas (Gastronomía y cocina) piensa en una mesa para invitados, no en postres de temporada. Los mejores arroces (Gastronomía y cocina) se concentra en un solo ingrediente, frente a este recorrido por dulces de convento y Cuaresma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466237505",
-        "isbn-9791370310523"
+        "isbn-9791370310523",
+        "isbn-9791370310530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c00a0b477bd73bd",
+  "encargo": 2,
+  "fuente_hash": "97647a3ad74ca64d",
   "origen": "meta-web"
 }

@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El octavo escalón de la serie de diez niveles de NIKOLI concentra Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli), orientado a aficionados que ya dominan la mecánica de deducción. Mantiene el foco en el razonamiento por casillas sin exigir cálculos aritméticos complejos.",
+      "texto": "Interesa a aficionados avanzados al sudoku que ya resuelven por lógica y deducción, sin cálculo. Nikoli reúne 100 sudokus de nivel 8, dentro de una colección de 10 niveles, diseñados a mano para una resolución fluida. Cada casilla se resuelve por observación y razonamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Kazuhisa Uragami firma la cubierta de este ejemplar de Editorial Alma, donde los 100 sudokus conviven con material complementario. Incluye una historia breve del sudoku, una guía estratégica para resolverlo y cincuenta curiosidades japonesas.",
+      "texto": "Cubierta de Kazuhisa Uragami, breve historia del sudoku y guía estratégica acompañan los 100 pasatiempos de nivel 8. Se suman cincuenta curiosidades sobre Japón en un volumen de 160 páginas en tapa blanda. Nikoli firma el sudoku tal como fue concebido por la editorial japonesa.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 160 páginas define la única edición registrada de Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli), en castellano y con sello de Editorial Alma. Su fecha de publicación editorial es 2026-11-04.",
+      "modulo": "lecturas_afines",
+      "texto": "Sudokus Originales Nikoli Nivel 1 abre la misma colección de la editorial japonesa Nikoli para empezar. Este volumen sube al nivel 8, con 100 sudokus diseñados a mano y guía estratégica para resolverlos. También añade historia del sudoku y cincuenta curiosidades sobre Japón.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387752750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10e55253f59e5da1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b5865c1c73980fde",
+  "origen": "meta-web"
 }

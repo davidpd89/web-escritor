@@ -1,46 +1,38 @@
 {
   "id": "isbn-9791399228410",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monte Grande: 37, de Natalí Aranda, es un libro de Poesía publicado por Editorial Ultramarina C&d. El título lo identifica como el n.º 37, de modo que quien coleccione esa numeración o busque a Natalí Aranda dentro de ella tiene ahí la referencia exacta.",
+      "texto": "Interesa a lectores de poesía breve, de 68 páginas, en tercer libro de Natalí Aranda Andrades. Escritura deja voluntad de poseer para recibir imagen, cuerpo, sombra y temblor de agua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Ultramarina C&d edita Monte Grande: 37 en tapa blanda, con 68 páginas en castellano. Natalí Aranda firma ese poemario breve sin edición Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Respuesta se sustituye por disposición a recibir imagen, cuerpo, sombra, temblor de agua o respiración compartida. Territorio poético se abre cuando voluntad de poseer deja de actuar en tercer libro de autora chilena.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cancionero: 28, de Patricio Contreras Navarrete, y Bazar de estados fallidos: 13 (México Ultramarino), de Karim Hauser, también llevan un número tras el título. Monte Grande: 37, de Natalí Aranda, se distingue por su número, 37, y por no añadir en el título una colección entre paréntesis como México Ultramarino.",
+      "texto": "Sábanas blancas atraviesa cuerpo que desea, siente culpa, recuerda, recibe violencia e intenta habitarse. Al otro lado de las cosas canta amor perdido y añoranza buscando felicidad en ciudad o café.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399056761",
-        "isbn-9788412861679"
+        "isbn-9788410212688",
+        "isbn-9791388327438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f8fc5699c7fa233",
+  "encargo": 2,
+  "fuente_hash": "e12966e680378cee",
   "origen": "meta-web"
 }

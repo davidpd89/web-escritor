@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los casos en que la Inteligencia Artificial altera relatos históricos centran las 330 páginas de Kai Colaminno, pensadas para lectores de ensayo y divulgación científica. El título lo identifica como el n.º 3 de Casos Asombrosos, orientado a quienes siguen el impacto económico y documental de estas herramientas.",
+      "texto": "Interesa a lectores preocupados por imágenes, voces y vídeos falsificados con inteligencia artificial. Kai Colaminno reconstruye casos reales, conspiraciones y operaciones de desinformación en 330 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La falsificación de la Historia mediante Inteligencia Artificial se examina desde las intersecciones entre ensayo, economía y divulgación científica. Kai Colaminno reúne episodios concretos en 330 páginas bajo Nyxenlabs Editorial.",
+      "texto": "Pruebas fabricadas y falsificaciones virales plantean quién gana cuando algo parece real el tiempo suficiente. El enfoque pregunta por intereses ocultos y por creencias sobre hechos que nunca ocurrieron. Es el tomo 3 de Casos Asombrosos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nyxenlabs Editorial edita este título en castellano con 330 páginas en tapa blanda, con fecha de publicación del 26 de octubre de 2026. Tapa blanda es el único formato disponible en el catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "Si alguien la crea, todos moriremos pide frenar la carrera hacia la superinteligencia artificial. La fábrica de la mentira se queda en falsificaciones históricas y desinformación ya circulante. Sin energía guía ante crisis energética, sequía y cambio climático.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369348",
+        "isbn-9788417951320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91e8818c1635c379",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f9a9f14d325cb445",
+  "origen": "meta-web"
 }

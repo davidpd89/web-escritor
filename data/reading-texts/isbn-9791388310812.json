@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las letras son la materia central de Mi librito de las letras: 0 (La casita esdrújula), una publicación infantil de La abu Lily y Marina y Diego. Su pertenencia a La casita esdrújula y su presentación como librito delimitan una propuesta centrada en ese contenido lingüístico.",
+      "texto": "De 4 a 8 años, resulta apropiado para niños que están aprendiendo las letras y disfrutan recitando versos. El abecedario transforma animales, personajes y escenas reconocibles en composiciones breves que favorecen el juego verbal y la familiarización con los sonidos del lenguaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mi librito de las letras: 0 (La casita esdrújula) tiene 40 páginas en tapa dura. Babidi-bú publica esta edición en castellano, con autoría de La abu Lily y Marina y Diego, fecha editorial del 2026-11-23 e ISBN 9791388310812.",
+      "modulo": "edad_y_formato",
+      "texto": "El volumen de 40 páginas en tapa dura presenta el abecedario mediante canciones y composiciones poéticas. Las actividades de lectura compartida pueden consistir en identificar letras, recitar los versos y repetir las palabras asociadas a personajes, animales y escenas cotidianas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fábulas y Versos: Doña Iguana y Don Conejo, La Mariposa Monarca, La Libélula, el Mono y el Leopardo comparte el uso del verso para lectores de 4 a 8 años. Sus tres cuentos desarrollan historias protagonizadas por animales, mientras Mi librito de las letras organiza las composiciones alrededor del aprendizaje alfabético.",
+      "evidencias": [
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798183051377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6ba20daeaa1b7f5",
-  "origen": "copilot-web"
+  "fuente_hash": "69c01563af924f53",
+  "origen": "chatgpt-web"
 }

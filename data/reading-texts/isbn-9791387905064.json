@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El diario de un profesor acusado de asesinato que alega posesión tras viajar a Madrid sitúa Última Navidad en Madrid (Novela) en el thriller psicológico con giro sobrenatural. Atrae a lectores interesados en juicios ambiguos y dudas sobre la fiabilidad del narrador.",
+      "texto": "Los aficionados a los thrillers judiciales con elementos sobrenaturales encontrarán un caso de culpabilidad ambigua. El diario de Nicolas obliga a interpretar experiencias aparentemente inexplicables y valorar si constituyen una defensa legítima o una manipulación deliberada.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "J. K. Franko plantea el conflicto entre el pasado en Texas, los episodios de memoria fragmentada y la defensa legal ante un jurado. El enfoque mezcla atmósfera de terror con el desgaste probatorio de una coartada difícil de sostener.",
+      "texto": "La estancia en Madrid y el posterior juicio en Estados Unidos conectan dos planos del conflicto. Las alteraciones de memoria del protagonista adquieren una dimensión probatoria cuando sus experiencias personales deben examinarse en relación con un asesinato.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y Tapa blanda conviven en esta publicación de Roca Editorial de 408 páginas, sin audiolibro listado. El formato impreso fija el recorrido de las 408 páginas en papel, y el digital replica el mismo texto en lectura electrónica.",
+      "modulo": "lecturas_afines",
+      "texto": "Drácula comparte la presencia de una amenaza sobrenatural capaz de alterar la existencia humana. Allí el vampirismo constituye el centro del conflicto, mientras que Última Navidad en Madrid convierte la posible intervención demoníaca en una cuestión de credibilidad judicial.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781917940702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea8f0e11dcdb49be",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "982b4b1cfdc4b9ae",
+  "origen": "chatgpt-web"
 }

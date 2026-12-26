@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Benito Taibo firma Sherlock En Busca de Moby Dick, incluido por la editorial en biografías y memorias y ensayo. Sus 296 páginas se sitúan en novela según Amazon, con esa mezcla de memoria y ensayo como rasgo propio.",
+      "texto": "Las lecturas que marcaron a Benito Taibo interesan desde los 12 años a jóvenes que quieren acercarse a los clásicos literarios. El autor utiliza recuerdos y preguntas sobre personajes conocidos para explicar su relación con los libros. Moby Dick, Frankenstein y Pedro Páramo aparecen como referencias de esa experiencia lectora.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La influencia de los libros en la identidad personal se examina mediante recuerdos de lectura y referencias literarias. Benito Taibo relaciona obras como Moby Dick y Pedro Páramo con preguntas sobre imaginación, emociones y prejuicios. El enfoque es conversacional y parte de lo que las historias provocan en quien las lee.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Persona normal (Ficción), de Benito Taibo, se presenta como ficción; Sherlock En Busca de Moby Dick consta en biografías y memorias y ensayo. Corazonadas (Ficción) comparte autor, pero este título une a Sherlock con Moby Dick en 296 páginas.",
+      "texto": "Persona normal también relaciona la lectura con experiencias que transforman la vida de un joven, pero lo hace mediante las aventuras de Sebastián. Sherlock en Busca de Moby Dick abandona la narración novelesca para comentar libros y recuerdos personales. Corazonadas comparte el interés por las experiencias íntimas, aunque parte de una historia de ficción.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408185369",
-        "isbn-9788408160311"
+        "isbn-9788408160311",
+        "isbn-9788408185369"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b637b85262a199d5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7317d671be489337",
+  "origen": "copilot-web"
 }

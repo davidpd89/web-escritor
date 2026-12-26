@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madero, el otro / Madero, the Other acerca a Ignacio Solares a la novela histórica en 216 páginas. El nombre de Madero marca el centro histórico frente a una ficción sin personaje real en el título.",
+      "texto": "Atrae a lectores de historia política que busquen el reverso íntimo: Ignacio Solares examina a Francisco I. Madero desde sus creencias y sueños. El enfoque desplaza la crónica de batallas hacia las dudas, el espiritismo y el desenlace de la Decena Trágica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial presenta Madero, el otro / Madero, the Other solo en tapa blanda. Son 216 páginas en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Arranca en la caída final para desentrañar alianzas rotas, el pulso con Victoriano Huerta y la distancia con Zapata. Apoyado en apuntes personales, convierte la decisión política en un dilema moral y espiritual.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Delirium tremens comparte la firma y el pulso psicológico de Ignacio Solares, pero aquí el centro es un líder revolucionario y su ocaso. Frente a Los amores paralelos, centrada en un taller y matrimonios en Oviedo, el conflicto es de poder y conciencia histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073865814",
+        "isbn-9788408331858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b473706f21cf344",
-  "origen": "meta-web"
+  "fuente_hash": "fbdfb00084891f10",
+  "origen": "gemini-web"
 }

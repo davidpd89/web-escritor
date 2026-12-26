@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fantasía oscura de Stephen King reúne aquí elementos de aventura y terror. Canción de Susannah también pertenece al ámbito de la narrativa contemporánea según su clasificación editorial.",
+      "texto": "Conviene a seguidores en sexto de siete volúmenes, de 496 páginas, con desenlace ya en aire. Mia se apodera de cuerpo y parte de mente de Susannah para dar a luz en Nueva York de 1999.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rescate de Susannah y protección de rosal se cruzan con Eddie y Roland ante escritor Stephen King en Maine de 1977. Crescendo deja final en aire y fuerzas del mal acechando.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Canción de Susannah forma parte de la campaña de Penguin Bolsillo con cantos tintados. Publicada el 22 de octubre de 2026, presenta el texto en castellano en un volumen de 496 páginas.",
+      "texto": "Cantos tintados y bolsillo de 496 páginas mantienen continuidad visual con resto de campaña. Traducción compartida por Laura Martín de Dios y Verónica Canales Medina marca esta entrega.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La continuidad de La Torre Oscura permite relacionar este volumen con La Torre Oscura (edición cantos tintados) (La Torre Oscura 7) (Campaña | Edición con cantos tintados). Ambos pertenecen a la misma serie de Stephen King y ocupan posiciones consecutivas en su numeración editorial.",
+      "texto": "La Torre Oscura (edición cantos tintados) (La Torre Oscura 7) cierra historia de Roland y compañeros. Las tierras baldías (La Torre Oscura 3) (edición especial con cantos pintados) aún forma ka-tet, antes de Mia y nacimiento en 1999.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392365"
+        "isbn-9788466392365",
+        "isbn-9788466392273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e32fe6d3007c4a24",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6d0fbe7a9f9afd58",
+  "origen": "meta-web"
 }

@@ -4,35 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nayara y Enzo se citan en el Parque del Laberinto en Viernes. Saga laberinto: 4 (Biblioteca Care Santos). El título lo identifica como el n.º 4, dato clave para quien siga Saga laberinto de Care Santos.",
+      "texto": "Pensado para lectores juveniles desde 14 años que siguen Saga laberinto hasta Viernes, cuarto volumen. Nayara confía en Enzo durante una cita en el Parque del Laberinto sin saber lo organizado.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde 14 años, trae algo terrible organizado y cinco agresores cuyas vidas cambiarán. Traición de pareja y agresión anunciada piden lector capaz de sostener violencia juvenil.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una pareja enamorada que habla en futuro sostiene el arranque, mientras algo terrible ya está organizado sin que Nayara lo sepa. Sus cinco agresores forman parte de ese giro que cambiará varias vidas.",
+      "texto": "Paseo, charla en futuro y confianza inicial contrastan con plan oculto que Nayara desconoce. El corazón que puede estallar anuncia ruptura brutal entre amor declarado y agresión preparada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "288 páginas en tapa blanda componen la edición de Edebé. Es el único formato disponible para Viernes. Saga laberinto: 4 (Biblioteca Care Santos).",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Lunes. Saga laberinto: 1 (Biblioteca Care Santos) abre la misma saga que Viernes. Saga laberinto: 4 (Biblioteca Care Santos) continúa según la numeración de ambos títulos. La diferencia está en el lugar dentro de Saga laberinto y en el día que nombra cada volumen.",
+      "texto": "Lunes. Saga laberinto: 1 abre con chica refugiada en silencio de su habitación tras lo ocurrido el viernes. Viernes vuelve a la cita de Nayara con Enzo en el Parque del Laberinto, paseo y charla en futuro incluidos. Algo terrible ya está organizado por cinco agresores y solo Nayara no sabe nada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -42,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddc45e225b0c436e",
+  "encargo": 2,
+  "fuente_hash": "5d5e53d4e5c4b9a0",
   "origen": "meta-web"
 }

@@ -4,45 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Titanic centra el título de este volumen de Nuevos clásicos juveniles de Olga M. Yuste, incluido en infantil por Susaeta Ediciones. Con 96 páginas, queda como lectura breve sobre ese referente nombrado en el título.",
+      "texto": "Lectores desde 10 años siguen al Titanic desde el sur de Inglaterra hacia Nueva York el 10 de abril de 1912. Tripulantes y pasajeros cambian de rumbo pocos días después en 96 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Para El Titanic, Susaeta Ediciones ofrece 96 páginas en tapa dura y en castellano, con publicación editorial el 8 de octubre de 2026. Esa tapa dura es también el único formato disponible dentro de Nuevos clásicos juveniles, en un título situado en Historia e Infantil y juvenil.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 10 años, tapa dura de 20 × 21 centímetros y 478 gramos, con 96 páginas ilustradas por Valeria Vento. El viaje que zarpó el 10 de abril de 1912 hacia Nueva York se cuenta en versión juvenil breve de Nuevos clásicos juveniles. Encaja como primera aproximación, no como crónica extensa del naufragio.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "medidas_y_peso",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Susaeta - Colmillo Blanco (Nuevos clásicos juveniles), de Olga M. Yuste, este título pone El Titanic en primer plano dentro de la misma colección. Susaeta - Canción de Navidad (Nuevos clásicos juveniles) comparte autora y colección, pero nombra la Navidad en lugar del Titanic.",
+      "texto": "Susaeta - Colmillo Blanco (Nuevos clásicos juveniles) cuenta supervivencia de mitad perro y mitad lobo. El Titanic cambia naturaleza salvaje por transatlántico, pasajeros y memoria de 1912.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370342555",
         "isbn-9791370342647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7761bad4a309cf5a",
+  "encargo": 2,
+  "fuente_hash": "843dcdb1e3c730b7",
   "origen": "meta-web"
 }

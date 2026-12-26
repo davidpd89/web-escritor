@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan conocer la producción en prosa de Federico García Lorca encontrarán una recopilación de 848 páginas. El volumen de Galaxia Gutenberg reúne su faceta prosística, vinculada editorialmente al ensayo, la poesía y los relatos.",
+      "texto": "La producción en prosa de Lorca ofrece a estudiosos de su trayectoria una perspectiva complementaria a sus poemas y dramas. El volumen permite recorrer sus comienzos literarios, las conferencias de etapas posteriores y sus incursiones en formas experimentales de escritura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las inquietudes religiosas de juventud conviven con la denuncia de las injusticias y las reflexiones sobre la cultura popular. Los recuerdos infantiles, las impresiones de viaje y la conciencia de una sexualidad diferente muestran cómo las experiencias personales intervienen en la formación de su escritura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conferencias-garcia Lorca (Sin coleccion) comparte el interés por la escritura en prosa del autor, pero concentra la lectura en sus conferencias. Poesía completa (Obras Completas) ofrece una recopilación complementaria centrada en su producción poética.",
+      "texto": "Teatro completo permite continuar la exploración de la creatividad lorquiana mediante su producción dramática. Prosa literaria completa ofrece una perspectiva centrada en los escritos de formación, las intervenciones públicas y los experimentos narrativos y poéticos desarrollados fuera del verso.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788484443520",
-        "isbn-9791388236099"
+        "isbn-9791387605872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bb7fd910be99bf6",
+  "encargo": 2,
+  "fuente_hash": "cff3725c0bf8ca00",
   "origen": "chatgpt-web"
 }

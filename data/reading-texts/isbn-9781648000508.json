@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde edad escolar que buscan relatos clásicos de Horacio Quiroga en edición anotada de 118 páginas. No encaja con quien quiere novela larga actual, porque es una colección breve de cuentos de la selva para niños en tapa blanda.",
+      "texto": "Los animales de la selva misionera protagonizan ocho cuentos para lectores de 8 a 17 años. Interesan a quienes disfrutan de las fábulas con conflictos que no terminan necesariamente en una moraleja convencional. Los yacarés se enfrentan a barcos de vapor, mientras un loro busca venganza y una abeja aprende las consecuencias de su conducta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 118 páginas se leen en ratos cortos y pesan poco en la mochila. Al estar solo en ese formato de Esmeralda Publishing LLC, es la opción directa para lectura escolar sin necesidad de tapa dura.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 8 y los 17 años, los lectores pueden abordar ocho historias independientes reunidas en 118 páginas. Los cuentos combinan animales que hablan, situaciones de peligro y finales inesperados. Algunos episodios incluyen venganzas, enfrentamientos y sacrificios, por lo que el humor convive con momentos de violencia y pérdida.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de la selva para los niños: Edición íntegra reúne las mismas historias de Horacio Quiroga, mientras esta publicación se identifica como anotada. 7 Mejores Cuentos - Uruguay ofrece una selección de narrativa breve de varios autores rioplatenses. Aquí el conjunto mantiene la unidad de escenario y sus conflictos entre animales, humanos y máquinas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781648000522",
+        "isbn-9786582140327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3baf62ea7c21ef46",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "42e8194c18fe3e4c",
+  "origen": "copilot-web"
 }

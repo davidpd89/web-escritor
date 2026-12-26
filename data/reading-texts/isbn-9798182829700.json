@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ah Q es la figura central de La verdadera historia de Ah Q: Una novela china, de Xun. La obra pertenece a la narrativa contemporánea y presenta una extensión de 66 páginas, por lo que se sitúa entre las novelas breves con un personaje identificado expresamente en el título.",
+      "texto": "Lectores de clásicos breves chinos tienen aquí a Ah Q sin casa, oficio fijo ni apellido seguro en 66 páginas. Duerme en el templo, trabaja a jornal, pierde peleas y convierte humillación en victoria mental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La verdadera historia de Ah Q: Una novela china se publica en tapa blanda y tiene 66 páginas. Colombo Aspen presenta esta edición de Xun en castellano, identificada con el ISBN 9798182829700 y fechada editorialmente el 28 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuando llega la revolución de 1911 a Weizhuang, Ah Q se declara revolucionario ante señor Zhao, licenciado y Falso Diablo Extranjero. El pueblo le enseña qué significa eso para alguien como él.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "autores",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Traducción directa del chino, completa en nueve capítulos y sin traducción intermedia distingue esta edición en tapa blanda. Texto cotejado con Wikisource y primera edición en libro, Nahan, de 1923, en dominio público.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jugador de Fiódor Dostoievski trata ludopatía y consecuencias trágicas desde experiencia propia del autor. La grieta en el muro habla de desarraigo, recuerdos olvidados e historias familiares que regresan.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491057048",
+        "isbn-9791399137293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5afcc6d5239686d9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "61e3dcebcd19ee27",
+  "origen": "meta-web"
 }

@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el cine de animación japonesa y quiere una guía de películas de Ghiblioteca ordenada por títulos. No encaja con quien busca novela o manual técnico, porque está catalogado como guías y referencia y arte y diseño.",
+      "texto": "Para recién llegados y fans de anime que quieren 30 clásicos explicados. Jake Cunningham y Michael Leader van de Akira y Ghost in the Shell a your Name y gemas ocultas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura de Minotauro, con 192 páginas en castellano. Guía de películas anime de Ghiblioteca (Series y Películas) en tapa dura mantiene las páginas con imágenes más protegidas y queda presentado para regalo o consulta repetida en mesa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada una de 30 películas se revisa por qué es imperdible e historias detrás de creadores que les dieron vida. Fotogramas vibrantes, carteles y retratos hacen guía visual de animación japonesa, de Akira a your Name.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ghiblioteca (NE) (Series y Películas), de Jake Cunningham, Michael Leader, comparte con Guía de películas anime de Ghiblioteca (Series y Películas) la misma autoría y el mismo objeto, las películas anime recogidas bajo el nombre Ghiblioteca. Ghiblipedia (Series y Películas), de Jake Cunningham, Michael Leader, mantiene autores y foco en esas películas, pero se presenta como repertorio más enciclopédico que como guía de visionado.",
+      "texto": "Ghiblioteca se acota a películas del estudio de Hayao Miyazaki. Ghiblipedia da 200 secretos de Studio Ghibli; Guía de películas anime abre a Akira, Ghost in the Shell y futuros clásicos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788445022405",
@@ -39,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb6a041fd441996c",
+  "encargo": 2,
+  "fuente_hash": "3c5abbe8e985ae1c",
   "origen": "meta-web"
 }

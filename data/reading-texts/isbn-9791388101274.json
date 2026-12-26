@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Babs nº 01: 1 (Humor), de Garth Ennis, Jacen Burrows, Andy Troy, Lee Loughridge, Cómic y novela gráfica con Fantasía y Humor. Quien no disfrute del cómic en formato físico o evite el humor fantástico encontrará menos afinidad aquí.",
+      "texto": "Babs inaugura una sátira de espada y brujería protagonizada por una ladrona y su espada encantada Barry. Interesa a lectores adultos de cómic fantástico con humor irreverente, violencia y personajes grotescos. La protagonista busca enriquecerse mientras sus enfrentamientos con caballeros, magos y criaturas sobrenaturales multiplican los problemas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Babs nº 01: 1 (Humor) presenta 168 páginas en edición de Planeta Cómic, más resistente para relectura y regalo. En Kindle permite llevar el mismo contenido completo en el móvil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial comienza a los 14 años, aunque Babs incluye palizas, brujería, muertos vivientes y referencias sexuales. También aparecen consumo de alcohol y personajes definidos por conductas agresivas. El tratamiento humorístico no elimina estos contenidos, por lo que su tono satírico resulta más apropiado para lectores adultos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Babs intenta conseguir dinero en un reino poblado por criaturas fantásticas, acompañada de Barry, una espada mágica poco útil. La aparición de unos caballeros desencadena enfrentamientos con muertos vivientes, elfos y otros personajes extravagantes. La acción parodia los recursos habituales de la fantasía heroica mediante decisiones impulsivas que empeoran cada situación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Historias de la guerra 4 - nuestros gansos salvajes, ambos de Garth Ennis, pero Babs nº 01: 1 (Humor) se sitúa en Fantasía y Humor frente al enfoque bélico del otro. Respecto a Johnny Red. El Hurricane (One Shot), también de Garth Ennis, cambia el escenario de Segunda Guerra Mundial por una historia de Cómic y novela gráfica con humor.",
+      "texto": "Hyde Street nº 01 también presenta un universo de personajes extremos, pero utiliza el terror como género principal. Babs recurre a la fantasía de espada y brujería para construir una sátira violenta. Historias de la guerra 4 comparte la presencia de combates y brutalidad, aunque desarrolla relatos bélicos de tono dramático en lugar de humor fantástico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418589454",
-        "isbn-9791388003738"
+        "isbn-9791388101793",
+        "isbn-9788418589454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1d3c5eb59f7ec4e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c0bce9165e382dab",
+  "origen": "copilot-web"
 }

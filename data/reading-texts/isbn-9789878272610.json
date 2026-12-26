@@ -1,34 +1,40 @@
 {
   "id": "isbn-9789878272610",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antes de pictures, de Douglas Crimp, figura entre las obras de biografías y memorias vinculadas al arte y el diseño. Esa combinación temática permite situarlo entre las lecturas sobre trayectorias personales relacionadas con el ámbito artístico, con una edición en castellano publicada por Caja Negra.",
+      "texto": "Las memorias de Douglas Crimp interesan a lectores de historia del arte contemporáneo y autobiografía cultural. El autor reconstruye su vida en Nueva York durante las décadas de 1960 y 1970, antes de la exposición Pictures. Los recuerdos personales se entrelazan con los debates artísticos, las amistades y la transformación cultural de la ciudad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Nueva York aparece como escenario de los cambios artísticos que precedieron a Pictures, la exposición de 1977. Douglas Crimp relaciona su formación intelectual con el arte conceptual, la performance y los debates sobre representación y sexualidad. La narración utiliza la memoria personal para mostrar cómo esas prácticas surgieron dentro de una comunidad cultural concreta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ARTURO BALTAR: El caminante que deshoja paisajes y Antes de pictures coinciden en la relación entre una figura personal y el ámbito artístico. El primero identifica expresamente a ARTURO BALTAR como protagonista, mientras que el segundo lleva la firma de Douglas Crimp y se clasifica entre las biografías y memorias relacionadas con el arte y el diseño.",
+      "texto": "El clavo solitario también se vincula al mundo de las galerías y las trayectorias artísticas, aunque parte del cierre de una galería en 2006. Antes de pictures reconstruye desde la memoria personal el ambiente cultural de Nueva York en los años sesenta y setenta. Joaquín Oses comparte el interés por una figura vinculada a las artes visuales, pero adopta una perspectiva biográfica e histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494706295"
+        "isbn-9791399011890",
+        "isbn-9788413355078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1f5f397fda45f19",
+  "encargo": 2,
+  "fuente_hash": "6f5b1501e8621f70",
   "origen": "copilot-web"
 }

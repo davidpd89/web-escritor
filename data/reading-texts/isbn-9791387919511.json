@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela gráfica que buscan terror y ya conocen el universo de Junji Ito. Tomie nº 02 (Novela gráfica) continúa la serie, pues el título lo identifica como el n.º 02. No encaja con quien busque empezar la historia aquí sin conocer el primer tomo ni con quien evite el terror gráfico.",
+      "texto": "Quienes ya leyeron el primer tomo de Tomie continúan aquí con once historias más. Un matrimonio de ancianos, una fábrica de sake, una canguro con un bebé extraño y un top model humillado amplían su espiral de obsesión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege las 376 páginas y la lectura de las ilustraciones. La edición de Planeta Cómic se presta a conservar el tomo en la colección. Al ser un único formato, la decisión es si se quiere este volumen para completar la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "Tomie actúa como factor común de episodios de pasión, locura y muertes sórdidas. Cabello con vida propia o un bulto cercenado de un cadáver muestran un terror episódico, centrado en cómo cada entorno se descompone a su alrededor.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Black Paradox (Novela gráfica), de Junji Ito, este tomo comparte autor y formato de novela gráfica, pero sigue la línea de Tomie en lugar de una historia independiente. Frente a Gyo (Novela gráfica), de Junji Ito, coincide en el terror dibujado por Junji Ito y se diferencia en el personaje central que da nombre a la serie.",
+      "texto": "Tomie nº 01 presenta a la joven que hechiza a los hombres hasta empujarlos a matarla. Este segundo tomo multiplica los escenarios y permite apreciar la evolución del dibujo de Junji Ito respecto a los nueve capítulos iniciales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388100161",
-        "isbn-9791387779450"
+        "isbn-9791387779474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d200a71d688e6552",
+  "encargo": 2,
+  "fuente_hash": "cdb641c28a64996f",
   "origen": "meta-web"
 }

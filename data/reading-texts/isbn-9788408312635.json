@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores infantiles interesados en conocer Italia y familiarizarse con otros destinos. Por su orientación infantil, responde a una necesidad distinta de la de los adultos que buscan una guía turística convencional.",
+      "texto": "Los viajeros a partir de 8 años interesados en ruinas romanas, torres antiguas y pueblos medievales disponen aquí de propuestas para conocer Italia. La guía combina explicaciones sobre el patrimonio del país con experiencias como navegar por canales y descubrir curiosidades en sus museos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 142 páginas permite utilizar esta guía infantil tanto durante la preparación de las vacaciones en Italia como durante el propio viaje. La cubierta flexible facilita guardarla en la mochila del pequeño lector. El formato en papel también permite compartir la lectura en familia, señalar páginas y consultarlas durante los desplazamientos sin depender de dispositivos electrónicos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las familias pueden seleccionar itinerarios a partir de las visitas y experiencias descritas, incorporando las preferencias de los pequeños viajeros. Las leyendas, los datos históricos y los desafíos complementan la exploración de ciudades, restos arqueológicos y paisajes italianos.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 142 páginas ilustradas y encuadernación en tapa blanda, el volumen propone una aproximación al patrimonio italiano desde los 8 años. Los contenidos combinan información histórica accesible con actividades que pueden realizarse durante una visita familiar a monumentos, museos o localidades medievales.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primera guía de España (Lonely Planet Junior) comparte autoría con este libro, mientras que Mi primera guía de Francia (Lonely Planet Junior) está escrita por Paige Towler. Las tres propuestas se dirigen al público infantil y se distinguen por el país que presentan.",
+      "texto": "Mi primera guía de España propone igualmente que los niños intervengan en el descubrimiento de un destino turístico. La entrega dedicada a Italia traslada esa dinámica a un patrimonio caracterizado por las ruinas romanas, las construcciones medievales y las posibilidades de navegación por canales y lagos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408312628",
-        "isbn-9788408311478"
+        "isbn-9788408312628"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2f47b82ed81872f",
+  "encargo": 2,
+  "fuente_hash": "f4bb1fd09b407e21",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Páginas en blanco define ¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO). Quien busca un cuaderno para escribir, y no una narración cerrada, encuentra aquí ese planteamiento en 104 páginas.",
+      "texto": "Las páginas sin escribir de ¿Me escribirás? están pensadas para quienes quieren llevar un cuaderno personal acompañado de estímulos literarios. La Editorial Periférica intercala citas procedentes de sus propios libros, que pueden servir como punto de partida para escribir recuerdos, pensamientos o textos creativos. El contenido principal lo aporta quien utiliza el cuaderno.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "104 páginas en blanco anuncia el subtítulo de ¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO). Editorial Periférica lo publica en tapa blanda en castellano, como único formato disponible.",
+      "modulo": "lecturas_afines",
+      "texto": "Una frase para caminar también utiliza textos breves como estímulo para la reflexión personal, pero organiza la práctica mediante un cuaderno de 52 semanas. ¿Me escribirás? deja mayor libertad de uso: reúne páginas vacías acompañadas de citas literarias de la Editorial Periférica, sin establecer una secuencia temporal ni ejercicios obligatorios.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409950935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be0d90bd286fade0",
-  "origen": "meta-web"
+  "fuente_hash": "2938beefbb5e6af1",
+  "origen": "copilot-web",
+  "encargo": 2
 }

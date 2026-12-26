@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Círculo Escarlata: 3 (PERISCOPIO), de César Mallorquí, pertenece a la narrativa juvenil de aventuras; el título lo identifica como el n.º 3. Su referencia central es el Círculo Escarlata y forma parte de Periscopio, dentro de la narrativa contemporánea publicada por Edebé.",
+      "texto": "Interesa a lectores juveniles desde 12 años que leyeron Las Lágrimas de Shiva y buscan su continuación. Cuatro años después, en el verano de 1973, aparece un segundo fantasma que da miedo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Círculo Escarlata: 3 (PERISCOPIO) tiene 268 páginas en tapa blanda. Edebé publicó esta edición en castellano en 2020, dentro de Periscopio. La encuadernación corresponde a un volumen de aventuras juveniles cuyo título incorpora el número 3.",
+      "modulo": "encaje_documentado",
+      "texto": "Beatriz Obregón olía a nardos y ayudó a hallar un collar perdido setenta años; el nuevo espíritu es menos amable. Mansión Kraken y Círculo Escarlata desplazan el misterio hacia una secta siniestra.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las lágrimas de Shiva (Nueva edición) abre con el primer fantasma y el collar hallado gracias a él. El Círculo Escarlata vuelve cuatro años después, con mansión, secta antigua y espíritu hostil.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468372198",
+        "isbn-9788468372181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ff8a5974cccadcc",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c442d5e83765dbe1",
+  "origen": "meta-web"
 }

@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moisés Sánchez titula Por el bien de todos una obra incluida por Editorial Autografía en misterio y también en clásicos. El título desplaza el conflicto hacia un beneficio colectivo, sin nombrar protagonista ni lugar. Son 328 páginas en castellano, con fecha editorial de 2026-11-18.",
+      "texto": "Atrae a quien busca thrillers policiales con dilemas morales: el agente Lucas Vega persigue a Bruno tras el asesinato de cinco policías en una ciudad donde la libertad de los presos tiene un precio letal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "328 páginas en tapa blanda forman Por el bien de todos. Editorial Autografía no suma Kindle ni audiolibro a esta edición de Moisés Sánchez.",
+      "modulo": "encaje_documentado",
+      "texto": "La trama contrapone la pesquisa forzada de Lucas junto a una compañera indeseada con el encierro de Bruno, seis años después del giro que marcó su vida. Con 328 páginas, la tensión avanza entre expedientes ocultos y reglas penitenciarias extremas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 0047. Lo que el río se lleva la atmósfera de secretos urbanos bajo vigilancia, aunque aquí pesa más la maquinaria carcelaria. Frente a La primera muerte de Lola Han, sustituye la caza de un asesino en serie por un pulso institucional.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410909106",
+        "isbn-9791388137129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49137c6389a717e8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ec8bdf828f86533b",
+  "origen": "gemini-web"
 }

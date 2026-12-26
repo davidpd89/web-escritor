@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El picnic de Birdie es una lectura infantil breve centrada, por su título, en un picnic relacionado con Birdie. Jessica Nicole McAnelly firma esta obra de 26 páginas, publicada en castellano por Editorial Salto Al Reverso dentro del ámbito infantil.",
+      "texto": "Interesa a niños pequeños que aprenden rutinas con animales del bosque. Birdie, pajarita azul, guía a sus amigos paso a paso: lavarse patas y alas, mantener alimentos fríos y manipularlos de forma segura antes del picnic.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El picnic de Birdie cuenta con una edición de 26 páginas en tapa dura. Editorial Salto Al Reverso publica este volumen de Jessica Nicole McAnelly en castellano, con fecha del 2026-11-24 e ISBN 9798168239264.",
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 12 años figura como edad recomendada para este álbum ilustrado de 26 páginas. Ilustraciones coloridas y pasos breves, desde empacar la canasta hasta extender la manta, acompañan cada lección de seguridad alimentaria.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Animales del Mundo: Volumen 1 reúne tres aventuras de animales. Los Cuentos de Gusanete: 1. Gusanete y sus amigos 2. Gusanete y las luciérnagas 3. Gusanete y la cueva de las galletas sigue a Gusanete.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409946365",
+        "isbn-9781997418061"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99f9c305fde0db66",
-  "origen": "copilot-web"
+  "fuente_hash": "fe2a26ffdedb94fd",
+  "origen": "meta-web"
 }

@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Emma Colt una historia donde romance, misterio y aventuras conviven en clave juvenil; su título lo presenta como Ficción crossover. No encaja con quien quiere solo intriga sin componente romántico ni con quien evita la novela juvenil.",
+      "texto": "Desde los 14 años, Cuenta atrás para salvarte interesa a lectores de thriller juvenil con romance y secretos familiares. Emma Colt construye el misterio alrededor de un diario que cuestiona la muerte de Julieta. La atracción entre Maia y Cameron se desarrolla mientras aumenta el peligro de investigar lo ocurrido en Bolcáriz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La muerte de una madre y el fallecimiento sospechoso de una joven son los conflictos más delicados de esta novela recomendada desde los 14 años. La investigación incorpora amenazas y la posibilidad de que alguien haya encubierto un crimen. El romance aparece vinculado a la desconfianza y al peligro.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas resultan manejables para llevar a clase o leer en trayectos. Al ser el único formato disponible, es también el que sirve para regalo juvenil sin pensar en alternativas.",
+      "modulo": "encaje_documentado",
+      "texto": "Maia encuentra en Bolcáriz el diario de Julieta, fallecida dos años antes, y comienza a cuestionar la explicación de su muerte. Cameron ocupa un lugar central tanto en sus sospechas como en sus sentimientos. La novela combina investigación personal, duelo y atracción romántica en un entorno donde alguien protege secretos antiguos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El legado Hawthorne (Una herencia en juego 2) (Best Seller | Ficción) comparte el cruce de misterio y romance juvenil con juegos y secretos, pero con herencia millonaria como motor. La última vez que pienso en ti (Novela) se acerca por el romance juvenil contemporáneo, sin el elemento de páginas selladas ni el foco en aventuras de Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover).",
+      "texto": "Mentiras y secretos también relaciona atracción romántica y desconfianza entre personajes que ocultan información. Cuenta atrás para salvarte añade una investigación sobre una muerte y utiliza un diario como punto de partida. Una herencia en juego comparte los enigmas y secretos familiares, aunque desarrolla su misterio mediante acertijos y una herencia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387652500",
-        "isbn-9788408318804"
+        "isbn-9788418057618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61ce06d7bfe6051c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "84dc3c9edb61c4fb",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dibujos adorables paso a paso (Dibujos adorables paso a paso): Más de 600 dibujitos súper monos reúne propuestas guiadas de dibujo en 160 páginas pensadas para tiempo libre y arte. Su enfoque práctico encaja con quien busca aprender trazos sencillos en lugar de leer una historia narrativa. La edición de DK salió en tapa blanda el 4 de junio de 2026.",
+      "texto": "Más de 600 tutoriales trazo a trazo para lectores desde 16 años sin conocimientos previos. Flores, búhos, peces, gatitos, cometas y barcos salen de formas simples. Solo hacen falta lápiz y papel.",
       "evidencias": [
         "sinopsis_editorial",
+        "edad_recomendada",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Edad recomendada desde 16 años, en tapa blanda de 160 páginas. El método progresivo reparte motivos en pocos pasos por dibujo. Páginas de inspiración, variaciones y patrones amplían los tutoriales.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El libro de los juegos: 1.000 ideas para divertirse sin pantallas. Con tableros de juego incluidos (Hobbies), de DK, este título concentra la actividad en el dibujo guiado más que en dinámicas lúdicas variadas. Con LEGO® Minecraft - Diccionario visual: Incluye una minifigura exclusiva, de DK, comparte el atractivo visual de catálogo, pero prescinde de piezas o figuras añadidas.",
+      "texto": "El libro de los juegos reúne 1.000 ideas sin pantallas y tableros incluidos. Dibujos adorables paso a paso concentra la actividad en tutoriales de dibujo. LEGO Minecraft - Diccionario visual explora un mundo de piezas y criaturas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241818985",
-        "isbn-9780241802717"
+        "isbn-9780241818985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28f46092bae327c1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6dbda72cba35246a",
+  "origen": "meta-web"
 }

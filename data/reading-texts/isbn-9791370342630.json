@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos breves de terror enmarcados en la colección Nuevos clásicos juveniles encajan con lectores jóvenes que buscan relatos de misterio sin la extensión de una novela. Quienes prefieran historias extensas o ajenas al terror pueden descartarlo.",
+      "texto": "Lectores desde 12 años que gustan de misterios y finales sin aliento tienen tres cuentos de Edgar Allan Poe. El gato negro, El corazón delator y también El pozo y el péndulo ocupan 96 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible en el catálogo es la tapa dura de Susaeta Ediciones, con 96 páginas. Este formato resiste mejor el trajín en mochila o estantería que una edición frágil, aunque no ofrece alternativa digital ni de audio.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Lugares abandonados, misterios sin resolver y terror clásico marcan el contenido delicado. La recomendación es desde 12 años, en tapa dura de la colección Nuevos clásicos juveniles.",
       "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El gato negro, El corazón delator y El pozo y el péndulo forman una entrada a Poe en solo 96 páginas ilustradas por Alberto G Ayerbe. Misterios sin resolver, lugares abandonados y finales que dejan sin aliento son el reclamo declarado. Es terror clásico en relatos cortos, para probar el género sin una novela larga.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte firma y colección con El Principito, de Adaptación de Sara Torrico: El Principito, de Adaptación de Sara Torrico y con Heidi, de Adaptación de Sara Torrico: Heidi, de Adaptación de Sara Torrico. La diferencia para quien lee está en el registro: aquí predominan los relatos de terror, frente a las adaptaciones de tono clásico y costumbrista de esos títulos.",
+      "texto": "Susaeta - El principito (Nuevos clásicos juveniles) propone una historia tierna sobre amistad y amor en la misma colección. Cuentos de terror cambia ese tono por Poe, lugares abandonados y finales que cortan la respiración.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467739879",
-        "isbn-9788467739848"
+        "isbn-9791370342531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9c0f51b8f4b7caf",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "05571c1e2d3b5727",
+  "origen": "meta-web"
 }

@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el agua, de Tara Menon, pertenece a la narrativa contemporánea y utiliza una imagen relacionada con el agua como título. Sus 232 páginas conforman una novela de extensión media para lectores interesados en ficción contemporánea, con esa referencia acuática como elemento identificador de la obra.",
+      "texto": "Lectores de duelo y amistad siguen a Marissa, que pierde a su madre a los seis años y vive en isla tailandesa del mar de Andamán. Allí explora bosques, arrecifes y playas con Arielle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Adn Editorial Grupo Anaya publica Bajo el agua en tapa blanda y Kindle. La edición impresa de Tara Menon tiene 232 páginas en castellano, mientras que Kindle ofrece el mismo título en formato digital. La cifra de páginas corresponde al volumen en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "El tsunami del 26 de diciembre de 2004 separa a Marissa y Arielle para siempre. Ocho años después, en Nueva York ante tormenta devastadora, Marissa aprende a sobrevivir en mundo precario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando seas feliz, golpea tú primero se anuncia como novela feroz e íntima de Tatiana Țîbuleac. El inequilibrio pregunta por suelo firme perdido; Bajo el agua une tsunami, amistad y cambio climático.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433952332",
+        "isbn-9791387641962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40e5f4c3ae7a4eea",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5292af1dfbcb813a",
+  "origen": "meta-web"
 }

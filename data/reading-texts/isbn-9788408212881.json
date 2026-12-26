@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de las aventuras de Geronimo Stilton y de historias cortas para leer por su cuenta. Con 128 páginas, se adapta a lectores que empiezan a afrontar libros con capítulos. No encaja con quien busque una lectura larga para adultos o una novela sin ilustraciones.",
+      "texto": "Desde 9 años, quien ríe con vacaciones desastrosas irá a Puerto Vallarrata en volumen 19. Tiburones, cucarachas, quemadura solar, paracaídas y puenting impiden descansar al protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Editorial Planeta. Sus 128 páginas lo hacen ligero para llevarlo al colegio, de viaje o de vacaciones. Es una opción práctica para la lectura diaria y para guardarlo en la mochila.",
+      "modulo": "edad_y_formato",
+      "texto": "128 páginas solo en tapa blanda piden lector desde 9 años, con traducción de Manuel Manzano. Volumen 19 encadena tiburones, cucarachas, morros quemados al sol, paracaídas y puenting en Puerto Vallarrata, hasta desear volver a casa para descansar.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "traduccion",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El gran libro del Reino de la Fantasía, este volumen es una entrega numerada de Geronimo Stilton, Geronimo Stilton 19, con una aventura más breve. Comparte autor y aventuras con La magia del hielo en el Reino de la Fantasía (Geronimo Stilton), pero aquí la historia se presenta como un episodio de la serie principal.",
+      "texto": "¡Ay, ay, ay, qué aventura en Hawái! busca ladrón de collar valiosísimo con prueba de supersurf. ¿Querías vacaciones, Stilton? acumula tiburones, cucarachas y puenting sin misterio de robo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408132004",
-        "isbn-9788408321231"
+        "isbn-9788408224921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62eeca8db92e220e",
+  "encargo": 2,
+  "fuente_hash": "a48d1451837913a2",
   "origen": "meta-web"
 }

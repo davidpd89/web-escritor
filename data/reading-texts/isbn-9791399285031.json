@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Irène Némirovsky reúne aquí Las orillas dichosas, el eco y domingo en el número 212 de Centellas, con 144 páginas en Olañeta Ediciones. Amazon lo clasifica simplemente como Novela y la editorial lo incluye en narrativa contemporánea.",
+      "texto": "Interesa a lectores de Irène Némirovsky en formato breve: tres relatos realistas, incisivos e irónicos en 144 páginas. Conflictos familiares y emociones ocultas se concentran en madres e hijas, soledad y egoísmo bajo familia acomodada.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Apariencia de familia feliz y acomodada esconde relaciones frías y tensas. Profundidad psicológica convierte emociones ocultas, soledad y egoísmo en conflicto doméstico sin grandes escenarios.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El baile: 178 (Narrativa), de Irène Némirovsky y publicada en 1930, combina crítica social y vínculos familiares en una novela representativa de la autora. David Golder: 14 (Clásicos) comparte autoría y colección distinta, mientras este volumen de Centellas agrupa tres piezas bajo Las orillas dichosas - el eco - domingo.",
+      "texto": "El baile, publicado en 1930, combina crítica social y vínculos familiares en relato representativo de Némirovsky. Las orillas dichosas - el eco - domingo reúne tres relatos de madres, hijas, soledad y egoísmo acomodado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387624613",
         "isbn-9788419877918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d40fcdd50dc831c",
+  "encargo": 2,
+  "fuente_hash": "fcf6f2db1442ec01",
   "origen": "meta-web"
 }

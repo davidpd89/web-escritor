@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 14 años, Cap de Porc Pork Mort plantea una actividad de rol para grupos de 2 a 6 jugadores. Su propuesta se centra en la fantasía oscura y en partidas de entre 120 y 300 minutos, por lo que requiere participantes dispuestos a dedicar varias horas a una misma sesión.",
+      "texto": "Para grupos de 2 a 6 jugadores que quieren rol de fantasía oscura con humor y raíz balear. Las partidas duran entre 120 y 300 minutos, así que pide una sesión larga y ganas de improvisar.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas de Cap de Porc Pork Mort se presentan en tapa dura, en una edición publicada en castellano por Cap de Porc. El volumen corresponde al juego de rol de fantasía oscura ambientado en La Isla de los Porkos y basado en Mörk Borg. La encuadernación y la extensión identifican esta presentación editorial.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Está marcado 14+ y su mundo es oscuro: columnas que caen, un rey Porko de pezuña dura y profecías del fin. El humor aligera el tono, pero el presagio de destrucción es constante.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Isla se sostiene sobre cuatro columnas y tres ya han caído sin que sus habitantes lo sepan. Balanguera y sus treinta y tres aliadas, las Moiras, tejen un destino de fin cercano que casi nadie toma en serio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dungeons & Dragons - Mundos y reinos: Aventuras Desde Greyhawk Hasta Faerun Y Mas Alla (No ficción ilustrados) comparte con Cap de Porc Pork Mort el interés por los escenarios de fantasía vinculados al rol. El libro de Adam Lee se presenta como una obra ilustrada sobre mundos y reinos, mientras que Cap de Porc Pork Mort está concebido como un juego con partidas de duración definida.",
+      "texto": "Enemigos y amantes es juego de cartas oficial de Elfhame, pensado para fans de Holly Black y partidas de cartas. Pork Mort es manual de rol ilustrado a color, basado en Mörk Borg y en leyendas baleares reinterpretadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410396623"
+        "isbn-9791388204302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d8de162c4c8b5ec",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "87881ba003eb7be4",
+  "origen": "meta-web"
 }

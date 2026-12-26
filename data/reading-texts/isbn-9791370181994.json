@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual práctico del opositor nombra directamente al opositor como destinatario y se presenta como manual práctico. Maritza Izquierdo firma el libro que Editorial Verbum incluye en autoayuda. Quien prepare una oposición encuentra esa finalidad declarada en el propio título.",
+      "texto": "Sirve a quien prepara oposiciones al empleo público en España, tanto en su primera convocatoria como tras un suspenso. Reúne 390 páginas de método para organizar temarios, simulacros y nervios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Acompaña desde la lectura de bases hasta la toma de posesión con calendarios, cuadernos de errores y pautas para pruebas orales o físicas. También incluye orientaciones para tramitar ante la Administración digital.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "390 páginas tiene Manual práctico del opositor en tapa blanda. Editorial Verbum no suma Kindle ni audiolibro a los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Cómo ser un buen maestro en su voluntad de ordenar una práctica profesional, aunque aquí el objetivo es superar exámenes y plazos administrativos. Frente a Cómo darle la vuelta a tu felicidad, cambia el bienestar general por rutinas de rendimiento.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399240719",
+        "isbn-9791388038426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a665426397aabdad",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5846d76ac8219b1b",
+  "origen": "gemini-web"
 }

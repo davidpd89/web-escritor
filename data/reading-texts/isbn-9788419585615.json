@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romance y fantasía se cruzan en Donde se posan las mariposas, de Tamara Fernández Zamora, a lo largo de 162 páginas en castellano. Azur Grupo Editorial edita este título con fecha de publicación del 29 de octubre de 2026.",
+      "texto": "Lectores de poesía contemporánea íntima encontrarán versos sobre heridas, silencios y batallas libradas en soledad. Tamara Fernández Zamora muestra un corazón frágil que, pese al dolor, busca renacer y volver a florecer.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Azur Grupo Editorial publica Donde se posan las mariposas en tapa blanda, con 162 páginas en castellano. Es el único formato disponible para este libro, sin edición en Kindle ni en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada poema invita a detenerse, reflexionar y sentir recuerdos que permanecen tras cerrar el libro. Mariposas sobre heridas convierten cicatrices en posibilidad de sanar, sin negar fragilidad humana.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ofrenda plantea amar desafiando a dioses que cobran sus deudas. Donde se posan las mariposas se queda en poemario de heridas, silencios, fragilidad y renacer, sin dioses ni universos construidos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425373688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75c5ddd7c5587095",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d97a85f37d19f799",
+  "origen": "meta-web"
 }

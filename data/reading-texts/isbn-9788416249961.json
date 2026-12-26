@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Cómic y novela gráfica dentro de Misterio y thriller y Arte y diseño, Pack rhonda de VANO encaja por ser pack en tapa dura de 144 páginas. No encaja con quien busca novela solo textual, porque la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Amantes del thriller en cómic ambientado en Estados Unidos de los años 60 tienen la serie completa en 3 álbumes. Rhonda huye con maletín de billetes de la mafia y monta en tren destino Hollywood.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En este catálogo está en Tapa dura, el formato de su edición de Trilita Ediciones. Con 144 páginas, la tapa dura protege mejor el pack para colección y regalo, y mantiene el pliego de arte y diseño.",
+      "modulo": "encaje_documentado",
+      "texto": "Perseguida como morena o interpretando a la doble de Dana Dane, rubia estrella de cine, Rhonda cambia de identidad. Luces y sombras de Hollywood sostienen suspense, acción, encanto y misterio sobre quién es realmente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Black lagoon 12 anuncia el regreso del manga de Rei Hiroe sin detallar trama en el catálogo. Rhonda se define por maletín mafioso, tren a Hollywood y doble de Dana Dane en los años 60.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467971651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4e16f052de73ac1",
+  "encargo": 2,
+  "fuente_hash": "debc9dc07e19c77e",
   "origen": "meta-web"
 }

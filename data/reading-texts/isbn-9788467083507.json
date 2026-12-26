@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por los misterios criminales de Agatha Christie es el principal criterio de lectura de Asesinato en el campo de golf (Biblioteca Agatha Christie). Booket incluye este título en su oferta de narrativa de misterio en castellano.",
+      "texto": "Los enigmas de Hércules Poirot interesan aquí a lectores de novela detectivesca basada en pistas y conexiones ocultas. Agatha Christie presenta dos asesinatos cometidos con la misma arma en el norte de Francia. La investigación exige relacionar ambos cadáveres con un crimen anterior que sigue preocupando al detective.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Paul Renauld solicita ayuda a Poirot porque teme ser asesinado, pero el detective y Hastings llegan después de su muerte. El hallazgo de otro cadáver apuñalado con la misma arma complica la investigación. La novela plantea un misterio donde las coincidencias entre víctimas y los antecedentes criminales resultan decisivos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa criminal de Agatha Christie, Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) ofrece una alternativa organizada en narraciones breves. Asesinato en el campo de golf (Biblioteca Agatha Christie) presenta un título individual de misterio centrado en un asesinato.",
+      "texto": "Los trabajos de Hércules también presenta investigaciones de Poirot basadas en la deducción, pero distribuye sus enigmas en doce relatos independientes. Asesinato en el campo de golf desarrolla una investigación continuada sobre dos muertes relacionadas. El interés se concentra en reconstruir conexiones entre sospechosos y hechos del pasado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408325680"
@@ -30,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27d84ed0ed329022",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "857b0be71021af01",
+  "origen": "copilot-web"
 }

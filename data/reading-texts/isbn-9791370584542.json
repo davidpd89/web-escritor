@@ -4,32 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel premiere. Los vengadores de jed mackay 03: caza sangrienta corresponde a una entrega de cómic centrada en Los vengadores. El título la identifica como el n.º 03 de la serie de Jed Mackay y vincula esta entrega con Caza sangrienta. Francesco Mortarino y C.f. Villa completan los autores de este volumen.",
+      "texto": "The Avengers 12-16, de Jed Mackay, Francesco Mortarino y C.f. Villa, se liga a Caza sangrienta. Capitán América reúne a Mercurio, Ojo de Halcón, Hércules y Tóxica contra fuerzas vampíricas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 120 páginas de Marvel premiere. Los vengadores de jed mackay 03: caza sangrienta se presentan en tapa blanda, con edición bunko de Panini Marvel. El volumen está publicado en castellano y fechado el 2027-01-28. Su ISBN es 9791370584542.",
+      "modulo": "encaje_documentado",
+      "texto": "Hordas de chupasangres por el mundo y un líder enemigo que vuelve personal la cruzada para el Capitán América. El tomo añade además un enfrentamiento de Los Vengadores contra Orchis.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El vínculo con Caza sangrienta y la participación de Jed Mackay permiten comparar Marvel premiere. Los vengadores de jed mackay 03: caza sangrienta con Marvel premiere. Caza sangrienta. Red band. El primero identifica una entrega de Los vengadores, mientras que el segundo reúne material de FCBD 2024: Blood Hunt y Blood Hunt: Red Band 1-5. La diferencia está en la serie protagonista y en los materiales recopilados.",
+      "texto": "Marvel premiere. Caza sangrienta. Red band contiene Blood Hunt: Red Band 1-5, el evento central. Marvel premiere. Los vengadores de jed mackay 03: caza sangrienta muestra al equipo interino del Capitán América contra vampiros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370582203"
@@ -38,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc6cf786c5129273",
-  "origen": "copilot-web"
+  "fuente_hash": "cc8bdbdf11a06732",
+  "origen": "meta-web"
 }

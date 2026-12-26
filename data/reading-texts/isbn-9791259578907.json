@@ -4,41 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resolver casos inspirados en el universo de Agatha Christie define el trabajo de Sarah Dvojack en Agatha Christie. ¿Quién lo hizo? Resuelve los casos más famosos de la Reina del Crimen (FICCIÓN). Propone rastrear pistas y sospechosos en escenarios como el Nilo o el Orient Express en un recorrido de 64 páginas.",
+      "texto": "Los casos de Agatha Christie se convierten aquí en ejercicios de observación y deducción para aficionados al misterio. Sarah Dvojack propone localizar indicios y sospechosos en escenarios inspirados en las novelas de la escritora. El Orient Express y el Nilo sirven de ambientación para resolver enigmas en lugar de seguir una narración convencional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Encuadernada en tapa dura por Magazzini Salani aparece Agatha Christie. ¿Quién lo hizo? Resuelve los casos más famosos de la Reina del Crimen (FICCIÓN) desde el 2026-11-02. Suma 64 páginas en castellano con el ISBN 9791259578907.",
+      "modulo": "lecturas_afines",
+      "texto": "80 crímenes imposibles de resolver comparte con el libro de Sarah Dvojack la resolución de enigmas mediante pistas y deducciones. Murdle. Laberinto letal incorpora un puzle físico y sitúa el asesinato en un laberinto. La propuesta de Dvojack utiliza escenarios asociados a Agatha Christie, como el Orient Express y el Nilo, para investigar sospechosos e identificar culpables.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 80 crímenes imposibles de resolver (FUERA DE ESCENA), de Gareth Moore y Laura Jayne Ayres, coincide en el juego detectivesco pero ancla sus escenas en referentes concretos de Agatha Christie. A diferencia de Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo), de Javier Asensi, no apoya la resolución en crucigramas sino en el examen de pistas y sospechosos.",
-      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388015816",
-        "isbn-9791388220586"
+        "isbn-9791388015816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f52acf625805f4d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f34ab6c4c117bdd1",
+  "origen": "copilot-web"
 }

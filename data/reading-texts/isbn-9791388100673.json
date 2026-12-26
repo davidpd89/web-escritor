@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spawn: Medieval Spawn: 1 (Superhéroes) encaja con lectores que siguen a Todd McFarlane, Rory McConville, Marco Itri y Ulises Arreola y buscan un cómic de 104 páginas. No encaja con quien evita relatos de superhéroes ambientados en el pasado, porque su asunto es ese enfrentamiento con armadura.",
+      "texto": "A partir de 14 años, para lectores de Spawn atraídos por la fantasía oscura medieval. Sir Jon de York, Medieval Spawn, lidera la guerra contra legiones demoníacas en un volumen que recopila los números 1 a 4.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Spawn: Medieval Spawn: 1 (Superhéroes), de Todd McFarlane, Rory McConville, Marco Itri y Ulises Arreola, consta de 104 páginas y solo está en Tapa dura. El acabado de Planeta Cómic de 2026-09-23 protege mejor el dibujo a página completa y aguanta la relectura. Al ser de 104 páginas, el tomo en tapa dura queda compacto para estantería y para regalo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación empieza a los 14 años y conviene tener en cuenta su violencia explícita en la premisa. Sir Jon deja un rastro sangriento luchando contra dragones, gigantes, magos y hordas de monstruos, con ataques indiscriminados de demonios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El pasado misterioso de uno de los Engendros Infernales se explora mediante honor, amenaza cataclísmica y redención. Rory McConville escribe y Marco Itri dibuja la expedición con la que Medieval Spawn reúne un ejército para proteger a quienes le rodean.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spawn Gunslinger nº 07: 7 (Superhéroes), de Todd McFarlane, Carlo Barberi comparte autor y cabecera con Spawn: Medieval Spawn: 1 (Superhéroes). La diferencia está en el momento que propone cada entrega, una centrada en el oeste y otra con el subtítulo Medieval Spawn, con tono de pistolero en una y de caballero en la otra.",
+      "texto": "Spawn: Dominio Infernal ofrece más aventuras del antihéroe de Todd McFarlane en clave de superhéroes. Medieval Spawn traslada ese universo a Sir Jon de York, con dragones y legiones demoníacas, mientras Spawn Gunslinger nº 07 mantiene a otro Spawn como centro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387919429"
@@ -38,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b028aff6ad20057c",
+  "encargo": 2,
+  "fuente_hash": "7088dac45be9dd41",
   "origen": "meta-web"
 }

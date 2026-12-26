@@ -4,17 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "48 páginas de decisiones conducen al monte Olimpo, donde los dioses eligen héroe o heroína. Nathalie Lescaille convierte mitos griegos conocidos en desafíos que hay que superar para volver a casa sano y salvo.",
+      "texto": "A partir de los 8 años, los niños interesados en los mitos griegos pueden participar en una aventura de decisiones y desafíos. El monte Olimpo sirve de escenario para una misión en la que los dioses encomiendan distintas pruebas. La lectura exige elegir cómo actuar para superar los obstáculos y encontrar el camino de regreso.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los desafíos del monte Olimpo se presentan en 48 páginas, con tapa blanda e ilustraciones de Nikol. La recomendación comienza a los 8 años. Su estructura de libro-juego permite tomar decisiones durante la aventura y explorar diferentes posibilidades, de modo que la participación del lector forma parte del desarrollo de la historia.",
+      "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! (Juan Gómez-Jurado y Bárbara Montes) propone enigmas en un castillo. Escape Game. Una aventura entre mitos griegos (No ficción) traslada las pruebas al Olimpo y a los dioses.",
+      "texto": "Amanda Black - Escape Book comparte con Escape Game. Una aventura entre mitos griegos el formato de lectura participativa basada en superar pruebas. El primero propone enigmas relacionados con el castillo del Vizconde; el segundo traslada los desafíos al monte Olimpo y utiliza los mitos griegos para plantear decisiones que determinan el avance de la aventura.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
@@ -28,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d05f4d2c61af2ae3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fb13f1346c1f8ab8",
+  "origen": "copilot-web"
 }

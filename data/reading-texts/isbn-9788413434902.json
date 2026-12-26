@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ernesto acude cada mañana al puerto y Cándido, su loro, lo acompaña mirando el mar en un álbum de 32 páginas. Xosé Manuel González cuenta una separación y un posible reencuentro, con instalaciones de Pablo Otero dialogando con el texto.",
+      "texto": "Desde los 6 años, puede interesar a pequeños lectores que disfrutan de las historias sobre la amistad entre personas y animales. El vínculo entre Ernesto, un marinero retirado, y el loro Cándido permite hablar de la separación, la espera y la importancia de sentirse acompañado.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación desde los 6 años se acompaña de un álbum de gran formato y 32 páginas que favorece la observación compartida. Pablo Otero construye personajes y escenarios mediante instalaciones y objetos artísticos, dando a las imágenes una dimensión cercana a la escenografía teatral.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento de don Quijote (Álbum ilustrado. Obras de autor/a), de Emilio Pascual, comparte el álbum ilustrado en Obras de autor/a, pero acerca un clásico de las letras hispanas. Telmo y su amiga Sombrita, de Pepa Chacón, pone una amistad en el título, como Ernesto y Cándido, aunque sin el puerto ni los siete mares.",
+      "texto": "El Tigre Nariz comparte la búsqueda de compañía y el sentimiento de pertenencia a través de personajes animales. La aventura del tigre parte de haberse perdido, mientras que El faro del retorno explora la incertidumbre de un loro que espera recuperar la compañía de su amigo humano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788413434711",
-        "isbn-9791399337501"
+        "isbn-9789894932802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c4f5557251354e6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "61ba0fb2573dbabb",
+  "origen": "chatgpt-web"
 }

@@ -4,39 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo lo que nunca fuimos: 1, de Alice Kellen, pertenece al romance y cuenta con 352 páginas. Se orienta a lectores adultos que buscan una novela centrada en este género y prefieren una extensión intermedia. No responde a quien busque fantasía épica, investigación histórica o un libro de divulgación.",
+      "texto": "La primera entrega de Deja que ocurra introduce una relación condicionada por el duelo y la cercanía familiar. Puede interesar a lectores de romance contemporáneo que prefieran conflictos sentimentales ligados a la recuperación personal. Leah ha abandonado la pintura tras perder a sus padres y empieza a convivir con Axel, de quien lleva años enamorada sin que él lo sepa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Todo lo que nunca fuimos: 1 está disponible en tapa blanda y Kindle. La edición impresa de Editorial Planeta reúne sus 352 páginas en papel, mientras que Kindle permite llevar la lectura en un dispositivo compatible. La primera opción sirve para conservar o prestar el ejemplar físico; la segunda, para leer sin transportar el volumen.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos, de Alice Kellen, es la comparación más directa para Todo lo que nunca fuimos: 1. Ambos comparten autora y el título Todo lo que nunca fuimos, pero Deja que ocurra reúne además Todo lo que somos juntos. El título de la edición individual identifica Todo lo que nunca fuimos como el n.º 1, mientras que el volumen conjunto anuncia dos obras.",
+      "texto": "Deja que ocurra reúne esta historia y su continuación en un solo volumen, mientras Todo lo que nunca fuimos permite comenzar la bilogía por separado. Estuche deja que ocurra también contiene las dos novelas, pero conserva su presentación como conjunto. La diferencia para el lector reside en adquirir únicamente el comienzo o disponer desde el principio del recorrido completo de Leah y Axel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408317074"
+        "isbn-9788408317074",
+        "isbn-9788408231196",
+        "isbn-9788408323327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00170c6abf04a462",
+  "encargo": 2,
+  "fuente_hash": "7ce3ac0c0e33b4b8",
   "origen": "copilot-web"
 }

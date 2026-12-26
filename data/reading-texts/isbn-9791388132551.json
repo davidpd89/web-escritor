@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias y lectores infantiles que buscan un relato breve sobre el vínculo entre madre e hija o hijo, y no encaja con quienes prefieren tramas extensas o novelas para adultos. Publicado por Nubeocho en noviembre de 2026, gira en torno a la compañía cotidiana y las ilustraciones con brillos de la colección de Susannah Shane. Quien espere una historia de aventura o misterio quedará fuera de este enfoque.",
+      "texto": "Los niños desde los 3 años interesados en cuentos sobre la familia encontrarán aquí una historia centrada en la relación materna. El relato muestra juegos, aprendizajes y momentos de acompañamiento durante el crecimiento. Forma parte de Mi familia y yo, una colección ilustrada por Britta Teckentrup que incorpora efectos de brillo en las imágenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Mi mamá y yo reúne 32 páginas pensadas para resistir la consulta repetida y el regalo en la biblioteca infantil. Es el único formato disponible en este catálogo, por lo que no contempla edición de bolsillo, lectura en el móvil ni audio.",
+      "modulo": "edad_y_formato",
+      "texto": "La relación entre madres e hijos se presenta en un álbum ilustrado recomendado desde los 3 años. Sus 32 páginas permiten compartir la lectura y detenerse en escenas relacionadas con el juego, el aprendizaje y los cuidados. Britta Teckentrup utiliza detalles con acabado de brillo en las ilustraciones, un recurso visual presente en otros libros de la colección.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Mi papá y yo, de Susannah Shane, comparte la misma colección y extensión breve centrada en la crianza, aunque desplaza el foco desde la figura paterna hacia la relación con la madre. Ambos títulos mantienen un tono afectivo y accesible para primeros lectores, pero cada uno construye su escena principal en torno a un progenitor distinto.",
+      "texto": "Mi papá y yo pertenece a la misma colección y también representa el afecto familiar mediante situaciones cotidianas. Mi mamá y yo se centra en la mirada materna, los juegos compartidos y la atención al crecimiento de los hijos. El otro álbum destaca la enseñanza, la protección y las experiencias vividas con el padre.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791388132575"
@@ -40,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97898b347c568bd5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "95766317368d4b17",
+  "origen": "copilot-web"
 }

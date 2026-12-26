@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuento ilustrado con proyector en 32 páginas, Pesadilla antes de Navidad. Cine en casa: Cuento y proyector está pensado para sesiones de lectura compartida en familia sobre el universo de Disney. Libros Disney lo publicó el 2026-09-30 en tapa dura como pieza breve de cine en casa.",
+      "texto": "Niños desde los 3 años que conocen a Jack Skelleton tienen aquí cuento y proyector de Tim Burton. Cansado de Halloween, descubre la Ciudad de la Navidad y quiere rehacerla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, 32 páginas en tapa dura se leen proyectando imágenes mientras Jack pasa de Ciudad de Halloween a Ciudad de la Navidad. El plan sale mal, en sesiones cortas y guiadas por un adulto.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Pesadilla antes de Navidad. El diario de Sally, Pesadilla antes de Navidad. Cine en casa: Cuento y proyector reduce el recorrido a 32 páginas e incorpora proyector en lugar de centrarse en un volumen extenso. Frente a Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo, comparte el mismo imaginario de Disney pero prioriza la dinámica de cine en casa.",
+      "texto": "Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo deja a Jack experimentar la Navidad por sí mismo. Cine en casa añade proyector para acompañar esa misma historia de Tim Burton.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901806",
-        "isbn-9791387901882"
+        "isbn-9791387901806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5ce22489ae2ca9d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a95049d803e87aef",
+  "origen": "meta-web"
 }

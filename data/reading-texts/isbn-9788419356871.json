@@ -1,41 +1,33 @@
 {
   "id": "isbn-9788419356871",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ms. Garcia Gomez de las Heras aparece como autora de Histologia volumen II. El título lo identifica como volumen II de histología.",
-      "evidencias": [
-        "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Marban edita en castellano Histologia volumen II con 387 páginas en tapa blanda. Ms. Garcia Gomez de las Heras aparece como autora del volumen II. Tapa blanda figura como único formato disponible.",
+      "texto": "Histologia volumen II ofrece a estudiantes de ciencias de la salud una herramienta compacta para repasar Histología General y Especial. Su formato de 15,5 × 20,5 cm reúne esquemas en color y fotografías microscópicas con explicaciones sintetizadas. La organización visual facilita localizar conceptos y revisar estructuras histológicas durante el estudio de la asignatura.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "medidas_y_peso",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva, de Alicia Mata Gómez y Paula Pérez García, evalúa un tratamiento para el dolor lumbar. Histologia volumen II, en cambio, se anuncia por materia y volumen.",
+      "texto": "Histologia volumen II, en su versión de mayor tamaño, contiene los mismos materiales de estudio, pero ofrece más superficie para observar las imágenes microscópicas. Lippincott. Histología de bolsillo comparte la orientación hacia la consulta compacta. Esta presentación de 15,5 × 20,5 cm mantiene los esquemas y resúmenes visuales en un volumen más pequeño que la edición ampliada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ],
       "enlaces": [
         "isbn-9788419356840",
-        "isbn-9791388608506"
+        "isbn-9788410871007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f45281421e3493a0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cdd04fc6ffa7c8f5",
+  "origen": "copilot-web"
 }

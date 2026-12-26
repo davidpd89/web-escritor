@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que ya siguen a Agustín Gómez Arcos o quieren empezar con su obra en castellano. Quien busque un libro infantil, una guía práctica o una lectura breve encontrará aquí una novela de 336 páginas, no ese tipo de lectura.",
+      "texto": "La enmilagrada interesa a lectores de novelas sobre el poder femenino y los conflictos de las comunidades rurales. Doña Soledad Cuervo impone su autoridad sobre un pueblo andaluz marcado por las tensiones entre sus habitantes. Agustín Gómez Arcos combina las disputas por el dominio con comportamientos contradictorios, donde la crueldad convive con la compasión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se leen con comodidad en casa y se guardan bien en la estantería; en Kindle se lleva entero en el móvil para leer en trayectos. La elección depende de si se prefiere el papel para una lectura seguida o el formato digital para viajar ligero.",
+      "modulo": "encaje_documentado",
+      "texto": "El dominio de doña Soledad Cuervo condiciona las relaciones entre los habitantes de una pequeña localidad de Andalucía. La novela presenta un entorno de calor sofocante donde los deseos personales y las venganzas alimentan los conflictos. Las mujeres ocupan una posición central en una historia que mezcla autoridad, violencia y gestos de humanidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ana no (NARRATIVA), de Agustín Gómez Arcos, que comparte autor y colección, La enmilagrada es otra novela del mismo escritor y permite seguir su voz en un libro distinto. Frente a El cordero carnívoro (NARRATIVA), de Agustín Gómez Arcos, también del mismo autor, la diferencia está en la historia que cuenta cada título.",
+      "texto": "El cordero carnívoro y La enmilagrada pertenecen a la narrativa de Agustín Gómez Arcos. En la segunda, el conflicto se organiza alrededor del poder que ejerce doña Soledad Cuervo sobre una comunidad andaluza. Las tensiones entre dominio, venganza y compasión determinan una historia en la que las relaciones personales están atravesadas por la autoridad femenina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788494035357",
         "isbn-9788494218576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3430bd5ff3948947",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8748a258d763189b",
+  "origen": "copilot-web"
 }
