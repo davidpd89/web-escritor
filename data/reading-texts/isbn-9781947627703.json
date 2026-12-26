@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los héroes gemelos y la magia de la canción presenta a unos gemelos héroes y la magia de la canción. El título lo identifica como el n.º 2 de Leyendas de la Serpiente Emplumada, de David Bowles.",
+      "texto": "Segunda entrega de Leyendas de la Serpiente Emplumada para lectores de 8 a 12 años que entran en el Popol Vuh. Uno Junajpú y la Princesa Sangre engendran en Xibalbá a los gemelos destinados a restaurar el cosmos. Charlene Bowles ilustra la crueldad de los medio hermanos.",
       "evidencias": [
         "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cinco Puntos Pr lo imprime en castellano con encuadernación en tapa blanda. El volumen suma 80 páginas y su fecha de publicación es 2025-04-15, sin versión en Kindle ni en audiolibro registrada.",
+      "modulo": "esta_edicion",
+      "texto": "David Bowles adapta sus recuentos y traducciones de textos precolombinos como el Popol Vuh a novela gráfica bilingüe. Charlene Bowles dibuja a Uno Junajpú, Siete Junajpú y la Princesa Sangre. La edición en tapa blanda de Cinco Puntos Pr suma 80 páginas.",
       "evidencias": [
-        "editorial",
-        "idioma",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 8 a 12 años, 80 páginas en tapa blanda de 17,78 × 26,67 cm permiten seguir Xibalbá en viñetas grandes. El texto bilingüe reparte la lectura entre español e inglés. La extensión breve encaja antes de la tercera entrega.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los gemelos héroes y el Reino del Temor/ The Hero Twins in the Realm of Fright: The Hero Twins in the Realm of Fright (Tales of the Feathered Serpent #3), de David Bowles, continúa con los gemelos en el Reino del Temor. Este volumen, el n.º 2, se centra en la magia de la canción.",
+      "texto": "Los gemelos héroes y el Reino del Temor/ The Hero Twins in the Realm of Fright lleva a los gemelos ante la realeza de Xibalbá. Este segundo volumen cuenta antes cómo Uno Junajpú y la Princesa Sangre los engendran. Uno origina la misión y el otro la ejecuta.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781947627758"
@@ -35,6 +48,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82050a3cb6a6f590",
+  "encargo": 2,
+  "fuente_hash": "f75868fa7b9deb26",
   "origen": "meta-web"
 }

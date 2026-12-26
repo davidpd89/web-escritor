@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Sin Miedo, de José María Tamparillas, se sitúa en misterio y thriller y ocupa 258 páginas. Pregunta Ediciones lo publica en castellano, con el nombre Juan destacado en el título. Quien busque una novela de ese registro, sin referencia a una serie en el título, tiene aquí esa combinación concreta.",
+      "texto": "La desaparición de mosén Juan, antiguo sacerdote de la infancia del protagonista, desencadena una investigación en Zaragoza. Interesa a lectores de misterio con conspiraciones y personajes de pasado ambiguo. José María encuentra pistas relacionadas con una exposición artística, un cuadro perturbador y varios sucesos aparentemente inconexos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "258 páginas en tapa blanda forman Juan Sin Miedo en Pregunta Ediciones. La edición está en castellano y los formatos disponibles no añaden tapa dura. Tampoco figuran Kindle ni audiolibro junto a ese volumen impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "José María conoce a una mujer que recuerda a mosén Juan, el sacerdote para quien trabajó como monaguillo antes de su desaparición. La búsqueda conduce hacia un artista enigmático, matones y un sicario de la CIA. Los perros desaparecidos y una exposición de expresionismo salvaje amplían una trama donde las coincidencias empiezan a resultar sospechosas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso, permite comparar otra novela con ciudad y conflicto en el título. Juan Sin Miedo, de José María Tamparillas, pone el acento nominal en su protagonista.",
+      "texto": "El lado oscuro de la quinta también comienza con dudas sobre un suceso del pasado y una investigación que cuestiona su explicación oficial. Juan sin Miedo utiliza la desaparición de un sacerdote para enlazar arte, violencia y secretos. Demonología comparte el juego entre verdades y mentiras, aunque se centra en la construcción de una historia literaria de terror.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387673406"
+        "isbn-9791370313241",
+        "isbn-9788433952004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "255308da0bc9cc08",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ebcc4f2f2e78982b",
+  "origen": "copilot-web"
 }

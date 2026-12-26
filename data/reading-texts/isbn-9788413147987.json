@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya siguen a Ariana Godoy y quieren leer la trilogía completa en un solo pack. No encaja con quien busque un solo título suelto o una historia ajena al romance juvenil.",
+      "texto": "A partir de 16 años, este pack reúne las tres novelas románticas de los hermanos Hidalgo en una sola compra. A través de mi ventana, A través de ti y A través de la lluvia presentan las historias de Ares, Artemis y Apolo. El conjunto permite recorrer sus relaciones sin adquirir cada entrega por separado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en Kindle y en audiolibro. La tapa blanda reúne los tres títulos en papel, el Kindle los lleva en el móvil y el audiolibro permite escucharlos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Mi amor de Wattpad (Ficción), de Ariana Godoy, este pack reúne tres novelas de Ariana Godoy en lugar de una sola. Ambos son romance de la misma autora, pero uno ofrece la trilogía y el otro una historia independiente.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, la trilogía se centra en relaciones sentimentales juveniles y en la atracción entre sus protagonistas. El inicio de la historia presenta la fascinación de Raquel por Ares, su vecino, a quien observa desde la distancia. El contenido romántico y las cuestiones afectivas constituyen el núcleo de estas novelas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los hermanos Hidalgo articulan una trilogía de romances conectados por el entorno familiar. Ares protagoniza la relación inicial con Raquel, mientras Artemis y Apolo cuentan con sus propias historias. El formato conjunto permite seguir las tres perspectivas sentimentales dentro de un mismo universo narrativo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La trilogía A través de mi ventana comparte con Sigue mi voz el interés por los vínculos amorosos juveniles. El pack desarrolla tres historias conectadas por los hermanos Hidalgo, comenzando con la atracción de Raquel por Ares. Sigue mi voz concentra su conflicto en Klara, que desarrolla sentimientos por una persona a la que conoce únicamente por la radio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408253426"
+        "isbn-9791387871680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3894302104d1f8cb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3b83dd3feafc85ff",
+  "origen": "copilot-web"
 }

@@ -1,42 +1,36 @@
 {
   "id": "isbn-9791387745592",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cebollito protagoniza unas aventuras que el título identifica como el n.º 2, en un libro de Ana Blandina clasificado en Poesía e Infantil y juvenil. Su extensión es de 88 páginas.",
+      "texto": "Fábula poética con lectura política para quienes buscan el eco de la literatura rumana bajo censura y su traducción al español. Ana Blandiana figura en la edición con traducción de Viorica Patea y Natalia Carbajosa. Visor Libros reúne 88 páginas y 400 g en tapa dura.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Visor Libros publica Las aventuras de Cebollito: 2 en tapa dura. Son 88 páginas en castellano y ese es el único formato disponible.",
-      "evidencias": [
+        "traduccion",
         "editorial",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos y poemas para un año cualquiera: 32 (Maquinista), de Jordi Sierra i Fabra, Antonio García Teijeiro y Marta Antelo Alemany, reúne cuentos y poemas según su título. Las aventuras de Cebollito: 2 se articula alrededor de Cebollito.",
+      "texto": "Frente a El Caracol Felipe y otros cuentos, carga la fábula animal de sátira histórica vinculada a la Rumanía de 1988. En relación con Fábulas y Versos, desplaza el juego infantil de patio hacia una alegoría marcada por la represión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387883447"
+        "isbn-9788418488573",
+        "isbn-9798183051377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a28dc8988b5d917",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a89993036a3fb4b",
+  "origen": "gemini-web"
 }

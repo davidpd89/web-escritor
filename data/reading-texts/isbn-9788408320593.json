@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anna Todd firma Sunrise. El último amanecer, un romance de 432 páginas sin numeración en el título. El amanecer final anunciado marca el tono de cierre de la historia.",
+      "texto": "El verano de Oriah Pera en Mallorca combina una relación amorosa con su búsqueda de independencia. Recomendada desde los 16 años, interesa a lectores de romance contemporáneo con conflictos de madurez personal. Anna Todd presenta a una joven de veintidós años cuya enfermedad crónica y relación con su madre condicionan sus decisiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta lo ofrece en tapa blanda con 432 páginas, además de Kindle y audiolibro. Es el único de estos títulos de Anna Todd del lote con audiolibro entre sus formatos.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "After. Amor infinito (Serie After, 4) (Bestseller) exige seguir Serie After hasta su cuarto volumen, mientras Sunrise. El último amanecer no lleva esa numeración. After. En mil pedazos: Serie After, 2 (Bestseller) también pertenece a la secuencia seriada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad mínima recomendada para este romance protagonizado por una joven adulta. La enfermedad crónica de Oriah y la sobreprotección materna forman parte de su conflicto emocional. La atracción por Julián y la proximidad de su regreso a Estados Unidos introducen decisiones afectivas relacionadas con la autonomía personal.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Oriah Pera llega a Mallorca acompañando a su madre y conoce a Julián durante una salida a la playa. La relación le permite experimentar una independencia que hasta entonces había limitado por su salud y su entorno familiar. El regreso previsto a Estados Unidos convierte el romance estival en una decisión sobre el futuro que desea construir.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "After. Amor infinito también plantea decisiones difíciles dentro de una relación sentimental, pero continúa una historia marcada por secretos familiares y conflictos acumulados. Sunrise desarrolla un romance nuevo durante un verano en Mallorca. El estuche After reúne una relación más extensa y turbulenta, mientras Oriah afronta principalmente su independencia y el regreso a Estados Unidos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320111",
-        "isbn-9788408187073"
+        "isbn-9788408280156",
+        "isbn-9788408320111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd5b3715970975b0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f1343a5903ea6eb",
+  "origen": "copilot-web"
 }

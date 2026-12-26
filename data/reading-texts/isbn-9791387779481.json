@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tokyo Babylon nº 07: 7 (Manga Shojo), de CLAMP, corresponde a quien sigue esta serie en orden, pues el título lo identifica como el n.º 07. Planeta Cómic lo clasifica para público juvenil dentro del cómic y la fantasía.",
+      "texto": "Desde los 12 años, el séptimo Tokyo Babylon interesa a lectores de manga sobrenatural con secretos familiares. Subaru Sumeragi trabaja como exorcista en Tokio junto a su hermana Hokuto y Seishirō Sakurazuka. La identidad oculta de este último, heredero de un grupo de asesinos, introduce una amenaza cercana al protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Tokyo Babylon nº 07: 7 (Manga Shojo) en tapa blanda, con 158 páginas en castellano. Es el único formato disponible.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, Tokyo Babylon combina investigaciones sobre espíritus con personajes vinculados al asesinato. Subaru afronta problemas sobrenaturales mientras Seishirō oculta su pertenencia a una organización de criminales. Los exorcismos, la muerte y las identidades engañosas constituyen los elementos potencialmente inquietantes.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Subaru Sumeragi utiliza sus conocimientos de onmyōji para resolver sucesos relacionados con espíritus en Tokio. Su hermana gemela Hokuto y Seishirō Sakurazuka forman parte de su entorno inmediato. La actividad secreta de Seishirō como heredero de asesinos crea una tensión entre la investigación sobrenatural y los peligros personales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tokyo Babylon 06 (Manga Shojo) es el paso previo inmediato si se lee la serie de CLAMP en orden hasta este n.º 07. X nº 05: 5 (Manga Shojo) cambia de serie y plantea a Kamui entre salvar o destruir la Tierra, con Dragones del Cielo y Dragones de la Tierra reuniéndose. Aquí, en cambio, la referencia es Tokyo Babylon y su numeración propia.",
+      "texto": "Tokyo Babylon 06 continúa los conflictos sobrenaturales de Subaru y presenta las consecuencias de una agresión sufrida por Seishirō. X nº 03 también combina magia y amenazas graves, aunque sitúa el destino de la Tierra en el centro del conflicto. Tokyo Babylon nº 07 mantiene el foco en los exorcismos de Tokio y la identidad secreta de Seishirō.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919665",
-        "isbn-9791388102400"
+        "isbn-9791387919665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa38511501878165",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f94d0258d4f55c80",
+  "origen": "copilot-web"
 }

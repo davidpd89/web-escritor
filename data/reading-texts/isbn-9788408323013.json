@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entrega 107 de la colección, dirigida a chavales habituados a los líos rápidos de Geronimo Stilton en clave festiva. Enfrenta al abuelo y a Trampita por el premio de Pico Apestoso.",
+      "texto": "Número 107 de Geronimo Stilton: conviene a lectores desde 6 años que buscan Navidad con humor. El abuelo y Trampita compiten por el premio La mejor casa de las fiestas de Pico Apestoso.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tiene 128 páginas en tapa blanda, extensión breve para primeros lectores autónomos desde los 6 años. El duelo navideño entre el abuelo y Trampita mantiene un solo conflicto festivo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El concurso de cupcakes repite personajes de la serie, pero sitúa el duelo en la decoración navideña de las casas. Frente a Los chistes más morrocotudos 2, organiza el material en torno a un encargo y un premio.",
+      "texto": "El concurso de cupcakes es el número 106 de Geronimo Stilton, inmediatamente anterior a este 107 navideño. Aquí el abuelo y Trampita ya no compiten cocinando: se enfrentan por el premio La mejor casa de las fiestas de Pico Apestoso, con vacaciones a alta tensión.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408321286",
-        "isbn-9788467043532",
-        "isbn-9788408262633"
+        "isbn-9788408321286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e16cd2a9b6d0e478",
-  "origen": "gemini-web"
+  "fuente_hash": "c8d451129be96ea8",
+  "origen": "meta-web"
 }

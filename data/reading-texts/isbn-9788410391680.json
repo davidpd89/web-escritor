@@ -1,38 +1,27 @@
 {
   "id": "isbn-9788410391680",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo matar a un cisne 1, de Iñigo Aguas, pertenece al romance y cuenta con 480 páginas. Su extensión encaja con quien busca una novela romántica larga, frente a quien prefiere relatos breves o una lectura centrada en otros géneros. El título la identifica con el número 1, aunque esa numeración por sí sola no establece su posición dentro de una saga.",
+      "texto": "Interesa a lectores de romance contemporáneo con competición familiar y presión mediática. Morgan Brooks, leyenda de Hollywood, pone a sus diez hijos a competir por su herencia y por ser estrellas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cómo matar a un cisne 1 se presenta en tapa blanda, con 480 páginas y edición de Titania. Este formato permite leer una novela romántica extensa en papel y conservarla sin recurrir a una encuadernación rígida. Es una opción física tanto para la lectura continuada como para incorporarla a una biblioteca personal.",
+      "modulo": "encaje_documentado",
+      "texto": "Jack, adoptado a los diecisiete años, entra en un juego donde cada hermano es también rival. Su cercanía con Austin, único hijo biológico de Morgan, mezcla sentimientos, secretos y traiciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La teoría del odio (Ficción) es la comparación más directa por autoría: también está firmada por Iñigo Aguas. Frente a ese título, Cómo matar a un cisne 1 aparece identificado como romance y presenta una extensión de 480 páginas. La coincidencia de autor permite explorar ambas obras sin presuponer que compartan personajes, argumento o continuidad narrativa.",
+      "texto": "La teoría del odio pregunta qué es más fuerte, el odio o el amor, en Iñigo Aguas. Cómo matar a un cisne convierte ese choque en competición por una herencia entre diez hijos de Morgan Brooks.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408316534"
@@ -41,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5681a104c25bf3ac",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2176b4775fdf6d97",
+  "origen": "meta-web"
 }

@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano la palabra de Papa Francisco explicada para niñas y niños, dentro de religión y espiritualidad. No encaja con quien quiere un documento oficial extenso, porque este título consta de 128 páginas y se presenta como libro de conocimiento.",
+      "texto": "Desde los 7 años, para niños que comienzan a conocer las enseñanzas del papa Francisco y los valores cristianos. El contenido utiliza palabras y frases organizadas alfabéticamente para tratar asuntos cercanos, como la amistad y la familia. Su lenguaje sencillo permite abordar las reflexiones religiosas mediante conceptos reconocibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas aguantan el uso compartido en casa o en el aula y queda bien como regalo. Es el único formato disponible, editado por Editorial Planeta en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado a partir de 7 años, contiene 128 páginas y se presenta en tapa dura. La estructura de diccionario permite consultar conceptos por separado, sin necesidad de seguir una narración continua. El tratamiento de experiencias infantiles mediante frases breves favorece la lectura acompañada y la conversación sobre valores.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a C'est la confiance: 100 (DOCUMENTOS), también de Papa Francisco, este volumen está pensado para niñas y niños y no como documento numerado. Con Es tiempo de esperanza: Catequesis para el Jubileo 2025 (Raíces de la fe) comparte autoría de Papa Francisco, pero aquel es catequesis para el Jubileo y este es abecedario de palabras.",
+      "texto": "C'est la confiance también transmite una reflexión espiritual del papa Francisco, pero se centra en la figura de Teresita y se dirige a una lectura devocional. A de amor, B de bondad adapta las enseñanzas a inquietudes infantiles. Laudate deum comparte la dimensión moral de la fe, aunque desarrolla una exhortación sobre ecología y responsabilidad social.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788422023128",
-        "isbn-9788497157087"
+        "isbn-9788422023128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ea744875aa8901b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "48d2a419e54d77c9",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "@lisalioz firma Cuaderno de lecturas, de Lisha Zhou. Lisalioz, un cuaderno juvenil de tiempo libre. Sus 224 páginas en Crossbooks se plantean como objeto para registrar lecturas, no como novela.",
+      "texto": "Pensado para lectores desde los 14 años que quieren organizar sus libros y desarrollar un diario literario propio. Combina el registro de títulos pendientes y terminados con fichas personalizables, valoraciones y espacios donde incorporar decisiones decorativas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Crossbooks lo publica únicamente en tapa dura, con 224 páginas. Cuaderno de lecturas: By @lisalioz (No ficción) no consta en Kindle ni en audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 14 años, puede utilizarse para desarrollar criterios personales al valorar libros. La combinación de escritura, decoración y puntuaciones favorece una actividad autónoma en la que cada lector decide cómo representar sus impresiones literarias.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cuaderno comienza acercando al lector a las preferencias literarias de su creadora. Después propone completar fichas propias, organizar las lecturas realizadas o previstas y aplicar un sistema de valoración que puede integrarse en un diario decorado personalmente.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "World Football Records 2026 (No ficción ilustrados), de Miguel Trujillo Fernández, recoge récords de fútbol en un volumen ilustrado. Cuaderno de lecturas se distingue porque su título lo plantea como cuaderno, frente a World Fórmula 1 Records 2026 (No ficción ilustrados), de Montse Triviño González, centrado en récords de Fórmula 1.",
+      "texto": "Mi amor, ¿contamos nuestra historia? comparte la propuesta de completar un cuaderno hasta convertirlo en un recuerdo personal. Su contenido gira alrededor de las experiencias de pareja, mientras que este diario organiza descubrimientos literarios, reseñas y futuras lecturas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387598167",
-        "isbn-9791387724207"
+        "isbn-9788401042034"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "798eeb0ea2afad40",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d880a6f97cacdaf2",
+  "origen": "chatgpt-web"
 }

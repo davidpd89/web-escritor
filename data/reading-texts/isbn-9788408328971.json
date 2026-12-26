@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, según la clasificación juvenil, Naara protagoniza 160 páginas marcadas por pánico a la lluvia y las tormentas. En el instituto es popular y deseada, mientras con su madre proyecta una ira agresiva.",
+      "texto": "Para lectoras desde 12 años de novela breve sobre trauma y madre e hija, en 160 páginas de Booket. Naara entra en pánico con lluvia y tormentas por una experiencia terrible de infancia, mientras en el instituto es popular y deseada y en casa vuelca ira sobre su madre.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se marca desde 12 años y son 160 páginas en tapa blanda o bolsillo, con temas sociales y familiares y salud personal en su clasificación. Naara proyecta ira agresiva y cruel hacia su madre, la acosan imágenes infantiles y su popularidad escolar esconde ese pánico a tronar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Imágenes de una experiencia terrible de infancia acosan a Naara cada vez que llueve. Arturo Padilla de Juan centra la ficción juvenil en cómo ese suceso cambió su relación con su madre.",
+      "texto": "La popularidad escolar contrasta con imágenes que la acosan cuando truena y con una relación materna rota tras la vivencia infantil. El conflicto no es tormenta meteorológica, sino qué pasó de niña, por qué la culpa cae sobre su madre y si esa coraza de chica deseada aguantará.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cambio de planes (Ficción), de Sarah Dessen, ofrece otra ficción juvenil sin el pánico a las tormentas de Naara. Donde el recuerdo aprende a mentir gira sobre recuerdos que quizá no son propios, cercano al pasado que reverbera en Naara.",
+      "texto": "La chica invisible parte de Aurora Ríos, invisible para casi todos. April, Adam y la trayectoria de los planetas cruza chico entre sueños y chica despierta; Naara es visible y popular, pero paralizada por lluvia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399115529",
-        "isbn-9788409940370"
+        "isbn-9788408184782",
+        "isbn-9788408333210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9272a1d071c5be7",
+  "encargo": 2,
+  "fuente_hash": "fa1d28903338ec77",
   "origen": "meta-web"
 }

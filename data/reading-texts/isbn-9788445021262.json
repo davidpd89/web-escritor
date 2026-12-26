@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sakyo Komatsu firma Japan Sinks (Ciencia Ficción), con Japan y Sinks en inglés en el título. Booket lo publica en castellano con 496 páginas. Es una novela extensa de ciencia ficción, sin número de entrega en el título.",
+      "texto": "Apta para seguidores de ciencia ficción catastrofista que valoran el rigor técnico y político. Sakyo Komatsu parte de una fosa submarina para armar una alerta nacional. Traducción de Daniel Aguilar.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket lo publica como libro de bolsillo en tapa blanda y también en Kindle. La edición impresa de Japan Sinks (Ciencia Ficción) tiene 496 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Construye la tensión desde una expedición científica que detecta un colapso inminente en el Pacífico. El conflicto enfrenta la advertencia del doctor Tadokoro a la inercia institucional. Clima opresivo.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales difíciles: La Humanidad está en juego: 4 (Novela), de Rosa Montero, anuncia en el subtítulo que la Humanidad está en juego. Sakyo Komatsu titula en cambio Japan Sinks (Ciencia Ficción), con Japan y Sinks como referencias del título.",
+      "texto": "Comparte con La isla del Doctor Moreau la expedición oceánica y el peso de la ciencia, pero sustituye el experimento aislado por un desastre territorial. Frente a Pochabamba, prescinde del enigma esotérico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432249280"
+        "isbn-9781971710983"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "ced917c34749530b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ff80e1c067a5db26",
+  "origen": "gemini-web"
 }

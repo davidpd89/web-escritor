@@ -4,33 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moriarty queda descartado como asesino desde el título de El asesino NO es Moriarty (Archivo Criminal), de Alberto Jiménez. Dentro de ocio y aficiones, sus 128 páginas plantean el juego criminal de Archivo Criminal en torno a esa negación.",
+      "texto": "Aficionados a los libros-juego de deducción ya familiarizados con el formato tienen un reto exigente junto a Sherlock Holmes. Hay 20 000 sospechosos, 13 pistas y un culpable que matará antes de medianoche, sin azar ni conocimientos previos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda tiene El asesino NO es Moriarty (Archivo Criminal), de Alberto Jiménez. Editorial Alma lo publica en castellano como único formato de este volumen de Archivo Criminal.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesino está entre nosotros (Archivo Criminal), de Nate Blackwell, comparte colección y planteamiento criminal. Este volumen, de Alberto Jiménez, se diferencia por negar a Moriarty desde el título.",
+      "texto": "El asesino está entre nosotros convierte una boda en escena de asesinato, un círculo cerrado frente a estos 20 000 nombres por descartar con 13 pistas. El asesino no es Mateo también busca un culpable entre miles de sospechosos, pero con la policía pidiendo ayuda en vez de Watson.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388389030"
@@ -39,6 +23,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd002dbfb6a1c272",
+  "encargo": 2,
+  "fuente_hash": "6d9b8999cbb91105",
   "origen": "meta-web"
 }

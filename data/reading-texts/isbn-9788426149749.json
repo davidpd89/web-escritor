@@ -4,20 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer volumen de Desembrujos 24h, Una oferta muy golosa está pensado para lectores infantiles autónomos que prefieren aventuras gráficas con humor fantástico. Manuela y Rulf aceptan reformar en un día la casa de caramelo de Hansel y Gretel. Los problemas surgen cuando descubren que está encantada y que sus propietarios esperan resultados inmediatos.",
+      "texto": "La primera entrega de Desembrujos 24h interesa a lectores de cómic desde los 8 años que disfrutan del humor fantástico. Manuela y Rulf reciben el encargo de reformar en veinticuatro horas la vivienda de dulces del cuento de Hansel y Gretel. Una bruja y un ejército de galletas de jengibre complican su trabajo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Una oferta muy golosa está recomendado desde los 8 años y desarrolla su aventura en 144 páginas de cómic. Las ilustraciones de José Fragoso y el color de Laia Ferraté acompañan una historia de reformas imposibles, personajes de cuento y humor, adecuada para lectores infantiles autónomos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "genero_amazon"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La bibliotecaria nocturna y Una oferta muy golosa combinan el formato de cómic infantil con situaciones mágicas. La primera propone una aventura vinculada a libros y elementos fantásticos. La segunda convierte la casa de Hansel y Gretel en un encargo de reformas lleno de criaturas insólitas, problemas económicos y humor disparatado.",
+      "texto": "La bibliotecaria nocturna nº 01 también presenta una aventura fantástica en formato de cómic infantil, aunque vinculada a la magia y los libros. Una oferta muy golosa utiliza personajes de Hansel y Gretel y convierte una reforma doméstica en una misión llena de contratiempos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411613392"
@@ -27,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0c72ce577881d256",
+  "fuente_hash": "24667758b90880ef",
   "origen": "copilot-web"
 }

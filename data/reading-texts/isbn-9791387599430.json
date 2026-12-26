@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alicia Mariño Espuelas publica Como la vida: 110 (Los Versos de Cordelia), volumen de 152 páginas de Reino de Cordelia. La editorial lo incluye en novela juvenil y poesía, una doble etiqueta que puede despistar. El n.º 110 y Los Versos de Cordelia aclaran su lugar poético en la colección.",
+      "texto": "Segundo acercamiento de Alicia Mariño Espuelas al verso breve, recomendado desde 16 años, para lectores de lírica contemplativa. Conecta la huella del haiku con la sensibilidad occidental.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reino de Cordelia edita Como la vida: 110 (Los Versos de Cordelia) en tapa blanda de 152 páginas, en castellano. La fecha editorial es el 3 de marzo de 2026. Alicia Mariño Espuelas no aparece en tapa dura, Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Quienes esperen narración o rimas marcadas encontrarán una cadencia contenida, atravesada por la muerte y el desengaño. Sus 152 páginas en tapa blanda, con epílogo de Antonio Lafarque y colaboración de José Luis Garci, piden pausa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alterna estampas de naturaleza y desprendimiento con un registro íntimo que dialoga con maestros japoneses. El conflicto reside en sostener el asombro ante lo fugaz.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como si hubiera muerto una niña: 111 (Los Versos de Cordelia) sigue en numeración a Como la vida: 110 (Los Versos de Cordelia). Ambos comparten colección, con títulos que miran a la vida y a la muerte de una niña.",
+      "texto": "Con Aire claro comparte la atención al instante y a la despedida, pero aquí pesa más el diálogo formal con el haiku. Frente a Antología poética, ofrece un libro unitario antes que un rescate de archivo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387599485"
+        "isbn-9791388449161",
+        "isbn-9791370140908",
+        "isbn-9788477894421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a62cda98fd3df79",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1424e56a972956a7",
+  "origen": "gemini-web"
 }

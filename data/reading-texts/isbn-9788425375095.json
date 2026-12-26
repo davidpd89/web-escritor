@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A.J. Finn firma La mujer en la ventana (Novela de intriga), una novela de intriga de 544 páginas. Quien busca misterio en formato largo, dentro de Novela de intriga, encuentra aquí esa extensión.",
+      "texto": "Seguidores del suspense encerrado entre cuatro paredes tienen en estas 544 páginas un thriller de A.J. Finn, traducido por Ana Alcaina Pérez y Verónica Canales Medina. Anna Fox vigila a los recién llegados desde su casa. Pide tolerancia al giro largo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo ofrece La mujer en la ventana (Novela de intriga) en tapa blanda, Kindle y audiolibro. La edición impresa en castellano suma 544 páginas, frente a la lectura en Kindle y la escucha en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Anna Fox observa a los Russell desde su reclusión en Nueva York y, tras una escena nocturna, nadie respalda su relato. La premisa combina encierro doméstico, alcohol y sospecha, mientras el conflicto enfrenta la fiabilidad de su memoria con una posible manipulación. Mantiene el pulso en el suspense psicológico más que en el giro policial.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Grijalbo con la traducción de Ana Alcaina Pérez y Verónica Canales Medina, acompañada de opciones en Kindle y audiolibro. No añade extras documentales sobre la adaptación cinematográfica.",
+      "evidencias": [
+        "edicion",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La academia (Novela de intriga) comparte la colección Novela de intriga con La mujer en la ventana (Novela de intriga). Una anuncia una academia y la otra a una mujer en la ventana, dos puntos de partida distintos para la intriga.",
+      "texto": "Comparte tensión psicológica con El inspector Amundsen en Lillehammer, pero concentra todo el tablero en un interior urbano y un testigo cuestionado. A diferencia de El silencio en la lluvia, prescinde del procedimiento policial abierto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425365805"
+        "isbn-9791388411724",
+        "isbn-9791387845346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "072839e1988d2fba",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2c75a16a86999f69",
+  "origen": "gemini-web"
 }

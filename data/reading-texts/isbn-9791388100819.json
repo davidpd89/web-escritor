@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Suzume integral (Manga: Biblioteca Makoto Shinkai) reúne una propuesta de fantasía y aventuras juveniles en formato manga. La denominación integral identifica esta edición de la obra de Makoto Shinkai, incluida en Biblioteca Makoto Shinkai. Su planteamiento corresponde a lectores interesados en la narrativa gráfica fantástica.",
+      "texto": "Desde los 12 años, Suzume interesa a lectores de manga fantástico con una aventura vinculada al destino. La protagonista vive en Kyûshû y encuentra una puerta capaz de mostrar una realidad ajena al tiempo y al espacio. El encuentro con Sôta inicia un recorrido marcado por el cierre de esas puertas misteriosas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 576 páginas de Suzume integral (Manga: Biblioteca Makoto Shinkai) se presentan en tapa blanda. Planeta Cómic publica esta edición en castellano, con el ISBN 9791388100819. El volumen pertenece a Biblioteca Makoto Shinkai y lleva la denominación integral.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, Suzume combina situaciones sobrenaturales con escenarios abandonados y alteraciones de la realidad. La aparición de una puerta en un edificio en ruinas conduce a una experiencia que supera las leyes habituales del espacio y el tiempo. La incertidumbre ante lo desconocido constituye su principal elemento inquietante.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Suzume sigue a una estudiante de bachillerato que encuentra una puerta extraordinaria después de conocer a Sôta. Ese descubrimiento desencadena un viaje dedicado a cerrar accesos que conectan con una realidad desconocida. La premisa combina exploración sobrenatural, desplazamientos y una reflexión narrativa sobre el destino.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ella y su gato (EDICIÓN LUJO), de Makoto Shinkai y Naruki Nagakawa, comparte con Suzume integral (Manga: Biblioteca Makoto Shinkai) la autoría de Makoto Shinkai y su vinculación con el manga. La diferencia está en el asunto anunciado: Ella y su gato sitúa la relación entre una persona y un gato en el centro del título, mientras que Suzume integral pertenece a una propuesta de fantasía y aventuras juveniles.",
+      "texto": "Ella y su gato comparte con Suzume la vinculación con Makoto Shinkai, pero su premisa gira alrededor de cuatro mujeres y sus relaciones cotidianas. Dragon Ball Color Origen y Red Ribbon también utiliza el manga para contar una aventura fantástica, aunque se presenta como una serie de acción a todo color. Suzume se centra en puertas que alteran la realidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387574888"
@@ -39,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14c110c0c1f5fa5a",
+  "encargo": 2,
+  "fuente_hash": "a8079afc1c28dbde",
   "origen": "copilot-web"
 }

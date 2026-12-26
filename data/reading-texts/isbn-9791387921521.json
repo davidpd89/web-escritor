@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien sigue Disney Manga de Yana Toboso y disfruta de Fantasía en cómic y novela gráfica, con tomos de 178 páginas. No encaja con quien no quiera una serie numerada como n.º 01 vinculada a un juego y a estética de internado mágico.",
+      "texto": "Tomo único de TWISTED WONDERLAND OCTAVINELLE para lectores desde 12 años familiarizados con la franquicia. Yana Toboso adapta en 178 páginas el arco El comerciante de las profundidades marinas en la Academia Night Raven.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda de Planeta Cómic, con 178 páginas ligeras para transporte y estantería. Ese formato conserva el orden de lectura manga y encaja con la colección Disney Manga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 12 años, combina ambientación escolar mágica con un suceso anómalo que afecta a un grupo numeroso tras las notas finales. El suspense es juvenil y no exige conocer el juego al dedillo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Parte de un estudiante trasladado a un mundo paralelo que investiga qué ocurre en el campus tras los exámenes. El conflicto mezcla jerarquía académica y enigmas sobrenaturales.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Black Butler 35, de Yana Toboso, comparte autora y editorial en cómic y novela gráfica, pero cambia de franquicia victoriana a Disney. Frente a Twisted Wonderland Savanaclaw nº 01: 1 (Disney Manga), de Yana Toboso, mantiene autora, línea Disney Manga y numeración inicial, variando la casa del internado protagonista.",
+      "texto": "Se empareja con Twisted Wonderland Savanaclaw nº 01 en la misma escuela y reparto base, pero cambia el torneo previo por un incidente ligado a las calificaciones. Frente a Black Butler 35, rebaja el gótico victoriano hacia el misterio estudiantil.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467985016",
-        "isbn-9791387919146"
+        "isbn-9791387919146",
+        "isbn-9788467985016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5ca395f66debbfe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dc3a1a21db81d62f",
+  "origen": "gemini-web"
 }

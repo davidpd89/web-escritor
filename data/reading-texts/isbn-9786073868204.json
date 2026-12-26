@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía de Mario Benedetti marca el público de El porvenir de mi pasado / The Future of My Past: lectores adultos interesados en este género y en la obra del autor. Sus 200 páginas ofrecen una extensión concreta para quien busca poesía en castellano. No responde a la búsqueda de una novela de aventuras o de una narración centrada en una trama continuada.",
+      "texto": "A lectores que disfrutan del cruce entre cuento breve y verso melancólico. Mario Benedetti reúne en 200 páginas estampas de infancia, vejez y regresos sentimentales con ironía agridulce.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 200 páginas de El porvenir de mi pasado / The Future of My Past se publican en tapa blanda bajo el sello Debolsillo. Es una edición física en castellano que permite consultar los textos y volver a ellos sin depender de un dispositivo electrónico. Por su extensión, también puede transportarse como libro de lectura habitual.",
+      "modulo": "encaje_documentado",
+      "texto": "El volumen oscila entre fantasmas íntimos, revólveres y anhelos pendientes que reaparecen sin aviso. El conflicto nace del choque entre lo vivido y lo que aún espera resolución en cada figura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor, las mujeres y la vida (edición especial) (Best Seller | Ediciones Conmemorativas) comparte autoría con El porvenir de mi pasado / The Future of My Past: ambos son títulos de Mario Benedetti. También puede compararse con Poemas de amor. Antología: Selección y prólogo de Elvira Sastre (Hispánica), centrado expresamente en poemas amorosos. El segundo delimita su tema desde el título, mientras que El porvenir de mi pasado / The Future of My Past se presenta como una edición de poesía de 200 páginas.",
+      "texto": "Frente a El amor, las mujeres y la vida, centrada en el poema amoroso, aquí el pulso se reparte entre narraciones y lírica. Con Biografía para encontrarme comparte el archivo póstumo de Mario Benedetti, pero prioriza el retrato dramático.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466389341",
-        "isbn-9788420478043"
+        "isbn-9788410496446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "172e4d16e979290f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "390a883ca5a6b472",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor que quieran reunir 11 tomos de Mafalda en 1056 páginas de Quino. Quien busque un solo volumen breve o una primera toma de contacto ligera encontrará aquí un conjunto mucho mayor.",
+      "texto": "Coleccionistas que quieren las tiras completas en tomos separados disponen de los once reunidos. La caja suma 1056 páginas con Felipe, Susanita, Manolito, Miguelito y Libertad alrededor de Mafalda.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, aunque el conjunto se presenta en una caja de lata blanca y dorada. Es una opción más de colección y regalo que de transporte diario por sus 1056 páginas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura permite seguir espíritu crítico, solidaridad y dilema entre buenos y malos desde 1964. Al conservar once tomos, alterna orden de colección y consulta por volumen según personaje o momento.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La caja de aniversario es blanca y dorada, con bordes metalizados, y guarda los once tomos en tapa blanda. Lumen la presenta como edición ¡Feliz aniversario, Mafalda!, distinta de una recopilación en un solo volumen.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Colección Mafalda: 11 tomos en una lata (edición limitada), de Quino, porque ambos reúnen 11 tomos. La vida según Mafalda, de Quino, se presenta en cambio como un título único y no como colección de tomos.",
+      "texto": "Lo mejor de Mafalda selecciona momentos representativos e icónicos en 256 páginas. Esta colección conserva los once tomos completos en caja de aniversario, para leer por orden o volver a volúmenes concretos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426438188",
-        "isbn-9788426428851"
+        "isbn-9788426431394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2aa7494d6b0b7ce",
+  "encargo": 2,
+  "fuente_hash": "6becf4fa37e653a3",
   "origen": "meta-web"
 }

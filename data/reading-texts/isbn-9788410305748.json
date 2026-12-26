@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen series de manga y disfrutan del romance en formato cómic. Quien busque una novela en prosa o una historia autoconclusiva no encontrará aquí ese tipo de lectura.",
+      "texto": "Sexto volumen de Cross Game, indicado desde los 14 años para seguidores de la evolución de Kô Kitamura. El torneo preliminar hacia el Kôshien sitúa al Seishû frente al Ryûô Gakuin y a un bateador especialmente peligroso. La lectura interesa a quienes disfrutan de partidos narrados con tensión deportiva dentro de una historia de crecimiento personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, así que no hay que elegir entre ediciones: la de Distrito Manga en castellano es la única disponible. Con 296 páginas, es un tomo de manga de extensión media, fácil de sostener durante una lectura larga y de guardar junto a los demás tomos de la serie. Como no hay versión en Kindle ni audiolibro, quien quiera leer en el móvil tendrá que buscar otra forma de lectura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 14 años, presenta rivalidad deportiva y presión competitiva durante un torneo de béisbol. El enfrentamiento contra un equipo con jugadores destacados obliga a Kô a medir sus capacidades en una situación exigente. El conflicto descrito se concentra en la competición y la superación personal, sin necesidad de introducir advertencias sobre contenidos no documentados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Manga deportivo juvenil centrado en el avance del Seishû por el torneo preliminar. Kô debe lanzar contra el Ryûô Gakuin, cuyo bateador Mishima representa una amenaza comparable al talento de Azuma. La tensión nace del enfrentamiento entre habilidades individuales y objetivos colectivos, dentro de una serie que combina béisbol y maduración sentimental.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cross Game 7 (Shônen), de Mitsuru Adachi, continúa la misma serie y el mismo equipo, con el Seishû forzando la prórroga contra el Ryûô. Quien empiece por el tomo 6 seguirá mejor la trama si luego continúa con el 7, en lugar de saltar a otra serie.",
+      "texto": "Cross Game 7 continúa el partido contra el Ryûô hasta una prórroga y añade incertidumbre alrededor de Kô, mientras este tomo desarrolla la preparación y el choque inicial. Cross Game 8 lleva la serie hacia nuevos conflictos emocionales relacionados con el pasado, frente al predominio de la competición deportiva en Cross Game 6.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410305755"
+        "isbn-9788410305755",
+        "isbn-9791387962715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fa556fc89b4a2b5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eefebc06316d9e18",
+  "origen": "copilot-web"
 }

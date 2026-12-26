@@ -4,32 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Txikiberri acoge este cómic infantil de Lorenzo Montatore, identificado en el título como Los morfis 1. El huevo cósmico (Txikiberri). Quien empiece la serie debe hacerlo por este volumen numerado.",
+      "texto": "Los morfis inicia una serie de cómic para primeros lectores desde los 6 años. Su humor parte de situaciones absurdas, como encontrar un pato junto a un huevo enorme que sabe a plastilina. Oliveta y su abuelo Yayo protagonizan una aventura familiar en la que también aparece Pelusso, una culebra que amenaza a los habitantes del pueblo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa blanda forman Los morfis 1. El huevo cósmico (Txikiberri), de Lorenzo Montatore, en Astiberri Ediciones. Publicado el 12 de marzo de 2026 en castellano dentro de Txikiberri, no tiene alternativa en tapa dura ni en digital entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Pin, Pan y Pun (Txikiberri) comparte colección con Los morfis 1. El huevo cósmico (Txikiberri), aunque cambia la autoría de AtOLOnia AtOLOnia a Lorenzo Montatore. La comparación sirve para seguir dentro de Txikiberri sin continuar la misma serie.",
+      "modulo": "edad_y_formato",
+      "texto": "Los niños desde los 6 años pueden seguir este primer volumen de 64 páginas, concebido para iniciarse en el cómic y compartir la lectura en familia. La historia utiliza personajes de nombres reconocibles, situaciones visuales absurdas y un conflicto concreto con Pelusso. Su extensión permite abordar la aventura sin enfrentarse a una narración demasiado larga.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pin, Pan y Pun también utiliza pequeños animales como protagonistas de una aventura en la que deben afrontar dificultades para cambiar su situación. Los morfis se diferencia por su mundo de criaturas fantásticas y su humor disparatado. La relación entre Oliveta y Yayo añade una dimensión familiar al misterio del huevo y del visitante que aparece en su jardín.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f752cff6c1f9d8af",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "31dd20fd508c8e03",
+  "origen": "copilot-web"
 }

@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poema del cante jondo (Sin coleccion), de Federico García Lorca, centra la lectura en el cante jondo. Son 208 páginas de Editorial Comares, clasificadas en Poesía, con publicación editorial en julio de 1997.",
+      "texto": "El Poema del cante jondo interesa a lectores que estudian la juventud poética de Federico García Lorca y su relación con el flamenco. Escrito en 1921, pertenece a su primera etapa creadora. Su contexto incluye el trabajo compartido con Falla para organizar una celebración del cante jondo en Granada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) reúne dos títulos en un mismo volumen. Aquí Poema del cante jondo (Sin coleccion) va solo, y se separa también de Sonetos-lorca (Sin coleccion), centrado en sonetos y no en el cante jondo.",
+      "modulo": "encaje_documentado",
+      "texto": "La poesía temprana de Federico García Lorca encuentra en el cante jondo una forma de expresión vinculada a la tradición musical. El libro nació durante una etapa de intensa actividad creadora. La colaboración con Falla en Granada permite relacionar las composiciones con el interés del poeta por esa manifestación artística.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poema del Cante Jondo; Romancero gitano permite leer este poemario junto a otra obra vinculada a la tradición andaluza. Poeta en nueva york traslada la mirada poética a una ciudad moderna. Esta edición se concentra en los versos tempranos relacionados con el cante jondo y su contexto granadino.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788437601144",
-        "isbn-9788481512748"
+        "isbn-9788419237262",
+        "isbn-9798163300136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3895c10f3aaccd4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f73ce08d35535978",
+  "origen": "copilot-web"
 }

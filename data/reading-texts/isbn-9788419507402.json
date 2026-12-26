@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, recomendado para lectores que empiezan Historias de Cathalian por su libro 1 de 3. Ziara vive en la Casa Verde, protegida del mundo exterior, y ansía cruzar sus muros.",
+      "texto": "Desde 12 años, el arranque de HISTORIAS DE CATHALIAN conviene a lectores juveniles atraídos por mundos cerrados y travesías: Ziara sale de la Casa Verde hacia el Bosque Sagrado. El secreto revelado marca el ritmo.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Arranque de fantasía romántica juvenil: Ziara vive protegida en la Casa Verde entre las Novias del Nuevo Mundo, esperanza de los últimos hombres. Soñará con el hombre destinado a ella, cruzará los muros hacia terreno desconocido y un encuentro en el Bosque Sagrado, un camino compartido y un secreto cambiarán Cathalian para ella.",
-      "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, presenta un desplazamiento forzado, secretos de linaje y riesgo en territorio desconocido sin la crudeza bélica del cierre. Sirve como puerta de entrada gradual al tono de la serie.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construye una fantasía romántica de iniciación donde una unión obligada altera el destino asignado a la protagonista. El conflicto gira entre el resguardo de su hogar y lo que exige el camino.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Hijas del nuevo mundo cierra la trilogía, frente a este arranque en Casa Verde. April, Adam y la trayectoria de los planetas se recomienda tras otros romances de la autora, sin reino fantástico.",
+      "texto": "Frente a Hijas del nuevo mundo, ofrece el descubrimiento del tablero y el primer encuentro en lugar del desenlace bélico. Con La chica que lanzaba versos al aire, cambia el conflicto contemporáneo por un reino fantástico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419688286",
-        "isbn-9788408201298"
+        "isbn-9788418050527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "149de2a708d66963",
-  "origen": "meta-web"
+  "fuente_hash": "d4a9c3efae1c9823",
+  "origen": "gemini-web"
 }

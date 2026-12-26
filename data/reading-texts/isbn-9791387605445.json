@@ -3,15 +3,25 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Guerras mundiales, revolución soviética, fascismo, guerra civil española y descolonización se cruzan con economía y tecnología. El panorama abarca continentes distintos y cambios en sociedad, ciencia y cultura.",
+      "modulo": "para_quien",
+      "texto": "Breve historia del mundo contemporáneo interesa a quienes buscan una visión general de la historia desde 1776 hasta la actualidad. Juan Pablo Fusi Aizpurúa organiza el recorrido en capítulos breves que conectan revoluciones, guerras y transformaciones sociales. Los mapas y la cronología ayudan a situar acontecimientos de distintos continentes.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las revoluciones americana y francesa abren un recorrido que llega hasta la globalización posterior a la caída del Muro de Berlín. Juan Pablo Fusi Aizpurúa relaciona los conflictos políticos con cambios económicos, científicos y culturales. La estructura sintética se complementa con mapas, una cronología y lecturas recomendadas para ampliar cada periodo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La guerra civil española concentra su historia global en 1936 y el siglo XX europeo. Breve historia del mundo contemporáneo abre el foco desde 1776 hasta hoy, con Europa perdiendo predominio.",
+      "texto": "La guerra civil española examina un conflicto decisivo del siglo XX desde sus conexiones internacionales. Breve historia del mundo contemporáneo incorpora esa guerra dentro de un panorama mucho más amplio, desde las revoluciones del siglo XVIII hasta la globalización. La diferencia está entre estudiar un episodio en profundidad y comprender su lugar en una secuencia histórica mundial.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -21,12 +31,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "87f527cbaeb0873b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

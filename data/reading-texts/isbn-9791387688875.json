@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rojo: Historia ilustrada de un color: 78 (Las Tres Edades / Nos Gusta Saber), de Cristiana Valentini, acerca al público juvenil la historia del color rojo mediante ilustraciones. El tema combina historia y cultura visual, con un tratamiento centrado en un color concreto dentro de Las Tres Edades / Nos Gusta Saber.",
+      "texto": "Desde 12 años, atrae a lectores juveniles atraídos por el peso simbólico y material de los tintes. Cristiana Valentini repasa 48 páginas en Ediciones Siruela, con traducción de Lucía Estepa Nieto.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela ofrece Rojo: Historia ilustrada de un color: 78 (Las Tres Edades / Nos Gusta Saber) en tapa dura, con 48 páginas en castellano. La edición de Cristiana Valentini combina contenido histórico e ilustraciones sobre el color rojo y pertenece a Las Tres Edades / Nos Gusta Saber, con publicación en julio de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Enlaza trazos rupestres, púrpura fenicia, cinabrio, lacas chinas y grana azteca con significados opuestos, del lujo al peligro. La mirada prioriza contrastes culturales antes que catálogos técnicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Azul: Historia ilustrada de un color: 77 (Las Tres Edades / Nos Gusta Saber), también de Cristiana Valentini, comparte con Rojo: Historia ilustrada de un color: 78 (Las Tres Edades / Nos Gusta Saber) el estudio histórico e ilustrado de un color para público juvenil. La diferencia es el color estudiado: Azul se dedica al azul y lleva el número 77, mientras que Rojo se centra en el rojo y está identificado con el 78.",
+      "texto": "Frente a Azul, cambia el recorrido por noches estrelladas y vaqueros por la escasez histórica del carmín y la revolución. Con Civilización comparte el gusto por el arte, pero acota la escala a un solo espectro cromático.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387688639"
+        "isbn-9791387592493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a76b89613f913a0",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6747d8914b068963",
+  "origen": "gemini-web"
 }

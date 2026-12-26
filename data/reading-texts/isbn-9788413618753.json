@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A lectores infantiles que disfrutan de cuentos de caballeros y enredos cortesanos, Giuditta Campello ofrece 64 páginas en tapa dura. Shackleton Kids reúne dos relatos en estuche con vídeos enlazados.",
+      "texto": "De 5 a 7 años, este estuche interesa a niños que disfrutan de princesas que desafían las normas de su reino. Valentina quiere convertirse en caballera pese a su formación en la escuela de princesas. Las dos historias reúnen un torneo de aspirantes y una aventura con piratas en Dondolot.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Las aventuras de Valentina reúne dos cuentos ilustrados en tapa dura dentro de un estuche, con 64 páginas en total. La edad recomendada es de 5 a 7 años. Los códigos QR permiten acceder a versiones animadas de las historias, que combinan torneos medievales y aventuras piratas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Valentina. La alfombra voladora comparte el universo de Dondolot y el escudero Sami, pero agrupa dos inicios centrados en un torneo y un asalto pirata. Frente a Marina Sirena 3 - La leyenda del barco pirata, cambia la fantasía submarina por la corte medieval.",
+      "texto": "Valentina. La alfombra voladora también presenta a la princesa de Dondolot en una misión fantástica, pero traslada la aventura hasta Persia. Valentina. La fiesta de las brujas introduce hechizos y transformaciones mágicas. El estuche reúne dos historias anteriores centradas en un torneo de caballería y una celebración interrumpida por piratas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788413617190",
-        "isbn-9791387994037"
+        "isbn-9788413617299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "64c09406555aa6d0",
-  "origen": "gemini-web"
+  "fuente_hash": "e60de75646f0312d",
+  "origen": "copilot-web"
 }

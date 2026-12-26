@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sexta Sara-Li interesa a lectoras desde 9 años que siguen poderes mágicos e ilustraciones a página completa. Xia Wei se oculta con sigilo, deja foto de manos agarradas y nota de no buscarla por misión. Magos rivales obligan a encontrarla antes en 176 páginas.",
+      "texto": "Sexto tomo de Sara-Li de 8 a 11 años, interesa a lectores habituados a tramas de rastreo con ilustraciones de Patricia Pérez. Julio Santos articula la huida de Xia Wei entre notas cifradas y persecuciones.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "otros_papeles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Marcado entre 8 y 11 años, Xarpa Books lo edita en tapa blanda de 176 páginas y 350 g con 14 × 1,2 × 21,6 cm el 20 de marzo de 2026, disponible en Kindle. Figura en el puesto nº 1148 en Libros infantiles de fantasmas el 26 de diciembre de 2026.",
+      "evidencias": [
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abril Abremundos 1 - El bosque susurrador abre serie middle grade de magia, humor y aventuras. Sara-Li 6 ya va por sexta entrega buscando a Xia Wei en misión secreta ante magos rivales. Serie nueva frente a hermana, sigilo y foto con nota.",
+      "texto": "Respecto a Sara-Li 7 - Sol negro antecede al viaje europeo centrándose en la desaparición previa de Xia Wei. Con Abril Abremundos 1 - El bosque susurrador cambia el tono de persecución por una entrada más ligera a la fantasía de aula.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418875830",
         "isbn-9791387972936"
       ]
     }
@@ -26,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f1bfe428508e341e",
-  "origen": "meta-web"
+  "fuente_hash": "0cb9dd4456aa89e2",
+  "origen": "gemini-web"
 }

@@ -3,33 +3,38 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "300 páginas en tapa blanda forman Soul eater perfect edition 01: 1. Norma Editorial lo publica en castellano el 2024-12-05.",
+      "modulo": "para_quien",
+      "texto": "Puerta de entrada a la obra de Atsushi Ohkubo para quienes buscan un arranque de fantasía urbana con cacerías sobrenaturales. En 300 páginas, Maka y Soul persiguen el objetivo de forjar un arma definitiva.",
       "evidencias": [
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Establece la regla del encargo —reunir noventa y nueve almas humanas y la de una bruja— y la pone a prueba frente a Blair. El conflicto surge de la resistencia de unos adversarios que complican el cupo.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Soul eater perfect edition 02: 2 sigue a Soul eater perfect edition 01: 1 en orden directo. Soul eater perfect edition 08: 8 se aleja en numeración dentro de la misma edición de Atsushi Ohkubo.",
+      "texto": "Da paso a Soul eater perfect edition 02, desplazando el foco desde la caza inicial de Blair hacia la exigencia de la AMAM. Frente a Fire Force 13, rebaja la escala apocalíptica del conflicto para presentar personajes y reglas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467972641",
-        "isbn-9788467972702"
+        "isbn-9788467937244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8b4b20513125733",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8a561f4c6e07de12",
+  "origen": "gemini-web"
 }

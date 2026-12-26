@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Disney y Keala Kendall firman Estaremos juntos siempre. Un giro inesperado, marcado como Narrativa. Libros Disney lo incluye en ciencia ficción, fantasía, aventuras y novela juvenil, con 328 páginas. Es, por extensión y ubicación editorial, una novela juvenil larga.",
+      "texto": "Interesa a lectores juveniles de Disney que conocen a Lilo, Nani y Stitch y aceptan un escenario nuevo. Keala Kendall los lleva a entrenar en Turo, academia de la Federación Galáctica, para que Stitch pueda quedarse en la Tierra.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Disney edita Estaremos juntos siempre. Un giro inesperado en tapa blanda con 328 páginas. Es el único formato citado para Disney y Keala Kendall. No hay Kindle ni audiolibro de esta Narrativa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es 14 años para 328 páginas, más exigentes que un álbum infantil. Stitch fue creado como arma, Lilo pagó dos dólares por adoptarlo y la Federación exige probar que escucha y obedece.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Como Lilo tiene seis años, Nani viaja como responsable de entrenar a Stitch, pese a que ambos se llevan mal. El comandante de la academia parece boicotearlos y la ohana puede romperse si fracasan.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agente Stitch 4. Doble desafío: Narrativa, de Disney, comparte la marca Narrativa y la firma Disney. 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, es en cambio un recopilatorio de cuentos. Estaremos juntos siempre. Un giro inesperado añade a Keala Kendall y suma 328 páginas.",
+      "texto": "Un regalo mágico imagina a Mirabel y sus hermanas fuera de Encanto, también con un giro inesperado. Estaremos juntos siempre traslada a Nani y Stitch a entrenar lejos de la Tierra.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901493",
-        "isbn-9791387901516"
+        "isbn-9791387902636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fcc2d84c5519460",
+  "encargo": 2,
+  "fuente_hash": "542471cd6d644bf4",
   "origen": "meta-web"
 }

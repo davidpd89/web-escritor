@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para cocinar con un peque y animarle a probar nuevos alimentos, como indica el propio título de Nuria Moreno. No sirve igual a quien busque un recetario solo para adultos o sin participación infantil.",
+      "texto": "De 0 a 3 años, un cuento y más de 30 recetas buscan que el niño pruebe verduras, fruta, texturas y colores que rechaza. Lo usarán sobre todo las familias que cocinan con él y quieren acompañar la selectividad alimentaria.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y suma 96 páginas, un tamaño manejable para abrir en la cocina. Esa extensión breve facilita consultar una receta sin cargar con un volumen grueso.",
+      "modulo": "como_se_utiliza",
+      "texto": "El niño participa en cada paso de las recetas para familiarizarse con los ingredientes antes de comerlos. Antes, el cuento lo anima a probar lo que rechaza y una explicación aclara a los adultos qué es la selectividad alimentaria.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja indicada va de 0 a 3 años y el volumen reúne cuento, explicación para adultos y recetario en 96 páginas. Esa mezcla pide lectura compartida y cocina en familia, no uso autónomo del niño pequeño.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cuentos para minichefs: 5 cuentos con 5 recetas para los peques de la casa (Cuentos para regalar) en unir cocina y público infantil. Se diferencia en la autoría, Nuria Moreno frente a Alma Obregón, y en presentarse como recetario para cocinar con tu peque.",
+      "texto": "Cuentos para minichefs reúne cinco cuentos con cinco recetas para preparar en familia, sin centrarse en un problema concreto. Nuria Moreno parte del rechazo a alimentos y suma más de 30 recetas con indicaciones para incluir al niño.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408265887"
@@ -33,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a637425909d5de8",
+  "encargo": 2,
+  "fuente_hash": "6cc7bbb6a34d7d82",
   "origen": "meta-web"
 }

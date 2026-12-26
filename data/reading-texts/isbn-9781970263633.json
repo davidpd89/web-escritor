@@ -4,34 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Mariscal firma Los engranes rotos, clasificado como Fantasía y Relatos. La editorial añade aventuras a esa inclusión, en un volumen de solo 94 páginas. Su publicación es el 4 de febrero de 2026.",
+      "texto": "Aficionados a la ficción breve sombría que cruza lo fantástico y lo psicológico hallan aquí las 94 páginas de Francisco Mariscal. Shanti Nilaya Editorial lo publica en tapa blanda y Kindle. Favorece piezas cortas de atmósfera densa.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los engranes rotos consta en tapa blanda, publicado por Shanti Nilaya Editorial en castellano. Son 94 páginas con ISBN 9781970263633. La fecha editorial es el 4 de febrero de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada cuento indaga en zonas límite entre el miedo, el deseo y los silencios de la memoria. Francisco Mariscal construye escenas donde los afectos derivan en presagios. El conflicto nace de quiebres interiores más que de tramas extensas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "isbn13"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos...Realidad o Fantasía, de Rosa Fuentes, comparte la referencia fantástica en el título. Los engranes rotos se clasifica además como relatos y está firmado por Francisco Mariscal.",
+      "texto": "Con Cuentos...Realidad o Fantasía comparte el formato de narración breve con umbral fantástico, pero aquí domina un registro sombrío e introspectivo. Frente a Chaska, abandona la aventura juvenil en los Andes por piezas de cámara.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
@@ -41,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e9a996184183b14",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "60905bc8d3c1f38d",
+  "origen": "gemini-web"
 }

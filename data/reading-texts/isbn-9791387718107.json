@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elena Levi pone el NO en el centro de Historia del NO, un álbum infantil de 40 páginas. Su planteamiento conecta historia, familia y crianza y autoayuda según la clasificación editorial citada.",
+      "texto": "De 5 a 7 años, está indicado para pequeños lectores que empiezan a preguntarse por las normas y su justicia. Elena Levi utiliza una palabra familiar, el NO, para explicar que negarse a algo puede expresar tanto una decisión personal como una postura ante situaciones injustas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El álbum tiene 40 páginas, ilustraciones de Serge Bloch y una edad recomendada de 5 a 7 años. Su formato en tapa dura y las preguntas sobre los distintos significados de una negativa permiten plantear una lectura compartida que dé pie a conversar sobre ejemplos concretos.",
+      "evidencias": [
         "numero_paginas",
+        "otros_papeles",
+        "edad_recomendada",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura componen Historia del NO, de Elena Levi, publicado por Álbumes en castellano. Esa extensión breve encaja con su clasificación infantil y con los temas de historia, familia y crianza y autoayuda citados para la obra. La fecha editorial es 2026-02-16 y el formato disponible es la tapa dura.",
+      "modulo": "lecturas_afines",
+      "texto": "Pirlantesas comparte la curiosidad infantil por las posibilidades del lenguaje mediante una protagonista aficionada a coleccionar palabras. Historia del NO concentra esa exploración en una sola expresión y en las consecuencias personales y sociales de utilizarla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399331806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a834c836e6516f02",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c9992123bf9de8d1",
+  "origen": "chatgpt-web"
 }

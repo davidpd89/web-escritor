@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "340 páginas reúnen la Poesía completa: 1041 (Baños del Carmen) de Álvaro Pombo en Ediciones Vitruvio. Quien busca un volumen único de su poesía, frente a una novela o un libro de cuentos del mismo autor, encuentra aquí esa recopilación en tapa blanda.",
+      "texto": "Corpus poético de 1973-2024, indicado para quienes quieren seguir la vertiente lírica de Álvaro Pombo al margen de sus novelas. Reúne piezas de largo recorrido con dicción exigente. Encaja con lectores habituados a la poesía de registro intelectual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen propone una lectura acumulativa de cinco décadas de escritura, con cambios de cadencia y juego formal. No busca unidad temática cerrada, sino el rastro de una voz constante. Pide detenerse en el giro verbal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Protocolos (1973-2003) (Poesía) comparte autor y el rótulo Poesía, pero acota su título a los años 1973-2003. Poesía completa: 1041 (Baños del Carmen) se presenta, en cambio, como completa y suma 340 páginas en Ediciones Vitruvio.",
+      "texto": "Protocolos comparte el taller en verso de Álvaro Pombo, pero recorta el arco a cuatro entregas anteriores en vez de abarcar hasta 2024. El héroe de las mansardas de Mansard conserva el ingenio verbal, aunque lo vuelca en novela coral.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426414465"
+        "isbn-9788426414465",
+        "isbn-9788433976093"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1fd6ac8f975884a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2a85f5148cf07f46",
+  "origen": "gemini-web"
 }

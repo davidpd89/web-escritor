@@ -1,49 +1,51 @@
 {
   "id": "isbn-9788414066027",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los vehículos, de Camille Babeau, está destinado al público infantil interesado en identificar y conocer vehículos. La obra pertenece al catálogo de Ideaka Edelvives y desarrolla ese tema en un volumen de 91 páginas publicado en castellano.",
+      "texto": "Interesa a niños desde 5 años curiosos por cómo se mueve gente por tierra, agua y aire. Enciclopedia visual de Camille Babeau va de fuerza humana y animal e invento de rueda a vehículos modernos y futuristas. Línea del tiempo y nociones de código de circulación ayudan a ordenar historia del transporte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los vehículos cuenta con una edición de 91 páginas en tapa dura, publicada por Ideaka Edelvives. El libro de Camille Babeau está editado en castellano y tiene como fecha de publicación el 15 de marzo de 2026.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se consulta por escenas visuales y línea del tiempo del transporte, saltando de rueda a vehículos modernos. Nociones básicas de código de circulación permiten enlazar lectura con calle y señales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "91 páginas en tapa dura, 21 por 24,6 centímetros, dan enciclopedia manejable desde 5 años. Ilustraciones de Benjamin Bécue y Mattia Cerato sostienen información completa sin texto continuo largo.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los bichos, de Delphine Huguet, comparte con Los vehículos, de Camille Babeau, su orientación infantil y la presentación de un tema identificable desde el título. La diferencia está en el objeto de interés: Delphine Huguet se centra en los bichos, mientras Camille Babeau dedica su obra a los vehículos; ambos títulos pertenecen al catálogo de Ideaka Edelvives.",
+      "texto": "¡Qué marcha! propone buscar y encontrar vehículos con familia viajera desde 3 años. Los vehículos explica historia, rueda, línea temporal y circulación para mentes curiosas desde 5.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788414066010"
+        "isbn-9788411584128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7185a4ebeb616ef8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "865c6e17230389c4",
+  "origen": "meta-web"
 }

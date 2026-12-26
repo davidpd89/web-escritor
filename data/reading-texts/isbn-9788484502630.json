@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 144 páginas en Penguin Bolsillo, Territorio comanche (Best Seller | Ficción) ofrece una lectura breve de Arturo Pérez-Reverte situada entre la historia y las aventuras. Resulta más ágil en extensión que otras entregas de bolsillo del catálogo y admite tanto tapa blanda como Kindle.",
+      "texto": "La relación entre el periodismo y los conflictos armados interesa a lectores de ficción sobre experiencias profesionales en situaciones extremas. Su ambientación durante la guerra de Bosnia permite abordar la actividad informativa dentro de un contexto de violencia contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Enmarcada en la guerra de Bosnia, la novela utiliza un conflicto contemporáneo para desarrollar una reflexión sobre el oficio periodístico. Sus 144 páginas concentran esa aproximación narrativa a la relación entre el trabajo informativo y las circunstancias de una guerra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte, este título figura como entrega independiente en el catálogo de bolsillo. Con La Reina del Sur (Best Seller | Ficción), de Arturo Pérez-Reverte comparte sello editorial y el enfoque contemporáneo del autor.",
+      "texto": "Cabo Trafalgar comparte la utilización de un enfrentamiento armado documentado como materia narrativa. Su reconstrucción de una batalla marítima histórica contrasta con Territorio comanche, cuya perspectiva sobre la guerra se encuentra vinculada al ejercicio del periodismo contemporáneo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466329194",
-        "isbn-9788490626597"
+        "isbn-9788490626603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e43f14f5bef6fc1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b31c9904875db3b0",
+  "origen": "chatgpt-web"
 }

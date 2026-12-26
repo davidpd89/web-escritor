@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valentina protagoniza el título de Jean-François Sénéchal, Valentina no necesita a nadie (Álbumes ilustrados). Editorial Luis Vives lo incluye en infantil. Álbumes ilustrados indica su presentación como álbum.",
+      "texto": "A partir de 5 años, se recomienda a niños que disfrutan ratos solos sin renunciar a amigos. Valentina, abeja solitaria y autosuficiente, busca néctar por bosque, pide ayuda, ayuda a otros y cuenta peripecias al volver.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en Tapa dura componen la salida de Editorial Luis Vives. La edición en castellano se fecha el 15 de febrero de 2026. No figura otra presentación en formatos.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 5 años, álbum ilustrado en tapa dura de 40 páginas permite contar aventuras por bosque sin alargar demasiado. Traducción de Elena Gallo Krahe e ilustración de Pascale Bonenfant acompañan texto.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Barba Azul (Álbumes ilustrados) comparte Álbumes ilustrados con Valentina no necesita a nadie (Álbumes ilustrados). El Desordenasaurio (Álbumes ilustrados) cambia a Valentina por el personaje nombrado en su título.",
+      "texto": "El verano de los sueños también trata amistad separada en vacaciones, con chicas del Club de Tea de Tea Stilton. Las Ratitas 11 pasa a dragón que aparece en casa pidiendo ayuda, en clave influencer.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414023372",
-        "isbn-9788414074121"
+        "isbn-9788408317913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c172bb8f2fbed0b5",
+  "encargo": 2,
+  "fuente_hash": "992b8636e8f4e51d",
   "origen": "meta-web"
 }

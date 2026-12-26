@@ -1,46 +1,37 @@
 {
   "id": "isbn-9788412837995",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucía Marín titula Broma una obra de narrativa contemporánea de 368 páginas publicada por Editorial Dieciséis. Una sola palabra, broma, sostiene la expectativa sobre el conflicto y contrasta con una extensión larga. Quien espere una pieza breve por el título encontrará una novela desarrollada.",
+      "texto": "Quien disfruta vínculos opacos y verdad escurridiza sigue a Julia con Adrián. Lucía Marín alterna esa relación con recuerdos de un padre que cambió vida corriente por un ideal absoluto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Broma, de Lucía Marín, sale con Editorial Dieciséis en tapa blanda y en castellano. Son 368 páginas, sin Kindle entre los formatos disponibles y sin tapa dura. La novela solo figura en ese impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Escenas tragicómicas y de ternura resbaladiza avanzan en cuenta atrás hacia un final anunciado. El conflicto no se resuelve descifrando un dato, sino atravesando qué realidad impide formar la familia posible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colegio mayor (Éxitos), de Lucía Taboada, comparte narrativa actual y sitúa un colegio mayor en el título frente a la broma de Lucía Marín. Concebir un ciervo, de Marta J. Sanchís, cambia el eje hacia el ciervo nombrado.",
+      "texto": "Los trillizos parte de un hombre que pasa la tarde en el parque, escena mínima y abierta. Broma se mueve entre pareja y padre, con espejos curvos donde cada recuerdo deforma la relación presente.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788401022661",
-        "isbn-9788412837902"
+        "isbn-9788410171794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa35ab76f1e8cd9a",
+  "encargo": 2,
+  "fuente_hash": "c758b0c58d1dacc3",
   "origen": "meta-web"
 }

@@ -3,30 +3,44 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Desde los 14 años, esta entrega interesa a aficionados al manga deportivo que disfruten con las rivalidades prolongadas. Ippo y Sendô vuelven a enfrentarse tras su duelo anterior, esta vez para disputar el campeonato japonés de peso pluma.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicado a partir de los 14 años. El contenido presenta violencia física dentro del contexto reglado del boxeo profesional, acompañada de una intensa presión competitiva derivada de la rivalidad previa y de la importancia del campeonato en disputa.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Ippo y Sendô vuelven a enfrentarse después de su duelo en la final del Torneo de Jóvenes Promesas. Han transcurrido un año y nueve meses desde aquel combate. La nueva pelea tiene como objetivo el campeonato de Japón, y la tensión previa se manifiesta incluso en la forma en que ambos evitan mirarse antes de comenzar.",
+      "texto": "El reencuentro deportivo entre Ippo y Sendô llega un año y nueve meses después de su anterior duelo. La posibilidad de alcanzar el campeonato japonés de peso pluma convierte la espera previa al combate en una parte esencial de la tensión narrativa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hajime no Ippo nº 16 continúa la trayectoria de Ippo después de su combate con Sendô y presenta una nueva disputa por un campeonato. El volumen 15 se concentra en la rivalidad que precede a esa victoria. Hajime no Ippo nº 17 desarrolla las consecuencias personales de otro enfrentamiento, centrado en Kimura y su posible retirada.",
+      "texto": "Hajime no Ippo nº 19 también sitúa a un boxeador ante la posibilidad de conquistar un título, aunque centra su atención en Miyata. El tomo 15 desarrolla la rivalidad entre Ippo y Sendô, otorgando especial importancia a los antecedentes de su enfrentamiento.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387920142"
+        "isbn-9791388103919"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: título: «por el título» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "11698090c6cc79d4",
-  "origen": "copilot-web"
+  "fuente_hash": "834ce61e3622f933",
+  "origen": "chatgpt-web"
 }

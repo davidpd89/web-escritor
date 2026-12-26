@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la poesía de Ángela Segovia en formato breve de 108 páginas. No encaja con quien busca narrativa contemporánea extensa o novela juvenil.",
+      "texto": "Novela hilo, no novela río, con voz de puntillas en casa de torre alta, jardín y huertos, escribe Ángela Segovia para lectores de narrativa extraña. Alguien ha desaparecido, él, y más allá del jardín es territorio desconocido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, con ausencia repentina y obsesión circunscrita a casa, jardín, huertos y bosque extenso. Voz sutil y radicalmente inocente habla rodeada de objetos y personas en 108 páginas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda de Ediciones la Uña Rota, sus 108 páginas de Las vitalidades: 26 (Libros inútiles) caben en chaqueta y se terminan rápido. Es un volumen para releer fragmentos y subrayar versos.",
+      "modulo": "encaje_documentado",
+      "texto": "Trama pende de un hilo de voz que atribuye a todas las cosas un idioma secreto, las vitalidades. Después de bordear narrativa en poemarios, la autora se adentra de lleno con dibujos de Ramón Sanmiquel.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Amor divino: 16 (Libros Inútiles), de Ángela Segovia, comparte autora y colección Libros Inútiles con distinto título. Con Mi paese salvaje: 24 (Libros inútiles), de Ángela Segovia, coincide en poesía y misma autora, con diferente número de serie.",
+      "texto": "Jara Morta también encierra voz sola en paisaje, subiendo al claro hacia cabaña del abuelo. Amor divino conversa entre Lonesom, el Forastero y Elle sobre amor, según su planteamiento sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788495291660",
-        "isbn-9788495291974"
+        "isbn-9788418782305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48af81ead67ce6a7",
+  "encargo": 2,
+  "fuente_hash": "4f88a6ed1f349f00",
   "origen": "meta-web"
 }

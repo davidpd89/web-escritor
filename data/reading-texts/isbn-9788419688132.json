@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, los lectores de romance clásico pueden conocer a Jane Eyre mediante una edición íntegra e ilustrada. La protagonista abandona el orfanato para trabajar como institutriz de Adèle en Thornfield Hall. Su relación con Edward Rochester combina atracción sentimental y un secreto que amenaza la confianza entre ambos.",
+      "texto": "Desde los 12 años, se recomienda a lectores juveniles que quieran descubrir un clásico romántico en edición íntegra e ilustrada. Jane supera una infancia difícil y encuentra trabajo en Thornfield Hall, donde su relación con Rochester se complica por un secreto oculto. Las ilustraciones de Laura Agustí acompañan una historia extensa sobre independencia y afecto.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, presenta orfandad, una infancia marcada por condiciones duras y una relación amorosa condicionada por secretos. El entorno de Jane incluye aislamiento y desigualdad, cuestiones que pueden resultar emocionalmente exigentes. Sus 632 páginas requieren además disposición para una lectura prolongada de narrativa clásica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jane Eyre intenta construir una vida independiente después de crecer sin familia. Su empleo en Thornfield Hall la acerca a Edward Rochester, cuyo interés por ella aumenta durante la convivencia. El conflicto romántico se desarrolla bajo la amenaza de un secreto oculto en la mansión, que introduce incertidumbre en la relación.",
+      "texto": "Novela clásica de crecimiento personal y romance donde una joven huérfana busca construir una vida independiente. Jane abandona el orfanato y trabaja como institutriz de Adèle en Thornfield Hall, donde surge una relación con Edward Rochester. El conflicto sentimental se sostiene sobre un secreto de la mansión que amenaza el futuro de ambos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Laura Agustí acompañan el texto íntegro de Jane Eyre en esta edición de Alfaguara Clásicos. El volumen tiene 632 páginas y se presenta en tapa dura. La combinación de narración completa e imágenes permite seguir la historia de Jane y Rochester sin recurrir a una versión abreviada.",
+      "texto": "La colección Alfaguara Clásicos ofrece el texto íntegro acompañado de ilustraciones de Laura Agustí. El volumen se presenta en tapa dura y contiene 632 páginas. Frente a ediciones centradas exclusivamente en el texto, esta incorpora una interpretación visual de la historia de Jane y su estancia en Thornfield Hall.",
       "evidencias": [
-        "sinopsis_editorial",
+        "saga_amazon",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre, de Club Victoria, también recorre la infancia difícil de la protagonista y su relación con Rochester. La edición de Alfaguara Clásicos incorpora ilustraciones de Laura Agustí y conserva el texto íntegro. El Estuche Hermanas Brontë reúne Jane Eyre con Cumbres borrascosas, permitiendo leer dos historias donde las relaciones amorosas se enfrentan a restricciones sociales.",
+      "texto": "Jane Eyre de Club Victoria presenta la misma trayectoria de la protagonista, pero esta edición de Alfaguara añade ilustraciones de Laura Agustí y se recomienda desde los 12 años. El Estuche Hermanas Brontë permite ampliar la lectura con Cumbres borrascosas, otra historia de pasiones enfrentadas a las convenciones sociales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "otros_papeles"
       ],
       "enlaces": [
         "isbn-9791399083491",
@@ -43,6 +59,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1c7292f054a5249b",
+  "fuente_hash": "600046f52195225e",
   "origen": "copilot-web"
 }

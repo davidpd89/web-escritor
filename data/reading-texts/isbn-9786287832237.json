@@ -3,28 +3,36 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo lo edita en tapa blanda con 220 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "para_quien",
+      "texto": "Los lectores de romances adultos con conflictos morales encontrarán una historia marcada por la enfermedad y el recuerdo. Vanessa de la Torre combina recursos de la crónica con la narración sentimental para reconstruir una relación clandestina desde sus consecuencias emocionales.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La pérdida del olfato durante el confinamiento por covid-19 acompaña la reconstrucción de la historia entre Carmen y Antonio. La enfermedad y el aislamiento intensifican una tensión narrativa que nace del contraste entre el deseo vivido, la culpa y la vulnerabilidad física.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 citas y un café (ACTUAL) sugiere citas sucesivas, mientras El olor del fin del mundo / The Scent of the End of the World plantea el romance junto a la idea del fin del mundo. Comparten el terreno romántico con planteamientos distintos.",
+      "texto": "Las noches del gallo comparte la representación de un amor prohibido sometido a circunstancias extremas. Flor Canosa vincula esa experiencia sentimental con el horror y la amenaza de muerte, mientras que El olor del fin del mundo desarrolla su conflicto mediante la enfermedad, el confinamiento y la memoria.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399120578"
+        "isbn-9788419964496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1357cd77546dd5cb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d9d93fc82d7b1bf6",
+  "origen": "chatgpt-web"
 }

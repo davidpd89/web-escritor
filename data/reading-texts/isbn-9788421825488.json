@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 162 páginas, La casa de Bernarda Alba: 18 (NyC-Biblioteca de Aula) presenta a Federico García Lorca en una edición de Editorial Casals pensada con marca juvenil. Arte y diseño figura también entre las materias asignadas a este volumen en castellano.",
+      "texto": "Desde los 16 años, La casa de Bernarda Alba interesa a lectores de tragedias sobre autoridad y libertad personal. Bernarda impone a sus cinco hijas ocho años de aislamiento tras enviudar. El conflicto nace del enfrentamiento entre esa disciplina familiar y los deseos de amor y autonomía de las jóvenes.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años por una tragedia centrada en el control familiar y la privación de libertad. Las cinco hijas de Bernarda viven sometidas a un luto prolongado y a la prohibición de desarrollar sus relaciones afectivas. La tensión emocional procede del aislamiento y de la autoridad ejercida sobre ellas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bernarda transforma el duelo por su segundo marido en un régimen de encierro para sus cinco hijas. La prohibición de disfrutar de la vida y establecer relaciones amorosas provoca un enfrentamiento entre obediencia y deseo. Federico García Lorca construye el drama mediante esa presión doméstica y sus consecuencias emocionales.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Doña Rosita La Soltera (Lorca) pone otro nombre propio de Federico García Lorca en el título, frente a Bernarda Alba en este volumen de NyC-Biblioteca de Aula. También consta La casa de Bernarda Alba: 43 (Letras Hispánicas), misma obra con otra colección y otra numeración.",
+      "texto": "La casa de Bernarda Alba de la Biblioteca García Lorca presenta el mismo drama de autoridad familiar y represión. Así que pasen cinco años también enfrenta deseos personales con obstáculos, pero utiliza sueños y figuras simbólicas. La obra de Bernarda concentra el conflicto en el luto impuesto y la convivencia de cinco hermanas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469833704",
         "isbn-9788420671765",
-        "isbn-9788481516425",
-        "isbn-9788437622453"
+        "isbn-9791370094300",
+        "isbn-9788410909571",
+        "isbn-9798255119790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da64d656f8e75c67",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "19897b663865c731",
+  "origen": "copilot-web"
 }

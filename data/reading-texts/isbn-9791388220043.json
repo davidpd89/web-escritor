@@ -4,39 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en las aventuras clásicas y en las adaptaciones literarias acompañadas de ilustraciones. También encaja con adultos que prefieren una aproximación visual a la obra de Homero, frente a quienes buscan exclusivamente el texto original.",
+      "texto": "A partir de 13 años, esta adaptación de la Odisea acerca el viaje de Ulises a lectores de aventuras mitológicas. Barry B. Powell reelabora el clásico de Homero con ilustraciones de Joanna Lisowiec. El recorrido incluye encuentros con Polifemo y Circe, además del deseo de regresar junto a Penélope.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite disfrutar de las ilustraciones sobre papel y conservar las 256 páginas en una encuadernación rígida. Kindle facilita la lectura durante los desplazamientos, aunque la apreciación de las imágenes dependerá del tamaño y las características de la pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 13 años, el relato presenta peligros propios de la mitología griega, como monstruos, tormentas, hechizos y enfrentamientos con seres sobrenaturales. Polifemo y Circe forman parte de las amenazas que encuentra Odiseo. También aparecen situaciones de traición y separación familiar que pueden generar inquietud.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Odiseo a su hogar articula una sucesión de pruebas relacionadas con la mitología griega. Las sirenas, los hechizos y las criaturas peligrosas interrumpen el viaje, mientras Penélope representa la espera y la fidelidad. Barry B. Powell adapta esta estructura de aventuras para acercarla al lector contemporáneo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Barry B. Powell adapta el poema de Homero y Joanna Lisowiec ilustra las aventuras de Odiseo. La edición combina una narración reelaborada para lectores actuales con imágenes de personajes como Penélope, Polifemo y Circe. Se presenta en tapa dura y conserva el recorrido mitológico del héroe como eje del relato.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Odisea ilustrada (Novela gráfica) comparte la obra de Homero como punto de partida, pero adopta expresamente el formato de novela gráfica. Estuche Ilíada & Odisea. Edición limitada con cantos decorados amplía la propuesta al reunir ambos títulos en una presentación destinada a la colección.",
+      "texto": "La Odisea y Odisea: Ediciones icónicas comparten el relato clásico del regreso de Ulises. Leo solito la Odisea adapta ese universo para lectores desde los 3 años. La versión de Barry B. Powell se dirige a un público a partir de 13 años y utiliza las ilustraciones de Joanna Lisowiec como acompañamiento narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408322610",
         "isbn-9788427255982",
-        "isbn-9788413411491"
+        "isbn-9788491058762",
+        "isbn-9788469646137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2b504bf2df0ebc6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1ebb35bf1a033af2",
+  "origen": "copilot-web"
 }

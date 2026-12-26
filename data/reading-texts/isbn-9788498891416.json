@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción dispuestos a una novela de 480 páginas de Adrian Tchaikovsky. No encaja con quien prefiere relatos breves o narrativa sin ese marco de género.",
+      "texto": "Entrega 106 de espacio profundo con 480 páginas. Idris, piloto reconstruido que no duerme ni envejece, huye de sectas, cárteles y gobiernos tras hallar un vestigio. Conviene a aficionados a la ópera espacial con ritmo de persecución.",
       "evidencias": [
-        "categorias",
+        "saga_amazon",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, con 480 páginas. Resulta más adecuada para guardar y releer que para transportar cada día.",
+      "modulo": "encaje_documentado",
+      "texto": "Un veterano vuelto prescindible tras la guerra se ve arrastrado de nuevo a la sospecha de los Arquitectos. El motor narrativo combina pesquisa en pecios con presión política. Encaja si atrae la ciencia ficción de acción con memoria bélica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Herederos del tiempo, también de Adrian Tchaikovsky, por compartir autor. La diferencia visible está en el título, Huérfanos de la Tierra: 106, y en sus 480 páginas.",
+      "texto": "Frente a Herederos del caos, cambia la terraformación planetaria por una huida continua entre naves y facciones. Con Herederos del tiempo comparte el pulso cósmico, pero privilegia el espionaje y la supervivencia individual.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891195"
+        "isbn-9788498891195",
+        "isbn-9788498891447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bfd41e956b2eb46",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ae45f65eb46e644c",
+  "origen": "gemini-web"
 }

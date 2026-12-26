@@ -4,15 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animalize 21 y el Team Fantasy preparan una obra en el Gran Teatro Imperial. Hay retos, acertijos y cinco olores en las páginas, en una aventura de 144 páginas.",
+      "texto": "Lectores de 10 años que siguen a Animalize 21 tienen aquí su tercer caso con el Team Fantasy. Deben recorrer el Gran Teatro Imperial, resolver acertijos y usar cinco olores repartidos por las páginas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El vestuario desaparecido y la serpiente en el escenario sostienen una aventura interactiva de 144 páginas. Está indicada para 10 años, con retos y pistas olfativas que piden participar mientras se lee.",
       "evidencias": [
         "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animalize 21 2. Animalize 21 y el misterio en el zoo: Libro con olores (Jóvenes influencers) también usa olores y misterio con la pandilla. Este volumen traslada el caso al teatro, con Río secuestrado y Maxi Miller en escena.",
+      "texto": "Animalize 21 y el misterio en el zoo comparte detective, humor y olores, pero cambia el zoo por el Gran Teatro Imperial. También Río ha sido secuestrado y Maxi Miller aparece como sospechoso de los despropósitos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -24,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83f09104f0c7e395",
+  "encargo": 2,
+  "fuente_hash": "c79feb692e476190",
   "origen": "meta-web"
 }

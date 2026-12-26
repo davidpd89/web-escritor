@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Benito boniato: Estudia Bachillerato encaja con lectores jóvenes interesados en los cómics de humor y las referencias a la etapa escolar. Su extensión de 240 páginas responde a quienes buscan una lectura gráfica de cierta duración, frente a quienes prefieren relatos breves o novelas juveniles en prosa.",
+      "texto": "Conviene a coleccionistas de Benito Boniato y a quien quiera empezar por sus inicios. Reúne cronológicamente aventuras de 1977 y 1979, con compañeros y profesores sufriendo al estudiante, además de portadas, pósters y entrevista extensa con Carlos y Luis Fresno.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de las 240 páginas de este cómic durante sucesivas lecturas. Es una encuadernación adecuada para regalar o mantener en una colección personal, especialmente cuando se prevé consultar el volumen con frecuencia.",
+      "modulo": "encaje_documentado",
+      "texto": "Humor escolar en historietas recopiladas, pensado para leer evolución temprana del personaje sin saltos. Los extras convierten lectura en objeto de colección: material gráfico y conversación con autores acompañan páginas de Bachillerato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Benito boniato: Héroe del cómic comparte autores y personaje titular con Benito boniato: Estudia Bachillerato. Ambos están firmados por Carlos y Luis Fresno, pero sus títulos distinguen dos enfoques: la condición de héroe del cómic y la etapa de formación académica, respectivamente.",
+      "texto": "Benito boniato: Héroe del cómic continúa serie restaurada y con color nuevo, ya en etapa madura. La saga de los boniato se centra más en vida familiar con Julito, Luis y Quintalón; este volumen ordena arranque setentero.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387689681"
+        "isbn-9791387689681",
+        "isbn-9791387689087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75db8fc2424cb7c3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cca0717c1bfb5c51",
+  "origen": "meta-web"
 }

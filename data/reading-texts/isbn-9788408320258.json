@@ -4,19 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición vinculada a la adaptación cinematográfica recupera el comienzo de la historia de Leah y Axel. Se dirige a lectores de romance centrado en la vulnerabilidad emocional y los sentimientos difíciles de expresar. La protagonista ha dejado de pintar después de una tragedia familiar y encuentra refugio en casa de un hombre cercano a su hermano, sin revelar lo que siente por él.",
+      "texto": "Los espectadores interesados en conocer la novela que inspira la película encontrarán aquí el comienzo de la relación entre Leah y Axel. También encaja con lectores que disfrutan de historias sentimentales donde el cariño previo y las obligaciones familiares complican la atracción.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Todo lo que nunca fuimos de Biblioteca Alice Kellen presenta el mismo conflicto entre Leah y Axel como primera parte de Deja que ocurra. Esta edición se vincula expresamente al estreno de la película. Estuche deja que ocurra permite continuar hasta el desenlace de la relación, mientras el volumen cinematográfico se limita a la novela inicial.",
+      "modulo": "encaje_documentado",
+      "texto": "El abandono de la pintura permite reconocer hasta qué punto el accidente familiar ha alterado la vida de Leah. Su estancia en casa de Axel introduce una relación de apoyo que convive con sentimientos amorosos difíciles de manifestar debido a la cercanía entre sus familias.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche deja que ocurra permite acceder a las dos partes de la historia sin adquirir posteriormente la continuación. Todo lo que nunca fuimos presenta únicamente el comienzo del conflicto sentimental en una edición relacionada con su llegada a la gran pantalla.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408231196",
@@ -28,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "57da99dae681b565",
-  "origen": "copilot-web"
+  "fuente_hash": "824536e05223fdfc",
+  "origen": "chatgpt-web"
 }

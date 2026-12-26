@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de Ann Cleeves de 336 páginas, en la edición de Principal de los Libros. Sirve para quien quiere una historia continuada y una extensión media para varios días de lectura. No encaja con quien prefiere relatos sueltos, evita el misterio o busca un libro muy breve.",
+      "texto": "Quien empieza Shetland debe abrir por esta primera novela de Jimmy Perez. El 5 de enero, Fran Hunter encuentra a Catherine Ross muerta en la nieve entre cuervos en círculo.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se transportan bien para leer fuera de casa y se abren con menos rigidez que una tapa dura. En Kindle se lleva en el móvil, útil para retomar la novela en trayectos sin cargar el ejemplar. Para prestar o guardar en la estantería, el papel pide algo más de cuidado con la cubierta.",
+      "modulo": "encaje_documentado",
+      "texto": "Ravenswick culpa al ermitaño Marcus Tait, pero Perez sospecha otra verdad. Puertas cerradas con llave y vecinos recelosos muestran cómo una investigación remueve una comunidad pequeña.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Destello azul, de Ann Cleeves, así que ambos permiten seguir a la misma novelista. También puede compararse con Huesos rojos, del mismo nombre en portada, para quien quiera encadenar lecturas suyas. Se diferencia de ellos por el título Cuervo negro y por ser esta edición de 336 páginas en Principal de los Libros.",
+      "texto": "Aguas muertas presenta cadáver de periodista en embarcación tradicional de las Shetland. Cuervo negro sitúa el crimen en nieve de enero y en una adolescente vecina, con culpable señalado demasiado pronto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410424548",
-        "isbn-9788410424357"
+        "isbn-9788410424524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d56804e573d471db",
+  "encargo": 2,
+  "fuente_hash": "434387b6cc50f52b",
   "origen": "meta-web"
 }

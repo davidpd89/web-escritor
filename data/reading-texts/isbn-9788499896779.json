@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y narrativa contemporánea que siguen a Cormac McCarthy y buscan una novela contenida. No encaja con quien evite la violencia o espere romance, porque No es país para viejos (Contemporánea | Narrativa) se encuadra en misterio en 248 páginas.",
+      "texto": "Apropiada para lectores de suspense fronterizo con pulso seco: Cormac McCarthy concentra en 248 páginas la huida de Llewelyn Moss tras dar con más de dos millones de dólares. Penguin Bolsillo ofrece el título en tapa blanda, Kindle y audiolibro con el cruce de sicarios y un veterano sheriff.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, en libro de bolsillo de Penguin Bolsillo. Sus 248 páginas en tapa blanda lo hacen apto para llevar y para relectura sin peso extra.",
+      "modulo": "encaje_documentado",
+      "texto": "Llewelyn Moss intenta escapar con más de dos millones de dólares mientras Anton Chigurh, un sicario y un sheriff veterano cruzan sus caminos. El conflicto opone el cálculo de huida a una violencia metódica.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Meridiano de sangre (Contemporánea | Narrativa), de Cormac McCarthy comparte autor y colección Contemporánea | Narrativa, pero cambia el título y la trama. Frente a El guardián del vergel: 6 (Contemporánea | Narrativa), de Cormac McCarthy, mantiene autor y encuadre en misterio y narrativa contemporánea con historia diferente.",
+      "texto": "Con Todos los hermosos caballos comparte el territorio entre Texas y México, pero cambia el aprendizaje ecuestre por el thriller criminal. Frente a El guardián del vergel, acelera el ritmo hacia el acoso directo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497939133",
-        "isbn-9788497939003"
+        "isbn-9788497936040",
+        "isbn-9788497939133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdc6d86c38676d22",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "44bd3349f63c9698",
+  "origen": "gemini-web"
 }

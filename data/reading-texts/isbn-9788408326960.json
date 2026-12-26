@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Solo déjate llevar ofrece a lectores de romance juvenil una historia contada desde las perspectivas de Daniel Prime y Becka Miller. Sandra Miró sitúa el conflicto en una gira de Ubuntu por la Ruta 66, amenazada por la ausencia de su vocalista. La oportunidad de incorporarse al viaje se cruza con los planes de independencia y una relación que crece discretamente.",
+      "texto": "La gira de una banda por la Ruta 66 sirve de escenario a un romance recomendado desde los 16 años. Interesa a lectores de historias musicales con protagonistas que deben tomar decisiones personales. Daniel Prime necesita una nueva cantante para Ubuntu, mientras Becka Miller contempla una oportunidad que podría cambiar sus planes de independencia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 16 años. La historia incorpora una relación sentimental que crece en secreto y decisiones relacionadas con abandonar una vida conocida. Becka también arrastra una experiencia de adopción y responsabilidades familiares, elementos que añaden complejidad emocional al romance.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La necesidad de encontrar una nueva cantante para Ubuntu desencadena una historia de decisiones personales y oportunidades imprevistas. Daniel Prime afronta el riesgo de cancelar la gira, mientras Becka Miller contempla un cambio que podría alejarla de sus planes familiares. La Ruta 66 proporciona el escenario para una relación sentimental que se desarrolla durante el viaje.",
+      "texto": "Ubuntu está a punto de comenzar una gira por la Ruta 66 cuando pierde a su vocalista. Daniel Prime debe encontrar una sustituta mientras Becka Miller recibe una oportunidad que altera sus planes familiares y económicos. El viaje musical conecta ambas trayectorias y sirve de marco para una relación que avanza discretamente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A cinco segundos de ti comparte con Solo déjate llevar la presencia de personajes jóvenes que deben conciliar sus aspiraciones con las relaciones personales. Sandra Miró sitúa A cinco segundos de ti en el entorno de las redes sociales y la imagen pública; Solo déjate llevar utiliza una gira de rock y el deseo de independencia como motores del romance.",
+      "texto": "Ese algo especial también desarrolla un romance juvenil relacionado con la decisión de asumir riesgos personales. Tú eres mi persona se centra en el duelo familiar y las relaciones afectivas. Solo déjate llevar traslada el conflicto sentimental a una gira de pop rock por la Ruta 66, donde las decisiones profesionales condicionan la relación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055735"
+        "isbn-9788408333227",
+        "isbn-9788408320142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "912e4aaed6a56c7f",
+  "fuente_hash": "5c0a5e54fd58f417",
   "origen": "copilot-web"
 }

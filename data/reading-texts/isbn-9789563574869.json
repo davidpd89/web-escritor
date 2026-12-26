@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El periodismo chileno es el eje de El mejor periodismo chileno 2023, una obra de Varios autores destinada a lectores adultos interesados en la no ficción y el análisis periodístico. Sus 288 páginas ofrecen una extensión intermedia para abordar esta materia. No encaja con quien busque una novela de ficción o una lectura centrada en personajes inventados.",
+      "texto": "Más de veinte años de Premio Periodismo de Excelencia interesan a universitarios de comunicación. Periodistas, editores, profesores y pensadores seleccionan trabajos que descubren causas, consecuencias y tendencias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Prejurados y jurados finalistas buscan germen de lo que vendrá en historias periodísticas. Universidad Alberto Hurtado respalda selección de 288 páginas sobre lo que está pasando.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El mejor periodismo chileno 2023 cuenta con 288 páginas en tapa blanda, publicadas por Ediciones Universidad Alberto Hurtado. Esta presentación permite consultar el volumen en papel, señalar pasajes y regresar a ellos durante una lectura de estudio. La edición está en castellano y puede utilizarse como libro físico de consulta.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cartografía social de Chile 2025 comparte con El mejor periodismo chileno 2023 el interés por Chile y la autoría de Varios autores. La diferencia principal está en el enfoque anunciado por sus títulos: uno se centra en el periodismo chileno y el otro en la cartografía social del país. Ambos pertenecen al ámbito de la no ficción, pero plantean puntos de entrada distintos para estudiar la realidad chilena.",
+      "texto": "Análisis de la realidad familiar en España estudia tendencias y retos familiares del siglo XXI. La memoria del río y el eco de la orilla defiende literatura en territorios de tránsito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789563575385"
+        "isbn-9791388333576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1653cd409d4ebce",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5abcd74792a2aca0",
+  "origen": "meta-web"
 }

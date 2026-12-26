@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cómic de misterio y aventuras con varios autores y dos entregas reunidas en un solo volumen. Pack Héroe urbano 1 + 2, de Daniel Estorach, El Torres, Julián López, Nacho Tenorio y Sergio Morfe, suma 320 páginas. Quien prefiera una historia de un solo autor o un cómic breve puede no encontrar aquí lo que busca.",
+      "texto": "Encaja con aficionados al cómic de superhéroes que prefieren calles reconocibles antes que batallas cósmicas. Daniel Estorach, El Torres, Julián López, Nacho Tenorio y Sergio Morfe firman 320 páginas en Cartem Cómics.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que sostiene bien las 320 páginas y facilita la lectura seguida de las dos entregas. Funciona para leer en casa y para regalar un volumen completo. No hay edición en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Cruza Hoy me ha pasado algo muy bestia e Identidades Secretas para medir qué ocurre cuando varios vecinos obtienen poderes. El conflicto reside en el coste moral y cotidiano de actuar en Barcelona.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Black candy (Comics autores españoles), de Alejandro Cruz Santana y Antonio Sachs, comparte con Pack Héroe urbano 1 + 2 el formato de cómic con autores españoles. Se diferencia en que Pack Héroe urbano 1 + 2 reúne a cinco autores y dos entregas bajo el sello de Cartem Cómics. Quien busque misterio y aventuras en cómic tiene en ambos una opción, con equipos creativos distintos.",
+      "texto": "Frente a Brigada Felina 1, deja atrás la iniciación infantil para tratar dilemas de adultos en ciudad. Con XIII 28. Cuba, donde todo comenzo comparte el pulso de intriga, pero reemplaza el espionaje por poderes locales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419949332"
+        "isbn-9788467967050",
+        "isbn-9788448873226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b18cebcd781603a9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6684051a5f76ae5",
+  "origen": "gemini-web"
 }

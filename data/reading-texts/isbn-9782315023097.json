@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores que quieren entender cómo Rusia dirige la guerra en Ucrania y qué errores cometió cada bando tienen aquí documentos contrastados. Jacques Baud usa fuentes estadounidenses, occidentales y rusas.",
+      "texto": "Los lectores de geopolítica interesados en la estrategia rusa en Ucrania encontrarán un análisis de Jacques Baud. El autor examina cómo ambos bandos planifican sus operaciones y qué errores identifica en sus decisiones. La interpretación occidental de la conducta militar rusa ocupa un lugar central.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El arte de la guerra rusa continúa los trabajos de Jacques Baud sobre Ucrania publicados anteriormente, entre ellos Operación Z. El volumen desarrolla su interpretación de la estrategia militar rusa mediante documentos oficiales estadounidenses, occidentales y rusos. También examina cómo las decisiones de Occidente influyeron en el conflicto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Comprender la lógica rusa y el empeño occidental en debilitar a Rusia estructura el argumento. La imagen ofrecida por Occidente se presenta como factor del fracaso ucraniano.",
+      "texto": "La forma en que Rusia concibe sus operaciones militares sirve para cuestionar las interpretaciones occidentales del conflicto. Jacques Baud examina decisiones de ambos bandos y atribuye parte de las dificultades ucranianas a errores de comprensión estratégica. Su argumentación utiliza documentos oficiales de distintas procedencias.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paz en Ucrania mira negociaciones desde 2014 y un posible tratado futuro. El arte de la guerra rusa se detiene antes en operaciones, errores de ambos bandos y documentos oficiales.",
+      "texto": "Paz en Ucrania examina las negociaciones diplomáticas y las posibilidades de acuerdo. El arte de la guerra rusa se concentra en las operaciones militares y en la interpretación de sus resultados. Ambos analizan las decisiones occidentales, pero desde cuestiones distintas: negociación y estrategia bélica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,12 +39,9 @@
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ab34cd6858fada4d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

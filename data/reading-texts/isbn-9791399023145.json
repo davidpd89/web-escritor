@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la narrativa de Ramón J. Sender reunida en un volumen de 1108 páginas. Quien busque una lectura breve o un primer acercamiento corto a su obra tendrá que contar con esa extensión.",
+      "texto": "Destinado a lectores que quieran explorar distintas facetas narrativas de Ramón J. Sender en su etapa de exilio. Este segundo tomo reúne La tesis de Nancy, La aventura equinoccial de Lope de Aguirre y Monte Odina. Sus 1108 páginas permiten pasar del humor intercultural a la aventura histórica y la evocación autobiográfica.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa dura, en libro de tela, y alcanza las 1108 páginas. Conviene para conservarlo y consultarlo en casa; para llevarlo a diario, su tamaño y extensión pesan más que en un volumen breve.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con El lugar de un hombre y con Réquiem por un campesino español (Contemporánea), ambos de Ramón J. Sender, por compartir autoría. Este volumen se diferencia por reunir narrativa esencial en 1108 páginas frente a esos títulos concretos.",
+      "modulo": "encaje_documentado",
+      "texto": "El volumen propone tres experiencias narrativas diferentes, unidas por su pertenencia a la producción americana del escritor. La tesis de Nancy utiliza el choque cultural para desarrollar una crítica social; La aventura equinoccial de Lope de Aguirre explora la ambición y la violencia. Monte Odina introduce recuerdos, reflexiones y materiales de carácter personal.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Réquiem por un campesino español ofrece una entrada más breve a la narrativa de Sender, mientras que Narrativa Esencial, II permite recorrer tres registros de su producción. El lugar de un hombre también parte de un episodio concreto para construir un relato, pero se concentra en una desaparición. El volumen reúne conflictos y estructuras mucho más diversos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788412856736",
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "961324e58f78c9b6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "46d2d2905071a96d",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee en castellano ensayo sobre arte e historia y quiere pensar a quién pertenece la belleza a partir del libro de Bénédicte Savoy. Sus 272 páginas en la edición de Ediciones Cátedra piden una lectura atenta, no una consulta rápida. Quien busque una novela, un relato biográfico o un manual práctico de técnicas artísticas no encontrará eso aquí.",
+      "texto": "Conviene a quien discute restituciones museísticas y quiere casos concretos, no solo principios. Savoy sigue trayectos de piezas como el busto de Nefertiti o tesoros de Benín y pregunta quién puede acceder a ese patrimonio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 272 páginas de la edición de Ediciones Cátedra se llevan con facilidad y se subrayan sin miedo. En Kindle, el mismo texto de Bénédicte Savoy se lee entero en el móvil y se busca por palabras. La tapa blanda conviene si se prefiere el papel para una lectura larga; el Kindle, si se lee fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "1815, el momento de la restitucion comparte autora con este libro, Bénédicte Savoy, y se centra en un momento histórico concreto. ¿A quién pertenece la belleza? (Arte Grandes temas) plantea en cambio una pregunta más amplia sobre arte.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque parte de objetos concretos y reconstruye cómo llegaron a los museos. En esos recorridos aparecen violencia, archivos, diplomacia, memoria familiar y desigualdades de acceso, de modo que la propiedad se examina desde la historia de cada pieza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Museología mira la historia de reunir, ordenar y exponer, desde gabinetes renacentistas hasta vitrinas actuales. Aquí el centro se desplaza a la procedencia conflictiva de obras concretas y a quién debería custodiarlas o disfrutarlas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484806707"
+        "isbn-9791387592707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7a508f42c232c84",
+  "encargo": 2,
+  "fuente_hash": "eeca8fbca3efba8e",
   "origen": "meta-web"
 }

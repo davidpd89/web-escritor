@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana no (NARRATIVA) de Agustín Gómez Arcos encaja con quien busca narrativa contemporánea en castellano publicada por Editorial Cabaret Voltaire. No encaja con quien espera cómic y novela gráfica o poesía, porque su encuadre editorial es narrativa contemporánea.",
+      "texto": "A lectores de relatos alegóricos con caminata de largo aliento les aguardan 304 páginas sobre Ana Paucha. Traducida por Adoración Elvira Rodríguez y editada en tapa blanda y Kindle, pide ritmo atento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 304 páginas se llevan cómodas para subrayar y prestar en casa. En Kindle, el mismo texto de Ana no (NARRATIVA) viaja entero en el móvil sin añadir bulto.",
+      "modulo": "encaje_documentado",
+      "texto": "A los setenta y cinco años, una mujer almeriense marcha a pie hacia el norte para llevar pan a su hijo preso. La premisa convierte un recado familiar en prueba física. El conflicto cruza duelo bélico y obstinación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El catálogo incluye El cordero carnívoro (NARRATIVA), también de Agustín Gómez Arcos. Comparten autor y género de narrativa contemporánea, aunque Ana no (NARRATIVA) mantiene su propio foco dentro del mismo autor.",
+      "texto": "María República retrata la caída y el encierro institucional tras 1939, frente al desplazamiento abierto de Ana no. La enmilagrada sitúa el pulso en un pueblo sometido a un matriarcado férreo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788494218576"
+        "isbn-9788494218514",
+        "isbn-9788493664893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c2b25966a4184d8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a756cccafe86e681",
+  "origen": "gemini-web"
 }

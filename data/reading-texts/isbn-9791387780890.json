@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yan nº 01 (Novela gráfica) combina fantasía y misterio en formato de novela gráfica. Chang Sheng firma una obra vinculada editorialmente a la narrativa juvenil; el título la identifica como el n.º 01, un dato relevante para situarla dentro de su numeración.",
+      "texto": "Desde los 14 años, los aficionados al cómic de acción pueden comenzar esta serie de venganza y suspense. Chang Sheng incorpora elementos de la Ópera de Pekín a una narración protagonizada por una joven que regresa tras sufrir una acusación injusta y años de encierro.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial parte de los 14 años, aunque conviene considerar la intensidad de su premisa. El asesinato de una familia, el confinamiento prolongado de una adolescente y la violencia asociada a su búsqueda de venganza constituyen los principales contenidos delicados.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Yan nº 01 (Novela gráfica) tiene 344 páginas en tapa blanda. Planeta Cómic publica esta edición de Chang Sheng en castellano, con fecha de junio de 2026 y presentación identificada expresamente como novela gráfica.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de una superviviente injustamente acusada articula una historia de acción impulsada por la venganza. La indumentaria teatral de su familia introduce una dimensión visual vinculada a la tradición operística, integrada en los recursos narrativos del cómic contemporáneo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bungou stray dogs 10 (Nuevo pvp) comparte con Yan nº 01 (Novela gráfica) el formato de narrativa gráfica y la identificación mediante una numeración. Kafka Asagiri y Sango Harukawa firman la primera obra, mientras Chang Sheng presenta una novela gráfica vinculada a la fantasía y el misterio. Los títulos permiten distinguir sus respectivas numeraciones sin establecer una relación de continuidad entre ambas obras.",
+      "texto": "MAO nº 11 comparte la presencia de asesinatos violentos como motor del suspense. Su conflicto se organiza alrededor de la persecución de un asesino misterioso, mientras que Yan nº 01 sigue a una superviviente cuya búsqueda de venganza nace de una tragedia familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467984675"
+        "isbn-9791388103612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bbb6dcbc1f6553d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "890aebff47c933a9",
+  "origen": "chatgpt-web"
 }

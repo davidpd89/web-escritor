@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bitmax 18: ¿Quién quiere a Evo? se anuncia para primeros lectores, con aventuras y cómic infantil. Quien empiece la serie desde cero o busque prosa sin viñetas tendrá aquí un volumen avanzado de 72 páginas.",
+      "texto": "Para lectores de 6 a 9 años que disfrutan de las aventuras ilustradas protagonizadas por personajes conocidos. Esta decimoctava entrega de Bitmax introduce una pequeña intriga alrededor de la desaparición de Evo y las reacciones de sus compañeros del Bosque Azul.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bitmax 18: ¿Quién quiere a Evo? suma 72 páginas en tapa dura de Combel Editorial, una cubierta que resiste mejor la relectura de primeros lectores, el préstamo y el ir y venir en la mochila. La lista de formatos disponibles se limita a esa edición rígida, sin tapa blanda más ligera ni Kindle para ver las viñetas en pantalla. Quien siga la serie y quiera guardarlo junto a otros volúmenes ganará durabilidad; quien busque el ejemplar más ligero tendrá que aceptar el peso de la tapa dura.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 72 páginas en tapa dura presentan una extensión asequible para niños que están consolidando la lectura autónoma. El formato de novela gráfica permite apoyarse en las ilustraciones de Liliana Fortuny para interpretar las situaciones y seguir las intervenciones de los personajes.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack Rob&Ot (1 y 2) — La novela gráfica para aprender a leer comparte autor, Jaume Copons Ramon, y primeros lectores con Bitmax 18: ¿Quién quiere a Evo? - La Novela Gráfica para Primeros Lectores (Bitmax & Co.): Volume 18. Cambian los protagonistas que nombran los títulos: Rob&Ot frente a Bitmax y Evo.",
+      "texto": "¡Vuelve, Boris! continúa las aventuras del mismo grupo mediante la marcha de otro personaje. Ambas historias plantean situaciones relacionadas con la ausencia de un compañero, aunque en ¿Quién quiere a Evo? el punto de partida es la incertidumbre sobre su paradero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411583749"
+        "isbn-9788411583640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e956e19c0674edf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "358116f7e7ff0d4d",
+  "origen": "chatgpt-web"
 }

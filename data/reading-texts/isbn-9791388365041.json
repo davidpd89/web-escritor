@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última historia de Abby Bloom combina suspense juvenil y romance para lectores interesados en misterios relacionados con las redes sociales. Carmen Arteaga sigue a Kat, que ingresa en The Social Factor para investigar la muerte de su hermana Abby. La relación con Vincent, antiguo novio de la fallecida, complica su búsqueda.",
+      "texto": "La muerte de una influencer interesa a lectores desde los 14 años que buscan suspense juvenil con romance. Kat se introduce en The Social Factor para investigar lo ocurrido a su hermana Abby. La atracción hacia Vincent, antiguo novio de la fallecida, complica la búsqueda de respuestas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, la novela trata una muerte que ha alcanzado gran difusión pública y el duelo de una hermana que desconfía de la policía. La investigación incluye engaños, secretos y relaciones sentimentales ambiguas. La pérdida familiar y la exposición digital pueden resultar emocionalmente delicadas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Kat rechaza las conclusiones policiales sobre la muerte de Abby Bloom y acepta una beca en la academia de influencers donde estudiaba su hermana. Su objetivo es descubrir qué ocultan los alumnos de The Social Factor. La investigación se entrelaza con su atracción por Vincent, cuya relación anterior con Abby lo convierte en una figura relevante.",
+      "texto": "Kat acepta una beca en la academia de influencers donde estudiaba Abby para investigar su muerte. Los perfiles públicos de los alumnos contrastan con los secretos que intenta descubrir. El suspense combina infiltración, sospechas y una relación incipiente con Vincent, que podría conocer información relevante.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todas las veces que se te acelera el corazón y La última historia de Abby Bloom incorporan relaciones sentimentales a sus historias, ambas escritas por Carmen Arteaga. La segunda añade una investigación sobre la muerte de una influencer, una academia marcada por las apariencias y un vínculo romántico con alguien relacionado con la víctima.",
+      "texto": "Cuenta atrás para salvarte también combina una investigación de secretos con una relación romántica. La última historia de Abby Bloom sitúa el misterio en una academia de influencers y lo relaciona con una muerte pública. Todas las veces que se te acelera el corazón comparte el componente sentimental, pero no presenta esa investigación criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419831958"
+        "isbn-9788419831958",
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4001c376ffd1e45b",
+  "encargo": 2,
+  "fuente_hash": "9efc2cea82da91bc",
   "origen": "copilot-web"
 }

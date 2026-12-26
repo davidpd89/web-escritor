@@ -1,43 +1,42 @@
 {
   "id": "isbn-9791399180503",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ROMA 2023 D. C., de Antonio Tello, es poesía en castellano de In-verso Ediciones de Poesía, fechada el 2026-04-05. Con 66 páginas, el título une Roma y 2023 como referencias visibles antes de abrir el poemario.",
+      "texto": "Dirigido a quienes afrontan poemarios exigentes que cruzan ruinas clásicas, violencia y presente en 66 páginas. Antonio Tello entrega este título en In-verso Ediciones de Poesía. La edición en tapa blanda pesa 122 g.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "66 páginas componen ROMA 2023 D. C. en tapa blanda. Antonio Tello no figura en Kindle ni en audiolibro entre los formatos disponibles de esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Voces y dioses interrogan el presente desde la tensión entre memoria, fe y desgaste histórico. El poema sostiene una lectura densa sin alivio retórico. Su brevedad concentra la fricción en un solo bloque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cantos de experiencia, de William Blake, se anuncia como cantos, mientras ROMA 2023 D. C. se ancla en Roma y en 2023. Ambos títulos se comparan como poesía, con referencias muy distintas en portada.",
+      "texto": "Con Éramos sábanas, ¿Recuerdas? comparte el sello y la gravedad lírica, pero aquí el eje mira a la historia y las ruinas antes que a la piel. Frente a Así procede el pájaro, densifica el interrogante civil frente a la miniatura.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412085464"
+        "isbn-9791399180534",
+        "isbn-9791388054037"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fe2b474fa7de695",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a0116c16c5281d25",
+  "origen": "gemini-web"
 }

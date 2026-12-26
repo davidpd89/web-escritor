@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan fantasía con tono contemporáneo y personajes en un entorno cerrado. La editorial lo sitúa en fantasía, narrativa contemporánea y novela juvenil. Quien prefiera fantasía épica extensa o sin marco juvenil encontrará aquí otro registro.",
+      "texto": "Conviene a lectores desde 14 años que buscan fantasía tierna sobre familia elegida y prejuicios. TJ Klune envía al funcionario Linus Baker a supervisar un orfanato en la isla de Marsyas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada son 14 años para una trama con seis huérfanos catalogados como peligrosos. Entre ellos figura el futuro Anticristo, tratado dentro de un tono amable y humorístico.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura, con 496 páginas, aguanta bien la relectura y queda bien como regalo. El formato da presencia en la estantería y protege el volumen en lecturas repetidas. Quien lea en el móvil o busque el libro más ligero tendrá que valorar esa edición única.",
+      "modulo": "encaje_documentado",
+      "texto": "Altísima Dirección encarga a Linus inspeccionar un orfanato apenas registrado y a su enigmático cuidador. Su conflicto es obedecer el informe o reconocer que los niños de Marsyas necesitan otra cosa.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición especial en tapa dura de Crossbooks, con 496 páginas, frente a formatos de bolsillo. Carlos Abreu Fetter firma la traducción.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En algún lugar del mar más azul: 2 (Novela), de TJ Klune, continúa el mismo universo y la misma autora, así que conviene leerlo después de este primer volumen. El título lo identifica como el n.º 2. Pack La casa en el mar más azul + En algún lugar del mar más azul: La casa en el mar más azul + En algún lugar del mar más azul (Novela), de TJ Klune, reúne ambos en una sola compra para quien quiera seguir sin buscar el segundo aparte.",
+      "texto": "En algún lugar del mar más azul continúa con Arthur Parnassus y Linus ya como pareja en la isla. Este primer volumen presenta la llegada del funcionario y su cambio de mirada sobre los seis niños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320005",
-        "isbn-9788408320159",
-        "isbn-9788408321149"
+        "isbn-9788408320005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62a608d25c0ea4ef",
+  "encargo": 2,
+  "fuente_hash": "30ace60511c8c375",
   "origen": "meta-web"
 }

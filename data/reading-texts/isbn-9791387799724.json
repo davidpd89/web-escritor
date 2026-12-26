@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Henrik Pontoppidan firma Una historia de amor (El Legado del Barón), una narración breve de 112 páginas centrada en una historia de amor. Quien busca romance en formato corto, sin una novela extensa, tiene aquí esa extensión concreta.",
+      "texto": "Conviene a quienes buscan dramas psicológicos contenidos. Gabriel Vadum e Ingrid se aíslan en una aldea suiza mientras la culpa por abandonar a su familia en Dinamarca pesa sobre ella. El pulso nace de los silencios y de la visita de unos compatriotas al hotel.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Desvelo edita Una historia de amor (El Legado del Barón) en tapa blanda, en castellano. Sus 112 páginas corresponden a ese único formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "La tensión arranca cuando un filósofo arruinado por su aridez y una mujer que dejó atrás a los suyos chocan con el pasado. No tira de melodrama fácil, sino de diálogos breves y reproches latentes en un hotel donde reaparecen viejos conocidos.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El rescate de 1918 llega en tapa blanda de 112 páginas con traducción de Jesús García Rodríguez. Su formato ligero acompaña una lectura breve centrada en el desgaste íntimo de los personajes.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de Villa Carlotta (Ediciones B), de Silvia Montemurro, comparte el terreno del romance con un lugar propio, Villa Carlotta, en el título. En Una historia de amor (El Legado del Barón) el referente del título es El Legado del Barón y la autoría es de Henrik Pontoppidan.",
+      "texto": "Frente a Amor en la tormenta, aquí el conflicto no es épico ni fronterizo, sino el encierro moral de dos amantes ante su pasado. Comparte el peso del vínculo en crisis, aunque prescinde de aventuras y apuesta por la contención de Henrik Pontoppidan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466683722"
+        "isbn-9791388058882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f230b47538e8afc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f4275af1ebe9c4d6",
+  "origen": "gemini-web"
 }

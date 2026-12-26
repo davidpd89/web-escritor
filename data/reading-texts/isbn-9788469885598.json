@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles que quieren una selección de seis casos célebres de Holmes en 176 páginas. El arco cubre treinta años de servicios y presenta a Watson, Mycroft, Irene Adler y Moriarty sin leer novelas completas.",
+      "texto": "Desde los 12 años, ofrece una selección para lectores juveniles que quieran conocer las investigaciones de Sherlock Holmes. Sus seis casos recorren distintas etapas de la carrera del detective. La recopilación permite descubrir personajes fundamentales como Watson, Irene Adler y Moriarty sin abordar inicialmente toda la obra original.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 12 años. Los relatos incluyen investigaciones criminales, amenazas y un enfrentamiento mortal junto a una cascada. El contenido puede resultar intenso para lectores sensibles a la violencia o al peligro físico, aunque se presenta mediante una selección adaptada al público juvenil.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cada caso muestra a Holmes como asesor que supera a la policía en talento y sagacidad, desenredando crímenes que parecían cerrados. El volumen también ordena su vida por encuentros decisivos, hasta la pelea mortal con Moriarty junto a una cascada en Suiza.",
+      "texto": "La recopilación organiza seis investigaciones representativas de la trayectoria de Holmes. Los casos muestran su superioridad deductiva frente a la policía y presentan relaciones decisivas de su vida. La confrontación con Moriarty introduce una amenaza personal que va más allá de resolver delitos independientes.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección Sherlock Holmes: Estudio en escarlata se detiene en la primera novela del detective. Los mejores casos de Sherlock Holmes salta entre seis obras y treinta años de servicios.",
+      "texto": "Colección Sherlock Holmes: Estudio en escarlata permite conocer una aventura concreta del detective, mientras que el pack Sherlock Holmes Obras Completas reúne toda su producción. Los mejores casos de Sherlock Holmes ofrece una vía intermedia: selecciona seis investigaciones representativas de su trayectoria, desde sus servicios a la policía hasta el enfrentamiento con Moriarty.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413932569",
-        "isbn-9788413935225",
-        "isbn-9788491055143"
+        "isbn-9788413935225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "efdc088b7e3e7fca",
-  "origen": "meta-web"
+  "fuente_hash": "cb245cddfb160a5f",
+  "origen": "copilot-web"
 }

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras infantiles que siguen Emmie & sus amigos en su segundo tomo de novela gráfica. Izzy actúa y cuenta historias sin entregar tarea a tiempo, mientras Bri quiere ser vista más allá de notas de sobresaliente.",
+      "texto": "Segundo volumen de Emmie & Amigos, recomendado desde 9 años a lectoras de vida escolar. Izzy actúa y cuenta historias sin entregar tareas; Bri saca sobresalientes y quiere ser vista más allá.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La indicación es desde 9 años, en 224 páginas de tapa dura o Kindle. El espectáculo de talentos concentra el choque entre extroversión soñadora, timidez y presión materna por teatro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Janie es diferente trata aceptación cuando grupo deja de lado a Janie y Maya duda de amistad. Izzy está en las nubes entrelaza a Izzy y Bri el día del espectáculo de talentos, entre timidez y club de teatro.",
+      "texto": "Emmie es invisible pone el poder de la amistad entre una tímida creativa y una popular atolondrada unidas por una notita secreta en un solo día. Izzy está en las nubes, segundo volumen, cruza a la extrovertida Izzy con la aplicada Bri el día del espectáculo de talentos, entre tareas atrasadas, timidez y presión materna por el teatro.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387741624"
+        "isbn-9791387741501"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "00418b2f4377507d",
+  "fuente_hash": "b5041f6479652e59",
   "origen": "meta-web"
 }

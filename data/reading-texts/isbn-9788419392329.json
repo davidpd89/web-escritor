@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren una antología poética amplia de Bertolt Brecht. No pudimos ser amables. Antología poética (1916-1956) (POESÍA), con 816 páginas en tapa dura, encaja con quien busca poesía completa en castellano. No encaja con quien busca solo una obra teatral suelta.",
+      "texto": "Poemas de 1916 a 1956 en edición bilingüe: se recomienda a lectores que quieren recorrer a Bertolt Brecht poeta entero. Incluye textos de libro, piezas sueltas célebres y letras para teatro musicadas por Kurt Weill o Hanns Eisler.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No pudimos ser amables. Antología poética (1916-1956) (POESÍA), de Bertolt Brecht, solo en Tapa dura, edición de Galaxia Gutenberg en castellano con 816 páginas. La tapa dura sostiene un volumen de referencia que se consulta a lo largo de años. Con 816 páginas, exige atril o mesa y marca páginas para ir por periodos.",
+      "modulo": "encaje_documentado",
+      "texto": "Recorrido poético de 1916 a 1956 que no se limita a libros publicados por Bertolt Brecht. Suma poemas sueltos, piezas célebres y letras de canciones teatrales musicadas por Kurt Weill o Hanns Eisler. Alterna fuentes cultas y populares, poesía social, realismo sucio y tono coloquial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Antología bilingüe editada y traducida por José Luis Gómez Toré, en tapa dura de 816 páginas de Galaxia Gutenberg. Su amplitud viene de reunir textos de libro y corpus suelto, además de canciones para escena. Es edición de consulta y lectura larga, no selección breve de bolsillo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
         "edicion",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Balada del consentimiento a este mundo (SIN COLECCION), de Bertolt Brecht, comparte autor y género poesía, con diferencia de extensión entre volumen breve y antología extensa. Frente a Poemas y canciones (El libro de bolsillo - Bibliotecas de autor - Biblioteca Brecht), de Bertolt Brecht, mantiene autor y lengua, variando antología y selección. Ayuda a elegir entre balada suelta y panorama completo.",
+      "texto": "Poemas y canciones selecciona piezas teatrales, narrativas y de libros o revistas en orden cronológico. No pudimos ser amables amplía mucho el arco, con bilingüe y poemas sueltos de cuatro décadas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412078886",
         "isbn-9788420669830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "441a0568df8c71d9",
+  "encargo": 2,
+  "fuente_hash": "bb64c39bd6edc46d",
   "origen": "meta-web"
 }

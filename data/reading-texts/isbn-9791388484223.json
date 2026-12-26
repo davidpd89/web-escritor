@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "288 páginas de Monkey Punch recopilan historias de Lupin III, el ladrón pícaro, sin seguir un único volumen numerado de la serie. Moztros Producciones lo publica en castellano como cómic y novela gráfica, solo en tapa blanda.",
+      "texto": "Las historias seleccionadas de Lupin III interesan a lectores de manga de aventuras criminales con humor. Monkey Punch presenta robos y persecuciones donde la colaboración entre los protagonistas resulta tan problemática como sus adversarios. Daisuke Jigen, Goemon Ishikawa y Fujiko Mine acompañan a Lupin mientras el inspector Zenigata intenta detenerlos.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
         "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lupin III organiza golpes que requieren la ayuda de compañeros con habilidades distintas. Las rivalidades internas complican los planes y facilitan las persecuciones del inspector Zenigata. La recopilación reúne episodios donde el humor surge de los errores, las traiciones y los enfrentamientos entre ladrones y policías.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sakamoto days 26 sigue a Taro Sakamoto, asesino a sueldo que lo dejó todo tras conocer a la mujer de su vida. Lupin III: Las mejores historias recopila en cambio historias de un ladrón en un solo volumen.",
+      "texto": "Mortadelo y Filemón. ¡El capo se escapa! comparte el humor relacionado con delincuentes, persecuciones y situaciones disparatadas. Lupin III invierte la perspectiva y coloca al ladrón en el centro de las aventuras. Chick bill 1969-1970 también reúne varias historias con personajes recurrentes, aunque utiliza una ambientación y un tipo de humor diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388487873"
+        "isbn-9788402432025",
+        "isbn-9788419740779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afe20b42cd663548",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "daa4120fe981695e",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía que buscan un título breve de Ángela Segovia en Ediciones la Uña Rota. No encaja con quien espera novela juvenil extensa o relato de aventuras.",
+      "texto": "Escribir como revelación que convulsiona el interior y toca un límite plantea Ángela Segovia para lectores de poética y proceso creativo. Ya no puede escribir si la escritura no viene a ella, en 172 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda de Ediciones la Uña Rota, sus 172 páginas de Mi paese salvaje: 24 (Libros inútiles) se leen en trayectos cortos y se guardan fácil. Es un formato ligero para llevar en bolso y releer.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, con explosión interior si fuerza la escritura y voluntad que toca límite. Dibujos de Laura Ríos acompañan serie Bella morte, escritura con menos ataduras y más raigambre.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pregunta inicial, ¿escribir un libro puede ser revelación?, ordena lectura como aproximación a forma menos atada. Forzar produce explosión; esperar a que escritura venga define método y conflicto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Amor divino: 16 (Libros Inútiles), de Ángela Segovia, comparte autora y serie Libros inútiles con diferente número. Con La Curva Se Volvió Barricada: 22 (Libros Inútiles), de Ángela Segovia, mantiene género poético y colección, con título distinto.",
+      "texto": "La hora del abejorro también parte de imagen corporal mínima, huevo vacío que se deshace entre dedos. La Curva Se Volvió Barricada rompe códigos en poemario-poliedro de nueve lados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788495291660",
+        "isbn-9788418782480",
         "isbn-9788495291424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a42f9f82ab9669d6",
+  "encargo": 2,
+  "fuente_hash": "08baafe530a12af0",
   "origen": "meta-web"
 }

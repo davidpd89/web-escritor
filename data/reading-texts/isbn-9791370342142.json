@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El escondite entre Petra y sus amigos ofrece a los niños pequeños un cuento ilustrado relacionado con los dinosaurios. El gran formato permite observar las escenas del juego y seguir a sus participantes. La historia utiliza una actividad infantil reconocible como punto de partida para la lectura compartida.",
+      "texto": "Con 3 años, quien juega al escondite puede unirse a Petra y sus amigos dinosaurios. El álbum invita a participar en la partida mientras se pasan sus grandes ilustraciones. Son 24 páginas para buscar, señalar y volver a empezar el juego.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El gran formato de 26 × 26,5 cm en tapa blanda se apoya bien para mirar en compañía desde los 3 años. Las 24 páginas dan recorrido a la partida de Petra sin convertirla en cuento largo. Su ligereza facilita llevar el álbum de un sitio a otro.",
+      "evidencias": [
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pequeño triceratops también introduce dinosaurios mediante un cuento, pero incorpora figuras pretroqueladas para construir historias. La granja de Pepito comparte el formato de álbum ilustrado, aunque utiliza rimas sobre animales rurales. Dinoescondite se centra en el juego de Petra y sus amigos.",
+      "texto": "El pequeño triceratops añade dinosaurios pretroquelados para montar una historia tras el cuento. Dinoescondite mantiene el juego dentro del álbum, siguiendo a Petra y sus amigos en la partida. Uno se manipula con piezas y el otro se sigue buscando en las ilustraciones.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342166",
         "isbn-9791370342234"
       ]
     }
@@ -25,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "53758554d4717b75",
-  "origen": "copilot-web"
+  "fuente_hash": "4f8eff982de5f3e7",
+  "origen": "meta-web"
 }

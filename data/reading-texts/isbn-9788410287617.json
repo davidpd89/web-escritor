@@ -4,47 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "160 páginas en cartoné reúnen Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray. El título lo identifica como el n.º 1, y Nuevo Nueve Editores lo sitúa en cómic y novela gráfica en castellano.",
+      "texto": "Los lectores desde los 14 años aficionados al western irreverente encontrarán tres álbumes de Lincoln reunidos. Olivier Jouvray presenta a un protagonista inmortal que recibe encargos de Dios y el Diablo. El humor negro y la resistencia del personaje a comportarse como un héroe sostienen sus aventuras.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en cartoné forman Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray, publicado por Nuevo Nueve Editores el 2026-02-06. El ISBN 9788410287617 corresponde a ese tomo en castellano, sin rústica ni descarga digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Lincoln, integral 1 está recomendado desde los 14 años y utiliza humor negro en un ambiente de western violento. Incluye peleas, prisión, consumo de alcohol y referencias a la prostitución. El protagonista mantiene una actitud cínica y agresiva, mientras las figuras de Dios y el Diablo intervienen en sus conflictos.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lincoln crece en un saloon y recorre el Lejano Oeste sin preocuparse por las consecuencias de sus actos. Un pacto de inmortalidad con Dios introduce misiones que chocan con su carácter egoísta. La presencia del Diablo añade una dimensión fantástica a una historia de aventuras, violencia y resistencia al cambio personal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha (cómic), de Miguel de Cervantes, también traslada un personaje conocido al cómic, pero parte de una obra clásica. Lucky luke de goscinny y morris. Integral 03: 3, de GOSCINNY y MORRIS, comparte el formato integral con otro protagonista.",
+      "texto": "La llamada del oeste también recupera el western mediante aventuras de cómic, pero utiliza historias de Lucky Luke. Lincoln, integral 1 incorpora personajes divinos, inmortalidad y humor negro, con un protagonista que rechaza las obligaciones morales que intentan imponerle.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408270881",
-        "isbn-9788467982596"
+        "isbn-9788467981421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a23196dea4c7ccae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "edc0ea66431fe981",
+  "origen": "copilot-web"
 }

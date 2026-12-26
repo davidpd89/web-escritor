@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños aficionados al fútbol que quieren una guía breve para consultar datos y curiosidades. Sus 32 páginas no encajan con quien busque una lectura larga o una narración.",
+      "texto": "Desde 5 años, conceptos básicos del fútbol: se recomienda a niños que empiezan a seguir a un equipo. Simon Tudhope explica el juego y qué es ser aficionado, más allá de soñar con ser superestrella.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 32 páginas resisten bien el uso repetido y la consulta en casa o en el colegio. El formato rígido también la hace adecuada para regalar a un pequeño aficionado al fútbol.",
+      "modulo": "como_se_utiliza",
+      "texto": "Guía Usborne para aprender conceptos básicos y cómo seguir a tu equipo como aficionado. Se usa por consultas cortas antes de jugar con amigos o ver fútbol, sin necesidad de leerla como cuento seguido. También baja la idea de superestrella a juego simple de patear pelota.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 5 años, 32 páginas en tapa dura de 18,8 por 24 cm. Es introducción breve para de 3 a 5 años según clasificación, útil con acompañamiento adulto y hojeo repetido. No es libro de entrenamiento ni historia larga de partidos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "365 curiosidades asombrosas sobre los mundiales de fútbol se centra en los mundiales, mientras El fútbol - Guía para superfans (Pequeñas guías) abarca el fútbol en general en formato breve. 50 historias de fútbol para antes de dormir apuesta por relatos para la noche, frente a la consulta rápida de esta guía de Simon Tudhope.",
+      "texto": "El gran libro de los mundiales de fútbol recorre torneos como deporte, historia y tecnología. Esta guía se queda en lo básico del juego y en seguir a tu equipo, para edades menores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788427256224",
-        "isbn-9788408308713"
+        "isbn-9791387709624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2376870ab02c55e9",
+  "encargo": 2,
+  "fuente_hash": "446da58d085e00da",
   "origen": "meta-web"
 }

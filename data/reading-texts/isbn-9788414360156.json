@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía y de las historias con escenarios y focos. El título lo identifica como el Libro 2, así que quien no haya leído la primera entrega entrará a mitad de la serie.",
+      "texto": "Segundo libro de K-pop Academy, apropiado desde los 10 años para quienes ya conocen a AURA. Nari afronta exámenes y ensayos mientras descubre que una maldición amenaza la actuación principal de la escuela. La aventura combina el miedo escénico con un peligro sobrenatural que obliga a colaborar con las compañeras y con VÓRTICE.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 200 páginas aguantan bien la relectura y el uso en casa. En Kindle, esa misma historia de 200 páginas se lee en el móvil o en la tableta sin ocupar sitio en la estantería.",
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado a partir de 10 años, contiene 200 páginas y está disponible en tapa dura y Kindle. La edición incorpora ilustraciones de Lucía Santos y una guía de k-pop. Con unas medidas de 15 × 2.1 × 21.5 cm, ofrece una lectura continuada de extensión media para quienes disfrutan de aventuras fantásticas con protagonistas escolares.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "K-pop Academy, 1. Sombras en el escenario: Libro 1 (LITERATURA INFANTIL - Narrativa infantil), de Mina Finch, es la entrega anterior y el punto de partida de la serie. K-pop Academy. El resplandor de los guardianes: Libro 4 (LITERATURA INFANTIL - Narrativa infantil), también de Mina Finch, llega dos entregas después, con el mismo universo y otros retos.",
+      "texto": "Sombras en el escenario introduce a Hana, la formación de AURA y las amenazas que rodean la escuela, mientras Maldición bajo los focos concentra el peligro en la actuación de Nari. El resplandor de los guardianes continúa la serie con Soojin como figura central y un conflicto relacionado con la fama, la envidia y la confianza entre compañeras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788414360088",
@@ -36,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f35d4be18417b53",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8439e114ef99c99f",
+  "origen": "copilot-web"
 }

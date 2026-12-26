@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y misterio que ya siguen a Muneyuki Kaneshiro y Akeji Fujimura. El título lo identifica como el n.º 5 de La secuela, así que no es el punto de entrada para quien busca empezar desde el principio.",
+      "texto": "Quinto tomo de diez en As the Gods Will: La secuela, pensado para quienes sostienen el seguimiento del arco de Yasuto Akashi. Cuenta con 376 páginas y 450 gramos traducidas por Marta Moya para Distrito Manga. Sitúa al lector en el ecuador de la segunda serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Distrito Manga, con 376 páginas. Al ser La secuela 5 según el título, en papel queda alineado con los tomos anteriores de Muneyuki Kaneshiro y Akeji Fujimura para leerlos en orden y releerlo sin depender de una pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, por brutalidad en dinámicas de eliminación y fractura moral. La parodia de juegos sencillos acentúa la crudeza del suspense cuando perder equivale a morir. Pide margen para el terror de supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los estudiantes que faltaron a clase se ven empujados a pruebas paralelas mientras el resto busca pasar de ronda. El conflicto enfrenta el cálculo egoísta con el desconcierto colectivo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con As the Gods will 1 (Shônen): Universo Manga y As the Gods will 5 (Shônen), también de Muneyuki Kaneshiro y Akeji Fujimura. Comparten autoría y serie; este tomo se distingue porque el título lo identifica como La secuela 5.",
+      "texto": "Conecta con As the Gods Will: La secuela 6 en el ritmo de eliminación, aunque llega tras el relevo de As the Gods Will: La secuela 4. A diferencia de As the Gods Will: La secuela 3, pisa el tramo intermedio con mayor desgaste del elenco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410305717",
-        "isbn-9788419290779"
+        "isbn-9788419290960",
+        "isbn-9788419686725",
+        "isbn-9788419686497",
+        "isbn-9788419686480",
+        "isbn-9788419686749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "284970eae58fc435",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bf10a4897a8e8835",
+  "origen": "gemini-web"
 }

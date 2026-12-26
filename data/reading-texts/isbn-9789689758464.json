@@ -1,46 +1,38 @@
 {
   "id": "isbn-9789689758464",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Imperio de luz y silencio, de Paula Gallego, pertenece a la fantasía con componentes de romance y romantasy. Su título presenta un imperio asociado a la luz y el silencio, mientras que la clasificación editorial confirma la fantasía como eje principal de la obra.",
+      "texto": "Para lectores de fantasía oscura coral que disfrutan de conflictos políticos, demonios y relaciones sentimentales peligrosas. La amenaza de destrucción de Japón durante el solsticio obliga a varios personajes a elegir entre sus vínculos personales y la supervivencia del Imperio. La narración alterna traiciones, alianzas inesperadas y sacrificios en un escenario sobrenatural inspirado en Tokio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fantasía sobrenatural de conflicto coral ambientada en Japón, donde los oni se alimentan de la desesperación humana. Echo Akiyama afronta una traición que amenaza su autoridad, mientras Markel busca una solución capaz de evitar la catástrofe y Kiera intenta escapar de su cautiverio. Las relaciones afectivas complican decisiones políticas y militares que pueden exigir renunciar a la propia humanidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Imperio de luz y silencio puede adquirirse en tapa blanda o en Kindle. La edición impresa de Umbriel tiene 576 páginas y está publicada en castellano; Kindle constituye la alternativa digital de este mismo título.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Estuche saga Gaueko: El romantasy del que todo el mundo habla (#Fantasy) comparte con Imperio de luz y silencio la autoría de Paula Gallego y su vinculación con el romantasy. La diferencia concreta es editorial: el primero reúne una saga en un estuche, mientras que Imperio de luz y silencio se presenta como un volumen de 576 páginas, disponible en tapa blanda y Kindle.",
+      "texto": "Memorias de sombra comparte el interés por descubrir la identidad propia dentro de una historia fantástica, mientras Imperio de luz y silencio amplía ese conflicto hacia la supervivencia de Japón y las luchas de poder. Feral también combina romance y elementos paranormales, pero su propuesta se concentra en la intensidad sentimental, frente a la estructura coral y política de esta novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388002120"
+        "isbn-9788408321620",
+        "isbn-9788427055186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e4a7f960eae9731",
+  "encargo": 2,
+  "fuente_hash": "c15346b99e94393c",
   "origen": "copilot-web"
 }

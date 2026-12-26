@@ -4,44 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "304 páginas de biografías y memorias, con arte y diseño, forman Marilyn, de Norman Mailer. El título se limita al nombre Marilyn, sin apellido ni subtítulo, y Contra lo publica en castellano para quien busca esa figura en clave biográfica.",
+      "texto": "Marilyn Monroe vista por Norman Mailer interesa a quien sigue biografías de iconos del cine norteamericano. Con faldas y a lo loco y Vidas rebeldes aparecen antes de su muerte con solo 36 años.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Contra ofrece Marilyn, de Norman Mailer, en Tapa blanda de 304 páginas y en Kindle, en castellano, desde el 11 de marzo de 2026. No consta audiolibro para esta biografía, de modo que la alternativa al impreso es solo Kindle.",
+      "modulo": "esta_edicion",
+      "texto": "David Paradela López traduce de nuevo a Norman Mailer para el centenario del nacimiento de Marilyn Monroe. El encargo inicial era un texto breve que acompañara fotos en un volumen grande, y acabó creciendo hasta convertirse en esta biografía.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Mailer retrata a Marilyn como ángel del sexo y espejo de América, con la polémica de un posible asesinato desde altas esferas. El enfoque es el del Nuevo Periodismo, arrebatado y desaforado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) acota un año en una vida; Marilyn se presenta con un solo nombre propio. Gaudí. La Sagrada Familia y el éxtasis une persona y obra, frente al nombre único de Marilyn.",
+      "texto": "Diego el rojo también separa al mito del hombre sensible, contado por Guadalupe Rivera Marín, hija de Diego Rivera. Federico. Mi corazón, tu casa parte de una casa de Almería donde vivió Lorca, en álbum ilustrado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388032813",
-        "isbn-9791387969332"
+        "isbn-9786078738663",
+        "isbn-9788414076118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bbf1b9c9ff9b14c",
+  "encargo": 2,
+  "fuente_hash": "b27cd4491fbb67a1",
   "origen": "meta-web"
 }

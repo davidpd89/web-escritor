@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea que buscan a Mario Bellatin en castellano y prefieren textos breves. No encaja con quien quiere una novela de largo aliento, porque esta edición consta de 128 páginas.",
+      "texto": "La escritura fragmentaria de Mario Bellatin interesa a lectores de narrativa experimental sobre enfermedad y exclusión. El texto relaciona un espacio asociado a la muerte con recuerdos de una madre y un hijo marcado por una condición física. Su presentación mezcla comentario autobiográfico, imágenes perturbadoras y referencias a víctimas anónimas.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Salón de belleza / Beauty Salon ofrece 128 páginas de Penguin Random House Grupo Editorial, fácil de llevar y de leer de una sentada. Solo aparece Tapa blanda, por lo que en este catálogo no existe versión Kindle ni audiolibro para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Salón de belleza presenta una experiencia narrativa vinculada al sufrimiento corporal y al abandono. El comentario de Mario Bellatin evoca a una madre obligada a afrontar la condición física de su hijo y menciona el destino hospitalario de otra figura materna. El tono oscila entre testimonio, evocación y reflexión sobre la vulnerabilidad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Salón de belleza (Hispánica), de Mario Bellatin, Salón de belleza / Beauty Salon es otra edición en tapa blanda del mismo autor, con 128 páginas y sello de Penguin Random House Grupo Editorial. Frente a Obra reunida (Hispánica), de Mario Bellatin, este título es una pieza corta y no un compendio de obra.",
+      "texto": "Salón de belleza, en su publicación de Hispánica, comparte el mismo universo narrativo y describe el establecimiento como un Moridero, distinto de un centro sanitario. Obra reunida permite acercarse a otros textos de Mario Bellatin. Esta publicación mantiene el foco en la enfermedad, el abandono y la representación literaria del sufrimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387975562",
-        "isbn-9791387975555"
+        "isbn-9791387975555",
+        "isbn-9791387975562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "386f79e323639535",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b87354d1afd44730",
+  "origen": "copilot-web"
 }

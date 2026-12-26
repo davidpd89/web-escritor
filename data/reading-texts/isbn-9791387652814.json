@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inma Aguilera abre La Cartuja con 512 páginas en Penguin Bolsillo, dentro de las sagas y la vida familiar. Quien empieza la serie encuentra aquí la primera entrega antes de la Sevilla de 1911 de la segunda.",
+      "texto": "Como inicio de La Cartuja, interesa a lectores de sagas familiares ambientadas en sociedades marcadas por diferencias de clase. Una joven británica investiga en Sevilla el origen de un objeto relacionado con su familia. La historia retrocede hasta las alfareras de Triana y entrelaza sus destinos con los propietarios de una fábrica de cerámica.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela histórica combina una investigación familiar iniciada en 1902 con acontecimientos del siglo XIX. El misterio de un plato antiguo conduce hacia mujeres dedicadas a la alfarería y relaciones condicionadas por la jerarquía social. La tensión surge entre el talento de las artesanas, los prejuicios de su época y los vínculos sentimentales que desafían esas barreras.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La pintora de la luz (edición limitada) (La Cartuja 2) (Campaña | Ahora por menos) continúa en Sevilla, 1911, mientras este libro ocupa el primer lugar de La Cartuja. La hija del joyero cambia el escenario a Málaga, 1867, con la misma autora, Inma Aguilera.",
+      "texto": "La pintora de la luz continúa la historia familiar en 1911 y desplaza el conflicto hacia un nuevo proyecto artístico y el regreso de Trinidad. La dama de La Cartuja se concentra en descubrir los orígenes del legado cerámico. El Estuche Saga La Cartuja reúne ambas etapas para quienes prefieran seguir la evolución de los personajes sin separar las entregas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387652883",
-        "isbn-9788466685016"
+        "isbn-9791387871130",
+        "isbn-9791387652883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a599ccea820a36f9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ff1a20ce34470332",
+  "origen": "copilot-web"
 }

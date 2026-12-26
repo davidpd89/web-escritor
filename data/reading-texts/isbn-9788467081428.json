@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Malditos, de Arturo del Burgo, suma 640 páginas de misterio y narrativa contemporánea. Encaja con quien disfrute de novelas largas de tensión y tenga varias sesiones por delante. Quien busque una historia corta, ligera o sin componente criminal quedará fuera por extensión y por género.",
+      "texto": "Los aficionados a investigaciones criminales prolongadas tienen aquí un caso que conecta 1996 con 2024. Las pesquisas de Renata Blasco y Vera Durán combinan la presión de impedir otro homicidio con el desgaste psicológico acumulado durante años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Malditos, de Arturo del Burgo, alcanza 640 páginas de misterio, una extensión que condiciona el formato. En Kindle se lleva en el móvil y se lee en trayectos o en la cama sin cargar un volumen grueso en tapa blanda. En audiolibro se reparte en escuchas diarias, mientras el papel queda para conservarlo y marcar páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "El sello EXLIBRIS identifica una serie de asesinatos cuya violencia incluye torturas y agresiones sexuales. A la investigación se suma un intercambio de identidades entre amigos que introduce cuestiones de privilegio, desconfianza y responsabilidad moral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No mientas (KING), de Arturo del Burgo, es la comparación más directa con Malditos por compartir autoría y terreno de misterio. La diferencia práctica está en la extensión: este volumen alcanza las 640 páginas, así que pide más sesiones que una novela media del mismo autor. Quien ya leyó aquel título sabe qué tono esperar y cuánto tiempo reservar.",
+      "texto": "No mientas comparte con Malditos la ambientación criminal vinculada a San Sebastián. Su punto de partida es un homicidio cometido en un hotel, mientras que Malditos construye su investigación alrededor de un patrón ritual mantenido durante décadas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387788490"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd5dd928036737ab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4a79ab76e7a44169",
+  "origen": "chatgpt-web"
 }

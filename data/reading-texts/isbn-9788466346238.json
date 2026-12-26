@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes disfrutan de las novelas ambientadas en grandes residencias burguesas encontrarán aquí el comienzo de una extensa saga familiar. La incorporación de una joven procedente de un orfanato al servicio de una familia industrial permite descubrir distintos estratos sociales del Augsburgo de 1913.",
+      "texto": "Primera entrega de La villa de las telas, para lectores de romance histórico y sagas familiares extensas. Marie entra al servicio de los Melzer en Augsburgo en 1913 y debe encontrar su lugar entre los criados. Su encuentro con Paul introduce una relación condicionada por las diferencias sociales y los secretos de una familia acomodada.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Los preparativos para la presentación de Katharina en sociedad contrastan con los esfuerzos de Marie por integrarse entre los empleados domésticos. El encuentro de esta última con Paul, heredero del negocio textil, conecta dos posiciones sociales muy diferentes dentro de una misma residencia.",
-      "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Trilogía La villa de las telas reúne el comienzo de la historia de los Melzer junto con sus dos continuaciones inmediatas. Reencuentro en la villa de las telas ocupa el extremo opuesto del recorrido narrativo, al cerrar la saga que comienza con la incorporación de Marie a la mansión.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aunque la edad recomendada es de 9 a 12 años, sus 624 páginas y el peso de las relaciones sentimentales y familiares encajan mejor con lectores adultos. La historia aborda las diferencias de clase entre criados y propietarios, la vulnerabilidad de una joven criada en un orfanato y los secretos de una familia acomodada. El romance entre Marie y Paul introduce tensiones derivadas de su distinta posición social.",
       "evidencias": [
-        "afines_catalogo",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela abre una saga histórica mediante el contraste entre la vida del servicio doméstico y las expectativas de una familia industrial. Marie intenta prosperar en un entorno jerarquizado mientras los Melzer preparan la presentación social de Katharina. El acercamiento entre Marie y Paul introduce un conflicto romántico atravesado por las diferencias de posición.",
+      "evidencias": [
         "sinopsis_editorial",
-        "titulo"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El legado de la villa de las telas muestra una fase posterior de la familia, cuando Marie busca desarrollar su carrera y surgen conflictos matrimoniales. La villa de las telas presenta los orígenes de esos vínculos. Trilogía La villa de las telas reúne las tres primeras entregas y permite seguir de manera continuada la evolución familiar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466353830",
-        "isbn-9788466374750"
+        "isbn-9788466351386",
+        "isbn-9788466353830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "00b7a08e0c65e8a6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed7f7ca83f5fe198",
+  "origen": "copilot-web"
 }

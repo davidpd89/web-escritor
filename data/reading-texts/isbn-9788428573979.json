@@ -4,41 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en camiones y en libros con pop ups para aprender y jugar, en 20 páginas de David Hawcock. Camiones: 10 pop ups (Aprender, jugar y descubrir) anuncia diez elementos desplegables, útil para niños que prefieren mirar y manipular antes que leer textos largos. No encaja con quien busque una historia extensa o un libro pensado para adultos.",
+      "texto": "A partir de 3 años, encaja con quienes se fijan en camiones gigantes, equipos de emergencia y rescates de bomberos. David Hawcock organiza el recorrido en diez pop-ups con ilustraciones cargadas de detalle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura de Editorial San Pablo, un formato que protege sus 20 páginas con pop ups y aguanta mejor el manejo repetido en casa. Resulta práctico para guardarlo en vertical en una estantería infantil sin que se aplasten los desplegables. Al no haber tapa blanda ni Kindle, la elección se limita al ejemplar físico.",
+      "modulo": "como_se_utiliza",
+      "texto": "Al abrir cada una de las 20 páginas se elevan vehículos y operativos para comentar funciones y tareas de rescate. El formato cuadrado de 20.5 × 2.9 × 20.5 cm y 788 g invita a recorrerlo despacio en sesiones breves.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 20 páginas en tapa dura y 788 g ofrecen un objeto robusto de consulta visual. A partir de 3 años resulta manejable con acompañamiento adulto para evitar tirones en los pliegues.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría, serie y pop ups con Granja: 10 pop ups (Aprender, jugar y descubrir), de David Hawcock, así que ambos ofrecen diez desplegables para público infantil. La diferencia está en el tema, camiones frente a granja. La elección depende de si el niño pide vehículos o animales y entorno rural, manteniendo el mismo planteamiento de aprender y jugar.",
+      "texto": "Con Animales: Explora y aprende comparte el atractivo de los mecanismos desplegables, pero aquí el centro es un oficio y su maquinaria. Frente a Construye Tu Tiburón Gigante en 3D, prioriza el hojear inmediato sobre el montaje de una maqueta.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
         "isbn-9788428575133",
-        "isbn-9788428573962"
+        "isbn-9788428559324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f907185a79a26afd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1736cafe515748bc",
+  "origen": "gemini-web"
 }

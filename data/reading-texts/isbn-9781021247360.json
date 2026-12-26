@@ -4,48 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía clásica y las traducciones literarias que conservan una estructura métrica. Por su composición en endecasílabos y sus 376 páginas, responde menos a quienes buscan una lectura breve o escrita en prosa.",
+      "texto": "La lectura de la épica griega mediante versos castellanos de once sílabas interesa a aficionados a la poesía clásica. Esta versión también resulta pertinente para quienes estudian la traducción literaria y desean observar cómo se trasladan los componentes rítmicos de una epopeya antigua.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El poema se presenta como una lectura donde la dimensión métrica adquiere especial relevancia junto al contenido narrativo. Las anotaciones históricas y culturales permiten complementar la experiencia poética con información sobre la tradición en la que se originó la obra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición es el empleo del verso endecasílabo castellano en la traducción del original griego. Legare Street Press publicó el volumen en 2023, con 376 páginas y encuadernación en tapa blanda.",
+      "texto": "Legare Street Press publicó esta versión en tapa blanda el 18 de julio de 2023, con una extensión de 376 páginas. Recupera la traducción de Ignacio García Malo en endecasílabos castellanos e incorpora anotaciones destinadas a contextualizar la epopeya.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite disponer de las 376 páginas en un volumen físico de cubierta flexible. Este formato facilita la consulta de pasajes concretos y las anotaciones durante el estudio de la composición en verso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Ilíada / Versión Directa Y Literal Del Gaiego Por Luis Segalá Y Estalella; Illustraciones De Flaxman Y A.J. Church permite comparar dos versiones de la misma obra de Homer. Frente a la versión directa y literal con ilustraciones, esta edición se distingue por su composición en endecasílabos castellanos.",
+      "texto": "La Ilíada ofrece otra presentación de la misma epopeya, mientras La Odisea permite ampliar la lectura de la tradición poética griega con una obra distinta. La particularidad de La Yliada reside en su traducción mediante una estructura métrica castellana específica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021228970"
+        "isbn-9791387521455",
+        "isbn-9789361905452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d013d2ff8d7b928",
+  "encargo": 2,
+  "fuente_hash": "c3c3575668f4f43f",
   "origen": "chatgpt-web"
 }

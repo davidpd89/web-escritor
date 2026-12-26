@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan del manga shônen y las historias de misterio. El título lo identifica como el n.º 5, por lo que encaja especialmente con quienes buscan continuar una serie antes que comenzar una lectura independiente.",
+      "texto": "Interesa a lectores desde los 16 años que siguen a Tsubasa en el quinto tomo de seis. Localiza a Sôta por unas imágenes en las noticias y empieza a sentir que tiene una familia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas y permite incorporar el volumen a una colección física de manga. También facilita volver a páginas anteriores para revisar detalles gráficos durante la lectura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Nuevos secretos, un comportamiento extraño en Kenta y una relación que se resquebraja sostienen la tensión desde los 16 años. La normalidad que busca Tsubasa se rompe justo cuando encuentra pertenencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Convivir con el grupo de Sôta da a Tsubasa una familia provisional que debe proteger avisando de lo que ve. La lectura avanza entre alivio de pertenecer y sospecha de que algo sigue oculto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pecado original de Takopi (pack 1-2) (Shônen) comparte con este volumen la autoría de Taizan 5 y su pertenencia al manga shônen. La diferencia reside en la edición: el primero reúne los tomos de su propia serie en un estuche, mientras que el título de este libro lo identifica como el n.º 5 de otra historia.",
+      "texto": "Los pecados de la familia Ichinose 6 cierra la historia enfrentando todos los secretos y el sueño. El pecado original de Takopi, en pack de dos tomos, es otra historia desgarradora de Taizan 5, sin la familia Ichinose.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788410305106",
         "isbn-9791387962982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0456694dddf6fb9f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "45d93fa996168476",
+  "origen": "meta-web"
 }

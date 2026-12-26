@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere un Maigret breve de investigación a pie de calle con el estilo de Georges Simenon. Maigret y el vagabundo (Las novelas de Maigret) (Best Seller | Ficción) no encaja con quien busque novela negra actual de gran extensión o romance.",
+      "texto": "Quienes prefieren la novela negra centrada en los márgenes encuentran aquí un rescate junto al Sena. La agresión a un transeúnte sin techo obliga a reconstruir una biografía que nadie prioriza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Penguin Bolsillo, sus 160 páginas se leen en un par de tardes y ocupan poco en la estantería. Es el único formato recogido para Maigret y el vagabundo (Las novelas de Maigret) (Best Seller | Ficción), de Georges Simenon.",
+      "modulo": "encaje_documentado",
+      "texto": "La indiferencia institucional ante la víctima sostiene estas 160 páginas traducidas por Marina Olcina. El enigma policial sirve de excusa para medir la huella del olvido y el remordimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Maigret y la buena gente (Las novelas de Maigret) (Best Seller | Ficción), de Georges Simenon, comparte autor, colección Best Seller | Ficción y extensión corta, cambiando solo el caso. Con Maigret y el ladrón perezoso (Las novelas de Maigret) (Best Seller | Ficción), de Georges Simenon, mantiene el mismo tipo de misterio clásico, pero con otro perfil de sospechoso.",
+      "texto": "Maigret y la buena gente comparte la autoría de Georges Simenon y la pesquisa policial, pero traslada el caso a un piso burgués y su respetabilidad. Maigret y los ancianos conserva el mismo protagonista y un planteamiento de sospecha en torno a personas mayores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466388429",
-        "isbn-9788466388436"
+        "isbn-9788466388436",
+        "isbn-9788466388412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cee702c4de1782b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6f9cea117149c07c",
+  "origen": "gemini-web"
 }

@@ -1,45 +1,35 @@
 {
   "id": "isbn-9788410264502",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plantasia, de Vincent Dock, combina fantasía y aventuras dentro del cómic infantil. Su clasificación reúne estos elementos narrativos y lo sitúa entre las lecturas gráficas destinadas a niños interesados en historias fantásticas.",
+      "texto": "Quienes disfrutan de fantasía ilustrada con floristerías imposibles y enigmas de bosque hallan aquí 144 páginas en tapa dura. Vincent Dock, traducido por Eva Reyes de Uña, sigue a Lily y Aurora en un archipiélago lejano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Plantasia se publica en tapa dura, con una extensión de 144 páginas. Esta edición de Brufalo en la Cupula, firmada por Vincent Dock, está disponible en castellano y tiene fecha de publicación de marzo de 2026.",
-      "evidencias": [
-        "titulo",
-        "autores",
+        "traduccion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anzu y el reino de la oscuridad, de Mai K. Nguyen, permite comparar Plantasia con otra propuesta de ficción gráfica vinculada a escenarios fantásticos. El título de Mai K. Nguyen identifica un reino asociado a la oscuridad, mientras Vincent Dock presenta un mundo denominado Plantasia, dentro de una obra clasificada como fantasía y aventuras.",
+      "texto": "Comparte con Los Gatos Guerreros el vínculo entre supervivencia natural y amenaza oculta, pero cambia la jerarquía felina por un comercio mágico. Se separa de El Caballero del Alba al concentrar la aventura en un solo vergel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410264137"
+        "isbn-9798890989659",
+        "isbn-9788410647121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e9315a003b3c076",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e4a79bd6a3e7d597",
+  "origen": "gemini-web"
 }

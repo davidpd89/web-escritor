@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lectura de clásicos novelísticos de Emilia Pardo Bazán es el principal interés al que responde La Tribuna (Clásicos). Uve Books publica la obra en castellano dentro de su oferta de narrativa literaria, en un volumen de 272 páginas.",
+      "texto": "Desde los 14 años, se recomienda a lectores interesados en novelas clásicas sobre desigualdad y emancipación femenina. La historia de Amparo combina su participación política entre las cigarreras con una relación amorosa marcada por las diferencias de clase. El contraste entre sus ideales republicanos y su experiencia personal sostiene el conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza en los 14 años. La novela aborda desigualdad entre hombres y mujeres, explotación de las diferencias sociales, embarazo y abandono sentimental. El desenlace personal de Amparo y el fracaso de sus expectativas políticas pueden resultar especialmente duros para lectores sensibles al abuso de poder y la injusticia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Novela realista de conflicto social y sentimental ambientada en los años anteriores a la Primera República. Amparo adquiere influencia entre las trabajadoras de una fábrica mientras su relación con Baltasar revela los límites de la igualdad proclamada. La dimensión política y el desengaño íntimo avanzan juntos, sin ofrecer una reparación final.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sud-Exprés y otros relatos (Narrativa) ofrece una alternativa dentro de la producción narrativa de Emilia Pardo Bazán mediante cuentos ambientados en el mundo ferroviario. La Tribuna (Clásicos) presenta una novela, mientras que aquella recopilación distribuye la lectura entre historias breves con elementos de intriga, humor y observación social.",
+      "texto": "Insolación también presenta a una mujer enfrentada a las convenciones sociales a través de una relación sentimental, aunque parte de la experiencia de una marquesa viuda. La Tribuna traslada ese conflicto a una trabajadora y lo vincula con la movilización republicana. Los pazos de Ulloa comparte la crítica a las jerarquías, pero la sitúa en una casa señorial rural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399280838"
+        "isbn-9791399337624",
+        "isbn-9788410909021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dea5c6ef9eecd655",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "88feeb0565abe715",
+  "origen": "copilot-web"
 }

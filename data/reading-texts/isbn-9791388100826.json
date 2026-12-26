@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren empezar la serie de Yusuke Nomura desde el tomo inicial. No encaja con quien busque una historia cerrada en un solo volumen, porque abre una serie larga.",
+      "texto": "Desde los 12 años, el primer Blue Lock interesa a lectores de manga deportivo sobre competición y ambición individual. Yoichi Isagi participa en un programa que reúne a 300 delanteros para transformar el fútbol japonés. El entrenador Jinpachi Ego defiende una mentalidad centrada en el egoísmo como camino hacia la victoria.",
       "evidencias": [
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción manejable para empezar la colección y para regalar. Sus 208 páginas lo hacen fácil de llevar y de guardar junto a los siguientes tomos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, Blue Lock presenta una competición de fútbol basada en la rivalidad entre jóvenes deportistas. Los participantes afrontan la presión de destacar individualmente dentro de un grupo de 300 delanteros. El conflicto se centra en la exigencia competitiva y en una filosofía que prioriza la ambición personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Después de la eliminación de Japón en el Mundial de 2018, la federación organiza un programa para desarrollar un delantero capaz de cambiar los resultados nacionales. Yoichi Isagi entra en BLUE LOCK junto a otros aspirantes. Jinpachi Ego impulsa un entrenamiento donde la búsqueda del éxito individual se convierte en el principio central.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Blue Lock nº 33 (Manga Shonen), de Yusuke Nomura, Muneyuki Kaneshiro, este tomo inicial es el inicio y se lee antes de llegar a los tomos avanzados de la serie. Frente a Blue Lock episode nagi n? 06 (Manga Shonen), de Yusuke Nomura, Muneyuki Kaneshiro, este tomo presenta la serie principal y no una historia centrada en otro personaje.",
+      "texto": "Blue Lock Episode Nagi nº 07 también desarrolla rivalidades futbolísticas y decisiones tácticas, aunque corresponde a otra línea narrativa de la serie. Blue Lock nº 33 presenta una fase posterior de competición contra Francia. El primer volumen introduce el proyecto de formación de delanteros y las ideas de Jinpachi Ego.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388101267",
+        "isbn-9791388545429",
         "isbn-9791388101991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80b7550c8472b4c2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d428608e22b01ad8",
+  "origen": "copilot-web"
 }

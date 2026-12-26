@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cámara acorazada (Grandes Lectores), de Fernando Lalana, combina humor y teatro para público juvenil. Quien busque una novela larga sin diálogo teatral encontrará 104 páginas de otro formato.",
+      "texto": "Para lectores desde 14 años que aceptan teatro para leer en voz muy alta en clase. Laura y Julián, atracadores inexpertos guiados por autoayuda, se atrincheran con unos 46 rehenes ante el comisario Manzaneda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fernando Lalana firma La cámara acorazada (Grandes Lectores) en 104 páginas en tapa blanda de Editorial Casals, práctica para llevar a clase, leer en voz alta y repartir entre alumnos sin cargar tomos rígidos. La relación de formatos disponibles incluye únicamente esa edición flexible, sin Kindle para pantalla ni tapa dura para un fondo de biblioteca de uso intensivo. Para trabajo escolar y mochila juvenil resulta cómoda; para conservarla muchos años, la cubierta pedirá más cuidado.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda desde 14 años y son solo 104 páginas y 168 g en tapa blanda. Hay atraco y rehenes, pero tratados como comedia musical, con manual inicial para aula y anécdotas teatrales al final.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La negociación que parecía fácil se complica de modo inesperado dentro de la cámara acorazada. El humor nace de aplicar consejos de autoayuda a un delito que exige improvisar con rehenes mirando.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El sueño de una noche de verano: Edición con prólogo y notas comparte teatro con La cámara acorazada (Grandes Lectores). Este se orienta a juvenil y humor; aquel anuncia prólogo y notas en su título.",
+      "texto": "Cómo ligar en «Prime Time» pone a Ernesto en un programa televisivo de citas júnior. La novatada matricula a Anna recién llegada en Santa Macarena Pía; aquí el enredo es bancario, coral y pensado para voces en aula.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410908109"
+        "isbn-9788468383613",
+        "isbn-9788468382708"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba8425d7da3cdcd0",
+  "encargo": 2,
+  "fuente_hash": "60eaf353254649bf",
   "origen": "meta-web"
 }

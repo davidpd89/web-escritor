@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Khaled Hosseini firma Cometas en el cielo / The Kite Runner, narrativa contemporánea en castellano. La edición alcanza 384 páginas.",
+      "texto": "La amistad entre Amir y Hassan interesará a lectores de novelas sobre la culpa y las consecuencias de las decisiones personales. El contraste entre el Kabul de la infancia y la experiencia posterior del exilio proporciona profundidad histórica y emocional a la trayectoria del protagonista.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial publica Cometas en el cielo / The Kite Runner en tapa blanda. Son 384 páginas, sin otro formato disponible.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 15 años, la historia contiene situaciones emocionalmente exigentes relacionadas con la violencia contra menores. El acto de crueldad que marca la infancia de los protagonistas y la represión política posterior pueden resultar especialmente perturbadores para lectores sensibles.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La competición de cometas celebrada en el invierno de 1975 establece el origen de un conflicto que se prolonga hasta la edad adulta. El regreso de Amir desde Estados Unidos al Afganistán bajo dominio talibán convierte la búsqueda de redención en una confrontación con su pasado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jardín de las obedientes / The Garden of the Obedient, de Mónica Castellanos, comparte la presentación bilingüe del título, aunque cambia las cometas por un jardín. Esos huesos bajo la Ceiba / Those Bones Under the Ceiba, de Susana Corcuera, también ofrece título en castellano e inglés con una imagen muy distinta.",
+      "texto": "Transcripción comparte con Cometas en el cielo el regreso del protagonista a un lugar asociado con una etapa anterior de su vida. Ben Lerner sitúa ese desplazamiento en Providence y lo vincula a una entrevista, mientras Khaled Hosseini lo relaciona con una deuda moral nacida durante la infancia.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9786073880374",
-        "isbn-9786073876193"
+        "isbn-9788439747710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91e4c1c731cbb0b7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "590eae057df4c3d9",
+  "origen": "chatgpt-web"
 }

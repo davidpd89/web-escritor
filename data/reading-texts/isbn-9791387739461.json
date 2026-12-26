@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras de romance contemporáneo que siguen sagas largas; el título lo identifica como el n.º 4 de La saga Chestnut Springs. No encaja con quien busca novela histórica o relato cerrado sin personajes recurrentes.",
+      "texto": "La cuarta entrega de Chestnut Springs interesa a lectores adultos de romances entre personajes de temperamentos opuestos. La resistencia de Winter Hamilton a iniciar otra relación introduce un conflicto de confianza que acompaña su atracción por el vaquero Theo Silva.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reckless: Sin miedo: La saga Chestnut Springs: Libro 4 solo figura en tapa dura entre los formatos disponibles, con 448 páginas, edición Tapa dura · Tubolsillo en castellano y fecha de publicación 2026-09-03. Con 448 páginas en romance, la tapa dura aguanta mejor la apertura completa y los préstamos dentro de la saga que la rústica. En estantería, el volumen de Tubolsillo conserva el lomo recto y sirve como regalo cerrado de una entrega.",
+      "modulo": "encaje_documentado",
+      "texto": "La salida de un matrimonio perjudicial condiciona la perspectiva desde la que se desarrolla el acercamiento amoroso. La intimidad sexual y las consecuencias imprevistas de un encuentro inicialmente pasajero convierten el secreto compartido en una dificultad para mantener la distancia emocional.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Powerless: Sin control: La saga Chestnut Springs: Libro 3 (Novela romántica), de Elsie Silver, comparte universo y autora, pero Reckless: Sin miedo cambia de pareja protagonista. Con Ganar siempre (Phoebe), también de Elsie Silver, coincide en romance de la misma autora fuera de Chestnut Springs.",
+      "texto": "Powerless comparte el ambiente de Chestnut Springs y la presencia de vaqueros en romances de elevada intensidad sensual. Reckless particulariza esa combinación mediante una protagonista que intenta recuperar su independencia sentimental después de una relación matrimonial dañina.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387787820",
         "isbn-9791387739317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b2fc33d92c16bd9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4a2f94b6240951a2",
+  "origen": "chatgpt-web"
 }

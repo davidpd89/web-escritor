@@ -1,43 +1,38 @@
 {
   "id": "isbn-9789464992991",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kiley Busco propone pintar animales en acuarela en 30 minutos, un límite temporal que define el uso del libro. Pertenece a DIBUJAR Y PINTAR y sus 176 páginas lo alejan de un folleto breve de ejercicios.",
+      "texto": "Dirigido a principiantes en acuarela que buscan retratos de fauna resolubles en sesiones cortas. Kiley Busco propone en 176 páginas pasos guiados para border collie, garza azul, conejo de cola blanca o nutria marina.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda forman la edición de Librero IBP en castellano. Es el único formato disponible para pintar animales en acuarela en 30 minutos según la propuesta de Kiley Busco.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye plantillas para calcar y nociones básicas de pincelada centradas en pelaje, alas y burbujas. Sirve para practicar remates rápidos sin dedicar jornadas largas al estudio previo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dibujar en 10 pasos aves: Cómo dibujar más de 50 aves en solo 10 pasos. comparte animales y pasos contados. Frente a esas aves dibujadas, Kiley Busco trabaja animales en acuarela en 30 minutos.",
+      "texto": "Comparte con Un Bosque en Acuarela la predilección por motivos naturales en láminas accesibles. Cambia el recurso: aquí se apoya en plantillas de calco y retratos de treinta minutos, frente al conjunto de Jane Carkill.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789464991598"
+        "isbn-9789464993011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26df72c671a81646",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aee2f88bc42cf1a9",
+  "origen": "gemini-web"
 }

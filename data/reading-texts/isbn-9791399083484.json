@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne de Tejas Verdes: 13 (El jardín invisible) encaja con lectores juveniles interesados en los clásicos literarios y con adultos que desean recuperar este tipo de narrativa. Sus 448 páginas suponen una lectura de mayor extensión que la buscada habitualmente por quienes prefieren iniciarse en la literatura mediante textos breves.",
+      "texto": "A lectores desde los 9 años les recomiendo a Anne Shirley llegando por error a una granja canadiense. Marilla y Matthew Cuthbert esperaban un niño fuerte para el campo. La traducción es de Montse Triviño.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 448 páginas ofrece una encuadernación rígida para conservar el ejemplar en la biblioteca personal o entregarlo como regalo. Por su extensión, también permite distribuir la lectura en sesiones sucesivas y señalar los pasajes que se quieran recuperar.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 9 años, el punto delicado es el rechazo inicial: Marilla quiere devolver a Anne al orfanato de Bolingbroke. La niña de once años es delgada y parlanchina, no apta para tareas durísimas. Poco a poco Marilla cambia de opinión.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los Cuthbert necesitan brazos para la granja Tejas Verdes y piensan adoptar. El orfanato manda a Anne en lugar del niño esperado. El conflicto es si esa niña imaginativa puede quedarse y ganarse a Marilla.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ana de las tejas verdes (edición especial conmemorativa) (Ediciones Conmemorativas) comparte autora y referente literario con esta edición, aunque se presenta expresamente como conmemorativa. Leo solito Ana, la de Tejas Verdes (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros) incorpora a Laura Vila en la autoría y se orienta a la iniciación lectora infantil, frente a las 448 páginas de la edición en tapa dura de Lucy Maud Montgomery.",
+      "texto": "Ana de Tejas Verdes presenta a Marilla y Matthew como hermanos granjeros que se hacen mayores. Anne de Tejas Verdes subraya el error del orfanato de Bolingbroke y la negativa inicial de Marilla. El arranque coincide; cambia el énfasis en la devolución posible.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491056607",
-        "isbn-9788469647158"
+        "isbn-9788412633610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "198ad0fd349dd914",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5f3ebc1e4c60fc8d",
+  "origen": "meta-web"
 }

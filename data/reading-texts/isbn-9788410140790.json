@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, lectores de romántica juvenil y Fórmula 1 siguen a Aleix Martí y Ethan Ross en la misma escudería. Aleix persigue su primer título; Ethan ya suma cinco campeonatos mundiales.",
+      "texto": "La rivalidad entre dos pilotos de Fórmula 1 interesa a lectores desde los 14 años que disfrutan del romance deportivo. Aleix Martí y Ethan Ross comparten escudería pese a competir por el campeonato. La tensión sentimental surge de una relación donde colaborar profesionalmente implica confiar en el principal adversario.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, la novela presenta una relación romántica entre rivales deportivos sometidos a una intensa presión competitiva. Aleix y Ethan arrastran enfrentamientos personales y ambiciones profesionales incompatibles. Los conflictos emocionales y la rivalidad son los principales elementos de tensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Compartir Axton Racing obliga a cooperar a dos rivales que se disputan el podio. Cuanto más cerca están de ganar, más se mezclan rivalidad y sentimientos en un rivals to lovers de motor.",
+      "texto": "La temporada de Fórmula 1 enfrenta a Aleix Martí con Ethan Ross, campeón acostumbrado a imponerse. Compartir Axton Racing les obliga a coordinarse mientras persiguen el mismo título. El romance se desarrolla a partir de esa contradicción entre cooperación, competencia y atracción.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Efecto Hielo traslada el sports romance al hockey, mientras aquí el asfalto y la FIA marcan la rivalidad. Corazón indomable comparte autora, Nerea Cabaleiro, sin la escudería compartida de Aleix y Ethan.",
+      "texto": "Tú, yo y la Super Bowl también desarrolla un romance dentro del deporte profesional, aunque utiliza el fútbol americano. Overlap sitúa la relación entre dos pilotos que compiten por el mismo campeonato de Fórmula 1. Una última oportunidad comparte la tensión entre amistad y sentimientos pendientes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410479395",
-        "isbn-9788409923014"
+        "isbn-9788408292432",
+        "isbn-9788408333241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b39d1cb202a3152b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "441a79df9b73b3b7",
+  "origen": "copilot-web"
 }

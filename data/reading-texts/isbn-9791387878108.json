@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué le pasa a Martina? pregunta por Martina en un libro infantil de Kevin Henkes, con autoayuda también citada por Editorial Entredos. Son 40 páginas fechadas el 20 de marzo de 2026. Esa extensión breve lo sitúa en lectura infantil compartida o autónoma inicial.",
+      "texto": "A partir de 5 años, acompaña a niños que anticipan cambios o se inquietan ante el primer día de clase. Kevin Henkes, escrito e ilustrado por el propio autor y traducido por Montse Triviño, sigue los temores de Martina en 40 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "edad_recomendada",
+        "otros_papeles",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura y castellano forman ¿Qué le pasa a Martina?, de Kevin Henkes, en Editorial Entredos. La fecha es 20 de marzo de 2026. Tapa blanda, Kindle y audiolibro quedan fuera.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 40 páginas en tapa dura y 280 gramos encajan en lecturas en voz alta antes de dormir o en aula. Consta en el nº 2394 en Autoconocimiento y autoestima para niños y jóvenes el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
+        "medidas_y_peso",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El apagón, de Luis Amavisca y Francesc Rovira, comparte brevedad infantil con ¿Qué le pasa a Martina? Kevin Henkes centra el título en Martina; Luis Amavisca y Francesc Rovira lo centran en un apagón.",
+      "texto": "Coincide con Las rabietas reales en la atención a las emociones tempranas, pero aborda el desborde por preocupación antes que el enfado. Se aparta de Contando criaturas y sus travesuras al priorizar el consuelo sobre el juego numérico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387834982"
+        "isbn-9788419898180",
+        "isbn-9788427256507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a0cd96a147f36b5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4fa610349923a69d",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Reina de las Nieves. Un cuento de Navidad (Cuentos para todos), de Hans Christian Andersen, encaja con lectores infantiles que buscan un cuento clásico de Navidad en 128 páginas. Quien busca una novela juvenil extensa o un texto para adultos puede no encontrar aquí esa lectura.",
+      "texto": "De 5 a 8 años, los lectores infantiles de cuentos de hadas encontrarán una historia de magia invernal y misterio. La Reina de las Nieves aparece como una figura de hielo cuya belleza contrasta con una mirada inquietante. La adaptación de Martina Forti y las ilustraciones de Sara Pilloni acercan el relato clásico de Andersen mediante una presentación visual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas aguantan la lectura compartida y el regalo, con un ejemplar resistente para manos pequeñas. Es el único formato disponible en esta edición de Gribaudo Kids.",
+      "modulo": "edad_y_formato",
+      "texto": "La Reina de las Nieves está recomendada de 5 a 8 años y reúne 128 páginas en tapa dura. Martina Forti adapta el cuento de Andersen y Sara Pilloni firma las ilustraciones. La extensión corresponde a una versión desarrollada del relato, con una ambientación de nieve y una presencia sobrenatural que puede inquietar a los más sensibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sirenita & other stories (Clásicos de la literatura), de Hans Christian Andersen, comparte autor con La Reina de las Nieves. Un cuento de Navidad (Cuentos para todos). Se diferencian en el alcance: uno reúne varios relatos y el otro ofrece un solo cuento de Navidad.",
+      "texto": "La Reina de las Nieves y otros cuentos incluye esta historia dentro de una antología de veintisiete relatos de Andersen, con registros fantásticos y melancólicos variados. La sirenita & other stories reúne otros cuentos clásicos y concede protagonismo a las ilustraciones de Harry Clarke. Esta adaptación de La Reina de las Nieves concentra sus 128 páginas en el relato invernal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9791370311735"
+        "isbn-9791370311735",
+        "isbn-9791370090784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02ac800bf26655b4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fbf83b4485a47bbd",
+  "origen": "copilot-web"
 }

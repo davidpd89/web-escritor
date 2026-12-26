@@ -4,37 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Claire-Louise Bennett titula Caja 19 una obra de narrativa contemporánea de 224 páginas. Quien sigue a esta autora en Malas Tierras Editorial lo localiza por ese número del título.",
+      "texto": "Quienes disfrutan de novelas sobre la formación de una vocación literaria encontrarán una perspectiva centrada en la experiencia femenina. La imaginación de una estudiante, sus lecturas y sus posteriores experiencias laborales permiten explorar cómo se construye una identidad creativa.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa blanda forman la única vía registrada para Caja 19 en Malas Tierras Editorial, sin Kindle ni audiolibro. La edición en castellano, fechada el 2024-02-28 y con código 9788412782721, queda así ligada al papel para seguir el 19 que da nombre al título.",
+      "modulo": "encaje_documentado",
+      "texto": "La escritura funciona como principio organizador de las experiencias de la narradora. Los encuentros durante su trabajo en un supermercado, los libros y el deterioro de una amistad adquieren una nueva dimensión al convertirse en materiales para su desarrollo artístico.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Besos, chao, de Claire-Louise Bennett, comparte autora con Caja 19 y también la casa Malas Tierras Editorial. Frente a ese título de despedida en dos palabras, Caja 19 se reconoce por un objeto numerado y por sus 224 páginas, datos que lo separan dentro de la misma narrativa contemporánea.",
+      "texto": "Besos, chao también concede importancia a la reconstrucción de experiencias personales desde una perspectiva femenina. Mientras aquella novela parte del aislamiento y los recuerdos, Caja 19 se concentra en el crecimiento de una imaginación literaria alimentada por la vida cotidiana.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399035759"
@@ -43,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "399047cbcac11bd3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5109a31ec7969c6b",
+  "origen": "chatgpt-web"
 }

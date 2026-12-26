@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 376 páginas en edición de Distrito Manga, este tomo encaja con lectores que ya siguen el ciclo de Muneyuki Kaneshiro y Akeji Fujimura. Quien prefiera prosa tradicional o una obra cerrada en un solo volumen quedará fuera.",
+      "texto": "Sexto volumen de diez en As the Gods Will: La secuela, indicado para quien ya asimiló las reglas del segundo ciclo. Reúne 376 páginas y 450 gramos con traducción de Marta Moya en Distrito Manga. Encaja con lectores que siguen el avance paralelo de los ausentes.",
       "evidencias": [
+        "saga_amazon",
         "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
         "editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es tapa blanda en castellano, fechada el 2025-02-06. Resulta práctica para llevar en mochila y completar la serie en estantería sin el peso de un volumen mayor.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, por violencia sostenida en pruebas eliminatorias y coacción entre pares. El contraste entre rutina juvenil y amenaza mortal resulta áspero cuando sobrevivir exige deshumanizarse. No es lectura ligera de instituto.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La disputa con un amigo de infancia desencadena una segunda oportunidad forzada para los ausentes. El conflicto gira en torno a superar rondas sin renunciar a todo rasgo humano. Articula la tensión en un formato de tomo grueso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y universo con As the Gods will 3 (Shônen) y As the Gods will 4 (Shônen), de Muneyuki Kaneshiro y Akeji Fujimura. Se distingue en el orden de lectura porque el título lo identifica como el n.º 6 de la secuela.",
+      "texto": "Mantiene la continuidad directa con As the Gods Will: La secuela 7, aunque conserva el metraje de 376 páginas de otros tomos del ciclo. Frente a As the Gods Will: La secuela 8, todavía no encara el penúltimo escalón.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419290311",
-        "isbn-9788419290663"
+        "isbn-9788419686749",
+        "isbn-9788419819789",
+        "isbn-9788419686480",
+        "isbn-9788419686725",
+        "isbn-9788419819925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df5e71f422c25f70",
+  "encargo": 2,
+  "fuente_hash": "3b121be7270edc1b",
   "origen": "gemini-web"
 }

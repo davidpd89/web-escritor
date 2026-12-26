@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El puzle de cristal: 2 es una novela de misterio juvenil de Blue Jeans que también incorpora elementos de aventuras. El título lo identifica como el n.º 2 y utiliza un puzle de cristal como referencia central. Su clasificación combina thriller y narrativa juvenil.",
+      "texto": "Segundo volumen de La chica invisible para lectores juveniles desde 14 años. Julia, insegura tras explosión en metro, recibe llamada sobre desaparición de Iván Pardo y visita a abuela Pilar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El puzle de cristal: 2 se ofrece en tapa blanda, Kindle y audiolibro. La edición impresa de Editorial Planeta tiene 640 páginas en castellano y se publicó en mayo de 2020. Kindle constituye la alternativa electrónica y el audiolibro ofrece una modalidad de escucha de esta obra de Blue Jeans.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con secuelas de explosión, Vanesa muy perjudicada y nuevo crimen. Desaparición, sospechosos múltiples y motivación perdida marcan contenido delicado en 640 páginas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hugo Velero pide ayuda por compañero de piso desaparecido que admiraba deducción de Julia. Estancia con abuela septuagenaria de capacidades similares se cruza con muerte y puzle de cristal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La promesa de Julia: 3 comparte con El puzle de cristal: 2 la autoría de Blue Jeans y su pertenencia al misterio juvenil. La diferencia está en los elementos identificados por sus títulos: La promesa de Julia: 3 remite a una promesa de Julia, mientras que El puzle de cristal: 2 utiliza un puzle como referencia. Los títulos los identifican con los números 3 y 2, respectivamente.",
+      "texto": "La chica invisible presenta a Aurora Ríos, invisible para casi todos en su pueblo. El puzle de cristal continúa con Julia dañada por explosión, Iván desaparecido y crimen urbano nuevo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408224754"
+        "isbn-9788408184782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eec83a101c53502",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "de34e6d3f65e64a5",
+  "origen": "meta-web"
 }

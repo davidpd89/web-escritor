@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El niño ballena (ALBUMES ILUSTRADOS), de Lulu Lima, pertenece a la literatura infantil y se presenta expresamente como álbum ilustrado. Su título relaciona la figura de un niño con una ballena, dentro de una propuesta de 76 páginas publicada por Editorial Juventud.",
+      "texto": "Entre los 4 y los 10 años, se recomienda a niños interesados en comprender distintas maneras de sentir y relacionarse. La metáfora de una ballena interior permite acercarse a la neurodivergencia mediante las preferencias, emociones y experiencias sociales de Roger.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 76 páginas de El niño ballena (ALBUMES ILUSTRADOS) están reunidas en una edición de tapa dura. Editorial Juventud publica este álbum en castellano, identificado con el ISBN 9788426149534.",
+      "modulo": "edad_y_formato",
+      "texto": "El álbum consta de 76 páginas en tapa dura y tiene una edad recomendada de 4 a 10 años. Las ilustraciones de Natália Gregorini acompañan un texto breve que utiliza imágenes marinas para representar la experiencia interior del protagonista.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Pequeño Gurú presenta la calma y la atención mediante enseñanzas inspiradas en la sabiduría india. El niño ballena aborda el valor del silencio desde otra perspectiva: la experiencia de un niño neurodivergente que encuentra su propia manera de relacionarse con los demás.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408327226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfb39dcacf0414e5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "013ce9b7428fbbe9",
+  "origen": "chatgpt-web"
 }

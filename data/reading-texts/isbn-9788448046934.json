@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angelita Alfaro Vidorreta firma El gran libro de Angelita Alfaro (Cocina), un volumen que lleva su nombre en el título y la materia entre paréntesis. Libros Cúpula lo publica con 576 páginas, una extensión de gran libro para quien busque cocina ligada expresamente a Angelita Alfaro.",
+      "texto": "Cocineros caseros de platos tradicionales tienen 1.001 recetas de Angelita Alfaro Vidorreta en un solo compendio. Son platos de madres y abuelas, desarrollados durante toda una vida entre fogones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "1.001 platos de todo tipo ocupan 576 páginas para consultar como recetario de referencia doméstica. La propuesta busca reunir a personas cercanas en torno a una mesa con cocina nutritiva y de siempre.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "576 páginas en tapa blanda es la presentación impresa de Libros Cúpula para El gran libro de Angelita Alfaro (Cocina). También consta en Kindle, de modo que Angelita Alfaro Vidorreta puede consultarse en el volumen impreso o en digital.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cookies sin drama, de Gisela Cruz Prim, se centra en cookies según su título. El gran libro de Angelita Alfaro (Cocina) se presenta, en cambio, como volumen general ligado a Angelita Alfaro Vidorreta.",
+      "texto": "La cocina de maría pilar también recoge recetas tradicionales de comida casera y sabores de casa. Aromas indianos marida cocina española e iberoamericana; este volumen apuesta por cantidad, 1.001 platos de Angelita Alfaro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467080964"
+        "isbn-9791388183027",
+        "isbn-9788412366563"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bc66a0d8e9f2a75",
+  "encargo": 2,
+  "fuente_hash": "8a5bfdf5fb1cb664",
   "origen": "meta-web"
 }

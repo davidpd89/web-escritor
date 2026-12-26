@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, la entrada en Mansión Julieta pone a la narradora ante un fantasma y un miedo que describe con las rodillas temblando. Cristina Macía cuenta esa experiencia en primera persona dentro del humor juvenil de Edebé. Son 248 páginas centradas en una casa embrujada, no en una aventura escolar común.",
+      "texto": "Lectores de 12 años que mezclan humor y fantasmas entran con la narradora en Mansión Julieta. Allí percibe que algo va mal y lo atribuye a un fantasma que habita la casa embrujada.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La narradora siente más miedo que en toda su vida en Mansión Julieta, en una novela para 12 años. El fantasma y la casa embrujada pueden inquietar, aunque el tono se presenta como humor juvenil.",
+      "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mansión Julieta concentra la amenaza: algo va mal en la casa y la narradora lo atribuye a un fantasma concreto. Su voz juvenil registra el terror corporal mientras piensa deprisa para salir del apuro. El contraste entre susto y humor marca las 248 páginas de Cristina Macía.",
+      "texto": "Mansión Julieta concentra la historia en detectar un fantasma y medir hasta dónde puede subir el miedo. La narradora piensa deprisa mientras le tiemblan las rodillas, entre susto y exageración cómica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Plan de supervivencia para pringados (Humor juvenil) se mueve entre Walter, Raúl Rodríguez y una pierna escayolada, sin casa embrujada. Cómo ligar en «Prime Time» (Humor juvenil) lleva el enredo a Ernesto y a una cena televisada.",
+      "texto": "No mires dentro del váter usa un objeto imposible para una venganza entre primos. Manual para no heredar casas embrujadas cambia el váter por Mansión Julieta y la venganza por convivir con un fantasma.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468383613",
-        "isbn-9788468383590"
+        "isbn-9788468383583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47449b15ba942027",
+  "encargo": 2,
+  "fuente_hash": "b19be424019e9b68",
   "origen": "meta-web"
 }

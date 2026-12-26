@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños fans de Lilo y Stitch leen siete historias traviesas en un recopilatorio de 144 páginas. Hay aventura intergaláctica, competición de surf y el significado de la palabra ohana.",
+      "texto": "A partir de 3 años, atrae a familias que alternan enredos cortos antes del descanso: siete piezas reúnen surf, viajes espaciales y lazos de Lilo y Stitch. Permite dosificar historias según el rato.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 3 años, sus 144 páginas en tapa dura y 620 gramos arman un recopilatorio de 18 × 12 × 18 cm con alternativa en Kindle. Figuró como nº 373 en Libros infantiles sobre la hora de acostarse y sueños el 26 de diciembre de 2026.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Disney. Princesas. Cuentos de 3 minutos para ir a dormir reúne a Ariel, Rapunzel, Mulán y Bella para arropar. Este recopilatorio suma siete cuentos de Lilo y Stitch, de surf a aventura intergaláctica.",
+      "texto": "Con 5 cuentos de Stitch para ir a la cama comparte elenco y rutina nocturna, pero amplía el repertorio a siete piezas con surf y órbita. Frente a Disney. Princesas. Cuentos de 3 minutos para ir a dormir, cambia el tono de cuento de hadas por gags de familia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419487810",
         "isbn-9791387901530"
       ]
     }
@@ -25,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "720cd9ef4b37140f",
-  "origen": "meta-web"
+  "fuente_hash": "9bb41896c230fff3",
+  "origen": "gemini-web"
 }

@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un romance con marco de novela histórica y con intriga, en la línea Clean Romance que indica el título de Julie Klassen. No encaja con quien busque romance contemporáneo o una novela histórica sin trama romántica.",
+      "texto": "Orientado a lectores de ficción de época que prefieran el suspense gótico contenido y el romance sin escenas explícitas. Julie Klassen sitúa a Anne Loveday como cuidadora en una casa sombría tras huir de un matrimonio concertado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 352 páginas en castellano se leen con comodidad en casa y quedan bien en la estantería junto a otros títulos de Libros de Seda. En Kindle se lleva entero en el móvil y resulta práctico para leer en trayectos o de viaje sin cargar el libro. Quien lo quiera para regalo tiene la edición en tapa blanda; quien priorice la ligereza, la opción digital.",
+      "modulo": "encaje_documentado",
+      "texto": "La duda sobre quién atenta contra lady Celia vertebra estas 352 páginas traducidas por Jorge Fernández Cienfuegos. Libros de Seda cruza convivencia enclaustrada, recelo hacia los visitantes y tensión sentimental discreta.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "traduccion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Una temporada junto al mar: (En las costas de Devonshire 4) (Clean Romance), de Julie Klassen, por autora y por su romance limpio. Se diferencia de ella en que Susurros en Painswick Court (Clean Romance) une ese romance con novela histórica y misterio.",
+      "texto": "La viuda de Woodlark Cottage comparte el enigma en casonas aisladas y la desconfianza entre personajes, pero gira hacia un manuscrito inconcluso. Una temporada junto al mar deja atrás el peligro criminal para centrarse en enredos navideños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410481145"
+        "isbn-9788410481732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "016ceeb35c8badd2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa142ed74988a97c",
+  "origen": "gemini-web"
 }

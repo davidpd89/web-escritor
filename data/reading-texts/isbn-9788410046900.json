@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Sánchez Graullera firma Las heridas de la ambición, clasificada como Misterio y thriller. La editorial la incluye en misterio y novela juvenil, dato que matiza su público posible. El volumen alcanza 354 páginas.",
+      "texto": "A partir de 16 años convence a quienes disfrutan de robos artísticos con persecución internacional. Jesús Sánchez Graullera cruza a la inspectora Marta con un ladrón florentino en una trama de Interpol. Editorial Sargantana lo publica en tapa blanda con 354 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las heridas de la ambición consta en tapa blanda, publicada por Editorial Sargantana en castellano. Son 354 páginas con ISBN 9788410046900. Su publicación editorial es el 4 de febrero de 2026.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años es adecuada para la trama de robo y persecución, pero interviene un psicópata despiadado y una pesquisa con violencia. El vínculo forzado entre policía y ladrón añade tensión sostenida en varios escenarios. Incluye delitos patrimoniales y amenazas físicas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un intento de robo del Autorretrato de Velázquez en Valencia y dos desapariciones en Florencia activan la caza. Jesús Sánchez Graullera lleva el caso entre Dubái y Estambul, con participación de la Policía Nacional, los carabinieri y la Interpol. El conflicto obliga a cooperar a antiguos adversarios.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "isbn13"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuatro muñecas rusas, de Enrique Vaqué, ofrece un título centrado en un objeto multiplicado. Las heridas de la ambición pone el acento en la ambición y se clasifica como misterio y thriller.",
+      "texto": "Con El segador de almas coincide en el pulso de investigación criminal, pero Las heridas de la ambición abre el tablero a capitales europeas y robo patrimonial. A diferencia de Lacrima, sustituye el enigma local junto al río por una operación coordinada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410046887"
+        "isbn-9788412997286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83e95c89ec456236",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "35028e0632e21411",
+  "origen": "gemini-web"
 }

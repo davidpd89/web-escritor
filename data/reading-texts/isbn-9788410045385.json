@@ -1,44 +1,38 @@
 {
   "id": "isbn-9788410045385",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Columbine, sin subtítulo, es el centro nominal del libro de Dave Cullen publicado por Contra. La editorial lo incluye en biografías y memorias según la descripción en castellano, aunque el catálogo lo agrupa en Política y actualidad. Sus 496 páginas indican un tratamiento largo y documental, no una crónica breve.",
+      "texto": "La matanza del Instituto Columbine se reconstruye mediante una investigación periodística desarrollada durante diez años. Interesa a lectores adultos de crónica criminal y análisis de violencia escolar. Dave Cullen examina las actuaciones de Eric Harris y Dylan Klebold, las experiencias de los supervivientes y las preguntas surgidas después del ataque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "496 páginas en tapa blanda forman el ejemplar de Contra. Columbine también se ofrece en Kindle, único formato digital recogido.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El ataque ocurrido el 20 de abril de 1999 se analiza mediante la reconstrucción de los hechos y sus consecuencias. Dave Cullen estudia a los responsables, sus posibles motivaciones y las circunstancias que rodearon la matanza. La investigación incorpora testimonios de supervivientes y otras personas implicadas, además del impacto público de la cobertura televisiva.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dopesick: Médicos, camellos y una industria farmacéutica voraz (Conocimiento), de Beth Macy, se centra en médicos e industria farmacéutica, frente al lugar que nombra Columbine. Contra el poder: La historia documentada de una persecución política, de Juan Valencia Durazo, anuncia una persecución política documentada.",
+      "texto": "Angela Davis también examina cuestiones relacionadas con la violencia y las estructuras sociales, aunque desde una trayectoria personal y política diferente. Columbine se concentra en un episodio concreto de violencia escolar. Su enfoque reconstruye el ataque, investiga a sus responsables y recoge las experiencias de quienes sobrevivieron y afrontaron sus consecuencias.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789564242354",
-        "isbn-9791399074451"
+        "isbn-9788416763665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d92536ac58344009",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ac3b8de9d86d9366",
+  "origen": "copilot-web"
 }

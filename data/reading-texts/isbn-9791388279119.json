@@ -4,41 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "80 acertijos de lógica y asesinatos dan contenido a Murdoku: Viaje al pasado, de Manuel Garand. Voces de hoy es la colección indicada en el título completo. El volumen tiene 224 páginas y se publicó el 2026-07-01.",
+      "texto": "Los 80 crímenes de Murdoku: Viaje al pasado interesan a aficionados a la lógica que disfrutan resolviendo misterios. Cada caso utiliza una cuadrícula para situar sospechosos y deducir al culpable. Los escenarios recorren cinco épocas, desde la Edad de Piedra hasta la piratería y el Lejano Oeste.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa blanda de Temas de Hoy forman Murdoku: Viaje al pasado. No constan Kindle ni audiolibro entre sus formatos. El ISBN 9791388279119 identifica esta presentación de Voces de hoy.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "isbn13"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murdoku: Vuelta al mundo se anuncia como tercer volumen y plantea recorrer el planeta. Murdoku (edición especial SORTEO), en cambio, es el primer libro con asesinatos, lógica y sudokus. Viaje al pasado se sitúa entre ambos por su marco temporal y sus 80 acertijos.",
+      "texto": "Murdoku: 80 acertijos de lógica y asesinatos comparte la mecánica de colocar personajes en cuadrículas, pero utiliza escenarios como una panadería, un casino o una ópera. Murdoku: Viaje al pasado mantiene la deducción criminal y traslada sus ochenta casos a cinco periodos históricos con dificultad progresiva.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388279386",
-        "isbn-9791388279720"
+        "isbn-9791387869380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1d5a7aefdbad336",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "48680600f9739958",
+  "origen": "copilot-web"
 }

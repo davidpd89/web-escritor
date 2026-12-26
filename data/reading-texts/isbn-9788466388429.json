@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas de misterio que prefieren historias de extensión reducida o quieren continuar leyendo la serie de Georges Simenon. Sus 168 páginas ofrecen una alternativa a quienes desean alternar novelas extensas con lecturas más breves, pero no a quienes buscan una saga de fantasía o una historia romántica.",
+      "texto": "Seguidores del policial francés con vínculo personal encuentran aquí a Maigret desobedeciendo órdenes tras un hallazgo en el Bois de Boulogne. La víctima es un ladrón conocido al que guardaba afecto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 168 páginas en castellano. Su encuadernación flexible y su extensión reducida permiten llevarla durante los desplazamientos sin cargar con un volumen demasiado grueso.",
+      "modulo": "encaje_documentado",
+      "texto": "El choque entre la prioridad contra las bandas de París y una pesquisa privada tensa estas 168 páginas. Salvador Bordoy traduce un relato donde el apego expone al inspector a un riesgo directo.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y serie con Maigret y el vagabundo (Las novelas de Maigret) (Best Seller | Ficción) y Maigret y la buena gente (Las novelas de Maigret) (Best Seller | Ficción). Los tres títulos permiten continuar con el mismo personaje, aunque cada uno presenta desde su título un asunto o grupo de personajes diferente.",
+      "texto": "Maigret y el vagabundo comparte la mirada compasiva hacia figuras marginales, pero arranca con un herido rescatado del Sena. Maigret y la buena gente desplaza la calle hacia el cálculo familiar en un piso cerrado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466388443",
-        "isbn-9788466388436"
+        "isbn-9788466388436",
+        "isbn-9788466388443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb3cc2081c6ddc1b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "a2e54220a1412aa6",
+  "origen": "gemini-web"
 }

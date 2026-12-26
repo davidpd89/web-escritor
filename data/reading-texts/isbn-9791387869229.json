@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Bucle (Edición premium y ampliada): Novela interactiva (Voces de hoy) plantea una lectura de ficción interactiva vinculada al misterio y la ciencia ficción. Ramón Merino Collado firma una obra cuyo formato narrativo se identifica expresamente como novela interactiva, un rasgo que la distingue de las novelas de desarrollo lineal.",
+      "texto": "La repetición de un mismo día interesa a lectores de ciencia ficción interactiva que disfrutan resolviendo enigmas. El protagonista despierta sin recuerdos en una ciudad sometida al Bucle y debe investigar a sus creadores. La edición ampliada incorpora mapas, una libreta y nuevos recursos para avanzar mediante decisiones y deducciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Bucle (Edición premium y ampliada): Novela interactiva (Voces de hoy) ofrece tapa dura y Kindle. La edición física de Temas de Hoy tiene 488 páginas y se presenta como premium y ampliada; Kindle figura como alternativa digital del título de Ramón Merino Collado.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada jornada comienza en el mismo sótano y reproduce encuentros, amenazas y acontecimientos anteriores. El Triunvirato ha creado un experimento temporal que pone en peligro la existencia. El lector debe explorar escenarios, reunir información y utilizar la repetición de los sucesos para descubrir cómo detenerlo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuanto vemos o parecemos: Julia Z 1 (Runas) permite comparar El Bucle (Edición premium y ampliada): Novela interactiva (Voces de hoy) con otra propuesta de ficción vinculada a la ciencia ficción. Ken Liu identifica su obra mediante Julia Z y una numeración de serie, mientras Ramón Merino Collado destaca el carácter interactivo y la edición ampliada de la suya.",
+      "texto": "Dan Diésel 3 también combina investigación y elementos de ciencia ficción, aunque sigue las aventuras de un protagonista en un universo paralelo. Artemisa desarrolla una historia especulativa en otro escenario. El Bucle incorpora una estructura interactiva donde la repetición temporal permite revisar decisiones y resolver un misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370091965"
+        "isbn-9791388147470",
+        "isbn-9788413922768"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cb973038e392ace",
+  "encargo": 2,
+  "fuente_hash": "693df18ebdab103b",
   "origen": "copilot-web"
 }

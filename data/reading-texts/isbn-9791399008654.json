@@ -1,46 +1,37 @@
 {
   "id": "isbn-9791399008654",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sky, de Kaaron Warren, pertenece a la narrativa de terror para adultos. La obra tiene 176 páginas y forma parte del catálogo de La biblioteca de Carfax, con una extensión breve dentro de la ficción de este género.",
+      "texto": "El misterio de un pueblo australiano interesa a lectores de terror sobre comunidades aisladas y secretos macabros. Zed regresa de adulto a Sky para averiguar qué ocurrió con su antigua profesora. La desaparición comenzó después de que él encontrara un dedo humano en comida para gatos procedente de una fábrica local.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de Sky publicado por La biblioteca de Carfax tiene 176 páginas y encuadernación en tapa blanda. Es una edición en castellano de la obra de Kaaron Warren, con fecha editorial del 22 de junio de 2026. La presentación corresponde al formato impreso recogido para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "La señorita Barnes desaparece después de viajar a Sky para investigar el origen de un dedo hallado por su alumno. Años más tarde, Zed sigue sus pasos y descubre una población donde todos trabajan bajo condiciones inquietantes. La investigación se convierte en una trampa que también plantea dudas sobre la naturaleza del protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como aceite en sus huesos: 8 (Deméter), de Kaaron Warren, permite comparar otra obra de la misma autora con Sky. La diferencia visible está en el planteamiento de los títulos: Como aceite en sus huesos utiliza una imagen corporal inquietante y aparece vinculado a Deméter, mientras que Sky presenta una denominación breve sin referencias corporales.",
+      "texto": "El misterio de Salem's Lot también utiliza una localidad aparentemente tranquila como escenario de una amenaza oculta. Como aceite en sus huesos sitúa el horror en una pensión donde los fantasmas se manifiestan a través de los huéspedes. Sky relaciona la desaparición de una profesora con una fábrica de comida para gatos y un sistema laboral perturbador.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412822151"
+        "isbn-9788412822151",
+        "isbn-9788466370707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fed60d226f9c1c28",
+  "encargo": 2,
+  "fuente_hash": "743bc6736bf7a278",
   "origen": "copilot-web"
 }

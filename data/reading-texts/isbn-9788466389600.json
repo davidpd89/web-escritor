@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El murmullo de las abejas, de Sofía Segovia, alcanza 528 páginas en esta edición de Penguin Bolsillo. Esa extensión lo sitúa como novela larga frente a lecturas breves de la misma autora.",
+      "texto": "Una historia familiar reconstruida mediante recuerdos atraerá a lectores de narrativa intimista y realismo mágico. El viaje de un anciano hacia su localidad natal permite recorrer varias generaciones de una familia mexicana y descubrir el significado de un niño acompañado por abejas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura, tapa blanda y audiolibro son los formatos disponibles para El murmullo de las abejas, de Sofía Segovia. La versión descrita es libro de bolsillo de Penguin Bolsillo con 528 páginas. Su fecha editorial indicada es 2026-05-14.",
+      "modulo": "encaje_documentado",
+      "texto": "Un trayecto en taxi funciona como marco narrativo para recuperar acontecimientos familiares desde comienzos del siglo XX. La presencia de un niño con una percepción extraordinaria introduce una dimensión misteriosa en una historia donde los afectos, la tierra y los recuerdos están estrechamente relacionados.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Cierva Blanca y el Cazador de Brujas incorpora elementos mitológicos vinculados a la identidad cultural de una comunidad. El murmullo de las abejas integra lo extraordinario en la memoria de una familia mexicana, concediendo mayor protagonismo a los vínculos afectivos y al paisaje cotidiano.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789962283492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "577a62cc8038c2e4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d047cb387a1d5d6",
+  "origen": "chatgpt-web"
 }

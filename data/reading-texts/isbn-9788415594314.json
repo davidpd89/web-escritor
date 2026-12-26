@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El teorema Katherine, de John Green, se orienta al público juvenil interesado en el romance dentro de la narrativa contemporánea. Su título introduce una referencia matemática mediante la palabra teorema y el nombre Katherine, mientras que su clasificación editorial sitúa la obra en la ficción sentimental juvenil.",
+      "texto": "Gustará a lectores desde los 12 años que prefieren humor y diálogos a tragedia en el amor juvenil. Colin Singleton ha sido dejado por Katherine XIX y busca un teorema que explique su maldición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El teorema Katherine tiene 320 páginas en tapa blanda, publicadas por Nube de Tinta. Esta edición en castellano de John Green lleva fecha editorial de julio de 2014 y corresponde a una obra de romance juvenil y narrativa contemporánea. Su ISBN es 9788415594314.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Colin se cuenta entre los que son dejados tras Katherine XIX, la decimonovena que le rompe el corazón, situación central desde los 12 años. El mal de amores no se presenta como tragedia cerrada: golpes de humor y diálogos cargados de vida acompañan el road trip con Hassan. Llegar a Gutshot, en Tennessee, desplaza la herida hacia la duda sobre su propia inteligencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "isbn13"
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Convertir las rupturas en fórmula lleva a Colin hasta Gutshot, en Tennessee, con Hassan. La sospecha final es que la inteligencia no siempre acompaña bien en la vida ni en el viaje.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mil veces hasta siempre también pone a una protagonista, Aza, a investigar a un multimillonario fugitivo empujada por Daisy, pero su conflicto es la espiral de pensamientos. Bajo la misma estrella comparte amor juvenil y diálogos con humor, aunque Hazel y Gus viven marcados por el cáncer. Aquí Colin convierte diecinueve rupturas en teorema durante un viaje con Hassan.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415594918",
+        "isbn-9788466335362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8534075f38f579d4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e0aad6223a27a6da",
+  "origen": "meta-web"
 }

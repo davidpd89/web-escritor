@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quienes empiecen Yuru Camp por primer volumen: Rin y Nadeshiko montan tienda, encienden hoguera y comen fideos con monte Fuji de fondo. Entusiasmo por viajar deja consejos sobre vivir al aire libre en 176 páginas.",
+      "texto": "Primer volumen de trece en Yuru Camp, recomendable para entrar en la serie desde cero con nociones básicas de campamento. Aporta 176 páginas y 236 gramos traducidos por Andrea Bernal Asensio.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, sin elementos delicados ni conflictos graves; el fuego y la ruta se tratan con naturalidad. Presenta un registro sereno y descriptivo en torno a la acampada. No requiere advertencias por violencia o tensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Gestos básicos de acampada, tienda, hoguera y fideos, se vuelven celebración tranquila ante Fuji. Aprender a vivir fuera y contagiar ganas de salir sustituye a aventura con peligro.",
+      "texto": "Armar tienda, encender fogata y comer fideos frente al monte Fuji presentan el entusiasmo viajero de Rin y Nadeshiko. El motor es el descubrimiento de la vida exterior. Funciona como puerta de entrada práctica a la serie.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yuru Camp nº 03 invierte papeles tras final: Rin acampa con otros y Nadeshiko quiere sola. El primero presenta a ambas ante Fuji, entre tienda, hoguera, fideos y consejos para aire libre.",
+      "texto": "Abre el camino de Yuru Camp nº 02 con la misma dupla, pero se detiene en el bautismo de acampada en vez del reencuentro coral. Frente a Yuru Camp nº 03, no plantea aún el giro de Nadeshiko hacia la soledad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411129022",
         "isbn-9788411129039"
       ]
     }
@@ -33,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "90938355d2a29a67",
-  "origen": "meta-web"
+  "fuente_hash": "4d5bf30b6836e566",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apela a quien busca relatos breves centrados en el parto y la crianza. La que te parió: Antología puertorriqueña de relatos de parto. Vol. 1, de Lucía Orsanic, con 124 páginas, no es para quien quiere una guía práctica paso a paso.",
+      "texto": "Dirigido a lectores de no ficción literaria y cuento que cuestionan el relato médico del parto. Lucía Orsanic agrupa en 124 páginas piezas de Yolanda Arroyo Pizarro, Ana Teresa Toro y compañeras.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda. Con 124 páginas, permite leer un relato cada vez y llevarlo en bolso, sin necesidad de dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "Pone en primer plano sangrado, dolor, cicatrices y lactancia frente a los protocolos fijados por ginecólogos y obstetras. El conflicto reside en disputar la autoría del recuerdo a través de once firmas, de Gloriann Sacha Antonetty Lebrón a Ana Teresa Toro. Reúne 124 páginas en rústica de PLATANAL, con 218 gramos.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La que te parió: Antología puertorriqueña de relatos de parto. Vol. 2, de Lucía Orsanic, comparte proyecto y autora y varía en selección de textos. Con Las tareas, de Lucía Orsanic, coincide en la firma de Lucía Orsanic pero se diferencia por ser antología frente a obra de autor único.",
+      "texto": "Comparte con Las tareas la mirada crítica sobre el cuerpo materno en PLATANAL. Cambia el formato: aquí manda la antología de once firmas, frente al monólogo sostenido de Lucía Orsanic.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399238303",
         "isbn-9791399238334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ebf5cec818ac89a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d8fb76be9e27c726",
+  "origen": "gemini-web"
 }

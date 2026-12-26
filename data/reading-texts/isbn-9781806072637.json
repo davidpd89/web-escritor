@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosie Dickins plantea 10 páginas de cartón para los más pequeños, con rimas, solapas y animales del bosque como el oso marrón. Ediciones Usborne lo ubica en aprendizaje temprano y actividades, con un espejo final tras la última puerta.",
+      "texto": "Destinado a bebés de 0 a 2 años que descubren el saludo y el turno: tras cada puerta asoma un animal del bosque, desde el oso marrón hasta el propio reflejo. El juego breve sostiene la atención sin tramas largas.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Toc, toc: se llama a cada puerta, se abre la solapa y se saluda al animal escondido detrás, empezando por el oso marrón. Las rimas acompañan el gesto y la última puerta guarda un espejo para saludarse a uno mismo.",
+      "texto": "Se recorre llamando y levantando solapas en voz alta para anticipar quién responde detrás. El remate con espejo convierte el final en un reconocimiento directo del pequeño.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 2 años el cartón cuadrado de 20 por 20 centímetros y 10 páginas aguanta el manoseo inicial. La tapa dura y los 400 gramos dan firmeza para abrir solapas con las dos manos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acurrúcate a mi lado (Cuentos para peques), también de Rosie Dickins, se plantea para momentos de calma y arrumacos. ¡Llama a la puerta! pide tocar, abrir solapas y saludar animales hasta llegar al espejo.",
+      "texto": "Frente a Acurrúcate a mi lado, cambia el arrullo continuo por el ritmo de llamada y sorpresa en cada puerta. Con El cascanueces se abandona el teatrillo festivo por un bosque cotidiano y cercano.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781836066385"
+        "isbn-9781836066385",
+        "isbn-9781806072804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61d6d9a9a3679bfd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "885872a106483200",
+  "origen": "gemini-web"
 }

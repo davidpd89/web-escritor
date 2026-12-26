@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heartstopper 6. Entrelazados: El esperado final del fenómeno de Netflix (Ficción) está orientado a lectores juveniles que siguen la historia romántica de Heartstopper. El título lo identifica como el n.º 6 y anuncia expresamente el final de la serie. Alice Oseman firma esta entrega, cuya posición resulta relevante para quienes quieren completar la continuidad narrativa.",
+      "texto": "El sexto y último Heartstopper interesa a lectores desde los 14 años que quieran cerrar la historia de Nick y Charlie. La próxima marcha de Nick a la universidad coincide con las nuevas responsabilidades escolares de Charlie. El desenlace examina cómo cambia una relación cuando ambos deben pensar en su futuro individual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Heartstopper 6. Entrelazados: El esperado final del fenómeno de Netflix (Ficción) se publica en tapa blanda y Kindle. La edición impresa de Crossbooks tiene 448 páginas en castellano, con el ISBN 9788408323075. Ambos formatos corresponden al volumen de Alice Oseman que el título presenta como final de Heartstopper.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, Heartstopper aborda una relación romántica entre dos chicos y las inquietudes asociadas al final de una etapa escolar. La separación que plantea la universidad lleva a Nick a cuestionarse su identidad fuera de la pareja. El contenido emocional gira alrededor de la incertidumbre afectiva y los cambios personales.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nick y Charlie afrontan decisiones que pueden modificar su vida en común. Charlie aspira a asumir una responsabilidad destacada en el colegio, mientras Nick prepara su entrada en la universidad. La historia sitúa el conflicto romántico en la transición hacia una nueva etapa y en la necesidad de construir una identidad propia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, comparte con Heartstopper 6. Entrelazados: El esperado final del fenómeno de Netflix (Ficción) su presentación como cómic juvenil. La diferencia está en su posición narrativa: Bloom nº 01 se identifica como una entrega inicial, mientras que el título de Heartstopper anuncia el cierre de la serie y mantiene una orientación romántica.",
+      "texto": "Fangirl nº 04 también cierra una adaptación gráfica centrada en una relación juvenil, aunque Cath y Levi llegan al desenlace después de consolidar su noviazgo. Amarte hasta perder el aliento presenta el vínculo entre una estudiante y un guitarrista. Heartstopper 6 explora la continuidad de una pareja ante la separación universitaria.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788413426129"
+        "isbn-9788411619592",
+        "isbn-9791387962494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68618f29a4b63ddb",
+  "encargo": 2,
+  "fuente_hash": "df554c68a787fe0d",
   "origen": "copilot-web"
 }

@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natxo López titula Iruña 1997 (Novela) una obra marcada por un topónimo y un año concreto. Libros Cúpula la incluye en biografías y memorias y en misterio, una combinación que la separa de una novela de misterio sin ese componente memorialístico.",
+      "texto": "Thriller policial de 424 páginas para lectores que busquen investigación criminal cruzada con memoria histórica en Iruña durante los Sanfermines de 1997. Natxo López reúne en Libros Cúpula a la agente Amaia y al inspector Julio Goñi, marcado por el legado de su padre. En el catálogo figuró como nº 114 en Hechos reales el 26 de diciembre de 2026.",
       "evidencias": [
         "autores",
-        "titulo",
         "editorial",
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un cadáver hallado bajo las murallas durante las fiestas de 1997 desencadena pesquisas que chocan con la tensión por el secuestro de Miguel Ángel Blanco. El conflicto combina desconfianza institucional y herencias familiares.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Cúpula publica Iruña 1997 (Novela) en castellano y en tapa blanda, con 424 páginas, el 29 de abril de 2026. Kindle es la otra opción registrada; no consta audiolibro para la obra de Natxo López.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Tor: El fuego que no se apaga, de Carles Porta, comparte vecindad en el catálogo de misterio. Iruña 1997 (Novela), de Natxo López, se distingue por situar su referencia en Iruña y en 1997 desde el título.",
+      "texto": "Frente a El sótano, de intriga más encerrada, aquí el caso se abre a un entorno festivo saturado de política. Con Muerte en la quinta octava comparte cadáver mediático, pero sin el tono costumbrista de comedia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418897757"
+        "isbn-9788467082395",
+        "isbn-9791387661502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a3a2e37545fb3b5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2cd03e918dcd2197",
+  "origen": "gemini-web"
 }

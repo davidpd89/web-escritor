@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la serie Laboratorio del Terror dedicada a monstruos clásicos. Con 192 páginas, funciona como ensayo breve ilustrado. No es para quien busca novela de Frankenstein o biografía del autor.",
+      "texto": "Válido para quienes leen ficción gótica y desean revisar las implicaciones morales del mito de Frankenstein y su criatura. Alberto Jiménez García arma 192 páginas en tapa dura, con el puesto 3196 en Antologías de fantasía el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura. Con 192 páginas, es un volumen compacto para regalo y para estantería temática. No hay edición en tapa blanda ni en Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Soberbia creadora, marginación y deriva científica articulan este tomo de Libsa. Lee el clásico como espejo de soledad radical y quiebra ética más que como simple catálogo de sustos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su pareja es Drácula: Anatomía del Horror: 1 (Laboratorio del Terror), del mismo Alberto Jiménez García y misma colección Laboratorio del Terror. Frente a ese título centrado en Drácula, Frankenstein: 2 (Laboratorio del Terror) se centra en Frankenstein.",
+      "texto": "Coincide en la anatomía del monstruo literario con Drácula: Anatomía del Horror, pero desplaza el foco de la fascinación predatoria hacia la culpa del creador. Frente a La Ciencia Forense de Agatha Christie, abandona la pesquisa deductiva por la tragedia moral.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466244817"
+        "isbn-9788466246118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fc20e75280cecc9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fd1b07f767b592c1",
+  "origen": "gemini-web"
 }

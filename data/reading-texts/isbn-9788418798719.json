@@ -4,49 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance con misterio y thriller que siguen a Ariana Godoy en Wattpad. No encaja con quien busque un ensayo o una historia sin componente romántico, porque Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad) se incluye en romance, misterio.",
+      "texto": "Como precuela de Heist, Fleur interesa a lectores juveniles de suspense psicológico con crímenes familiares. Fleur Dupont intenta reconstruir la noche en que asesinaron a sus padres y a su hermana. La ausencia de recuerdos convierte su propia memoria en una pieza central de la investigación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, Fleur presenta un asesinato múltiple dentro de una familia y las consecuencias psicológicas para la única superviviente. La violencia del crimen y la incapacidad de recordar lo sucedido sostienen una atmósfera perturbadora. El duelo, el trauma y la incertidumbre sobre el culpable son los contenidos más delicados.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de Fleur Dupont comienza con una contradicción: sobrevivió al asesinato de su familia, pero no conserva recuerdos que expliquen lo ocurrido. La protagonista debe reconstruir los hechos mientras intenta comprender por qué fue la única que quedó con vida. El misterio se apoya en la memoria fragmentada y las consecuencias del trauma.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición revisada por la autora en tapa blanda de Montena, publicada el 2022-03-10, con 336 páginas. El título la identifica como DARKS 0 dentro de Wattpad y como edición revisada por la autora.",
+      "texto": "Fleur se ofrece en una edición revisada por Ariana Godoy, publicada por Montena. Sus 336 páginas presentan la precuela de Heist, centrada en la investigación del asesinato de la familia Dupont. La revisión de la autora identifica esta versión de una historia vinculada al universo Darks.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sus 336 páginas se prestan al préstamo y al regalo dentro de la colección DARKS. En Kindle se lleva completa en el móvil, y en audiolibro permite seguir la historia sin páginas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Black & Blue: No debí retarlo (Lo más visto), de la misma Ariana Godoy, comparte autora y el tono de romance con tensión. Con Mi amor de Wattpad (Ficción), también de Ariana Godoy, coincide en autora y origen Wattpad pero cambia de historia dentro del mismo público.",
+      "texto": "Fleur es la precuela de Heist, pero ambas utilizan misterios de naturaleza distinta. Fleur sigue a una superviviente que intenta recuperar los recuerdos de un asesinato familiar; Heist presenta las sospechas de Leigh sobre una familia recién llegada a Wilson. La primera concentra el conflicto en el trauma y la memoria, mientras la segunda incorpora tensión romántica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387724153",
-        "isbn-9788408253426"
+        "isbn-9788418318832",
+        "isbn-9791387871734"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6dbea51f387ff449",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3966387e5ae7b3d1",
+  "origen": "copilot-web"
 }

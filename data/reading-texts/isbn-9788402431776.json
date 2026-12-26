@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y lectores aficionados al humor gráfico de Francisco Ibáñez; encaja menos con quienes buscan prosa extensa o tramas cerradas de larga duración. Combina el formato de cómic con 96 páginas de historietas breves publicadas por Bruguera.",
+      "texto": "Desde los 7 años, los pequeños aficionados al dibujo y a descubrir detalles pueden iniciarse en esta serie de humor. Las peculiaridades de cada vecino y las situaciones simultáneas del edificio favorecen una lectura basada en la curiosidad por lo que sucede en cada vivienda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas resisten mejor el manejo frecuente y el regalo; en Kindle resulta práctico para llevar el volumen en el móvil o lector digital. La edición de Bruguera corresponde a una publicación en castellano fechada el 2026-06-04.",
+      "modulo": "como_se_utiliza",
+      "texto": "El lector puede recorrer las distintas plantas del edificio, observar las acciones de sus habitantes y detenerse en los detalles de cada historieta. Las actividades complementarias incluyen búsquedas visuales, pasatiempos y espacios para colorear las viviendas.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recopilación contiene más de 60 historietas distribuidas en un volumen de 96 páginas en tapa dura. Su presentación a todo color y la alternancia entre cómics y ejercicios permiten adaptar la duración de cada sesión al ritmo de los lectores infantiles.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y humor con 7 Rebolling street (Súper Humor Mortadelo 48), de Francisco Ibáñez: ¡Vuelve 7, Rebolling Street! y con Mi primer Mortadelo y Filemón - ¡Detectives del montón!, de Francisco Ibáñez: ¡Los casos más disparatados de los detectives más divertidos del cómic: Mortadelo y Filemón!. Se diferencian en el reparto y enfoque de cada entrega, con viñetas corales en Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa! frente a los casos de detectives o el bloque de 7 Rebolling street.",
+      "texto": "Mi primer Mortadelo y Filemón - ¡Detectives del montón! comparte el humor basado en situaciones disparatadas. Sus protagonistas deben resolver casos detectivescos, mientras Mi primer 13, Rue del Percebe concentra los incidentes cómicos en las viviendas de un mismo edificio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402431790",
         "isbn-9788402432148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "623ee25a31d9912a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "666e99a096ebee1f",
+  "origen": "chatgpt-web"
 }

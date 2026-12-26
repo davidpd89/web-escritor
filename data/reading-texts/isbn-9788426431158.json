@@ -1,46 +1,40 @@
 {
   "id": "isbn-9788426431158",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mundo Quino nombra a Quino, no solo a Mafalda, y suma 112 páginas en castellano. Lumen lo publicó el 2024-07-11 como cómic en tapa blanda. Esa amplitud de título lo distingue de La vida según Mafalda.",
+      "texto": "Interesados en los inicios de Quino pueden acudir a su libro de debut. Lumen lo reedita en 112 páginas en tapa blanda o Kindle, con referencias de Gabriel García Márquez y del jurado del Premio Príncipe de Asturias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Lumen edita Mundo Quino en tapa blanda con 112 páginas. Ese es el único formato disponible.",
-      "evidencias": [
         "editorial",
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta mira al humorista antes del universo mafaldiano consolidado. Su valor documental está en situar ese arranque, acompañado por citas críticas que lo presentan como lectura de felicidad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La vida según Mafalda pone a Mafalda en el título y también firma Quino. Mundo Quino, con 112 páginas, desplaza el foco hacia el mundo de Quino en conjunto. La diferencia principal es ese alcance anunciado, personaje frente a autor.",
+      "texto": "¿Cómo va el planeta? ofrece Mafalda temática y breve sobre trato a la Tierra. Mundo Quino retrocede al debut del autor en 112 páginas, sin centrarse en un solo personaje ni asunto.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788426428851"
+        "isbn-9788426433961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16d0336796d640eb",
+  "encargo": 2,
+  "fuente_hash": "9fca90045670fef5",
   "origen": "meta-web"
 }

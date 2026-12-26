@@ -4,51 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles que buscan combinar el misterio y las aventuras con elementos románticos. Su mezcla de géneros se aleja de las preferencias de quienes quieren una historia sentimental sin componentes de suspense.",
+      "texto": "Como primera entrega de Darks, Heist interesa a lectores juveniles que buscan suspense con tensión romántica. Leigh investiga a los Steins, una familia recién llegada a Wilson, mientras las muertes alteran la tranquilidad del pueblo. La atracción hacia Heist complica una investigación marcada por secretos y normas religiosas estrictas.",
       "evidencias": [
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, Heist combina una relación de atracción y desconfianza con muertes que despiertan sospechas en Wilson. El ambiente está condicionado por creencias religiosas rígidas y el rechazo hacia los recién llegados. La tensión psicológica, los secretos familiares y la presencia de la muerte son los aspectos más delicados.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wilson funciona como una comunidad cerrada donde la llegada de los Steins pone a prueba las apariencias. Leigh intenta relacionar las muertes con los secretos de sus nuevos vecinos, pero su acercamiento a Heist introduce un conflicto afectivo. La novela combina investigación, sospechas y romance dentro de un entorno social dominado por reglas religiosas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo presenta una versión revisada por Ariana Godoy en formato de bolsillo. Tiene 448 páginas, está publicada en castellano y el título la identifica como el n.º 1 de DARKS.",
+      "texto": "Heist se presenta en una edición de bolsillo revisada por Ariana Godoy. Corresponde a la primera entrega de Darks y conserva la historia de Leigh y Heist en el pueblo de Wilson. Sus 448 páginas reúnen el misterio de las muertes y la relación entre los protagonistas en un volumen de Penguin Bolsillo.",
       "evidencias": [
         "titulo",
+        "edicion",
         "autores",
-        "editorial",
-        "edicion",
+        "saga_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 448 páginas en un volumen pensado para facilitar su transporte. Es una presentación práctica para quienes acostumbran a leer novelas extensas durante desplazamientos y prefieren una cubierta flexible.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Heist. Cazar o ser cazado (edición revisada por la autora) (DARKS 1) (Wattpad) comparte autoría, título principal y numeración dentro de DARKS con esta edición de bolsillo. Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad) pertenece también a DARKS, aunque su título lo identifica como el n.º 0.",
+      "texto": "Heist continúa el universo de Fleur. Mi desesperada decisión, presentada como su precuela. Fleur parte de un asesinato familiar y de los recuerdos incompletos de su superviviente; Heist traslada el suspense a Wilson, donde Leigh sospecha de sus nuevos vecinos. La relación con Heist añade una tensión romántica al misterio.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418798719",
-        "isbn-9788418318832",
-        "isbn-9791387871697"
+        "isbn-9791387871697",
+        "isbn-9788418798719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b45657b5b3ef466",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "aa6275c22b10be98",
+  "origen": "copilot-web"
 }

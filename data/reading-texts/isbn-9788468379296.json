@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta tercera aventura de Lola está indicada para niños que sienten inseguridad al probar juegos nuevos. La próxima visita de su prima obliga a la protagonista a enfrentarse al temor que le producen las acrobacias en la cama elástica, tomando la valentía caballeresca como referencia.",
+      "texto": "A partir de los 6 años, está indicado para niños que sienten inseguridad ante determinados juegos físicos. Esta tercera aventura de Lola utiliza el humor y la figura imaginaria del caballero valiente para abordar el miedo a intentar algo nuevo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Un poco Lola. Más desastre que una princesa utiliza también personajes de cuento como modelos para afrontar situaciones infantiles. La preparación de una fiesta motiva aquella aventura, frente al desafío emocional que supone para Lola atreverse a realizar volteretas en este episodio.",
+      "modulo": "edad_y_formato",
+      "texto": "El temor a realizar acrobacias en una cama elástica constituye una situación fácilmente reconocible durante la infancia. Las 96 páginas en tapa blanda ofrecen una extensión manejable para quienes están adquiriendo soltura con la lectura independiente.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un poco Lola. Más pequeña que un gigante también presenta una dificultad relacionada con los juegos infantiles. Mientras aquella aventura gira alrededor de la estatura necesaria para utilizar unos toboganes, esta tercera entrega aborda la inseguridad ante las volteretas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788468379302"
+        "isbn-9788468378855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "79f1adf2c96f63f3",
+  "fuente_hash": "35576d3b054e6dcf",
   "origen": "chatgpt-web"
 }

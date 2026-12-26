@@ -3,32 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "La perspectiva conmemorativa de la publicación invita a recuperar el legado poético de Federico García Lorca. Su planteamiento como recopilación completa favorece una lectura de conjunto, con la posibilidad de regresar a distintas composiciones y establecer relaciones entre ellas.",
+      "modulo": "para_quien",
+      "texto": "La poesía de Federico García Lorca aparece reunida en un volumen de 837 páginas. Interesa a lectores que necesitan consultar su producción lírica de manera continuada, sin limitarse a un poemario. La extensión permite trabajar distintas composiciones dentro de una misma recopilación, especialmente en lecturas de estudio.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación presenta la poesía de Federico García Lorca como un conjunto, en lugar de seleccionar una etapa concreta. Su planteamiento permite estudiar la obra del autor mediante la lectura sucesiva de sus composiciones. El volumen responde a una finalidad de consulta y lectura prolongada, propia de una edición extensa.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Poema del cante jondo: Edición con prólogo y notas permite concentrar la atención en un poemario concreto mediante materiales explicativos. Poesía completa ofrece un recorrido de mayor amplitud, adecuado para situar las composiciones individuales dentro del conjunto de la producción lírica.",
+      "texto": "Poeta en Nueva York sonetos y otras obras reúne una parte delimitada de la poesía de Federico García Lorca. Poeta en Nueva York concentra la lectura en uno de sus poemarios. Poesía completa ofrece un recorrido de mayor extensión, adecuado para consultar diferentes composiciones sin cambiar de volumen.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410903425"
+        "isbn-9786287824331",
+        "isbn-9788437607252"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: «la presentación editorial» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "537206b3f5a4c5f1",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pascual Duarte da nombre a esta novela de Camilo José Cela incluida entre los clásicos de narrativa contemporánea. Sus 192 páginas la hacen una de las lecturas breves dentro de esa línea editorial de Penguin Bolsillo.",
+      "texto": "Primera novela de Camilo José Cela, de 1942: se recomienda a quien empieza por la narrativa española de posguerra. Su protagonista trágico vive gobernado por violencia salvaje, en el arranque del tremendismo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vida marcada por barbarie como comentario indirecto sobre la Guerra Civil recién concluida. No es retrato coral urbano, sino destino arquetípico concentrado en Pascual Duarte y su familia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La colmena (Contemporánea | Narrativa), también de Camilo José Cela, aquí el título se centra en la familia de Pascual Duarte. Esa referencia a una familia concreta distingue el punto de partida de los dos títulos del catálogo.",
+      "texto": "La colmena desplaza el foco a numerosos individuos en el Madrid posterior a la Guerra Civil. La familia de Pascual Duarte concentra violencia en un protagonista y su entorno familiar, en 192 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788466349338"
@@ -27,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8236023fc96f35ff",
+  "encargo": 2,
+  "fuente_hash": "cccca0eb92b79a09",
   "origen": "meta-web"
 }

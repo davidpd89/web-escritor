@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga y romance, pues el título lo identifica como la entrega inicial de Manga Boys Love. Quien busque una novela en prosa o un volumen autoconclusivo debe tener en cuenta ese formato y esa posición en la serie.",
+      "texto": "Interesa a lectoras desde 14 años que empiezan un boys love de amigos de infancia. An Momose junta a Aoi y Ryota en un piso, con Ryota mirando solo a Aoi pese a atraer todas las miradas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura la tapa blanda, con 178 páginas. Es la edición en papel para leer el manga y guardarlo junto a los otros volúmenes de la serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 14 años como edad recomendada, lo delicado es un casi beso a Aoi dormido y el desconcierto posterior. El contacto y su calor quedan en la cabeza de Aoi, entre amistad segura y deseo nuevo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Abre trilogía con convivencia que pone a prueba una amistad creída inalterable. La premisa es sencilla y eficaz: compartir casa obliga a notar celos, orgullo y sentimientos que Ryota no disimula.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La continuación directa es No puedo ser solo tu amigo nº 02/03: 2 (Manga Boys Love), también de An Momose. Ambos comparten serie y autoría; este es el volumen que el título identifica como el n.º 1.",
+      "texto": "Love from the tip of the tongue n.1 lleva el deseo a Tenedores y Tartas en manga para adultos. Aquí el romance es juvenil y doméstico, centrado en piso compartido y amistad que cambia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788411619059"
+        "isbn-9791370137205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "757625d58aaf6d91",
+  "encargo": 2,
+  "fuente_hash": "cf21864a670c2798",
   "origen": "meta-web"
 }

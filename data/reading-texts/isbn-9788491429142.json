@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para familias que quieren crear y guardar recuerdos de Tu Y Yo, Mama con un álbum ilustrado de Magela Ronda. Tiene 40 páginas, un recorrido breve para completar y conservar. No encaja con quien busca un cuento para leer de principio a fin sin intervenir en el libro.",
+      "texto": "Desde 4 años, páginas para llenar con mamá: se recomienda a lectores pequeños que disfrutan dibujar y responder preguntas. Magela Ronda propone inventar historias y descubrir cosas del otro para guardar el álbum como tesoro familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, adecuada para un libro de recuerdos que se guarda y se vuelve a abrir. Sus 40 páginas se manejan bien sobre la mesa al completarlo. Esa rigidez también lo hace más presentable como regalo para una madre.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta páginas en tapa dura casi cuadrada, 25 por 24 cm, dejan sitio a dibujos y respuestas desde 4 años con adulto. No es lectura seguida: se completa por momentos y se conserva siempre.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Magela Ronda, con Cuentos de Andersen (Cuentos fantásticos) y con Cuentos de Grimm (Cuentos fantásticos). La diferencia está en el uso: aquellos recogen cuentos fantásticos para leer, mientras Tu Y Yo, Mama: Un libro para crear y guardar recuerdos (Álbumes Ilustrados castellano) sirve para crear y guardar recuerdos.",
+      "texto": "El Libro Secreto de las Sirenas informa sobre tipos, escamas y cuevas de coral para mirar. Tu y Yo, Mama pide producir recuerdos propios dibujando, inventando y contestando con mamá.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370344191",
-        "isbn-9791370344245"
+        "isbn-9788414359846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9119457605b9d33",
+  "encargo": 2,
+  "fuente_hash": "69d55bce6b57a195",
   "origen": "meta-web"
 }

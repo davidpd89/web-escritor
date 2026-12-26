@@ -4,17 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años, conviene a pequeños exploradores que se inician en Julio Verne con La vuelta al mundo en 80 días y Veinte mil leguas de viaje submarino. El estuche reúne 280 páginas en tapa dura con Phileas Fogg y el capitán Nemo.",
+      "texto": "Niños de 7 a 10 años que descubren a Julio Verne reciben en estuche dos viajes: con Phileas Fogg por el planeta y con el capitán Nemo bajo el océano. La edición de Shia Green está pensada para lectores desde los 7 años. Emoción, misterio e imaginación se reparten entre superficie y profundidades.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "280 páginas en tapa dura reúnen Vuelta al mundo en 80 días y Veinte mil leguas de viaje submarino para 7 a 10 años. Shia Green firma la edición pensada para lectores desde los 7 años.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Viaje alrededor de la luna la épica viajera de la casa, pero acota la lectura a una selección adaptada de dos títulos. Frente a La vuelta al mundo en 80 dias, cambia el formato escénico por una edición ilustrada de estuche.",
+      "texto": "Viaje alrededor de la luna lanza un proyectil con un cañón gigantesco hacia la Luna. La vuelta al mundo en 80 dias en teatro apuesta el viaje de Fogg para representarlo, no para leerlo en estuche.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "90c05b023107d251",
-  "origen": "gemini-web"
+  "fuente_hash": "0869a3e6eb49dd63",
+  "origen": "meta-web"
 }

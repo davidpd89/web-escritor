@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Alberto Gavilán titula Besos: 140 (Narrativa) un volumen breve de narrativa. El número 140 forma parte del título, junto a la indicación Narrativa entre paréntesis.",
+      "texto": "A partir de 16 años resulta apetecible para lectores de prosa breve e irónica que disfrutan de digresiones culturales sobre el beso. Carlos Alberto Gavilán condensa 94 páginas en Editorial Loto Azul. Formato de sobremesa.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Tipologías del beso, deseo, literatura y artes visuales sirven de pretexto para observar costumbres actuales. Carlos Alberto Gavilán adopta un tono ensayístico ligero con humor y ternura. Evita el tratado clínico para favorecer el apunte.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "94 páginas en tapa blanda componen Besos: 140 (Narrativa). Carlos Alberto Gavilán aparece en Editorial Loto Azul solo en esa presentación en castellano.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "De lo que no se puede hablar (Narrativa), de Ángel Barahona Plaza, comparte la etiqueta Narrativa entre paréntesis. Besos: 140 (Narrativa) se distingue por poner los besos y el 140 en primer plano.",
+      "texto": "Con De Lentejas y caviar comparte el ensayo cultural de trazo ágil sobre hábitos cotidianos, aunque aquí el motivo es el afecto y no la mesa. Frente a De la brevedad de la vida, sustituye la admonición moral por el comentario lúdico.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788494733956"
+        "isbn-9791399285062",
+        "isbn-9788419483812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11e0981d25b77f5c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1e855ffaede0eb59",
+  "origen": "gemini-web"
 }

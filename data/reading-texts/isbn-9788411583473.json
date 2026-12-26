@@ -4,51 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primera infancia y con quien lee en regazo, porque Mi sol si de regazo: Volume 2 está en libro de cartón de 16 páginas. No encaja con quien busca historia larga o texto corrido.",
+      "texto": "De 0 a 3 años, interesa a familias que juegan cantando en el regazo. Volumen 2 reúne 8 canciones ilustradas por Cristina Losantos para reír y crear complicidad.",
       "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Mi sol si de regazo: Volume 2 se usa en brazos, en contacto, pasando sus 16 páginas de libro de cartón mientras suenan las piezas. La edición de Combel Editorial en castellano, con autoría de Cristina Correro Iglesias, Anna Molins Raich, Núria Vilà Miquel, Eduard Iniesta Torres, está pensada para señalar, nombrar y repetir con el bebé.",
+      "texto": "Se usa con bebé en brazos, siguiendo ilustraciones y escaneando QR de cada canción. Arreglos de Eduard Iniesta y voz de Magalí Sare ayudan a aprender melodías antes de cantarlas sin audio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "autores",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura como libro de cartón, único formato en formatos disponibles. Las 16 páginas de cartón grueso de Combel Editorial facilitan que el bebé agarre, pase página y lo lleve de un sitio a otro.",
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 3 años, tapa dura cuadrada de 16 páginas, 17 por 17 centímetros, pensada para compartir. Ocho canciones cortas dan juego repetido sin extensión de cuento largo.",
       "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi sol si de nanas: Volume 1 y Mi sol si de cantinelas: Volume 3 comparten autoría de Cristina Correro Iglesias, Anna Molins Raich, Núria Vilà Miquel, Eduard Iniesta Torres y el mismo formato de libro de cartón. Cambia el repertorio musical, mientras que Antoni Gaudí - ¡Mira qué artista! ya no es para regazo sino una introducción a un creador.",
+      "texto": "Mi sol si de nanas comparte colección y QR, pero nanas de Christian Inaraja buscan calma nocturna. Mi sol si de cantinelas, con Mercè Galí, acompaña cada momento del día más que juego de regazo.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411583497",
         "isbn-9788411583459",
-        "isbn-9788411583152"
+        "isbn-9788411583497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "687968ffc602d837",
+  "encargo": 2,
+  "fuente_hash": "f635eeca1e1d4b34",
   "origen": "meta-web"
 }

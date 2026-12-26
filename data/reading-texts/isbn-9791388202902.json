@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucifer como narrador sarcástico y melancólico atraerá a quien busque fantasía de ideas más que de batallas. Recorre siglo a siglo momentos de la humanidad y dialoga con personajes conocidos.",
+      "texto": "Ficción especulativa desde 16 años para quien busque un monólogo histórico en primera persona lejos de la aventura clásica. Lucifer repasa siglos de humanidad tras su caída con ironía y melancolía.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 16 años por cuestionar el origen del mal, el precio del saber y los horrores históricos. El tono discursivo pesa más que el terror explícito.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Expulsado del Paraíso, Lucifer observa la capacidad humana de crear y también sus horrores. Libertad, precio del conocimiento y si el demonio origina el mal son las preguntas que anota en su diario.",
+      "texto": "El contraste entre creación artística y violencia humana vertebra estas 152 páginas de Editorial Cuadranta. Asier Pitillas Pascual plantea el diario como debate sobre libertad antes que como fábula moral.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blue exorcist 01, de Kazue Kato, sigue a Rin Okumura, con sangre de demonio, cuando Satán aparece para llevárselo. Diario del Ángel Caído da la voz al propio Lucifer durante siglos de historia humana.",
+      "texto": "Angel Sanctuary núm. 02 de 10 comparte la mitología de ángeles caídos y destinos trágicos, pero adopta el formato de cómic y el melodrama familiar. Blue exorcist 01 lleva lo demoníaco hacia el humor y la acción juvenil.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467984712"
+        "isbn-9788467906394",
+        "isbn-9791387885687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "269b82a5784c0f58",
-  "origen": "meta-web"
+  "fuente_hash": "3ce1df4ae1a5e8f7",
+  "origen": "gemini-web"
 }

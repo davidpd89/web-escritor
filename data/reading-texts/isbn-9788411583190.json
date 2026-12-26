@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para pequeños lectores que empiezan a reconocer los fenómenos meteorológicos de su entorno. Sus 14 páginas de cartón encajan con las primeras experiencias de lectura compartida, más que con la búsqueda de explicaciones científicas detalladas.",
+      "texto": "Interesa a pequeños de 2 a 5 años que empiezan a hablar del tiempo y de salir al aire libre. Volumen 1 de Mini Méteo presenta días de sol luminosos y agradables y pregunta qué gusta hacer cuando está soleado. Es puerta de entrada breve a estaciones, sin mezclar nieve ni lluvia.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse en sesiones breves de lectura acompañada para hablar del tiempo atmosférico. Un adulto puede relacionar el tema del sol con lo que el niño observa por la ventana o durante un paseo. Las páginas de cartón facilitan que el pequeño manipule el libro.",
+      "texto": "Se usa señalando actividades al aire libre y respondiendo a su pregunta sobre qué apetece en días soleados. Conversación conecta página con patio, parque o paseo real y permite nombrar sol, luz y salir. Al ser breve, funciona antes de salir o al volver contando lo hecho.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 14 páginas de cartón, un material que facilita la manipulación infantil y ofrece resistencia frente al uso repetido. Su extensión permite realizar sesiones cortas de lectura compartida y volver al libro en diferentes momentos del día.",
+      "modulo": "edad_y_formato",
+      "texto": "Catorce páginas en tapa dura, 16 por 16 centímetros, dan sesión corta y repetible para 2 a 5 años. Tema único, sol agradable, evita mezclar estaciones en primer volumen de Mini Méteo. Tamaño cuadrado pequeño facilita que lo sostenga y pase páginas con ayuda.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un día de nieve: Volume 3 (Mini Méteo) pertenece a la misma colección de Combel Editorial y comparte el acercamiento infantil a la meteorología. La diferencia es el fenómeno atmosférico tratado: el tiempo soleado en este volumen y la nieve en el otro, lo que permite trabajar ambos conceptos por separado.",
+      "texto": "Un día de nieve cambia sol por campo nevado, paseo y bolas en volumen 3 de Mini Méteo. Un día de sol abre colección con actividades fuera y pregunta personal, más cercano si aún no conoce nieve. Navidad añade piezas móviles y preparación de regalos desde 2 años, juego mecánico distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788411583237"
@@ -48,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf18cf7b2c574f43",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "a3665d1f68afc40d",
+  "origen": "meta-web"
 }

@@ -4,39 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 4144 páginas en conjunto, el estuche Ravenclaw ofrece una lectura extensa de la narrativa fantástica y de aventuras de J.K. Rowling. Penguin Bolsillo lo clasifica dentro de la literatura infantil.",
+      "texto": "Quien se identifica con Ravenclaw y busca la saga entera tiene un estuche limitado a su medida. La casa se define por ingenio, estudio y sabiduría, con las siete novelas reunidas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 9 años para 4144 páginas y 3700 g de conjunto. Sirius Black fugado, dementores en los jardines y mortífagos cerca de Harry marcan los tramos más inquietantes.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche ordena la lectura completa: piedra filosofal, cámara secreta, prisionero de Azkaban y así hasta las reliquias. La progresión lleva de los ataques con petrificados a destruir los horrocruxes restantes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ravenclaw da nombre a esta edición limitada perteneciente a la colección de las casas de Hogwarts. Los libros se presentan en formato de bolsillo y tapa blanda, bajo el sello Penguin Bolsillo, con fecha de publicación del 21 de noviembre de 2024.",
+      "texto": "Es edición limitada de Penguin Bolsillo dentro de las casas de Hogwarts, dedicada a Ravenclaw. Añade acabados de lujo, contenido adicional e ilustraciones originales a las siete novelas en bolsillo.",
       "evidencias": [
+        "editorial",
         "titulo",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la presentación en estuche de las novelas de J.K. Rowling con Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]). La diferencia está en el diseño editorial: uno pertenece a la colección dedicada a Ravenclaw y el otro incorpora las cubiertas ilustradas por Jonny Duddle.",
+      "texto": "Estuche Harry Potter Gryffindor ofrece las mismas siete novelas en edición limitada de casa. Ravenclaw cambia el emblema lector hacia ingenio, estudio y sabiduría, frente al valor y la audacia gryffindor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796487"
+        "isbn-9788418796432",
+        "isbn-9788418796180",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d954713ac06fd81a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "55cc413ad39f93fb",
+  "origen": "meta-web"
 }

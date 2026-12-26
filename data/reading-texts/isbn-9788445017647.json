@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomiendo esta Austral a quien lee la fábula en tapa dura, Kindle o audiolibro y quiere elegir formato. Animales de los Jones echan al propietario, establecen igualdad y descubren una nueva clase de burócratas, los cerdos, con astucia, codicia y manipulación de la verdad histórica.",
+      "texto": "Edición juvenil desde 14 años para acercarse a la sátira política de George Orwell en 160 páginas. Cuenta con la traducción de Juan Pascual Martínez Fernández y disponibilidad en audiolibro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años encaja para trabajar el autoritarismo en secundaria, pese a la violencia implícita del derrocamiento y la represión. La forma de fábula facilita el debate sin perder filo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Igualdad inicial, astucia y prepotencia porcina y manipulación de verdad histórica ordenan la sátira. Estalinismo concreto y totalitarismo de cualquier clase se superponen en 160 páginas.",
+      "texto": "Expone cómo una revuelta contra el abuso humano deriva en una burocracia rígida de 232 gramos en 12.5 × 1.5 × 19 cm. El conflicto gira en torno a la manipulación de la verdad compartida.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebelión en la granja - Animal Farm pone inglés y español en texto paralelo bilingüe. Estuche 1984 + Rebelión en la granja añade la otra novela junto a cerdos burócratas y verdad histórica manipulada.",
+      "texto": "Rebelión en la granja - Animal Farm: Texto paralelo bilingüe añade el contraste lingüístico inglés-español, mientras Subir a respirar cambia la fábula por la mirada desencantada de un adulto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781836471745",
-        "isbn-9788445022917",
+        "isbn-9788499890920",
         "isbn-9791388454004"
       ]
     }
@@ -35,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "584761da05261b22",
-  "origen": "meta-web"
+  "fuente_hash": "9efd5fa376b375f3",
+  "origen": "gemini-web"
 }

@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica dispuestos a seguir una saga, porque el título lo identifica como el n.º 2 de Los años gloriosos. Sus 576 páginas no encajan con quien busca una lectura corta o autoconclusiva breve.",
+      "texto": "Segunda entrega de Los años gloriosos, dirigida a quienes ya conocen a los Pelletier y quieren verlos chocar con la Francia de 1952. Pierre Lemaitre reparte 576 páginas entre redacciones, expulsiones rurales y culpas domésticas. Requiere haber leído el arranque.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Penguin Bolsillo pone las 576 páginas en libro de bolsillo para leer en papel. En Kindle se evita el peso de un volumen largo y se lleva entero en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como continuación dramática donde el reportaje de Hélène en Chevrigny y las pesquisas de François tensan la trama. El conflicto pesa más en lo social y lo moral que en la aventura viajera del primer tomo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El ancho mundo (Los años gloriosos 1) (Best Seller | Ficción), de Pierre Lemaitre, porque ese título se identifica como el n.º 1 de la misma serie. Frente a La gran serpiente (Best Seller | Ficción), también de Pierre Lemaitre, este se presenta como novela histórica.",
+      "texto": "Continúa directamente El ancho mundo trasladando el centro de gravedad a la prensa parisina y el campo francés. A diferencia de La gran serpiente, mantiene el drama familiar y el compromiso social por encima del juego criminal.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788466376846",
@@ -37,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2c3052c87205851",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "efa82d96d29286ab",
+  "origen": "gemini-web"
 }

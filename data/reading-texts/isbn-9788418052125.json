@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que ya leen memorias en cómic y buscan también una parte de ensayo personal, no solo una sucesión de escenas. Sus 256 páginas piden varias sesiones y atención al texto, por lo que no encaja con quien quiere un álbum breve para hojear ni con quien busca ficción con personajes inventados. Tampoco es la opción para un lector infantil, porque su planteamiento es autobiográfico y adulto.",
+      "texto": "El ejercicio físico como búsqueda de identidad interesa a lectores de autobiografía gráfica y reflexión sobre el envejecimiento. Alison Bechdel recorre su relación con el esquí, el ciclismo, el kárate y el yoga para examinar cómo cambian sus expectativas cuando el cuerpo empieza a imponer límites.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en la edición de Reservoir Books de 256 páginas. La cubierta rígida protege las esquinas si el libro se relee, se presta o se guarda junto a otros tomos de Alison Bechdel, y da más presencia como regalo. El inconveniente es el peso para llevarlo a diario: resulta más cómodo leerlo en casa, apoyado, que en trayectos largos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "La actividad física funciona como hilo conductor de una reflexión sobre mortalidad, deseo y autoconocimiento. Bechdel relaciona sus prácticas deportivas con lecturas, terapia, activismo y relaciones personales. El paso del tiempo transforma la búsqueda de una fuerza excepcional en una pregunta sobre cómo vivir con los propios límites.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Fun home (edición coleccionista): Una familia tragicómica comparte autoría y el terreno de las memorias familiares en cómic. El secreto de la fuerza sobrehumana se acerca además al ensayo, según su clasificación editorial.",
+      "texto": "¿Eres mi madre? comparte el carácter autobiográfico y la exploración psicológica, pero se centra en la relación materna. El secreto de la fuerza sobrehumana utiliza el deporte y el envejecimiento como ejes. Fun home examina una etapa anterior de la vida de Bechdel mediante sus recuerdos familiares.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418897481",
         "isbn-9791387740818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe9205c4c4b88bd8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "17aa37cc2780dafd",
+  "origen": "copilot-web"
 }

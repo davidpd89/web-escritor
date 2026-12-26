@@ -4,37 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Euclides de Alejandría firma Elementos V-IX, el tramo que el título delimita entre V y IX. Quien estudia esa parte concreta en castellano tiene aquí 240 páginas publicadas por Gredos.",
+      "texto": "Segundo tomo de la edición crítica de Gredos, dedicado a proporciones y aritmética euclídea. Resulta idóneo para lectores con base formal que quieran seguir el rigor expositivo de 240 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "idioma",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Elementos V-IX, de Euclides de Alejandría, consta en Gredos con ISBN 9791387896232 y fecha editorial de 4 de marzo de 2026. Son 240 páginas en castellano y en tapa dura, sin otra encuadernación registrada.",
-      "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Elementos X-XIII, de Euclides de Alejandría, continúa la numeración que Elementos V-IX deja en el libro IX. Ambos comparten autor y título principal, pero este volumen cubre V-IX y el afín cubre X-XIII.",
+      "texto": "Elementos X-XIII prolonga el tratado hacia los sólidos y las irracionales, en tanto que aquí pesa más la arquitectura numérica y proporcional. Quien ya haya leído este tramo encontrará allí la culminación del sistema.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387896249"
@@ -43,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc99f9f51f35d8ba",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0d710fc246ae6759",
+  "origen": "gemini-web"
 }

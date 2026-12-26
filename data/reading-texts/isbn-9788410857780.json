@@ -1,45 +1,40 @@
 {
   "id": "isbn-9788410857780",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Creado para consultas fiscales y normativas, su volumen de 1728 páginas atiende a quienes trabajan con tributación y derecho. Descarta a quien busque una lectura introductoria o recreativa.",
+      "texto": "Asesores fiscales, juristas y profesionales tributarios encontrarán un código de consulta con contenido revisado y ampliado. Su extensión de 1728 páginas responde a una finalidad de referencia especializada, útil para localizar disposiciones relacionadas con la materia tributaria.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ofrecido solo en tapa blanda por Aranzadi, reúne 1728 páginas pensadas para consulta de despacho más que para transporte diario. Sin opciones Kindle ni audiolibro, no permite búsquedas digitales nativas ni escucha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La vigencia de la información tributaria constituye el aspecto decisivo de esta publicación. Se presenta en formato doble y su compromiso editorial de actualización continuada tenía como fecha límite el 31/08/2026, un dato relevante al valorar su actualidad normativa.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte firma y función de consulta con Código Penal(LeyItBe), de Aranzadi LA LEY, pero se concentra en materia tributaria. Respecto a Cooperativas: régimen jurídico, laboral, contable y fiscal, de Aranzadi LA LEY, no se ciñe a una forma societaria concreta.",
+      "texto": "Cooperativas comparte el interés por la consulta de disposiciones jurídicas con repercusión fiscal. Esa monografía estudia la tributación junto con las particularidades laborales y contables de las cooperativas, mientras que Código Tributario ofrece una referencia centrada en la materia impositiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410857636",
         "isbn-9788499549392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96f7dc9a4929cec2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "006acbfd2d12c5be",
+  "origen": "chatgpt-web"
 }

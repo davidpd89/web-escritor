@@ -1,48 +1,39 @@
 {
   "id": "isbn-9791370204112",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesus Ruiz Mantilla publica Revés en Contraverso como libro de poesía de 126 páginas, con fecha 2026-06-09. El título de una sola palabra, Revés, no añade subtítulo ni colección que explique el poemario. Esa presentación seca distingue el volumen de poemarios anunciados por un tema explícito en portada.",
+      "texto": "Atrae a lectores de poesía contemporánea dispuestos a aceptar la contradicción y el tanteo sin cierre moral. Jesus Ruiz Mantilla ordena en 126 páginas un recorrido de tres estaciones inspirado en el esquema de La Divina Comedia. Requiere lectura lenta.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Revés, de Jesus Ruiz Mantilla, existe solo en tapa blanda en la edición de Contraverso del 2026-06-09. Son 126 páginas de poesía en castellano. Kindle y audiolibro no figuran entre los formatos disponibles para este poemario.",
+      "modulo": "encaje_documentado",
+      "texto": "El poemario articula un descenso por el desgaste afectivo, la memoria engañosa y el tiempo inestable. El conflicto nace del choque entre certezas buscadas y el reverso simbólico de cada imagen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A solas, de María Jesús Martínez Ramos, comparte la brevedad titular con Revés, aunque apunta a la soledad y no a un revés. Arqueologías: 1765 (La Cruz del Sur), de Ada Salas, se diferencia por llevar colección y numeración en el título.",
+      "texto": "Con Libro de la sed comparte la autorreflexión sobre el lenguaje y el vacío, pero aquí la arquitectura se apoya en un viaje simbólico de tres tramos. Frente a El nombre de una isla, endurece el tono hacia la fricción urbana.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410907539",
-        "isbn-9788418935619"
+        "isbn-9788480174831",
+        "isbn-9791387604554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "523a6d03dc656277",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "507f1995d5aa4a78",
+  "origen": "gemini-web"
 }

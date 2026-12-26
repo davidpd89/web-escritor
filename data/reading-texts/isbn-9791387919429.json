@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic de superhéroes que ya siguen Spawn Gunslinger nº 07: 7 (Superhéroes). El título lo identifica como el n.º 07, con Todd McFarlane y Carlo Barberi. Quien empiece desde cero o busque una novela en texto puede quedarse fuera de esta entrega de 280 páginas.",
+      "texto": "El séptimo volumen de Spawn Gunslinger interesa a lectores desde los 14 años que siguen sus conflictos sobrenaturales. Gunslinger permanece atrapado en el cuerpo de Javier mientras intenta regresar a su época. La persecución de ángeles, demonios y otros enemigos se combina con las consecuencias personales de haber ocupado una identidad ajena.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el tomo de 280 páginas de Planeta Cómic se conserva mejor en la estantería y aguanta la relectura. En Kindle se lleva en pantalla sin el peso del papel. Para coleccionar encaja la tapa dura; para leer fuera de casa, el Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, Spawn Gunslinger presenta heridas, persecuciones armadas y enfrentamientos con criaturas sobrenaturales. Javier debe huir de las autoridades, mientras Gunslinger afronta amenazas de demonios, ángeles y monstruos. La violencia de los combates y el conflicto de identidad constituyen los principales contenidos delicados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gunslinger llegó al presente gravemente herido y sobrevivió ocupando el cuerpo de Javier. La aparición del padre de este último lo obliga a afrontar las consecuencias de esa decisión. Mientras distintos enemigos lo persiguen, descubre que alguien de su pasado también ha llegado a su época actual y podría ayudarlo a regresar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Spawn: Dominio Infernal: 1 (Superhéroes), de Todd McFarlane, que comparte el universo Spawn y la etiqueta Superhéroes, aunque aquel se identifica con el 1. Spawn: Medieval Spawn: 1 (Superhéroes), de Todd McFarlane, Rory McConville, Marco Itri, Ulises Arreola, suma más nombres en la autoría frente a Todd McFarlane y Carlo Barberi en este tomo.",
+      "texto": "Spawn: Medieval Spawn también combina enfrentamientos sobrenaturales y búsqueda de redención, pero desarrolla una guerra contra legiones demoníacas en un escenario de fantasía oscura. Spawn: Dominio Infernal continúa las aventuras del mismo universo. Spawn Gunslinger concentra el conflicto en un personaje desplazado temporalmente y atrapado en el cuerpo de Javier.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387780524",
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2823f07502c92166",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a2a6045ad14ee184",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Muñoz Molina aparece aquí en misterio y thriller con Beltenebros: 560 (Letras Hispánicas), de Ediciones Cátedra. Sus 304 páginas y el número 560 de Letras Hispánicas lo sitúan para quien busca esa novela dentro de una colección numerada.",
+      "texto": "Madrid nocturno de los años 60 gustará a lectores de espionaje narrado en primera persona. Bajos fondos, trastienda urbana y ambientes nocturnos rodean al protagonista en una trama construida como anzuelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Espionaje y bajos fondos madrileños se cuentan desde personaje principal en primera persona. Estilo y construcción de trama sostienen inmersión en ciudad localizable de años 60.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El invierno en Lisboa (Biblioteca A. Muñoz Molina) y Plenilunio (Biblioteca A. Muñoz Molina) comparten autor con Beltenebros: 560 (Letras Hispánicas). La diferencia visible está en la colección: aquellos se agrupan en Biblioteca A. Muñoz Molina y este lleva el 560 de Letras Hispánicas en Ediciones Cátedra.",
+      "texto": "El invierno en Lisboa cambia espionaje madrileño por amor peligroso y tugurios de jazz. Plenilunio sigue inspector obsesionado tras crimen en provincias, sin bajos fondos de años 60.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432225826",
@@ -31,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0100f4a12fe06eb2",
+  "encargo": 2,
+  "fuente_hash": "664b7f4bb1b92451",
   "origen": "meta-web"
 }

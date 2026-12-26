@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de relatos disparatados para leer antes de dormir y de historias presentadas como verídicas. Las 160 páginas se prestan a lecturas cortas por noches, mientras que quien busca una novela larga y continua no encontrará aquí esa estructura.",
+      "texto": "De 7 a 10 años, Michael Rosen reúne historias reales y disparatadas para leer antes de dormir. Interesa a niños que disfrutan de las curiosidades y el humor basado en sucesos improbables. Los relatos incluyen perros que aprenden a conducir, un elefante aficionado a la música clásica y el hallazgo de un enorme diente de tiburón.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas resisten la lectura repetida antes de dormir y el uso compartido en casa. Es el único formato disponible, con un volumen manejable para sostener en la cama o en el regazo.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 7 y los 10 años, sus 160 páginas reúnen relatos independientes que pueden leerse en pocos minutos. Las ilustraciones de Emily Fox acompañan situaciones insólitas y refuerzan su componente humorístico. La estructura permite escoger una historia cada noche sin necesidad de recordar una trama continuada.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Rowley: Historias Supergeniales de Miedo 2 / Rowley Jeffersons Awesome Friendly Spooky Stories 2 (Diario de Rowley / Rowley Jefferson's Journal) comparte el relato de historias para lectores jóvenes, aunque añade el miedo como motor frente al tono disparatado para ir a dormir del libro de Michael Rosen. Gran zootel también reúne historias para lectores jóvenes, con varios autores frente a la voz única de Rosen en 160 páginas.",
+      "texto": "100% Jaimito también ofrece historias humorísticas breves para leer en pocos minutos, pero utiliza situaciones ficticias protagonizadas por un personaje recurrente. Historias loquísimas y absolutamente verídicas parte de acontecimientos reales poco habituales. La Ley de Murphy para Niños comparte el humor de los imprevistos, aunque se centra en errores cotidianos y sus posibles soluciones.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798890989802",
-        "isbn-9791387501679"
+        "isbn-9783692961118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fba92060c9974116",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7066c0160f04aedf",
+  "origen": "copilot-web"
 }

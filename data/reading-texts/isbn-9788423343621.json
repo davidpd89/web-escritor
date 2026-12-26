@@ -4,36 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los soldados lloran de noche (Contemporánea) ocupa 240 páginas en la edición de Austral Editorial del 19 de noviembre de 2010. Es una novela de Ana María Matute para quien sigue su narrativa contemporánea en la colección Contemporánea, sin pasar a sus cuentos ni a su literatura juvenil.",
+      "texto": "La segunda novela de Los mercaderes encaja con lectores interesados en estructuras narrativas que alteran el orden temporal. La desaparición de un soldado articula una reflexión sobre las lealtades personales y el abandono de las certezas infantiles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La figura ausente de Jeza condiciona la manera en que Manuel y Marta interpretan el mundo adulto. La combinación de distintos planos temporales y un lenguaje poético convierte la búsqueda de referentes morales en el núcleo de la experiencia narrativa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Primera memoria (Contemporánea) comparte con Los soldados lloran de noche (Contemporánea) la autora, Ana María Matute, y la mención Contemporánea. Este título consta de 240 páginas en Austral Editorial y se incluye en narrativa contemporánea, frente a Cuentos de Ana María Matute, que no lleva esa mención Contemporánea.",
+      "texto": "Primera memoria inicia Los mercaderes con la Guerra Civil presente como amenaza de fondo. Los soldados lloran de noche continúa el recorrido por ese periodo histórico mediante la figura de un soldado desaparecido y los dilemas que plantea su recuerdo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788423343591",
-        "isbn-9788423370047"
+        "isbn-9788423352784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6941bf00c6d2d987",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1521497b8cb532a0",
+  "origen": "chatgpt-web"
 }

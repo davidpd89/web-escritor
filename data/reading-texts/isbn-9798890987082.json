@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El caballo de oro / The Golden Horse, de Juan David Morgan, pertenece a la novela histórica y las aventuras. Su título bilingüe introduce un caballo de oro como referencia central, mientras que la clasificación editorial también vincula la obra con la narrativa contemporánea.",
+      "texto": "Conviene a lectores de novela histórica de obras de ingeniería y rutas entre océanos. Juan David Morgan narra construir el ferrocarril de Panamá entre 1850 y 1855, precursor del canal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Howland & Aspinwall impulsa unir Atlántico y Pacífico para correo, pasajeros y carga hacia el oeste. Naturaleza indomable, enfermedades tropicales mortíferas y forajidos convierten la obra en calamidad continua.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 498 páginas de El caballo de oro / The Golden Horse corresponden a una edición en tapa blanda de PRH Grupo Editorial. El volumen de Juan David Morgan está publicado en castellano y lleva el ISBN 9798890987082.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Aléxandros III: El Confín del Mundo / Aléxandros III: The Ends of the Earth, de Valerio Massimo Manfredi, comparte con El caballo de oro / The Golden Horse su vinculación con la narrativa histórica de aventuras y la presentación bilingüe del título. La diferencia identificable está en el referente anunciado: Valerio Massimo Manfredi sitúa el confín del mundo como horizonte de su relato, mientras que Juan David Morgan destaca un caballo de oro.",
+      "texto": "El elefante de marfil sigue una saga familiar de tres generaciones con amores y secretos. El caballo de oro pone el peso en una vía férrea panameña y en calamidades de quienes la construyen.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786287897090",
-        "isbn-9786287897106"
+        "isbn-9788425374593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "933100fbcf40efa7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "7c7f078ff92318be",
+  "origen": "meta-web"
 }

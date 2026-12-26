@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic de terror y sigue la serie de Carnby Kim y Youngchan Hwang. El título lo identifica como el n.º 3, así que no es el punto de entrada para quien busque empezar.",
+      "texto": "El tercer tomo de Sweet home interesa a lectores adultos de terror gráfico sobre infecciones y supervivencia. Hyunsu pierde el control de su transformación mientras intenta ayudar a unos niños y se enfrenta a una criatura de gran tamaño. La intervención de Jisu y Jaehun plantea la necesidad de confiar en otros vecinos.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sweet home 03: 3 solo se ofrece en tapa blanda, en la edición de Norma Editorial, y reúne 264 páginas de Carnby Kim y Youngchan Hwang. El tomo se maneja bien en casa en sesiones de lectura y permite retroceder a viñetas anteriores, aunque ocupa más que un volumen fino si se lleva en la mochila a diario. Conviene guardarlo junto al resto de la serie de terror para seguir el orden del título y no doblar la cubierta al prestarlo.",
+      "modulo": "encaje_documentado",
+      "texto": "Hyunsu participa en una incursión por las escaleras para rescatar a unos niños, pero la infección que padece empieza a dominarlo. Un monstruo corpulento amenaza su vida hasta que Jisu y Jaehun intervienen. El conflicto combina peligro físico y pérdida de control corporal con la dificultad de establecer alianzas para sobrevivir.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sweet home 02 es el paso anterior en la numeración y comparte a Carnby Kim y Youngchan Hwang, útil para comprobar si se ha leído el tomo previo. Bastard vol.1 también firma Carnby Kim con Youngchan Hwang, pero pertenece a otra serie. Elegir entre ellos es seguir esta serie de terror o empezar otra del mismo equipo.",
+      "texto": "Sweet home 02 también desarrolla el temor a convertirse en monstruo, una amenaza que en esta tercera entrega afecta directamente a Hyunsu durante un rescate. Bastard vol.1 pertenece al suspense gráfico de los mismos creadores, pero no comparte la premisa de infección sobrenatural. Sweet home 03 añade la necesidad de colaboración entre vecinos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399071337",
-        "isbn-9788467978063"
+        "isbn-9788467978063",
+        "isbn-9791399071337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18cb1db5692bb8e2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e8bebd0f313d3318",
+  "origen": "copilot-web"
 }

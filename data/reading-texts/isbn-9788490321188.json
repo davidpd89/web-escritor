@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca teatro contemporáneo breve y diálogo filosófico. El Sunset Limited (Contemporánea | Narrativa), de Cormac McCarthy, con 96 páginas, no encaja con quien espera novela extensa de McCarthy.",
+      "texto": "Apta para lectores atraídos por el debate moral en espacio mínimo: Cormac McCarthy concentra 96 páginas en una sola conversación. Penguin Bolsillo prescinde de acción exterior para tensar dos posturas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, como libro de bolsillo de Penguin Bolsillo, con 96 páginas. Es un volumen de acto único que se lee en una sentada y permite subrayar réplicas.",
+      "modulo": "encaje_documentado",
+      "texto": "Un profesor acomodado que contempla el suicidio y un exconvicto creyente chocan en una habitación cerrada. El conflicto reside en la imposibilidad de convencer al otro sobre el valor de seguir vivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a El guardián del vergel: 6 (Contemporánea | Narrativa), de Cormac McCarthy, comparte autoría. El Sunset Limited (Contemporánea | Narrativa) es pieza teatral centrada en diálogo, mientras El guardián del vergel es narrativa.",
+      "texto": "Frente a Meridiano de sangre, abandona la violencia expansiva de frontera por un duelo verbal estático. Coincide con La carretera en la pregunta por el desamparo, aunque sin desplazamiento físico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497939133"
+        "isbn-9788466392167",
+        "isbn-9788497939003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37c63fe6fba38773",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ea87fb5ece214ff2",
+  "origen": "gemini-web"
 }

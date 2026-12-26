@@ -4,22 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores y familias que busquen un álbum breve —40 páginas en tapa dura— sobre pausa emocional tienen aquí una propuesta. Nieves Poudereux acompaña la historia de Capibara con adaptación a lengua de signos española, bajo Carambuco Ediciones.",
+      "texto": "Desde los 5 años, los niños que necesitan aprender a detenerse pueden acompañar a Capibara en un bosque lleno de prisas. El contraste entre su tranquilidad y el nerviosismo de los demás animales permite hablar del ritmo cotidiano. El cuento incorpora una adaptación a la lengua de signos española.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 40 páginas ilustradas están recomendadas desde los 5 años y presentan una historia breve sobre la importancia de la calma. La adaptación a la lengua de signos española amplía las formas de compartir el cuento. Las ilustraciones de Leire Martín acompañan situaciones de movimiento y tranquilidad.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capibara flota en calma comparte autoría con Flaminquita, pero cambia el álbum ilustrado de esa entrega por un cuento centrado en la calma y la adaptación a la lengua de signos española. El contraste narrativo se apoya en el bullicio del bosque que rodea al protagonista.",
+      "texto": "Flaminquita y Capibara flota en calma son álbumes infantiles de Nieves Poudereux. Capibara utiliza el contraste entre un animal tranquilo y un bosque acelerado para trabajar el bienestar emocional. La adaptación a la lengua de signos española añade una forma de comunicación durante la lectura compartida.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410252691"
@@ -28,7 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85af50f8eb5e4e49",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "35326e35eed18b70",
+  "origen": "copilot-web"
 }

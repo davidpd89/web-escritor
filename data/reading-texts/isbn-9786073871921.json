@@ -1,48 +1,38 @@
 {
   "id": "isbn-9786073871921",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cash (Lucky River Ranch), de Jessica Petterson, pertenece al romance y está vinculado a Lucky River Ranch. Interesa a lectores que buscan una historia romántica identificada con ese entorno y con Cash como referencia del título. Montena publica esta obra en castellano.",
+      "texto": "Cash abre Lucky River Ranch y se recomienda a lectores de romance adulto con vaqueros y protagonistas enfrentados. Una herencia obliga a la protagonista a administrar durante un año un rancho de Hartsville, Texas. Su relación conflictiva con Cash Rivers, encargado de la propiedad, transforma la convivencia laboral en una atracción difícil de conciliar con sus planes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cash (Lucky River Ranch) cuenta con 432 páginas en tapa blanda. Montena publica esta edición en castellano, fechada el 2026-09-01. El volumen de Jessica Petterson lleva el ISBN 9786073871921 y pertenece al ámbito de la narrativa romántica.",
+      "modulo": "encaje_documentado",
+      "texto": "La condición impuesta en el testamento enfrenta la necesidad económica de la protagonista con su rechazo a regresar al entorno rural. Cash Rivers controla el funcionamiento del rancho y se opone a su presencia, aunque ella necesita aprender de él. La historia utiliza esa dependencia mutua para desarrollar un romance entre enemigos con un plazo de convivencia definido.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Haven River Ranch: Crossroads y Sunlight (Lit - New Adult), de Devney Perry, comparte con Cash (Lucky River Ranch) la referencia a un rancho dentro de la narrativa romántica. El primero reúne Crossroads y Sunlight en un estuche identificado como New Adult, mientras que el segundo presenta una obra individual vinculada a Lucky River Ranch.",
+      "texto": "Leather & Lark también desarrolla una relación entre personajes enfrentados, pero la sitúa dentro de una comedia romántica oscura. Cash traslada ese conflicto a un rancho de Texas y añade una herencia condicionada como motivo de convivencia. Book Lovers comparte el tono de comedia romántica, aunque la ambientación vaquera y la administración ganadera distinguen esta historia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370313531"
+        "isbn-9791387739379",
+        "isbn-9788408318095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "585bbb2efd522593",
+  "encargo": 2,
+  "fuente_hash": "5d46fad45946a4db",
   "origen": "copilot-web"
 }

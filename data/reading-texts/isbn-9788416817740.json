@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan álbum ilustrado de Beatriz Martín Vidal publicado por Thule en tapa dura y con 60 páginas. Encaja con quien disfruta de infantil y juvenil en formato cómic y novela gráfica; no encaja con quien busque novela larga sin imagen.",
+      "texto": "Desde 10 años, sirve a aficionados a las relecturas visuales de cuentos tradicionales. Beatriz Martín Vidal articula en 60 páginas tres escenas clave con foco expresivo. Encaja si interesa la puesta en escena gráfica.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, edición de Thule en castellano. Sus 60 páginas en tapa dura aguantan bien el uso compartido y la biblioteca; el cartón protege la ilustración.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 60 páginas en tapa dura, la extensión resulta contenida para lectores a partir de 10 años. El peso de 470 g y el ritmo secuencial invitan a hojearlo con calma. Menos denso que un tomo largo.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo figura El jardín (Baobab), también de Beatriz Martín Vidal, que comparte autora con Caperuza (Trampantojo) y propuesta de álbum ilustrado breve. Ambos se dirigen a público infantil que sigue a la misma creadora, pero pertenecen a colecciones distintas dentro del mismo listado de afines.",
+      "texto": "En la escuela duplica el volumen para explorar una institución de saberes enigmáticos, lejos del recorte puntual de esta Caperuza. El jardín aborda el juego imaginativo de una niña sin recurrir al canon del cuento.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408260127"
+        "isbn-9788408260127",
+        "isbn-9788418702945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "682bc1af63187a2d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "743454f2e02e5f97",
+  "origen": "gemini-web"
 }

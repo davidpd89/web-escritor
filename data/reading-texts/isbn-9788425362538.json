@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jean-Luc Bannalec sitúa una venganza bretona con el Comisario Dupin, y el título lo identifica como el n.º 14. Son 392 páginas de novela de intriga para seguir la serie o entrar por este caso.",
+      "texto": "Decimocuarta entrega de Comisario Dupin, pensada para quienes siguen la serie o buscan intriga clásica con paisaje costero. Jean-Luc Bannalec sitúa el caso en Concarneau, donde un depósito de chocolate guarda el primer cadáver.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "392 páginas en tapa blanda tiene Una venganza bretona (Comisario Dupin 14) (Novela de intriga), de Jean-Luc Bannalec, en Grijalbo. Kindle es la otra opción registrada para este caso del Comisario Dupin, sin audiolibro ni tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de Adeline Mazago abre grietas entre hermanos por el relevo del maestro chocolatero y un proyecto logístico. Entre interrogatorios heterodoxos y desplazamientos al País Vasco francés, Grijalbo presenta 392 páginas en tapa blanda y Kindle con traducción de Marta Mabres Vicens.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El verano de los juguetes muertos (Inspector Salgado 1) (Novela de intriga) abre serie con el Inspector Salgado. Una venganza bretona (Comisario Dupin 14) (Novela de intriga) llega con el Comisario Dupin ya avanzado en su serie.",
+      "texto": "Frente a Todos los colores de la oscuridad, cambia el drama psicológico de largo aliento por un caso de sobremesa con detective fijo. De La Isla Sagrada se aparta el peso culinario y el humor costumbrista del entorno bretón.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425373442"
+        "isbn-9788466389389",
+        "isbn-9788425373541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "546c1f7e6c612c31",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a876aea9f901fca3",
+  "origen": "gemini-web"
 }

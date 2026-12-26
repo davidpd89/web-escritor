@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Macmillan Publishers firma Mi primer libro de robots. Ideaka Edelvives lo incluye en infantil, con los robots como tema de primer libro.",
+      "texto": "A partir de 5 años, se recomienda a primeros lectores curiosos por cómo funcionan máquinas. Robots pulpo de tentáculos mullidos, robots espaciales con IA y cerebro robótico bajo lengüeta dan primer contacto sin texto largo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "17 páginas en Tapa dura forman la salida de Ideaka Edelvives en castellano. La fecha recogida es el 15 de febrero de 2026. Tapa dura es la única presentación listada.",
+      "modulo": "como_se_utiliza",
+      "texto": "Solapas se tiran para que taller de inventores cobre vida y lengüeta se abre para mirar cerebro de un robot. Cada apertura responde una curiosidad y deja pregunta para siguiente página, con ilustración de Yujin Shin.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 5 años, tapa dura de 17 páginas y 25,5 por 25,5 centímetros deja solapas grandes para manos pequeñas. Peso de 580 gramos pide mesa o regazo adulto al abrir lengüetas.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descubre el cuerpo humano también usa solapas, 30, y pop-ups, pero para sistemas digestivo, respiratorio y circulatorio. El espacio mira universo con agujeros y solapas de serie Conoce por dentro, sin taller de inventores.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410552548",
+        "isbn-9781474908047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75b43e2f83d7cc57",
+  "encargo": 2,
+  "fuente_hash": "610d9eb17f5cf696",
   "origen": "meta-web"
 }

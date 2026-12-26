@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mujeres y deseo en el Decamerón: 223, de Giovanni Boccaccio, pertenece a la narrativa clásica de relatos. El título delimita su interés a las mujeres y el deseo dentro del Decamerón, una referencia concreta para lectores interesados en esas cuestiones literarias. También lo identifica con el número 223.",
+      "texto": "Desde 12 años, resulta accesible para quienes se acercan a la narrativa clásica italiana mediante una selección temática. Giovanni Boccaccio queda reunido en 192 páginas con traducción de Mita Valvassori.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mujeres y deseo en el Decamerón: 223 reúne 192 páginas en tapa dura. Reino de Cordelia publica esta edición en castellano, con el ISBN 9791387599539. El volumen de Giovanni Boccaccio se presenta bajo un título centrado en las mujeres y el deseo en el Decamerón.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado a partir de 12 años, incluye engaños amorosos, burlas a convenciones y erotismo tratado con ironía. La carga es más satírica y costumbrista que explícita.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La selección extrae episodios donde las protagonistas disputan normas conyugales y religiosas con astucia. El interés reside en el contraste entre ingenio narrativo y decoro de época.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología del cuento grotesco: 1 (Clásica), de Varios autores, comparte con Mujeres y deseo en el Decamerón: 223 su relación con los relatos y la tradición literaria clásica. La primera anuncia una antología organizada alrededor del cuento grotesco; la segunda, firmada por Giovanni Boccaccio, concentra su referencia temática en las mujeres y el deseo dentro del Decamerón.",
+      "texto": "Dialoga con Bajo las sábanas por explorar el deseo y los márgenes de la intimidad. Cambia el marco: esta edición en tapa dura de Reino de Cordelia recorta un clásico medieval con cuadros, lejos de la prosa actual de María Barragán.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467026191"
+        "isbn-9791399299700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4818582a6243194e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "875a0234d6b0ceba",
+  "origen": "gemini-web"
 }

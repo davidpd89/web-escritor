@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adam Christopher firma Star wars: Maestro del mal (novela) (Star Wars: Novelas), novela de Star Wars centrada en un maestro del mal. Quien lee Star Wars en prosa y busca una entrega larga tiene aquí 480 páginas.",
+      "texto": "Novela de ciencia ficción para seguidores del universo Star Wars interesados en los primeros pasos de Darth Vader. Adam Christopher traza en 480 páginas su obsesión por el poder tras La venganza de los Sith.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "480 páginas en tapa blanda forman la novela de Adam Christopher dentro de Star Wars: Novelas. Planeta Cómic publica Star wars: Maestro del mal (novela) (Star Wars: Novelas) en castellano el 29 de abril de 2026, con ISBN 9791387920012. No hay opción en tapa dura, Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 12 años, con rituales sombríos y violencia propia de la mitología imperial. La traducción de Gema Bonnín Sánchez mantiene un registro grave sin apartarse del tono juvenil.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "isbn13"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mustafar sirve de escenario para un rito sobre el cristal kyber que desata una reacción imprevisible. El conflicto enfrenta la desconfianza de Palpatine con la búsqueda de dominio sobre la muerte.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars: La Fuerza Viva (novela) (Star Wars: Novelas), de John Jackson Miller, comparte colección y condición de novela, pero cambia el maestro del mal por la Fuerza Viva. Mínor el Brutolote nº 01. La maldición de Bahlfagor: 1 (Cómic infantil juvenil) pasa a viñetas y a un nº 01, frente a la prosa de Adam Christopher.",
+      "texto": "A diferencia de Star Wars Darth Vader nº 09, en formato de grapa o tomo de viñetas, aquí el estudio psicológico se desarrolla en prosa extensa. Con Star Wars. Heredero del Imperio comparte franquiciado, pero cambia de etapa cronológica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387918330",
-        "isbn-9788411409377"
+        "isbn-9788411617260",
+        "isbn-9791387919276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d48b0ecf167d2b27",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9065eace73efaaab",
+  "origen": "gemini-web"
 }

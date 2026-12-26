@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Warhammer Día de la Ascensión (Warhammer 40.000) pertenece al ámbito de la ciencia ficción y está firmado por Adrian Tchaikovsky. Encaja con lectores adultos que buscan ficción vinculada a Warhammer 40.000, pero no con quienes esperan una novela realista o una obra divulgativa sobre ciencia y tecnología.",
+      "texto": "Relato largo de Warhammer 40.000 en clave industrial. El genetista Gammat Triskellian conspira contra el Adeptus Mechanicus en el mundo forja de Morod. Interesa a quienes buscan ciencia ficción militar con sectas y desigualdad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Warhammer Día de la Ascensión (Warhammer 40.000) reúne 240 páginas en tapa blanda, un formato físico que permite conservar el volumen junto a otras lecturas de ciencia ficción. La edición de Minotauro está publicada en castellano y lleva fecha del 22 de octubre de 2025. Es una opción de lectura en papel para quien prefiere manejar y guardar el libro físicamente.",
+      "modulo": "encaje_documentado",
+      "texto": "La explotación obrera en minas y fábricas choca con una congregación que anuncia la unión con ángeles. El giro moral reside en aceptar horrores externos como vía de ruptura frente a los tecnosacerdotes. Encaja si gusta el cinismo propio del universo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Herederos del tiempo comparte autor con Warhammer Día de la Ascensión (Warhammer 40.000): ambos son títulos de Adrian Tchaikovsky. La diferencia más clara para el lector está en el marco anunciado, ya que Warhammer Día de la Ascensión (Warhammer 40.000) identifica expresamente el universo Warhammer 40.000, mientras que Herederos del tiempo presenta una identidad propia desde su título.",
+      "texto": "A diferencia de Herederos del recuerdo, desplegada en eras de colonización y terraformación, aquí todo se comprime en la asfixia de un planeta fabril. Con Herederos del tiempo comparte la firma de Adrian Tchaikovsky, pero cambia la exploración estelar por la revuelta urbana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788498891546",
         "isbn-9788498891195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ae7d0b44a72c24d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "12f67691679f23a6",
+  "origen": "gemini-web"
 }

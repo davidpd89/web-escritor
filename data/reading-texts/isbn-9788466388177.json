@@ -3,42 +3,48 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Lectores de novela histórica extensa tienen aquí el inicio de la saga de Ildefonso Falcones en 672 páginas. Barcelona del siglo XIV y Santa María de la Mar sostienen el ascenso de Arnau desde siervo fugitivo hasta cambista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Palafrenero, estibador, soldado y cambista: cada oficio lo acerca a nobleza y riqueza. La envidia urde una conjura y la Inquisición convierte el éxito en peligro, entre lealtad, peste y segregación.",
+      "texto": "Pescadores de la Ribera levantan un templo mariano con dinero de unos y esfuerzo de otros. En paralelo, Arnau pasa por palafrenero, estibador y soldado, hasta que envidia y conjura lo ponen ante la Inquisición.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial en tapa dura con cantos pintados, 672 páginas, también en Kindle. Es objeto de colección para el fenómeno de novela histórica, frente a bolsillos de campaña.",
+      "texto": "Cantos pintados y tapa dura distinguen esta edición especial de Penguin Bolsillo frente a tapa blanda, Kindle o audiolibro. Es objeto para conservar la novela de Arnau y la catedral, no una entrega nueva de la saga.",
       "evidencias": [
         "titulo",
         "edicion",
-        "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saga La Catedral del Mar continúa con herederos y tercera entrega en un solo estuche. El pintor de almas cambia siglo XIV por Barcelona de 1901, catedral por taller de cerámica.",
+      "texto": "En el amor y en la guerra es la tercera entrega de la saga, para seguir después de Los herederos de la tierra. Saga La Catedral del Mar reúne el conjunto en estuche, mientras esta edición aísla el primer volumen con cantos pintados.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466390637",
-        "isbn-9788466393102"
+        "isbn-9788466394222",
+        "isbn-9788466390637"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "371b82d196ec87b0",
+  "fuente_hash": "b93d0e71d0db17c0",
   "origen": "meta-web"
 }

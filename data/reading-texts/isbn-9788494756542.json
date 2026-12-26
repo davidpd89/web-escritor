@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con un detective como eje y una extensión contenida de 210 páginas. No encaja con quien prefiera relatos sueltos o una lectura sin componente fantástico.",
+      "texto": "El detective que tenía mariposas en el estómago interesa a lectores de ficción surrealista con acción y situaciones desquiciadas. Alfredo Álamo Marzo construye una narración marcada por una progresiva decadencia y un estilo alejado del realismo convencional. La combinación de movimiento narrativo y extrañeza constituye su principal rasgo de lectura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Orciny Press es en tapa blanda y suma 210 páginas, un grosor fácil de llevar en la mochila o en un bolso grande. Esa flexibilidad ayuda a leer en trayectos y a prestarlo sin preocuparse por una cubierta rígida. Para quien lee sobre todo en casa, el mismo formato se guarda bien junto a otros títulos de Alfredo Álamo Marzo.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El detective que tenía mariposas en el estómago combina acción y surrealismo en una narración marcada por una progresiva decadencia. La locura y las situaciones extraordinarias determinan su tratamiento de los acontecimientos. El conflicto se desarrolla mediante una sucesión de episodios que intensifican la extrañeza y alejan la novela de una representación realista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Morder El Bordillo: 13 (Midian), del mismo autor, Alfredo Álamo Marzo. Ambos comparten la referencia a Midian en el título, mientras que este pone el acento en un detective.",
+      "texto": "Valores familiares también incorpora situaciones insólitas, como recetas alienígenas y gatos coleccionables enviados a personas con agorafobia. El detective que tenía mariposas en el estómago comparte esa inclinación por lo extravagante, pero se presenta como una novela de acción surrealista con una trama decadente. El primero reúne propuestas de distintos autores; el segundo desarrolla una narración individual.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412261325"
+        "isbn-9788494756580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a381b8c12172c9b9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "01e71c117e66c725",
+  "origen": "copilot-web"
 }

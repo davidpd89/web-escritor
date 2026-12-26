@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beth Macy examina en Dopesick a médicos, camellos y una industria farmacéutica voraz. Quien busca ensayo sobre ese cruce entre medicina, tráfico e industria farmacéutica tiene 544 páginas de recorrido.",
+      "texto": "La epidemia de opioides en Estados Unidos se reconstruye para lectores de periodismo de investigación y problemas sociales. Beth Macy examina la comercialización de OxyContin por Purdue Pharma y el papel de médicos, farmacias y traficantes. Los testimonios familiares muestran las consecuencias de la adicción en comunidades rurales y urbanas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Yonki Books edita Dopesick: Médicos, camellos y una industria farmacéutica voraz (Conocimiento) en tapa blanda, con 544 páginas, y en Kindle. El volumen impreso es extenso; la versión digital mantiene el ensayo de Beth Macy en pantalla.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Purdue Pharma y sus campañas para comercializar OxyContin ocupan un lugar central en la explicación del origen de la crisis. La investigación relaciona los intereses empresariales con las decisiones médicas, la distribución ilegal y la respuesta política. Los casos de Virginia permiten observar cómo la dependencia de opioides afecta a familias y comunidades enteras.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), de Brais Cedeira, también aborda el narcotráfico desde la no ficción. Dopesick desplaza el foco al policía y al Estado hacia médicos, camellos e industria farmacéutica.",
+      "texto": "Tras el grito también investiga las adicciones y cuestiona las explicaciones simplificadas sobre sus causas, pero aborda el fenómeno desde una perspectiva más general. Esta improbable tierra prometida comparte el interés por documentar violencia y relaciones de poder mediante el periodismo. Dopesick concentra la investigación en los opioides y la responsabilidad de la industria farmacéutica estadounidense.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408319054"
+        "isbn-9791387904920",
+        "isbn-9788411005753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb615ef67f8c7007",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9105bc9dbeff318a",
+  "origen": "copilot-web"
 }

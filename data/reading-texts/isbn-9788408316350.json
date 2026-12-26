@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Verónica Sanz titula Gente bien y lo publica en Autores Españoles e Iberoamericanos, la colección citada entre paréntesis. Editorial Planeta lo incluye en misterio y narrativa contemporánea. La novela llega a 448 páginas.",
+      "texto": "Atraerá a lectores de suspense psicológico interesados en las contradicciones de las clases acomodadas. El protagonismo compartido por cuatro mujeres permite explorar las exigencias familiares, económicas y estéticas que acompañan al mantenimiento de una posición social privilegiada.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta ofrece 448 páginas en tapa dura en castellano y también Kindle para Gente bien. Autores Españoles e Iberoamericanos identifica la colección del impreso, fechado el 2026-05-27. Tapa blanda y audiolibro no aparecen citados.",
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de una mujer ajena al círculo exclusivo de las protagonistas altera un equilibrio sostenido mediante las apariencias. El suspense surge de la fragilidad de sus relaciones y del temor a perder una posición conseguida mediante constantes sacrificios personales.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "titulo",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chantaje comparte la orientación hacia un suspense contemporáneo de carácter incómodo. Gente bien concreta esa incomodidad en los ambientes privilegiados de Madrid, donde la irrupción de una desconocida amenaza las relaciones y la reputación de cuatro mujeres.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467081886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fe53bc984957cf3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f5fbf57b9572c85a",
+  "origen": "chatgpt-web"
 }

@@ -4,38 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan obras de reflexión dentro del ámbito de las humanidades. Su autoría colectiva lo distingue de los ensayos construidos alrededor de la perspectiva de un único escritor y de las lecturas de ficción.",
+      "texto": "Lectores de sociología vasca encontrarán 20 artículos sobre bienestar, convivencia y comunidad. Desigualdad generacional, autonomía juvenil y mercado laboral se analizan en 452 páginas.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cambio de horizonte (Plural) adopta el formato de ensayo colectivo dentro del ámbito de las humanidades. La participación de numerosos autores constituye un rasgo diferencial de su planteamiento frente al ensayo de autoría individual.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda contiene 452 páginas. Su extensión permite distribuir la lectura en varias sesiones y utilizar el ejemplar como material de consulta, con la posibilidad de incorporar anotaciones personales.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El pulso cívico de la gobernanza: Confianza, participación y cultura política en Gipuzkoa (INVESTIGACION Y DEBATE) comparte con este ensayo la participación de Andoni Eizagirre y Xabier Barandiaran. Se distingue por delimitar expresamente su objeto de estudio a la gobernanza y la cultura política de Gipuzkoa, mientras que Cambio de horizonte (Plural) presenta una autoría colectiva más extensa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Globalización, tecnología, incertidumbre económica y malestar social enmarcan la sociedad vasca y europea. La mirada cualitativa evita respuestas precipitadas ante desconfianza institucional y cambio demográfico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pulso cívico de la gobernanza también estudia confianza y participación, pero acotado a Gipuzkoa. Cambio de horizonte amplía a desigualdades, jóvenes, empleo y cohesión en todo el País Vasco.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410677623"
@@ -44,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67712e70f00dea97",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f6a990c11c3fd366",
+  "origen": "meta-web"
 }

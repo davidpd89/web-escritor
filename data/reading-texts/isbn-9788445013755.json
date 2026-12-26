@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien disfruta del cine contado con humor y quiere el enfoque de Ángel Sanchidrián sobre arte y diseño. Sinopsis de cine 01/03: El montaje del escritor: 1 (Series y Películas) reúne 344 páginas de sinopsis paródicas; quien busque crítica académica o ficción pura no encaja.",
+      "texto": "Primero de tres de Sinopsis de cine, desde los 14 años: interesa a cinéfilos que empiecen por 120 películas famosas resumidas. Ángel Sanchidrián traslada a libro el humor viral nacido en redes en 2013.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y en Kindle. La tapa blanda de Minotauro, con 344 páginas, es práctica para anotar y prestar; el Kindle concentra la colección y facilita la consulta rápida de títulos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Lectores de 14 años en adelante encuentran 120 resúmenes humorísticos de películas famosas de la historia del cine. El tono viral y personalísimo de Ángel Sanchidrián convierte cada filme en una pieza breve para reír y reconocer escenas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nueva edición con piezas breves e independientes, pensadas para hojear y reconocer películas. El conflicto no existe como trama: manda el contraste entre filme famoso y resumen divertido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Sinopsis de cine 02/03: 2 (Series y Películas), del mismo Ángel Sanchidrián, comparte formato, editorial y línea de humor sobre cine. El 01/03 abre la serie con El montaje del escritor, el 02/03 continúa la misma colección, por lo que uno introduce y el otro prosigue.",
+      "texto": "Sinopsis de cine 02/03 repite fórmula con 120 resúmenes nuevos y ejemplos como Robocop. Este primer volumen sirve de entrada a la serie antes de seguir con repertorios posteriores.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445013762"
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6f4f1184c7ec297",
+  "encargo": 2,
+  "fuente_hash": "211e2d1add5290da",
   "origen": "meta-web"
 }

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dan Houser sitúa en Verona, Wyoming, a un letrado corrupto, un sicario mormón, una ama de casa y una miss mexicana fugada. A ellos se suman un millonario disfrazado de vaquero y un preso escapado que busca venganza.",
+      "texto": "Inauguración de American Caper, pensada desde los 16 años para aficionados al relato negro coral. Dan Houser, Lazlow, David Lapham y Brent Anderson reúnen 144 páginas en traducción de Víctor Manuel García de Isusi.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Apta desde los 16 años, reúne sicarios, fugas y ajuste de cuentas en un tono cínico. La ironía gruesa y la violencia criminal marcan el registro.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los cuatro primeros números ocupan 144 páginas, con textos de Lazlow y dibujo principal de David Lapham. La ficción criminal avanza haciendo chocar trayectorias muy distintas dentro de Verona.",
+      "texto": "Hace converger a personajes extremos en Verona, Wyoming, recopilando los cuatro primeros números de la serie. El choque de ambiciones dispara la escalada.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor Eterno nº 03: 3 (Thriller), de Tom King, Elsa Charretier, sigue a Joan Peterson y El Vaquero. American Caper nº 01 se diferencia por su reparto coral criminal en Verona, Wyoming, creado por Dan Houser.",
+      "texto": "Comparte el pulso criminal y el trazo de David Lapham con Balas perdidas, pero abre el abanico a un reparto rural de comedia negra. A diferencia de Amor Eterno nº 03, abandona el bucle íntimo por el enredo de banda.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo",
         "autores"
       ],
       "enlaces": [
@@ -35,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "906b53aa7964b299",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e4c800124aac2eec",
+  "origen": "gemini-web"
 }

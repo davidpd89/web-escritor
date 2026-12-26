@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del humor y prefieren terminar una historia en pocos minutos. Su planteamiento favorece la lectura en pequeños ratos frente a las novelas extensas que requieren seguir una trama continuada.",
+      "texto": "Apropiado para niños desde los 7 años que prefieren lecturas cortas y gamberras a una trama seguida. María Rubio e ilustrado por Pablo Micó Broseta firman 160 páginas en Molino, con el puesto 1108 en Colecciones de cuentos cortos infantiles el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "autores",
+        "otros_papeles",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas de historias humorísticas breves. La combinación de una cubierta flexible y relatos pensados para sesiones cortas facilita llevar el libro en la mochila y retomarlo durante los descansos o antes de dormir.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 160 páginas en tapa blanda y 252 gramos, se maneja bien desde los 7 años para leer antes de dormir o en pausas breves. Sus 15.2 × 1.5 × 22.9 cm dan aire a las ilustraciones de Pablo Micó Broseta.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con LOL. Las mejores historias de risa (Ficción Kids), de James Van Der Lust, el humor infantil y la colección editorial, aunque María Rubio plantea sus historias alrededor de Jaimito. Historias loquísimas y absolutamente verídicas para ir a dormir (ELFOS), de Michael Rosen, comparte el interés por las narraciones divertidas, pero orienta su propuesta al momento de acostarse.",
+      "texto": "Coincide en la comedia escolar disparatada con LOL. Las mejores historias de risa, pero fragmenta el humor en piezas de cinco minutos en torno a un mismo personaje. Frente a Historias loquísimas y absolutamente verídicas para ir a dormir, renuncia al gancho de lo real para apostar por el chiste puro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387881986",
@@ -38,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "296f9bf5035c39c2",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "481c0d49b82206a4",
+  "origen": "gemini-web"
 }

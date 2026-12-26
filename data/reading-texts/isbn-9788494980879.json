@@ -4,33 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Queridos difuntos (Cómic | Novela gráfica), de Lorenzo Montatore, encaja con lectores de cómic y novela gráfica en castellano. Sus 128 páginas permiten una lectura concentrada en una tarde. No encaja con quien busque una novela larga en prosa.",
+      "texto": "La Muerte protagoniza una novela gráfica de humor negro ambientada en un pueblo de la España rural. Interesa a lectores de sátira que buscan reflexiones sobre la existencia a través de situaciones grotescas. Un demonio que la acompaña actúa como contrapunto mientras intenta comprender las vidas de las personas que debe llevarse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Queridos difuntos (Cómic | Novela gráfica) se ofrece en tapa blanda y en Kindle. La tapa blanda, con 128 páginas, resulta cómoda para leer en casa y para el regalo. En Kindle se lleva entero en el móvil y se lee en trayectos.",
+      "modulo": "encaje_documentado",
+      "texto": "La Muerte atraviesa una crisis relacionada con su oficio y decide conocer de cerca a los seres humanos. Su llegada a un pueblo rural, acompañada por un demonio que cuestiona sus decisiones, permite examinar las contradicciones de la existencia. Lorenzo Montatore utiliza el esperpento y una sucesión de personajes para relacionar el humor con preguntas sobre la compasión y el sentido de vivir.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Queridos difuntos (Cómic | Novela gráfica) comparte con Los morfis 1. El huevo cósmico (Txikiberri) la autoría de Lorenzo Montatore y el formato de cómic. La primera tiene 128 páginas y la segunda se presenta como cómic de Lorenzo Montatore. Se diferencian en el público: la segunda se incluye en infantil, mientras la primera no.",
+      "texto": "Los morfis comparte con Queridos difuntos el humor visual de Lorenzo Montatore y la presencia de personajes poco habituales. Sin embargo, el primero desarrolla una aventura infantil con criaturas fantásticas. Queridos difuntos utiliza a la Muerte y a un demonio para construir una sátira dirigida a adultos sobre las miserias, los afectos y las contradicciones humanas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410332904"
@@ -39,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1b256101d619384",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "043c31a68d64f43a",
+  "origen": "copilot-web"
 }

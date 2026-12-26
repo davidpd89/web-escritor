@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera empezar la serie de Andrea Frediani con una novela histórica de 544 páginas. Quien busque una historia autoconclusiva y breve puede no encajar con una primera entrega de serie tan extensa.",
+      "texto": "Arranque de Roma Caput Mundi para lectores de novela histórica que mezclan sucesiones sangrientas con un romance trágico. Andrea Frediani cruza el ascenso de Constantino con Minervina y Sexto Martiniano. Ocupó el nº 241 en Misterio histórico el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Newton Compton Editores. Sus 544 páginas resultan manejables para leer en casa o en trayectos largos; para este título no hay otra presentación disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Sitúa el conflicto íntimo en el tránsito de la Roma antigua hacia un nuevo orden, entre fronteras bárbaras y persecuciones religiosas. Newton Compton Editores reúne 544 páginas y 500 g con tensión política y melodrama.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tomo en tapa blanda de Newton Compton Editores con 13 × 2.8 × 19.5 cm, sin edición digital declarada. Abre el ciclo en este formato compacto.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último césar: Roma Caput Mundi (KING) continúa la serie del mismo autor, Andrea Frediani, tras El último pretoriano (KING). Roma Caput Mundi 1. El último pretoriano presenta la misma historia en tapa dura, así que la elección entre ambas es de formato más que de contenido.",
+      "texto": "A diferencia de El último césar, retrata el derrumbe de un orden previo y el cortejo amoroso antes de la división oriental. Frente a La última batalla, prioriza la génesis de lealtades sobre la catástrofe dinástica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387788254",
-        "isbn-9788412614534"
+        "isbn-9791387788537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34b32835a0d98166",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b55d0e89e12c17f0",
+  "origen": "gemini-web"
 }

@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La figura del Rey Arturo (VOCES), de Charles Williams, se orienta a lectores adultos interesados en textos de ensayo relacionados con la historia y la figura del Rey Arturo. Sus 184 páginas ofrecen una extensión relativamente breve dentro de la no ficción. No corresponde a quien busca específicamente una novela de aventuras o un thriller.",
+      "texto": "Ensayo interpretativo para estudiosos del mito medieval y lectores interesados en el círculo de los Inklings. Charles Williams despliega 184 páginas en Abada Editores, nº 854 en Sagas mitológicas el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas de La figura del Rey Arturo (VOCES) se presentan en tapa blanda, en castellano y bajo el sello Abada Editores. El formato permite una lectura en papel sin el volumen de una obra de mayor extensión. También ofrece un ejemplar físico para consultar y conservar entre otras lecturas de ensayo.",
+      "modulo": "esta_edicion",
+      "texto": "Primera publicación autónoma en español de este ensayo póstumo, reorganizado con nuevas notas e ilustraciones de Arthur Rackham. En tapa blanda de 240 gramos, devuelve unidad a un material antes fragmentario.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "edicion",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rastrea la materia de Bretaña hasta centrarse en la convergencia simbólica entre Arturo y el Grial. El enfoque combina historia de fuentes con lectura teológica y estética.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Calma total, de Charles Williams, es la comparación más directa por autoría con La figura del Rey Arturo (VOCES). Ambos títulos llevan la firma de Charles Williams, pero responden a intereses diferentes: Calma total se encuadra en el misterio y el thriller, mientras La figura del Rey Arturo (VOCES) pertenece al ensayo y se relaciona con la historia. La elección depende de si se busca ficción de intriga o no ficción histórica.",
+      "texto": "A diferencia de Calma total, novela de suspense marítimo en alta mar, aquí no hay trama sino exégesis mítica. Comparte la firma de Charles Williams, pero cambia la tensión náutica por el ensayo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791399109115"
@@ -42,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48830a86dfc4bd80",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "7907c8c35de5d2dd",
+  "origen": "gemini-web"
 }

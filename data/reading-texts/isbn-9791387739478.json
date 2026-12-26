@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Élite plateada (Romantasy), de Dani Francis, pertenece a la fantasía juvenil con componente romántico. La obra combina fantasía y romance bajo la denominación Romantasy, con Élite plateada como título central. Su clasificación editorial la sitúa también dentro de la novela juvenil.",
+      "texto": "Élite plateada abre una saga de fantasía distópica para lectores juveniles interesados en poderes psíquicos y romance peligroso. Wren Darlington se infiltra en un programa militar mientras oculta sus habilidades extraordinarias. La vigilancia de Cross Redden combina la amenaza de ser descubierta con una atracción que complica su misión revolucionaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, Élite plateada presenta persecución de personas con capacidades psíquicas, amenazas de muerte y entrenamiento militar peligroso. La guerra entre Modos y sus enemigos sostiene una tensión constante, acompañada de atracción romántica. Sus 608 páginas desarrollan una historia extensa de violencia política, secretos y supervivencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La persecución de las personas con poderes psíquicos convierte las habilidades de Wren en una amenaza para su supervivencia. Su ingreso forzoso en la sección Plata le permite actuar contra el régimen desde dentro, pero también la expone a sus enemigos. El conflicto une espionaje, lealtad revolucionaria y una relación marcada por la desigualdad de poder entre recluta y capitán.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tubolsillo presenta Élite plateada (Romantasy) en tapa dura, con 608 páginas. Esta edición en castellano de Dani Francis lleva el ISBN 9791387739478. El volumen está publicado bajo el sello Tubolsillo y conserva la denominación Romantasy en su título.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Paloma caída: Élite plateada 2, de Dani Francis, es la comparación más directa con Élite plateada (Romantasy), porque ambos títulos comparten la identificación Élite plateada. La diferencia está en la numeración: el título de Paloma caída: Élite plateada 2 lo identifica como el n.º 2, mientras que Élite plateada (Romantasy) aparece bajo el nombre principal y la denominación Romantasy.",
+      "texto": "Paloma caída continúa directamente la historia de Wren Darlington y desplaza el conflicto hacia la guerra abierta entre Modos y Primarios. Élite plateada desarrolla primero su infiltración en la formación militar y la relación con Cross Redden. Ambas combinan resistencia política y tensión sentimental, pero la segunda amplía las consecuencias de los secretos descubiertos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388108143"
@@ -42,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e556b5b90ba6572f",
+  "encargo": 2,
+  "fuente_hash": "9cfb33949e62e4b2",
   "origen": "copilot-web"
 }

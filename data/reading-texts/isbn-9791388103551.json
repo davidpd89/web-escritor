@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mario se encuentra con Bebé Mario al viajar en el tiempo en este volumen 35 de Yukio Sawada. Empieza aquí la saga Mario & Luigi: Compañeros en el tiempo, con 184 páginas de manga.",
+      "texto": "El volumen 35 de Super Mario interesa a niños desde los 9 años que disfrutan con aventuras de viajes temporales. Comienza la historia de Mario & Luigi: Compañeros en el tiempo, donde Mario conoce a Bebé Mario. El encuentro entre ambas versiones del personaje introduce situaciones humorísticas y preguntas sobre cómo cambia una persona al crecer.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Super Mario nº 34 (Manga Kodomo) cerraba la aventura de Paper Mario: La Puerta Milenaria con Koops y Goomarina. Super Mario nº 35 (Manga Kodomo) abre otra saga, Mario & Luigi: Compañeros en el tiempo, con Bebé Mario.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 184 páginas ofrecen una aventura en formato manga recomendada desde los 9 años. La historia comienza un nuevo arco narrativo dedicado a los viajes temporales de Mario. Su estructura visual permite seguir los encuentros entre personajes de distintas edades mediante secuencias de acción y situaciones humorísticas.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Super Mario nº 34 desarrolla el tramo final de la aventura de Paper Mario, mientras Super Mario nº 35 inicia una historia distinta basada en Mario & Luigi: Compañeros en el tiempo. Ambos mantienen al mismo protagonista y el formato manga. La nueva entrega sustituye el conflicto anterior por encuentros entre versiones del pasado y del presente.",
+      "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388102370"
@@ -27,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ea0417edd986221",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8c2c708c02f3d799",
+  "origen": "copilot-web"
 }

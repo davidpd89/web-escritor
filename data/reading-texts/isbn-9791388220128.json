@@ -4,48 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras fantásticas y con familias interesadas en compartir la lectura de clásicos ilustrados. También responde al interés por las ediciones decorativas, aunque sus 248 páginas lo alejan del formato de cuento breve para primeros lectores.",
+      "texto": "A partir de 7 años, niños y adultos que vuelven a Peter Pan por sus ilustraciones. Lady Desidia aporta una estética delicada y melancólica a la historia del niño que no quería crecer.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial se distingue por los cantos tintados, la encuadernación en tapa dura y su presentación ilustrada. Publicada por Lunwerg Editores, reúne 248 páginas en castellano dentro de la colección Literatura ilustrada.",
+      "texto": "Cantos tintados, nueva cubierta y formato para todos los públicos distinguen esta vuelta tras la edición de regalo. Lunwerg Editores la presenta en tapa dura ilustrada por Lady Desidia.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 248 páginas durante las relecturas y el uso compartido en familia. Los cantos tintados y la presentación ilustrada aportan características físicas relevantes para quienes buscan un ejemplar de regalo o destinado a una biblioteca personal.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, las 248 páginas se apoyan en ilustraciones de Lady Desidia con una estética delicada, nostálgica y onírica. La tapa dura y los cantos tintados lo acercan también a adultos que releen a J. M. Barrie y quieren conservar esta edición especial.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cornelia Circus 2 - La fiesta sorpresa: Aventuras y volteretas a la luz de las estrellas (Circo Mágico), de Alena Pons, comparte con esta obra el componente de aventura y fantasía. La diferencia está en la propuesta literaria: una historia vinculada al espectáculo circense frente a un clásico infantil presentado en una edición ilustrada.",
+      "texto": "Peter Pan en los jardines de Kensington se acerca al mito del niño que no quiere crecer desde otro relato. Aquí el texto clásico de Barrie llega ilustrado por Lady Desidia con cantos tintados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419688408"
+        "isbn-9788495311092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea21fe726315e24a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "905e0c329aa4eebd",
+  "origen": "meta-web"
 }

@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Georges Perec titula Me acuerdo (N.Ed.) un volumen de 256 páginas de biografías y memorias y narrativa contemporánea, con Impedimenta. El me acuerdo repetido como gesto ordena la lectura en recuerdos, no en una autobiografía continua al uso. La marca N.Ed. indica que se trata de una nueva edición.",
+      "texto": "Conviene a lectores de prosa experimental que disfruten de catálogos breves sin trama lineal. Georges Perec encadena 480 recuerdos iniciados con la misma fórmula para reconstruir gestos, anuncios y canciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Me acuerdo (N.Ed.), de Georges Perec, está con Impedimenta en tapa blanda, con 256 páginas, y también en Kindle. La nueva edición en castellano ofrece impreso y digital, sin tapa dura. Ambas vías corresponden a esta edición señalada como N.Ed.",
+      "modulo": "esta_edicion",
+      "texto": "Impedimenta publica esta nueva edición en tapa blanda y Kindle con traducción de Eduardo Berti y prólogo inédito de Hervé Le Tellier. Ambas firmas vinculadas al Oulipo sitúan el volumen de 256 páginas dentro de su tradición formal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La acumulación mínima sustituye al relato biográfico continuo en este mapa de lo efímero. Cada entrada funciona como esquirla de época antes que como crónica ordenada.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ahora y en la hora (Hispánica), de Héctor Abad Faciolince, comparte escritura de memoria y cambia el me acuerdo por el ahora. Abrazo agricultor, de Yonathan Schaffer Almuna, desplaza el foco hacia lo agricultor del título.",
+      "texto": "A diferencia de El perfil de la azucena, volcado en la trayectoria de un personaje concreto, aquí la memoria se dispersa en viñetas anónimas. Frente a Hammerklavier y Ninguna parte, cambia el diálogo dramático por un inventario de evocaciones.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410908017",
-        "isbn-9788410496316"
+        "isbn-9788466382298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be02180a771f52ca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "236b314c91b53cb5",
+  "origen": "gemini-web"
 }

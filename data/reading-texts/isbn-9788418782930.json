@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela breve de 108 páginas, recomendada para quienes toleran voces contradictorias y el cruce entre crónica de banda y sátira. Pablo Remón sigue a Teodoro y Segismundo en un camping serrano.",
+      "texto": "Interesa a lectores desde los 16 años que buscan ficción española de herencia familiar y años noventa. Dos hermanos crecen en un camping junto a Cuelgamuros, entre franquismo, punk y una banda llamada Verborrea.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Padre autoritario y bebedor, drogas, cárceles, desapariciones y una riada que arrasa el camping marcan la lectura desde los 16 años. Realidad y delirio se mezclan hasta borrar verdad e invención.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Estructura el recuerdo como cinta de doble cara entre el franquismo tardío, una riada y los noventa. El conflicto gira en torno a ajustar cuentas con el mito paterno sin separar testimonio y fabulación.",
+      "texto": "Cara A y cara B de casete ordenan recuerdos y versiones contradictorias con aire de documental oral. Conciertos y camerinos convierten la herida familiar en letras de canciones y leyenda de descastados.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a Trilogía de los olores en la huella de la memoria doméstica y el habla popular, aunque aquí manda la fragmentación oral. Frente a Bodas de sangre, desplaza el destino trágico hacia el humor ácido y el punk.",
+      "texto": "La marcha real es teatro en un acto de Fernando Arrabal estrenado en París en 1973, lejos del camping noventero. El rey Lear reparte un reino entre tres hijas, mientras aquí el mito lo construye Teodoro y lo combate Segismundo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387624699",
-        "isbn-9791388389054"
+        "isbn-9791388381270",
+        "isbn-9788410989610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ddc1473ce40e7467",
-  "origen": "gemini-web"
+  "fuente_hash": "bd4a8accb2c0f578",
+  "origen": "meta-web"
 }

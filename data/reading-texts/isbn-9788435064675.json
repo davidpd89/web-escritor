@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pagalungan da nombre a Héroes de Pagalungan (Narrativas Históricas), de Mireia Giménez Higón, dentro de una colección de narrativas históricas. Su encaje está en la novela histórica con componente de aventuras.",
+      "texto": "A partir de 18 años, atrae a lectores de aventura naval y bélica interesados en campañas españolas del siglo XIX. Mireia Giménez Higón despliega 312 páginas, nº 132 en Ficción militar histórica el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "312 páginas en tapa dura componen la edición impresa, y también hay Kindle. Son las dos opciones disponibles para Héroes de Pagalungan (Narrativas Históricas).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 18 años, encaja con público adulto habituado a violencia bélica, cautiverio y duelos familiares. El trasfondo de represalias y sociedades criminales exige tolerancia al drama histórico crudo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El envío de Méndez Núñez al Pacífico frente a Pauglima entrecruza la redención de Arturo con el rencor de Eduardo. El conflicto se agrava por el cautiverio de Luis Ibáñez y la identidad oculta de un infiltrado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La presa de Sharpe: Batalla de Copenhague 1807 (Narrativas Históricas), de Bernard Cornwell, comparte colección con Mireia Giménez Higón. Bernard Cornwell anuncia una batalla fechada en 1807, mientras Héroes de Pagalungan (Narrativas Históricas) se presenta desde Pagalungan.",
+      "texto": "Frente a Cabo Trafalgar, centrada en una batalla naval concreta de 1805, aquí el arco combina campaña insular y subtramas de venganza. Con Los rifles de Sharpe comparte el pulso militar, pero traslada el frente al archipiélago.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435063715"
+        "isbn-9788490626603",
+        "isbn-9788435063746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcd31ffd5184613f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "50f9aaa0ffa6210b",
+  "origen": "gemini-web"
 }

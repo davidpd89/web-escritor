@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ira de los mansos: Los casos iniciales (La ira de los mansos + Me llaman Nadie), de Manuel Esteban, se orienta a lectores adultos de misterio. El título identifica dos obras, La ira de los mansos y Me llaman Nadie, reunidas bajo la denominación de casos iniciales. Con 448 páginas, encaja menos con quien busca un relato corto o una lectura centrada en el romance.",
+      "texto": "Doble entrega inicial para seguidores de novela negra con detective desencantado y arraigo en Galicia. Manuel Esteban reúne 448 páginas en NdeNovela, nº 11 en Misterios de detectives multiculturales el 26 de diciembre de 2026.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 448 páginas de La ira de los mansos: Los casos iniciales (La ira de los mansos + Me llaman Nadie) se ofrecen en tapa dura y Kindle. La tapa dura permite conservar en un único volumen físico los dos títulos anunciados; Kindle facilita llevar esa lectura en formato digital. La edición física corresponde a NdeNovela.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de una joven con síndrome de Down en Vigo arrastra a Carlos Manso a una pesquisa incómoda junto a Pedro. El conflicto enfrenta su bondad aparente con redes dispuestas a arrasarlo todo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Malditos, volcada en rituales y élites, aquí el misterio nace de la indiferencia urbana y el vínculo protector. Con 0047. Lo que el río se lleva comparte el peso del entorno, pero abre una serie en Vigo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467081428",
+        "isbn-9788410909106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3481430d0f861142",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ee617c8eaf743c63",
+  "origen": "gemini-web"
 }

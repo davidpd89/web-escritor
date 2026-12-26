@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan del romance de Ariana Godoy. No encaja con quien busque un ensayo o una novela para adultos ajena a ese registro.",
+      "texto": "Black & Blue interesa a lectores adultos de romance intenso con rivalidad, deseo y decisiones impulsivas. Blue y Black comparten la afición por la velocidad y una atracción que complica sus relaciones personales. Las carreras clandestinas y el vínculo de Black con Red, el chico que le gusta a Blue, sostienen el conflicto sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aunque se recomienda a partir de 16 años, Black & Blue anuncia contenido sexual intenso y situaciones de riesgo. Los protagonistas participan en carreras ilegales de motos y toman decisiones impulsivas. La tensión romántica incluye un conflicto afectivo relacionado con Red, el amigo de Black por quien Blue siente atracción.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en Kindle y en audiolibro, con 320 páginas. La tapa blanda sirve para la lectura seguida, el Kindle para llevarla en el móvil y el audiolibro para escucharla.",
+      "modulo": "encaje_documentado",
+      "texto": "Una competición improvisada entre motociclistas inicia una relación marcada por la atracción y la rivalidad. Blue descubre después que Black mantiene una estrecha amistad con Red, su interés amoroso previo. La novela utiliza ese vínculo para desarrollar un conflicto de lealtades, deseo y decisiones arriesgadas, con las carreras clandestinas como escenario recurrente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Mi amor de Wattpad (Ficción), de Ariana Godoy, este libro es Black & Blue: No debí retarlo (Lo más visto), también de Ariana Godoy. Ambos son romance de la misma autora, pero cada uno cuenta una historia distinta.",
+      "texto": "Black & Blue comparte con Heist la atracción entre personajes cuyas relaciones están condicionadas por secretos y desconfianza. Heist combina el romance de Leigh con una investigación sobre muertes sospechosas en Wilson; Black & Blue sustituye el misterio criminal por carreras clandestinas y un conflicto sentimental entre Blue, Black y Red.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408253426"
+        "isbn-9788418318832",
+        "isbn-9791387871734"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ec9d7086884e6e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7bca5c447bac41b7",
+  "origen": "copilot-web"
 }

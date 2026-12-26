@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance por correspondencia de 31 días interesa a lectores juveniles de historias sobre primeros amores e identidades ocultas. Julie responde una carta destinada a otra persona y comienza a escribirse con un desconocido. El acuerdo de mantener el anonimato transforma sus vacaciones en una sucesión de confidencias, retos y preguntas personales.",
+      "texto": "Interesa a lectoras juveniles de romance epistolar de verano con identidad oculta. Julie contesta una carta que no era para ella y acepta escribirse 31 días sin revelar quién es el chico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 14 años, con 376 páginas de confidencias y primeras veces. El anonimato de las cartas y la cercanía posible del chico misterioso sostienen la tensión emocional.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una carta recibida por equivocación desencadena el conflicto romántico de 31 días para enamorarte. Julie y su corresponsal establecen un intercambio diario sin revelar quiénes son, mientras crece la confianza entre ambos. La posibilidad de que ya se conozcan introduce el misterio sentimental dentro de una historia de verano organizada alrededor de mensajes escritos.",
+      "texto": "Cada día trae una carta, notas y mensajes secretos que desordenan el verano organizado de Julie. Familia, playa y amigas quedan en segundo plano frente a retos, listas de deseos y preguntas íntimas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amigo invisible y 31 días para enamorarte comparten protagonistas que encuentran una relación inesperada mientras reconsideran sus planes. La primera transcurre en Navidad y vincula el romance al voluntariado. La segunda sitúa el acercamiento durante el verano y utiliza cartas anónimas para construir la intimidad entre Julie y un joven cuya identidad desconoce.",
+      "texto": "Amigo invisible traslada el cambio personal a una Navidad de dudas sobre decisiones. 31 días para enamorarte se queda en verano, con carta equivocada y plazo cerrado de 31 días sin identidad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -32,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5e354e28086321dc",
-  "origen": "copilot-web"
+  "fuente_hash": "723a21d5c6976740",
+  "origen": "meta-web"
 }

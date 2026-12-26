@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una galería de genios históricos en formato breve. Con 157 páginas, sirve para picoteo y consulta escolar. No encaja con quien busca biografía profunda de un solo personaje.",
+      "texto": "Apto para lectores que prefieren semblanzas breves de pensadores, científicos y creadores desde la Antigüedad hasta internet. Alberto Jiménez García ofrece 157 páginas en tapa dura, con el puesto 22562 en Biografías y autobiografías el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura. Con 157 páginas, es un volumen compacto que resiste el uso en estantería y funciona como regalo. No existe versión en tapa blanda ni en Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El impulso de inventar y transformar el saber une las figuras reunidas por Libsa. Propone una lectura de consulta rápida sin detenerse en tratados técnicos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Leonardo. El Genio Universal: 3 (Arte), ambos de Alberto Jiménez García y en edición de Libsa. Frente a ese monográfico centrado en Leonardo, Grandes genios de la historia (Grandes Personajes) reúne varios personajes según su título.",
+      "texto": "Dialoga con Leonardo. El Genio Universal en el elogio de la polimatía, pero reparte el espacio en una galería coral en vez de una monografía. Frente a La Ciencia Forense de Agatha Christie, abandona el enigma detectivesco por el perfil histórico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466239028"
+        "isbn-9788466239028",
+        "isbn-9788466246118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4157eafdfd99858",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f16acc3b10cf03b9",
+  "origen": "gemini-web"
 }

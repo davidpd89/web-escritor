@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La experiencia de ser cuarentona constituye el asunto anunciado por Mis rollos de cuarentona, de Aude Picault. La obra combina cómic y humor, y se orienta a lectores adultos interesados en narraciones gráficas relacionadas con esa etapa vital.",
+      "texto": "A partir de 14 años, interesa a lectores que buscan acuarelas irónicas sobre crianza, trabajo y desgaste diario en 128 páginas. Aude Picault firma el texto y el dibujo, traducidos por Montserrat Terrones Suárez. Funciona como desahogo cómplice.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mis rollos de cuarentona cuenta con 128 páginas en tapa blanda. Garbuix Books publicó esta edición en castellano el 25 de febrero de 2026, con Aude Picault como autora y una clasificación editorial vinculada al cómic.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 14 años se lee sin barreras formales, aunque la ansiedad por crisis ecológicas y políticas añade un fondo inquietante. La ironía evita el dramatismo pesado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como guía autoparódica donde el malabarismo entre familia, pareja y expectativas sociales sostiene el chiste. El conflicto es cotidiano y acumulativo, resuelto en viñetas breves.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los f*cking 30 (Zenith Original) comparte con Mis rollos de cuarentona el interés por representar etapas de la vida adulta mediante títulos que destacan una edad. Ana Oncina Tortosa sitúa su obra alrededor de los treinta, mientras que Aude Picault centra la suya en la experiencia de la cuarentena y la relaciona con el humor gráfico.",
+      "texto": "Se acerca a Diario de una ansiosa en el humor gráfico sobre agobio vital, pero sitúa el desgaste en la madurez y las responsabilidades familiares. Frente a Crecer es un mito, cambia la viñeta generacional joven por la sátira de los cuarenta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408216117"
+        "isbn-9791388220562",
+        "isbn-9788417247010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6aaf78491b4e814f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "132638bd219d4705",
+  "origen": "gemini-web"
 }

@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "G. K. Chesterton examina La Época Victoriana en la literatura en un ensayo de Barlin Libros. Son 224 páginas sobre literatura y época victoriana.",
+      "texto": "Los lectores interesados en Dickens, las hermanas Brontë y otros escritores británicos encontrarán una interpretación personal de sus obras. Chesterton abandona el recorrido cronológico para examinar las letras victorianas desde sus convicciones espirituales y su rechazo del materialismo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Barlin Libros edita La Época Victoriana en la literatura en tapa blanda, con 224 páginas. No consta Kindle para G. K. Chesterton en los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Chesterton interpreta la producción literaria del periodo victoriano como manifestación de una transformación intelectual y espiritual. Su lectura cuestiona el avance del materialismo y utiliza el comentario de escritores concretos para desarrollar una valoración deliberadamente subjetiva de aquella sociedad.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El candor del padre Brown (El libro de bolsillo - Literatura), de G. K. Chesterton, comparte autor con La Época Victoriana en la literatura. La diferencia está en el objeto: el padre Brown frente a la época victoriana en la literatura.",
+      "texto": "El candor del padre Brown combina enigmas policiales con reflexiones filosóficas y teológicas. La Época Victoriana en la literatura desarrolla inquietudes espirituales semejantes mediante el análisis de escritores británicos y las transformaciones intelectuales de su tiempo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370092238"
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8889d82dda481b8a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a13e5b30b0a42d83",
+  "origen": "chatgpt-web"
 }

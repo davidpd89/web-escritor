@@ -1,47 +1,38 @@
 {
   "id": "isbn-9788490433690",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amaranta (Jóvenes lectores) está dirigida a lectores juveniles interesados en historias que combinan romance y misterio. Care Santos firma una novela de 256 páginas incluida en narrativa juvenil. No se presenta como una obra de formación ni como una novela romántica dirigida específicamente al público adulto.",
+      "texto": "El enfrentamiento entre vocación artística y expectativas familiares interesará a jóvenes lectores de historias de crecimiento personal. La dimensión romántica acompaña el dilema de una protagonista que desea elegir su profesión y sus relaciones al margen de las convenciones sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amaranta (Jóvenes lectores) se publica en tapa blanda. La edición de Montena reúne 256 páginas en castellano, una extensión que permite leerla por sesiones y conservarla como volumen físico. Es la presentación indicada para quien prefiere leer en papel o regalar un ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Amaranta desea dedicarse al teatro, aunque su familia espera que continúe vinculada al negocio bancario. La celebración de su mayoría de edad reúne las presiones profesionales y sentimentales que deberá afrontar para decidir qué clase de vida quiere construir.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mentira: 71 y Ben: 106 (Periscopio) permiten comparar Amaranta (Jóvenes lectores) con otros títulos de Care Santos. Las tres obras comparten autoría, mientras que Amaranta aparece identificada como narrativa juvenil vinculada al romance y al misterio. Esta comparación sirve para localizar más libros de la escritora sin atribuirles el mismo argumento ni una continuidad narrativa.",
+      "texto": "Mentira comparte el protagonismo de una joven cuyas aspiraciones académicas o profesionales ocupan un lugar importante en su vida. Amaranta sitúa el conflicto en la oposición entre los deseos individuales y las decisiones que una familia poderosa pretende imponer.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788468315775",
-        "isbn-9788468351582"
+        "isbn-9788468315775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e80870370e036e84",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2bf64a2c352d2d08",
+  "origen": "chatgpt-web"
 }

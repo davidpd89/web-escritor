@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores infantiles interesados en las criaturas del universo de Harry Potter encuentran un compendio de zoología fantástica atribuido a Newt Scamander. Su contenido explica aspectos concretos de los animales mágicos, desde sus hábitats hasta sus hábitos alimentarios y su comportamiento.",
+      "texto": "Interesa a niños desde 10 años que quieren compendio mágico consultable, no novela seguida. Newt Scamander explica dónde vive thunderbird, qué come puffskein y por qué apartar brillos de escarbatos.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta el compendio actualizado en un volumen de 160 páginas en castellano. Incorpora un prólogo atribuido a Newt Scamander y amplía el repertorio con seis criaturas poco conocidas fuera del mundo mágico.",
+      "texto": "Edición actualizada en bolsillo Penguin, con prólogo de Newt y seis animales nuevos apenas conocidos fuera de comunidad mágica. Beneficios se destinan a Comic Relief y Lumos según sinopsis.",
       "evidencias": [
-        "editorial",
         "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento sesenta páginas desde 10 años, en bolsillo entre otros formatos. Compendio breve permite consultar criaturas por entradas y leer a saltos sin seguir trama.",
+      "evidencias": [
         "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Biblioteca de Hogwarts: contiene: Animales fantásticos | Los cuentos de Beedle el bardo | Quidditch a través de los tiempos (Harry Potter) incluye este mismo compendio junto con otros títulos del universo mágico. El volumen individual concentra su contenido en las criaturas estudiadas por Newt Scamander, mientras que el estuche amplía la lectura al deporte y los cuentos.",
+      "texto": "Los cuentos de Beedle el bardo ofrece relatos clásicos para magos. Animales fantásticos - ilustrado da versión ilustrada del compendio; esta edición bolsillo actualiza con prólogo y seis animales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395724",
-        "isbn-9788466395694",
+        "isbn-9788498387933",
         "isbn-9788498388237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78005798dd1ab3e7",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "27e7d085c27fdd54",
+  "origen": "meta-web"
 }

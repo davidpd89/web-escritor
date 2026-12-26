@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) reúne cuentos en 120 páginas, con Beedle el bardo como referencia del título. J.K. Rowling lo vincula a la biblioteca de Hogwarts, en un volumen breve de fantasía para público infantil.",
+      "texto": "Desde 10 años, para lector de Hogwarts que quiere cuentos cortos con comentarios de Dumbledore. Cinco relatos de hadas, cada uno con carácter mágico, mezclan humor y emoción de peligro de muerte.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con fecha de 22 de marzo de 2017, Salamandra lo ofrece en castellano y en tapa dura, sin otro formato en la lista. El volumen suma 120 páginas para un conjunto de cuentos, no para una novela continuada.",
+      "modulo": "edad_y_formato",
+      "texto": "120 páginas en tapa dura, Kindle o audiolibro desde 10 años caben en lecturas sueltas por cuento. Comentarios finales de Albus Dumbledore alargan cada relato con enseñanzas y pizcas de vida en Hogwarts.",
       "evidencias": [
-        "fecha_publicacion",
-        "editorial",
-        "idioma",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos - ilustrado (Harry Potter) coincide en el universo Harry Potter y en J.K. Rowling, pero su título destaca el carácter ilustrado. Frente a ese volumen, Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) se define por los cuentos y por Beedle el bardo. El cerdito de Navidad: 502007 (Colección Salamandra Middle Grade) [versión en español] pertenece a otra colección de Salamandra, la Middle Grade.",
+      "texto": "Animales fantásticos y dónde encontrarlos cambia cuentos por compendio de criaturas de Newt Scamander. Estuche Biblioteca de Hogwarts reúne ambos con Quidditch a través de los tiempos en un solo pack.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498388237",
-        "isbn-9788418637742"
+        "isbn-9788466395724",
+        "isbn-9788466395687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "956ed58357286048",
+  "encargo": 2,
+  "fuente_hash": "236c924d4adf9e16",
   "origen": "meta-web"
 }

@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Karl Marx es el autor de Llamando a las puertas de la revolución: Antología, un volumen de 928 páginas de Penguin Clásicos. Su carácter de antología y su inclusión en historia y poder y política marcan una lectura extensa de textos reunidos.",
+      "texto": "Antología panorámica de Karl Marx, editada por Constantino Bértolo, para trazar la evolución de su obra. Encaja con quien necesite un acceso amplio y directo a 928 páginas de teoría y agitación.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Clásicos lo edita como libro de bolsillo en tapa blanda y también en Kindle. La referencia impresa suma 928 páginas, dato que distingue esta antología de Karl Marx de ediciones más breves.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne desde piezas juveniles hasta el núcleo conceptual sobre capital y plusvalía, con el propósito de debatir o disentir. En Comunismo y socialismo marcó el puesto nº 222 el 26 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica), de Karl Marx, acota su tema a Francia y a los años 1848 a 1850 que figuran en el título. Llamando a las puertas de la revolución: Antología, en cambio, se presenta como antología de 928 páginas.",
+      "texto": "Contribución a la crítica de la economía política aísla la anatomía temprana de la mercancía, mientras esta selección reparte el peso entre biografía intelectual y programa. Con La lucha de clases en Francia de 1848 a 1850 cambia la escala: del caso histórico al archivo completo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9785010150358",
         "isbn-9791387939632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "146a81f3b90c4253",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5d643ca898038657",
+  "origen": "gemini-web"
 }

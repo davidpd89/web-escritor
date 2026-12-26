@@ -1,40 +1,49 @@
 {
   "id": "isbn-9788498717907",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antón Fortes Torres firma El Zueco (Qontextos), incluido como novela juvenil. Su extensión breve lo sitúa para lectores jóvenes que buscan una historia corta dentro de la colección Qontextos.",
+      "texto": "Interesa a lectores desde 12 años que trabajen memoria histórica con álbum ilustrado. Antón Fortes Torres mira la guerra española de 1936-39 desde un niño que pierde escuela, juegos, maestra y seguridad familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee deteniéndose en las metáforas visuales a grafito de David Álvarez y en lo que el texto calla. Cada doble página permite preguntar qué entiende el protagonista, qué confunde con fiesta y qué queda fuera de su mirada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 12 años como edad recomendada y solo 40 páginas en tapa dura grande, pide lectura acompañada más que lectura rápida. Miedo, pesadillas, ausencia del padre y muerte final hacen breve el álbum, pero intenso.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "OQO Editora lo publica en tapa dura con 40 páginas. No hay tapa blanda ni Kindle entre los formatos disponibles de El Zueco (Qontextos).",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Capitanes intrépidos (Zenda-Edhasa), de Rudyard Kipling, es otra lectura juvenil del catálogo, pero con capitanes como protagonistas anunciados. El Zueco (Qontextos) concentra su identidad en un objeto concreto y en la colección Qontextos.",
+      "texto": "Siempre conmigo también pone a una niña de doce años ante cambios y enfermedad de sus abuelos. El Zueco desplaza esa vulnerabilidad a la guerra civil, donde el daño llega por violencia, silencio y pérdidas encadenadas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435055840"
+        "isbn-9791388537264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a81a039288243573",
+  "encargo": 2,
+  "fuente_hash": "a3ea89dde3e49147",
   "origen": "meta-web"
 }

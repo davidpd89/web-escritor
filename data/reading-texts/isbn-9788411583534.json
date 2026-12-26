@@ -1,47 +1,43 @@
 {
   "id": "isbn-9788411583534",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kael Tudor pone Diez ardillitas en el título, con el número y los animales como centro del libro infantil. La clasificación editorial lo deja en infantil, sin serie ni colección nombradas en el título. Con 32 páginas en castellano, es una lectura muy breve para ese público.",
+      "texto": "De 3 a 5 años, está dirigido a pequeños lectores que empiezan a reconocer los números y las cantidades. La búsqueda de unas ardillas fugitivas introduce una sucesión descendente de grupos de animales dentro de una historia protagonizada por un oso despistado.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Combel Editorial edita Diez ardillitas en tapa dura, con fecha 2026-02-01. Son 32 páginas en castellano y es el único formato disponible, sin tapa blanda ni Kindle. Para Kael Tudor, la referencia física es ese volumen duro y corto de Combel Editorial.",
+      "modulo": "edad_y_formato",
+      "texto": "El cuento tiene 32 páginas ilustradas por Marc Boutavant, encuadernación en tapa dura y una edad recomendada de 3 a 5 años. La aparición de grupos de animales con cantidades decrecientes incorpora el aprendizaje numérico al desarrollo de la aventura.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "titulo",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "otros_papeles",
         "formatos_disponibles",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa y el jardín de Maisy, de Lucy Cousins, comparte público infantil con Diez ardillitas. Insectos: Volume 1 (¡Preparados, listos, corre!), de Teresa Bellón Muñoz, cambia las ardillitas por insectos y añade numeración de volumen.",
+      "texto": "No Es Mi Galleta comparte con Diez ardillitas la orientación humorística de los cuentos de Kael Tudor. En la aventura del oso y las ardillas, el componente cómico se combina con una secuencia numérica descendente construida mediante encuentros con diferentes animales.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411583053",
-        "isbn-9788411583404"
+        "isbn-9798225099541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd5593ec9348446c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7db2ce50f9688963",
+  "origen": "chatgpt-web"
 }

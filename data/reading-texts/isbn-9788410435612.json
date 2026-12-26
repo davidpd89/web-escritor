@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las verdades rotas, de Alessandro Robecchi, se sitúa en el ámbito del misterio y el thriller, con un título que introduce la idea de una verdad fragmentada. Su clasificación editorial como narrativa contemporánea añade una orientación literaria a esta propuesta de intriga.",
+      "texto": "Novela de intriga metacinematográfica para quien guste de espejos entre archivo y presente. Manlio Parrini prepara un filme sobre Augusto De Angelis cuando el asesinato de una vecina altera el rodaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Altamarea Ediciones publica Las verdades rotas: 44 (Narrativa) en tapa blanda, con 240 páginas en castellano. La edición de Alessandro Robecchi pertenece a la colección Narrativa, lleva el número 44 y está identificada con el ISBN 9788410435612.",
+      "modulo": "encaje_documentado",
+      "texto": "El paralelismo entre una muerte histórica sin resolver y un homicidio local sostiene estas 240 páginas traducidas por M. Guillén Calderón. Altamarea Ediciones plantea el caso como pulso sobre verdad y libertad.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "isbn13"
+        "traduccion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La variante Lüneburg: 45 (Narrativa), de Paolo Maurensig, comparte con Las verdades rotas: 44 (Narrativa) su pertenencia a la colección Narrativa y una formulación titular que sugiere un elemento por interpretar. La diferencia está en ese elemento: Alessandro Robecchi sitúa la verdad en el centro de su título, mientras Paolo Maurensig introduce una variante asociada a Lüneburg.",
+      "texto": "Al colgar la toga comparte el cruce entre investigación y dilema moral, pero gira hacia una justicia ya jubilada. Asesinato en la Toscana cambia la tensión mediática y el eco fascista por un enigma de entorno amable.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410435605"
+        "isbn-9791388263989",
+        "isbn-9788419235541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d8c2eea006163d3",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "472563b72f618562",
+  "origen": "gemini-web"
 }

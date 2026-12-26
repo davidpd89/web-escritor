@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y novela gráfica que siguen a Gege Akutami. El título lo identifica como el n.º 30, así que no es el punto de entrada para quien empieza la serie desde el principio.",
+      "texto": "El volumen treinta cierra Jujutsu Kaisen con el enfrentamiento decisivo entre Itadori y Sukuna. Interesa a lectores juveniles que han seguido la serie y quieren conocer la resolución de su conflicto principal. Itadori utiliza la expansión de su territorio para intentar separar a Sukuna del cuerpo de Fushiguro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Jujutsu kaisen 30, de Gege Akutami, solo consta en tapa blanda de Norma Editorial, sin opción en Kindle ni audiolibro entre los formatos disponibles. Sus 192 páginas forman un tomo en papel para leer en orden y colocar junto a Jujutsu kaisen 29, el volumen anterior que figura entre las lecturas afines. Para quien lee en móvil o escucha, esta edición no resuelve ese uso.",
+      "modulo": "encaje_documentado",
+      "texto": "La batalla final se concentra en el intento de liberar a Fushiguro de la presencia de Sukuna. Itadori recurre a una técnica de expansión territorial que le permite acercarse a su adversario. La lectura depende de los acontecimientos anteriores de Jujutsu Kaisen y desarrolla una resolución mediante combate sobrenatural, sin presentar un conflicto independiente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Jujutsu kaisen 29, de Gege Akutami, el número anterior según el título y con el mismo autor. También se acerca a Jujutsu kaisen modulo 01: 1, de Gege Akutami, aunque ese título lo identifica como el n.º 1 de otra línea.",
+      "texto": "Jujutsu kaisen 29 precede directamente a este desenlace y desarrolla el enfrentamiento en el que Sukuna recupera poder mediante el Destello Oscuro. Black Clover 19 también utiliza combates contra enemigos que poseen otros cuerpos, aunque pertenece a un universo diferente. Jujutsu kaisen 30 concentra la acción en el intento definitivo de Itadori de liberar a Fushiguro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788467975826",
-        "isbn-9788467985313"
+        "isbn-9788467944754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "823b8fc3898ef46c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6160c272fd7813b",
+  "origen": "copilot-web"
 }

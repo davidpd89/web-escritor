@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores juveniles desde 12 años que siguen Mentira en Verdad, segundo libro. Eric sale del correccional tras cuatro años y debe estudiar, trabajar y alejarse de su barrio.",
+      "texto": "Quienes hayan leído Mentira encontrarán en esta segunda entrega una continuación centrada en la reinserción social. Está orientada a lectores adolescentes interesados en las segundas oportunidades, la influencia del entorno y las dificultades para reconstruir una vida.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 13 años. El argumento incluye referencias al internamiento de menores, la delincuencia, la presión del entorno y los prejuicios sociales, además de plantear las limitaciones del apoyo sentimental ante problemas personales complejos.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Prejuicios sociales, entorno que empuja a delinquir y amor de Xenia como posible fuerza forman la reinserción. Continuar estudios y encontrar trabajo son pruebas concretas, no solo encierro pasado.",
+      "texto": "Recuperar la libertad no resuelve los problemas de Eric después de su estancia en un centro de menores. Sus aspiraciones académicas y laborales chocan con un entorno que dificulta su reinserción, mientras su vínculo con Xenia se enfrenta a nuevas exigencias.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lunes. Saga laberinto: 1 encierra a una chica en silencio de su habitación, en saga distinta. Verdad saca a Eric a sociedad cargada de prejuicios y pone a prueba estudios, trabajo y amor de Xenia.",
+      "texto": "Mentira introduce a Xenia a través de sus aspiraciones académicas y el deterioro de su rendimiento escolar. Verdad continúa la historia desde las dificultades de Eric para integrarse nuevamente en la sociedad, ampliando el conflicto hacia cuestiones laborales y sociales.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788468377865"
+        "isbn-9788468315775",
+        "isbn-9788468333151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d1fc3382f546b219",
-  "origen": "meta-web"
+  "fuente_hash": "cd71168a3503d5a0",
+  "origen": "chatgpt-web"
 }

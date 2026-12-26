@@ -4,32 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la Fantasía en Cómic y novela gráfica y ya conoce Atelier 04 OF Witch hat ED. Grimorio vol. 4 de Kamome Shirahama. Con 416 páginas en tapa blanda y edición de Milky Way Ediciones, pide haber leído los tomos anteriores y no encaja con quien busque una historia autoconclusiva.",
+      "texto": "Lectores de manga mágico que siguen atelier de Qifrey tras caos en prueba de Lealtad del Caballero. Sombreros de Ala fuerzan viaje al Gran Auditorio y presentación ante Beldarut. Qifrey recibe cuidados en Torre de Sanación.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es Tapa blanda, con 416 páginas, un volumen más grueso dentro de la serie que se guarda bien en estantería. Edición en castellano de Milky Way Ediciones publicada el 2026-08-27.",
+      "modulo": "encaje_documentado",
+      "texto": "Consecuencias graves del encuentro con Igueen y Sasaran llevan a Orugio y niñas ante uno de los Tres Grandes Sabios. Sede central de magos convierte aventura en rendición de cuentas. Peligro persiste tras marcha de intrusos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atelier 05 OF Witch hat ED. Grimorio vol 5 continúa justo después con la misma autora y el mismo mundo mágico, por lo que es la lectura siguiente. Atelier OF Witch hat special stories, de Kamome Shirahama, comparte autoría pero reúne relatos al margen de la numeración principal.",
+      "texto": "Atelier 05 OF Witch hat ED. Grimorio vol 5 continúa tras aviso de Beldarut y pasado de Qifrey conocido por Coco. Atelier OF Witch hat special stories reúne historias especiales con marcapáginas en primera edición. Aquí auditorio y sabio juzgan caos previo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388495229",
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2de736adbce3d64",
+  "encargo": 2,
+  "fuente_hash": "267e240a6b93f3d3",
   "origen": "meta-web"
 }

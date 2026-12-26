@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Skyshade se coloca en mitad de Lightlark, pues el título lo identifica como el n.º 3 en Sin límites. Alfaguara clasifica el libro de Alex Aster en fantasía, aventuras, ciencia ficción y novela juvenil.",
+      "texto": "Skyshade es el tercer libro de Lightlark y continúa la historia de Isla tras el enfrentamiento entre Oro y Grim. Se recomienda desde los 16 años a lectores de fantasía romántica con conflictos entre reinos. Isla debe interpretar una profecía y controlar un poder capaz tanto de destruir como de salvar a su pueblo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "496 páginas componen Skyshade (Lightlark 3) (Sin límites), de Alex Aster en Alfaguara con fecha 2025-10-09. Figura en tapa blanda y también en Kindle y audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, Skyshade presenta una guerra entre reinos, amenazas de destrucción colectiva y una protagonista sometida a decisiones extremas. Isla teme convertirse en la causa de la catástrofe que anuncia una profecía. La violencia fantástica y la presión emocional de sus relaciones con Oro y Grim sostienen la tensión.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La guerra entre Oro y Grim coincide con una amenaza profética que obliga a Isla a asumir su capacidad de destrucción. La protagonista debe proteger a su pueblo mientras sus sentimientos permanecen divididos. El conflicto combina responsabilidad política, poder mágico y decisiones afectivas que pueden alterar el futuro de los reinos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nightbane (Lightlark 2) (Sin límites) antecede a este n.º 3 en la secuencia de Alex Aster. Crowntide (Lightlark 4) (Sin límites) lo sucede con el número siguiente.",
+      "texto": "Skyshade enlaza con Crowntide, la siguiente entrega de Lightlark. Skyshade desarrolla la guerra entre Oro y Grim y el temor de Isla ante su poder destructivo; Crowntide continúa la amenaza con la aparición de Lark como adversaria directa. La rivalidad amorosa evoluciona hacia una colaboración necesaria para proteger los reinos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419191755",
-        "isbn-9788419507228",
-        "isbn-9791387741273"
+        "isbn-9791387741273",
+        "isbn-9788419191755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30ea82ab5bd372d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9824242ffec776cd",
+  "origen": "copilot-web"
 }

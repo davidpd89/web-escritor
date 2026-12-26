@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde aún respira tu nombre, de Javier Imaz Fandos, pertenece al ámbito de la poesía y la narrativa juvenil. Su título sitúa el recuerdo de una persona en el centro de la propuesta y la clasificación editorial combina ambas formas literarias, con un público juvenil como destinatario.",
+      "texto": "Con 16 años o más, quien lee poesía sobre un amor inconcluso encuentra aquí 52 poemas comentados. Javier Imaz Fandos ordena ese recorrido en ocho estaciones, del nacimiento del sentimiento a su integración en la memoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Donde aún respira tu nombre puede elegirse en tapa blanda o Kindle. La edición impresa de Npq Editores tiene 256 páginas en castellano y está identificada con el ISBN 9791388234170; Kindle figura como alternativa digital del mismo título de Javier Imaz Fandos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años marcan la edad recomendada para estos versos sobre ruptura y duelo. No hay consuelo rápido: la voz se detiene en los restos del amor y en lo que permanece cuando no llega a cumplirse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada poema lleva un comentario crítico del propio Javier Imaz Fandos, así que la lectura alterna verso y explicación. Las ocho estaciones avanzan desde la intensidad inicial hasta la trascendencia, sin cerrar con olvido.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lágrimas Errantes comparte autor con Donde aún respira tu nombre: ambos son títulos de Javier Imaz Fandos y utilizan imágenes vinculadas a la experiencia emocional. El primero coloca las lágrimas en el centro de su título, mientras que el segundo recurre a la permanencia de un nombre para expresar la huella de alguien.",
+      "texto": "Rosaleda & otros falsos hálitos también gira en torno a ausencia, memoria y paso del tiempo. Aquí, en cambio, los 52 poemas siguen una secuencia cerrada de ocho fases y cada uno incorpora su comentario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387715984"
+        "isbn-9789709575118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08bbe2c35cc73ecc",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0be568975198647d",
+  "origen": "meta-web"
 }

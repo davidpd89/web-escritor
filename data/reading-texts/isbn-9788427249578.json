@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las historias de risa y de los relatos cortos. Quien busque una novela larga con una sola trama seguida encontrará aquí piezas breves.",
+      "texto": "A partir de 7 años, niños que disfrutan con colegios imposibles y directores inesperados. Hay un gato director, ninjas de colores, robots sin luz y alumnos que diseñan videojuegos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se manejan bien en casa y en la mochila. El formato permite leer una historia suelta cada vez, sin obligación de seguir un orden.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada colegio plantea una ocurrencia distinta, del baloncesto con portería y el esquí sobre césped al tenis con bates de béisbol. Se puede entrar por el centro de ninjas de colores, el de robots sin luz o el de alumnos que diseñan videojuegos, sin seguir un orden único.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, sus 208 páginas reúnen varios colegios sin exigir seguir una única trama larga. El humor visual de las situaciones, como el tenis con bates de béisbol, facilita entradas breves.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos, de María Rubio, comparte el humor breve para leer en ratos cortos. Frente a Diario de Rowley: Historias Supergeniales de Miedo 2, de Jeff Kinney, se aparta del miedo y apuesta por la risa.",
+      "texto": "Los peores padres del mundo pone el foco en adultos desastrosos tras Los peores niños del mundo. Aquí el disparate está en los colegios enteros: deportes absurdos, ninjas y un director gato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256774",
-        "isbn-9798890989802"
+        "isbn-9791387809607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00991c038d7bae3d",
+  "encargo": 2,
+  "fuente_hash": "0912cf163cf9c216",
   "origen": "meta-web"
 }

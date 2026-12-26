@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curiosonautas. El universo y sus secretos, de Mar Gómez, encaja con lectores curiosos por el universo y sus secretos. Sus 136 páginas permiten leerlo por partes, y quien busque ficción encontrará aquí un libro de divulgación.",
+      "texto": "Desde los 10 años, los secretos del sistema solar interesan a lectores infantiles con curiosidad por la astronomía. Mar Gómez explica planetas extremos, lunas heladas y agujeros negros, además de presentar la Estación Espacial Internacional y el trabajo cotidiano de los astronautas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 136 páginas resultan fáciles de manejar y de llevar para consultar en casa o en clase. Es la única presentación disponible entre los formatos recogidos para este libro.",
+      "modulo": "edad_y_formato",
+      "texto": "Curiosonautas. El universo y sus secretos está recomendado desde los 10 años y tiene 136 páginas ilustradas. Los dibujos de Angel Trigo acompañan explicaciones sobre planetas, galaxias y exploración espacial, con una extensión que permite recorrer distintos asuntos astronómicos sin convertirse en un manual técnico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Curiosonautas. El planeta Tierra y sus fenómenos, de Mar Gómez, comparte autora y serie, y cambia el universo por la Tierra y sus fenómenos. El tictac climático: La transformación del planeta y el destino que nos espera (Divulgación), de Mar Gómez, también es de la misma autora, con un tema más centrado en el clima.",
+      "texto": "Curiosonautas. El planeta Tierra y sus fenómenos comparte el enfoque de divulgación infantil, pero se ocupa de procesos naturales terrestres. El universo y sus secretos amplía la mirada al sistema solar y la exploración espacial. Explorar el universo también presenta una guía general de astronomía para lectores curiosos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491225539",
-        "isbn-9791387775049"
+        "isbn-9788419043900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b4ce7f521c03203",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c847525d23bd3e54",
+  "origen": "copilot-web"
 }

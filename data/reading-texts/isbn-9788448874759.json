@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños curiosos por la Luna acompañan a Clic, Clara y su amigo IA Gepeto hasta el satélite. Carlos Pazos plantea cuánto se tarda en llegar, cómo se mueven los astronautas y si se podrá vivir allí.",
+      "texto": "Desde 4 años, orienta a criaturas curiosas por el espacio: Clic, Clara y la inteligencia artificial Gepeto plantean preguntas sobre trayectos lunares y vida fuera de la Tierra. Carlos Pazos arma el viaje como relato de consulta.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 4 años, sus 40 páginas en tapa dura encajan en lecturas breves con pausas para comentar datos. Los 788 gramos le dan porte de tomo ilustrado más que de cuaderno ligero.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Clic y Clara en la era de los dinosaurios mantiene a la pareja y la mezcla de aventura y ciencia de Carlos Pazos. Atlas de la noche cambia el viaje lunar por constelaciones e historias de las estrellas con póster.",
+      "texto": "Con Clic y Clara en la era de los dinosaurios comparte dúo y divulgación lúdica, pero traslada la exploración de la prehistoria a la órbita lunar. Frente a Basura, el tono es más narrativo que de alerta ambiental.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448874742",
-        "isbn-9788410318823"
+        "isbn-9788448874742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8100594c784bc885",
-  "origen": "meta-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "009b6a031356a3be",
+  "origen": "gemini-web"
 }

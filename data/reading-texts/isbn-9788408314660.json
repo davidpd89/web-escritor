@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien conoce Academia Unicornio por Netflix tiene aquí el cuento de Sophia y Estrella. Su vínculo mágico nace mientras Morticela amenaza Isla Unicornio en solo 32 páginas.",
+      "texto": "A partir de 6 años, reúne a seguidores de Academia Unicornio en torno al vínculo entre Sophia y Estrella. Planeta Junior publica 32 páginas en tapa dura y Kindle. Cuento breve centrado en proteger Isla Unicornio.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años encaja con sus 32 páginas en tapa dura y Kindle, en el nº 59 en Ficción fantástica mágica para niños el 26 de diciembre de 2026. Mide 18 por 1 por 12 cm y pesa 300 g. Lectura corta de un solo sentón.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. La invitación de Sophia convierte ese comienzo en novela oficial más extensa. Sophia encuentra su unicornio lo deja en cuento breve, centrado en descubrir el vínculo.",
+      "texto": "Con Academia Unicornio. Bajo la luna de las hadas comparte el cuento fantástico en Isla Unicornio, pero aquí el eje es el primer encuentro con Estrella frente a Morticela. Frente a Academia Unicornio. La guía mágica, privilegia trama sobre enciclopedia.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408314745"
+        "isbn-9788408314721",
+        "isbn-9788408323822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9edbf0a6c4ebdca8",
-  "origen": "meta-web"
+  "fuente_hash": "09e2acb50a667b87",
+  "origen": "gemini-web"
 }

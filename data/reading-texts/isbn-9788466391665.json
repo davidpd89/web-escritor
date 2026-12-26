@@ -4,21 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sapiens. De animales a dioses y Nexus forman un estuche de Yuval Noah Harari centrado en la historia humana y las redes de información. La combinación reúne una breve historia de la humanidad con otra que recorre las redes de información desde la Edad de Piedra hasta la IA, dentro del ensayo histórico y científico.",
+      "texto": "Doble volumen de bolsillo pensado para quien quiere leer en paralelo los orígenes de la especie y la historia de sus redes. Yuval Noah Harari figura traducido por Joandomènec Ros i Aragonès, con el nº 118 en Biología el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne la síntesis antropológica de Sapiens con el examen de flujos de datos y poder que plantea Nexus. Funciona como contraste directo entre biología colectiva y sistemas de coordinación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Harari (contiene: Sapiens | 21 lecciones para el siglo XXI | Homo Deus): La voz más influyente del siglo XXI (Best Seller | Ficción) también incluye Sapiens, de Yuval Noah Harari. Su selección añade 21 lecciones para el siglo XXI y Homo Deus, mientras que este estuche incorpora Nexus y su recorrido por las redes de información desde la Edad de Piedra hasta la IA.",
+      "texto": "Coincide con Estuche Harari (contiene: Sapiens | 21 lecciones para el siglo XXI | Homo Deus) en el formato de caja temática del mismo autor. Cambia el alcance al prescindir del bloque dedicado al presente inmediato y al futuro biotecnológico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466377355",
@@ -28,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5db86e056c79b56a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0c4ee2ef0273d805",
+  "origen": "gemini-web"
 }

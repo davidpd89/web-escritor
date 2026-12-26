@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesinos del arte / Art Assassins, de Mei Ivens, se sitúa en la ficción juvenil desde los 12 años, con presencia tanto en ficción literaria como en romántica. Sus 464 páginas y su inclusión editorial en narrativa contemporánea permiten identificarla como una novela juvenil extensa, aunque esos datos no permiten concretar el conflicto de sus personajes.",
+      "texto": "Lector recomendado: jóvenes desde 14 años que disfrutan rivalidad creativa entre escritora e ilustrador. Gen desprecia su novela comercial y choca con zeroarts, sarcástico e impulsivo. En videojuego, Zero ignora que su amigo jugador es Gen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de 14 años, con rivalidad, pantalla que separa y choque de caracteres reservado frente a impulsivo. La presión editorial por dinero y fama afecta a Gen. El secreto de identidad en videojuego añade tensión romántica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Romance juvenil de arte y edición: novela de nicho, ilustrador asignado por Vaud y amistad secreta en videojuego. Lo que une a Zero y Gen supera deseo de hacer arte. Rivalidad laboral y cercanía digital se contradicen.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "EPTYE: Escuela para trastornos y enfermedades 1 / The School for Disorders and Diseases 1 comparte con Asesinos del arte / Art Assassins la autoría de Mei Ivens y su presencia en el catálogo de narrativa juvenil. La diferencia documentada está en el planteamiento: EPTYE parte de un diagnóstico que condiciona la identidad de sus personajes, mientras que Asesinos del arte / Art Assassins figura también en la clasificación de romántica juvenil.",
+      "texto": "Jaque mate al amor también cruza rivales que se juegan el corazón, pero en ajedrez y competición. EPTYE: Escuela para trastornos y enfermedades 1 pone diagnóstico como nombre y supervivencia rebelde. Aquí crear personajes destapa identidad oculta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073881777"
+        "isbn-9786073881777",
+        "isbn-9791387739225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "155ff64dd36701bf",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cf96f5f732a9b7d5",
+  "origen": "meta-web"
 }

@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los estudiantes de ESO y Bachillerato que buscan una tragedia de Federico García Lorca cuentan con esta versión destinada a su etapa educativa. Editorial Letra Minúscula presenta el clásico teatral en 94 páginas.",
+      "texto": "La casa de Bernarda Alba interesa a estudiantes de ESO y Bachillerato que trabajan el teatro trágico. La acción transcurre en una familia rural española sometida a la autoridad de Bernarda. El conflicto entre sus hijas y las normas sociales permite estudiar la represión, el poder doméstico y la libertad femenina.",
       "evidencias": [
         "titulo",
-        "autores",
-        "genero_amazon",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La casa de Bernarda Alba: La edición más barata para colegios y universidades ofrece otra presentación de la misma tragedia con finalidad educativa. Ambas se diferencian por el público señalado en sus títulos: esta concreta las etapas de ESO y Bachillerato, mientras que la alternativa menciona también el ámbito universitario.",
+      "modulo": "encaje_documentado",
+      "texto": "Bernarda Alba impone su autoridad sobre unas hijas que viven sometidas a las reglas del hogar. La tragedia surge del enfrentamiento entre los deseos individuales y las convenciones de la España rural de principios del siglo XX. Los secretos familiares y la falta de autonomía intensifican una convivencia marcada por el control.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Más de 100 notas y un prólogo acompañan esta versión de La casa de Bernarda Alba preparada para ESO y Bachillerato. Azucena Castro figura como colaboradora. Las explicaciones permiten trabajar el contexto rural, las convenciones sociales y los conflictos de autoridad que sostienen la tragedia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bodas de sangre comparte con La casa de Bernarda Alba la tensión entre el deseo personal y las normas sociales, pero desarrolla su tragedia alrededor de la pasión, el honor y la venganza. La zapatera prodigiosa introduce un tratamiento más cómico de los conflictos sentimentales. Aquí domina la autoridad familiar y sus consecuencias.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798255119790",
-        "isbn-9788421825488",
-        "isbn-9788437622453"
+        "isbn-9788419360076",
+        "isbn-9788419237767",
+        "isbn-9798255119790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d857a6272fe6e94c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b1ecb8731a220693",
+  "origen": "copilot-web"
 }

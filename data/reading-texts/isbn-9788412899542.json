@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de historia que quieren una visión completa de la Segunda Guerra Mundial con Antony Beevor y 1232 páginas. No encaja con quien busca lecturas breves o infantiles, porque la edición de Editorial Pasado y Presente es ensayo histórico extenso.",
+      "texto": "A partir de 17 años, resulta apropiado para lectores que buscan estudiar la Segunda Guerra Mundial en toda su extensión. Beevor examina los distintos frentes militares, sus antecedentes y sus consecuencias. Sus 1232 páginas permiten una aproximación amplia, más adecuada para una lectura sostenida que para una consulta introductoria breve.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda de Editorial Pasado y Presente con 1232 páginas en castellano. La rústica, pese al volumen, permite manejo y anotación para estudio prolongado.",
+      "modulo": "esta_edicion",
+      "texto": "La duodécima edición incorpora un prólogo nuevo de Antony Beevor preparado para el 80 aniversario del final de la Segunda Guerra Mundial. Se presenta en tapa blanda y mantiene una extensión de 1232 páginas. La actualización conmemorativa del texto introductorio constituye su rasgo editorial distintivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "titulo",
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra ofrece una perspectiva global de la Segunda Guerra Mundial, sin limitarse a una campaña o escenario concreto. Examina las causas del enfrentamiento, el desarrollo de sus batallas y las consecuencias posteriores. Su planteamiento busca relacionar los distintos frentes para explicar la dimensión internacional del conflicto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mantiene autoría con El Día D (Biblioteca Antony Beevor), de Antony Beevor, y amplía el foco temporal. Respecto a La segunda guerra mundial. Una historia gráfica, de Antony Beevor, este volumen ofrece 1232 páginas en prosa frente al formato ilustrado.",
+      "texto": "Stalingrado profundiza en una batalla decisiva del conflicto, mientras que El Día D se concentra en Normandía. La segunda guerra mundial reúne esas dimensiones militares dentro de una historia de alcance global. La segunda guerra mundial. Una historia gráfica ofrece otra forma de aproximarse al mismo periodo mediante recursos visuales.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788412138375",
+        "isbn-9788484327059",
         "isbn-9788408105947",
-        "isbn-9788412138375"
+        "isbn-9788498928433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1888f32273d35678",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8399eee706f7428c",
+  "origen": "copilot-web"
 }

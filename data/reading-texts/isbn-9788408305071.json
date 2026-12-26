@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cornelia Funke aparece aquí en Clásicos Destino, colección de Destino Infantil & Juvenil, con una novela juvenil de fantasía y aventuras. El señor de los ladrones (Clásicos Destino) alcanza 408 páginas, extensión de novela larga para ese público. La edición en castellano está fechada el 2025-06-04.",
+      "texto": "Desde los 12 años, quien busca aventura en Venecia puede seguir a Prosper y Bonifazius huyendo de su tía. Cornelia Funke los refugia en la banda del Señor de los Ladrones en 408 páginas. Roberto Falcó Miramontes traduce misterio y sombras venecianas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "traduccion",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Destino Infantil & Juvenil encuaderna en tapa dura las 408 páginas de esta salida del 2025-06-04. Kindle consta como alternativa digital en castellano. No figura tapa blanda entre las presentaciones de El señor de los ladrones (Clásicos Destino).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, orfandad, amenaza de separar hermanos y una tía cruel abren la huida. Prosper y Bonifazius se refugian con niños ladrones en Venecia. Isla oculta y obra mágica añaden peligro sin salir de aventura juvenil.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un encargo inesperado rompe la banda y conduce a una isla oculta en la laguna. Una obra de arte con poderes mágicos cambia refugio infantil en secreto mayor. Venecia de sombras mezcla aventura clásica, misterio y acción.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Nueva edición en Clásicos Destino, en tapa dura de Destino Infantil & Juvenil. Roberto Falcó Miramontes firma la traducción de 408 páginas recomendadas desde los 12 años. Prosper y Bonifazius huyen a Venecia en esta presentación renovada.",
+      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
+        "formatos_disponibles",
         "editorial",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corazón de tinta (Mundo de tinta 1) (Best Seller | Ficción) abre una serie numerada de Cornelia Funke. El señor de los ladrones (Clásicos Destino) se presenta en la colección Clásicos Destino, sin número de serie en el título.",
+      "texto": "Corazón de tinta da vida a personajes cuando Mo lee en voz alta ante Meggie. El señor de los ladrones esconde poder mágico en una obra de arte de una isla veneciana. Magia leída en libros frente a magia guardada en objeto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466390613"
@@ -42,6 +56,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d173bea741e7824",
+  "encargo": 2,
+  "fuente_hash": "d787e08905ce7485",
   "origen": "meta-web"
 }

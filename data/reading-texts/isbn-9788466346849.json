@@ -4,52 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los clásicos literarios y las historias de aventuras de extensión reducida. Sus 160 páginas permiten acercarse a la narrativa de Ernest Hemingway sin abordar una novela extensa, aunque ofrece una experiencia distinta de la lectura de aventuras infantiles.",
+      "texto": "Quien quiere el clásico en 160 páginas y varios formatos, incluido audiolibro, seguirá al viejo pescador cubano abandonado por la suerte. Su batalla sin tregua con un pez gigantesco ocupa las aguas del golfo.",
       "evidencias": [
-        "autores",
-        "categorias",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta una edición especial conmemorativa en tapa dura, publicada en 2018. El volumen contiene 160 páginas en castellano y combina una extensión reducida con una encuadernación pensada para conservar el ejemplar.",
+      "texto": "Edición especial en tapa dura de Penguin Bolsillo con traducción de Miguel Temprano García. Recuerda que se escribió en 1952 por encargo de la revista Life y obtuvo el Premio Pulitzer en 1953.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura resulta adecuada para conservar el clásico en una biblioteca personal, regalarlo o releerlo. Sus 160 páginas limitan el volumen físico del ejemplar pese a contar con una encuadernación más rígida que la habitual en los libros de bolsillo.",
-      "evidencias": [
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viejo y el mar (edición escolar) (Contemporánea | Narrativa) ofrece la misma obra con una presentación orientada al ámbito educativo, frente al carácter conmemorativo de esta edición. Gato bajo la lluvia y otros cuentos (Láurea) permite explorar la narrativa de Ernest Hemingway mediante relatos independientes en lugar de una única historia.",
+      "texto": "Por quién doblan las campanas amplía amor y muerte a la Guerra Civil y un puente. The Old Man The Sea ofrece la lucha marina en 72 páginas; esta edición suma traducción señalada y tapa dura conmemorativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788499089980",
-        "isbn-9788426434791"
+        "isbn-9788426410832",
+        "isbn-9789361901782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "414d4bb9da638b6c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "81c62e1b489ddca9",
+  "origen": "meta-web"
 }

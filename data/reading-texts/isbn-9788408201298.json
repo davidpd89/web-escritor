@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, recomendado para lectores juveniles de romance con duelo y terapia. Adam sueña con desaparecer porque Ella ya no está y April hornea galletas para el grupo del señor Campbell.",
+      "texto": "Adecuado para lectores juveniles que buscan romances con carga melancólica y metáforas de duelo. Adam y April comparten un vínculo marcado por la ausencia y el grupo del señor Campbell.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años encaja por su enfoque contenido, aunque trata ideas de desaparición y pérdida afectiva. El tono lírico amortigua la dureza del duelo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Romance juvenil de duelo: Adam sueña con desaparecer desde que Ella ya no está y April vive como en un sueño, horneando galletas para el grupo de terapia del señor Campbell. Otto crea música con una lata mientras ambos, corazón de piedra y don de romper corazones, intentan matar monstruos de la mano.",
+      "texto": "Contrapone la apatía de quien desea borrarse con la costumbre de soñar despierta en 272 páginas. La prosa busca complicidad íntima antes que peripecia externa.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hija de la tierra cambia terapia y galletas por trilogía de fantasía romántica en Cathalian. Cuando despierten las flores mantiene emoción de Andrea Longarela sin hermano Otto ni lata musical.",
+      "texto": "La chica que lanzaba versos al aire conserva el lirismo juvenil de Andrea Longarela con otro conflicto central. El faro de los amores dormidos ofrece una ambientación veraniega más luminosa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419507402",
-        "isbn-9788408320197"
+        "isbn-9788408287599",
+        "isbn-9788418050527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f2eca36c1217f941",
-  "origen": "meta-web"
+  "fuente_hash": "41910c185ddea4cf",
+  "origen": "gemini-web"
 }

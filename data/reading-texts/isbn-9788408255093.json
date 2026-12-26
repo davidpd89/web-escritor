@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores que quieren ver a Holmes y Watson recién instalados en el 221 B de Baker Street. Watson descubre las excentricidades de Holmes mientras el cadáver de Enoch Drebber y un segundo asesinato desorientan a Scotland Yard en 192 páginas.",
+      "texto": "El primer caso compartido por Holmes y Watson constituye una entrada adecuada para lectores nuevos del detective. La novela presenta su convivencia en Baker Street y una investigación que desconcierta a la policía. El misterio conecta varios asesinatos y obliga a reconstruir acontecimientos ocurridos mucho antes.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El hallazgo de un cadáver en una vivienda vacía inicia una investigación llena de interpretaciones equivocadas. Otro asesinato aumenta la dificultad del caso. Holmes y Watson descubren que la explicación exige remontarse a sucesos anteriores ocurridos en Salt Lake City.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El perro de los Baskerville ofrece una aventura posterior y muy popular, ya con la pareja consolidada. Estudio en escarlata vuelve a los inicios en Baker Street y obliga a remontarse a asesinatos de treinta años atrás en la ciudad mormona de Salt Lake City.",
+      "texto": "El perro de los Baskerville también enfrenta a Holmes con una muerte desconcertante, pero añade una amenaza asociada a una maldición familiar. El valle del terror introduce un misterio mediante un mensaje cifrado. Estudio en escarlata se centra en el nacimiento de la colaboración entre Holmes y Watson y en un crimen vinculado al pasado.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491055389"
+        "isbn-9788491055389",
+        "isbn-9781836472636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "21473a6163721e5c",
-  "origen": "meta-web"
+  "fuente_hash": "36ce33c85a6df4e5",
+  "origen": "copilot-web"
 }

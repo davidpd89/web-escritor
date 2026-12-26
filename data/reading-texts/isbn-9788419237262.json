@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poeta en nueva york responde al interés por la producción poética de Federico García Lorca. El volumen de Editorial Letra Minúscula presenta esta obra individual en 146 páginas, con una clasificación editorial vinculada también al ensayo.",
+      "texto": "La representación poética de Nueva York interesa a lectores que estudian la modernidad urbana en Federico García Lorca. Los versos muestran una ciudad donde conviven belleza y desigualdad. El prólogo y las anotaciones permiten relacionar esas imágenes con las circunstancias históricas y personales del poeta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nueva York aparece como un espacio de contrastes sociales y experiencias emocionales intensas. Federico García Lorca utiliza sus versos para interpretar la ciudad y las diferencias que observa en ella. La lectura combina imágenes urbanas con una mirada personal sobre la belleza y la desigualdad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las notas explicativas permiten interpretar las imágenes de Poeta en Nueva York, mientras que el prólogo aporta contexto histórico y biográfico. El volumen también anuncia una nueva traducción y cuenta con la colaboración de José Luis Segovia Torres. Estos materiales acompañan la lectura de los poemas y su comentario literario.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poema del cante jondo: Edición con prólogo y notas comparte con Poeta en nueva york la lectura de un título poético individual, pero incorpora material explicativo. Lorca, puño y letra: Antología poética con dibujos y páginas manuscritas del autor amplía el acercamiento a su poesía mediante una selección acompañada de documentos gráficos.",
+      "texto": "Poema del cante jondo también expresa el sufrimiento mediante imágenes poéticas, pero se apoya en el flamenco y la tradición popular. Sonetos del amor oscuro y Diván del Tamarit concentra su atención en el deseo amoroso. Poeta en Nueva York sitúa los conflictos emocionales dentro de una ciudad marcada por desigualdades.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410903425",
-        "isbn-9798147437902"
+        "isbn-9788466396943",
+        "isbn-9791370094171",
+        "isbn-9788410903425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27f01c3466d1c3bf",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "7fecb894b02a0193",
+  "origen": "copilot-web"
 }

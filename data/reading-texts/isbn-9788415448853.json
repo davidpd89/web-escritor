@@ -1,42 +1,40 @@
 {
   "id": "isbn-9788415448853",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomás García Yebra firma Un padre transgresor, un texto teatral breve centrado en la figura del padre que anuncia el título. Sus 80 páginas lo sitúan entre las piezas que se leen de una sentada y también sirven para estudiar cómo se construye un personaje en escena.",
+      "texto": "Comedia breve de 80 páginas centrada en el choque verbal en casa, indicada para aficionados al teatro de réplica rápida. Funciona en tapa blanda para lecturas de ensayo o reparto reducido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un padre cínico y su hija adolescente miden afectos, autoridad y normas sociales en una comedia de 80 páginas. El choque se apoya en réplicas sarcásticas que ponen a prueba los límites de la convivencia.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones JC publica Un padre transgresor en tapa blanda, con 80 páginas en castellano. No consta otra encuadernación ni versión digital en los formatos disponibles, así que la elección se reduce a ese volumen impreso.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Blanco Temblor, de Carola García López, también teatro contemporáneo en un solo título, Un padre transgresor pone el foco en un padre concreto. Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) reúne en cambio comedias de varios ingenios en edición crítica, con una distancia histórica y editorial clara.",
+      "texto": "Frente a La casa de Bernarda Alba, rebaja la tragedia coral a un duelo íntimo con humor sarcástico. Con Bodas de sangre comparte el peso de la norma social, pero sin destino fatalista.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490447765",
-        "isbn-9798350718300"
+        "isbn-9788437622453",
+        "isbn-9788437605609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2e9913c181cba51",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8a3f136267d8195b",
+  "origen": "gemini-web"
 }

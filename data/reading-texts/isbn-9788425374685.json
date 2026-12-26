@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la Trilogía de Unter de Mia Faraday y quiere leer su tercera entrega en castellano. No encaja con quien busque empezar la historia aquí, porque el título lo identifica como el n.º 3.",
+      "texto": "El cierre de la trilogía de Unter se dirige a lectores que han seguido las aventuras anteriores de Nova y Adrien. Resulta especialmente adecuado para aficionados a la ciencia ficción distópica que disfrutan de conflictos políticos entrelazados con vínculos sentimentales amenazados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se leen sus 408 páginas como una novela de Grijalbo para llevar y marcar. En Kindle se lleva entero en el móvil y ocupa menos sitio para continuar la trilogía fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de Nova a una torre reservada a los privilegiados transforma la supervivencia en una misión de infiltración política. El rescate de Adrien adquiere una dificultad adicional porque ha perdido sus recuerdos y considera enemiga a quien intenta liberarlo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Pruebas de Unter (Trilogía de Unter 1) (Ficción), de Mia Faraday, es el punto de entrada a la misma trilogía y comparte autora y planteamiento. Las Pruebas de Unter: Exodus (Trilogía de Unter 3) (Ficción) continúa esa historia, así que conviene leer primero la primera entrega para seguir el orden.",
+      "texto": "Las Pruebas de Unter: Inferno sitúa a Nova y Adrien en una búsqueda destinada a liberar personas atrapadas. Exodus continúa esa lucha contra el sistema desde un escenario diferente, introduciendo la corte de la Gobernadora y un conflicto marcado por la pérdida de memoria.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425373749",
-        "isbn-9788425373220"
+        "isbn-9788425373220",
+        "isbn-9788425373749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d5badd342873385",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2c2995c102f23d31",
+  "origen": "chatgpt-web"
 }

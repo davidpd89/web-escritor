@@ -4,51 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rebecca Robinson firma el volumen identificado como 2 dentro de BestiesBooks. El título lo identifica como el n.º 2, así que el orden de lectura importa antes de empezar. Ediciones Martínez Roca lo ofrece en tapa dura con cantos tintados y 488 páginas.",
+      "texto": "Quien terminó la primera parte de Dark Inheritance Trilogy sigue aquí a Vaasa separada de Reid. Ozik la controla en Asterya mientras Reid valora infiltrarse para traerla de vuelta.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, por la guerra, el cautiverio con cadenas y la anulación forzosa de Vaasa. El matrimonio impuesto y las intrigas de Ozik mantienen una tensión política y romántica constante.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vaasa pasa de soberana a pieza de Ozik en Asterya, y Reid abandona la diplomacia en Icruria. La lectura alterna ese encierro político con el intento de reencuentro en un continente en guerra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados y BestiesBooks son las dos marcas de esta presentación de Ediciones Martínez Roca. El malvado y la maldita, de Rebecca Robinson, encabeza esa edición identificada como 2. La tapa es dura y el volumen alcanza 488 páginas.",
+      "texto": "Los cantos tintados distinguen esta presentación en tapa dura de la segunda parte. La traducción de Pilar de la Peña Minguell traslada el romantasy de Rebecca Robinson con Vaasa, Reid y Ozik.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "488 páginas en tapa dura publica Ediciones Martínez Roca como único formato de El malvado y la maldita. Los cantos tintados forman parte de esa misma edición de BestiesBooks. No consta tapa blanda, Kindle ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción) comparte el número 2 y los cantos tintados. Cambian la autora, Rachel Schneider frente a Rebecca Robinson, y la colección BestiesBooks.",
+      "texto": "El espacio entre nosotros también mezcla enemies to lovers y magia, con tono gótico y slow burn. Aquí la pareja ya está casada y separada, y pesa más la lucha por el trono de Asterya.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408322832"
+        "isbn-9788445021927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a18a0b03b91d6de",
+  "encargo": 2,
+  "fuente_hash": "08c68f2d03a1e9fe",
   "origen": "meta-web"
 }

@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un pájaro quemado vivo (NARRATIVA), de Agustín Gómez Arcos, encaja con quien sigue la narrativa contemporánea del autor en ediciones de 368 páginas. No encaja con quien busque teatro o poesía, porque su registro es novela.",
+      "texto": "Quienes toleren la sátira feroz sobre la memoria doméstica de la guerra encontrarán en 368 páginas un encierro obsesivo. Agustín Gómez Arcos sitúa en tapa blanda el ritual de Paula Pinzón Martín con redacción de Adoración Elvira Rodríguez.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La versión disponible es tapa blanda de 368 páginas. Ese formato permite avanzar por capítulos sin peso excesivo y conservarlo en biblioteca personal. Editorial Cabaret Voltaire lo publica en castellano así.",
+      "modulo": "encaje_documentado",
+      "texto": "Un piso convertido en altar y trinchera sostiene el culto de una hija a su madre muerta y a una victoria bélica. La premisa enfrenta el delirio privado con los hechos. El conflicto es una ceremonia de autolesión simbólica.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El cordero carnívoro (NARRATIVA), de Agustín Gómez Arcos, Un pájaro quemado vivo (NARRATIVA) mantiene autor y sello Editorial Cabaret Voltaire. Un pájaro quemado vivo (NARRATIVA) consta de 368 páginas y es de 2019, mientras el otro es otro título del mismo ciclo con diferente planteamiento argumental.",
+      "texto": "El niño pan observa la posguerra desde el hambre infantil en un pueblo, mientras aquí el combate ocurre en un interior claustrofóbico. El cordero carnívoro despliega una biografía familiar de veinticinco años.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788493868932",
         "isbn-9788494218576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba3e911c32271fc6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7daa0a431217065b",
+  "origen": "gemini-web"
 }

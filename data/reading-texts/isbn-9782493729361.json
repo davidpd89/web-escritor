@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere un texto breve de Alberto López Sanjurjo vinculado en el título a Gustave Flaubert, en 70 páginas. No encaja con quien espera seguir un tomo largo o una serie numerada.",
+      "texto": "Félicité recibe la noticia de la muerte de su sobrino y debe afrontar el duelo dentro de una casa donde trabaja. Interesa a lectores de relatos clásicos sobre desigualdad y sufrimiento íntimo. La escena muestra cómo su analfabetismo la obliga a depender de la señora Aubain incluso para conocer una desgracia familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de ALS, las 70 páginas de Un alma sencilla: Gustave Flaubert se llevan en un bolso pequeño y se leen en casa sin el peso de una novela extensa. El papel viene bien para prestarlo, releer un pasaje marcado o colocarlo junto a otros volúmenes breves de Alberto López Sanjurjo. Al constar solo en ese formato, no hay opción de consultarlo en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Liébard entrega una carta que Félicité no puede leer, por lo que la señora Aubain debe comunicarle la muerte de su sobrino. La reacción de la protagonista combina abatimiento y la necesidad de continuar con sus tareas domésticas. El relato contrapone una pérdida personal con la rutina laboral y las diferencias sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El alma de la casa: Théophile Gautier comparte autor y el recurso de nombrar a otra figura en el título, aunque cambia esa referencia. Doña Gertrudis: Tomo III se aparta porque se anuncia como tomo y pone otro nombre al frente.",
+      "texto": "El alma de la casa también reflexiona sobre experiencias afectivas y pérdida de la inocencia, pero adopta un tono más contemplativo. Un alma sencilla concentra el dolor en una escena doméstica marcada por el analfabetismo y la muerte familiar. Doña Gertrudis comparte la atención a las jerarquías sociales, aunque desarrolla una crítica de la respetabilidad provincial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9782493729415",
-        "isbn-9782493729354"
+        "isbn-9782493729354",
+        "isbn-9782493729415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d67fa285f61b9ce",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6c22ac7b4253fcd4",
+  "origen": "copilot-web"
 }

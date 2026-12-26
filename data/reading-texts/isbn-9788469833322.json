@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para jóvenes que entran en Stoker con adaptación breve de 192 páginas. Jonathan Harker viaja a Transilvania por asuntos de un noble rumano y termina prisionero del conde.",
+      "texto": "Desde los 12 años, quien entra en Drácula adaptado puede acompañar a Jonathan Harker prisionero en Transilvania. Vicente Muñoz Puelles adapta a Bram Stoker y Javier Olivares ilustra 192 páginas. Los planes del conde para extenderse desde Londres mantienen el suspense.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años se propone un noble rumano que encierra a Harker y planea extender su poder desde Londres. La atmósfera tensa de suspense y la naturaleza terrible del captor pueden inquietar. La adaptación conserva matices sin extensión de novela adulta.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Suspense de descubrimiento gradual: Harker entiende la naturaleza de su captor y sus planes desde Londres. Conserva matices y atmósfera tensa en extensión pensada para lector juvenil.",
+      "texto": "Un agente inmobiliario viaja por negocios y descubre poco a poco que es prisionero del conde. El encierro en Transilvania convierte trámites en amenaza mientras Londres aparece como destino del poder. Saber qué es Drácula llega antes que poder escapar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Drácula en versión completa narra traslado a Inglaterra y propagación de la maldición sin recorte juvenil. Cuentos góticos ofrece relatos de varios clásicos; esta adaptación sigue a Harker como hilo único.",
+      "texto": "Cuentos góticos cambia de autor entre Mary Shelley, Edgar Allan Poe y Bram Stoker en textos breves. Drácula adaptado por Vicente Muñoz Puelles sigue solo a Harker prisionero, ilustrado por Javier Olivares. Una antología salta de miedo y la adaptación sostiene uno.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ],
       "enlaces": [
         "isbn-9788414073575"
@@ -33,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e3dcc4fc4a427da0",
+  "fuente_hash": "340f0674bcf710de",
   "origen": "meta-web"
 }

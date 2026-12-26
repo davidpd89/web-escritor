@@ -1,40 +1,39 @@
 {
   "id": "isbn-9788498736083",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Sierra de Guadarrama y su fauna venenosa son el objeto de esta guía de Fernando Gómez Velasco, Paloma Troya Santamaría y Elvia Gómez Troya. Está clasificada como juvenil y de tiempo libre, para quien recorre esa sierra.",
+      "texto": "La fauna potencialmente peligrosa de la Sierra de Guadarrama interesa a excursionistas y naturalistas desde los 12 años. Las descripciones y los indicios de presencia permiten reconocer animales que pueden representar riesgos durante las salidas al entorno natural.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda forman la edición de Ediciones la Libreria en castellano. Es el único formato disponible, sin Kindle ni audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El mimetismo batesiano y las semejanzas entre especies inofensivas y peligrosas ayudan a comprender errores habituales de identificación. La guía distingue además los riesgos asociados al veneno de aquellos relacionados con la transmisión de enfermedades o las reacciones adversas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madrid qué hacer cuando no sabes qué hacer comparte el interés por planes y salidas, pero centrado en Madrid. Guía de fauna venenosa de la Sierra de Guadarrama se limita a identificar fauna venenosa en esa sierra.",
+      "texto": "Las aves de nuestros jardines, ciudades y pueblos comparte el interés por conocer la fauna presente en entornos accesibles. La Guía de fauna venenosa de la Sierra de Guadarrama añade una finalidad preventiva, centrada en reconocer riesgos y conocer pautas de actuación ante determinados animales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498735970"
+        "isbn-9791387881269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9434006c8ed01e89",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a053d843d6b9b06c",
+  "origen": "chatgpt-web"
 }

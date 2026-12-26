@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años, Fabiana quiere entrar en un concurso televisivo de baile y la carta del programa le exige formar grupo. Reúne a cinco bailarines, cada uno con un estilo distinto, para montar una coreografía común.",
+      "texto": "Desde los 6 años, los niños interesados en el baile pueden comenzar Universal Dance con una competición televisiva. Fabiana necesita formar un grupo cuyos integrantes practican cinco estilos diferentes. La aventura relaciona el aprendizaje de una coreografía con la cooperación y las diferencias entre compañeros.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Las 120 páginas corresponden al primer libro de Universal Dance y están recomendadas desde los 6 años. Las ilustraciones de Carolina Roda acompañan una historia sobre preparación de coreografías y amistad. La colección presenta el baile mediante una aventura narrativa, no como un manual técnico.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Universal Dance 02 - La escuela de baile continúa con el grupo ya formado y un nuevo reto escolar. La Escuela del Circo 01 cambia la coreografía por solapas y circo, también para primeros lectores.",
+      "texto": "Universal Dance 02 - La escuela de baile continúa las experiencias del grupo dentro de una academia. El gran concurso presenta su formación inicial y el problema de combinar distintos estilos para competir. El estuche Universal Dance reúne ambas etapas para leerlas consecutivamente.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387948290",
-        "isbn-9791387948313"
+        "isbn-9791387948399",
+        "isbn-9791387948290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e79184fd1cb05f5a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "669be8f5ee1396e9",
+  "origen": "copilot-web"
 }

@@ -1,48 +1,39 @@
 {
   "id": "isbn-9791399242935",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canciones de una perdida, de Ada Christen, es poesía en 96 páginas publicadas por Ápeiron Ediciones. El título une canciones y una perdida, sin anunciar un lugar, una época ni una colección en la cubierta.",
+      "texto": "La poesía del desencanto social puede atraer a lectores interesados en la expresión de conflictos interiores. Los versos de Ada Christen contraponen el deseo de elevarse a la experiencia de vivir rodeada de comportamientos que desprecia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ada Christen publica Canciones de una perdida con Ápeiron Ediciones el 2026-09-05, en tapa blanda, en castellano y con 96 páginas de poesía. Ese volumen impreso de 96 páginas es el único formato disponible, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Las alas lastradas por piedras condensan una imagen de aspiración frustrada. El contraste entre la altura deseada y la vulgaridad a la que regresa la voz poética expresa mediante una metáfora física el peso de su malestar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canciones de inocencia y de experiencia (Letras Universales) comparte las canciones en el título, de William Blake. Versos desde Theresienstadt sitúa los versos en Theresienstadt, un lugar concreto que el título de Ada Christen no menciona.",
+      "texto": "Cuerpo y alma comparte la exploración poética de una tensión entre lo material y lo espiritual. José Balaguer la vincula con la experiencia amorosa, mientras que los versos de Ada Christen expresan el conflicto entre las aspiraciones personales y un entorno humano hostil.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437650487",
-        "isbn-9791399308310"
+        "isbn-9791399231694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1066bd42f9b24404",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4454a711ced41002",
+  "origen": "chatgpt-web"
 }

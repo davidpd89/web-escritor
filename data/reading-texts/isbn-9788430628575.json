@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Óscar Teixidó pregunta en Pensamiento mediocre: Qué es la mala filosofía y cómo prevenirla qué define la mala filosofía. El subtítulo añade cómo prevenirla, eje práctico del ensayo.",
+      "texto": "Resulta útil a lectores de ensayo que deseen detectar imposturas argumentativas y oscurantismo disfrazado de profundidad. Óscar Teixidó defiende la coherencia conceptual en 256 páginas accesibles.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Taurus publica Pensamiento mediocre: Qué es la mala filosofía y cómo prevenirla en tapa blanda, con 256 páginas en castellano. Kindle consta como alternativa digital; no aparece audiolibro.",
+      "modulo": "esta_edicion",
+      "texto": "Publicada en tapa blanda por Taurus, reúne el texto con un prólogo de Javier Pérez Jara. Esa puerta de entrada sitúa el debate sobre la exigencia intelectual antes de pasar al catálogo de falacias.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Compara la ligereza doctrinal con el rigor exigido a las ciencias mediante fábulas, anécdotas, analogías y esquemas. El enfoque es pedagógico y combativo, orientado a distinguir argumento sólido de retórica vacía.",
+      "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Infocracia: La digitalización y la crisis de la democracia (Pensamiento), de Byung-Chul Han, pone el acento en la digitalización. Óscar Teixidó, en cambio, nombra la mala filosofía como problema central.",
+      "texto": "Conecta con Filosofía del conocimiento para principiantes en el escrutinio de certezas fáciles, aunque aquí pesa más la anatomía del fraude discursivo que el manual introductorio. Frente a Lógica del sentido, renuncia al virtuosismo especulativo para exigir criterios de comprobación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430624898"
+        "isbn-9783697106019",
+        "isbn-9788408325840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a36d09d5c26659da",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e5668c8b713526ff",
+  "origen": "gemini-web"
 }

@@ -1,46 +1,37 @@
 {
   "id": "isbn-9791370117146",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vademecum | CONCURSAL: Vademecum práctico concursal 2026 está orientado a profesionales y estudiantes de derecho interesados en materia concursal. Editorial Colex S.L. firma esta obra de consulta jurídica centrada en ese ámbito. Su título identifica expresamente la edición 2026.",
+      "texto": "Concursalistas que aplican las reformas de la Ley 16/2022 y la Ley Orgánica 1/2025 tienen el Texto Refundido desglosado. El procedimiento especial para microempresas recibe atención específica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vademecum | CONCURSAL: Vademecum práctico concursal 2026 tiene 616 páginas en tapa blanda. Colex publica esta edición de Editorial Colex S.L. en castellano, con fecha editorial de 2026-01-01. La extensión corresponde al volumen práctico dedicado al derecho concursal.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Segunda oportunidad, resoluciones judiciales y esquemas prácticos vertebran la explicación. Son 616 páginas centradas en cómo se tramita el concurso tras las reformas recientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vademecum | ADMINISTRATIVO: Vademecum práctico administrativo 2026 comparte con Vademecum | CONCURSAL: Vademecum práctico concursal 2026 su carácter de obra jurídica práctica y su identificación temporal. La diferencia está en la especialidad: el primero se centra en derecho administrativo, mientras que el volumen de Editorial Colex S.L. está dedicado a la materia concursal.",
+      "texto": "Vademecum | LABORAL cubre contrato, despido y prestaciones en el mismo formato práctico 2026. Vademecum | CONCURSAL lo aplica a microempresas, segunda oportunidad y esquemas del procedimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370118808"
+        "isbn-9791370117467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2e466bd7998438b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "34e47cd5b23aac71",
+  "origen": "meta-web"
 }

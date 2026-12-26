@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan narrativa juvenil, aquí firmada por Arturo Padilla y Jordi Sierra i Fabra. Con 235 páginas, no encaja con público infantil ni con quien busca una lectura muy breve.",
+      "texto": "Interesa a lectores juveniles desde 14 años de barrio, moto y segunda oportunidad deportiva. Arturo Padilla y Jordi Sierra i Fabra ponen a Paco, 15 años, detenido conduciendo moto robada.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gasolina en las venas (Alandar) se ofrece en tapa blanda de Editorial Luis Vives. Sus 235 páginas en ese formato resultan manejables para llevar y leer fuera de casa sin el peso de una tapa dura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, con Paco de 15 detenido conduciendo moto robada y matón que amenaza a Maribel. Golpe delictivo exigido pone en riesgo oportunidad de piloto en circuito de motocross de Gil. Barrio como casa de hermanos y tumba de traidores añade presión de lealtad y origen.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Luis, agente impresionado por pericia de Paco al conducir moto robada, decide ayudarlo presentándole a primo Gil. Circuito de motocross abre vía a convertirse en piloto y cruzar meta hacia nueva vida. Matón amenaza con dañar a Maribel si no ayuda en golpe, cerrando salida deportiva.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría parcial con El asesinato de la profesora de lengua (LECTURAS TOP - Juvenil), de Jordi Sierra i Fabra, y con La escritora invisible, también de Jordi Sierra i Fabra. Se diferencia porque Gasolina en las venas (Alandar) lo firman Arturo Padilla y Jordi Sierra i Fabra, no un solo autor.",
+      "texto": "El asesinato del profesor de matemáticas obliga a resolver crimen para aprobar, enigma escolar de Jordi Sierra i Fabra. Gasolina en las venas cambia aula por barrio, moto robada, policía Luis y circuito de Gil. Amenaza a Maribel y golpe exigido hacen conflicto social y deportivo, no detectivesco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414362839",
-        "isbn-9791399213232"
+        "isbn-9788414362846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90db71de8c13a3b2",
+  "encargo": 2,
+  "fuente_hash": "4e6b4471f621aed4",
   "origen": "meta-web"
 }

@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elsie Hannaway compagina la docencia universitaria con un trabajo como novia de alquiler. La novela interesa a lectores de comedia romántica que disfruten de rivalidades académicas y protagonistas obligadas a representar distintas versiones de sí mismas. Su enfrentamiento con Jack Smith mezcla ambición profesional y atracción.",
+      "texto": "Destinado a lectores de comedia romántica con enredos laborales y dobles vidas. Elsie Hannaway choca con Jack Smith en el departamento de Física del MIT, con traducción de Nerea Gilabert Giménez.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cruza el trabajo nocturno de novia falsa con el sabotaje académico entre escuelas teóricas y experimentales. Sus 480 páginas sostienen el tira y afloja en torno a la titularidad y el orgullo profesional.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La química del amor también enfrenta a dos científicos obligados a colaborar, pero sitúa el conflicto en un proyecto de la NASA. La teoría del amor incorpora una segunda identidad profesional y una disputa entre física teórica y experimental. Jaque mate al amor comparte la rivalidad romántica, aunque la traslada al mundo del ajedrez.",
+      "texto": "La química del amor comparte el humor entre científicos, pero sustituye la doble identidad por la codirección en la NASA. Jaque mate al amor conserva el duelo de ingenio, trasladado al ajedrez competitivo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387739225",
-        "isbn-9788419822185"
+        "isbn-9788419822185",
+        "isbn-9791387739225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "63ad3e7a1205e46a",
-  "origen": "copilot-web"
+  "fuente_hash": "379e3728fa6bc9f0",
+  "origen": "gemini-web"
 }

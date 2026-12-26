@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos (CRONICA LATINOAMERICANA) reúne narrativa breve de Diego Angelino en un volumen identificado con CRONICA LATINOAMERICANA. Su presentación como cuentos completos interesa a lectores adultos que buscan una recopilación de relatos de un mismo autor, en lugar de una novela continua.",
+      "texto": "Aficionados al cuento latinoamericano de largo aliento encuentran en estas 160 páginas veinte piezas de Diego Angelino escritas entre los setenta y los dos mil. Campo del Banco sostiene el hilo. Sirve para recorrer un ciclo disperso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 160 páginas de Cuentos completos (CRONICA LATINOAMERICANA) se presentan en tapa blanda. Eterna Cadencia publicó esta edición de Diego Angelino en castellano el 25 de febrero de 2026, con los cuentos reunidos en un único volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Figuras sombrías y entrañables —los Frutos, el Linye, la viuda de Ruiz— reaparecen entre historias para levantar una geografía moral. El conflicto nace del cruce entre memoria local y extrañeza.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Primera reunión integral en un solo tomo, con prólogo de Martín Kohan, textos de Selva Almada, Jorge Consiglio y Alejandra Kamiya, y facsímiles de cartas de Victoria Ocampo. Disponible en tapa blanda y Kindle.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos, de Roald Dahl, comparte con Cuentos completos (CRONICA LATINOAMERICANA) la presentación de relatos reunidos bajo el nombre de un solo autor. La diferencia identificable está en la autoría y la colección: Diego Angelino publica dentro de CRONICA LATINOAMERICANA, mientras que el volumen de Roald Dahl se presenta simplemente como Cuentos completos.",
+      "texto": "Se aproxima a Cuentos completos de Francisco Nieva en el giro inquietante de lo cotidiano, pero ancla su universo en un enclave rioplatense reiterado. Frente a Cuentos completos de Jorge Luis Borges, privilegia el eco coral de barrio sobre el artificio metafísico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420425290"
+        "isbn-9788466392297",
+        "isbn-9791387624606",
+        "isbn-9788448819101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "164b0a187bdd594a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d780c0dae7693c05",
+  "origen": "gemini-web"
 }

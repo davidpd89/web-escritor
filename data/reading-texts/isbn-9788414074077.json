@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escuela de gladiadores [Mundo Abierto]: 2 (Plan Lector Mundo Abierto - Ala Delta), de Sagrario Pinto, se sitúa en la literatura infantil de aventuras y toma una escuela de gladiadores como referencia temática. Su pertenencia a Plan Lector Mundo Abierto - Ala Delta identifica una propuesta vinculada a la lectura. El título señala el n.º 2 dentro de esa denominación.",
+      "texto": "A partir de 10 años, encaja en lectores de aventuras históricas breves que agradecen apoyo didáctico tras el capítulo. Sagrario Pinto firma 102 páginas ilustradas por Santy Gutiérrez, con el nº 109 en Libros infantiles de drama el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 102 páginas de Escuela de gladiadores [Mundo Abierto]: 2 (Plan Lector Mundo Abierto - Ala Delta) se publican en tapa blanda. Editorial Luis Vives firma esta edición en castellano de Sagrario Pinto, fechada el 2026-05-15. El volumen incorpora la identificación Mundo Abierto en su título.",
+      "modulo": "como_se_utiliza",
+      "texto": "Combina el relato de Fortunatus en la arena con un cuaderno de actividades pensado para aula o lectura en casa. Invita a comentar decisiones de los personajes y enlazar el texto con ejercicios de comprensión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 10 años en tapa blanda, con 102 páginas y 505 gramos de peso. Su formato impreso resulta más pesado de lo habitual para su extensión corta.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escuela de gladiadores: 125 (Ala Delta - Serie Verde), de Sagrario Pinto, comparte con Escuela de gladiadores [Mundo Abierto]: 2 (Plan Lector Mundo Abierto - Ala Delta) el título principal, la autora y la referencia a una escuela de gladiadores. La diferencia está en su identificación editorial: la primera pertenece a Ala Delta - Serie Verde y la segunda a Plan Lector Mundo Abierto - Ala Delta. La edición Mundo Abierto tiene 102 páginas y el título la identifica como el n.º 2.",
+      "texto": "Con Escuela de gladiadores comparte el mismo conflicto de Fortunatus junto a Marcelus, Picio y Espantus, pero añade cuaderno de actividades. Se aleja de Momias en tránsito por su tono de entrenamiento en arena frente al misterio museístico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414054130"
+        "isbn-9788414054130",
+        "isbn-9788414041086"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4effcd02ad18cd95",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a3b6bbd5a9634c73",
+  "origen": "gemini-web"
 }

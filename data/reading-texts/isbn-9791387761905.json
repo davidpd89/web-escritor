@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía de Miguel Hernández y en las ediciones que combinan literatura e ilustración. Su planteamiento se aleja de lo que busca quien prefiere una narración en prosa o un libro centrado exclusivamente en las artes visuales.",
+      "texto": "Los aficionados a la poesía amorosa y a los libros ilustrados encontrarán una edición que combina ambas disciplinas. Las imágenes de Pedro Oyarbide acompañan los versos de Miguel Hernández y ofrecen una interpretación visual de la frustración sentimental y el dolor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 128 páginas de literatura ilustrada en un volumen físico adecuado para conservar o regalar. Kindle permite acceder a la obra desde un dispositivo electrónico y alternar la lectura de los poemas con otras lecturas digitales.",
+      "modulo": "encaje_documentado",
+      "texto": "Los treinta poemas nacen de una crisis personal y exploran el amor convertido en una fuente persistente de sufrimiento. Publicada noventa años después de la aparición del poemario, esta edición incorpora ilustraciones que desarrollan visualmente sus símbolos y emociones.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rayo que no cesa (Clásicos contemporáneos) ofrece otra edición de la misma obra de Miguel Hernández, mientras que esta incorpora la vertiente ilustrada y la participación de Pedro Oyarbide. Antología poética (Contemporánea | Narrativa) comparte la autoría literaria, pero responde al planteamiento de una selección de poemas.",
+      "texto": "Antología poética permite ampliar la lectura de Miguel Hernández mediante una selección de sus composiciones acompañada de una introducción de Daniel Aguirre Oteiza. El rayo que no cesa conserva la unidad de un poemario concreto e incorpora una interpretación gráfica de sus motivos amorosos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466363754",
-        "isbn-9788467082104"
+        "isbn-9788466363754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1a0b4b03e6e45f1",
+  "encargo": 2,
+  "fuente_hash": "89702c27f4db2fbc",
   "origen": "chatgpt-web"
 }

@@ -1,46 +1,42 @@
 {
   "id": "isbn-9791399084849",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oba es muerto presenta Desde la basura: 10 dentro de arte y diseño. El número 10 del título lo sitúa en una serie numerada de Ediciones Fatcap, dato útil para quien sigue esa línea.",
+      "texto": "Cuaderno de derivas de 144 páginas y 300 gramos para seguidores del muralismo y la observación urbana. Oba es muerto reúne en Ediciones Fatcap recorridos pintados sobre residuos de Madrid, en tapa blanda. Conviene a quien busca bitácoras gráficas de calle antes que catálogos convencionales.",
       "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
         "autores",
-        "titulo",
-        "categorias",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Fatcap ofrece Desde la basura: 10, de Oba es muerto, en tapa blanda con 144 páginas en castellano. Su fecha es 2026-01-15 y no figura Kindle ni audiolibro para este número 10 situado en arte y diseño.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la ciudad como archivo móvil donde el desecho sirve de soporte y testimonio. La mirada enlaza cartografías afectivas con intervención plástica diaria. Presenta el paseo como método de lectura de un entorno que acoge y desgasta a la vez.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde el barrio: 7, de Anteno, repite la fórmula Desde y la numeración, como Desde la basura: 10. Cambia el punto de partida, barrio frente a basura, y también la firma, Anteno frente a Oba es muerto.",
+      "texto": "Conecta con Desde el alma en la memoria barrial madrileña, aunque sustituye el relato vecinal por la pintura callejera. A diferencia de La buena ciudad, no propone urbanismo comparativo sino un diario gráfico personal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788494901362"
+        "isbn-9791399084856",
+        "isbn-9788429125009"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "728426c69a4a2518",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f4b19a3acf749f0f",
+  "origen": "gemini-web"
 }

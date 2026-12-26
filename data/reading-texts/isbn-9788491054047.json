@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los fundamentos científicos del origen de las especies y en la obra de Charles Darwin. Sus 680 páginas corresponden a una lectura extensa, distinta de una introducción breve a esta materia.",
+      "texto": "Interesa a lectores de historia de la ciencia dispuestos a afrontar el tratado completo de Darwin. Expone la selección natural tras más de dos décadas de trabajo y defiende la mutación gradual de las especies.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El elemento distintivo de esta edición es la introducción firmada por un catedrático de la University College de Londres. Penguin Clásicos presenta la obra en castellano, en un volumen de bolsillo de 680 páginas.",
+      "texto": "Penguin Clásicos lo presenta en bolsillo con introducción y cronología de William Bynum, catedrático emérito londinense. La traducción citada es de Juan Manuel Ibeas Delgado y José Pérez Marco, útil para situar la obra.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 680 páginas en papel para subrayarlas y consultarlas durante el estudio. Kindle facilita la lectura en dispositivos electrónicos sin transportar el volumen físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El tema central es cómo formas simples cambian con el tiempo y se adaptan al medio sin creación divina directa. Su enfoque argumentativo sigue generando controversia y marca un giro del pensamiento científico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nevaban mariposas (Ilustrados) comparte la autoría de Charles Darwin, aunque pertenece a una edición identificada por su carácter ilustrado. Este volumen se centra en el origen de las especies e incorpora una introducción académica.",
+      "texto": "Nevaban mariposas ofrece al Darwin viajero de Patagonia en fragmentos ilustrados y breves. Este volumen exige lectura sostenida del argumento evolutivo, con aparato introductorio y cronología para acompañarlo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387922399"
@@ -46,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0eeffed492f858d6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1f4ffcd3eed80dc4",
+  "origen": "meta-web"
 }

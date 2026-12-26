@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "266 (El Pozo de Siquén) es el lugar de La experiencia de Dios: A través de los sentidos dentro de esa colección de Editorial SAL Terrae. Anselm Grün centra el título en Dios y en los sentidos, con 160 páginas en la edición citada por la editorial en religión y espiritualidad.",
+      "texto": "Sugerente para creyentes o buscadores que sienten aridez y quieren anclar lo espiritual en los sentidos. Anselm Grün desarrolla esta vía en 160 páginas. Invitación a la escucha atenta.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sostiene que el contacto con personas, naturaleza y biografía abre la puerta al misterio más allá de la creencia formal. Acoge la noche de los sentidos como deseo. Enfoque experiencial.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La confianza: 252 (El Pozo de Siquén), de Anselm Grün, comparte colección y autor con La experiencia de Dios: A través de los sentidos: 266 (El Pozo de Siquén). La diferencia visible está en el asunto nombrado: La confianza frente a Dios y los sentidos, y también en el número 252 frente al 266.",
+      "texto": "Frente a Emociones Como Fuente de Energia, desplaza el trabajo del torbellino afectivo hacia la interpretación sensorial del entorno. Con Fluir. Como superar el Burnout y Los Bloqueos comparte el tono de guía, pero aquí manda la contemplación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788429318241"
+        "isbn-9788429320763",
+        "isbn-9788429328714"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: «2010-05-27» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "9e118e4c1b533b9a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "813c362b9278cab5",
+  "origen": "gemini-web"
 }

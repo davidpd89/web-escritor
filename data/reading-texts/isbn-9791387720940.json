@@ -1,44 +1,39 @@
 {
   "id": "isbn-9791387720940",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "82 páginas de poesía en castellano componen La torre, de Yolanda Rosado, publicado por Platero Editorial el 6 de mayo de 2026. Quien compara volúmenes poéticos por extensión tiene aquí un libro corto, sin subtítulo ni indicación de serie en el título.",
+      "texto": "La torre combina poesía, escritura diarística y bestiario mediante la figura simbólica de la bruja. Interesa a lectores de literatura experimental que disfrutan interpretando referencias y significados ocultos. Yolanda Rosado relaciona la creación literaria con la identidad, el deseo y la transformación personal, en diálogo con Emily Dickinson y Alejandra Pizarnik.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La bruja funciona como figura central de un recorrido poético por las heridas personales y el proceso creativo. La escritura adopta rasgos de diario y de grimorio, alternando experiencias cotidianas con imágenes simbólicas. Las referencias a Emily Dickinson y Alejandra Pizarnik sitúan el texto dentro de una conversación literaria sobre identidad, deseo y expresión íntima.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero Editorial lo edita en tapa blanda con 82 páginas en castellano. Esa es la opción registrada para La torre.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El cielo femenino no existe, de Cristina Peris García, anuncia su tema en una frase completa, mientras La torre, de Yolanda Rosado, lo concentra en una sola imagen. Ambos títulos se presentan sin subtítulo de serie.",
+      "texto": "Grietas de cristal también mezcla poemas y narraciones breves para explorar experiencias íntimas, pero La torre añade una estructura simbólica vinculada a la brujería y los rituales. La amante del escritor comparte la relación entre deseo y escritura. Yolanda Rosado amplía esa conexión hacia la identidad, las heridas personales y las referencias literarias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791387720155"
+        "isbn-9791399099140",
+        "isbn-9788419766939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdeaabb9d130c11d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "94d2883a19c1d245",
+  "origen": "copilot-web"
 }

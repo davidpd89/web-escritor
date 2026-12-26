@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía con misterio y de los fantasmas en una historia de aventuras. El título lo identifica como el n.º 1, así que sirve como punto de entrada a la serie de Tessa Soul.",
+      "texto": "De 9 a 12 años, arranque de Tessa Soul, orientado a lectores que buscan enigmas góticos moderados y pistas en diarios antiguos. Eva Millet sitúa en 208 páginas a Tessa y Angus en Baxter Hall. Mantiene un misterio acotado.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, sin versión Kindle ni audiolibro. La edición de Ediciones B tiene 208 páginas y funciona como ejemplar de inicio de serie, resistente a la relectura y fácil de regalar. Al ser Tessa Soul 1 - El fantasma del baile, de Eva Millet, la tapa dura también ayuda a conservarlo si después se sigue con los siguientes volúmenes.",
+      "modulo": "edad_y_formato",
+      "texto": "De 9 a 12 años cuadra con sus 208 páginas en tapa dura y 386 g, un volumen de extensión media para capítulos diarios. La acogida en listas de fantasmas y detectives juveniles confirma su franja.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y protagonista con Tessa Soul 2 - La doncella encantada, de Eva Millet, que continúa la serie en la mansión Baxter. Frente a esa segunda entrega, este primer volumen presenta a Tessa Soul con El fantasma del baile.",
+      "texto": "Con Tessa Soul 2 - La doncella encantada comparte caserón y reparto, pero este volumen gira en torno al baile de verano y a Lavender. Frente a Amanda Black 1 - Una herencia peligrosa, cambia el enigma detectivesco urbano por el fantasma.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387994600"
+        "isbn-9791387994600",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1eb16b9d09078d33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ce579e70cd2827e2",
+  "origen": "gemini-web"
 }

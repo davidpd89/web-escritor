@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espaguetis (ESP), de Pablo Albo, se presenta para primeros lectores con fantasía, aventuras e infantil entre sus clasificaciones. Sus 56 páginas lo diferencian de una novela infantil larga y lo acercan a una primera lectura autónoma breve. También se cita familia y crianza entre los ámbitos editoriales de la obra.",
+      "texto": "Entre los 7 y los 10 años, interesará especialmente a lectores infantiles aficionados al humor absurdo. Pablo Albo transforma una situación doméstica reconocible en una aventura disparatada donde los alimentos adquieren protagonismo y preparar la comida se convierte en una misión inesperada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comprende de los 7 a los 10 años. El libro consta de 56 páginas en tapa dura, con ilustraciones de Andrea Antinori y una historia humorística sobre una familia que persigue unos espaguetis fugitivos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "56 páginas en tapa dura forman Espaguetis (ESP), de Pablo Albo, en la edición de Novela para Primeros Lectores. El volumen está en castellano, tiene fecha editorial de 2026-02-16 y se clasifica en fantasía y aventuras. El formato disponible registrado es la tapa dura.",
+      "modulo": "lecturas_afines",
+      "texto": "Animal Jack 2 la montaña mágica comparte la introducción de elementos imposibles dentro de una aventura infantil. Allí destaca la capacidad del protagonista para convertirse en animales, mientras Espaguetis utiliza la autonomía inesperada de los alimentos para desencadenar una persecución familiar de carácter surrealista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387744410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fd96fb8dd5d43fd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "262a4564a5d01a32",
+  "origen": "chatgpt-web"
 }

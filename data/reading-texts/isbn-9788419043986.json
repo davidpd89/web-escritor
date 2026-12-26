@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en la pintura y en el acercamiento temprano al arte. Su atención a una obra concreta encaja menos con quienes buscan cuentos de ficción o una historia general de la pintura.",
+      "texto": "A niños a partir de 6 años les recomiendo Cielo azul de Kandinsky poblado de extrañas criaturas. El arte en juego descubre arte de siglos XX y XXI jugando. Max-Henri de Larminat firma el volumen.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse como punto de partida para una actividad de observación artística compartida entre niños y adultos. La lectura permite plantear preguntas sobre los colores y las formas de la obra que da título al libro.",
+      "texto": "Página tras página, imágenes, preguntas, sorpresas gráficas y juegos dan a conocer obra del Centre Pompidou. Lupa de microscopio y lente de telescopio invitan a contemplar. De lo infinitamente pequeño a lo grande se mueve la mirada.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura facilita la manipulación durante las sesiones de lectura compartida. Sus 32 páginas permiten dedicar una sesión breve al acercamiento artístico y conservar el ejemplar para futuras consultas.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 6 años, 32 páginas en tapa dura cuadrada encajan para mirar y jugar sin cansar. Traducción de Jose Luis Díez Lerma acompaña el texto breve. Arte actual se acerca de forma lúdica.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el acercamiento infantil a las artes con A Mateo le gusta el Bolero de Ravel (MUSICA MAESTRO). La diferencia está en la disciplina artística: este libro toma una pintura como referencia, mientras que el otro se centra en una composición musical.",
+      "texto": "Henri Matisse: La tristeza del rey descubre arte de siglos XX y XXI en la misma colección. Vasily Kandinsky: Cielo azul contempla extrañas criaturas con microscopio y telescopio. Cambia formas recortadas de colores por cielo poblado para ampliar y alejar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388310805"
+        "isbn-9788419043962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edb304d0b82480ca",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "4987e5dde6d6faee",
+  "origen": "meta-web"
 }

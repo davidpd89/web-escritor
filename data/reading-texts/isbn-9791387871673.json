@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rachael Lippincott escribe A dos metros de ti (Best Seller | Ficción), clasificada como romance y narrativa juvenil. La distancia de dos metros del título marca la relación central para lectoras y lectores juveniles.",
+      "texto": "Desde los 11 años, la relación entre Stella y Will interesa a lectores de romance juvenil con conflictos médicos. Ambos viven hospitalizados, pero el riesgo de infección les impide acercarse físicamente. La historia utiliza esa distancia obligatoria para explorar el afecto, la autonomía y las decisiones sobre el tratamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo publica 288 páginas en tapa blanda, en libro de bolsillo, y también en Kindle. No hay audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La enfermedad pulmonar de Stella y la posibilidad de perder un trasplante hacen que esta novela, recomendada desde los 11 años, trate asuntos delicados. Aparecen hospitalizaciones prolongadas, tratamientos médicos, miedo al contagio y riesgo de muerte. El romance se desarrolla bajo esas limitaciones físicas.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "A dos metros de ti plantea un romance en el que el contacto físico puede tener consecuencias médicas graves. Stella necesita proteger su posibilidad de recibir un trasplante, mientras Will desea abandonar el hospital. Sus prioridades enfrentadas convierten la distancia obligatoria en el conflicto central de la relación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la misma estrella (Best Seller | Ficción), de John Green, comparte colección y público juvenil. A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, se diferencia por poner la distancia física en el título.",
+      "texto": "Cómo llamarte amor 1. A gritos también pertenece al romance juvenil, pero A dos metros de ti introduce una restricción física concreta: sus protagonistas no pueden acercarse por motivos médicos. Adolescencia, desafíos y trampas aborda las dificultades de esa etapa desde una perspectiva de reflexión sobre los jóvenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466335362"
+        "isbn-9798952810358",
+        "isbn-9788408327004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a512b3b2df8f42c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e4fb09e9cc8f317c",
+  "origen": "copilot-web"
 }

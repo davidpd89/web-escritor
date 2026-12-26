@@ -1,44 +1,39 @@
 {
   "id": "isbn-9791388290053",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuria Viedma Hervás sitúa Bajo el agua en misterio y thriller, con el agua como imagen central del título. Son 304 páginas en castellano publicadas por Platero Editorial. La fecha editorial es 2026-05-12.",
+      "texto": "La investigación de una desaparición antigua atraerá a lectores de thriller policial con elementos paranormales. La inspectora Nerea Alba debe reconsiderar un caso aparentemente resuelto como abandono voluntario. La intervención de una médium introduce dudas sobre la explicación racional de los acontecimientos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero Editorial edita Bajo el agua en tapa blanda. Son 304 páginas en castellano, sin otro formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "El misterio comienza cuando una médium aporta detalles inesperados sobre un joven desaparecido. Nerea Alba y Uriarte investigan si aquella ausencia ocultaba algo distinto de una huida. La tensión surge del enfrentamiento entre las pruebas policiales, la intuición y una posible dimensión sobrenatural.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El acantilado de cristal, de Alberto Muriel Pina, también construye su título con un elemento del paisaje. Bajo el agua, de Nuria Viedma Hervás, apunta al agua frente al acantilado de cristal de aquel otro libro.",
+      "texto": "El lado oscuro de la quinta también parte de una explicación oficial cuestionada por alguien cercano a la víctima, aunque su misterio gira alrededor de una muerte considerada accidental. El verdugo del agua plantea una amenaza criminal deliberada. Bajo el agua combina una desaparición sin resolver con indicios aportados por una médium.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388290718"
+        "isbn-9791370313241",
+        "isbn-9788412997248",
+        "isbn-9788410929517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3445bf3a6e9200b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "04217fbd7be42a6f",
+  "origen": "copilot-web"
 }

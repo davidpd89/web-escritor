@@ -4,28 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea interesados en historias sobre la convivencia entre personas y animales. Por su planteamiento temático, responde a intereses distintos de quienes buscan investigaciones criminales o aventuras épicas.",
+      "texto": "Cuatro mujeres y cuatro gatos en edición de lujo de 224 páginas: se recomienda a lectoras de narrativa japonesa delicada sobre soledad. Miyu recoge gato abandonado en día lluvioso; Reina y Aoi comparten inseguridad y pérdida.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 224 páginas y permite conservar el libro físico o entregarlo como regalo. Kindle facilita la lectura desde dispositivos electrónicos, mientras que el audiolibro permite escuchar la obra durante desplazamientos o tareas cotidianas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Suzume integral (Manga: Biblioteca Makoto Shinkai) comparte la autoría de Makoto Shinkai. La diferencia está en la forma narrativa: aquella obra se presenta como manga, mientras que Ella y su gato (EDICIÓN LUJO) pertenece a la narrativa contemporánea y cuenta también con Naruki Nagakawa como autor.",
+      "modulo": "encaje_documentado",
+      "texto": "Historias entrelazadas ponen compañía silenciosa felina frente a dificultad para expresar emociones. Vínculo con animales ayuda a afrontar miedos, perseguir amor y abrirse al mundo. Tono reconfortante, sin gran peripecia, sostiene impulso vital de heroínas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Suzume integral lleva aventura, emoción y destino de Makoto Shinkai a manga. Ella y su gato se queda en novela breve, vidas solitarias y gatos que acompañan en silencio. Una empuja viaje; otra, cambios pequeños cotidianos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388100819"
@@ -34,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1940a1052c1aa11c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e2d72381eda5da17",
+  "origen": "meta-web"
 }

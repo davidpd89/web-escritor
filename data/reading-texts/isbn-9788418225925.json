@@ -4,31 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Batman/Juez Dredd, de Alan Grant, John Wagner, encaja con lectores de cómic y novela gráfica que siguen a estos personajes. Sus 304 páginas dan para varias sesiones de lectura. No encaja con quien busque una novela en prosa.",
+      "texto": "Seguidores de Batman y del Juez Dredd encuentran cuatro aventuras conjuntas de John Wagner y Alan Grant. Gotham City y Mega-City Uno se cruzan, y se suma un encuentro de Dredd con Lobo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Batman/Juez Dredd se ofrece en tapa dura, con 304 páginas. La tapa dura protege el ejemplar en la relectura y en la colección. El volumen también se presta al regalo para lectores de cómic.",
+      "modulo": "encaje_documentado",
+      "texto": "Un justiciero vestido de murciélago choca con un agente ultraviolento de la ley futura. La pregunta por quién es la ley ordena los cruces entre Gotham y Mega-City Uno.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman/Juez Dredd comparte con Juez dredd: La guerra del apocalipsis la autoría de John Wagner, Alan Grant y el formato de cómic. La primera tiene 304 páginas y la segunda se presenta como cómic de los mismos autores. Se diferencian en los personajes que protagonizan cada título.",
+      "texto": "Juez dredd: La guerra del apocalipsis escala una Guerra de Bloques a ataque nuclear contra Mega-City Uno. Batman/Juez Dredd concentra el conflicto en dos campeones urbanos y añade a Lobo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388074851"
@@ -37,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87d1bceedfc5d9b2",
+  "encargo": 2,
+  "fuente_hash": "5f0009c7ef384c55",
   "origen": "meta-web"
 }

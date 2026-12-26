@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hamlet.01: 31 (MínimaTeatro) anuncia desde el título a Hamlet y su lugar como número 31 de MínimaTeatro. Sergi Belbel lo firma como pieza teatral de 98 páginas, publicada por Punto de Vista Editores. Esa brevedad lo distingue de una edición extensa de teatro clásico y lo acerca a una lectura dramática concentrada.",
+      "texto": "La reescritura del primer acto de Hamlet interesa a lectores de teatro que disfrutan de las reinterpretaciones de clásicos. Sergi Belbel convierte al príncipe en un personaje consciente del texto que determina sus acciones, capaz de examinar y cuestionar su propia tragedia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Punto de Vista Editores asigna el ISBN 9791387624347 a un ejemplar en castellano encuadernado en rústica. La salida del 24 de junio de 2026 reúne 98 páginas de Hamlet.01: 31 (MínimaTeatro). Tapa dura, Kindle y audiolibro no figuran como alternativas para este número de MínimaTeatro.",
+      "modulo": "encaje_documentado",
+      "texto": "Las interrupciones del protagonista y su examen de cada palabra sostienen un monólogo de tensión intelectual y humor incisivo. El conflicto familiar y la corrupción permanecen presentes, pero adquieren otra dimensión cuando Hamlet intenta intervenir en el desarrollo de su historia.",
       "evidencias": [
-        "editorial",
-        "isbn13",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pared. Magari (Una cuestión moral): 32 (MínimaTeatro) comparte MínimaTeatro, pero plantea una cuestión moral frente a Hamlet. Una bofetada a tiempo: 29 (MínimaTeatro) pone una bofetada en el título, un arranque distinto.",
+      "texto": "Macbeth comparte con Hamlet.01 la presencia de conflictos de poder dentro del universo trágico de Shakespeare. La primera pieza desarrolla las consecuencias de la ambición y la traición, mientras que la segunda explora la posibilidad de que un personaje cuestione el mecanismo de su tragedia.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387624644",
-        "isbn-9791387624569"
+        "isbn-9788467061611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25484435c46ab697",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "82f8a8b92d65e53e",
+  "origen": "chatgpt-web"
 }

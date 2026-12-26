@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, encaja con lectores infantiles que buscan fantasía con misterio y aventuras en 192 páginas. Quien busque una novela adulta o una historia autoconclusiva sin serie puede no encontrar aquí lo que espera, pues el título lo identifica como el n.º 1.",
+      "texto": "De 9 a 11 años, es un buen punto de partida para lectores que buscan comenzar una colección de aventuras. La primera historia de Amanda Black combina una carta inesperada, dificultades familiares y una situación de peligro que pone en duda la confianza en su mejor amigo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 192 páginas para la lectura repetida y el préstamo entre hermanos. En Kindle se lleva entero en el móvil, y el audiolibro permite escucharlo en desplazamientos.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad orientativa se sitúa entre los 9 y los 11 años. Con 192 páginas e ilustraciones de David G. Forés, introduce una narración de aventuras con escenas de suspense, accesible mediante los formatos de tapa dura, Kindle y audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte protagonistas y autoría con Amanda Black 2 - El amuleto perdido, aunque cada entrega plantea una herencia o un objeto distinto. Frente a Amanda Black 10 - La película maldita (Juan Gómez-Jurado y Bárbara Montes), la primera entrega presenta el punto de partida y la décima continúa la serie.",
+      "texto": "Amanda Black 2 - El amuleto perdido continúa el recorrido de la protagonista y anuncia una aventura vinculada a la búsqueda de una pieza desaparecida. Una herencia peligrosa ofrece el contexto inicial de la colección, con el descubrimiento que transforma la vida de Amanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419910547",
         "isbn-9788418054327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f31869257edd168",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3955a921632a5f81",
+  "origen": "chatgpt-web"
 }

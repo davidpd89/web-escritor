@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un verano para morir, de P. C. Roscoe, junta romance, misterio y novela juvenil según su clasificación editorial. Quien lee juvenil con tensión romántica y misterio encuentra esa mezcla ya anunciada en el título veraniego.",
+      "texto": "A los lectores de thrillers juveniles desde los 16 años les interesará el misterio de Un verano para morir. Isla Mokani, en el Caribe, reúne a universitarios cuyas relaciones están marcadas por rupturas, rivalidades y secretos. El aislamiento del escenario y la amenaza de asesinato convierten la desconfianza dentro del grupo en el principal motor del suspense.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Shh! lo edita únicamente en tapa blanda, con 343 páginas. Un verano para morir no figura en Kindle ni en audiolibro, así que la lectura es en papel.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años y el contenido delicado se relaciona con la amenaza de asesinato y los secretos que pueden provocar violencia. En Isla Mokani aparecen relaciones sentimentales conflictivas, rechazo entre compañeros y comportamientos sospechosos. La tensión procede de la convivencia entre jóvenes adinerados que ocultan información relevante.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Avery Finch reúne a Nora y a varios conocidos durante unas vacaciones en Isla Mokani. La presencia de Hugo, Sydney y Leo introduce relaciones pendientes y conductas difíciles de interpretar. El misterio se construye sobre una convivencia cerrada donde los privilegios económicos contrastan con la posibilidad de un crimen y la desconfianza entre los personajes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) anuncia misterio romántico y páginas selladas; Un verano para morir anuncia un verano y morir. Ambos cruzan romance y misterio, con un recurso físico en uno y una estación en el otro.",
+      "texto": "Estuche Una herencia en juego también combina misterio juvenil, secretos y romance, pero incorpora acertijos y conflictos familiares. Cuenta atrás para salvarte desarrolla una intriga romántica vinculada a secretos de un pueblo. Un verano para morir concentra las sospechas en Isla Mokani, donde un grupo de universitarios acomodados arrastra rivalidades y relaciones sentimentales difíciles.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387871406",
         "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aed9f0abbd32152d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7a19563f04a219ae",
+  "origen": "copilot-web"
 }

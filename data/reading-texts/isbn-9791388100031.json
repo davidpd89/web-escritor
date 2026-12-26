@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público son los lectores juveniles que buscan romance y fantasía dentro de una narración gráfica. Encaja menos con quienes prefieren historias sentimentales realistas, novelas escritas íntegramente en prosa o comenzar una colección por su primera entrega.",
+      "texto": "Tercer volumen de cuatro para lectores de manhwa romántico de palacio que ya siguen a Sorang. Ella busca el perdón del rey en sus aposentos, confiesa sin querer sus sentimientos y recibe un beso esa noche, mientras Shinwon descubre que ser solo amigos no le basta.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 320 páginas de manhwa en castellano. La encuadernación flexible permite manejar un volumen de esta extensión durante la lectura y facilita su incorporación a una colección física.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años es la recomendación para 320 páginas en tapa blanda con beso nocturno y triángulo afectivo. Sorang entra nerviosa en los aposentos del rey para obtener perdón y Shinwon se inquieta ante la posibilidad de que ella se marche en cualquier momento.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto pasa de pedir perdón a reconocer deseo: el rey besa a Sorang esa noche. En paralelo, Shinwon siente algo inexplicable y teme perderla, así que la amistad queda en cuestión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Forbidden Marriage nº 01: 1 (Manhwa) comparte colección y autoría con The Forbidden Marriage nº 03: 3 (Manhwa). Ambos pertenecen a la misma serie, pero su numeración distingue el volumen de inicio de una entrega posterior.",
+      "texto": "The Forbidden Marriage nº 02 sigue las vicisitudes de Sorang en palacio con reproche de abandono. El nº 03 avanza a confesión involuntaria, beso del rey y celos incipientes de Shinwon.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387918927"
+        "isbn-9791387919566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d463ac31440e12ec",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c38a1b949f87ec02",
+  "origen": "meta-web"
 }

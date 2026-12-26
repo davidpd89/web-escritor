@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños de 6 a 8 años en primeros lectores siguen la serie en su entrega 11 sin cambiar de formato conocido. Letra grande, capítulos breves y cómic ayudan a entrar al Laberinto Prohibido con Abi y los demás.",
+      "texto": "La undécima aventura de Magic Animals conduce a sus protagonistas al Laberinto Prohibido de Blim. Desde los 6 años, interesa a primeros lectores que siguen los misterios de esta serie fantástica. Abi, Éric, Yuna, Cloe y Nico investigan la llegada de un globo y un tesoro relacionado con el equilibrio natural del valle.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tapa blanda de 128 páginas, también en Kindle, con ilustraciones a todo color y páginas en formato cómic. Capítulos breves, letra grande y lenguaje adaptado al nivel lector acompañan la entrada al Laberinto con Evalisto y Marisabia.",
+      "texto": "El tesoro del laberinto mantiene el formato de lectura inicial de Magic Animals, con capítulos cortos, tipografía grande e ilustraciones a color de Carles Dalmau. Las páginas que incorporan viñetas alternan narración y cómic. Esta combinación permite seguir el misterio del Laberinto Prohibido mediante texto e imágenes.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 6 años marcan el inicio de la edad recomendada para este volumen de 128 páginas. La estructura alterna capítulos breves con ilustraciones y secuencias de cómic, lo que facilita seguir la investigación de los protagonistas. La historia forma parte de una serie avanzada, aunque plantea un misterio concreto relacionado con un visitante desconocido.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 1. El poder del amuleto presenta la transformación en animal con poderes desde el inicio. El tesoro del laberinto ya da por conocido el valle de Blim y pone el enigma en un globo y un viajero.",
+      "texto": "Magic Animals 10. La guarida de las águilas también desarrolla un misterio dentro del valle de Blim, aunque comienza con un huevo desconocido y aves que provocan problemas. El tesoro del laberinto desplaza la investigación hacia un lugar prohibido y un objeto que protege la naturaleza. Ambas aventuras combinan poderes mágicos, animales y trabajo en equipo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408271833"
+        "isbn-9788408303961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9727bf7a5f3da229",
-  "origen": "meta-web"
+  "fuente_hash": "eb2af4be8585e8cc",
+  "origen": "copilot-web"
 }

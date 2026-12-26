@@ -4,54 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una escapada y busca rutas a pie, mapas y los mejores lugares en una guía de 208 páginas en castellano. No encaja con quien busca novela o ensayo extenso, porque la editorial la incluye en viajes y es tapa blanda de Geoplaneta.",
+      "texto": "San Francisco De cerca interesa a viajeros que preparan una escapada corta y quieren recorrer la ciudad caminando. La guía organiza visitas por barrios como Chinatown, North Beach y Mission, con mapas y recomendaciones locales. También incorpora lugares como Golden Gate, Alcatraz y The Presidio para combinar monumentos conocidos con experiencias urbanas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda rutas a pie, mapas y los mejores lugares para una escapada, según indica el subtítulo de la portada. La edición es de Alison Bing, Dylan Lalanne-Perkins y Margot Seeto en tapa blanda de Geoplaneta con 208 páginas.",
+      "texto": "Los barrios de San Francisco estructuran una guía de bolsillo centrada en aprovechar estancias breves. Cada zona incorpora recorridos a pie, mapas y sugerencias sobre restaurantes, tiendas y transporte. El enfoque combina visitas conocidas, como Golden Gate y Alcatraz, con espacios culturales y naturales como Ocean Beach y The Presidio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece Tapa blanda, con 208 páginas en edición de Geoplaneta. Ese formato ligero cabe en la mochila y permite consultar los mapas caminando.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con San Francisco De cerca 5 (Guías De cerca Lonely Planet), de la misma serie y autora Alison Bing, que cubre la misma ciudad en edición anterior. Frente a California 4 (Guías de País Lonely Planet) y Costa oeste de EE UU 1 (Guías de Región Lonely Planet), esta se limita a San Francisco con rutas a pie, mientras las otras abarcan región o país.",
+      "texto": "Las mejores rutas en coche y cámper por California propone desplazamientos por carretera entre ciudades y paisajes costeros. Costa oeste de EE UU amplía el recorrido a una región con espacios naturales, viñedos y patrimonio cultural. San Francisco De cerca reduce la escala a una sola ciudad y organiza sus visitas mediante paseos por barrios y recomendaciones para escapadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408181798",
+        "isbn-9788408282792",
         "isbn-9788408182351",
-        "isbn-9788408221142"
+        "isbn-9788408181798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53020e796cd64ab5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e377d9c790df4249",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Janice Hallett sitúa esta novela en el cozy crime, con 480 páginas de misterio para público adulto. Quien prefiera thriller violento o una novela breve encontrará aquí un tono de crimen amable y una extensión mayor.",
+      "texto": "Adecuado para lectores desde los 16 años que disfrutan reconstruyendo crímenes a partir de testimonios contradictorios. Traducida por Claudia Casanova, esta novela de 480 páginas de Janice Hallett ocupó el puesto 343 en Misterios de investigadores privados el 26 de diciembre de 2026.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
+        "traduccion",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "480 páginas únicamente en tapa blanda implican cargar un volumen grueso si se lee fuera de casa. A cambio, el papel facilita volver atrás para revisar detalles del caso sin depender de pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación desde los 16 años encaja con un homicidio en el río, sospechas de fraude y secretos ocultos tras una desaparición. Mantiene la tensión en el engaño social más que en el gore explícito.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cierre repentino de un pub rural y la ausencia de Mal y Sue Eastwood activan un mosaico de chismes y coartadas. Propone una lectura analítica donde cada detalle reordena el móvil.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una caja llena de misterios: Resuelve el misterio más emocionante que jamás hayas leído comparte autora, Janice Hallett, y el juego del misterio por resolver. La pregunta mortal: Una novela adictiva de la autora que ha renovado por completo el género del cozy crime: 119 se orienta al cozy crime adulto frente al planteamiento infantil del otro título.",
+      "texto": "Dialoga con Una caja llena de misterios en el gusto por el rompecabezas detectivesco, pero eleva el registro hacia el enigma de adultos en un entorno de pub. Frente a El asesino de la almarada, abandona la reconstrucción histórica.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387592264"
+        "isbn-9791387592264",
+        "isbn-9791370205362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d43de17ab2e01e39",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a74d121d1f6fd35c",
+  "origen": "gemini-web"
 }

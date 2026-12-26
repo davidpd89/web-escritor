@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "América Latina aporta los mitos y leyendas que reúne Ana Garralón De la Torre. El tigre y su miedo al fuego abren el título de un libro infantil de 104 páginas.",
+      "texto": "Para lectores de 10 a 13 años con curiosidad por las leyendas de otras culturas, el volumen reúne narraciones tradicionales americanas. Sus historias explican mediante elementos míticos cuestiones relacionadas con los animales, los paisajes y el nacimiento de accidentes geográficos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Casals edita en tapa blanda Por qué el tigre le tiene miedo al fuego. Mitos y leyendas de América Latina, con fecha 2026-02-01. Suma 104 páginas en castellano y es el único formato disponible, sin tapa dura ni Kindle. Esa encuadernación blanda es la referencia para los mitos de América Latina de Ana Garralón De la Torre.",
+      "modulo": "edad_y_formato",
+      "texto": "La recopilación presenta 104 páginas en tapa blanda y está destinada a lectores de 10 a 13 años. Los relatos seleccionados incluyen explicaciones legendarias sobre el origen del Amazonas, las características físicas de algunos animales y el temor de los jaguares al fuego.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "titulo",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mitos y leyendas de Corea, de Valentina Camerini, comparte la fórmula mitos y leyendas con el libro de Ana Garralón De la Torre. Mitos y leyendas de Japón, de Stefania Viti, cambia América Latina por Japón como territorio de los relatos.",
+      "texto": "Mitos y leyendas de Corea reúne historias tradicionales conservadas mediante su transmisión entre generaciones. Por qué el tigre le tiene miedo al fuego traslada ese interés por el patrimonio narrativo a América Latina, con especial atención a las explicaciones míticas del entorno natural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412901160",
-        "isbn-9788417127497"
+        "isbn-9788412901160"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d697e3effc80f5a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b79eac60a0c93208",
+  "origen": "chatgpt-web"
 }

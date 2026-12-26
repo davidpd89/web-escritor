@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños y niñas curiosos por Japón que quieren descubrir el país antes de viajar o desde casa. No encaja con quien busca una guía de viaje completa para adultos con alojamientos, transportes y presupuestos.",
+      "texto": "Sirve a lectores desde los 8 años que preparan un viaje o sienten curiosidad por Japón. Traducida por Rosa Plana Castillón, mezcla datos culturales con propuestas pensadas para familias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 128 páginas manejables para manos pequeñas y para llevar de viaje. Ese formato conviene para hojearlo en familia, marcar páginas y consultarlo durante el recorrido.",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como cuaderno de consulta y apoyo durante el trayecto, alternando rutas breves con retos participativos. Permite repasar templos, tren bala y tradiciones antes de salir o sobre el terreno.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 128 páginas en tapa blanda y 362 gramos resultan manejables para chicos desde los 8 años. El formato alargado de 26 × 1 × 12 cm favorece el hojeo rápido frente a una guía adulta.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primera guía de España (Lonely Planet Junior), de Alexa Ward, sigue la misma idea de primera guía para niños, pero centrada en España en lugar de Japón. Frente a Mi primera guía de Italia (Lonely Planet Junior), de Alexa Ward, el libro de Anna Brett cambia de país y de costumbres, manteniendo el enfoque introductorio.",
+      "texto": "Sigue el mismo molde de iniciación viajera que Mi primera guía de Francia y Mi primera guía de Italia, pero cambia el repertorio cultural hacia el archipiélago japonés. Frente a Mi primera guía de España, acentúa el contraste de costumbres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408312628",
-        "isbn-9788408312635"
+        "isbn-9788408311478",
+        "isbn-9788408312635",
+        "isbn-9788408312628"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22dd5eb4f4ae4c6c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ec89d69d9ec99bde",
+  "origen": "gemini-web"
 }

@@ -1,46 +1,37 @@
 {
   "id": "isbn-9791387832087",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seré tu héroe de amor habla en primera persona y sitúa a Mabel Díaz en romance. Son 358 páginas publicadas por Mil Amores, sin numeración de serie en el título. Su fecha de publicación es 2026-02-23.",
+      "texto": "Lectoras de comedia romántica de mejores amigos encontrarán a Zaira replanteándose qué busca tras romper con su último novio. Pablo, amigo desde la infancia, lleva años enamorado mientras ella duda entre cariño, atracción física y amor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mil Amores ofrece Seré tu héroe de amor, de Mabel Díaz, en tapa blanda de 358 páginas y también en Kindle. La fecha de publicación es 2026-02-23. No consta audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Pablo debe confesar y arriesgarlo todo o callar para no perder a Zaira para siempre; ella teme convertir amistad en pareja y fracasar. La comedia pone a prueba prioridades entre momentos divertidos y emocionales en 358 páginas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A doce pasos de ti (ROMANTICA), de Carmen Amil, comparte el acercamiento amoroso, pero medido en doce pasos. El lugar más seguro del mundo, de Beatriz P. Reyes, cambia el héroe por un lugar seguro.",
+      "texto": "Legacy pregunta si el amor puede renacer de las cenizas, en clave de Rebecca Yarros. Love Song vuelve al lago Tahoe para empezar de nuevo, con nueva generación de Kiss Me.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387832360",
-        "isbn-9791399124552"
+        "isbn-9791388404214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a15824d75bd7de9",
+  "encargo": 2,
+  "fuente_hash": "c6767125ce054023",
   "origen": "meta-web"
 }

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El club de lectura de las mujeres rebeldes (GRANDES EMOCIONES). BESTSELLER DE THE NEW YORK TIMES - LA CONMOVEDORA NOVELA DE LA QUE TODOS HABLAN pertenece a la narrativa contemporánea de Marie Bostwick. El título sitúa a un club de lectura femenino en el centro de la propuesta, mientras que su extensión de 416 páginas apunta a una novela de recorrido amplio.",
+      "texto": "Quienes buscan ficción coral sobre mujeres que cuestionan su papel doméstico. Marie Bostwick reúne en 416 páginas a Margaret, Charlotte, Bitsy y Viv en la Virginia de los años sesenta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Newton Compton Editores publica este volumen en tapa dura, con 416 páginas en castellano. Es la encuadernación recogida para esta obra, cuya fecha de publicación editorial es el 22 de junio de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Un club de lectura alrededor de La mística de la feminidad agrieta la fachada impecable de Concordia. Newton Compton Editores lo publica en tapa dura y Kindle con foco en la amistad y el desencanto.",
       "evidencias": [
+        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El jardín de las mujeres Verelli comparte el interés por mujeres que rompen moldes, pero aquí todo ocurre en un círculo de vecinas de Virginia en los sesenta y no en una saga familiar entre Barcelona e Italia. De Cosamala se aleja por su realismo doméstico, sin el giro de brujas ni crimen histórico. Quien busque intriga sobrenatural notará un ritmo mucho más pegado a la sobremesa y a las lecturas compartidas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423370702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db601769dbdefe96",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "eef76cdb5c71b068",
+  "origen": "gemini-web"
 }

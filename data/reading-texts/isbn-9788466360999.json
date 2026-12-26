@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca la narrativa contemporánea de Marcel Proust y una lectura breve de 100 páginas. Quien espere una novela juvenil, o una edición extensa de la obra completa, encontrará otro formato.",
+      "texto": "Para quien quiere las siete partes de Marcel Proust reunidas y no ir comprando tomo a tomo durante años. Más de tres mil páginas siguen a Odette, Charles Swann, Charlus, muchachas en flor de Balbec y duquesa de Guermantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de bolsillo, un formato ligero para llevar sus 100 páginas en el bolso o la mochila. Su brevedad lo hace adecuado para probar la escritura de Proust sin empezar por un volumen extenso.",
+      "modulo": "encaje_documentado",
+      "texto": "Novela río de memoria que revive un mundo desaparecido de la belle époque desde el narrador. Psicologías, situaciones e impulsos se multiplican hasta parecer contener la humanidad entera, más allá del balneario y los salones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Por el camino de Swann (En busca del tiempo perdido 1): En busca del tiempo perdido / In Search of Lost Time (Literaturas), del mismo autor. Esta edición de En busca del tiempo perdido tiene 100 páginas, mientras la otra corresponde al primer volumen de la serie.",
+      "modulo": "esta_edicion",
+      "texto": "Estuche Debolsillo para conmemorar el centenario de la muerte de Marcel Proust, con traducción de Carlos Manzano realizada en la década del 2000. Reúne las siete partes, desde Por la parte de Swann hasta El tiempo recobrado.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
+        "editorial",
         "autores",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9788420479224"
+        "afines_catalogo"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: repite otro bloque",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "7693ce36b2df6bfc",
+  "encargo": 2,
+  "fuente_hash": "8451a0ac704f45a2",
   "origen": "meta-web"
 }

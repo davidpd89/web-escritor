@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, Victor von Doom es el centro de una novela de 624 páginas. Quien lee narrativa juvenil de Marvel sigue aquí qué pasaría si Doctor Doom dominara el Multiverso.",
+      "texto": "Desde los 14 años, la novela se dirige a seguidores de Marvel interesados en versiones alternativas de sus personajes. La alianza entre América Chávez, Kitty Pryde y otros supervivientes enfrenta distintas capacidades sobrenaturales a las ambiciones de Victor von Doom.",
       "evidencias": [
+        "autores",
         "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Catorce años es la edad recomendada, por encima de la franja juvenil desde 12 años de su clasificación. Las 624 páginas marcan también una lectura larga frente a los cuentos breves de Marvel.",
+      "texto": "La recomendación editorial parte de los 14 años y contempla una historia con enfrentamientos de gran alcance. Los protagonistas sufren heridas, afrontan pérdidas afectivas y deben asumir riesgos personales ante una amenaza que compromete la existencia de múltiples realidades.",
       "evidencias": [
         "edad_recomendada",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Franklin Richards constituye el objetivo de una búsqueda que enfrenta a Doom con una nueva formación de los Vengadores. La acción entre universos se combina con un conflicto moral relacionado con la protección de los seres queridos y el deseo de vengar las pérdidas sufridas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Qué pasaría si Wanda y Peter Parker fueran hermanos?: Narrativa (Marvel. Narrativa juvenil), de Seanan McGuire, Marvel, plantea otra hipótesis familiar. ¿Qué pasaría si el Doctor Doom dominara el Multiverso? cambia el parentesco por el dominio del Multiverso por Victor von Doom.",
+      "texto": "Los Vengadores. La hora del Doctor Doom presenta otro enfrentamiento entre el equipo de héroes y este antagonista. La novela juvenil amplía el conflicto a múltiples universos, incorpora una formación alternativa de los Vengadores y desarrolla una búsqueda que condiciona el futuro de la realidad.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410362536"
+        "isbn-9788410362666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15b0454b47752deb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d301cad374c28db5",
+  "origen": "chatgpt-web"
 }

@@ -4,32 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álvaro Colomer firma Aunque caminen por el valle de la muerte, narrativa contemporánea de Random House con 256 páginas. El título sitúa el valle de la muerte como imagen central de la novela.",
+      "texto": "Crónica novelada de combate para lectores atraídos por fricciones entre cuarteles, prensa y decisiones de gobierno. Álvaro Colomer marca el nº 14479 en Ficción por género el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Random House lo ofrece en tapa blanda de 256 páginas y también en Kindle. No constan tapa dura ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El asalto a la base Al-Andalus el 4 de abril de 2004 coincide con el relevo institucional tras el 11-M. La trama interroga silencios de mando y versiones enfrentadas sobre la Brigada Plus Ultra II.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los bosques de Upsala (Hispánica), de Álvaro Colomer, comparte autor con Aunque caminen por el valle de la muerte y añade la colección Hispánica. Ahora llega el silencio, también de Álvaro Colomer, se separa por el silencio anunciado en su título.",
+      "texto": "Comparte con Ahora llega el silencio el pulso de supervivencia bajo presión extrema. Difiere de Los bosques de Upsala (Hispánica) al anclar el conflicto en un episodio bélico reciente y no en un drama íntimo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788420422817",
@@ -39,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0302985a46b4d076",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "93217767fc15bc97",
+  "origen": "gemini-web"
 }

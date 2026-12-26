@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cozy Cat. Días felices es un Feel Good Coloring Books de Estudio PE S.A.C. en Planeta Junior. Quien busca colorear con Cozy Cat, y no leer una historia seguida, encuentra aquí esa propuesta.",
+      "texto": "A partir de 12 años, conviene a quienes buscan desconexión gráfica con escenas felinas y trazos amables. Estudio PE S.A.C. reúne 48 páginas en tapa blanda pensadas para pausas creativas sin exigencia narrativa.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Junior publica Cozy Cat. Días felices: Feel Good Coloring Books (Varios), de Estudio PE S.A.C., en tapa blanda con 48 páginas. Esos 48 folios en castellano, con fecha 2026-06-10, son la única presentación recogida, sin Kindle.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se trabaja con rotuladores o lápices sobre rincones acogedores y, gracias al microperforado, permite desprender láminas para regalar o colgar. Su tamaño de 26 × 12 cm admite uso en mesa o sofá.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 12 años encaja con sus 48 páginas y 228 g en tapa blanda, un cuaderno breve para completar sin agobios. La encuadernación facilita pasar hojas y separar ilustraciones.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cozy Cat. Destellos de París: Feel Good Coloring Books (Varios) comparte Cozy Cat y la misma línea de colorear. Cambia el motivo anunciado: Destellos de París frente a Días felices, ambos de Estudio PE S.A.C.",
+      "texto": "Con Cozy Cat. Destellos de París comparte el universo gatuno y el papel desprendible, pero aquí el repertorio se centra en estampas cotidianas y no en postales urbanas. Frente a Mimos y meriendas, acota el motivo a los gatos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408313113"
@@ -39,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81ae196144ffe972",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d387e2a1d1b8c9e8",
+  "origen": "gemini-web"
 }

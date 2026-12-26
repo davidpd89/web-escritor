@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Palomares Magic presenta Abracadabra: La guía para convertirte en mago con Palomares Magic / Abracadabra como guía de magia. Está clasificado como juvenil y de ocio y aficiones, con 160 páginas.",
+      "texto": "A partir de los 12 años, los aficionados a los trucos de magia pueden iniciarse en el ilusionismo con Palomares Magic. El aprendizaje incluye efectos relacionados con la levitación, la desaparición de objetos y la aparente capacidad de anticipar acontecimientos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial ofrece Abracadabra: La guía para convertirte en mago con Palomares Magic / Abracadabra en tapa blanda y Kindle. La edición impresa tiene 160 páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las ilusiones perceptivas y los desafíos mentales forman parte de una propuesta recreativa recomendada desde los 12 años. Su contenido gira alrededor de la curiosidad, el ingenio y los secretos de los efectos mágicos, tratados como actividades de entretenimiento.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La aparente lectura del pensamiento permite explorar cómo un efecto mágico puede jugar con las expectativas del público. Palomares Magic plantea un aprendizaje participativo, con explicaciones progresivas y retos que requieren aplicar los conocimientos adquiridos durante la lectura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El club del misterio: Asesinato en el pueblo / The Mystery Club: Murder in the Village, de Dr. Gareth Moore, Laura Jayne Ayres, plantea un asesinato por resolver, frente a aprender magia con Palomares Magic. El árbitro / The Referee, de Augusto Cruz, traslada el interés juvenil al deporte arbitrado.",
+      "texto": "¿Quién mató a Miller? comparte con Abracadabra el interés por los desafíos que ponen a prueba el ingenio. Myriam Sayalero utiliza enigmas de misterio para ejercitar la lógica y la intuición, mientras Palomares Magic aplica los juegos mentales al aprendizaje del ilusionismo.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786073861854",
-        "isbn-9786073877817"
+        "isbn-9788466396530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22320eed58056f8d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9af832863fa6f364",
+  "origen": "chatgpt-web"
 }

@@ -1,43 +1,38 @@
 {
   "id": "isbn-9791388353154",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Gato publica Arché: 175 (Ærea), poemario de 102 páginas editado por RIL Editores. Ærea y la numeración 175 identifican su lugar editorial. El término Arché da el centro conceptual anunciado en el título.",
+      "texto": "Arché interesa a lectores de poesía simbólica que disfrutan de imágenes naturales intensas y asociaciones inesperadas. Javier Gato utiliza ciervos, mamuts, osos y formaciones minerales para construir un paisaje primordial. Los versos relacionan cuerpos animales, piedra y memoria fósil mediante un lenguaje de fuerte carga visual.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "RIL Editores publica Arché: 175 (Ærea) en tapa blanda de 102 páginas. Ese volumen de Javier Gato es el único formato disponible. No figura Kindle ni tapa dura.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Donde aún respira tu nombre, de Javier Imaz Fandos, formula su título como una frase sobre un nombre. Arché: 175 (Ærea) se reduce a Arché, y Bella,amarga,imperfecta, de Arantxa Fernández Álvarez, encadena tres calificativos.",
+      "modulo": "encaje_documentado",
+      "texto": "La cueva y sus formaciones minerales funcionan como espacio de encuentro entre criaturas vivas y restos de un pasado remoto. Las imágenes de mamuts, liebres y caballos mezclan movimiento, materia y tiempo. El poema desarrolla una experiencia sensorial donde la naturaleza parece conservar una memoria anterior a la presencia humana.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afectos en tierra herida también relaciona la experiencia humana con el planeta y utiliza imágenes poéticas para expresar una preocupación por la supervivencia. Arché desplaza esa relación hacia un paisaje de animales y restos prehistóricos. Romancero gitano comparte el uso intenso del simbolismo natural, aunque desarrolla sus imágenes alrededor del deseo y la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388234170",
-        "isbn-9791399219883"
+        "isbn-9791387806521",
+        "isbn-9788426434173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46f1b163be7ae96b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fd5d9c508a6c53d4",
+  "origen": "copilot-web"
 }

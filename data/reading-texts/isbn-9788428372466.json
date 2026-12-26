@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "UF0897 identifica este manual de montaje y mantenimiento de máquinas eléctricas rotativas. José Roldán Viloria lo sitúa en Electricidad y Electrónica, para quien estudia ese contenido concreto.",
+      "texto": "Destinado a estudiantes y técnicos de electricidad que preparen la unidad UF0897 dentro del certificado ELEE0109. José Roldán Viloria reúne 404 páginas en tapa blanda centradas en motores y generadores.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Paraninfo ofrece 404 páginas en tapa blanda. No aparece Kindle ni audiolibro entre los formatos disponibles de UF0897.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición en tapa blanda de Ediciones Paraninfo figura fechada el 21 de agosto de 2026 y ajusta su temario al Real Decreto 683/2011. Mantiene la estructura en tres capítulos con esquemas, tablas y actividades finales.",
       "evidencias": [
-        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Desarrolla motores y generadores de corriente continua y alterna, conexiones, acoplamientos, averías e instrumentos de medida en tres capítulos con esquemas y actividades de repaso. Cubre mantenimiento correctivo, preventivo y predictivo, además de prevención de riesgos y primeros auxilios. Sirve tanto para preparar la unidad UF0897 como para consulta en taller.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Instalación y puesta en marcha de aparatos de calefacción y climatización de uso doméstico (Instalación y Mantenimiento) comparte el terreno de instalación y mantenimiento. Difiere en el objeto: calefacción y climatización doméstica frente a máquinas eléctricas rotativas.",
+      "texto": "Puesta en marcha del Sistema de Gestión Ambiental comparte la estructura por unidad formativa y certificado profesional, pero cambia la electrotecnia por la gestión ambiental. Prevención de riesgos laborales en construcción acota el estudio a la obra.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428373517"
+        "isbn-9788428363822",
+        "isbn-9788428371933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "453a55448ada0056",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2fb0a5317918f610",
+  "origen": "gemini-web"
 }

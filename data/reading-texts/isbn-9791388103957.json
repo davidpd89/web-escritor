@@ -4,19 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La octava entrega de Doraemon interesa a pequeños lectores que disfrutan del humor nacido de los inventos imposibles y sus consecuencias inesperadas. Los contratiempos cotidianos de Nobita ofrecen situaciones reconocibles, transformadas por los recursos tecnológicos de su compañero felino.",
+      "texto": "A partir de 9 años, lo disfrutan lectores de manga con inventos imposibles y humor cotidiano. Doraemon ayuda a Nobita desde su bolsillo cuatridimensional, con Shizuka, Suneo y Gigante en nuevas aventuras.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Nobita y Doraemon reúnen 568 páginas en el tomo 8 de 15, para lectores desde 9 años con aguante. Las historias de inventos que no salen como se espera permiten leer por episodios y retomar sin perder el hilo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Doraemon nº 07/15 comparte el protagonismo de los inventos extraordinarios que guarda el gato robot en su bolsillo. La octava entrega prolonga esa fórmula humorística con nuevos problemas cotidianos de Nobita y aventuras en las que también participan Shizuka, Suneo y Gigante.",
+      "texto": "Doraemon nº 07/15 también saca inventos sorprendentes del bolsillo para niños. Este octavo volumen mantiene a Nobita, Shizuka, Suneo y Gigante, mientras Gato espacial cambia el gato robot por una nave con forma de gato y un nabo temporal.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388102080"
@@ -25,7 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3358e67a5e3fc474",
-  "origen": "chatgpt-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "c1d2c14ea254332b",
+  "origen": "meta-web"
 }

@@ -4,28 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Martín Pardo y Manuel de Pedrolo firman Mecanoscrito del segundo origen como novela gráfica. El título lo identifica como el n.º 1 de esa versión.",
+      "texto": "Interesa a lectores juveniles de ciencia ficción posapocalíptica en novela gráfica. Martín Pardo adapta a Manuel de Pedrolo con Alba, de 14 años, y Dídac, de 9, únicos supervivientes.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo reúne en tapa dura con 120 páginas. No consta Kindle para esta novela gráfica.",
+      "modulo": "encaje_documentado",
+      "texto": "Un ataque alienígena acaba con el mundo conocido y deja a dos menores ante una civilización nueva. Deben preservar conocimiento pasado, construir futuro y evitar primero la extinción humana.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mecanoscrito del segundo origen (Contemporánea) comparte título y a Manuel de Pedrolo con esta novela gráfica. Aquella se presenta en Contemporánea; Martín Pardo y Manuel de Pedrolo aparecen aquí bajo Novela gráfica.",
+      "texto": "Mecanoscrito del segundo origen en novela sigue a Alba y Dídac en un planeta prácticamente destruido. Martín Pardo adapta ese clásico de Manuel de Pedrolo a novela gráfica de 120 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788408148173"
@@ -34,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "729b5f7bb1209b54",
+  "encargo": 2,
+  "fuente_hash": "58c9aadc3fb0c177",
   "origen": "meta-web"
 }

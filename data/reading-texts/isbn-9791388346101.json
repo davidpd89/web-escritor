@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La séptima aventura de Los Titanes del Fútbol interesa a niños que disfrutan de los misterios mezclados con partidos y situaciones cómicas. El equipo viaja a Lorca para disputar un encuentro inaugural, pero Grillo empieza a sospechar al encontrar advertencias inquietantes y descubrir que hay un vestuario al que nadie debe entrar.",
+      "texto": "A partir de 8 años, sirve a lectores aficionados al deporte que buscan humor escolar mezclado con pistas y sospechas. J. R. Barat entrega el séptimo título de Los Titanes del Fútbol, con ilustraciones de Lourdes Navarro.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "autores",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 128 páginas en tapa dura y 226 g ofrecen un volumen ligero para lectores intermedios a partir de 8 años. Programado para el 11 de marzo de 2027, permite terminarlo en pocas sesiones.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los Titanes del Fútbol, 6. El gol que entró por la ventana precede a esta aventura dentro de la misma colección. Golazos 04 - La maldición de la trenza negra también combina fútbol y humor, pero El misterio del vestuario prohibido añade una investigación sobre pintadas amenazantes y comportamientos sospechosos durante una visita a Lorca.",
+      "texto": "Con Los Titanes del Fútbol, 6. El gol que entró por la ventana comparte humor de vestuario y escenas breves, pero cambia el incidente del balón por una visita con advertencias en Lorca. Frente a La sepultura 142, rebaja el suspense sombrío hacia el enigma cómico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788414360293",
-        "isbn-9791387948351"
+        "isbn-9788414364260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b3061ea33fb130f",
-  "origen": "copilot-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "28b56d9985532f5f",
+  "origen": "gemini-web"
 }

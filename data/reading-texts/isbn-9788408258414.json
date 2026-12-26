@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere la saga romántica completa, Estuche Trilogía Canciones para Paula de Blue Jeans reúne 2249 páginas con Canciones para Paula, Sabes que te quiero y Cállame con un beso. Quien busque solo una novela corta encontrará el conjunto poco manejable.",
+      "texto": "Estuche de trilogía completa para lectores juveniles desde 14 años de romance adolescente. Paula, casi 17, conoce por internet a Ángel y en persona a Álex, aspirante a escritor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Booket, las 2249 páginas se reparten en tres volúmenes de bolsillo dentro del estuche. Ese formato está pensado para regalo y para tener la trilogía con aspecto uniforme.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con relación tóxica de Miriam, traición de amiga y distancia Londres. Amores, desengaños, verdades y mentiras se extienden en 2249 páginas de estuche.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las Sugus acompañan decisiones de Paula entre marzo, vacaciones en París y estudio en Londres. Álex abre biblio-café y admiradora clienta complica elegir chico de su vida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche Algo tan sencillo: 9 (Bestseller), también de Blue Jeans, este estuche comparte autor y romance juvenil, pero pertenece a la trilogía Canciones para Paula, no a Algo tan sencillo. Cambian personajes y momento vital del grupo.",
+      "texto": "Estuche Algo tan sencillo reúne otra trilogía de Blue Jeans en formato estuche. Canciones para Paula se centra en Paula, Ángel, Álex y las Sugus desde amor por internet adolescente.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408241539"
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "421dbdb4e8aa7bdf",
+  "encargo": 2,
+  "fuente_hash": "587ad32d6722c7b7",
   "origen": "meta-web"
 }

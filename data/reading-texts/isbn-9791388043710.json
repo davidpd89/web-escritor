@@ -3,36 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Talón de Aquiles sacó el 2025-10-20 Estaciones del vacío en tapa blanda. El ejemplar de Arantxa Iturbe Artola suma 66 páginas en castellano. Esa brevedad es el dato práctico central frente a otros poemarios de Talón de Aquiles citados como afines.",
+      "modulo": "para_quien",
+      "texto": "Adecuado para lectores de lírica despojada que busquen un tránsito breve por la intemperie interior. Arantxa Iturbe Artola condensa este ciclo en 66 páginas editadas por Talón de Aquiles.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "formatos_disponibles",
         "autores",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Estructura el desamparo en fases de quiebre, claridad y entrega sin resolverlo en moraleja. La brevedad del volumen concentra el golpe de cada fragmento.",
+      "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madre de lunas y cunas: Latidos compartidos, de Raquel Romarís, comparte Talón de Aquiles, pero su título se centra en la madre y las cunas. Algo referente al alma, de Carla Laredo, nombra el alma frente al vacío de Arantxa Iturbe Artola.",
+      "texto": "Frente a El hacha de raskolnikov, articulado en torno a máscaras identitarias y mitología femenina, aquí domina la desnudez del vacío. Se aproxima a Metástasis por escribir desde la herida, pero con menor impulso narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388043239",
-        "isbn-9791388122132"
+        "isbn-9791399132656",
+        "isbn-9791388418341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a82f0159baaae289",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4ba5342135684b98",
+  "origen": "gemini-web"
 }

@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de misterio interesados en la narrativa policial con un inspector como figura central. El título lo identifica como el n.º 1 de Inspector Salgado, por lo que encaja con quienes buscan comenzar una serie de intriga y menos con quienes prefieren relatos breves independientes.",
+      "texto": "El primer caso del inspector Salgado interesa a lectores de novela negra sobre privilegios y abusos de poder. Héctor investiga extraoficialmente la muerte de un joven de familia acomodada mientras sigue apartado del servicio. La investigación descubre conflictos en la alta burguesía y coincide con el regreso de episodios oscuros de su pasado.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 384 páginas de narrativa de intriga. El soporte físico permite marcar pasajes y volver a fragmentos anteriores durante la lectura, especialmente cuando se quiere revisar algún detalle relacionado con el misterio.",
+      "modulo": "encaje_documentado",
+      "texto": "Héctor Salgado recibe un encargo delicado después de varias semanas sin ejercer como policía. La muerte de un joven de la alta burguesía barcelonesa conduce a un entorno donde los privilegios dificultan esclarecer los hechos. Al mismo tiempo, una amenaza vinculada a su pasado introduce una segunda línea de tensión personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La muerte blanca (Trilogía del verdugo 3) (Best Seller | Ficción) comparte autoría con esta novela de Toni Hill. La diferencia para quien busca comenzar una serie está en la numeración de sus títulos: Inspector Salgado se presenta aquí con su primer volumen, frente al tercero de la Trilogía del verdugo.",
+      "texto": "La muerte blanca también combina una investigación criminal en Barcelona con amenazas relacionadas con el pasado de su protagonista, aunque sigue a la criminóloga Lena Mayoral. 0047. Lo que el río se lleva comparte la presencia de secretos urbanos. El verano de los juguetes muertos centra el conflicto en privilegios sociales y abusos de poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466389921"
+        "isbn-9788466389921",
+        "isbn-9788410909106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56cd91d7f70f04f8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "7823655875cb2300",
+  "origen": "copilot-web"
 }

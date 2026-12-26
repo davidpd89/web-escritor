@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "494 páginas de Molino recogen Una última parada / One Last Stop, clasificada por la editorial en romance. Casey McQuiston la publicó en castellano el 18 de julio de 2023.",
+      "texto": "Interesa a lectoras de comedia romántica con toque fantástico y metro cotidiano. August, de veintitrés años, se enamora de Jane, una punk de los setenta atrapada en esa línea.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El romance crece en encuentros repetidos en el vagón, pero Jane no puede salir de la línea. August debe usar lo que intentaba dejar atrás y revisar su incredulidad ante videntes y amores de película.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Pairing (Menú para dos): Algunas cosas saben mejor juntas comparte autora y romance con Una última parada / One Last Stop. Trono de monstruos (Dioses y monstruos 2.1) (Ficción crossover), de Amber V. Nicole, pertenece a otra serie y a otro universo.",
+      "texto": "The Pairing encierra a Theo y Kit, ex pareja, en tres semanas de tour europeo. Una última parada encierra a Jane en el metro y convierte el trayecto diario de August en cita imposible.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073847872",
-        "isbn-9788427241206"
+        "isbn-9786073847872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3ac6a16d4a15b1f",
+  "encargo": 2,
+  "fuente_hash": "5d0ee4d7ed4bc3d6",
   "origen": "meta-web"
 }

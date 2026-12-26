@@ -1,44 +1,38 @@
 {
   "id": "isbn-9791388458224",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noelia A. Jaquero reduce el título a Expandirse, verbo que marca el eje del poemario. Son 101 páginas de poesía publicadas por Talón de Aquiles. Frente a un título descriptivo, aquí la propuesta se reconoce por esa acción única.",
+      "texto": "Expandirse interesa a lectores de poesía intimista sobre relaciones que siguen influyendo después de una despedida. Noelia A. Jaquero combina recuerdos, deseo y símbolos religiosos para explorar la permanencia de los vínculos. Los poemas relacionan experiencias cotidianas con preguntas sobre la fe, la pérdida y la transformación personal.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "101 páginas en tapa blanda de Talón de Aquiles forman Expandirse, de Noelia A. Jaquero. Es el único formato disponible. No consta Kindle, tapa dura ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, se presenta como bitácora de un instante. Expandirse nombra una acción, mientras 21 de Marzo, de Natalia Andreea Iurian, se ancla en una fecha.",
+      "modulo": "encaje_documentado",
+      "texto": "El amor y la ausencia aparecen como experiencias que modifican su significado con el paso del tiempo. Los poemas utilizan plegarias, fantasmas y referencias míticas para expresar sentimientos difíciles de definir. La tensión entre recuerdo e imaginación sostiene una lectura centrada en aquello que permanece de una relación cuando su presencia física desaparece.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi soledad también explora amor, memoria, pérdida y silencio desde una perspectiva íntima. Expandirse incorpora además símbolos sagrados y mitológicos para representar vínculos que sobreviven a la ausencia. Agonía Desmedida comparte el tratamiento del deseo y las heridas emocionales, aunque amplía su recorrido hacia la maternidad y otras experiencias personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388519314",
-        "isbn-9791387650452"
+        "isbn-9791388486531",
+        "isbn-9789945964004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "094357bd87263cb5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "17b12bbfa6b9de5b",
+  "origen": "copilot-web"
 }

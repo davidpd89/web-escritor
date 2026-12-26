@@ -4,41 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan ficción fantástica con cuestiones personales y sociales tienen en este volumen de J.K. Rowling una novela de aventuras perteneciente a la literatura infantil. Su extensión alcanza las 576 páginas, por lo que corresponde a una lectura infantil de largo recorrido.",
+      "texto": "A partir de los 10 años, el sexto volumen está dirigido a lectores familiarizados con la evolución de Harry Potter. Combina las preocupaciones adolescentes y deportivas del protagonista con una investigación mágica que prepara el enfrentamiento decisivo de la serie.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de lectura se establece desde los 10 años. La trama incluye agresiones graves contra estudiantes, situaciones de peligro y una profecía que anuncia un enfrentamiento mortal, elementos que conviene considerar según la sensibilidad del menor ante la violencia y la amenaza de muerte.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Harry compagina sus responsabilidades deportivas y académicas con las misiones que emprende junto a Dumbledore. Un antiguo manual de pociones atribuido al Príncipe Mestizo introduce un misterio adicional mientras ambos intentan encontrar formas de reducir el poder de Voldemort.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El marcapáginas de regalo acompaña a la publicación de Penguin Bolsillo con cubierta ilustrada por Jonny Duddle. Su fecha de publicación es 2026-07-16 y pertenece a la colección de bolsillo en castellano, con encuadernación flexible.",
+      "texto": "El marcapáginas de regalo acompaña esta edición de bolsillo con cubierta ilustrada por Jonny Duddle. La traducción de Gemma Rovira Ortega ocupa 576 páginas y mantiene la continuidad de esta presentación editorial de la serie.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
         "edicion",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "traduccion",
+        "numero_paginas",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 5) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte colección y universo narrativo con este volumen. Los títulos de ambas novelas las identifican, respectivamente, como los números 5 y 6 de Harry Potter.",
+      "texto": "Harry Potter y la Orden del Fénix precede a esta etapa de preparación del enfrentamiento contra Voldemort. Harry Potter y las reliquias de la muerte representa el cierre de la serie, mientras el sexto volumen desarrolla la búsqueda de conocimientos necesarios para afrontar ese desenlace.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788466393676",
         "isbn-9788466393683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14dc1a971e9c2ceb",
+  "encargo": 2,
+  "fuente_hash": "a72bf04fb922f531",
   "origen": "chatgpt-web"
 }

@@ -4,42 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elizabeth Penney sitúa El manuscrito maldito (Cozy Mystery): 3 en el cozy mystery, como indica el propio título. El título lo identifica como el n.º 3, con 336 páginas publicadas por Editorial Alma.",
+      "texto": "Un asesinato y la desaparición de una novela gótica convierten una biblioteca familiar de Cambridge en escenario de investigación. Interesa a lectores de misterio acogedor con referencias literarias. Molly Kimball debe averiguar quién escribió realmente El manuscrito maldito mientras intenta resolver la muerte de un alumno durante una celebración.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cozy Mystery y el número 3 forman parte del título catalogado con ISBN 9788410206922. Editorial Alma lo publica en castellano en tapa blanda, con 336 páginas de Elizabeth Penney. Los formatos disponibles no incluyen alternativa digital ni audiolibro para El manuscrito maldito.",
+      "modulo": "encaje_documentado",
+      "texto": "Molly acepta catalogar la biblioteca de la familia de Kieran y encuentra una obra atribuida a Selwyn Scott. La investigación sobre su verdadera autoría se complica cuando aparece un cadáver y desaparece el ejemplar. La novela combina pistas criminales con convenciones del relato gótico, incluida la sospecha de que el manuscrito pueda estar relacionado con las muertes.",
       "evidencias": [
-        "titulo",
-        "isbn13",
-        "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La espía rusa, de Ana María López Expósito, anuncia espionaje en su título, frente al manuscrito de El manuscrito maldito (Cozy Mystery): 3. El secreto de Madama Butterfly: 69 (Cum Sideris Narrativa), de José María García González, comparte la idea de secreto, pero pertenece a Cum Sideris Narrativa.",
+      "texto": "A la caza del trono también presenta una protagonista que debe desenvolverse entre ambientes sociales acomodados mientras afronta nuevas dificultades. El manuscrito maldito utiliza una biblioteca familiar y un instituto literario como escenarios de un crimen. Su investigación combina la búsqueda de un culpable con el esclarecimiento de la autoría de una novela gótica desaparecida.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388285257",
-        "isbn-9788412977356"
+        "isbn-9788410206281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c27806b371546d3b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9087c56256c60946",
+  "origen": "copilot-web"
 }

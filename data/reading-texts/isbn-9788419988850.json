@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Etérlume libro 2 identifica La luz de la eternidad: Etérlume libro 2, de Mei Segura, como continuación de Etérlume. Con 448 páginas, presupone haber leído antes la entrega anterior de esa misma serie.",
+      "texto": "Segunda y última entrega de Etérlume, indicada desde los 14 años para quienes ya conocen a Odette y Rune. La amenaza deja de limitarse a la Academia y alcanza al reino entero, obligando a los protagonistas a colaborar con antiguos enemigos. Interesa a lectores que buscan una continuación de mayor escala, con revelaciones sobre los orígenes y decisiones que exigen sacrificios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "448 páginas definen el impreso en tapa blanda de La luz de la eternidad: Etérlume libro 2, de Mei Segura, publicado por Faeris el 2026-02-26. Kindle es la otra opción para seguir Etérlume libro 2 sin el volumen de 448 páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 14 años, presenta magia destructiva, amenazas contra una comunidad y decisiones que pueden costar la vida. Odette y Rune afrontan la pérdida, la incertidumbre y la necesidad de confiar en personas antes enfrentadas. El riesgo de sacrificio personal y la intensidad del conflicto fantástico pueden resultar delicados para lectores sensibles a la muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Conclusión de una romantasy juvenil que transforma el conflicto académico en una lucha contra la corrupción mágica. Odette y Rune deben reunir aliados, investigar su procedencia y afrontar una amenaza capaz de destruir Etérlume. La tensión combina la supervivencia colectiva con el vínculo entre los protagonistas y la posibilidad de perderlo todo para proteger a los demás.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El fin del amanecer: Etérlume libro 1 (Romantasy), de Mei Segura, es la entrega anterior de Etérlume. La luz de la eternidad: Etérlume libro 2 continúa esa secuencia, mientras Las reliquias del Zodiaco: Astralea libro 1 abre Astralea con dos almas condenadas a orbitar.",
+      "texto": "Oscura comparte la amenaza de un poder antiguo y destructivo, pero desarrolla su conflicto dentro de una fantasía gótica protagonizada por Maevyth y Zevander. El fin del amanecer presenta el origen de la segunda oportunidad de Odette y los peligros de la Academia, mientras La luz de la eternidad amplía las consecuencias hasta una lucha por la supervivencia del reino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387739409",
-        "isbn-9791388108457"
+        "isbn-9791387739409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f45109c81dd83ec",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4c81cec047df45eb",
+  "origen": "copilot-web"
 }

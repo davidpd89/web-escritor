@@ -1,45 +1,41 @@
 {
   "id": "isbn-9788418567971",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que busquen un poemario breve de Luís Pimentel, publicado por Alvarellos Editora en la colección Libros do Sarela. Sus 62 páginas permiten leerlo en pocas sesiones y volver a poemas sueltos. No encaja con quien busque una novela, un relato largo en prosa o un libro extenso de consulta.",
+      "texto": "Poemario breve de 62 páginas con versos inéditos de 1947. Luís Pimentel denuncia la represión en un volumen acompañado por Claudio Rodríguez Fer y Xurxo Martínez González. Interesa a lectores de poesía histórica y testimonio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Alvarellos Editora, en castellano, tiene 62 páginas y forma un volumen ligero, fácil de llevar y de releer por poemas. Esa brevedad lo hace adecuado para la lectura en sesiones cortas o para tenerlo a mano. Al ser la única opción disponible en este catálogo, no hay que elegir entre otros formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "La secuencia reúne piezas retenidas durante la dictadura junto a textos de denuncia del autor lugués. El aparato crítico de prólogo y epílogo contextualiza el desgarro sin convertirlo en manual. Funciona si se busca lírica de urgencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el formato de libro de poemas. Cunetas (Libros do Sarela) es un poemario de un solo autor, Luís Pimentel, mientras el otro reúne cien poemas de Manuel Vivanco.",
+      "texto": "Frente a La transformación de Aquiles, articulada como antología amplia de trayecto, aquí pesa el núcleo cerrado de una crisis histórica. Con Estrofas rotas comparte la brevedad fragmentaria, pero ancla la voz en la posguerra gallega.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9788418536953",
+        "isbn-9788411782968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bb238ee5531403a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9bf00a963976f0b0",
+  "origen": "gemini-web"
 }

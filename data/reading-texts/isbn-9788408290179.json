@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores infantiles que ya agotaron entregas anteriores de chistes. Tercer volumen suma 312 páginas en tapa blanda y plantea reto de leer sin reírse ni un poco. Redacción de El Eco del Roedor, incapaz de parar de reír, funciona como prueba cómica.",
+      "texto": "Tercera entrega de chistes morrocotudos: atrae a niños desde 6 años que ya agotaron los anteriores. Geronimo pone a prueba el recopilatorio con su equipo de El Eco del Roedor, entre carcajadas continuas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Suma 312 páginas en tapa blanda, el más grueso de los recopilatorios citados aquí. Desde los 6 años se presta a reto compartido: leer chistes sin reírse ni un poquito.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Más chistes morrocotudos: 2 pregunta si ya se leyeron todos los chistes de Geronimo Stilton. Muchos más chistes morrocotudos: 3 traslada la prueba a la redacción de El Eco del Roedor.",
+      "texto": "Los chistes más morrocotudos reúne los mejores chistes en el primer volumen de la serie. Muchos más chistes morrocotudos llega como tercera entrega, con la redacción de El Eco del Roedor como prueba de risa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408262633",
         "isbn-9788408273448"
       ]
     }
@@ -28,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "836a1e78e83cd662",
+  "fuente_hash": "2ea482ee3f86ec11",
   "origen": "meta-web"
 }

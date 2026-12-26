@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La taberna de Shiduri: 39 (Cálamo poesía) es una obra poética de Santiago Elso Torralba. Su título sitúa una taberna asociada a Shiduri como referencia literaria y la identifica con Cálamo poesía. Se orienta a lectores adultos interesados en poesía construida alrededor de imágenes y referencias simbólicas.",
+      "texto": "Desde los 14 años, conviene a lectores de poesía que buscan variaciones formales sobre el límite vital. Santiago Elso Torralba reúne 64 páginas y 107 gramos en Menoscuarto Ediciones.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "medidas_y_peso",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La taberna de Shiduri: 39 (Cálamo poesía) tiene 64 páginas en tapa blanda. Menoscuarto Ediciones publica esta edición en castellano de Santiago Elso Torralba, fechada en enero de 2026. El volumen incorpora la identificación 39 (Cálamo poesía), que permite distinguirlo dentro de la colección.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, por un tono de naufragio, extrañeza y meditación sobre la mortalidad. No contiene trama gráfica, sino desasosiego existencial articulado sobre el mito de Gilgamesh. Pide disposición para una lectura poética densa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El trasfondo acádico de Gilgamesh sirve de andamiaje para cruzar voces, registros y perspectivas. El conflicto nace de encarar la brevedad humana como sentencia sin una única voz poética.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entonces y ahora: 40 (Cálamo poesía) comparte con La taberna de Shiduri: 39 (Cálamo poesía) su pertenencia a Cálamo poesía y su presentación como obra poética. Carlos Pujol plantea desde el título una relación entre pasado y presente, mientras que Santiago Elso Torralba utiliza una taberna asociada a Shiduri como referencia central. La diferencia está entre una oposición temporal y una imagen vinculada a un lugar concreto.",
+      "texto": "Dialoga con La serpiente de Gilgamesh y otros poemas en el eco mesopotámico, pero articula un mosaico de estilos en vez de una voz iraquí concreta. Frente a Este vivir en vilo, enfatiza la variación formal ante el límite más que la resistencia cívica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419964465"
+        "isbn-9788437650050",
+        "isbn-9791388327384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67c0e4ec47deedf1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e88e03ece2c632c0",
+  "origen": "gemini-web"
 }

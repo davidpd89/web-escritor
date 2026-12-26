@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Pairing (Menú para dos): Algunas cosas saben mejor juntas combina romántica juvenil y erótica en su clasificación. Molino lo publica en tapa blanda con 464 páginas, firmado por Casey McQuiston e incluido en romance.",
+      "texto": "Interesa a lectoras de romance de ex que se reencuentran en un viaje cerrado. Theo y Kit rompieron en un vuelo y coinciden en el tour europeo que caduca, con tres semanas sin escapatoria.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
-        "editorial",
-        "numero_paginas",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La competición por enrollarse con más gente por Europa pone a prueba si de verdad superaron la ruptura. Francia, España e Italia aportan paisajes y sabores, pero el autobús obliga a convivir a diario.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rojo, blanco y sangre azul (Best Seller | Ficción) es el título de Casey McQuiston vinculado a Alex y Henry. Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl, abre otra serie frente a esta novela suelta de McQuiston.",
+      "texto": "Rojo, blanco y sangre azul convierte una falsa amistad entre Alex y Henry en cuestión de Estado. Menú para dos parte de una relación ya rota y de un vale de tour europeo compartido por Theo y Kit.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387871659",
-        "isbn-9788427224643"
+        "isbn-9791387871659"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "903507bd88fb5c6e",
+  "encargo": 2,
+  "fuente_hash": "278815b3bb5171c2",
   "origen": "meta-web"
 }

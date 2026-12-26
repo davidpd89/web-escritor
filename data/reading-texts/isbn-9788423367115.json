@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana María Matute sitúa Olvidado Rey Gudú (edición especial con cantos tintados): Edición especial con cantos tintados (Áncora & Delfín) entre aventuras, clásicos y fantasía, con rutas de fantasía Gaslamp y de mitos, leyendas y sagas. Sus 768 páginas marcan una lectura larga dentro de ese marco.",
+      "texto": "Especialmente indicada para lectores de fantasía épica que valoran la dimensión literaria de los mundos imaginarios. La maldición emocional de Gudú y las ambiciones de la Reina Ardid permiten abordar las consecuencias humanas del poder mediante una extensa historia de conquistas y magia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El reino de Olar constituye un escenario donde las disputas políticas conviven con seres sobrenaturales y antiguas fuerzas mágicas. La incapacidad del protagonista para experimentar determinados afectos convierte su ascenso al poder en un conflicto que trasciende las ambiciones territoriales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ediciones Destino publica esta versión el 2025-03-19 dentro de Áncora & Delfín, con cantos tintados y tapa dura. Frente a una edición corriente de Ana María Matute, el rasgo visible es ese acabado de los cantos en un tomo de 768 páginas.",
+      "texto": "Ediciones Destino publicó esta presentación especial el 19 de marzo de 2025, con 768 páginas encuadernadas en tapa dura. Los cantos tintados distinguen físicamente esta edición de la extensa novela fantástica, también disponible en tapa blanda y formatos digitales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "editorial",
         "fecha_publicacion",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Ana María Matute reúne cuentos de la misma autora, mientras Olvidado Rey Gudú (edición especial con cantos tintados): Edición especial con cantos tintados (Áncora & Delfín) se presenta como novela de fantasía de 768 páginas. El parecido es la firma de Ana María Matute; el formato de lectura cambia de piezas cuentísticas a un volumen extenso.",
+      "texto": "El Libro de Ana María Matute reúne materiales literarios y biográficos que permiten acercarse a la trayectoria de la escritora. Olvidado Rey Gudú ofrece una experiencia diferente: la inmersión continuada en un reino fantástico donde las intrigas dinásticas y la magia sostienen una única narración extensa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370047"
+        "isbn-9788418187797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31fc70a8405e4858",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a2f72168072df64c",
+  "origen": "chatgpt-web"
 }

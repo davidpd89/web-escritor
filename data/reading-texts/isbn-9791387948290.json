@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la Zuckos Company, los Universal Dance entran en la escuela más valorada de la ciudad a partir de 7 años. Nuevos compañeros y rivales aparecen antes del casting para bailar con Lola Lumer.",
+      "texto": "La segunda entrega de Universal Dance interesa a niños desde los 6 años que conocen al grupo formado en El gran concurso. La entrada en Zuckos Company introduce nuevas rivalidades y técnicas de baile. El casting de Lola Lumer exige ampliar el equipo y aprender a trabajar con otros bailarines.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "El segundo volumen contiene 124 páginas y mantiene la recomendación desde los 6 años. Las ilustraciones de Carolina Roda acompañan los ensayos, las relaciones entre compañeros y la preparación del casting. La lectura continúa una historia de grupo iniciada en la entrega anterior.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Universal Dance 01 - El gran concurso explica cómo se reúne el grupo para presentarse en la tele. La Escuela del Circo 01 también entra en una escuela artística, pero con solapas y desde 6 años.",
+      "texto": "Universal Dance 01 - El gran concurso presenta la formación de un equipo con cinco estilos de baile. La escuela de baile desarrolla su aprendizaje en Zuckos Company y añade la selección para acompañar a Lola Lumer. El estuche Universal Dance reúne ambas aventuras.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387948252",
-        "isbn-9791387948313"
+        "isbn-9791387948399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71b70db513aee3e2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ef40f55d3d17a483",
+  "origen": "copilot-web"
 }

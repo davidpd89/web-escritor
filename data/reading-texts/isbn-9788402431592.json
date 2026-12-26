@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape!, de Josep Escobar, es cómic infantil de humor centrado en el fútbol. Sus 96 páginas y la edición de Bruguera lo concretan frente a otros tebeos de Zipi y Zape. El tema futbolero es el rasgo que lo distingue.",
+      "texto": "Desde los 7 años, las historietas futbolísticas de Zipi y Zape interesan a lectores de cómic humorístico y deporte. El volumen reúne aventuras de los gemelos creados por Josep Escobar, con situaciones alrededor del balón y material adicional sobre los personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bruguera edita Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape!, de Josep Escobar, en tapa dura de 96 páginas y en Kindle. La edición en castellano es del 2026-05-14. La decisión es entre el álbum en tapa dura y la versión digital del mismo cómic.",
+      "modulo": "esta_edicion",
+      "texto": "Futbolerías reúne por primera vez en un único tomo 96 páginas de historietas de Zipi y Zape relacionadas con el fútbol. La recopilación incorpora un prólogo y contenido complementario, y se presenta en tapa dura. Su selección temática permite leer juntas aventuras deportivas antes dispersas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Zipi y Zape. Futbolerías está recomendado desde los 7 años y contiene 96 páginas de cómic en tapa dura. Las historias son episodios humorísticos relacionados con el fútbol, de modo que pueden leerse por separado. El volumen añade un prólogo y material complementario.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mundiales del Humor (Súper Humor Mortadelo 69), de Francisco Ibáñez, también une humor y fútbol en clave de mundiales. Josep Escobar lo hace con Zipi y Zape en Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape!.",
+      "texto": "Mundiales del Humor también utiliza personajes clásicos del tebeo para crear situaciones cómicas alrededor del fútbol. Futbolerías reúne episodios de Zipi y Zape, mientras que Los mellizos Escuadra 1 presenta otra pareja de hermanos vinculada a las aventuras futbolísticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788402431585"
@@ -41,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1d029a65d782008",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f05e17d3d8810793",
+  "origen": "copilot-web"
 }

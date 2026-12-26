@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeras lecturas nombra a quien empieza a leer y conoce a Bluey, con Taxi como tema del título. Quien aún necesita libros de cartón de pocas páginas encontrará 80 páginas seguidas.",
+      "texto": "A partir de 7 años, resulta adecuado para lectores que empiezan a desenvolverse solos con historias divididas en capítulos. El juego de taxis ofrece una sucesión de personajes y contratiempos fáciles de reconocer. La urgencia de llegar al aeropuerto mantiene un objetivo narrativo claro mientras los papeles familiares cambian continuamente.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "80 páginas en tapa blanda de Beascoa se llevan en la mochila para practicar Primeras lecturas con Taxi. En Kindle se lee en pantalla de viaje, aunque sin papel para seguir las palabras con el dedo.",
+      "modulo": "como_se_utiliza",
+      "texto": "Puede leerse de manera autónoma, avanzando capítulo a capítulo y siguiendo el trayecto del pasajero que necesita alcanzar su vuelo. Los cambios de personaje permiten comprobar quién interpreta cada papel dentro del juego familiar. También sirve para comentar cómo una misma situación cotidiana se transforma mediante la imaginación.",
       "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, ofrece 80 páginas organizadas en capítulos para practicar la lectura autónoma. La historia del taxi y la carrera de Hugo Borrinson hacia el aeropuerto proporciona un hilo narrativo fácil de seguir. Se publica en tapa blanda y Kindle, con unas dimensiones físicas de 15.4 × 0.7 × 21.5 cm.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - ¿Dónde está Bluey? (edición en español): Busca y encuentra (Pequeños curiosos) es para buscar imágenes. Primeras lecturas - Taxi se diferencia por su extensión de 80 páginas orientada a leer.",
+      "texto": "Más cuentos de 5 minutos también recoge aventuras familiares de Bluey, pero ofrece relatos breves independientes frente a una historia organizada en capítulos. ¿Dónde está Bluey? propone reconocer personajes y escenarios mediante búsquedas visuales, mientras Taxi exige seguir una secuencia narrativa y comprender los cambios de papel de sus protagonistas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448870355",
-        "isbn-9788448870812",
-        "isbn-9788448872823",
-        "isbn-9788448867775",
-        "isbn-9788448867492"
+        "isbn-9788448872069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abac47863a71a0b8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f4c61256bbde0eba",
+  "origen": "copilot-web"
 }

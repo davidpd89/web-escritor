@@ -4,33 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que buscan una novela de 300 páginas de L.E. Coleman. No encaja con quien busque un relato corto, porque El heredero es una novela extensa para seguir con calma.",
+      "texto": "La cuarta entrega de Los Puentes de Isabel interesa a lectores de fantasía épica con conflictos entre universos. William ha desaparecido y un niño nacido de la unión entre Luz y Oscuridad amenaza el equilibrio de los poderes antiguos. Isabel y Zagreus deben protegerlo durante sus primeros veintiún días de vulnerabilidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 300 páginas se prestan a la lectura en casa y fuera de ella sin pesar demasiado. En Kindle se lleva entero en el móvil para continuar la historia en cualquier momento.",
+      "modulo": "encaje_documentado",
+      "texto": "El Sistema de Universos se aproxima al colapso después de la desaparición de William, Príncipe de los Siete Cielos. Un recién nacido destinado a poseer un poder extraordinario permanece indefenso durante veintiún días. Isabel y Zagreus afrontan conspiraciones y profecías mientras intentan impedir que fuerzas ancestrales lo eliminen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Gran Guerra comparte autora con El heredero, de modo que quien quiera seguir la obra de la misma autora tiene ahí otro relato para continuar. Paradoja también es del mismo autor y ofrece otra historia distinta de la de El heredero, que tiene 300 páginas de fantasía y aventuras en tapa blanda.",
+      "texto": "La Gran Guerra desarrolla el conflicto entre poderes antiguos y alianzas que amenazan numerosos universos. Paradoja presenta los primeros misterios de Isabel Hearn y su conexión con Zagreus. El heredero desplaza el centro de la historia hacia la protección de un niño cuyo nacimiento puede alterar el equilibrio de todo el Sistema.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781949545555",
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e633713561fb533",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d659c1fa9176c705",
+  "origen": "copilot-web"
 }

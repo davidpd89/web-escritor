@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Maria Cazorla Prieto y Pablo Chico de firman una introducción al sistema tributario español dentro de Manuales. Con 970 páginas, funciona como obra de estudio del conjunto tributario, no como consulta breve sobre un impuesto concreto.",
+      "texto": "Manual de base para quienes necesitan un mapa completo de gravámenes estatales, autonómicos, locales y especiales. Luis Maria Cazorla Prieto y Pablo Chico de ordenan 970 páginas en Aranzadi.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "970 páginas en tapa blanda reúne Introducción al sistema tributario español (Manuales), de Luis Maria Cazorla Prieto y Pablo Chico de, en la edición de Aranzadi en castellano. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro para un manual tributario de esa extensión.",
+      "modulo": "lecturas_afines",
+      "texto": "Con La información y asistencia al obligado tributario mediante herramientas de inteligencia artificial comparte el terreno fiscal, pero aquí prima el catálogo de impuestos frente a la automatización. Frente a El Convenio de doble imposición entre España y Alemania, prioriza el panorama interno.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370610777",
+        "isbn-9788410856127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6b93077ab708de4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c07172ab10bcb913",
+  "origen": "gemini-web"
 }

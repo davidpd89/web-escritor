@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fuente de los leones, de Juan Antonio GARCIA SANCHEZ, se sitúa entre biografías y memorias e historia. Ocupa 384 páginas.",
+      "texto": "La historia de Azuqueca de Henares puede interesar a lectores de patrimonio local y de los orígenes de la aviación española. El libro incorpora referencias a personajes militares y figuras relacionadas con el nacimiento de la aeronáutica en Guadalajara.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aache,editorial publica La fuente de los leones en tapa blanda. Son 384 páginas en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido histórico relaciona la memoria de Azuqueca de Henares con personajes como los generales Vives Vich y Camino. La presencia de figuras vinculadas a los comienzos de la aeronáutica española conecta el estudio local con una dimensión histórica y tecnológica más amplia.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antonio Olaguer Feliú: Un Villafranquino Gobernador de Montevideo, Virrey del Río de la Plata y Ministro de la Guerra nombra a Antonio Olaguer Feliú y sus cargos en Montevideo y el Río de la Plata. La fuente de los leones, en cambio, no nombra a una persona en su título.",
+      "texto": "Antonio Olaguer Feliú ofrece una aproximación histórica centrada en una figura que desempeñó responsabilidades políticas y militares. La fuente de los leones también recupera personajes del ámbito militar, aunque los integra en un recorrido colectivo por la historia local y aeronáutica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399222425"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3fc15add3164bbe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9b6f81c5cef90c65",
+  "origen": "chatgpt-web"
 }

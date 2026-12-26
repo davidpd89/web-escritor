@@ -3,30 +3,36 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, en la edición de Penguin Random House Grupo Editorial. Sus 136 páginas forman un volumen ligero para llevar, subrayar y releer apartados concretos. No consta en Kindle ni en audiolibro entre los formatos disponibles.",
+      "modulo": "para_quien",
+      "texto": "La teoría sintérgica interesa a lectores de modelos especulativos sobre conciencia y percepción. Jacobo Grinberg-Zylberbaum propone que la experiencia de realidad surge de la interacción entre actividad neuronal y una estructura denominada lattice, desarrollando una interpretación personal de la relación entre mente y mundo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La interacción entre el campo neuronal y la lattice constituye el mecanismo central de la propuesta de Grinberg. El autor examina si la conciencia puede modificar la experiencia de la realidad y plantea la existencia de distintos niveles perceptivos. Son hipótesis teóricas que no deben confundirse con resultados científicos demostrados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El cerebro consciente / The Conscious Brain, de Jacobo Grinberg-Zylberbaum. Frente a La experiencia interna / The Inner Experience, también suya, aquí el eje es la teoría sintérgica.",
+      "texto": "La experiencia interna comparte el interés por la naturaleza de la realidad subjetiva. La teoría sintérgica desarrolla una explicación basada en la interacción entre actividad cerebral y lattice. El cerebro y los chamanes utiliza ese modelo para interpretar experiencias vinculadas al chamanismo mexicano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9798890987457",
-        "isbn-9786073861625"
+        "isbn-9786073862776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f9e979a33b3b548",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fa2d122e6920151b",
+  "origen": "copilot-web"
 }

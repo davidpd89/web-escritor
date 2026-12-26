@@ -4,20 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo volumen de La orden de las sombras, pensado para quienes ya vienen de la tragedia del Baile de la Lluvia. Lauren Magaziner reúne 416 páginas de aventuras con Fiora y el escuadrón Milespinas en la clandestinidad. Molino lo ofrece en tapa dura y Kindle.",
+      "texto": "Interesa a niños desde 9 años que siguen a Fiora en segunda entrega de academia secreta. Escuadrón Milespinas vive fugitivo tras Baile de la Lluvia y verdad interna pone en peligro unidad frente a hechiceros.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cuatrocientas dieciséis páginas en tapa dura o Kindle para lectores desde 9 años. Extensión larga para middle grade, compensada por acción, humor y conflicto sobre bien y mal dentro del equipo.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un nuevo enemigo cambia el formato de ¡Resuelve el misterio! 10 al sostener una trama de fugitivos en continuidad en vez de enigmas sueltos. Frente a ¡Resuelve el misterio! Escape Book 1, aquí manda la lealtad fracturada del grupo ante los hechiceros.",
+      "texto": "¡Resuelve el misterio! 10 - El caso de las momias gritonas deja elegir interrogatorios detectivescos. ¡Resuelve el misterio! Escape Book 1 - La mansión de los enigmas encierra con páginas selladas; Un nuevo enemigo es fantasía lineal de fugitivos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -29,7 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "580e321ebcdb693a",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "5b8893a3d0a29d06",
+  "origen": "meta-web"
 }

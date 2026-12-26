@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos los deseos que escribí sin ti (Best Seller | Ficción), de Cherry Chic, encaja con lectores juveniles que buscan romance en castellano. Quien prefiera historias alejadas del romance o de la narrativa juvenil encontrará otras opciones más afines.",
+      "texto": "Atraerá a lectores juveniles de cozy romance con regreso al pueblo y primer amor. Luna vuelve a Isla de Sal seis años después, entre la librería de Helena, amistades rotas y decisiones difíciles de perdonar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Penguin Bolsillo en castellano tiene 432 páginas: pesa en la mano, se subraya con facilidad y se presta a la relectura en casa. En Kindle, esas mismas 432 páginas caben en el móvil para leer en trayectos sin cargar con el volumen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de 16 años marca un romance juvenil con duelo familiar y ruptura prolongada. El tono acogedor convive con una vida que se derrumba, una madre recordada y un amor adolescente sin cerrar.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una historia de vuelta a casa tras marcharse en el peor momento, con la isla como refugio y herida. La librería en el acantilado concentra memoria familiar, amistad y posibilidad de reparar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El paraíso lleva tu nombre (Planeta), de Cherry Chic, comparte autora y romance, aunque sitúa su historia en un entorno mediterráneo de pueblo pequeño entre dos polos opuestos. El tiempo que tuvimos (Best Seller | Ficción), de Cherry Chic, mantiene la misma autora y el mismo registro romántico, por lo que sirve para seguir con su voz antes de cambiar de escritora.",
+      "texto": "El tiempo que tuvimos se apoya en una promesa entre mejores amigos renovada cada dos años. El paraíso lleva tu nombre propone un small town romance mediterráneo de polos opuestos, frente a un regreso marcado por el perdón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408332961",
-        "isbn-9788410381353"
+        "isbn-9788410381353",
+        "isbn-9788408332961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60d60ffdc9e908a4",
+  "encargo": 2,
+  "fuente_hash": "3c38e49f7b943a51",
   "origen": "meta-web"
 }

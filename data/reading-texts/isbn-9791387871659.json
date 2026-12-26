@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, según su clasificación juvenil, Rojo, blanco y sangre azul se sitúa en ficción literaria y romántica. Casey McQuiston firma esta edición de Penguin Bolsillo de 496 páginas, incluida por la editorial en novela juvenil.",
+      "texto": "Interesa a lectoras de romance juvenil con política y falsa amistad que se vuelve real. Alex, hijo de la presidenta de Estados Unidos, no soporta al príncipe Henry hasta que una foto los obliga a fingir.",
       "evidencias": [
         "genero_amazon",
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 16 años, con 496 páginas de romance y presión mediática. La prensa sensacionalista, el altercado fotografiado y las relaciones entre Estados Unidos y Reino Unido tensan la relación.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La falsa amistad publicada en Instagram funciona como operación de daños entre dos países. El conflicto mezcla imagen pública de la Casa Blanca con un vínculo privado que crece tras el plan oficial.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La correspondencia privada: Un libro de Rojo, blanco y sangre azul (Ficción crossover) pregunta qué fue de Alex y Henry después. Una última parada / One Last Stop cambia de pareja y de historia dentro de la obra de Casey McQuiston.",
+      "texto": "La correspondencia privada pregunta qué fue de Alex y Henry después de esta novela. Rojo, blanco y sangre azul cuenta el inicio forzado, del altercado fotografiado a la amistad fingida en Instagram.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073808439",
         "isbn-9788427258754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b47ef0d9894908cf",
+  "encargo": 2,
+  "fuente_hash": "b18786673ecd1221",
   "origen": "meta-web"
 }

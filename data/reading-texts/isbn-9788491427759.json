@@ -4,16 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ranking ilustrado de 40 páginas en tapa dura, atractivo para lectores infantiles que disfrutan de récords y rarezas biológicas. Recorre diez insectos singulares con ejemplos como escarabajos mitológicos o mantis llamativas.",
+      "texto": "Niños desde los 7 años aficionados a los bichos escalan una clasificación de insectos raros. Un escarabajo con nombre de héroe mitológico y una mantis que atrae insectos disputan los puestos altos.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta páginas ordenadas como Top Ten se leen puesto a puesto desde los 7 años, sin necesidad de terminarlas de una sentada. El ranking convierte cada insecto raro en una sorpresa breve, del escarabajo con nombre de héroe mitológico a la mantis que atrae a otros insectos. Algar Editorial lo presenta en tapa dura, como álbum de consulta y relectura.",
+      "evidencias": [
         "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La vida de los bichos en la curiosidad por artrópodos, pero aquí adopta el formato de lista competitiva breve. Frente a Curiosidades de los dinosaurios en 5 minutos, cambia la escala prehistórica por el asombro entomológico.",
+      "texto": "Curiosidades de los dinosaurios en 5 minutos cambia insectos actuales por animales extintos. La vida de los bichos recorre abejas, escarabajos y mariposas sin ordenarlas en un Top Ten.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9d7cdfb336f02f01",
-  "origen": "gemini-web"
+  "fuente_hash": "1f91d0b0c4825d04",
+  "origen": "meta-web"
 }

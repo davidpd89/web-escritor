@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Cómo empezó todo? plantea el origen en 80 páginas de divulgación científica de Stephen Hawking. Quien espere un manual técnico o una historia de ficción sobre el origen encontrará otro planteamiento.",
+      "texto": "A lectores del origen del cosmos les recomiendo esta pregunta breve de Stephen Hawking. Explora nacimiento del universo y papel de Dios en su origen. Física teórica indaga en surgimiento espontáneo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Cómo empezó todo?: Breves respuestas, grandes preguntas (Biblioteca Stephen Hawking) reúne 80 páginas de Stephen Hawking en libro de bolsillo y tapa blanda de Booket. Su brevedad permite llevarlo en una mochila pequeña y leerlo por respuestas sin reservar muchas sesiones. Quien prefiera Kindle o audiolibro no encontrará esas versiones entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "En bolsillo Booket, forma parte de cuatro volúmenes llegados a España tras éxito en Reino Unido. Prólogo de científicos nacionales acerca el pensamiento de Hawking. David Jou traduce estas 80 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
         "edicion",
         "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Leyes naturales, espacio y tiempo se conectan para pensar un universo que surge espontáneamente. Dios como creador queda cuestionado desde la física. Origen de agujeros negros y del tiempo aparece en el marco del prólogo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Sobreviviremos en la Tierra?: Breves respuestas, grandes preguntas (Biblioteca Stephen Hawking) comparte colección y estructura con ¿Cómo empezó todo?: Breves respuestas, grandes preguntas (Biblioteca Stephen Hawking). Aquel mira a la supervivencia terrestre; este, al comienzo de todo.",
+      "texto": "¿Qué hay dentro de un agujero negro? baja a fenómenos extremos y viaje en el tiempo. ¿Cómo empezó todo? sube al nacimiento del cosmos y a Dios como creador. Ambos son volúmenes breves; cambia el interior extremo por el principio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408315100"
+        "isbn-9788408315698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fac6b4d0cbb99bbb",
+  "encargo": 2,
+  "fuente_hash": "1c19153f0f229712",
   "origen": "meta-web"
 }

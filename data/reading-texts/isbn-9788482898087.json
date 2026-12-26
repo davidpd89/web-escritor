@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A por el mundial 2026 se dirige al público infantil interesado en el fútbol y el tiempo libre. Iker Biguri lo firma en 48 páginas, una extensión corta para lectores que empiezan con libros de ocio.",
+      "texto": "De 6 a 16 años, A por el mundial 2026 permite conocer selecciones, jugadores y sedes mientras se sigue el torneo. Interesa a niños y adolescentes aficionados al fútbol que disfrutan completando libros con pegatinas. Incluye más de 500 adhesivos de banderas para personalizar las páginas durante la competición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "A por el mundial 2026 llega en tapa blanda de Edicións Do Cumio, sin versión en tapa dura ni digital. Son 48 páginas en castellano para un libro infantil de ocio y tiempo libre. La fecha editorial recogida es el 16 de abril de 2026.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las más de 500 pegatinas permiten incorporar banderas de los países participantes y personalizar el seguimiento del Mundial 2026. El lector puede consultar información sobre selecciones, estrellas y sedes antes de cada encuentro. El libro está pensado para actualizarse partido a partido conforme avanza el torneo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja recomendada va de los 6 a los 16 años, con 48 páginas dedicadas al Mundial 2026. Las pegatinas añaden una actividad manual al contenido informativo sobre equipos y jugadores. La extensión permite utilizarlo como cuaderno de seguimiento durante la competición, en lugar de leerlo únicamente de principio a fin.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Copa Mundial de la FIFA 2026: La guía oficial (Lo más visto), de Jesús Cañadas, trata el mismo mundial que A por el mundial 2026. La diferencia está en el planteamiento: guía oficial frente a un libro infantil de 48 páginas de Iker Biguri.",
+      "texto": "Copa Mundial de la FIFA 2026 también reúne selecciones, jugadores, estadísticas y sedes, pero funciona principalmente como guía informativa del torneo. A por el mundial 2026 añade más de 500 pegatinas para seguir los encuentros. 365 curiosidades asombrosas sobre los mundiales de fútbol amplía el interés hacia anécdotas históricas de distintas ediciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387973117"
+        "isbn-9791387973117",
+        "isbn-9788427256224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "179f1bd8767e82fa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f22afc35ece87f4c",
+  "origen": "copilot-web"
 }

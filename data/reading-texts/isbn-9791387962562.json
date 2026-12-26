@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mugi trabaja en la cafetería de caballeros donde Kurose la llama alteza, en el tercer tomo de Mika Satonaka. Desde los 12 años, el romance escolar shōjo continúa en 172 páginas.",
+      "texto": "Tercer tomo de la serie Pink & Habanero, pensado desde los 14 años para fans del romance escolar con comedia. Mika Satonaka lleva en 172 páginas a Mugi a compartir turnos con Kurose, en traducción de Alejandro Sánchez Herrera.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
         "autores",
-        "genero_amazon",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 14 años por su tono desenfadado de comedia romántica. El contraste entre el trato cortés en la cafetería de caballeros y la frialdad fuera de servicio se queda en el malentendido ligero.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Kurose, popular en clase, cambia entre el modo caballeresco de la cafetería y un trato seco al acabar la jornada. Mugi, negada hablando con chicos, cubre turnos allí y sostiene el enredo romántico con humor.",
+      "texto": "Juega con la doble cara de un compañero popular que pasa de llamar alteza a mostrarse distante. Trabajar codo con codo acelera los nervios de una protagonista bloqueada al hablar con chicos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pink & Habanero 1 (Shôjo) y Pink & Habanero 2 (Shôjo) preceden a este tercer tomo de Mugi y Kurose. Mi amor por Yamada está al Nv. 999 9 (Shôjo) también es shōjo, pero con otro personaje nuevo que lo altera todo.",
+      "texto": "Da continuidad directa a Pink & Habanero 2 y Pink & Habanero 1 en personajes y escenario, pero aprieta la convivencia laboral. A diferencia de Enamoraos, falsos ángeles, ocupa el puesto 22 de Cómics y novelas gráficas juveniles de humor en diciembre de 2026.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9791387962180",
         "isbn-9791387962197",
-        "isbn-9791387962258"
+        "isbn-9791387962180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23d07258b2864fe9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "98510d49cd5e6e90",
+  "origen": "gemini-web"
 }

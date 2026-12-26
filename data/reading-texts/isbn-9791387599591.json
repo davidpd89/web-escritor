@@ -3,30 +3,45 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reino de Cordelia S.l. aparece en la edición en tapa blanda de 120 páginas. No hay otro formato disponible para Cinco islas: 113 (Los Versos de Cordelia).",
+      "modulo": "para_quien",
+      "texto": "Interesa a lectores de prosa poética con Grecia clásica e Ítaca como reclamo constante. Maru Bernal convierte a cinco mujeres griegas en alter egos que buscan anclaje, impulso y promesa.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "16 años es la edad recomendada para este cuaderno de bitácora de 120 páginas. Naufragio, tormenta, escollo y demorar el regreso a puerto dan densidad al viaje, sin contenido delicado documentado.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada escala apoya en tierra, tiende brazos al cielo y mira a la mar bajo reclamo de Ítaca. Transitar de babor a estribor y de proa a popa convierte destino homérico en nave, bajío y regazo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A solo un paso: 108 (Los Versos de Cordelia) y Como la vida: 110 (Los Versos de Cordelia) comparten colección y numeración cercana. Cinco islas se diferencia por su título insular y por ser el 113 de Los Versos de Cordelia.",
+      "texto": "El nombre de una isla viaja poéticamente hacia un sueño insular, destino único frente a cinco mujeres y cinco islas. Google maps no responde busca asideros entre memoria y afectos contemporáneos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387599454",
-        "isbn-9791387599430"
+        "isbn-9791387599478",
+        "isbn-9788480174831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ceb0c569095cc53f",
+  "encargo": 2,
+  "fuente_hash": "0e73da4e8868de52",
   "origen": "meta-web"
 }

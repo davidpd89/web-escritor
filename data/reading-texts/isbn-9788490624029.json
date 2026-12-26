@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reina descalza pone a una reina en el centro del título de Ildefonso Falcones, con 752 páginas. Amazon lo ubica en inmigración dentro de contemporánea y literaria, y la editorial añade historia y romance.",
+      "texto": "Sevilla en enero de 1748 une a Caridad, huida de un pasado esclavo en Cuba, con Milagros Carmona, gitana de Triana. Llega a quien busca novela histórica del siglo XVIII centrada en amistad, pasión y venganza entre dos mujeres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Milagros ama a Pedro García pese a los odios familiares y Caridad reprime lo que siente por Melchor Vega, abuelo de su amiga. Un mandato real que proscribe a los gitanos separa sus caminos hasta reencontrarlas en Madrid.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Balzac y la joven costurera china -LB- (S) (Best Seller | Ficción), de Dai Sijie, comparte sello Best Seller | Ficción con La reina descalza. Aquí mandan Ildefonso Falcones y sus 752 páginas; allí el título une a Balzac con una costurera china.",
+      "texto": "La catedral del mar también sigue una vida humilde en Barcelona, pero en el siglo XIV y alrededor de Santa María de la Mar. La reina descalza se mueve entre Sevilla y Madrid en 1748, con zarabandas, fandangos y teatros.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498387469"
+        "isbn-9788466388177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "218dfe75aeaf7f29",
+  "encargo": 2,
+  "fuente_hash": "6a6dec4fe31587b0",
   "origen": "meta-web"
 }

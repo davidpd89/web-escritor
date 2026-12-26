@@ -4,46 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dobby protagoniza esta entrega infantil de Pocket Potters, vinculada al universo de Harry Potter. El título la identifica con el número 7 y sus 32 páginas presentan una extensión breve dentro de la colección de J.K. Rowling.",
+      "texto": "Entre los 7 y los 8 años, esta miniguía encaja con pequeños lectores interesados en conocer mejor a Dobby. Sus preguntas y curiosidades recorren las aficiones del personaje, sus prendas favoritas y algunos episodios de su relación con el mundo de la magia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 32 páginas de Pocket Potters - Dobby: 7 (Harry Potter) están encuadernadas en tapa dura. Salamandra publica esta edición en castellano con fecha editorial de 2026-09-03, manteniendo la denominación Pocket Potters y el nombre de Dobby en el título.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 32 páginas en tapa dura proporcionan una extensión manejable para la franja de edad recomendada. La organización mediante preguntas y detalles concretos sobre el elfo doméstico permite realizar lecturas breves y volver después a las curiosidades que despierten mayor interés.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters - Hagrid: 6 (Harry Potter) pertenece a la misma colección que Pocket Potters - Dobby: 7 (Harry Potter), ambas obras de J.K. Rowling. Cada título se centra en un personaje diferente: Hagrid en el volumen identificado con el número 6 y Dobby en el identificado con el 7.",
+      "texto": "Pocket Potters - Hagrid y Pocket Potters - Harry Potter mantienen el mismo planteamiento de miniguías coleccionables dirigidas a primeros lectores. Este volumen dedica su atención a un elfo doméstico y a sus peculiaridades, mientras los otros permiten descubrir personajes diferentes del mismo universo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419868862",
         "isbn-9788419868442",
+        "isbn-9788419868435",
         "isbn-9788419868459",
-        "isbn-9788419868602",
         "isbn-9788419868596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c61e4780c72b840",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "460831bb39a642ce",
+  "origen": "chatgpt-web"
 }

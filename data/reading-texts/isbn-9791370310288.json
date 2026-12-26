@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Persuasión interesa a lectores de romance clásico sobre decisiones impuestas y amores que regresan después de años. Anne Elliot renunció a una relación por influencia ajena y debe afrontar las consecuencias de aquella elección. El reencuentro con el capitán Wentworth plantea la posibilidad de actuar ahora según sus propios sentimientos.",
+      "texto": "Novela de madurez para lectores que buscan ironía contenida y dilemas de clase en la narrativa decimonónica. Jane Austen centra el relato en la deuda de Anne Elliot con una decisión ajena.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La reaparición del capitán Wentworth pone a prueba la resignación de Anne tras ceder a consejos externos. El conflicto opone el peso de las convenciones a la disposición de empezar de nuevo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio comparte con Persuasión el conflicto entre las expectativas sociales y la elección sentimental. Orgullo y prejuicio desarrolla esa tensión mediante primeras impresiones y malentendidos; Persuasión parte de una renuncia amorosa que pesa sobre Anne Elliot años después. La segunda concede mayor importancia al arrepentimiento y a la posibilidad de rectificar.",
+      "texto": "Con Orgullo y prejuicio comparte el escrutinio de costumbres británicas, pero aquí el tono es más elegíaco y menos satírico. Frente a Estuche Jane Austen, ofrece la novela en volumen único sin el recorrido conjunto de tres títulos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370311353",
+        "isbn-9788408305200",
         "isbn-9788466246187"
       ]
     }
@@ -25,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fd53bd0aa63503f7",
-  "origen": "copilot-web"
+  "fuente_hash": "77b24971163aab05",
+  "origen": "gemini-web"
 }

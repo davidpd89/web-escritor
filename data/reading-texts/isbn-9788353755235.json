@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 2 a 5 años, 100 000 porqués acompaña a niños curiosos que empiezan a preguntar cómo funciona su entorno. Spaulding C Crystal organiza 112 preguntas en 14 capítulos sobre el cuerpo, los animales, el agua, la luz y otros fenómenos cotidianos. Las respuestas sencillas y las ilustraciones están pensadas para compartir la lectura con un adulto.",
+      "texto": "De 2 a 5 años, este libro interesa a niños que preguntan cómo funciona su cuerpo y lo que observan alrededor. Las explicaciones abarcan animales, plantas, agua, sonidos y fenómenos cotidianos. Sus 112 preguntas permiten compartir pequeñas actividades de descubrimiento con un adulto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Las 112 preguntas de 100 000 porqués permiten elegir un tema y comentarlo con un niño mediante ejemplos cercanos. Los capítulos agrupan cuestiones sobre sentidos, emociones, plantas, vehículos y estaciones. Las ilustraciones y actividades ayudan a relacionar las explicaciones con observaciones realizadas en casa o al aire libre.",
+      "texto": "Las 112 preguntas están distribuidas en 14 capítulos sobre asuntos como los sentidos, las emociones, el tiempo y la naturaleza. Un adulto puede seleccionar una cuestión y relacionar la respuesta con situaciones cotidianas. Las ilustraciones y actividades acompañan las explicaciones para facilitar la observación y la conversación.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El intervalo recomendado es de 2 a 5 años y el volumen contiene 82 páginas. La organización en capítulos temáticos permite consultar preguntas por separado, sin seguir una lectura continua. Las respuestas breves y las ilustraciones están concebidas para acompañar el aprendizaje de niños pequeños.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer atlas del mundo comparte con 100 000 porqués el propósito de explicar el entorno a lectores infantiles mediante recursos visuales. Kate Baker y Teresa Bellón organizan el descubrimiento alrededor de continentes, animales y culturas; Spaulding C Crystal parte de preguntas sobre fenómenos cotidianos, desde el cuerpo humano hasta el tiempo atmosférico.",
+      "texto": "Mi primer atlas del mundo también introduce conocimientos mediante imágenes, pero organiza el contenido alrededor de continentes, animales y culturas. Enciclopedia infográfica Britannica presenta información mediante gráficos y mapas. 100 000 porqués utiliza preguntas cotidianas y respuestas sencillas para niños de menor edad.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada"
       ],
       "enlaces": [
+        "isbn-9791388439155",
         "isbn-9788408321361"
       ]
     }
@@ -36,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4cfe8e654d033163",
+  "fuente_hash": "4b3fdf7397884f24",
   "origen": "copilot-web"
 }

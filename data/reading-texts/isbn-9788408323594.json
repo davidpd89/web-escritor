@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía con romance y aventuras en series largas. No encaja con quien prefiera una historia cerrada, porque el título lo identifica como el n.º 2 de la Serie los Reinos de Nyaxia.",
+      "texto": "El segundo Reinos de Nyaxia interesa desde los 16 años a lectores de fantasía vampírica con intrigas sucesorias. Oraya afronta la muerte de su familia y la traición de Raihn mientras la Casa de la Sangre amenaza el reino. Una alianza con su antiguo adversario puede devolverle el poder, pero también reabrir el conflicto sentimental.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo de Booket, sin edición en Kindle ni en audiolibro en los formatos disponibles. Sus 688 páginas lo convierten en un volumen pesado para llevar cada día en el bolso. Funciona mejor como lectura en casa, en sesiones largas, donde se puede seguir la Serie los Reinos de Nyaxia sin interrupciones.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la historia presenta las consecuencias de un torneo sangriento, una muerte familiar y una relación marcada por la traición. Oraya permanece cautiva mientras distintas facciones vampíricas disputan el trono. La violencia, el duelo, la venganza y una atracción emocionalmente conflictiva son sus contenidos más delicados.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Oraya necesita recuperar su posición después del Kejari, pero los nobles rechazan a Raihn y la Casa de la Sangre amenaza la estabilidad política. La alianza que él propone obliga a colaborar a dos personajes enfrentados por una traición. El conflicto combina la disputa por la corona con la búsqueda de un poder ligado al pasado paterno de Oraya.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La serpiente y las alas de la noche: 1 (Novela), de Carissa Broadbent, es de la misma autora y abre la Serie los Reinos de Nyaxia, así que conviene leerlo antes que este segundo volumen. El pájaro y el corazón de piedra: Serie los Reinos de Nyaxia, 3 (Novela), de Carissa Broadbent, sigue después, con el mismo mundo y la misma autora.",
+      "texto": "La serpiente y las alas de la noche introduce el Kejari y la alianza entre Oraya y Raihn para sobrevivir a una competición mortal. El pájaro y el corazón de piedra continúa la serie con una misión relacionada con el inframundo. Las cenizas y el rey maldito se concentra en las consecuencias políticas y sentimentales del torneo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408314288",
-        "isbn-9788408331490",
         "isbn-9788408292487",
-        "isbn-9788408323587"
+        "isbn-9788408303633",
+        "isbn-9788408331490",
+        "isbn-9788408323587",
+        "isbn-9788408314288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2485c6fb9a34945a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "08106b413f222472",
+  "origen": "copilot-web"
 }

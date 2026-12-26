@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Wunderly protagoniza este misterio ambientado, según el título, en Estambul. El título lo identifica como el n.º 3 y lo sitúa en Cozy crime, dato clave para quien sigue el orden de la serie de Erica Ruth Neubauer.",
+      "texto": "La tercera entrega de Los misterios de Jane Wunderly lleva a la detective a Estambul en 1926. Interesa a lectores de misterio histórico con humor y elementos románticos. Jane investiga la desaparición de su padre junto a Redvers, siguiendo las pistas de una reliquia vinculada al Imperio otomano.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maeva Ediciones lo publica en castellano en tapa blanda, con 320 páginas. No consta Kindle ni audiolibro entre los formatos disponibles para Intriga en Estambul: Un misterio para Jane Wunderly: 3 (Cozy crime).",
+      "modulo": "encaje_documentado",
+      "texto": "El profesor Wunderly desaparece mientras investiga una antigua reliquia, y Jane debe reconstruir sus movimientos por Estambul. Redvers y la tía Millie participan en una búsqueda que incorpora leyendas relacionadas con Solimán el Magnífico. La investigación combina secretos históricos, amenazas personales y un desplazamiento inesperado en el Orient Express.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Muerte bajo el muérdago: Un misterio para Jane Wunderly mantiene a Jane Wunderly en un cozy crime de la década de 1920, con vacaciones navideñas y una mansión. Este volumen traslada el caso a Estambul y el título lo marca como el n.º 3.",
+      "texto": "Pack Cozy Crime reúne los dos primeros casos de Jane Wunderly, ambientados en El Cairo y el Atlántico durante 1926. Intriga en Estambul continúa la serie con una desaparición familiar y una reliquia otomana. Muerte bajo el muérdago mantiene el misterio histórico y el humor, pero traslada la investigación a unas vacaciones navideñas en una mansión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9791388136139",
         "isbn-9791388136443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c4cf59446626e99",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3c78c8226d39722b",
+  "origen": "copilot-web"
 }

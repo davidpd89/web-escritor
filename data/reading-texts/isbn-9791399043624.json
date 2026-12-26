@@ -1,43 +1,37 @@
 {
   "id": "isbn-9791399043624",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que quieran un libro concreto de Vicente Aleixandre, Historia del corazón: 55, de 130 páginas. Es una extensión manejable para leerlo seguido o volver a poemas sueltos. No encaja con quien busque correspondencia del autor, narrativa o un volumen extenso de obras completas.",
+      "texto": "La etapa humanista de Vicente Aleixandre interesa a lectores de poesía española de posguerra. Historia del corazón, publicado originalmente en 1954, desplaza la atención desde las imágenes metafísicas hacia el sufrimiento humano y la vida cotidiana. Su lenguaje resulta menos hermético que el de sus libros anteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Averso Poesía. Sus 130 páginas hacen un ejemplar ligero para llevar, releer y subrayar sin cargar un tomo rígido. Quien lo quiera como pieza de conservación o regalo no tiene alternativa en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Historia del corazón marca un cambio en la poesía de Aleixandre hacia una conciencia social y afectiva. El recuerdo de la infancia, la experiencia cotidiana y el dolor compartido sustituyen parte de sus anteriores preocupaciones místicas. El corazón funciona como símbolo de una relación ética con los demás.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La destrucción o el amor (Best Seller | Ediciones Conmemorativas), también de Vicente Aleixandre, por compartir autoría. Frente a Cartas a Guillermo Carnero (1966-1974), Historia del corazón: 55 se sitúa en la poesía.",
+      "texto": "La destrucción o el amor también utiliza el amor como fuerza central de la poesía de Aleixandre, pero pertenece a su vertiente más visionaria. Historia del corazón desarrolla una expresión más cercana a la experiencia cotidiana y amplía el interés hacia el sufrimiento y la solidaridad humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466396271",
-        "isbn-9788445142806"
+        "isbn-9788466396271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87cd86bd41b5eb34",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "96389b22925008e6",
+  "origen": "copilot-web"
 }

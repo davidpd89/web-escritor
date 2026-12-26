@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio en una novela de 240 páginas de Élmer Mendoza. Quien prefiera una lectura sin crimen como centro, a juzgar por el título Un asesino solitario / A Lone Assassin, encontrará aquí un planteamiento distinto.",
+      "texto": "Primera novela de Élmer Mendoza, aparecida en 1999: se recomienda a lectores de novela negra mexicana desde el pistolero. Jorge Macías, el Europeo, eliminaba enemigos del sistema y queda extraviado al final del sexenio. Misión de asesinar a candidato oficial lo devuelve al territorio disputado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Misión especial de asesinar a candidato presidencial oficial en territorio disputado por narcos y policías judiciales. Conspiraciones diversas coinciden en un solo hombre extraviado del poder.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, un formato manejable para llevar sus 240 páginas fuera de casa. Para leer en papel sin el peso de un volumen mayor, esa edición de Penguin Random House Grupo Editorial es la que consta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Balas de plata / Silver Bullets comparte autoría con este libro, pues también es de Élmer Mendoza. La prueba del ácido / The Acid Test ofrece otra novela del mismo autor para seguir comparando su narrativa de misterio.",
+      "texto": "La sirena y el jubilado sigue a Carmen Larrañaga, candidata tiroteada que necesita protección de jubilado Néstor del Valle. Un asesino solitario invierte mirada: pistolero gubernamental recibe encargo contra candidato presidencial oficial. Política y crimen se cruzan desde víctima y ejecutor.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073861656",
-        "isbn-9786073861663"
+        "isbn-9786073868587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16fd7fd1169d89ee",
+  "encargo": 2,
+  "fuente_hash": "b229bf4ae4260cb6",
   "origen": "meta-web"
 }

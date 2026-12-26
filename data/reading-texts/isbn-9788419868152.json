@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navidad en Hogwarts (Harry Potter) se centra en la celebración navideña dentro del universo de Harry Potter. La obra de J.K. Rowling pertenece al ámbito infantil y familiar, y sus 40 páginas ofrecen una extensión considerablemente más breve que la de las novelas principales de la serie.",
+      "texto": "A partir de 4 años, sirve para acercar Hogwarts a niños que aún escuchan cuentos ilustrados. Harry, Ron y Hermione abren regalos junto a la chimenea de la sala común de Gryffindor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra presenta Navidad en Hogwarts (Harry Potter) en una edición de tapa dura de 40 páginas. El volumen está publicado en castellano y corresponde a la edición del 17 de octubre de 2024, con una extensión concreta que permite distinguirlo de los libros más largos de Harry Potter.",
+      "modulo": "esta_edicion",
+      "texto": "Es el primer álbum ilustrado navideño del mundo mágico, con ilustraciones nuevas de Ziyi Yao. El texto se extrae de Harry Potter y la piedra filosofal y se presenta en formato regalo a todo color.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tiene 40 páginas en tapa dura grande, para lectura compartida desde los 4 años. El campo de quidditch nevado y el Gran Comedor con velas, muérdago y abetos ocupan el centro visual.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cerdito de Navidad: 502007 (Colección Salamandra Middle Grade) [versión en español] comparte con Navidad en Hogwarts (Harry Potter) la temática navideña y la autoría de J.K. Rowling. El primero pertenece a la Colección Salamandra Middle Grade, mientras que el segundo sitúa expresamente la Navidad en Hogwarts, dentro del universo de Harry Potter.",
+      "texto": "Harry Potter y la piedra filosofal en edición MinaLima es novela ilustrada interactiva con sorpresas. Navidad en Hogwarts toma un pasaje navideño de esa novela y lo convierte en álbum breve para pequeños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418637742"
+        "isbn-9788418174070",
+        "isbn-9788419275806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ada0eb546c3a5c2",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9b28e9fed9470503",
+  "origen": "meta-web"
 }

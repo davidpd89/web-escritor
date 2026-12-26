@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que buscan una novela de 320 páginas firmada por Alex Aster. Quien prefiera otro género o una lectura muy breve encontrará en Un verano en NY (Sin límites) una propuesta distinta.",
+      "texto": "Un verano en NY interesa a lectores de comedia romántica con antiguos amantes obligados a colaborar. Elle debe escribir un guion en Nueva York antes de terminar el verano y necesita la ayuda de Parker Warren, su vecino multimillonario. Él busca aparentar estabilidad sentimental por motivos empresariales, lo que convierte sus intereses en un acuerdo complicado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible y hace llevaderas sus 320 páginas para leer fuera de casa. Sin Kindle entre las opciones, esta edición se lee en papel.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la novela presenta una relación marcada por un encuentro íntimo anterior, rivalidad y fingimiento sentimental. Elle y Parker deben negociar intereses personales y profesionales mientras reaparece la atracción. El contenido se centra en la tensión romántica adulta y los conflictos derivados de una relación simulada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Elle necesita superar su bloqueo creativo para entregar un guion ambientado en ocho localizaciones de Nueva York. Parker dispone del acceso que ella necesita y, a su vez, debe fingir una relación estable para proteger su empresa tecnológica. La novela utiliza ese intercambio de favores para desarrollar un romance entre antiguos amantes enfrentados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es con Lightlark (edición en español) (Lightlark 1) (Sin límites), porque ambos son de Alex Aster. Se diferencia en que aquel se identifica como inicio de una serie y este se presenta con un verano en el título.",
+      "texto": "Un verano en NY comparte con Starside una relación marcada por una antigua traición y la necesidad de colaborar con alguien en quien cuesta confiar. Starside desarrolla ese conflicto en una competición mortal por la magia; Un verano en NY lo traslada a la industria cinematográfica, con un guion pendiente y una relación fingida por motivos empresariales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419191755"
+        "isbn-9791387949044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7344386cc897e652",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a3cd2b3304c6f20a",
+  "origen": "copilot-web"
 }

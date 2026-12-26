@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que leen poesía en sesiones cortas y quieren conocer la poesía taiwanesa contemporánea en castellano. No encaja con quien busque narración continuada, porque el libro reúne poemas y no una historia con argumento seguido.",
+      "texto": "Conviene a lectores de poesía traducida que quieran un siglo taiwanés en voces plurales. Clasicismo chino, vanguardia occidental, ecos lorquianos e intimidad conviven en 272 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda de Visor Libros, en castellano y dentro de Ediciones Especiales, y es el único formato disponible. Con 272 páginas, el volumen se presta a leer unos pocos poemas en cada sentada y a volver a ellos sin tener que retomar un argumento. Al ser tapa blanda, resulta más fácil de llevar y de manejar que un volumen rígido cuando se lee en ratos cortos.",
+      "modulo": "encaje_documentado",
+      "texto": "Sociedades literarias, ideologías, nostalgia y retorno a lo autóctono forman el recorrido. Colonialismo japonés, ley marcial, democracia y localismo dan contexto histórico a los poemas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Antología de cuentos taiwaneses contemporáneos (Ediciones Especiales), de Luisa Shu-Ying Chang, Luisa Cheng-Fan Chen, comparte autoría y origen taiwanés, pero aquella reúne cuentos y esta reúne poesía. Respecto a Breve historia de la literatura taiwanesa (Ediciones Especiales), de Luisa Shu-Ying Chang, Luisa Cheng-Fan Chen, la diferencia está en el enfoque: aquí se leen poemas y allí se ofrece un contorno de la literatura taiwanesa para el público hispanohablante.",
+      "modulo": "esta_edicion",
+      "texto": "Taiwán en español culmina un proyecto 2023–2026 con este volumen de Visor Libros en tapa blanda. Traductores, revisores y académicos taiwaneses y españoles firman el trabajo conjunto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de cuentos taiwaneses contemporáneos recorre penumbra colonial y voz propia en narraciones. La antología poética hace ese arco en poemas, sociedades literarias y vanguardia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387745622",
-        "isbn-9791387745264"
+        "isbn-9788466363754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "314383945af106a0",
+  "encargo": 2,
+  "fuente_hash": "84d6afe47225c902",
   "origen": "meta-web"
 }

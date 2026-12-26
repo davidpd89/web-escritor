@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, los lectores de aventuras marítimas pueden acercarse a Jim Hawkins mediante esta adaptación gráfica. La búsqueda de un tesoro enfrenta al protagonista con piratas y personajes de intenciones inciertas. El dosier final añade información sobre Stevenson y las circunstancias históricas, artísticas y sociales de su obra.",
+      "texto": "De 12 a 18 años, adaptación gráfica de 64 páginas: se recomienda a jóvenes que entran en Stevenson por cómic de piratas. Jim Hawkins ayuda a sus padres hasta que hombre con coleta y cicatriz revela mapa del tesoro.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Para 12 a 18 años, con barcos corsarios, banderas negras, calaveras y búsqueda de riquezas en alta mar. Violencia pirata queda en aventura clásica adaptada y dosier final contextualiza autor y época. Traducción de Albert Agut Iglesias acompaña formato breve.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "traduccion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jim Hawkins protagoniza una aventura construida alrededor de un mapa que conduce a una fortuna escondida. Los barcos piratas, las amenazas y la posibilidad de enriquecerse impulsan el conflicto. La narración gráfica se completa con un apartado documental que sitúa la novela de Stevenson en su contexto literario e histórico.",
+      "texto": "Historia de mapas y fortunas se condensa en viñetas, con chico normal arrastrado a aventura de barcos y corsarios. Dosier histórico, artístico, literario, económico y social cierra lectura para aula o biblioteca. Ritmo visual sustituye descripción novelesca extensa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla del tesoro y La Isla del Tesoro Comic también trasladan a viñetas la historia de piratas de Stevenson. Esta versión concentra la aventura de Jim Hawkins en 64 páginas y añade un dosier sobre el autor y su época. El Club de los Suicidas comparte la intriga y el peligro, pero cambia el mar por una sociedad secreta.",
+      "texto": "La Isla del Tesoro Comic recuerda verano lluvioso de 1881 en que Stevenson empezó novela. Esta adaptación Austral suma dosier final sobre contexto y traducción de Albert Agut Iglesias. Mismo tesoro, distinto aparato escolar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "traduccion"
       ],
       "enlaces": [
         "isbn-9788410043992",
@@ -37,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b544673fddfec866",
-  "origen": "copilot-web"
+  "fuente_hash": "efcfd6a4841fe054",
+  "origen": "meta-web"
 }

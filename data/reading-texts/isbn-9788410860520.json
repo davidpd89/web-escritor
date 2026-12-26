@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La narrativa juvenil con componentes históricos define el público de En tu piel (Grandes Lectores), de Chiara Carminati. Sus 160 páginas encajan con quien busca una novela de extensión contenida, mientras que su orientación juvenil la aleja de las obras históricas de carácter académico.",
+      "texto": "Desde los 14 años, En tu piel se recomienda a lectores de ficción histórica sobre infancia, identidad y pertenencia. Chiara Carminati reconstruye las vidas de Giovanna, Caterina y Vittorio a partir de documentos del Instituto San Felipe Neri de Portogruaro. Sus distintas trayectorias muestran las consecuencias personales de crecer sin una familia de origen conocida.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, En tu piel aborda la situación de menores considerados huérfanos tras la guerra y separados de sus familias de origen. Incluye adopción, cambios de identidad, abandono y búsqueda de afecto, asuntos que pueden resultar dolorosos. Sus 160 páginas desarrollan estas experiencias mediante tres personajes cuyas vidas toman caminos distintos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tu piel (Grandes Lectores) cuenta con una edición de 160 páginas en tapa blanda. Editorial Bambú la publica en castellano, en un volumen físico que permite transportar la lectura y volver a sus páginas sin utilizar una pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "El Instituto para los hijos de la guerra de Portogruaro reúne a Giovanna, Caterina y Vittorio durante su infancia. La separación posterior permite explorar distintas respuestas a la pérdida de identidad y al deseo de pertenecer a una familia. Chiara Carminati utiliza expedientes históricos del centro para construir una ficción sobre las consecuencias duraderas de los conflictos bélicos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A flor de piel comparte autoría con En tu piel (Grandes Lectores): ambos títulos son de Chiara Carminati. Ahora que estamos juntos (Ficción), de Roc Casagran Casañas, ofrece otra referencia narrativa del catálogo, aunque cambia la autoría; En tu piel (Grandes Lectores) se distingue por su clasificación juvenil e histórica y sus 160 páginas.",
+      "texto": "Ahora que estamos juntos también presenta una infancia alterada por la guerra y la separación de personas queridas. Allí la Guerra Civil española rompe la convivencia de dos hermanos gemelos; En tu piel sigue a tres menores acogidos en una institución italiana. Ambas novelas relacionan acontecimientos históricos con la pérdida de vínculos familiares y la búsqueda de pertenencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410407947",
         "isbn-9788408214854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8f2c7586304bced",
+  "encargo": 2,
+  "fuente_hash": "e619591ebba6cbf6",
   "origen": "copilot-web"
 }

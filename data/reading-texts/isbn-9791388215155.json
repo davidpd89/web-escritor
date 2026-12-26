@@ -1,40 +1,28 @@
 {
   "id": "isbn-9791388215155",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren narrativa contemporánea en castellano y lecturas breves, porque tiene 142 páginas. No encaja con quien busque una novela larga o una obra de misterio, porque la editorial la incluye en narrativa contemporánea.",
+      "texto": "Quien busca la posguerra de la II Guerra mundial en clave japonesa encuentra aquí una familia aristócrata en descomposición. La madre aferrada al pasado, el hijo vuelto del frente y la joven que busca amor se rozan sin llegar a sostenerse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Txalaparta es la única opción de formato para El ocaso (GEBARA), de Osamu Dazai. Sus 142 páginas permiten leerla en una o dos sesiones y llevarla en un bolso o una mochila sin que pese. Al ser un texto en castellano publicado el 2026-04-22, la tapa blanda funciona bien para quien quiere empezar y terminar la lectura en pocos días.",
+      "modulo": "encaje_documentado",
+      "texto": "Tres trayectorias aisladas componen el retrato de un orden de castas que se derrumba. La lectura avanza por esa fricción entre tradición militar, angustia juvenil y necesidad de explicaciones, más que por una intriga cerrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Tormenta de flores (Clasicos satori), de Osamu Dazai, por lo que quien disfrute de la voz de Osamu Dazai encontrará continuidad entre ambos. El ocaso (GEBARA) es más breve y se presenta como narrativa contemporánea, mientras el otro título se presenta dentro de clásicos.",
+      "texto": "Tormenta de flores comparte con El ocaso los personajes abatidos que no encajan, aunque allí Dazai los reparte entre un sanatorio, un hogar y un profesor fracasado. Aquí el foco se concentra en una sola casa aristócrata japonesa tras la guerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410404304"
@@ -43,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b19aca53670e86fe",
+  "encargo": 2,
+  "fuente_hash": "4225bb27c726523d",
   "origen": "meta-web"
 }

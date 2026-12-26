@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que están aprendiendo a nombrar emociones como el aburrimiento. Con 32 páginas, se lee en una sesión corta y permite hablar después de qué hacer cuando aparece esa sensación. No encaja con quien busque una historia larga de aventuras o un libro juvenil.",
+      "texto": "Desde los 5 años, el cuento ayuda a comprender qué hacer cuando el aburrimiento aparece y no hay compañía para jugar. Bruno debe pasar la siesta sin sus familiares ni amigos y tampoco puede utilizar videojuegos. Su experiencia permite conversar sobre la autonomía, el entretenimiento sin pantallas y las posibilidades de los momentos sin actividad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para manos pequeñas y para guardarlo en la estantería infantil. Sus 32 páginas hacen que pese poco pese a la cubierta rígida. Es la opción a elegir si se quiere papel duradero para releer.",
+      "modulo": "como_se_utiliza",
+      "texto": "La tarde de Bruno sirve como punto de partida para hablar con los niños sobre qué sienten cuando se aburren. Puede leerse en compañía y detenerse en la prohibición de los videojuegos o en la ausencia de sus compañeros de juego. Después, la conversación puede centrarse en las actividades que los pequeños encuentran por sí mismos cuando están solos.",
       "evidencias": [
-        "formato_edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 5 años marcan la edad recomendada para esta historia de Bruno, centrada en una situación familiar reconocible. Sus 32 páginas y las ilustraciones de Kasandra permiten seguir el relato mediante texto e imágenes. La edición en tapa dura está pensada para una lectura infantil que puede compartirse con un adulto.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Ana Serna, y colección, El bosque de las emociones, con Susaeta - Adiós, ansiedad. ¡Hola, serenidad! (El bosque de las emociones). Ambos tratan una emoción concreta para público infantil, pero este se centra en el aburrimiento y el otro en la ansiedad y la serenidad.",
+      "texto": "Adiós, ansiedad comparte con la historia de Bruno su pertenencia al Bosque de las Emociones y el tratamiento de dificultades infantiles cotidianas. Clodoveo afronta el miedo a hablar ante sus compañeros durante una celebración escolar, mientras Bruno debe encontrar cómo entretenerse sin compañía ni videojuegos. Ambos cuentos muestran distintas formas de gestionar emociones mediante situaciones reconocibles para los niños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370340001"
@@ -36,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37b1238841e1e031",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3b311323cb514c42",
+  "origen": "copilot-web"
 }

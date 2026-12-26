@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren una antología de Ángel Guinda en 182 páginas, con el título Me he fumado la vida: Antología poética: 1305. Encaja con quien prefiere una selección reunida frente a un poemario unitario y breve. No encaja igual con quien busca novela, relato infantil o un ensayo con argumentación continuada.",
+      "texto": "Cinco décadas de escritura ofrecen un recorrido denso para quien lee poesía de desgaste y ajuste de cuentas. Ángel Guinda reúne versos marcados por el humo y la ceniza, con el nº 4908 en Poesía el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable una antología de 182 páginas de Visor Libros para leer en papel y llevar en el bolso. Permite subrayar, poner separadores y volver a textos concretos sin depender de pantalla. Al constar solo ese formato, no hay alternativa en Kindle dentro de esta ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "La selección encara la fragilidad del cuerpo y la sombra del final con un tono áspero y confesional. El poema que da título resume esa combustión entre memoria y despedida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Fija por primera vez el conjunto en la disposición aprobada por el autor antes de morir, al cuidado de Luis Gracia Gaspar. Llega en tapa blanda de Visor Libros, publicada el 22 de abril de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "edicion",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vida Ávida, de Ángel Guinda, comparte autoría con Me he fumado la vida: Antología poética: 1305. Este título se diferencia porque se anuncia expresamente como antología, mientras que Vida Ávida suena a libro unitario.",
+      "texto": "Se acerca a Vida Ávida en la intensidad física con que el autor interroga su propia trayectoria. Cambia el registro respecto a Poemas metálicos al concentrar el balance final de su obra en un arco biográfico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399002539"
+        "isbn-9791399002539",
+        "isbn-9788494214813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd3bbeef5c70a1d0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "419045c028b18a89",
+  "origen": "gemini-web"
 }

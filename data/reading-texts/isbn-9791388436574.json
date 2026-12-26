@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfonso Balones tiene diez años, quiere seguir a sus padres como agente secreto y controla el balón con precisión milimétrica. Niños que mezclan fútbol y humor siguen su misión contra Némesis Incógnito en 242 páginas.",
+      "texto": "Niños de 10 a 16 años que mezclan fútbol y espías siguen a Alfonso Balones, de diez años. Sueña con ser agente secreto como sus padres y controla el balón con precisión milimétrica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Némesis Incógnito amenaza al mundo en una novela ilustrada por Anna Grau de 242 páginas. La edad indicada va de 10 a 16 años, con acción, humor y peligro sostenidos por la amistad del equipo.",
       "evidencias": [
         "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
-        "genero_amazon"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS) entra en un libro cuyos personajes cobran vida; Alfonso Balones y la amenaza de Némesis Incógnito juega fútbol contra un villano. Lúa, la oruga viajera: 0 (La casita esdrújula) viaja por el mundo.",
+      "texto": "Los Once 11. El gol número once concentra la tensión en un partido del Estrella Polar contra los Hurones. Alfonso Balones suma al fútbol una misión de agente secreto frente a Némesis Incógnito.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388537639",
-        "isbn-9791388436581"
+        "isbn-9788408319016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04a0d288aa7b7c28",
+  "encargo": 2,
+  "fuente_hash": "e77ec821977c16a1",
   "origen": "meta-web"
 }

@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela centrada en el Tiempo, como anuncia el título de Diego Garrido. No encaja con quien prefiere una lectura infantil o un manual práctico, porque sus 232 páginas son de ficción.",
+      "texto": "Novela fragmentaria de Diego Garrido para lectores dispuestos a cruzar diario, carta, ensayo y evocación familiar. Sus 232 páginas giran en torno al miedo al olvido de un joven escritor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda se leen sus 232 páginas en papel con un volumen fácil de transportar. En Kindle se lleva en el móvil o en el lector electrónico y se puede retomar sin cargar el ejemplar de Editorial Anagrama.",
+      "modulo": "encaje_documentado",
+      "texto": "Levanta un inventario personal de pérdidas —desde un gato hasta amores o lecturas— dialogando con Amanda y ecos de Leopardi o Proust. El conflicto nace de intentar retener lo vivido mediante la página.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Lengua mortal no dice lo que sentía: Giacomo Leopardi a través de sus cartas (Biblioteca de la memoria), de Diego Garrido. La diferencia está en el planteamiento: este libro se presenta como novela contra el Tiempo y aquel se anuncia a través de cartas de Giacomo Leopardi.",
+      "texto": "Conecta con Lengua mortal no dice lo que sentía por la sombra de Leopardi y la defensa literaria ante el paso del tiempo, pero cambia la biografía epistolar por el collage confesional. Frente a Ansia, abandona el drama de poder por la elegía íntima.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788433950802"
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55b4b76a2e9d6558",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e1f23ccfb32e39fe",
+  "origen": "gemini-web"
 }

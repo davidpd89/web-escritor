@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para quien quiere leer a Hans Christian Andersen más allá de un solo cuento, con La sirenita & other stories (Clásicos de la literatura) como puerta de entrada. Sus 280 páginas permiten leer por piezas; no encaja si se busca una novela larga con una única trama.",
+      "texto": "Los cuentos de Hans Christian Andersen interesan aquí a lectores de clásicos ilustrados y coleccionistas de arte editorial. La antología reúne historias como La sirenita, El ruiseñor y El traje nuevo del emperador. Las ilustraciones de Harry Clarke reinterpretan los relatos mediante una estética próxima al Art Nouveau, con abundantes detalles simbólicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un acabado resistente para un volumen de 280 páginas que se consulta y se relee por cuentos. Para llevarlo a diario resulta menos ligero que una edición blanda, pero aguanta mejor el uso compartido en casa.",
+      "modulo": "encaje_documentado",
+      "texto": "La sirenita, El ruiseñor y El traje nuevo del emperador representan distintas facetas de Andersen: el amor imposible, la belleza del canto y la sátira de las apariencias. La antología permite pasar entre registros sentimentales, fantásticos y humorísticos. Las imágenes de Harry Clarke añaden una interpretación visual de sus personajes y situaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La sirenita & other stories recupera el planteamiento de una antología publicada por George Harrap & Company en 1916, limitada entonces a 125 ejemplares. Esta edición de tapa dura incorpora ilustraciones de Harry Clarke, realizadas con una estética vinculada al Art Nouveau. Sus láminas reinterpretan visualmente los cuentos de Andersen mediante composiciones detalladas y elementos fantásticos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La Reina de las Nieves. Un cuento de Navidad (Cuentos para todos), de Hans Christian Andersen, porque comparten autor y mundo de cuento clásico. La diferencia es que La sirenita & other stories (Clásicos de la literatura) reúne varias historias en 280 páginas, frente a un título centrado en un relato concreto.",
+      "texto": "La Reina de las Nieves y otros cuentos también reúne relatos de Andersen, pero presenta una selección de veintisiete historias. Cuentos de hadas recupera la tradición clásica desde la obra de Charles Perrault. La sirenita & other stories se distingue por su selección de cuentos y por las ilustraciones de Harry Clarke inspiradas en una edición histórica de 1916.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412633641"
+        "isbn-9791370090784",
+        "isbn-9788417430597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24a78ee66b81fa46",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d00afdc3075dddf5",
+  "origen": "copilot-web"
 }

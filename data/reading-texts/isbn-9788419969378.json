@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Massimo Gatta y Nieves Baranda recorren la bibliofilia de las mujeres entre los siglos XIV-XXI. El arco temporal del título marca un ensayo histórico amplio, numerado como 86 en Periplos.",
+      "texto": "Destinado a curiosos de la historia del libro que rastrean colecciones y lectoras desde el siglo XIV. Massimo Gatta y Nieves Baranda firman este ensayo en Fórcola Ediciones, traducido por Amelia Pérez de Villar. Marcó el nº 2795 en Estudios de género el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fórcola Ediciones edita Mujeres y bibliofilia en tapa blanda con 204 páginas. No figuran versiones en Kindle o audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Dedicación patrimonial, acceso a bibliotecas y vínculos afectivos con el impreso sostienen un recorrido de 204 páginas. El enfoque corrige la idea de que el coleccionismo bibliográfico fue asunto exclusivo de varones. La edición en tapa blanda reúne casos documentados.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, también adopta una mirada histórica sobre una práctica. Mujeres y bibliofilia se concentra en mujeres y libros entre los siglos XIV-XXI.",
+      "texto": "Con Libros peligrosos comparte el interés por la circulación histórica del impreso, pero cambia la vigilancia inquisitorial por el apego coleccionista. Frente a Una historia compartida, acota el retrato a mujeres vinculadas con el amor a los libros.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388032585"
+        "isbn-9788466374897",
+        "isbn-9788437508467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec31fb51a0052aa0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "590b915cfa138bc1",
+  "origen": "gemini-web"
 }

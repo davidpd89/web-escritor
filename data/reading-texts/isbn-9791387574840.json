@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Última hora (LOS IMPERDIBLES), de Jorge Duarte, pertenece a la narrativa de misterio y utiliza una expresión asociada a las noticias urgentes como título. Esa referencia introduce una idea de inmediatez en su presentación. La obra forma parte de LOS IMPERDIBLES.",
+      "texto": "Recomendable para aficionados al thriller periodístico y político concentrado en una sola jornada de tensión. Jorge Duarte reparte en 336 páginas los movimientos de Julio Parcas, Carmela Frisas y Teodoro Yáñez. Pide aguante ante el ritmo acelerado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Duomo Ediciones ofrece Última hora (LOS IMPERDIBLES) en tapa blanda y Kindle. La edición impresa de Jorge Duarte tiene 336 páginas, está publicada en castellano y lleva el ISBN 9791387574840. El volumen pertenece a LOS IMPERDIBLES.",
+      "modulo": "encaje_documentado",
+      "texto": "El asalto con cuchillo en una guardería dispara una carrera contrarreloj entre filtraciones, maniobras municipales y sospechas de traición. El conflicto enfrenta el instinto de supervivencia de un reportero con la manipulación del orden público.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca), de Natalia Guerra, comparte con Última hora (LOS IMPERDIBLES), de Jorge Duarte, una referencia titular a un momento límite. La diferencia está en el elemento anunciado: Natalia Guerra introduce la sangre y una promesa personal, mientras que Jorge Duarte utiliza una expresión vinculada a la urgencia informativa.",
+      "texto": "Con Cazarreliquias comparte el pulso de intriga con trasfondo histórico-político, pero aquí la acción se comprime en un día urbano actual. Frente a Antes de que todo cambie, desplaza el drama íntimo hacia la pugna mediática e institucional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388032578"
+        "isbn-9788408319962",
+        "isbn-9788410075931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc88dc1f5d258886",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2c3f2d15eef51d7b",
+  "origen": "gemini-web"
 }

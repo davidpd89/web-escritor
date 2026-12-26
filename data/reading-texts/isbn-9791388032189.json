@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de relatos interesados en historias que inspiraron grandes películas. No encaja con quien busque una sola novela continua, porque reúne varias autorías en 312 páginas.",
+      "texto": "A partir de 14 años, encaja con jóvenes y lectores que disfrutan cotejando cuentos universales con sus versiones fílmicas. Ediciones Siruela agrupa en 312 páginas piezas de Agatha Christie, Dorothy M. Johnson, Daphne Du Maurier, Fiódor Dostoievski y James Joyce.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "editorial",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los pájaros y otras historias de cine: Relatos que inspiraron grandes películas: 48 (Colección Escolar) consta en tapa blanda, pensada para mochila y uso escolar. Sus 312 páginas se leen por relatos sueltos, sin cargar un volumen rígido ni seguir una sola trama continua. Para trabajo en clase permite marcar un texto concreto y volver a él sin manipular una edición pesada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde 14 años por la carga psicológica y sombría de títulos como Los pájaros o La sumisa. El contraste entre drama judicial, angustia y desencanto exige cierta madurez lectora.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cinco relatos canónicos dialogan con notas breves sobre cómo los llevaron a la pantalla directores como Hitchcock, Wilder, Ford o Bresson. El interés nace de observar qué cambia al pasar de la página al montaje.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Dublineses, de James Joyce, porque James Joyce también figura entre las autorías de este volumen. Se diferencia de El enigmático míster Quin, de Agatha Christie, centrado en relatos de Agatha Christie frente a una antología de varias firmas.",
+      "texto": "Con Dublineses comparte la presencia de James Joyce y el pulso de ciudad, pero aquí el cuento convive con el comentario cinematográfico. Frente a Después de medianoche, amplía el abanico más allá del suspense de Daphne Du Maurier.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408309475",
-        "isbn-9788408331520"
+        "isbn-9788408309475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b2536701ef9fc2f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e422373fab59aaf7",
+  "origen": "gemini-web"
 }

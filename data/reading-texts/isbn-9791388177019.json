@@ -1,44 +1,38 @@
 {
   "id": "isbn-9791388177019",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magiak es el asunto que Astrid Carvel trata en 128 páginas de religión y espiritualidad y autoayuda. No encaja con quien busque narrativa, historia o una guía técnica ajena a lo espiritual.",
+      "texto": "Pequeñas prácticas de Astrid Carvel para quien busca rituales, símbolos e intuición cotidianos. Mirar mundo con curiosidad e intención ocupa 128 páginas. Conectar consigo y con entorno ordena la invitación a la magia.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rituales breves y símbolos se enfocan como atención a lo que rodea. Intuición guía prácticas pequeñas, no grandes ceremonias. Curiosidad e intención convierten entorno cotidiano en materia mágica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Magiak, tratado por Astrid Carvel en 128 páginas, se presenta en tapa dura como objeto breve de consulta y regalo dentro de religión y espiritualidad. Ese acabado rígido ayuda si el libro va a estar a mano, abrirse por apartados cortos y convivir en la estantería con otros pequeños libros de la misma autora.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El pequeño libro de los cristales: Cómo los cristales pueden guiar tu vida, de Astrid Carvel, comparte autora y serie de pequeños libros. Frente a los cristales de ese título, El pequeño libro de Magiak centra su propuesta en Magiak.",
+      "texto": "Guía astrológica de Géminis perfila curiosidad insaciable, versatilidad y regla de jamás aburrirse. El pequeño libro de Magiak propone rituales e intuición para conectar con entorno. Signo concreto frente a prácticas para cualquier lector curioso.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427053564"
+        "isbn-9788419620873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95b9c8e09e1b270f",
+  "encargo": 2,
+  "fuente_hash": "31d699e505782186",
   "origen": "meta-web"
 }

@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y quiere acercarse a la obra de Alfonsina Storni en una edición manejable. Sus 124 páginas permiten una lectura pausada, poema a poema, sin exigir una novela larga. Quien busque narrativa o un libro infantil no encontrará aquí ese tipo de lectura.",
+      "texto": "El primer poemario de Alfonsina Storni interesa a lectores que desean conocer los orígenes de su voz reivindicativa. Sus versos relacionan la experiencia amorosa y el deseo femenino con el cuestionamiento de las obligaciones sociales impuestas a las mujeres.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 124 páginas se llevan con facilidad y se prestan a subrayar y releer poemas concretos. En Kindle, el mismo texto cabe en el móvil y resulta práctico para leer en trayectos cortos. La elección depende de si se prefiere el papel para volver a los poemas o la lectura digital.",
+      "modulo": "encaje_documentado",
+      "texto": "La imagen del rosal que agota su existencia al florecer concentra una reflexión sobre la entrega personal y la libertad femenina. El conjunto propone una lectura lírica donde la sensualidad convive con el cuestionamiento de las convenciones sentimentales y la preocupación por la muerte.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Südaka Editorial recupera íntegramente el poemario publicado originalmente en 1916. Los ajustes editoriales son reducidos y buscan conservar las características métricas y expresivas del texto, permitiendo acceder a la composición original sin una selección posterior de poemas.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alfonsina Sttorni. Poesía, de Alfonsina Storni, comparte autora con La inquietud del rosal y permite seguir leyendo su poesía más allá de este volumen. Antología poética (Austral Poesía), de Alfonsina Storni, ofrece en cambio una selección más amplia, útil para quien quiera una panorámica antes de centrarse en un solo libro. Ambos mantienen la misma voz poética, pero con distinto alcance.",
+      "texto": "Antología poética ofrece una vía de aproximación mediante la selección de composiciones, mientras que La inquietud del rosal conserva la unidad del poemario inaugural. Esta última permite apreciar cómo se articulan el erotismo, la rebeldía y la preocupación existencial dentro de una misma obra.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789500354066",
         "isbn-9788467058925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4d29e664dd9c2c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cc20fbf8b3c8622e",
+  "origen": "chatgpt-web"
 }

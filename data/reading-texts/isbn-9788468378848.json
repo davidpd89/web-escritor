@@ -4,19 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para pequeños lectores que disfrutan imaginando soluciones disparatadas a problemas cotidianos, este primer volumen presenta a Lola. Su deseo de comprar unos patines desencadena una aventura humorística en la que pretende conseguir dinero reduciéndose al tamaño de un hada.",
+      "texto": "Desde los 6 años, esta primera aventura de Lola gustará a quienes disfrutan de soluciones disparatadas a problemas cotidianos. El deseo de conseguir unos patines introduce una situación reconocible que se transforma en un juego imaginativo relacionado con el dinero.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La posibilidad de adoptar las dimensiones de un hada proporciona un objetivo narrativo sencillo de seguir. Las 96 páginas ofrecen una extensión apropiada para avanzar hacia la lectura autónoma y familiarizarse con una protagonista que cuenta con más aventuras.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas",
+        "saga_amazon",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un poco Lola. Más pequeña que un gigante recupera el juego imaginativo con las dimensiones corporales desde una situación opuesta. En aquella aventura, Lola necesita aumentar su estatura para acceder a unas atracciones acuáticas; en esta, pretende hacerse diminuta para conseguir dinero.",
+      "texto": "Un poco Lola. Más pequeña que un gigante recupera el juego fantástico con las dimensiones corporales para resolver otro problema infantil. En Más grande que un hada, Lola necesita conseguir dinero para unos patines; en la otra aventura, su objetivo es acceder a unos toboganes.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788468378855"
@@ -26,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e94534e59f6ad1b9",
+  "fuente_hash": "582baaefd3ba9193",
   "origen": "chatgpt-web"
 }

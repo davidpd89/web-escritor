@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a quien busca acción y ciencia ficción en viñetas con el respaldo de Junghyun Kim y Lina Lim, y encaja menos con quienes prefieren prosa extensa o relatos realistas. Sus 288 páginas en castellano sitúan la lectura en un tramo medio dentro de Norma Editorial.",
+      "texto": "El primer tomo de Killer peter interesa a lectores adultos de historias de asesinos profesionales y venganzas violentas. El rejuvenecimiento inesperado del protagonista introduce una alteración fantástica en un conflicto inicialmente criminal.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En este catálogo solo figura en Tapa blanda, una opción manejable para sus 288 páginas y para llevar en desplazamientos diarios. Quien busque edición en tapa dura, lectura en Kindle o audiolibro no encontrará aquí esas alternativas.",
+      "modulo": "encaje_documentado",
+      "texto": "La Organización Gloria proporciona el marco criminal de una historia sobre la traición entre antiguos aliados. El contraste entre el retiro de Peter como librero y su regreso a la violencia convierte la recuperación de sus capacidades en el motor del conflicto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El webtoon coreano de Junghyun Kim y Lina Lim llega al formato físico mediante un volumen de 288 páginas. Este ejemplar corresponde al inicio de la historia y permite comenzar el recorrido del personaje desde su retirada de la organización criminal.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y continuidad directa con Killer peter 02: 2, de Junghyun Kim, Lina Lim, donde Peter se reincorpora a Gloria y afronta un análisis de sangre obligatorio. Frente a Unholy Blood 01: 1, de Lina Lim, centrado en un mundo sobrenatural con un toque de romance, aquí el foco parte de este primer tomo de Norma Editorial.",
+      "texto": "Unholy Blood comparte la combinación de acción intensa y acontecimientos sobrenaturales. Introduce además un componente amoroso, mientras que el conflicto de Peter nace de una traición criminal y gira alrededor de su deseo de ajustar cuentas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467981261",
         "isbn-9788467985139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae700ae82a79c48e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "bfe18739b7749454",
+  "origen": "chatgpt-web"
 }

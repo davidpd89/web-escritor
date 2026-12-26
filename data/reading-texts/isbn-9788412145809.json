@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Poesía contemporánea y sigue la obra de Claudia Masin en 180 páginas. No encaja con quien busque novela argumental o manual, porque La materia sensible (POESIA) es un poemario en tapa blanda.",
+      "texto": "Versos sin artificios recomendaría a lectores de poesía introspectiva de Claudia Masin. Las raíces que levantan el asfalto sirven de imagen para abrirse camino frente al dolor con rebelión y desobediencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 180 páginas en edición de Raspabook. Ese formato deja margen para anotaciones a lápiz y lectura pausada de poemas sin peso extra.",
+      "modulo": "encaje_documentado",
+      "texto": "Un mundo que se tambalea obliga a volver a instantes frágiles e imperfectos de la infancia. Frutas salvajes y el brillo del sol en una moneda marcan ese retorno como salida posible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Curar y ser curados: Poesía y reparación, de Claudia Masin, comparte autora y género Poesía, pero ese título explicita reparación y este es La materia sensible. Con La mujer maravilla y yo, de Claudia Masin, también de Claudia Masin, mantiene voz autoral y forma poética, cambiando el foco temático.",
+      "texto": "Curar y ser curados reflexiona en prosa sobre poesía y reparación de la herida. La materia sensible se queda en versos desprendidos de metáforas, entre trincheras, fragilidad y desobediencia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789874830272",
-        "isbn-9788412976199"
+        "isbn-9789874830272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4f93f03eaf026a7",
+  "encargo": 2,
+  "fuente_hash": "3c398e6e451ffc9e",
   "origen": "meta-web"
 }

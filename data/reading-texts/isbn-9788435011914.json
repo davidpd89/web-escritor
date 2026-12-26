@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "352 páginas de cuentos forman Cuentos selectos (Edhasa Literaria), de Francis Scott Fitzgerald. La editorial lo incluye en relatos, en tapa blanda de Editora y Distribuidora Hispano Americana.",
+      "texto": "Lector recomendado: desde 16 años, quien busca relatos de Fitzgerald con hondura de novela. Ambición juvenil, miedo al fracaso, desamor, soledad y lo irrecuperable recorren la selección de Carlos Gamerro. Babilonia revisitada y Benjamin Button dan entrada conocida.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de 16 años, con vidas desperdiciadas, desamor, soledad y miedo al fracaso como materia emocional. No manda la violencia, sino dolor por ambiciones y pérdidas irreparables. Conviene leerlo con pausa entre relatos intensos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Antología concebida como novelas en emoción: personajes hondos y lo no narrado descubierto por quien lee. Carlos Gamerro selecciona y traduce una voz clara e iluminadora. Cada cuento busca conmover con intención concentrada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gran Gatsby (Clásicos de la literatura), de Francis Scott Fitzgerald, comparte autor pero es novela. Cuentos selectos (Edhasa Literaria) reúne relatos en 352 páginas dentro de Edhasa Literaria.",
+      "texto": "El gran Gatsby concentra verano de 1922 en Long Island en una novela breve de sueño y deseo. 7 Mejores Cuentos - Uruguay lleva cuento visceral al Río de la Plata. Aquí varios relatos muestran ambición y pérdida en registros distintos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370310349"
+        "isbn-9788418700248",
+        "isbn-9791370310349",
+        "isbn-9786582140327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d47797f03c84de2",
+  "encargo": 2,
+  "fuente_hash": "d53bcb360f43c422",
   "origen": "meta-web"
 }

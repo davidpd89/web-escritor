@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida al público juvenil interesado en la obra de Hajime Isayama y en los volúmenes complementarios de colección. Su planteamiento como guía final responde a una búsqueda distinta de la de quienes quieren comenzar directamente por la historia del manga.",
+      "texto": "Adecuado para seguidores de Ataque a los titanes que ya conocen la serie y quieren cruzar datos tras el final. Hajime Isayama aporta en 192 páginas más de trescientas fichas de personajes y un balance tras el último capítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición coleccionista se presenta en tapa blanda, con 192 páginas en castellano. Su formato físico permite incorporarla a una colección de manga y mantenerla a mano para consultas puntuales durante la lectura o relectura de la obra.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Funciona como archivo retrospectivo de reparto y trastienda más que como puerta de entrada a la obra. La conversación final sitúa el cierre del manga desde el oficio de quien lo dibujó.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ataque a los titanes 25 (Nuevo pvp) comparte autoría con esta guía de Hajime Isayama, pero pertenece a la colección numerada del manga. Guía ataque a los titanes edición coleccionista: Guía final: 1 tiene una función complementaria de consulta, frente a la lectura narrativa de aquel volumen.",
+      "texto": "Comparte con My Hero Academia: Ultra Age Final Guide el cierre enciclopédico concebido para lectores veteranos. Cambia el universo y el catálogo: aquí se repasan los expedientes de Ataque a los titanes, no la franquicia de Kohei Horikoshi.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467978339"
+        "isbn-9791388100284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "829d117ea268e12a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "56add27f004361aa",
+  "origen": "gemini-web"
 }

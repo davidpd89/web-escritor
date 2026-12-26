@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles que prefieren participar en la resolución de enigmas antes que limitarse a seguir una historia. La propuesta de escape book con páginas selladas encaja menos con quienes buscan una lectura convencional sin desafíos que resolver.",
+      "texto": "Desde 9 años, para detectives infantiles que quieren decidir interrogatorios, preguntas y pistas. Carlos, Eliza y Frank vuelven a mansión LeCavalier, quedan encerrados bajo tierra y enfrentan mensaje cifrado y páginas selladas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Doscientas páginas en tapa blanda, formato escape book interactivo para 9 años en adelante. Extensión permite elegir caminos y sospechosos sin exigir lectura lineal larga, con reto de pasadizos y habitación subterránea.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 200 páginas e incorpora páginas selladas, un elemento físico relevante en una lectura planteada como escape book. Al elegir un ejemplar para regalar o compartir, conviene comprobar que los sellados permanecen intactos para preservar la experiencia de resolución.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "¡Resuelve el misterio! 11 - La escritora fantasma (Colección Resuelve el misterio) comparte autora y plantea al lector el reto de actuar como detective. Abre el misterio 1 - El robo de las croquetas también parte de un enigma por resolver, aunque su investigación gira alrededor de una desaparición de comida, frente a la mansión y las páginas selladas de este escape book.",
+      "texto": "¡Resuelve el misterio! 10 - El caso de las momias gritonas lleva decisiones detectivescas a cripta mexicana. ¡Resuelve el misterio! 11 - La escritora fantasma continúa colección; Escape Book encierra en mansión conocida con páginas selladas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427255999",
-        "isbn-9788427256644"
+        "isbn-9788427256248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b8777351304ec98",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "177fdc2f5441c686",
+  "origen": "meta-web"
 }

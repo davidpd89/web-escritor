@@ -4,24 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Astralea libro 1 en tapa blanda: Ivelle deja su vida aislada fuera del Imperio para cumplir el deseo materno de salvar el Zodiaco. Delion Antares investiga el asesinato imperial en 456 páginas de romance prohibido.",
+      "texto": "Las doce Casas Zodiacales ofrecen una entrada a la fantasía romántica para lectores desde los 14 años. Delion e Ivelle proceden de posiciones opuestas dentro del orden de Astralea. La muerte del emperador los vincula a una misión donde los secretos y la atracción ponen en peligro sus obligaciones.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con recomendación desde los 14 años, la novela presenta asesinato, aislamiento y amenazas vinculadas a poderes mágicos. Ivelle ha sufrido el rechazo de una sociedad que interpreta su Oscuridad como una marca. La relación con Delion introduce el peligro de perder el control y causar daño.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Astros que trazan caminos, rechazo a Ivelle y corazón condenado de Delion hacen peligroso acercarse. Proteger Imperio y seres queridos exige trabajar juntos mientras orígenes opuestos vetan su amor.",
+      "texto": "El Oráculo y las Casas Zodiacales condicionan las decisiones políticas de Astralea. Delion investiga la muerte del emperador mientras Ivelle intenta cumplir una misión familiar. La historia relaciona el misterio del poder imperial con el enfrentamiento entre destino predeterminado y libertad afectiva.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hijos de Plutón plantea un mundo oculto donde cada signo concede poder mágico, parecido zodiacal sin Astralea. El fin del amanecer: Etérlume libro 1 (Romantasy), de Mei Segura, inicia Etérlume en vez de Casas Zodiacales.",
+      "texto": "Los hijos de Plutón también imagina poderes mágicos vinculados a los signos del zodiaco. Las reliquias del Zodiaco utiliza esa organización para construir un imperio amenazado por un asesinato. El fin del amanecer comparte el romance fantástico, pero desarrolla su conflicto mediante una segunda oportunidad temporal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,7 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3d786ebfa75febf",
-  "origen": "meta-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "9ac67358cb4c754e",
+  "origen": "copilot-web"
 }

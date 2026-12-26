@@ -4,42 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, los lectores interesados en la fantasía y las aventuras de J.K. Rowling tienen aquí una novela de 320 páginas en castellano. Penguin Bolsillo la incluye entre los clásicos de la literatura infantil, mientras que su clasificación comercial corresponde a la ficción literaria juvenil.",
+      "texto": "A partir de 9 años, encaja con lectores que quieran continuar las aventuras escolares de Harry Potter. Este segundo volumen incorpora una investigación sobre ataques inexplicables, advertencias misteriosas y amenazas que alteran la convivencia entre los estudiantes.",
       "evidencias": [
-        "genero_amazon",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Jonny Duddle firma la ilustración de cubierta de este volumen publicado por Penguin Bolsillo. La presentación en castellano incorpora un marcapáginas de regalo y utiliza una encuadernación de bolsillo.",
+      "texto": "La cubierta ilustrada por Jonny Duddle y el marcapáginas incluido distinguen esta presentación de Penguin Bolsillo. La traducción castellana corresponde a Adolfo Muñoz García y Nieves Martín Azofra, en un volumen de 320 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "edicion"
+        "edicion",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 9 años y la novela tiene una extensión de 320 páginas. Su presentación en bolsillo acompaña una historia de misterio escolar con episodios inquietantes, entre ellos la aparición de estudiantes petrificados.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes presenta la misma novela de J.K. Rowling. La diferencia entre ambas versiones está en el tratamiento gráfico: Xavier Bonet aporta las ilustraciones de aquella, mientras que Jonny Duddle firma la cubierta de este volumen.",
+      "texto": "Harry Potter y la Piedra Filosofal introduce al protagonista y establece el comienzo de sus aventuras mágicas. Harry Potter y la cámara secreta retoma ese universo escolar con una amenaza interna que obliga a investigar los sucesos ocurridos entre sus compañeros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9798901230749",
+        "isbn-9788419275813",
         "isbn-9788418796746",
-        "isbn-9788419275813"
+        "isbn-9788466393690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f15fe56508f2275",
+  "encargo": 2,
+  "fuente_hash": "065e89213c195ae5",
   "origen": "chatgpt-web"
 }

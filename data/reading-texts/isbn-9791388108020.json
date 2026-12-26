@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La emperatriz poeta, de Shen Tao, une fantasía, romance y novela juvenil según la clasificación editorial. Son 520 páginas articuladas alrededor de una emperatriz poeta, como anuncia el título.",
+      "texto": "Fantasía palaciega juvenil para lectores atraídos por conjuras sucesorias y prosa lírica. Shen Tao despliega en 520 páginas el ascenso clandestino de Wei Yin en la dinastía Azalea.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Faeris publica La emperatriz poeta, ISBN 9791388108020, en tapa blanda y Kindle, sin audiolibro entre los formatos disponibles. Shen Tao suma 520 páginas en la edición impresa en castellano, mientras Kindle queda como opción digital. La fecha editorial registrada es 2026-04-30.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensada entre 14 y 18 años, con violencia cortesana, cautiverio y una magia ligada a la palabra letal. La traducción de Patricia Henríquez Espejo mantiene un tono grave sin caer en el gore explícito.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "isbn13",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Articula una intriga de supervivencia en la que la poesía opera como arma prohibida ante una guerra civil inminente. El conflicto enfrenta la falta de aliados con la ambición de reescribir el trono.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cinco besos de la luna, de Miriam Mosquera, pone el acento en los besos y la luna desde el título. La emperatriz poeta, de Shen Tao, centra su identidad en una figura imperial que escribe poesía, con romance y fantasía en su clasificación editorial.",
+      "texto": "Frente a La espada de Kaigen, centrada en linajes marciales de frontera, aquí el combate se libra en los salones y versos. Con El libro de las hojas caídas comparte tragedia dinástica, pero con otro foco de poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388108068"
+        "isbn-9791387749088",
+        "isbn-9791370092405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba3941af1f7713f2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0cd3a43f69511855",
+  "origen": "gemini-web"
 }

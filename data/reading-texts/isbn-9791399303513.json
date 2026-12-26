@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciento veintiocho páginas orientadas a lectura infantil acompañada de dinámicas para fomentar la comprensión. Laura Díaz, María Choza y Andrea Cuesta Fernández llevan a Mía, Izan y el cuervo Darwin hasta Llanura Seca.",
+      "texto": "A partir de los 10 años, recomendado para lectores curiosos que disfrutan investigando fenómenos aparentemente inexplicables. La primera aventura de esta familia divulgadora introduce el razonamiento científico dentro de una historia de misterio acompañada de actividades lectoras.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Combina relato ilustrado con propuestas de estimulación lectora y aplica pasos de indagación para explicar ruidos y rocas errantes. Funciona tanto en aula como en casa para contrastar rumores con pruebas.",
+      "texto": "Durante la lectura, el niño puede formular sus propias hipótesis sobre el desplazamiento de las piedras y contrastarlas con las averiguaciones de los protagonistas. Las actividades complementarias de estimulación lectora permiten prolongar el trabajo de comprensión más allá de la aventura.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La aventura ilustrada cuenta con 128 páginas en tapa blanda y está recomendada desde los 10 años. La combinación de investigación, humor y actividades complementarias permite alternar la lectura narrativa con momentos de reflexión sobre las explicaciones científicas del misterio.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con El Archivo del Tiempo. Misión de alto voltaje comparte el tándem de autoría y las actividades lectoras, pero cambia la entropía por leyendas locales. En Cazadores de leyendas 1 - El Dragón de Sierra Morena manda la ramificación elegida por quien lee.",
+      "texto": "El Archivo del Tiempo. Misión de alto voltaje combina también una aventura relacionada con conceptos científicos y actividades para estimular la lectura. Su conflicto gira alrededor de la entropía, mientras que Los Rompemitos y las piedras fantasma utiliza una investigación para cuestionar las creencias populares.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399303520",
-        "isbn-9788419688187"
+        "isbn-9791399303520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4c90b87735fda36",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "4a82d10327039e35",
+  "origen": "chatgpt-web"
 }

@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma Steinkellner sitúa su novela gráfica en una fiesta de fin de curso, para lectorado infantil. Son 176 páginas en castellano, con ese cierre de curso como escena que nombra el título. La edición es de Maeva Ediciones.",
+      "texto": "La fiesta de fin de curso reúne conflictos de amistad y popularidad para lectores desde los 8 años. Rose intenta dejar de pasar inadvertida, mientras Liv y Juhi afrontan una separación. La historia sucede durante una sola jornada y combina situaciones incómodas con humor.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La fiesta en la piscina de Dustin se presenta en una novela gráfica recomendada desde los 8 años. Sus 176 páginas cuentan una historia concentrada en el último día antes de las vacaciones de verano, con varios personajes y conflictos que se desarrollan simultáneamente mediante viñetas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maeva Ediciones ofrece Fiesta de fin de curso (Novela gráfica) en tapa blanda y en Kindle. El impreso suma 176 páginas en castellano. No consta tapa dura ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica), de Gale Galligan, anuncia un nuevo colegio. Fiesta de fin de curso (Novela gráfica) se concentra en la fiesta que cierra el curso.",
+      "texto": "La chica nueva 2 comparte el interés por las relaciones personales y los cambios que afectan a la amistad. Fiesta de fin de curso concentra los conflictos de varios personajes en una reunión junto a una piscina, mientras que Besties 3 utiliza las bromas y el skate como centro de la relación entre amigos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388136429"
+        "isbn-9791388136122",
+        "isbn-9791388136474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b01a790f13fe2c4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ea2b5b29680a96db",
+  "origen": "copilot-web"
 }

@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un perro y un gato (colección O), de Paula Carbonell Penichet, está incluido en infantil. La pareja de animales del título marca el centro para primeros lectores de la colección O.",
+      "texto": "Niños de 3 a 7 años y adultos que acompañen sus primeros conflictos afectivos. Paula Carbonell Penichet construye en 36 páginas un acercamiento a los enfados y la reconciliación a partir de dos animales de naturalezas opuestas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como apoyo para nombrar estados de ánimo observando el contraste cromático de las láminas, con rojos para la cólera y azules para el juego. En casa o en aula permite asociar reacciones físicas con escenas cotidianas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "36 páginas en tapa dura forman la edición de OQO Editora. Los formatos disponibles de Un perro y un gato (colección O) se limitan a esa versión.",
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura de 36 páginas en formato cuadrado de 25 por 23 centímetros, pensada para lectura compartida desde los tres años. El collage con lápices y ceras soporta repasos frecuentes de las escenas.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diez gatos aburridos (colección O), de Txabi Arnal Gil, comparte colección O y protagonismo felino con Un perro y un gato (colección O). Paula Carbonell Penichet plantea una pareja de perro y gato, mientras Txabi Arnal Gil anuncia diez gatos aburridos. También El perro más grande, de Ben Lerwill, pone un perro en el título, pero sin el gato que acompaña aquí.",
+      "texto": "Frente a El peo escapón - El pipí miedoso, centrado en rutinas corporales cómicas, aquí el foco recae en la reconciliación tras una pelea. Con Contar la ciudad comparte mirada sobre el entorno, pero sin el tono de paseo urbano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498718058",
-        "isbn-9788414065914"
+        "isbn-9791388436802",
+        "isbn-9788413434889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "546e86b1d93e736f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e32ecf26ceafb7bb",
+  "origen": "gemini-web"
 }

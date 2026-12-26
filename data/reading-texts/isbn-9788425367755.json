@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sosuke Natsukawa pone un gato y las bibliotecas en el centro nominal de El gato que cuidaba las bibliotecas. Grijalbo lo clasifica en aventuras, narrativa contemporánea y fantasía. Son 256 páginas, una extensión media para esa combinación de animal, libros y fantasía.",
+      "texto": "Conviene a quien busca fantasía amable sobre bibliotecas tras El gato que amaba los libros. Sosuke Natsukawa pone a Nanami y al gato Tora ante libros que desaparecen sin que el personal la crea.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda forman la presentación de Grijalbo para El gato que cuidaba las bibliotecas. El ISBN es 9788425367755 y la fecha editorial, 2024-09-19. No constan Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto nace de una biblioteca casi vacía donde faltan justo los favoritos de Nanami. Un haz de luz entre estanterías y un desconocido de gris convierten su rutina lectora en aventura compartida con Tora.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack El gato que amaba los libros (contiene: El gato que amaba los libros | El gato que cuidaba las bibliotecas (Best Seller | Ficción), de Sosuke Natsukawa, reúne este título con El gato que amaba los libros. El espejo enmendado (Novela), de Alix E. Harrow, cambia de autor y de motivo central.",
+      "texto": "Las diez mil puertas de Enero sigue a una joven de principios del siglo XX tras hallar un libro misterioso. Aquí el enigma queda en la biblioteca actual de Nanami, con desapariciones y ayuda felina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466391146",
-        "isbn-9788419283627"
+        "isbn-9788418850035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7de21ce578855520",
+  "encargo": 2,
+  "fuente_hash": "2af2140ff06a8ad0",
   "origen": "meta-web"
 }

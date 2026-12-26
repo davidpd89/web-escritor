@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen cómics de superhéroes con ambientación de terror y fantasía. La obra de Todd McFarlane se apoya en un personaje ya conocido, por lo que funciona mejor si el lector conoce a Spawn. Quien busque una historia autoconclusiva en prosa o sin elementos sobrenaturales no encontrará aquí ese enfoque.",
+      "texto": "Tomo único de Spawn: Dominio Infernal para seguidores del antihéroe de Todd McFarlane que busquen un desenlace frente a Lord Vampiro Bludd. Sus 288 páginas concentran el choque definitivo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de Planeta Cómic en castellano. Sus 288 páginas se leen en sesiones cortas y el formato rígido protege las páginas ilustradas. Quien quiera leerlo en el móvil tendrá que esperar a otro formato, porque aquí no figura edición digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, con violencia sobrenatural, la derrota de Spawn frente a Lord Vampiro Bludd y el ascenso de un reino vampírico. La traducción de Ignacio Bentz en este tomo en tapa dura de 288 páginas sostiene un registro sombrío de acción frontal. El impacto emocional reside en ver al antihéroe superado en el clímax de su enfrentamiento.",
       "evidencias": [
+        "edad_recomendada",
+        "traduccion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Parte de un revés mayoritario para el protagonista, invirtiendo el triunfo habitual del relato de superhéroes. El conflicto queda marcado por la consolidación del Reino de los Vampiros.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Spawn Gunslinger nº 07: 7 (Superhéroes), de Todd McFarlane, Carlo Barberi, Spawn: Dominio Infernal: 1 (Superhéroes) comparte autor y personaje, pero abre una serie distinta con el n.º 1. Spawn Gunslinger nº 07: 7 (Superhéroes) continúa una colección ya en marcha, mientras este volumen de 288 páginas sirve como punto de entrada a Dominio Infernal.",
+      "texto": "A diferencia de Spawn Kills Everyone, concebida como sátira disparatada, aquí el tono permanece en el drama gótico. Con Spawn: Medieval Spawn comparte épica oscura, pero desplaza el escenario a otra era.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919429"
+        "isbn-9788491464532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf4bcdd30fc6d208",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4176da8fe424a593",
+  "origen": "gemini-web"
 }

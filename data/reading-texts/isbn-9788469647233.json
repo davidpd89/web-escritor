@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de tres años, para primeros lectores en letra ligada que se inician con historias breves y humor amable. Cinta Jiménez reúne cinco casos de Cirilo, un dragón con lupa que atiende a monstruos, momias y zombis.",
+      "texto": "Desde los 3 años, indicado para niños que empiezan a leer y encuentran divertidos los monstruos y los enigmas. El dragón detective protagoniza casos independientes que combinan personajes fantásticos con rimas y escritura ligada para facilitar la iniciación lectora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Aunque alcanza las 128 páginas, el libro está recomendado desde los 3 años y se divide en cinco cuentos independientes. La tapa dura, las imágenes en color y la letra ligada permiten organizar sesiones breves de lectura adaptadas al progreso de cada niño.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Las aventuras de Sherlock Holmes comparte el arquetipo del investigador, pero cambia la deducción adulta por enigmas breves en rima. En Arsène Lupin, ladrón y caballero manda el robo ingenioso, mientras aquí el juego se resuelve en clave escolar.",
+      "texto": "Las aventuras de Sherlock Holmes comparte la estructura de casos detectivescos resueltos mediante relatos breves, aunque pertenece a una tradición literaria de mayor complejidad. Cirilo, el dragón detective transforma esa fórmula en cuentos rimados y humorísticos para quienes están aprendiendo a leer.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412633603",
         "isbn-9791399119756",
         "isbn-9791388279379"
       ]
@@ -28,7 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fabdd6b337c8890",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "9c1b236698df5058",
+  "origen": "chatgpt-web"
 }

@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La segunda aventura de Iris y Luna interesa a primeros lectores de fantasía que disfrutan resolviendo misterios. Un concurso de pociones reúne a los alumnos de Magia Potagia mientras desaparecen varios lobeznos del bosque. Las protagonistas deben investigar qué ha ocurrido sin abandonar sus responsabilidades como cuidadoras de criaturas mágicas.",
+      "texto": "Segunda entrega para lectores iniciales que disfrutan combinando retos de clase con pequeñas pesquisas. El grupo de Magia Potagia compite en pociones mientras rastrea lobos recién nacidos extraviados.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 8 años se acomoda en tapa blanda de 128 páginas y 204 gramos, también en Kindle. Con 13.67 × 0.91 × 20.12 cm, conserva la ligereza de lectura escalonada.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 1 introduce la escuela Magia Potagia y un misterio relacionado con bebés de unicornio. Iris y Luna: cuidadoras de cachorritos mágicos 4 recupera las búsquedas de animales durante una excursión al bosque. Pociones a montones añade una competición entre alumnos y la desaparición de lobeznos recién nacidos.",
+      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 1 - ¡Un cole lleno de magia! sienta las bases del vínculo y el misterio de unicornios, mientras aquí entra el torneo escolar. Iris y Luna: cuidadoras de cachorritos mágicos 4 - ¡Las criaturas del bosque! lleva el conflicto a una excursión.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410269194",
+        "isbn-9788410269712",
         "isbn-9791387695057",
         "isbn-9791387695453",
-        "isbn-9791387695644",
-        "isbn-9788410269712"
+        "isbn-9791387695644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fc09856ed35b5ea5",
-  "origen": "copilot-web"
+  "fuente_hash": "6cc01c0d19975bd0",
+  "origen": "gemini-web"
 }

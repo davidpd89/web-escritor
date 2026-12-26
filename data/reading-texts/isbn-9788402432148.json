@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mortadelo y Filemón protagonizan una recopilación de cómics infantiles para quienes disfrutan del humor detectivesco y los enigmas. Francisco Ibáñez reúne casos de la T.I.A. relacionados con una fórmula robada, la desaparición de unas gafas y un secuestro. Las historietas se acompañan de actividades para participar en las investigaciones.",
+      "texto": "Los casos de Mortadelo y Filemón están pensados para niños desde los 7 años que disfrutan con detectives torpes y humor visual. La búsqueda de un calcetín robado, los hurtos de gafas y un secuestro ofrecen misterios breves. Los pasatiempos permiten participar después de leer las historietas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Los casos de la T.I.A. se leen como historietas y se complementan con pasatiempos de investigación. El lector puede buscar ladrones entre las viñetas, resolver misterios y completar un examen para convertirse en detective. Las actividades permiten alternar la lectura de las aventuras con la resolución de pruebas.",
+      "texto": "Primero pueden leerse los casos de los agentes de la T.I.A. y después realizar los pasatiempos relacionados con su trabajo. Las actividades proponen resolver misterios y localizar delincuentes. El examen final permite jugar a convertirse en detective utilizando lo aprendido durante las historietas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 96 páginas a todo color están recomendadas desde los 7 años. El volumen alterna cómics con actividades y pruebas detectivescas. Esta estructura permite repartir la lectura entre varios casos y reservar los juegos para sesiones independientes.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mortadelo y Filemón. Contra Jimmy «El Cachondo» comparte protagonistas con Mi primer Mortadelo y Filemón - ¡Detectives del montón! y pertenece a la misma tradición de humor de Francisco Ibáñez. La segunda obra reúne varios casos independientes e incorpora pasatiempos y un examen de la T.I.A., además de las viñetas.",
+      "texto": "Mi primer 13, Rue del Percebe también adapta el humor de Francisco Ibáñez a lectores pequeños mediante historietas breves. ¡Detectives del montón! añade investigaciones y actividades. Mundiales del Humor comparte los protagonistas, pero sitúa sus situaciones cómicas alrededor del fútbol.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788402431998"
+        "isbn-9788402431776",
+        "isbn-9788402431585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef931b4850095330",
+  "encargo": 2,
+  "fuente_hash": "69b90163bea78026",
   "origen": "copilot-web"
 }

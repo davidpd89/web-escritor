@@ -1,46 +1,39 @@
 {
   "id": "isbn-9791388290008",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "365 cartas de amor, de Antonio Garrido, combina la temática amorosa con la forma epistolar anunciada en su título. Su clasificación como poesía sitúa la obra en la expresión literaria de los sentimientos, mediante una propuesta identificada con 365 cartas. El interés principal está en el tratamiento poético del amor.",
+      "texto": "365 cartas de amor interesa a lectores de poesía epistolar que buscan una historia sentimental desarrollada mediante entregas sucesivas. Antonio Garrido combina versos y prosa en cartas dirigidas a Barcarola. La correspondencia recorre la distancia, la espera y los recuerdos, con una estructura que sigue el paso de los días.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero CoolBooks publica 365 cartas de amor en tapa blanda, con 358 páginas. La edición en castellano de Antonio Garrido lleva el ISBN 9791388290008. El volumen reúne bajo ese título una propuesta poética relacionada con las cartas amorosas.",
+      "modulo": "encaje_documentado",
+      "texto": "La relación con Barcarola se construye mediante cartas que mezclan fragmentos narrativos y poesía. El calendario emocional avanza entre enero y junio, relacionando el amor con la memoria y la ausencia. La repetición del gesto de escribir convierte la correspondencia en una forma de sostener el vínculo a pesar de la distancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La periferia del olvido, de Jesús Coria, permite comparar dos propuestas literarias cuyos títulos remiten a experiencias emocionales. La diferencia está en el motivo anunciado: 365 cartas de amor, de Antonio Garrido, se articula alrededor de cartas amorosas, mientras que La periferia del olvido sitúa el recuerdo y su pérdida en primer plano. El título de Antonio Garrido incorpora además una cifra que identifica su propuesta.",
+      "texto": "365 cartas de amor comparte con Aquí dentro nada duele el uso de una voz íntima para expresar sentimientos difíciles. Aquí dentro nada duele reúne versos libres sobre amor y dolor; 365 cartas de amor organiza esa expresión como una correspondencia dirigida a Barcarola, donde poesía y prosa construyen una historia sentimental continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388290800"
+        "isbn-9789962247739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7be3e1f5056e2345",
+  "encargo": 2,
+  "fuente_hash": "ad4243f9f7bf44cc",
   "origen": "copilot-web"
 }

@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel, el veraz abre la referencia DIEZ SURICATOS con el número 0 en el título, de Alfredo García Gregorio. Babidi-bú lo incluye en infantil, con 164 páginas protagonizadas por Manuel.",
+      "texto": "De 10 a 14 años, resulta cercana para lectores que buscan relatos sobre miedos de casa y patio. Alfredo García Gregorio firma texto e ilustraciones en 164 páginas de Babidi-bú.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "otros_papeles",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú edita Manuel, el veraz: 0 (DIEZ SURICATOS) en tapa blanda de 164 páginas. Es el único formato disponible para este título.",
+      "modulo": "edad_y_formato",
+      "texto": "De 10 a 14 años, en tapa blanda o Kindle, con 164 páginas que acompañan la lucha de Manuel contra fantasmas nocturnos y abusos en clase. Su extensión contenida favorece una lectura seguida con apoyos como Eva o un perro callejero.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "edad_recomendada",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Martín y la gota mágica (OCHO SURICATOS), de Ariadna Rodríguez Collmalivern, comparte la referencia a los suricatos en el título. Manuel, el veraz se distingue por DIEZ SURICATOS y por el rasgo de veraz aplicado a Manuel.",
+      "texto": "El país de la alegría comparte el pulso de ficción infantil con conflictos de infancia, aunque Luciano Méndez plantea una fábula sobre prohibición de juegos frente al diario escolar de Manuel. El oráculo mágico del bosque adopta el tono de fábula moral.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388436376"
+        "isbn-9791388269141",
+        "isbn-9791388231605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85c830da1f8425fc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "002f49d331c68d4a",
+  "origen": "gemini-web"
 }

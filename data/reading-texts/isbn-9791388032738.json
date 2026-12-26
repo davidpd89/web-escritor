@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elsa Osorio presenta A veinte años, Luz: 582 (Nuevos Tiempos) como narrativa contemporánea de 384 páginas. El número 582 sitúa el volumen dentro de Nuevos Tiempos, referencia útil para quien sigue esa colección de Ediciones Siruela.",
+      "texto": "Las dudas de Luz sobre su origen interesan a lectores de ficción sobre la dictadura argentina y sus consecuencias familiares. El nacimiento de su hijo despierta sospechas sobre la identidad que siempre había aceptado. Elsa Osorio construye una investigación personal que conecta los secretos domésticos con las desapariciones y la represión política.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela publica A veinte años, Luz: 582 (Nuevos Tiempos) únicamente en tapa blanda. Son 384 páginas en castellano, sin alternativa en Kindle dentro de los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Luz empieza a cuestionar la historia que su familia le ha contado durante veinte años. La posibilidad de haber nacido durante el cautiverio de sus padres transforma su relación con quienes la criaron. La novela utiliza esa investigación íntima para mostrar cómo el terror político, las desapariciones y el silencio afectan a generaciones posteriores.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El cincuentenario del inicio de la dictadura militar argentina coincide con la publicación de A veinte años, Luz por Siruela el 25 de marzo de 2026. La novela de Elsa Osorio aparece en la colección Nuevos Tiempos, en un volumen de 384 páginas. Su historia sobre identidad y desapariciones ha sido traducida a veintiséis lenguas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inventario de lo que queda cuando el bosque arde: 580 (Nuevos Tiempos), de Michele Ruol, queda a dos números del 582 de Elsa Osorio en la misma colección. La idea de volver: 583 (Nuevos Tiempos), de Diego del Alcázar, es el número siguiente, así que ambas comparaciones ordenan la lectura por proximidad editorial.",
+      "texto": "Cruz torcida también relaciona la ficción con un contexto político histórico, aunque su premisa se sitúa en una novela publicada en 1934. Los pasajeros del tren de Hankyu desarrolla historias personales desde una estructura narrativa diferente. A veinte años, Luz vincula una investigación familiar con la violencia y los silencios de la dictadura argentina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388032523",
-        "isbn-9791388032639"
+        "isbn-9788426431424",
+        "isbn-9791370092344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c95c2a40ae5eb2e1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "09b541557b48d077",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi oscuro príncipe se presenta como una novela de romance contemporáneo para lectores adultos interesados en historias centradas en relaciones sentimentales. Parker S Huntington y L J Shen firman conjuntamente esta obra, cuya clasificación editorial combina romance y narrativa contemporánea.",
+      "texto": "Lectoras de romance oscuro siguen a Briar, con amnesia, ante Oliver, el soltero más rico de Estados Unidos. Él sostiene que fueron amantes y ella solo recuerda que es su enemigo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vera ofrece dos formatos de Mi oscuro príncipe: tapa blanda y Kindle. El volumen impreso reúne 608 páginas en castellano, mientras que Kindle corresponde a la versión digital de la misma obra.",
+      "modulo": "encaje_documentado",
+      "texto": "Oliver atrapa a Briar en su casa y prepara una boda mientras ella cree haberlo amado durante una década de separación. Los besos le provocan odio y deseo, y él la mantiene en la ignorancia.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El chico nuevo, de Sarina Bowen, figura entre las lecturas relacionadas con Mi oscuro príncipe por su vinculación con la narrativa romántica. La diferencia identificable está en la autoría: Sarina Bowen firma su obra individualmente, mientras que Mi oscuro príncipe es una colaboración entre Parker S Huntington y L J Shen.",
+      "texto": "Sociedad de villanos 1. Bad Bishop también se presenta como dark romance de L. J. Shen. Mi oscuro príncipe gira en torno a la amnesia de Briar y las cuentas pendientes con Oliver.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410391512"
+        "isbn-9788408332299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b524f40e8f437cf",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5540bd971e324fb2",
+  "origen": "meta-web"
 }

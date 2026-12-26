@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estío, de Edith Wharton, encaja con quien busca clásicos y narrativa contemporánea y quiere una novela breve con ambiente de época. Quien busca una historia actual, urbana y con trama de thriller encontrará aquí una propuesta distinta.",
+      "texto": "Lectores que quieren a Wharton fuera de salones urbanos disponen de 240 páginas en tapa dura. Charity Royall, criada bajo tutela en un pueblo, desea escapar cuando llega un forastero en verano.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Estío, de Edith Wharton, tiene 240 páginas en la edición de Alianza Editorial en castellano, un volumen manejable para tener en la estantería y releer pasajes concretos. En Kindle, el mismo texto se lleva entero en el móvil, sin cargar con el libro físico, para leer en trayectos o fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Pasión, culpa e inocencia se enfrentan a jerarquías y silencios de Nueva Inglaterra. Publicada en 1917, la novela concentra en Charity el precio de buscar libertad contra tutela y destino impuesto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La casa de la alegría, de Edith Wharton, comparte autora y mirada sobre las costumbres sociales. Estío, de Edith Wharton, se presenta como una novela más breve, con 240 páginas, frente a la amplitud de la otra historia.",
+      "texto": "La casa de la alegría castiga la autonomía de Lily Bart entre bailes y rumores neoyorquinos. Estío traslada esa tensión a pueblo, tutor mayor y forastero, con deseo corporal y culpa en primer plano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370092306"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3f34709bedad491",
+  "encargo": 2,
+  "fuente_hash": "c6faf3e548a80e82",
   "origen": "meta-web"
 }

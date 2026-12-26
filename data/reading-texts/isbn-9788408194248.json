@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Algo tan sencillo como estar contigo: Algo tan sencillo, 3 (Bestseller) pertenece al romance juvenil de Blue Jeans y a la serie Algo tan sencillo. El título lo identifica como el n.º 3, un dato relevante para situar esta novela dentro de la continuidad de la serie. Su temática romántica está dirigida al público juvenil.",
+      "texto": "Cierre de la trilogía Algo tan sencillo, para quien ya conoce al pasillo 1B de la residencia Benjamin Franklin. Blue Jeans reúne a Óscar, Ainhoa, Julen, Toni e Isa come Pizza tras Semana Santa, con Manu ausente desde hace más de dos meses.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Algo tan sencillo como estar contigo: Algo tan sencillo, 3 (Bestseller) se ofrece en tapa blanda, Kindle y audiolibro. La edición de bolsillo de Booket contiene 560 páginas en castellano y se publicó en septiembre de 2018. Kindle proporciona la versión electrónica y el audiolibro añade una modalidad de escucha para esta obra de Blue Jeans.",
+      "modulo": "encaje_documentado",
+      "texto": "Silvia ocupa la habitación 1155, estudia Arquitectura y confía un secreto a David, mientras Elena reconsidera lo que siente por él. Varias parejas posibles y la vuelta prometida de Manu a Iria sostienen los giros hasta el último capítulo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Algo tan sencillo: 9 (Bestseller) comparte con Algo tan sencillo como estar contigo: Algo tan sencillo, 3 (Bestseller) la autoría de Blue Jeans y su vinculación con Algo tan sencillo. La diferencia está en la presentación: el primero se identifica como estuche de la serie, mientras que el segundo corresponde al título individual numerado como el n.º 3.",
+      "texto": "Estuche Algo tan sencillo recoge la trilogía completa, útil para empezar desde cero. ¿Sabes que te quiero? es segunda parte de Canciones para Paula, con Paula y las Sugus en verano; aquí el grupo ya está en la universidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408241539"
+        "isbn-9788408241539",
+        "isbn-9788408171737"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be3774ab0c8a33c6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "905b91d562c30a6f",
+  "origen": "meta-web"
 }

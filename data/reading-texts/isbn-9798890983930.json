@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y narrativa contemporánea y quiere dedicar varias sesiones a Sofía Segovia. Son 504 páginas en castellano, una extensión que pide constancia y no una lectura de una tarde. Quien busque un cuento infantil o una novela corta para probar a la autora tiene aquí el formato contrario.",
+      "texto": "Quienes disfrutan de sagas familiares con acontecimientos históricos y elementos sobrenaturales encontrarán una lectura afín. La llegada de Simonopio a una familia mexicana transforma su vida en un periodo marcado por las enfermedades, la violencia y los conflictos relacionados con la propiedad de la tierra.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Edición 10º Aniversario de Lumen Press viene en tapa dura, pensada para quedarse en la estantería o entregarse como regalo. Las 504 páginas quedan protegidas, pero el volumen pesa en mochila y en lectura en la cama. Si el uso principal es llevarlo a diario, conviene asumir ese peso antes de elegirlo.",
+      "modulo": "encaje_documentado",
+      "texto": "La adopción de un bebé protegido por abejas introduce una presencia extraordinaria en un entorno sometido a amenazas muy concretas. El crecimiento del niño queda vinculado al destino de quienes lo acogen, mientras la epidemia y las disputas territoriales ponen en peligro la estabilidad familiar.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La publicación conmemorativa del décimo aniversario recupera la novela en una presentación de tapa dura bajo el sello Lumen Press. Cuenta con 504 páginas y la participación de Gabriel Pacheco como ilustrador, una combinación especialmente adecuada para quienes desean conservar el ejemplar físico.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de los espíritus forma parte de una saga que reconstruye la trayectoria familiar a lo largo de más de un siglo. El murmullo de las abejas comparte esa atención al destino colectivo, pero concentra su conflicto en la llegada de un niño singular y las amenazas que afronta la familia que lo adopta.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466367912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48e519ca75f5fa00",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "45a8385363d5843c",
+  "origen": "chatgpt-web"
 }

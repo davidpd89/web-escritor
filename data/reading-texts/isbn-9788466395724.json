@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Biblioteca de Hogwarts reúne lecturas infantiles de fantasía para conocer aspectos complementarios del universo de Harry Potter. Combina el estudio de las criaturas mágicas, la historia del quidditch y la tradición de los cuentos entre los magos.",
+      "texto": "Interesa a niños desde 9 años que quieren tres libros de biblioteca Hogwarts en estuche bolsillo. Reúne criaturas de Newt, historia del quidditch y cinco cuentos de Beedle con comentarios.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El estuche de Penguin Bolsillo agrupa los volúmenes de la Biblioteca de Hogwarts en formato de bolsillo. Entre sus contenidos figuran el prólogo de Newt Scamander al compendio de animales y los comentarios de Albus Dumbledore a los cuentos traducidos ficticiamente por Hermione Granger, además de notas e ilustraciones de J.K. Rowling.",
+      "texto": "Estuche Penguin Bolsillo con Animales fantásticos actualizado y prólogo de Newt, Quidditch como copia de ejemplar de biblioteca y Beedle traducido por Hermione Granger con comentarios de Albus Dumbledore.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Formato bolsillo en tapa blanda para 9 años en adelante, pensado para consultar compendios y leer cuentos por separado. Tres volúmenes permiten alternar criaturas, deporte mágico y relatos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne el comienzo de la historia principal. Ambos estuches pertenecen al mismo universo, pero el de la Biblioteca de Hogwarts contiene textos complementarios que desarrollan sus costumbres, conocimientos y tradiciones literarias.",
+      "texto": "Animales fantásticos y dónde encontrarlos suelto se centra solo en criaturas y seis novedades. Animales fantásticos - ilustrado apuesta por ilustración; estuche suma quidditch y cuentos de Beedle.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796746"
+        "isbn-9788466395687",
+        "isbn-9788498388237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54084b25b455e020",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "4222b609793ded08",
+  "origen": "meta-web"
 }

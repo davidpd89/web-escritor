@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Hermanas Coscorrón. Agencia de investigación. El misterio de la casa del terror: Hermanas Coscorrón Volume 69, de Anna Cabeza, con 128 páginas en tapa blanda de aventuras y misterio. Quien no quiera ese tono o evite Editorial Bambú encajará peor.",
+      "texto": "Los niños de 9 a 12 años que disfrutan de los misterios con sustos encontrarán una investigación situada en una feria. Las Hermanas Coscorrón deben averiguar por qué se interrumpe la electricidad de las atracciones. La Horror & Panic House añade un escenario que provoca especial temor a Marcelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda entre los formatos disponibles, con 128 páginas en castellano de Editorial Bambú. La edición blanda y compacta permite llevarlo en mochila y leerlo en ratos cortos.",
+      "modulo": "edad_y_formato",
+      "texto": "La casa del terror y los apagones de la feria sostienen una aventura de 128 páginas recomendada de 9 a 12 años. Gustavo Roldán Devetach firma las ilustraciones y la traducción corresponde a Irene Figueras Cardeñoso. El contenido combina investigación y situaciones de miedo propias de una atracción de feria.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie con Hermanas Coscorrón. Agencia de investigación. El misterio de la caca de perro abandonada, también de Anna Cabeza. Ambos son de Editorial Bambú y aparecen como aventuras y misterio en tapa blanda, pero el título de la casa del terror propone un caso de 128 páginas distinto al de la caca abandonada.",
+      "texto": "El misterio de la biblioteca secreta también presenta desapariciones que requieren la intervención de las Hermanas Coscorrón, pero desarrolla el caso entre libros y estanterías. El misterio de la casa del terror introduce apagones en una feria y aprovecha el temor de Marcelo a una atracción concreta.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483432013"
+        "isbn-9788410860117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe40280ca674ac12",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "62bac168e54d3601",
+  "origen": "copilot-web"
 }

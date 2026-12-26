@@ -4,32 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro infantil breve, de 48 páginas, para leer con niños o para primeros lectores acompañados. Quien busque una novela juvenil larga no encontrará esa extensión en El ángel del abuelo (Rosa y manzana).",
+      "texto": "Álbum para niños y padres que gustan de texto e ilustración muy unidos, con humor tierno. El abuelo sube a árboles altísimos y salta a lagos profundos sin percibir peligros, protegido por su ángel.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El ángel del abuelo (Rosa y manzana), de Jutta Bauer, consta solo en tapa dura en la edición de Lóguez Ediciones. Con 48 páginas, la cubierta rígida protege un libro infantil pensado para abrirse muchas veces, leerse en voz alta y guardarse de pie sin doblarse. Para regalar o para una biblioteca de aula resulta más duradero que un ejemplar flexible de la misma extensión.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es La reina de los colores (Rosa y manzana), de la misma autora, Jutta Bauer, y con la misma mención entre paréntesis. Se diferencian en el asunto que anuncia cada título: el abuelo frente a los colores.",
+      "texto": "La reina de los colores presenta a una reina que debe hallar los colores para ser feliz. El ángel del abuelo pone el descubrimiento en mirar atrás: alguien cuidaba cada imprudencia del protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788489804609"
@@ -38,6 +23,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37a39125fed3641e",
+  "encargo": 2,
+  "fuente_hash": "1810e017377cf7ee",
   "origen": "meta-web"
 }

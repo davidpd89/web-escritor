@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños pequeños atraídos por desplegables que saltan al pasar la página y por participar en la lectura. Aladín y el Genio protagonizan 24 páginas en tapa dura, con 8 pop ups, narración inmersiva e ilustraciones alegres y coloridas.",
+      "texto": "Interesa a familias con niños de 1 a 3 años que buscan magia visual en un cuento muy manipulable. Aladín y el Genio se presentan en ocho pop ups, con narración inmersiva e ilustraciones coloridas.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "24 páginas en tapa dura reúnen los ocho desplegables en un volumen cuadrado de 380 gramos. Para niños de 1 a 3 años, el atractivo está en abrir y descubrir la escena, más que en seguir un texto largo.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "medidas_y_peso",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hansel y Gretel comparte los 8 pop ups y el clásico breve para leer interactuando. Cambia el asombro: frente a la bruja de los hermanos, aquí manda la lámpara y el Genio.",
+      "texto": "Hansel y Gretel ofrece el mismo formato de ocho pop ups para la misma edad, pero con hermanos perdidos y una bruja. Aquí el asombro viene del Genio y la lámpara, sin el tono de peligro del bosque.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788428573948"
@@ -27,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f5da20778a962b6d",
+  "fuente_hash": "364a458588f97146",
   "origen": "meta-web"
 }

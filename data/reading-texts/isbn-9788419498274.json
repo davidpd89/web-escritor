@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noa Alférez sitúa Mi pecado favorito (Destinado a suceder 2) (Best Seller | Ficción) entre romance y novela histórica. El título lo identifica como el n.º 2, así que quien busque una historia autoconclusiva o contemporánea puede no encajar.",
+      "texto": "Quienes siguen Destinado a suceder encuentran en este segundo tomo 480 páginas de romance de época con enredo nocturno. Noa Alférez coloca a Vivian Carpenter entre un compromiso pactado y el dueño enmascarado del Dark. Conviene a lectores habituados a series.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mi pecado favorito (Destinado a suceder 2) (Best Seller | Ficción), de Noa Alférez, suma 480 páginas de romance y novela histórica. La tapa blanda de Roca Bolsillo sirve para guardar el tomo de la serie en papel; Kindle evita cargar ese volumen a diario y permite leer en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula una intriga sentimental de contrastes donde el impulso de la protagonista choca con normas sociales y advertencias morales. El conflicto avanza entre el secreto del club londinense y la imposibilidad del vínculo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otro minuto contigo (Destinado a suceder 3) (Best Seller | Ficción), de Noa Alférez, es la entrega siguiente de la misma serie. Mi pecado favorito (Destinado a suceder 2) (Best Seller | Ficción) va antes; comparten autoría, romance y marco histórico.",
+      "texto": "Prolonga el universo de Otro minuto contigo con la misma autora y lógica serial, aunque aquí domina el juego de máscaras y tentación. Frente a El legado de la villa de las telas, reduce el fresco burgués para concentrarse en el triángulo romántico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410197107"
+        "isbn-9788410197107",
+        "isbn-9788466351386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d309777df8523b4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "866fc639450b08af",
+  "origen": "gemini-web"
 }

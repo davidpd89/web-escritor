@@ -1,46 +1,52 @@
 {
   "id": "isbn-9788410696235",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en mandalas y en actividades de ocio con Equipo Todolibro. No encaja con quien busca una historia narrada, porque Arte con mandalas se presenta como un libro de actividad de 48 páginas.",
+      "texto": "Desde los 8 años, quien colorea para calmarse tiene mandalas orientados a paz y tranquilidad. La propuesta los vincula con conectar con el interior y bajar la ansiedad. Son 48 páginas en tapa blanda para sesiones tranquilas de color.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se elige un mandala y se colorea sin prisa, dejando que la imaginación decida la combinación. La actividad se plantea como pausa frente al estrés diario. Las 48 páginas permiten volver otro día a un diseño distinto.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Arte con mandalas consta en tapa blanda de Todolibro, pensada para usarla en papel sobre una mesa y no en pantalla. La cubierta flexible ayuda a abrir sus 48 páginas y a llevar el libro en una mochila infantil sin el peso de una tapa dura. Para guardarlo después de usarlo, conviene tratarlo como un cuaderno de actividad de Equipo Todolibro y no como un álbum rígido.",
+      "modulo": "edad_y_formato",
+      "texto": "A los 8 años, 48 páginas cuadradas de 28,2 × 28,2 cm en tapa blanda dan superficie amplia para colorear. El formato grande se apoya en mesa y deja ver el mandala completo. La cantidad de páginas convierte el libro en reserva de sesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Mandalas Mix y con Pinta mandalas, ambos de Equipo Todolibro, porque los tres títulos giran en torno a los mandalas. Se diferencia de Atlas de animales con solapas (Atlas con solapas), también de Equipo Todolibro, porque aquel se centra en animales.",
+      "texto": "Pinta mandalas se dirige a pequeños que pueden completar cada figura solos desde edades menores. Arte con mandalas sube a los 8 años y habla de ansiedad, interior y estrés diario. El gesto de colorear se comparte, cambia el lenguaje con que se justifica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788410695849",
-        "isbn-9788410696020",
-        "isbn-9788410693111"
+        "isbn-9788410696020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc52dc2b080d60c4",
+  "encargo": 2,
+  "fuente_hash": "00f0a1e3d1c06a5c",
   "origen": "meta-web"
 }

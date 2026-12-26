@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chris Whitaker firma Todos los colores de la oscuridad (Best Seller | Ficción), una novela de 560 páginas entre romance y misterio y thriller. Penguin Bolsillo la fecha el 2026-09-03. Su extensión pide asumir una lectura adulta larga, no una novela corta de misterio.",
+      "texto": "Novela extensa de Chris Whitaker para lectores atraídos por thrillers de larga maduración con peso sentimental. En 560 páginas sigue a Joseph Patch Macauley y Saint Brown desde Monta Clare en 1975.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta Todos los colores de la oscuridad como libro de bolsillo y también en Kindle, dentro de los formatos tapa blanda y Kindle. Son 560 páginas de Chris Whitaker.",
+      "modulo": "encaje_documentado",
+      "texto": "Cruza un secuestro en sótano —donde Patch oye a una niña llamada Grace sin llegar a verla— con una investigación que atraviesa veinte años. El conflicto nace de sostener la búsqueda cuando el trauma separa a quienes se conocen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una dama en juego (Best Seller | Ficción), de Carla Montero, comparte colección con Todos los colores de la oscuridad, pero pone a una dama en el título. Muerto hasta el anochecer (Sookie Stackhouse 1) (Best Seller | Ficción), de Charlaine Harris, se identifica como Sookie Stackhouse 1, mientras Chris Whitaker no numera su novela.",
+      "texto": "Comparte con Nunca olvides que te quiero el peso del vínculo amoroso bajo presión, pero aquí el motor es un secuestro y una pesquisa prolongada. Frente a Layla, sustituye el encierro doméstico por un arco generacional de suspense.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788499089119",
-        "isbn-9788466359764"
+        "isbn-9788410197381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d23622edddeaa703",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6e8b7a731466a1ce",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Harry Potter - La serie completa: Harry Potter [ versión en español] anuncia en su propio título un pack de la serie completa en español. J.K. Rowling figura como autora y la clasificación lo sitúa en fantasía, juvenil y aventuras.",
+      "texto": "A partir de 10 años, para quien quiere las siete novelas juntas y va a completar Hogwarts entero. Del cumpleaños con Hagrid a horrocruxes y batalla definitiva, el estuche evita quedarse a mitad de serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo firma esta salida del 22 de octubre de 2020 en libro de bolsillo, con tapa blanda como formato disponible. La ficha le asigna 320 páginas y castellano como idioma, datos que conviene contrastar con la idea de serie completa del título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El arranque a los 10 años debe contar con el final: mortífagos aterrorizan a seres queridos de Harry. Antes hay petrificados, dementores, dragones, desafíos mortales y enfrentamiento a muerte anunciado por la Profecía.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Siete cursos convierten aventura escolar en guerra por horrocruxes, con Grimmauld Place y Príncipe Mestizo en el tramo medio. Es compromiso largo: cada tomo sube peligro y cierra menos de lo que abre.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) también agrupa Harry Potter, pero se presenta como estuche de lujo con portada de Jonny Duddle. Este pack, en cambio, se anuncia como la serie completa en versión en español y sale en Penguin Bolsillo. Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) se limita al título que se identifica como el n.º 3.",
+      "texto": "Estuche Harry Potter: una aventura mágica se queda en tres primeros volúmenes, prueba más corta. Harry Potter y el legado maldito pasa a teatro de Jack Thorne, con historia original de J.K. Rowling.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796487",
-        "isbn-9788418173028"
+        "isbn-9788466393621",
+        "isbn-9788418796180",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "248b90c562e83cce",
+  "encargo": 2,
+  "fuente_hash": "ff32b4d193a1732e",
   "origen": "meta-web"
 }

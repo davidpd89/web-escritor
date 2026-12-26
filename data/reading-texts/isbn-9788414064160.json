@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788414064160",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elle McNicoll firma una novela juvenil de romance en 335 páginas, pensada para quien busca una historia amorosa sin fantasía ni misterio como eje. Quien prefiera aventuras, terror o una lectura adulta encontrará aquí un planteamiento distinto.",
+      "texto": "A partir de 14 años, romance juvenil de 335 páginas: se recomienda a lectoras de actriz famosa y librero rival en pueblo pequeño. Allegra Brooks huye de focos hacia Lake Pristine y festival literario de verano.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "335 páginas en tapa blanda hacen un volumen manejable para llevar a diario y prestar. Es el único formato disponible, así que la elección pasa por querer el ejemplar físico en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicado desde 14 años por romance, rivalidad pública y presión de fama sobre actriz joven. Correo con librero anónimo intensifica relación mientras pueblo comenta choque con Jonah Thorne. Contenido delicado se centra en exposición mediática y comidilla local.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fama contra anonimato: Allegra busca escape y encuentra librero insoportable y guapo en festival. Rivalidad se vuelve espectáculo vecinal, mientras mensajes con desconocido ofrecen intimidad protegida. Identidad oculta sostiene tensión romántica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "10 citas a ciegas (Ficción), de Ashley Elston, comparte el terreno amoroso juvenil, aunque su título anuncia una sucesión de citas. Ojalá fueras tú, de Elle McNicoll, se presenta sin esa estructura numerada en el título y con otra autoría.",
+      "texto": "Un verano que no olvidaré parte de exámenes suspendidos, ruptura y prácticas perdidas de Anna. Ojalá fueras tú cambia fracaso escolar por actriz famosa, festival literario y librero anónimo por correo. Verano de recomienzo en ambos, fama solo aquí.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9788419802149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "980915c807f1d91f",
+  "encargo": 2,
+  "fuente_hash": "768290a29ef96fb8",
   "origen": "meta-web"
 }

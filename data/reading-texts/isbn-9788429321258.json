@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las emociones ocupan el centro de Escuela De Las Emociones, La: 325 (El Pozo de Siquén), de Anselm Grün, dentro de religión y espiritualidad. Sus 200 páginas plantean ese trabajo interior desde la colección El Pozo de Siquén de Editorial SAL Terrae.",
+      "texto": "Resulta útil para quienes desean entender cómo los estados de ánimo empujan o bloquean la acción cotidiana. Anselm Grün articula un recorrido de 200 páginas con traducción de Melecio Agúndez Agúndez. Lectura formativa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el carácter ambiguo de las emociones y cómo aclararlas para que impulsen compromisos sociales. Relaciona vida íntima y responsabilidad compartida. Mirada teológico-práctica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Emociones Como Fuente De Energia: Caminos para sanar las heridas del alma: 410 (El Pozo de Siquén), también de Anselm Grün, aquí el acento está en aprender de las emociones, mientras aquel título las presenta como energía para sanar heridas del alma. Ambos comparten El Pozo de Siquén, pero el enfoque anunciado por cada título es distinto.",
+      "texto": "Dialoga con Emociones Como Fuente de Energia en la lectura de afectos intensos, pero aquí se subraya su doble filo para la acción. Frente a De la felicidad en las pequeñas cosas, amplía del ánimo puntual al vínculo social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788499886695",
         "isbn-9788429328714"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: «2014-01-01» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "c03b1575772bf6f8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ab7fe5410e2bdf9b",
+  "origen": "gemini-web"
 }

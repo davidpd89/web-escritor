@@ -4,20 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Alex Michaelides reúne La paciente silenciosa, La furia y Las Doncellas en un solo producto de Penguin Bolsillo. Está clasificado en misterio y también en aventuras por la editorial.",
+      "texto": "El pack Alex Michaelides reúne tres thrillers psicológicos independientes para lectores de misterio criminal. La paciente silenciosa investiga el mutismo de una asesina; La furia presenta una reunión mortal en una isla griega; Las Doncellas sigue una serie de asesinatos universitarios. El conjunto permite leer tres conflictos distintos dentro del suspense psicológico.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las tres novelas del pack desarrollan enigmas relacionados con secretos personales y violencia. Alicia Berenson guarda silencio tras matar a su marido, Lana Farrar reúne a sus amigos en una isla donde estalla un conflicto mortal y Mariana investiga crímenes en Cambridge. Cada historia utiliza un entorno cerrado o socialmente delimitado para intensificar las sospechas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La paciente silenciosa (Best Seller | Ficción), de Alex Michaelides, ofrece una sola de las tres novelas incluidas en Pack Alex Michaelides. El pack suma además La furia y Las Doncellas, por lo que sirve para leer al autor en conjunto.",
+      "texto": "El pack Alex Michaelides contiene La paciente silenciosa, La furia y Las Doncellas, disponibles también como lecturas individuales. La paciente silenciosa concentra el misterio en una paciente que no habla; La furia utiliza el aislamiento de una isla y Las Doncellas desarrolla asesinatos en Cambridge. El pack permite recorrer esos tres enfoques del thriller psicológico.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466351935",
@@ -28,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e482cc0604d53a94",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f2b8367ea576c21",
+  "origen": "copilot-web"
 }

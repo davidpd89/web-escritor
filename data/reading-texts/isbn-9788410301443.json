@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El humor infantil marca La Biblioteca Rosa. Una casa de locos, 13. ¡Otra vez albóndigas!, de Théo Duval. Con 96 páginas, se ajusta a quien busca una historia breve de tono cómico; no responde a las expectativas de quien quiere una novela extensa o una lectura de temática adulta.",
+      "texto": "Lincoln Loud protagoniza una historia familiar de humor recomendada desde los 8 años. Es el volumen 13 de una serie protagonizada por los personajes de Una casa de locos. El conflicto nace de las albóndigas que prepara su padre cada martes y de los intentos de Lincoln por cambiar el menú sin herir sus sentimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hachette publica La Biblioteca Rosa. Una casa de locos, 13. ¡Otra vez albóndigas! en tapa dura y castellano, con 96 páginas. Su extensión permite leerlo en sesiones relativamente cortas y la encuadernación rígida facilita guardarlo junto a otros volúmenes de la colección. Es un libro físico para lectura o regalo.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 96 páginas y una edad recomendada de 8 años, esta entrega propone una lectura breve de humor familiar. El número 13 identifica su posición dentro de la serie registrada en el catálogo. La acción se concentra en una disputa doméstica reconocible: cómo expresar el desacuerdo con una costumbre familiar sin provocar un conflicto mayor.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La biblioteca rosa. Stitch, 9. Con bromas y a lo loco, de Théo Duval, comparte con La Biblioteca Rosa. Una casa de locos, 13. ¡Otra vez albóndigas! el humor, la autoría y el público infantil. El primero anuncia bromas protagonizadas por Stitch, mientras que el segundo sitúa su propuesta cómica en una casa de locos y tiene 96 páginas.",
+      "texto": "La biblioteca rosa. Stitch comparte el humor de las travesuras que terminan causando problemas, pero incorpora criaturas mágicas y una ambientación japonesa. La historia de Lincoln Loud desarrolla sus enredos alrededor de las comidas familiares y las relaciones entre hermanos. Diario de Greg 12 también utiliza situaciones cotidianas y conflictos familiares como fuente de humor, aunque presenta sus aventuras mediante un diario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410301986"
+        "isbn-9788427209824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae55b979b413e654",
+  "encargo": 2,
+  "fuente_hash": "de8b219e615a4bf4",
   "origen": "copilot-web"
 }

@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo las ruinas (Ficción), de Sasha Sloan, combina fantasía y romance dentro de la narrativa juvenil. Esa combinación sitúa la obra entre las historias que incorporan una dimensión sentimental a una propuesta fantástica, con una extensión de 408 páginas.",
+      "texto": "A partir de 16 años, corresponde a lectores de fantasía romántica con intrigas de palacio y secretos. Sasha Sloan sitúa a Lyria en Verdinae en 408 páginas, con traducción de Cristina Carro.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bajo las ruinas (Ficción) cuenta con una edición en tapa blanda de Crossbooks, de 408 páginas en castellano, y también figura en formato Kindle. La primera corresponde al volumen impreso con esa extensión; Kindle es la alternativa digital de la misma obra de Sasha Sloan.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada desde 16 años, reúne persecución, nobleza despiadada y una amenaza oculta bajo el palacio de Verdinae. El triángulo amoroso, la clandestinidad mágica y el tono de fantasía oscura marcan la exigencia emocional del relato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras salvar a un príncipe, una elfa oculta su magia haciéndose pasar por boticaria real. El conflicto enfrenta la lealtad a los suyos con el peligro de quedar expuesta en la corte.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rose in chains. Edición rústica: Trilogía Evermore 1 (Ficción) y Bajo las ruinas (Ficción) coinciden en la combinación de fantasía y romance. El libro de Julie Soto se identifica como el primero de la Trilogía Evermore y anuncia una edición rústica; el de Sasha Sloan se presenta bajo el título Bajo las ruinas y cuenta con opciones de tapa blanda y Kindle.",
+      "texto": "Con El destino del reino comparte el tablero cortesano y las alianzas arriesgadas, pero aquí manda la clandestinidad mágica. Frente a Hoy no, Satán, sustituye el cruce infernal por tensión de fantasía juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319313"
+        "isbn-9791387787561",
+        "isbn-9788427256408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46450ea284912dbe",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5acbdfeb0be8bdd5",
+  "origen": "gemini-web"
 }

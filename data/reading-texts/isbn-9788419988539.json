@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tercer volumen para lectoras de Evie Sage ya convertida en mano derecha de El Villano. Se la busca por traición leve, daño a propiedad mágica y un bollito arrojado con puntería.",
+      "texto": "Cierre de trilogía para seguidores de la comedia romántica fantástica con humor de oficina. Hannah Nicole Maehrer retoma a Evie Sage y a su jefe en un enredo de profecías y ranas coronadas.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 14 años resulta apropiado por su tono sarcástico, pese a incluir amenazas mortales y asesinatos en el entorno laboral. La sátira amortigua la violencia física propia de la trama.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Profecía en cumplimiento, asesinos en la sala de descanso y ranas con coronas complican sobrevivir al trabajo. Evie debe salvar reino y dignidad sin dejar de enamorarse de su jefe melancólico.",
+      "texto": "Cruza el desgaste de un puesto subordinado con el riesgo de que la protagonista arruine el reino. Con 536 páginas y traducción de Nerea Gilabert Giménez, prioriza el diálogo irónico sobre la solemnidad.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendiz del villano avisa de felicidad y optimismo crecientes entre el personal oscuro. Aliada del villano pasa a cartel de búsqueda, profecía activa y ranas coronadas sospechosas.",
+      "texto": "Aprendiz del villano sitúa el conflicto en defender la guarida frente al rey, mientras aquí pesa más la fuga y el escándalo interno. Adversaria del villano prolonga el mismo ecosistema satírico con otro giro de reparto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388108525",
+        "isbn-9791388108327",
         "isbn-9788419988348"
       ]
     }
@@ -32,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a33a39cee818ac8a",
-  "origen": "meta-web"
+  "fuente_hash": "caca3800b65c5bdd",
+  "origen": "gemini-web"
 }

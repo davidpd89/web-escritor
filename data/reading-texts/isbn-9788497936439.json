@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Psicomagia (Best Seller | Ficción), de Alejandro Jodorowsky, entre desarrollo personal y religión y espiritualidad. No encaja con quien quiere narrativa de ficción sin enfoque práctico, porque la editorial la ubica en autoayuda, narrativa contemporánea y psicología.",
+      "texto": "Compendio de 360 páginas para seguidores del recorrido terapéutico y escénico de Alejandro Jodorowsky que buscan su texto base en bolsillo. Penguin Bolsillo edita 246 gramos en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "edicion",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda. Sus 360 páginas en libro de bolsillo de Penguin Bolsillo permiten marcar ejercicios y volver atrás con facilidad, sin edición en tapa dura, Kindle o audiolibro en estos datos.",
+      "modulo": "esta_edicion",
+      "texto": "Presentación en bolsillo de 360 páginas y 246 gramos bajo Penguin Bolsillo, con disponibilidad en tapa blanda, Kindle y audiolibro. Reúne el tratado íntegro junto a entrevista, curso de ejercicios y anexos clínicos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "medidas_y_peso",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Integra el texto fundacional, una conversación sobre muerte y destino, un temario de prácticas creativas y doce expedientes psiquiátricos. Sirve como obra de consulta integral antes que como manual de bolsillo puntual.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de Psicomagia (Best Seller | Ficción), de Alejandro Jodorowsky continúa la misma línea de Alejandro Jodorowsky con un enfoque más instrumental. Cabaret místico (Best Seller | Ficción), de Alejandro Jodorowsky comparte autor y colección, pero se presenta como relato de sabiduría y no como método aplicado de Psicomagia (Best Seller | Ficción).",
+      "texto": "Complementa Manual de Psicomagia al ofrecer el marco biográfico y documental completo en vez de un recetario acotado. Frente a Metagenealogía, abre el abanico del árbol familiar hacia el acto simbólico y el caso clínico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483463062",
-        "isbn-9788499081663"
+        "isbn-9788499081663",
+        "isbn-9788499895123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68fdf32a76705e92",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc950023a701edb8",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "320 páginas de Freida McFadden en Penguin Bolsillo se clasifican como thriller doméstico y violento. Quien lee sus novelas independientes de misterio encuentra aquí una entrega breve fechada el 2026-06-04.",
+      "texto": "Interesa a lectores de thriller doméstico con secretos revelados por grabaciones. Freida McFadden sitúa a Tricia y Ethan, recién casados, en la mansión de Adrienne Hale, psiquiatra desaparecida cuatro años antes.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "genero_amazon",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una tormenta de nieve encierra a la pareja mientras busca casa y Tricia halla una habitación secreta. Las cintas de pacientes de Adrienne Hale ordenan el misterio pieza a pieza hasta una última grabación decisiva.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche El secreto de Freida McFadden: Contiene: La mujer de arriba | La profesora | El recluso | Tras la puerta | Nunca mientas (Best Seller | Ficción) incluye este título entre cinco thrillers. El recluso (Best Seller | Ficción) es otra novela suelta de Freida McFadden en el mismo catálogo.",
+      "texto": "El recluso traslada el peligro a una prisión de máxima seguridad y a un antiguo novio encarcelado. Tras la puerta se centra en secretos y culpa familiar, frente a las sesiones grabadas que aquí reconstruyen una desaparición.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466389747",
-        "isbn-9788466389730",
-        "isbn-9788466393393"
+        "isbn-9788466389730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecaafe984cf8189d",
+  "encargo": 2,
+  "fuente_hash": "e4add8d9f6d46ba9",
   "origen": "meta-web"
 }

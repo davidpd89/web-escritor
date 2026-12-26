@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo libro de Pánfilo continúa sus aventuras en Minecraft y está pensado para lectores infantiles. Blurp y Crujemonstruos siguen acompañándolo, pero la aparición de una guerrera cambia el rumbo de la expedición. El portal al Nether introduce una dimensión peligrosa y prepara el futuro combate contra el Enderdragón.",
+      "texto": "Desde los 6 años, los pequeños aficionados a Minecraft pueden continuar aquí las aventuras del aldeano Pánfilo. La aparición de una guerrera y el descubrimiento de una dimensión desconocida amplían la exploración fantástica iniciada en la colección.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La segunda aventura de la colección está recomendada a partir de los 6 años y consta de 96 páginas. Su argumento incorpora criaturas fantásticas, un portal mágico y la exploración del Nether. Está disponible en formato impreso y Kindle.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Pequeño diario de un aldeano pringao 1 presenta las aspiraciones guerreras de Pánfilo y sus primeros encuentros con criaturas hostiles. En esta continuación, la aventura incorpora a Blurp, Crujemonstruos y una guerrera que abre el camino al Nether. Minecraft. Pequeño diario de un aldeano pringao 3 prosigue esa preparación con la búsqueda del End.",
+      "texto": "Minecraft. Pequeño diario de un aldeano pringao 3 continúa las aventuras del grupo mediante una expedición por el desierto. El segundo volumen presenta el descubrimiento de un acceso al Nether y desarrolla los preparativos para afrontar desafíos posteriores.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408275725",
-        "isbn-9788408269687"
+        "isbn-9788408275725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "122fde9407f71c8d",
-  "origen": "copilot-web"
+  "fuente_hash": "4b0950893397ae07",
+  "origen": "chatgpt-web"
 }

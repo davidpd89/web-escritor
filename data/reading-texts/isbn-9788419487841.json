@@ -4,25 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de Christopher Robin en el Bosque de los Cien Acres sitúa Winnie the Pooh (La magia de un clásico Disney) (Los clásicos Disney) en la ficción infantil de tono afectuoso. Sus 36 páginas en Cliper Plus se ajustan a quienes buscan un relato corto vinculado al centenario del personaje.",
+      "texto": "A partir de 7 años, este volumen de La magia de un clásico Disney encaja en seguidores de aventuras amables: Pooh, Piglet, Tigger e Ígor salen a buscar a Christopher Robin. El centenario aporta aire conmemorativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Princesas. Obras maestras, de Disney, Winnie the Pooh (La magia de un clásico Disney) (Los clásicos Disney) concentra la atención en una sola búsqueda de 36 páginas en vez de reunir diez cuentos de heroínas. Con Clásicos Disney. Cuento de Navidad: Una historia de Mickey y sus amigos, de Disney comparte la etiqueta clásica de la marca, pero deja fuera el enfoque navideño.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 7 años, sus 36 páginas en tapa dura y 556 gramos exigen mesa o regazo por sus 25.4 × 1.1 × 32.1 cm. Alcanzó el nº 596 en Cuentos, fábulas y mitos infantiles el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Clásicos Disney. Cuento de Navidad comparte el peso de la memoria editorial, pero cambia la moraleja invernal por un rescate en el bosque. Frente a Princesas. Obras maestras, reduce la antología a un único encargo de grupo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419487827",
@@ -32,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0e0573d8d021199",
+  "encargo": 2,
+  "fuente_hash": "1d1676222fa98a36",
   "origen": "gemini-web"
 }

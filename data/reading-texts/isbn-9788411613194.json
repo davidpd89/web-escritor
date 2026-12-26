@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos de novela gráfica e historia que quieren seguir a Claudio Stassi en República: 1 (Novela gráfica). el título lo identifica como el n.º 1, así que conviene entrar sabiendo que puede pedir continuidad. no encaja con quien busca un volumen único cerrado, una novela solo en texto o una lectura infantil.",
+      "texto": "Debut en no ficción gráfica de Claudio Stassi, con 184 páginas para seguidores de adaptaciones literarias y crónica republicana. Funciona en tapa dura o Kindle para quienes revisan el origen del proyecto.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La filmación de Fox Movietone oculta tras un armario y un cuaderno infantil dialogan con la presidencia de Alcalá-Zamora. El conflicto gira en torno a reconstruir hechos a partir de restos dispersos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "la edición disponible es en tapa dura, con 184 páginas. ese formato protege las páginas ilustradas y facilita conservarlo en la estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "se compara directamente con República (novela gráfica), de Claudio Stassi, por compartir autor y título principal. se diferencia porque esta edición se presenta como República: 1 (Novela gráfica) y tiene 184 páginas.",
+      "texto": "A diferencia de República, presenta una paginación algo mayor y un recorrido editorial distinto sobre el mismo hallazgo en casa de Francisco Adame. Mantiene el mismo núcleo documental sin ampliar el elenco histórico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788413419428"
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b324634ee02d962",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "954daca4917a01ec",
+  "origen": "gemini-web"
 }

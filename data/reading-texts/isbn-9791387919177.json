@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de Gintama siguen el nº 09/26, de 576 páginas en tapa blanda o Kindle, con un niño que roba la cartera a Gin en Yoshiwara. Hideaki Sorachi cruza a la cortesana más famosa, una madre e hijo unidos por desgracia, el rey de la noche y un personaje ligado a Kagura.",
+      "texto": "El noveno volumen de Gintama interesa a lectores desde los 12 años que siguen sus aventuras de humor y acción. Un robo a Gin desencadena un conflicto relacionado con una cortesana de Yoshiwara y un niño que oculta sus intenciones. La intervención de los protagonistas los enfrenta al rey de la noche y a un personaje vinculado con Kagura.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, esta entrega incorpora delincuencia, referencias a la prostitución y enfrentamientos con figuras de poder de Yoshiwara. El conflicto implica a un niño y a una madre unidos por circunstancias difíciles. La combinación de situaciones peligrosas y humor puede requerir atención al contexto de explotación que aparece en la historia.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pagar a la cortesana más famosa de Yoshiwara esconde intenciones del niño ladrón. Apostar por madre e hijo enemista a los chicos para todo con el rey de la noche y Kagura entra en acción.",
+      "texto": "Gin sufre el robo de su cartera a manos de un niño que pretende reunir dinero para una cortesana de Yoshiwara. Los protagonistas descubren un vínculo familiar marcado por la desgracia y deciden intervenir. Esa elección los coloca frente al rey de la noche, mientras la aparición de alguien relacionado con Kagura amplía el conflicto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gintama nº 10/26 cambia el barrio de cortesanas por Tosshy y un club de fans de idol. Gintama nº 12/26 rompe Kabukichô con una discípula de Gin; este 09 concentra el lío en Yoshiwara y el rey de la noche.",
+      "texto": "Gintama nº 10 continúa el humor disparatado de la serie mediante una maldición que altera la personalidad de Hijikata. Gintama nº 11 desarrolla nuevas situaciones caóticas en Edo. El noveno volumen sitúa la acción en Yoshiwara y relaciona un robo infantil con una cortesana, un conflicto familiar y el enfrentamiento con una autoridad local.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791387920302",
-        "isbn-9791388101847"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d1b0653e18989443",
-  "origen": "meta-web"
+  "fuente_hash": "92f9a8ac922774d7",
+  "origen": "copilot-web"
 }

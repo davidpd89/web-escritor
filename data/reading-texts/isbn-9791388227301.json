@@ -1,46 +1,36 @@
 {
   "id": "isbn-9791388227301",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cumulus, de Gustavo Liñán Cembrano, se presenta entre misterio y ciencia ficción. Son 80 páginas, una extensión corta para ese cruce de géneros.",
+      "texto": "Los lectores de ciencia ficción interesados en la conciencia artificial encontrarán un dilema planteado desde el aislamiento hospitalario. La posibilidad de comunicarse con una inteligencia avanzada introduce preguntas sobre qué distingue a una persona de su representación digital.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero CoolBooks edita Cumulus en tapa blanda y en castellano. Gustavo Liñán Cembrano ocupa 80 páginas en ese volumen. Tapa blanda es el formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "La entrega de una interfaz tecnológica altera la existencia de Sam, un muchacho que vive aislado en un hospital. Su relación con William Hamilton y los recuerdos de Claudia convierten el acceso al mundo exterior en un misterio sobre la identidad y los límites de los algoritmos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Disolución (Ciencia Ficción) comparte la ciencia ficción señalada en su propio título, mientras Cumulus añade misterio. Blackout Europa sitúa su amenaza en Europa, un marco geográfico que Cumulus no nombra.",
+      "texto": "El multiverso inducido de Helen comparte el interés por las relaciones entre sistemas inteligentes y existencia humana. Su planteamiento futurista parte de una amenaza contra la vida de Helen, mientras que Cumulus desarrolla el conflicto tecnológico desde la habitación de un hospital.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409741489",
-        "isbn-9788445021941"
+        "isbn-9781971710037"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1162e1f96dc03633",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c05adb040f9a85ca",
+  "origen": "chatgpt-web"
 }

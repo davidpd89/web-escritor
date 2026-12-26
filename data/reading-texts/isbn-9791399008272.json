@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enrique Anrubia firma Ni lo pequeño caerá en el olvido, un libro de poesía de 152 páginas en Bookman Poesía. Quien lee poesía contemporánea en castellano tiene aquí un volumen extenso para el género, centrado ya desde el título en lo pequeño y el olvido.",
+      "texto": "Se recomienda a lectores de poesía que aceptan mirada religiosa sobre vida diaria sin grandilocuencia. Epílogo de Enrique Anrubia aclara que cerveza y ropa tendida solo ganan profundidad ante alguien Grande que conserva lo pequeño.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bookman Poesía lo publica en tapa blanda con 152 páginas, con fecha 2026-04-24. Es el único formato disponible, sin edición Kindle ni audiolibro para estos poemas de Enrique Anrubia.",
+      "modulo": "encaje_documentado",
+      "texto": "Poemario que rechaza pasión por detalles mínimos y grandilocuencia de vida diaria. Misterio aparece al contemplar banalidades a luz extraordinaria que protege y conserva en corazón.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Salida en tapa blanda de Bookman Poesía incluye epílogo de Enrique Anrubia que aclara intención. Ese cierre distingue lectura: testimonio de verdad frente a sensibilidad sublime ante frágil.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El olvido del fuego: 33, de Javier Moro, comparte la palabra olvido en el título, pero lo une al fuego frente a lo pequeño de Ni lo pequeño caerá en el olvido. Bibliografía sentimental (des)ordenada: 35 (Adivinos), de Enrique Trogal, se presenta como bibliografía sentimental, un planteamiento distinto al de Enrique Anrubia.",
+      "texto": "La voz de las cosas, poemario ilustrado por Piedad Bonnett, busca contención y belleza en objetos. Ni lo pequeño caerá en el olvido rechaza sublime sensibilidad ante frágil: misterio viene de alguien sublime que protege cotidiano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399164282",
-        "isbn-9791399056747"
+        "isbn-9788426437976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9bc2ca94e88d3c7",
+  "encargo": 2,
+  "fuente_hash": "7ae4ffe3afacca5f",
   "origen": "meta-web"
 }

@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salvador Perpiñá sitúa a un prisionero en la planta 15, un espacio cerrado que ordena el conflicto desde el título. Las 320 páginas interesan a quien busca misterio ligado a un encierro concreto, publicado por Harpercollins.",
+      "texto": "El Madrid de 1966 sirve de escenario a un misterio para lectores interesados en investigaciones marcadas por personajes ambiguos. Víctor Cano, antiguo detective y excombatiente de la División Azul, vive aislado en el Edificio España. Su relación con Estela lo arrastra hacia ambientes criminales y secretos que cuestionan su propia identidad.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "320 páginas en tapa blanda componen El prisionero de la planta 15 (HARPER FICCIÓN), de Salvador Perpiñá. Harpercollins lo publica en castellano con el ISBN 9788410641419 y fecha editorial de 2026-03-25. Kindle no aparece entre los formatos disponibles. La planta 15 del título queda, por tanto, ligada a esa única edición impresa.",
+      "modulo": "encaje_documentado",
+      "texto": "Víctor Cano habita un apartamento del Edificio España mientras lucha con su dependencia de la morfina y un pasado que intenta mantener apartado. Estela, una actriz sin fortuna, se convierte en su principal apoyo. La desaparición de una joven conduce a ambos por las bandas callejeras y los espacios de poder del Madrid franquista.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pintor de los muertos, de Antonio Puente Mayor, centra su título en un pintor y los muertos. El prisionero de la planta 15 (HARPER FICCIÓN), de Salvador Perpiñá, concreta en cambio una planta numerada, la 15, como espacio del prisionero.",
+      "texto": "El hombre que fue casi nadie también sitúa su historia en la España de mediados del siglo XX, pero utiliza Barcelona como escenario. Alarcón y el caso protestante traslada el misterio a Sevilla en 1952. El prisionero de la planta 15 desarrolla su investigación en el Madrid de 1966, con el Edificio España como centro del relato.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491897026"
+        "isbn-9791387928599",
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb5ffa99937afc39",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bac3a23d8d3913a7",
+  "origen": "copilot-web"
 }

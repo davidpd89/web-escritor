@@ -4,35 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anna Stuart firma La mujer con el tatuaje, una novela de 448 páginas centrada en una mujer identificada por su tatuaje. Quien busca ficción ambientada en el pasado y de extensión amplia encuentra aquí ese planteamiento en Newton Compton Editores.",
+      "texto": "La búsqueda de hijos desaparecidos durante el nazismo centra esta lectura para aficionados a la novela histórica familiar. Ester Pasternak permite explorar las dificultades de recuperar los vínculos afectivos en una Europa profundamente alterada por la guerra.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La mujer con el tatuaje, de Anna Stuart, puede elegirse en tapa dura, tapa blanda o Kindle de Newton Compton Editores. La edición descrita en tapa blanda tiene 448 páginas, fecha 2025-01-13 e isbn13 9788410359239.",
+      "modulo": "encaje_documentado",
+      "texto": "El número tatuado que comparten Ester y Pippa adquiere una función decisiva dentro de la historia. La narración convierte una marca de la persecución en una posible herramienta de identificación, mientras el paso del tiempo aumenta la incertidumbre sobre el reencuentro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La huérfana de Auschwitz (KING), también de Anna Stuart, comparte autora y ambientación en el pasado con La mujer con el tatuaje. Se diferencia en el centro del título: una huérfana vinculada a Auschwitz frente a una mujer definida por un tatuaje.",
+      "texto": "La huérfana de Auschwitz también examina las consecuencias de la separación familiar provocada por la persecución nazi. La mujer con el tatuaje desarrolla ese dolor desde la perspectiva materna, con una búsqueda que se extiende durante años.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387788193"
@@ -41,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d020896b2ca250a2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7658997fb37a0320",
+  "origen": "chatgpt-web"
 }

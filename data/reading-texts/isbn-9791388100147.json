@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles y aficionados a las aventuras fantásticas narradas mediante viñetas. Sus 80 páginas encajan con quienes prefieren una lectura breve frente a las novelas de fantasía de gran extensión.",
+      "texto": "Desde 14 años, resulta atractivo para lectores de fantasía clásica que quieren un giro detectivesco en álbum. Robert E. Howard, Doug Headline y Emmanuel Civiello articulan en 80 páginas el robo frustrado de Conan.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para conservar las 80 páginas del cómic junto al resto de la colección. La edición Kindle permite leerlo sin ocupar espacio físico, especialmente en una tableta cuya pantalla facilite la visualización de las viñetas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a partir de 14 años, su atractivo reside en el robo nocturno, el asesinato de Kallian Público y las sospechas entre testigos. El componente violento queda supeditado a coartadas y dobles intenciones dentro del templo. En 80 páginas de tapa dura o Kindle, funciona más como rompecabezas de intriga que como sucesión de duelos.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cruza el robo sigiloso de Conan con una investigación coral donde cada implicado asume el relato por turnos. El guardia Arus lo vincula con un viejo cómplice y lo deja como sospechoso ideal tras la muerte del dueño del santuario. Guion de Doug Headline y dibujo de Emmanuel Civiello sobre el universo de Robert E. Howard.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conan: El cimmerio nº 12: La hora del dragón comparte personaje y autoría original, aunque su numeración corresponde a una entrega posterior. Conan El Cimmerio nº 01/06: 1 (Conan Clásico) ofrece otra colección del mismo personaje, diferenciada por su denominación y numeración.",
+      "texto": "Se emparenta con Conan: El cimmerio nº 12 en la continuidad del personaje dentro de Planeta Cómic. Cambia el dispositivo: este tomo reparte el relato entre acusados y guardias, frente a la aventura épica de aquel número.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791388103773",
-        "isbn-9788445017159"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e14e41081a8b3a3f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "dfd1c2b5212da058",
+  "origen": "gemini-web"
 }

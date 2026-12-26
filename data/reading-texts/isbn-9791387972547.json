@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adolescentes que siguen la serie Emma de Susana Rubio y buscan romance juvenil en una entrega intermedia. El título lo identifica como el n.º 3, así que quien empiece por aquí entra con la serie ya empezada. Sus 288 páginas piden una lectura continuada, no un cuento breve para primeros lectores.",
+      "texto": "Desde los 9 años, Las estrellas de Emma interesa a lectores que siguen los primeros amores y las amistades de instituto. Es la tercera entrega de Emma y continúa las dudas sentimentales de la protagonista tras varios malentendidos. La confianza, las decisiones personales y los conflictos del pasado sostienen esta etapa de crecimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se leen y se prestan como un volumen manejable de la serie. En Kindle se lleva en el móvil o en el lector sin cargar el ejemplar de Montena. La elección depende de si se quiere guardar junto a los demás Emma o leerlo fuera de casa.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 9 años, las 288 páginas de Las estrellas de Emma desarrollan una historia extensa de relaciones escolares y emociones adolescentes. La narración utiliza la voz directa de Emma para abordar amistades, enamoramientos y dificultades para confiar. Su lugar como tercera entrega presupone familiaridad con los conflictos anteriores.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara directamente con Los miedos de Emma (Emma 4), también de Susana Rubio, porque continúa la misma serie. Aquel título se centra en los miedos que aparecen al crecer, dentro del mismo sweet romance adolescente. Este volumen, identificado en el título como el n.º 3, va antes en el orden de lectura.",
+      "texto": "Las estrellas de Emma precede a Los miedos de Emma, cuarta entrega de la serie. Las estrellas de Emma aborda la confianza y los sentimientos después de varios conflictos escolares; Los miedos de Emma continúa el crecimiento de la protagonista y se centra en las inseguridades que aparecen al hacerse mayor. Ambas mantienen un romance adolescente de tono ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed4e4299b35dbcf3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c8f1b518a700df18",
+  "origen": "copilot-web"
 }

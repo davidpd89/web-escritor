@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a familias que buscan compartir nanas con niños pequeños durante los momentos de descanso. Sus 16 páginas en cartón responden a las necesidades de la primera infancia antes que a las de quienes buscan practicar la lectura autónoma de textos extensos.",
+      "texto": "De 0 a 3 años, interesa a familias que cantan nanas antes de dormir. Volumen 1 reúne 8 nanas ilustradas por Christian Inaraja para cerrar el día con calma y ternura.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse durante la rutina previa al sueño, acompañando las nanas con la voz del adulto. El niño puede participar pasando las páginas de cartón mientras escucha y se familiariza con los sonidos.",
+      "texto": "Cada canción trae QR con música grabada de nuevo, arreglos de Eduard Iniesta y voz de Magalí Sare. Se canta mirando ilustraciones, en regazo o a hora de dormir, repitiendo melodías de tradición oral.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura está realizada en cartón y contiene 16 páginas. Este soporte facilita que los niños manipulen el libro durante las sesiones de lectura compartida y resiste mejor el uso repetido que el papel fino.",
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 3 años, tapa dura de 16 páginas y 17 por 17 centímetros encaja en manos adultas con bebé cerca. Brevedad permite una nana por noche o varias seguidas sin cansar.",
       "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte equipo de autores con Mi sol si de regazo: Volume 2 y Mi sol si de cantinelas: Volume 3. Los títulos distinguen las propuestas por su temática: las nanas, las actividades de regazo y las cantinelas, respectivamente.",
+      "texto": "Mi sol si de cantinelas cambia dormir por cantinelas de Mercè Galí para cada momento del día. Mi sol si de regazo, ilustrado por Cristina Losantos, busca jugar y reír en complicidad, no cerrar jornada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411583497",
@@ -48,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78fb8ad0e699c303",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2954e1b38734c9eb",
+  "origen": "meta-web"
 }

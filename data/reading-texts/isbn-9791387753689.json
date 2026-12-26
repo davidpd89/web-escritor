@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía interesados en una propuesta construida en torno a 12 poetas, según anuncia 12 sones para 12 poetas. Quien busque una novela o un ensayo extenso no encontrará ese planteamiento en sus 128 páginas.",
+      "texto": "Interesa a quienes escuchan poesía en español e inglés buscando el cruce entre voz, partitura y recitado. Anthony Geist y Paco Díez articulan doce piezas de autores de distintos orígenes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "12 sones para 12 poetas, de Anthony Geist y Paco Díez, consta en tapa dura con 128 páginas en castellano. Ese acabado protege mejor un libro breve pensado para conservar en la estantería, releer por partes o entregar como regalo. La edición indicada es la de Eolas Ediciones, publicada el 2026-04-13.",
+      "modulo": "encaje_documentado",
+      "texto": "El proyecto parte de un puente docente entre Seattle y el ámbito hispano para acercar versos a dos públicos. Combina texto, música y grabaciones de voz en un volumen de 128 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Eolas Ediciones ofrece este tomo en tapa dura de 788 g con versiones al inglés de Tony Geist y arreglos de Paco Díez. Incluye registros sonoros de poetas vivos y lecturas de allegados para los fallecidos.",
+      "evidencias": [
         "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Antología final: 282 (LITORAL), de Varios autores, por reunir varias voces poéticas en un mismo volumen. Frente a Cancionero Boricua, de Osvaldo Torres Santiago, 12 sones para 12 poetas se distingue por la autoría compartida de Anthony Geist y Paco Díez y por su estructura en doce partes.",
+      "texto": "Frente a Antología final, centrada en el panorama impreso y plástico, esta propuesta añade traducción al inglés y acompañamiento musical. Con PAISAJES / PALABRAS comparte el peso de la canción, pero reparte la autoría en doce poetas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412931075",
-        "isbn-9781105626098"
+        "isbn-9788412931075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82e733e096eb14a8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "85f541547acc61a7",
+  "origen": "gemini-web"
 }

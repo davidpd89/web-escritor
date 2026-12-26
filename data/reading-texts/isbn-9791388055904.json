@@ -4,39 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga interesados en comenzar una colección vinculada al deporte juvenil. El título lo identifica como el n.º 1 y su formato narrativo gráfico lo diferencia de las novelas deportivas escritas exclusivamente en prosa.",
+      "texto": "Quien busca un manga deportivo de arranque tiene en Rô Shirakawa un protagonista caído en desgracia. Expulsado del patinaje artístico tras una final histórica, empieza de nuevo en Tomakomai, en Hokkaido.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 212 páginas de narrativa gráfica en castellano. Como volumen inicial de una colección numerada, permite comenzar una biblioteca física de la obra y consultar las viñetas directamente sobre el papel.",
+      "modulo": "encaje_documentado",
+      "texto": "El Príncipe Rabioso pasa de la pista artística a un lago helado disputado por los hermanos Genma. La lectura combina rivalidad sobre hielo con la reconstrucción de un deportista que perdió su lugar.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Dogsred, vol. 2, también de Satoru Noda, que presenta a un estudiante apartado de la competición de patinaje artístico. Ambos títulos pertenecen a la misma colección numerada, pero Dogsred, vol. 1 ocupa la posición inicial indicada por su título.",
+      "texto": "Dogsred continúa en su segundo volumen la expulsión de Rô y el peso de su apodo, así que este tomo funciona como presentación. El tercero ya entra en la racha del Oinokami y en otra presión competitiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791388495090"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4ddd6967a546372",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "17262e4dbe08f9d0",
+  "origen": "meta-web"
 }

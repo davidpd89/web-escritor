@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan del romance de Ariana Godoy y ya conocen Mi amor de Wattpad (Ficción). No encaja con quien busque una historia independiente sin relación con ese universo.",
+      "texto": "Como continuación de Mi amor de Wattpad, Mi final de Wattpad interesa a lectores que quieren cerrar la historia de Jules y Evan. La relación sigue adelante, pero la declaración amorosa de Shane introduce nuevas dudas. La proximidad del cumpleaños de Jules añade una reflexión sobre las experiencias pendientes y el paso a la vida adulta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, Mi final de Wattpad aborda inseguridades afectivas y sentimientos que pueden complicar una amistad. Jules se aproxima a los 18 años mientras intenta comprender qué significa la declaración de Shane para su relación con Evan. El conflicto es principalmente emocional y gira alrededor de las dudas propias de esa etapa.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia retoma la relación entre Jules y Evan pocas semanas después de Mi amor de Wattpad. La confesión sentimental de Shane altera la estabilidad de la pareja y obliga a Jules a reconsiderar sus sentimientos. El conflicto combina continuidad romántica, amistad y expectativas personales ante la llegada de la mayoría de edad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 440 páginas en la edición de Crossbooks, por lo que la decisión es entre papel y no leerlo en otro soporte. El formato en papel conviene a quien quiere leer Mi final de Wattpad (Ficción) de Ariana Godoy de forma seguida en casa, conservarlo en la estantería y guardarlo junto a Mi amor de Wattpad (Ficción).",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Mi amor de Wattpad (Ficción), de Ariana Godoy, este libro es Mi final de Wattpad (Ficción), también de Ariana Godoy. Ambos son romance juvenil de la misma autora, pero cada uno cuenta una historia distinta.",
+      "texto": "Mi final de Wattpad continúa directamente Mi amor de Wattpad, donde Jules comienza a escribir en una plataforma literaria y conoce a Evan a través de sus críticas. La primera novela desarrolla el acercamiento entre ambos; Mi final de Wattpad examina la estabilidad de esa relación cuando intervienen los sentimientos de Shane y las inseguridades de Jules.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408253426"
@@ -39,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c798e8dc8cb90295",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20e08ee321274d51",
+  "origen": "copilot-web"
 }

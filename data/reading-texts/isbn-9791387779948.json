@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de los mundos (integral): 1 (Novela gráfica), de Hitotsu Yokoshima, presenta una obra de ciencia ficción mediante el formato de novela gráfica. El título la identifica con el número 1 y como edición integral, dos características relevantes para quien busca esta historia en formato gráfico.",
+      "texto": "La invasión marciana de H. G. Wells se presenta aquí como una novela gráfica integral de Hitotsu Yokoshima. Interesa a lectores de ciencia ficción que quieran seguir visualmente la llegada de una amenaza extraterrestre a la campiña inglesa a comienzos del siglo XX.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 544 páginas de La guerra de los mundos (integral): 1 (Novela gráfica) se presentan en una edición de tapa dura publicada por Planeta Cómic. El volumen de Hitotsu Yokoshima está editado en castellano y reúne la obra bajo la denominación integral que figura en su título.",
+      "modulo": "encaje_documentado",
+      "texto": "Un cilindro procedente de Marte desencadena una amenaza contra la humanidad en la campiña inglesa de principios del siglo XX. Hitotsu Yokoshima traslada el relato de H. G. Wells al lenguaje del cómic, y esta edición integral reúne la adaptación en un volumen de 544 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mecanoscrito del segundo origen: 1 (Novela gráfica) comparte con La guerra de los mundos (integral): 1 (Novela gráfica) la presentación de una historia en formato gráfico. La obra de Martín Pardo y Manuel de Pedrolo se identifica como novela gráfica, mientras que la de Hitotsu Yokoshima añade la denominación integral y se clasifica expresamente como ciencia ficción.",
+      "texto": "La guerra de los mundos, de H. G. Wells, comparte la misma invasión marciana, aunque esta versión integral utiliza el lenguaje de la novela gráfica. Mecanoscrito del segundo origen también adapta un clásico de ciencia ficción al cómic, con una historia distinta sobre una amenaza a la humanidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408286165",
         "isbn-9788411615907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "002d9983f9fc103f",
+  "encargo": 2,
+  "fuente_hash": "a7f037a00b06395e",
   "origen": "copilot-web"
 }

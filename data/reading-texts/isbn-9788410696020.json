@@ -1,43 +1,52 @@
 {
   "id": "isbn-9788410696020",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a público infantil que quiere pintar mandalas, tal como indica Pinta mandalas, de Equipo Todolibro. Sus 48 páginas permiten elegir un diseño cada vez y dejar el resto para otro momento. No encaja con quien prefiera leer una historia seguida o buscar datos sobre animales.",
+      "texto": "Desde los 5 años, quien empieza a colorear solo puede completar figuras de mandalas sin ayuda. Los diseños armoniosos buscan relajación y creación en actividad sencilla. Son 48 páginas en tapa blanda para practicar a su ritmo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Todolibro y en castellano. Consta de 48 páginas, un cuaderno breve para colorear sobre una superficie plana. Si se va a transportar a menudo, conviene llevarlo dentro de una carpeta porque la cubierta no es rígida.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se elige una figura y se colorea hasta completarla por cuenta propia. La sencillez permite terminar un mandala sin que un adulto guíe cada zona. Las 48 páginas dejan repetir la actividad con diseños distintos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Está en la misma línea que Arte con mandalas, de Equipo Todolibro, por autoría y por el motivo de los mandalas. Frente a Atlas de animales con solapas (Atlas con solapas), de Equipo Todolibro, cambia el tema animal por una actividad de pintura.",
+      "modulo": "edad_y_formato",
+      "texto": "A los 5 años, 48 páginas de 28 × 28 cm en tapa blanda ofrecen mandalas grandes y visibles. El formato cuadrado se apoya en mesa para colorear con comodidad. La cantidad de páginas da margen a sesiones cortas y frecuentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mandalas Mix reúne mandalas de motivos complejos para relajarse y crear. Pinta mandalas baja a los 5 años y subraya que cada figura se puede completar en solitario. La diferencia práctica es la dificultad del diseño que se colorea.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788410696235",
-        "isbn-9788410693111"
+        "isbn-9788410695849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47e86a72dbb8e914",
+  "encargo": 2,
+  "fuente_hash": "c80f3e0893962af3",
   "origen": "meta-web"
 }

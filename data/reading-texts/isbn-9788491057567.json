@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reencuentro con un amor rechazado años atrás define Persuasión, la última novela de Jane Austen. Interesa a lectores de romance clásico sobre decisiones condicionadas por la opinión ajena y oportunidades perdidas. La protagonista debe afrontar el regreso de un hombre cuya situación económica ha cambiado, pero que conserva el resentimiento por el rechazo.",
+      "texto": "Lectura de bolsillo con estudio crítico para quienes buscan el registro más sombrío de la autora. Jane Austen narra el pulso de una mujer madura con traducción de Manuel Ortega y Gasset.",
+      "evidencias": [
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una renuncia pasada regresa cuando el antiguo pretendiente vuelve próspero pero resentido. El conflicto gira en torno a la iniciativa femenina para reclamar una segunda oportunidad.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Gillian Beer, especialista en literatura victoriana vinculada a la Universidad de Cambridge, firma la introducción de esta edición. Penguin Clásicos incorpora la traducción de M. Ortega y Gasset y una cronología de Jane Austen. Estos materiales acompañan la novela publicada póstumamente en 1818 y permiten contextualizar su lugar en la trayectoria de la autora.",
+      "texto": "Reúne 304 páginas y 230 g en bolsillo de Penguin Clásicos con cronología e introducción de Gillian Beer. Mantiene la traducción de Manuel Ortega y Gasset como guía de lectura.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "autores"
+        "edicion",
+        "traduccion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio también presenta una relación sentimental condicionada por las convenciones sociales, pero desarrolla el acercamiento entre sus protagonistas desde los primeros prejuicios. Persuasión comienza después de una separación prolongada y centra el conflicto en recuperar una relación perdida. Sentido y sensibilidad examina las decisiones amorosas mediante dos hermanas con respuestas emocionales diferentes.",
+      "texto": "Frente a Orgullo y prejuicio: Ediciones icónicas, rebaja la comedia de salón para acentuar el reproche social y la distancia. Con Sentido y sensibilidad comparte la crítica a las conveniencias, pero aquí el centro es una reparación tardía.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "57e49b7a1b2ae4ef",
-  "origen": "copilot-web"
+  "fuente_hash": "650568062419ffca",
+  "origen": "gemini-web"
 }

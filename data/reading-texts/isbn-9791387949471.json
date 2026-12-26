@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hollywood marca el escenario de Escándalo en Hollywood (Sin límites), de Felicia Kingsley, una propuesta juvenil centrada en el romance. Sus 496 páginas piden constancia lectora, más que una lectura breve de una tarde.",
+      "texto": "Desde los 16 años, Escándalo en Hollywood interesa a lectores de comedia romántica con rivales profesionales. Sofía Cortez y Hayden West compiten por una exclusiva en el mundo de las celebridades, pese a conocerse desde la universidad. La posibilidad de colaborar introduce tensión amorosa en una historia sobre ambición y periodismo de cotilleos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alfaguara lo publica en tapa blanda, con 496 páginas en castellano. No consta otra alternativa como Kindle o audiolibro para esta edición.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la novela desarrolla una relación de rivalidad y atracción entre periodistas adultos. Sofía y Hayden compiten por información sobre celebridades y arrastran un enfrentamiento iniciado en la universidad. El conflicto sentimental se apoya en la competencia laboral y la tensión romántica, sin violencia documentada en la descripción.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sofía Cortez aspira al periodismo de investigación, pero trabaja en una revista de cotilleos amenazada por el cierre. Hayden West domina ese sector y compite con ella por una noticia. La historia convierte la rivalidad profesional en una colaboración potencial, con Hollywood como escenario de una relación entre ambición y atracción.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Todo contigo (Médicos 2) (Sin límites), de Esmeralda Romero, este título sitúa el romance en Hollywood en lugar de vincularlo a médicos en el título. También se distingue de 10 citas a ciegas (Ficción), de Ashley Elston, porque aquí el escándalo anunciado sustituye a la sucesión de citas.",
+      "texto": "Escándalo en Hollywood comparte con Jaque mate al amor el romance entre competidores que deben afrontar sentimientos inesperados. Jaque mate al amor sitúa la rivalidad en el ajedrez; Escándalo en Hollywood la desarrolla entre periodistas enfrentados por una exclusiva. El conflicto combina ambición profesional, competencia y atracción.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387741976",
-        "isbn-9788408234401"
+        "isbn-9791387739225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "216e054edf31b714",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bdac898d39ae907f",
+  "origen": "copilot-web"
 }

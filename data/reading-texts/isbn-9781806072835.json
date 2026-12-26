@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a chavales que descubren compositores clásicos a través de escenas corales con animales y voces nuevas. Sam Taplin suma apuntes biográficos sobre Handel en un álbum de diez páginas de tapa dura. Incorpora por primera vez al Coro Animal junto a la orquesta en dos piezas.",
+      "texto": "Entre los 3 y los 5 años, los niños pueden conocer la música de Handel mediante un libro con botones sonoros. La Orquesta Animal interpreta fragmentos de sus composiciones y recibe la colaboración de un coro. Las ilustraciones permiten relacionar la escucha con los personajes y las escenas musicales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se activa cada botón para oír extractos como Música acuática, Zadok el Sacerdote o el Coro de Aleluya mientras se comentan detalles del coro. Permite alternar escucha breve y observación de láminas en sesiones de sobremesa. Sirve para nombrar instrumentos y escenas sin necesidad de lectura autónoma.",
-      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Los botones activan fragmentos musicales de Handel, entre ellos Música acuática, Zadok el Sacerdote y el Coro de Aleluya. Cada audición puede acompañarse de la observación de las ilustraciones. El libro también incorpora datos biográficos del compositor, combinando escucha y primeras nociones musicales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La Orquestra de los animales toca música de Handel se recomienda de 3 a 5 años y contiene 10 páginas. Su formato sonoro permite escuchar fragmentos mediante botones integrados. Las ilustraciones de AG JATKOWSKA acompañan la presentación de la orquesta y el coro de animales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de ¡Ya es Nochebuena!, montado sobre puzles invernales, aquí el juego gira en torno a pistas musicales. Con Así suena mi casa coincide en el botón sonoro, pero acota el repertorio a piezas barrocas.",
+      "texto": "Así suena mi casa también utiliza sonidos para acompañar escenas ilustradas, pero reproduce ruidos cotidianos como electrodomésticos y herramientas. La Orquestra de los animales toca música de Handel introduce composiciones clásicas y datos sobre su autor. La escucha se centra en fragmentos musicales, no en sonidos ambientales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781806072828",
         "isbn-9781806072699"
       ]
     }
@@ -34,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "376a70c418b0b849",
-  "origen": "gemini-web"
+  "fuente_hash": "8d5a3c4618701840",
+  "origen": "copilot-web"
 }

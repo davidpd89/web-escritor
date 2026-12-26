@@ -4,32 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras en castellano que siguen a Cormac McCarthy y quieren la segunda entrega de una trilogía fronteriza. En la frontera (Trilogía de la frontera 2) (Contemporánea | Narrativa) tiene 448 páginas en libro de bolsillo de Penguin Bolsillo. No encaja con quien busca poesía, ensayo breve o libro de cocina.",
+      "texto": "Segunda entrega de la Trilogía de la frontera: pensada para lectores que aceptan un endurecimiento trágico en 448 páginas. Cormac McCarthy desplaza el eje hacia dos jóvenes campesinos golpeados por el entorno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 448 páginas de Penguin Bolsillo permiten marcar capítulos y llevarlo en mochila sin cuidado especial. En Kindle, el mismo texto de 448 páginas se lleva entero en el móvil y facilita retomar la lectura en viaje.",
+      "modulo": "encaje_documentado",
+      "texto": "El vínculo con una loba perseguida y el asalto que acaba con sus padres obligan a Billy y Boyd a medir la crueldad adulta. El conflicto nace de convivir con belleza y depredación en un mismo rumbo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todos los hermosos caballos (Trilogía de la frontera 1) (Contemporánea | Narrativa), de Cormac McCarthy comparte autor y serie, siendo el volumen 1 de Trilogía de la frontera frente al volumen 2 que es En la frontera (Trilogía de la frontera 2) (Contemporánea | Narrativa). Meridiano de sangre (Contemporánea | Narrativa), de Cormac McCarthy también es de Cormac McCarthy y aventuras en frontera, pero es título independiente y no parte numerada de la trilogía.",
+      "texto": "Comparte con Todos los hermosos caballos el territorio fronterizo, pero cambia el impulso de fuga por una herida familiar más cerrada. Se aparta de Meridiano de sangre, donde la crónica colectiva suplanta el arco íntimo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788497936040",
@@ -39,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6db8b098e62abdef",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5ed9f967d7241f59",
+  "origen": "gemini-web"
 }

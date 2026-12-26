@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romancero gitano (Contemporánea) concentra la lectura en ese poemario de Federico García Lorca, en 240 páginas de Austral Editorial. La clasificación en poesía y novela juvenil sitúa esta edición de 2011 entre el estudio del título y la lectura escolar avanzada.",
+      "texto": "La Andalucía interior del Romancero gitano interesa a lectores de poesía simbólica y tradición popular. Federico García Lorca construye sus romances alrededor de una pena que trasciende las escenas costumbristas. La edición de Christian De Paepe incorpora explicaciones sobre la estructura y los recursos estilísticos del poemario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Romancero gitano utiliza figuras vinculadas a Andalucía para representar conflictos emocionales de alcance más amplio. La pena funciona como presencia dominante y las imágenes remiten a significados culturales antiguos. La lectura se apoya en la interpretación de símbolos, no en una descripción literal del folclore andaluz.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Christian De Paepe prepara el estudio de la estética y la organización del Romancero gitano, junto con anotaciones sobre temas y estilo. Esperanza Ortega firma la introducción general. El volumen añade un apéndice documental y comentarios a los romances que permiten profundizar en su interpretación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa - Federico García Lorca abarca el conjunto poético, frente a este volumen limitado a Romancero gitano. Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) añade otro título al mismo tomo, así que la diferencia está en el alcance de la recopilación.",
+      "texto": "Romancero gitano ilustrado por Ricardo Cavolo presenta una interpretación gráfica contemporánea de los mismos poemas. Poeta en Nueva York, también ilustrado por Cavolo, desarrolla otra etapa de Federico García Lorca. Esta versión del Romancero se centra en el comentario literario y la documentación crítica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788446035350",
-        "isbn-9789500354059",
-        "isbn-9788437601144",
-        "isbn-9791370191214"
+        "isbn-9791388220272",
+        "isbn-9788417858407",
+        "isbn-9788419466242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "846937eb87290f0d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b35bf5c81df8f1ff",
+  "origen": "copilot-web"
 }

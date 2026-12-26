@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de los relatos de fantasía y de las aventuras con misterios, como los que plantea Ada Menéndez en este libro. Con 133 páginas, se lee en pocas sesiones y funciona bien para quien empieza a leer fantasía o busca historias cortas. Quien busque una novela larga para adultos no encontrará aquí esa lectura.",
+      "texto": "Diez jovencísimas autoras escriben y dibujan diez habitaciones de diez colores para lectoras y lectores jóvenes. Primavera, Irene, Naia, Izarbe y Aitana abren una casa donde cada puerta guarda un mundo distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 133 páginas y cómodo para llevar en la mochila o el bolso. La edición de Apache Libros en castellano, dentro de Fuera de colección, se lee bien en una o dos sesiones sin que el peso resulte un obstáculo.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada habitación cambia de registro, de la ternura al misterio y de lo cotidiano a lo fantástico. La lectura funciona por saltos entre voces, con el arcoíris como mapa y Roberto Malo presentando a las autoras en el prólogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El prólogo de Roberto Malo presenta gustos y sueños de Primavera, Irene, Naia y las demás antes de los relatos. Esa presentación convierte a las diez autoras, que también dibujan, en parte visible del libro.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y relatos de fantasía con Edificio umbral: Antología de autores y autoras de Aragón (Fuera de colección), de Ada Menéndez. Ambos son de Ada Menéndez, pero Los misterios de la casa del arcoiris (Fuera de colección) es un libro breve de 133 páginas y aquel es una antología de autores y autoras de Aragón.",
+      "texto": "Edificio umbral también reparte historias por habitaciones, pero en una Zaragoza nocturna de culpas, duelos y terror. Los misterios de la casa del arcoiris cambia el edificio inquietante por diez colores y autoras muy jóvenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84e0563bbc6f5d9f",
+  "encargo": 2,
+  "fuente_hash": "6601ad8012f2fe9b",
   "origen": "meta-web"
 }

@@ -4,37 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El círculo se ha cerrado (Contemporánea | Narrativa) es una obra de ficción de Knut Hamsun integrada en la colección Contemporánea | Narrativa. Su clasificación editorial la sitúa dentro de la narrativa contemporánea, en una edición en castellano destinada a la lectura de ficción literaria.",
+      "texto": "Interesa a lectores de novela escandinava sobre desarraigo, pasividad y expectativas ajenas. Knut Hamsun sigue a Abel Brodersen, hijo de farero, entre una isla mínima, Estados Unidos y el regreso a su pueblo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El círculo se ha cerrado (Contemporánea | Narrativa) se publica como libro de bolsillo de Penguin Bolsillo, con 368 páginas en tapa blanda. La edición está escrita en castellano y lleva fecha de abril de 2019. Esta presentación pertenece a la colección Contemporánea | Narrativa.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura existencialista de un soñador ambicioso que se resiste a asentarse. Al volver, el pueblo deposita en Abel esperanzas económicas mientras él solo añora Kentucky y una vida sin lujo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por senderos que la maleza oculta (Letras Nórdicas) comparte autor con El círculo se ha cerrado (Contemporánea | Narrativa), pues ambas obras están firmadas por Knut Hamsun. La diferencia identificable está en su presentación editorial: la primera pertenece a Letras Nórdicas, mientras que la segunda forma parte de Contemporánea | Narrativa y cuenta con una edición de bolsillo de 368 páginas.",
+      "texto": "Por senderos que la maleza oculta mira al Hamsun anciano, juzgado y memorialista. Esta novela anterior se centra en Abel y en la sociedad noruega de principios del siglo XX, con emigración y retorno.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387922511"
@@ -43,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b1944db81d56869",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5dea4c9a4df7a80e",
+  "origen": "meta-web"
 }

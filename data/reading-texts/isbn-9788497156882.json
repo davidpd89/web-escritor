@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sermones es el género anunciado en el título de León I, Papa, Santo, dentro de Biblioteca de patrística y con la referencia BPa. 139. Editorial Ciudad Nueva lo incluye en religión y espiritualidad. El volumen alcanza 614 páginas.",
+      "texto": "Indicado para estudiosos de teología antigua y de la Roma tardoantigua que trabajan con fuentes primarias. Reúne 96 piezas de León I, Papa, Santo, y figuró en el puesto 1893 de Teología y filosofía de la religión el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "614 páginas componen el tomo en tapa blanda de Editorial Ciudad Nueva. Es el único formato que consta para Sermones [BPa. 139].",
+      "modulo": "esta_edicion",
+      "texto": "La primera versión castellana completa de este corpus, con introducción y traducción de Agustín López Kindler, define este tomo de Editorial Ciudad Nueva. Sus 614 páginas en tapa blanda sostienen una consulta rigurosa.",
       "evidencias": [
-        "numero_paginas",
+        "otros_papeles",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Doctrina cristológica, primado romano y tensión diplomática ante Atila articulan estas homilías del siglo V. El enfoque atiende tanto a la arquitectura retórica como al peso institucional del pontificado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Homilías: 140 (Biblioteca de patrística), de Pseudo-Clemente de Roma, comparte Biblioteca de patrística y numeración próxima. Este volumen es Sermones [BPa. 139], de León I, Papa, Santo; aquel es Homilías: 140.",
+      "texto": "Conecta con Historia de los Papas por el interés en la continuidad de la sede romana, pero aquí habla la voz directa del púlpito antiguo. Frente a El Rocío, historia, leyenda y mito, prescinde de la devoción local.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497156950"
+        "isbn-9791370204471",
+        "isbn-9788466245197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f05ba497cdd49ec7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d1ba839232efaf9f",
+  "origen": "gemini-web"
 }

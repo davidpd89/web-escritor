@@ -1,50 +1,46 @@
 {
   "id": "isbn-9791388327391",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eco de lunas ausentes: 59 es un libro de poesía de José Siles con 162 páginas en castellano. Averso Poesía lo publica con fecha editorial 2026-08-11 y el título une eco y lunas ausentes como imagen de partida. Su extensión supera la de un cuaderno breve y el 59 lo numera dentro de su serie.",
+      "texto": "Los aficionados a la poesía existencial encontrarán una reflexión sobre la pérdida de sentido, la memoria y la mortalidad. El diálogo con la tradición literaria y la presencia del humor negro ofrecen distintos registros para abordar el desencanto ante la sociedad contemporánea.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "162 páginas tiene Eco de lunas ausentes: 59, de José Siles, en tapa blanda de Averso Poesía. La edición es en castellano, con publicación editorial 2026-08-11, dentro de poesía. No ofrece Kindle ni tapa dura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El poemario desarrolla a lo largo de cinco capítulos una búsqueda de significado enfrentada a la certeza del olvido. El silencio y la aceptación de lo imperfecto adquieren un papel central como respuestas poéticas al deterioro provocado por el tiempo.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El prólogo de Francisco Javier Díez de Revenga introduce una interpretación del poemario centrada en el destino, la muerte y la posibilidad del retorno. Esta lectura preliminar proporciona claves para comprender las imágenes temporales y existenciales que recorren los versos de José Siles.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El silencio no habita en todas partes: 64, de Lola Terol, comparte numeración y brevedad de título poético. Eco de lunas ausentes: 59, de José Siles, se separa por la imagen lunar y por sus 162 páginas.",
+      "texto": "Bitácora de un instante explora la permanencia de experiencias fugaces en el recuerdo. Eco de lunas ausentes comparte esa preocupación por el tiempo y la memoria, aunque incorpora una visión más desencantada de la modernidad y una reflexión explícita sobre la mortalidad.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388327445"
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "597d949b84ffe6f6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20015839f6805a8e",
+  "origen": "chatgpt-web"
 }

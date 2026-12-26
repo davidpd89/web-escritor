@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Augusto Martínez Olmedilla dedica Periódicos de Madrid: 11 (Colección Madrid) a los periódicos de Madrid. El título lo identifica como el n.º 11 de Colección Madrid, dato útil para situarlo dentro de la colección.",
+      "texto": "Historiadores de prensa y Madrid encontrarán aquí a Augusto Martínez Olmedilla, de la Generación del 14. Conocía periódicos y revistas gráficas por larga carrera periodística y novelas cortas entre 1907 y 1936.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Ulises ofrece Periódicos de Madrid: 11 (Colección Madrid) únicamente en tapa blanda. Son 236 páginas en esa presentación, sin alternativa en tapa dura, Kindle o audiolibro.",
+      "modulo": "esta_edicion",
+      "texto": "Introducción de Jesús A. Martínez Martín, catedrático en la Universidad Complutense, enriquece esta edición de Ulises. Son 236 páginas en tapa blanda para recuperar a un autor hoy olvidado.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Prensa madrileña del siglo XIX y primer tercio del XX se mira de forma bien informada y amena. El Cuento Semanal, La Novela Corta y matices galdosianos sitúan a su autor entre colecciones populares.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La música indie: Una historia cultural también reconstruye un ámbito cultural, pero centrado en la música indie. Periódicos de Madrid: 11 (Colección Madrid), de Augusto Martínez Olmedilla, se ocupa de los periódicos madrileños.",
+      "texto": "La música indie recorre auge y caída del indie rock en el siglo XXI. Periódicos de Madrid retrocede a cabeceras y revistas gráficas, frente a historia petrolera venezolana en El ascenso y la caída de la nación petrolera Venezuela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9783032288875",
         "isbn-9788411004862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "daff4d74f993e732",
+  "encargo": 2,
+  "fuente_hash": "bacc288fd3d8c95a",
   "origen": "meta-web"
 }

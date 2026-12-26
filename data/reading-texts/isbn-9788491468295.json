@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen Dragon Ball Super en manga y quieren continuar la saga. Dragon Ball Super nº 02: 2 (Manga Shonen), de Akira Toriyama, Toyotarô, con 216 páginas, no encaja con quien busque novela sin ilustraciones.",
+      "texto": "El segundo tomo encaja con aficionados a las artes marciales fantásticas desde los 9 años. La competición entre equipos de universos distintos introduce nuevos adversarios, entre ellos Frost, cuyo parecido con Freezer despierta una incógnita adicional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, formato habitual del Manga Shonen con 216 páginas para lectura en orden. Ese acabado de Editorial Planeta permite guardar la colección y pasar páginas con rapidez.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 9 años. El contenido gira alrededor de enfrentamientos físicos dentro de una competición de artes marciales, con participantes dotados de capacidades extraordinarias y situaciones de tensión derivadas de la rivalidad entre equipos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La disputa por las superbolas de dragón enfrenta a dos equipos procedentes de universos diferentes. El torneo de artes marciales combina rivalidad y poderes extraordinarios con la incertidumbre que despierta Frost, un adversario cuyo aspecto recuerda al de Freezer.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Dragon Ball Super nº 01: 1 (Manga Shonen), que inicia la etapa Super, Dragon Ball Super nº 02: 2 (Manga Shonen) continúa la numeración y mantiene a Akira Toriyama, Toyotarô como autores. Ambos son manga shonen en tapa blanda y comparten universo.",
+      "texto": "Dragon Ball Super nº 06 recupera las competiciones entre universos mediante la convocatoria del Torneo del Poder. Frente a esa nueva competición, el segundo tomo concentra la acción en el enfrentamiento entre dos selecciones que aspiran a conseguir las superbolas de dragón.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788491460008"
+        "isbn-9788413410142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b229aa76ece4cc9a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5fd3b101dbd4ce8d",
+  "origen": "chatgpt-web"
 }

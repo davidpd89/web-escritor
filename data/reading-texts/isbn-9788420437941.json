@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica centrada en poder y política y quiere empezar por M. 1 - El hijo del siglo (Literaturas), de Antonio Scurati. Con 824 páginas de narrativa contemporánea, no encaja si buscas lectura breve o alejada del contexto histórico político.",
+      "texto": "La primera entrega de M. permite comenzar la serie de Antonio Scurati sobre la historia del fascismo italiano. La novela interesa a lectores de ficción histórica que busquen una reconstrucción del ascenso de Benito Mussolini y de las circunstancias sociales que favorecieron su llegada al poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, M. 1 - El hijo del siglo (Literaturas) mantiene manejables sus 824 páginas para lectura prolongada y subrayado. Al estar disponible solo en ese formato, funciona para biblioteca personal y transporte diario sin ediciones alternativas que valorar.",
+      "modulo": "encaje_documentado",
+      "texto": "M. 1 utiliza la trayectoria de Mussolini para narrar la aparición del fascismo y el comportamiento de la sociedad que lo respaldó. La biografía novelada combina una perspectiva histórica con una narración centrada en el dirigente, mostrando cómo las ambiciones personales pueden convertirse en un proyecto político colectivo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a M. 2 - El hombre de la providencia (Best Seller | Ficción), del mismo Antonio Scurati, este volumen inicia la cronología en lugar de continuarla. Comparte serie y autoría, pero se sitúa al comienzo del arco y no en su desarrollo posterior.",
+      "texto": "M. 2 - El hombre de la providencia continúa la trayectoria de Mussolini después de su ascenso inicial y examina la consolidación del poder fascista. M. 1 - El hijo del siglo presenta el origen de ese proceso. M. 3 - Los últimos días de Europa desarrolla las consecuencias internacionales del régimen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788420470771",
         "isbn-9788466371247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c59f5f13a3dd89c9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70c1854de04f35f5",
+  "origen": "copilot-web"
 }

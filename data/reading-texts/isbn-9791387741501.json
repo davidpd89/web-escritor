@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras infantiles de novela gráfica que empiezan Emmie & sus amigos por su primer tomo. Emmie, creativa y extremadamente tímida, y Katie, popular y llena de energía, se cruzan cuando notita secreta cae en manos equivocadas.",
+      "texto": "Primer volumen de Emmie & Amigos, pensado desde 9 años para quien empieza la serie. Emmie, tímida y creativa, se cruza con Katie, popular y atolondrada, por una notita secreta mal entregada.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Se recomienda desde 9 años, con 192 páginas en tapa dura o Kindle y traducción de Mariola Cortés-Cros. Es el primer volumen de cuatro y concentra en un solo día enamoramientos, humillaciones, aburrimiento, autoestima y empatía entre Emmie y Katie.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Izzy está en las nubes pone a soñadora Izzy y aplicada Bri ante espectáculo de talentos a los doce años. Emmie es invisible concentra enamoramientos, humillaciones y amistad en un solo día de Emmie y Katie.",
+      "texto": "Janie es diferente aborda aceptación de una misma ya en la tercera entrega. Emmie es invisible abre la saga con amistad, autoestima y empatía entre dos chicas opuestas unidas por accidente.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387741518"
+        "isbn-9791387741624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "db03c9ca5eb64ff3",
+  "fuente_hash": "d401fa076d6f2417",
   "origen": "meta-web"
 }

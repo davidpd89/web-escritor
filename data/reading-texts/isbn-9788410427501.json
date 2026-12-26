@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que también disfrutan de la narrativa contemporánea y prefieren obras de extensión contenida. Sus 224 páginas y su componente fantástico lo alejan de quienes buscan una lectura extensa de carácter estrictamente realista.",
+      "texto": "La tienda de los deseos abre Calle del Crepúsculo con relatos de transformación personal unidos por una confitería mágica. Interesa a lectores de fantasía japonesa reconfortante, con conflictos cotidianos y elementos sobrenaturales. Kogetsu ofrece dulces que obligan a sus clientes a afrontar inseguridades, relaciones difíciles y decisiones pendientes.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Confitería Kohaku aparece únicamente al atardecer y ofrece dulces capaces de alterar la experiencia de quienes los prueban. Los problemas de pareja, amistad, trabajo y maternidad se desarrollan mediante distintos clientes. Kogetsu también intenta comprender la condición humana, de modo que la magia funciona como impulso para el autoconocimiento.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta obra de Hiyoko Kurisu dentro de una colección especial de ediciones limitadas. Se presenta en castellano, con formato de bolsillo y una extensión de 224 páginas.",
+      "texto": "La tienda de los deseos se presenta en una edición limitada de bolsillo de Booket, con traducción de Marta Moya. El volumen contiene 224 páginas y corresponde al inicio de Calle del Crepúsculo. La presentación especial reúne la historia de la Confitería Kohaku y sus clientes en un formato compacto.",
       "evidencias": [
-        "editorial",
-        "autores",
         "titulo",
         "edicion",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda combina el formato de bolsillo con una extensión de 224 páginas. Sus características físicas facilitan transportarla en una bolsa y dedicarle sesiones de lectura durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "editorial",
+        "traduccion",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El correo del crepúsculo: 2 (GRANDES ÉXITOS DE ASIA) comparte autoría con esta obra de Hiyoko Kurisu. Ambos títulos permiten explorar la producción literaria de la misma escritora, aunque presentan propuestas diferenciadas desde sus títulos: el correo y una tienda vinculada a los deseos.",
+      "texto": "La tienda de los deseos inicia la serie que continúa El correo del crepúsculo. La primera utiliza dulces mágicos para ayudar a personas con conflictos emocionales; El correo del crepúsculo traslada esa función a cartas dirigidas al pasado, presente o futuro. Ambas sitúan establecimientos sobrenaturales en la Calle del Crepúsculo.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788410427327"
@@ -47,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77fff0ce030931df",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e036c4395824a520",
+  "origen": "copilot-web"
 }

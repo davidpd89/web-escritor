@@ -4,19 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cómic 12 de Diario de un aldeano pringao interesa a lectores infantiles que siguen las aventuras temporales de Pánfilo y Bagel. Ambos han retrocedido veinte años y buscan a la bruja Gwendoline para regresar al presente. La historia utiliza los cambios del mundo conocido para introducir sorpresas y dificultades en su regreso.",
+      "texto": "Desde los 6 años, para seguidores de Aldeano cómics interesados en las aventuras con viajes temporales. La duodécima entrega propone descubrir qué ha cambiado en el mundo de Bagel y Pánfilo mientras ambos buscan una manera de recuperar su presente.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La aventura ocupa 48 páginas en formato de cómic y está recomendada a partir de los 6 años. La búsqueda de Gwendoline proporciona un objetivo concreto que facilita seguir el conflicto temporal mediante la sucesión de escenas dibujadas.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Diario de un aldeano pringao. Cómic 13 continúa la búsqueda de Pánfilo y Bagel desde la perspectiva de Blurp y Biscote, que atraviesan un portal temporal. Minecraft. Diario de un aldeano pringao. Cómic 11 se centra en el rescate de un dragón secuestrado. A la caza de la bruja desarrolla el problema de regresar al presente desde un pasado transformado.",
+      "texto": "Los abismos del Warden continúa la problemática temporal desde la perspectiva de Blurp y Biscote, que buscan a sus compañeros. La guarida de la Entidad plantea otra misión de rescate, centrada en un dragón secuestrado en lugar de unos viajeros perdidos en el pasado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408312208",
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ef0bb3b16942b402",
-  "origen": "copilot-web"
+  "fuente_hash": "080670be17386789",
+  "origen": "chatgpt-web"
 }

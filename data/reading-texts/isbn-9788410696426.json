@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a pequeños lectores interesados en los perros y en imaginarse en el lugar de un animal. Sus 10 páginas permiten una lectura breve compartida con un adulto, frente a las historias infantiles de mayor extensión.",
+      "texto": "Desde los 2 años, quien imita animales puede imaginarse perro siguiendo a los perritos del libro. Las páginas de cartón cambian de textura y las ilustraciones guían qué hacen. Son 10 páginas para mirar, tocar y responder qué haría en su lugar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 10 páginas en castellano. La cubierta rígida aporta resistencia frente a la manipulación frecuente durante las sesiones de lectura infantil y facilita su conservación tras sucesivas relecturas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada página plantea ser un perro y muestra lo que hacen los perritos ilustrados. Las texturas distintas se tocan mientras se nombra la acción. El cartón de las 10 páginas aguanta pasarlas y repetir la imitación.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A los 2 años, 10 páginas de 16 × 16 cm en tapa dura caben en manos pequeñas. El cartón y las texturas resisten el paso repetido de hojas. La brevedad mantiene una sola idea, imaginarse perro, de principio a fin.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de animales con solapas (Atlas con solapas) comparte autoría con este libro y el interés por el mundo animal. Ambos pertenecen a Equipo Todolibro, aunque el atlas plantea una aproximación informativa mediante solapas y este título parte de la posibilidad imaginaria de convertirse en un perro.",
+      "texto": "En la granja tira de lengüetas para escuchar voces de animales de granja. Si yo fuera un perro no suena, se toca: cartón con texturas e ilustraciones de perritos para imitar. Uno entrena el oído y el otro el gesto de imaginarse animal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410693111"
+        "isbn-9788410693197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55287496b24631a3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "49dc17119230e1eb",
+  "origen": "meta-web"
 }

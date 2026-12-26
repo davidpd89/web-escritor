@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Milán firma Bailando lo quitao: Una novela, una obra de ficción contemporánea de 208 páginas. Su extensión contenida la sitúa entre las novelas breves actuales en castellano.",
+      "texto": "Seguidores de retratos íntimos sobre pérdida y lucidez tienen aquí la historia de Josefa firmada por Ana Milán. Editorial Planeta publica 208 páginas en tapa dura y Kindle. Alcanzó el nº 3 en Ficción sobre muerte, dolor y duelo el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta ofrece tapa dura y Kindle para Bailando lo quitao: Una novela. La edición impresa suma 208 páginas; la alternativa digital cambia el soporte, no la autoría de Ana Milán.",
+      "modulo": "encaje_documentado",
+      "texto": "El recorrido de Josefa tras perderlo todo privilegia la voz y el deseo sobre el giro argumental. Ana Milán arma una crónica sin retorno sobre resistir sin permiso. El peso recae en la intensidad emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Comerás flores comparte el duelo y las relaciones frágiles, pero aquí manda la figura de Josefa como memoria indómita. Frente a El destripe, cambia la duda amorosa por un ajuste de cuentas vital.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410178595",
+        "isbn-9791388037597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b67812626dd99be",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f3314c767bcad1a",
+  "origen": "gemini-web"
 }

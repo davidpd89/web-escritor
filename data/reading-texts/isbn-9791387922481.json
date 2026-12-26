@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marion Fayolle firma La atracción como cómic y novela gráfica de orientación juvenil y romántica. Sus 128 páginas lo sitúan en una lectura gráfica breve frente a una novela en prosa.",
+      "texto": "A partir de 17 años, lectores de cómic poético encontrarán escenas breves de amor de Marion Fayolle en 128 páginas. Una pareja reescribe su historia con un cartel de atardecer o un videojuego, y otra se redefine entre coches de choque.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas tiene La atracción en tapa blanda, publicada por Nórdica Libros el 23 de febrero de 2026. Marion Fayolle también consta en Kindle, de modo que cabe elegir entre el volumen impreso en castellano y la versión digital de la misma obra gráfica.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 17 años, aunque el formato sea un libro ilustrado de 128 páginas. El contenido delicado es el deseo y la lógica absurda de la atracción, tratados con ternura, ingenio y surrealismo, sin una trama romántica convencional.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "edicion",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "No hay una sola pareja ni un arco cerrado: cada encuentro prueba una forma distinta de amor, entre desastre y asombro. Marion Fayolle convierte objetos cotidianos, un cartel, un videojuego o coches de choque, en reglas visibles del deseo.",
+      "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 01/21: 1 (Manga Shojo), de Ai Yazawa, comparte el terreno gráfico juvenil y sentimental. La atracción, de Marion Fayolle, se distingue porque no se presenta como entrega numerada de una serie larga, sino como título único de 128 páginas.",
+      "texto": "Mi amor por Yamada está al Nv. 999 sigue en su séptimo tomo a Akane y Yamada, con una invitación a dormir en casa que sube el nivel de la relación. Fake fact lips también continúa un romance entre dudas y deseo, frente a escenas sueltas sin continuidad seriada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491460084"
+        "isbn-9788410305861",
+        "isbn-9791388101137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8388d01ea2c2229",
+  "encargo": 2,
+  "fuente_hash": "478cf0f9439575cc",
   "origen": "meta-web"
 }

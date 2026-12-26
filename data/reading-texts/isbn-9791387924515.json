@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romance y juvenil definen Culpa Vuestra (Culpables 4), de Mercedes Ron. Culpables 4 marca en el título su posición, por lo que no encaja como inicio de la serie ni para quien busca misterio sin romance.",
+      "texto": "Cuarta entrega de Culpables para lectores jóvenes que siguen el desgaste de Nick y Noah tras el nacimiento de Andy. Mercedes Ron reabre heridas pasadas y reproches mutuos. Alcanzó el nº 1 en Novelas juveniles sobre los hermanos el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda contiene sus 432 páginas en papel. Kindle permite llevar ese volumen largo en el móvil o en un lector electrónico.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde 14 años, expone conflictos de pareja marcados por acusaciones graves, rupturas emocionales y el peso de traumas previos. Montena publica 432 páginas en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un melodrama de alta fricción donde la vida doméstica deja de ser refugio cuando estalla la desconfianza interna. El conflicto gira menos hacia un enemigo externo que hacia la incapacidad de ambos para sostener treguas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mercedes Ron firma también Ébano (Enfrentados 2), con romance y misterio según su ficha de catálogo. Culpa Vuestra (Culpables 4) se adscribe a Culpables, una serie distinta de Enfrentados.",
+      "texto": "Frente a Ébano, desplaza el peligro desde conspiraciones de entorno hacia la erosión íntima de una relación ya consolidada. En relación con Montaña secreta, comparte el peso de las cicatrices pero mantiene un registro romántico juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417671723"
+        "isbn-9788410423084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a66ab9c0ec6d0dce",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "024010b2b6be7f2d",
+  "origen": "gemini-web"
 }

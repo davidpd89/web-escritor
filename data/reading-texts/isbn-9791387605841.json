@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el oficio de entrevistar y en la mirada de Juan Cruz Ruiz sobre sus encuentros. No encaja con quien busque una novela, porque la editorial lo incluye en ensayo y su tema es la pasión de entrevistar.",
+      "texto": "Treinta entrevistas de medio siglo con memoria de oficio. Arranca cuando Juan Cruz subía a una escalerita en Tenerife para hablar con un militar y entrenador de fútbol. Resulta cercana para lectores atraídos por el periodismo sin pose académica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, que recoge sus 296 páginas en un volumen manejable para la lectura continuada. Esa edición resulta cómoda para llevarlo y retomarlo sin el peso de la tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La curiosidad de quien pregunta antes que el protocolo marca la selección reunida en estas 296 páginas. El eco de Eugenio Scalfari acompaña un recorrido que une anécdota de redacción y escucha sostenida. Es una muestra de conversación pública acumulada a lo largo de cincuenta años.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un golpe de vida (Hispánica) es también de Juan Cruz Ruiz, así que comparte autor y voz con este libro. Érase una vez Alfaguara (Hispánica), del mismo autor, gira en torno al mundo editorial, mientras que este volumen se centra en la entrevista.",
+      "texto": "Junto a Un golpe de vida prolonga el retrato de Juan Cruz en el periodismo, pero aquí el protagonismo se reparte entre las voces entrevistadas. Con Érase una vez Alfaguara comparte el archivo de memoria cultural, aunque cambia el foco editorial por el diálogo cara a cara.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788420430416",
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b3e3ccc666b7fa4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c6299c9460e17d67",
+  "origen": "gemini-web"
 }

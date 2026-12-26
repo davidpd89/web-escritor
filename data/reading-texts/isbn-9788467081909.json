@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Miguel, de Jaime Rodríguez, combina la narrativa de misterio con una vinculación temática a la historia. Sus 392 páginas pertenecen a una obra clasificada también como narrativa contemporánea, con Miguel como figura expresamente mencionada en el título.",
+      "texto": "Pensada para quienes disfrutan de intrigas urbanas con pistas de archivo y sociedades ocultas. Jaime Rodríguez arma 392 páginas en Madrid, y alcanzó el puesto 11 en Historia del siglo de oro y de la edad moderna temprana el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro de Miguel cuenta con una edición de 392 páginas en tapa blanda publicada por Editorial Espasa. La novela de Jaime Rodríguez también aparece en Kindle, que constituye su alternativa de lectura digital frente al volumen impreso en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Un herido en la azotea de la Torre de Madrid y la pista de un volumen previo activan la búsqueda. Combina investigación callejera y secretos documentales con ritmo de conspiración histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El regreso de Moriarty: 1 comparte con El libro de Miguel el interés por el misterio y por una figura individual destacada en el título. Jack Anderson presenta el regreso de Moriarty en una obra cuyo título la identifica como el n.º 1, mientras que Jaime Rodríguez sitúa a Miguel como referencia central y combina misterio con elementos históricos.",
+      "texto": "Se acerca a El silencio de los reyes por convertir una ciudad en mapa de enigmas, aunque traslada el tablero de Sevilla a la red de archivos madrileños. Frente a El juego de Dante, cambia el suspense juvenil de acoso por la pesquisa patrimonial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467082241"
+        "isbn-9791387720421",
+        "isbn-9788408320302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6837622bf496f2c0",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9920e0d0a1b51667",
+  "origen": "gemini-web"
 }

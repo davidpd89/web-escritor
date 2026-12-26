@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niko 4. ¡Caos en el laboratorio!, de Paco Sordo Artaraz, encaja con lectores infantiles que buscan aventuras en cómic y novela gráfica. Sus 56 páginas se leen en sesiones cortas. No encaja con quien busque una novela larga o una lectura sin viñetas.",
+      "texto": "A partir de 7 años resulta idóneo para chavales que buscan gags rápidos con aparatos locos y enredos domésticos. Paco Sordo Artaraz centra el número en Niko, su hermano robot Kevin y Caro jugando con inventos paternos. Pertenece a la serie Niko de Kómikids.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 56 páginas. Ese formato resulta manejable para llevarlo en la mochila y leerlo en cualquier parte. También funciona como regalo para lectores infantiles que empiezan con el cómic.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 56 páginas y 180 g en tapa blanda, encaja con lecturas ágiles a partir de 7 años sin exigir resistencia prolongada. El formato de 16 × 20.5 cm facilita hojear las viñetas de sombreros de transmutación y rayos paralizantes. Solo figura en edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) comparte el formato de cómic infantil y la lectura en sesiones cortas. Este cómic se distingue por la firma de Paco Sordo Artaraz y por pertenecer a su propia serie. Alas de fuego (novela gráfica) 2 - La heredera perdida: La heredera perdida/ The Lost Heir (Ficción Kids) también es cómic infantil, aunque continúa otra serie con otros personajes.",
+      "texto": "Frente a Boni vs. Mono, apuesta por el desbarajuste de laboratorio familiar en lugar del choque callejero con mascotas. En comparación con Animal Jack, prescinde de transformaciones animales para centrarse en artilugios que se rebelan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427223516",
-        "isbn-9788427223523"
+        "isbn-9788408309055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ed983c0dbe44d72",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2d0f32440bfba188",
+  "origen": "gemini-web"
 }

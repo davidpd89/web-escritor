@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los gustos de lectores juveniles que prefieren combinar el misterio con las relaciones románticas y las aventuras. Encaja menos con quienes buscan una historia centrada únicamente en el romance o desean iniciar la serie por su primera novela, ya que el título identifica esta entrega como el n.º 2.",
+      "texto": "Interesa a lectores desde 12 años que continúan después de la herencia inicial de Avery. Segunda entrega: resolver acertijo de Tobias Hawthorne no explica por qué una desconocida recibió fortuna, y pistas crípticas giran de forma inesperada.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite conservar las 432 páginas de esta entrega junto al resto de la serie en una biblioteca física. La edición Kindle facilita continuar la lectura fuera de casa sin transportar varios volúmenes y permite modificar el tamaño de letra.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicado desde 12 años, con juego por la vida, dinero y poder disputados entre nietos enigmáticos. Romance e intrigas acompañan desconfianza de Avery, que no sabe en quién confiar realmente dentro de la familia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un paso adelante y dos atrás ordenan avance de Avery entre pistas que esconden más secretos. Riqueza, intrigas y romances no son fondo decorativo: sirven para resolver enigmas mientras verdad familiar se complica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) comparte la combinación de misterio y romance, pero pertenece a Emma Colt y presenta páginas selladas. La jugada final (Una herencia en juego 3) (Best Seller | Ficción), en cambio, comparte autora y serie con esta novela y lleva la numeración inmediatamente posterior.",
+      "texto": "La jugada final acerca a Avery a heredar tras semanas de paparazzi y peligro. Los hermanos Hawthorne sigue a Jameson en apuestas millonarias; El legado Hawthorne se queda en mansión, desconfianza y pistas que retroceden.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
         "isbn-9791387871390",
-        "isbn-9791387652517",
-        "isbn-9788427255876"
+        "isbn-9791387652524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d9d01ea2e54bfe8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2ebb1b04b38b2359",
+  "origen": "meta-web"
 }

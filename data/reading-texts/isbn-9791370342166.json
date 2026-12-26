@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las rimas protagonizadas por Pepito y sus amigos de la granja están pensadas para niños que comienzan a escuchar versos. Las ilustraciones acompañan la presentación de los personajes y permiten relacionarlos con las palabras. Sus 24 páginas ofrecen una lectura breve centrada en animales y lenguaje rimado.",
+      "texto": "A partir de 2 años, quien escucha rimas cortas puede visitar la granja de Pepito y conocer a sus amigos. Cada verso viene acompañado de ilustraciones en un álbum de 24 páginas. La repetición en voz alta es el uso principal, más que seguir una trama.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 2 años, 24 páginas en tapa blanda de 26 × 26,5 cm dan formato grande a rimas e ilustraciones. El álbum permite señalar a Pepito y sus amigos de la granja mientras se lee. La extensión supera al cartón breve porque acumula varias rimas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Humpty Dumpty y otras rimas comparte el formato de álbum ilustrado y las composiciones rimadas, pero utiliza personajes diferentes. Animales de la granja también presenta especies rurales mediante versos, aunque incorpora un asa para que los niños sujeten el libro. La granja de Pepito organiza las rimas alrededor de sus personajes.",
+      "texto": "Humpty Dumpty y otras rimas comparte álbum ilustrado de rimas y amigos por conocer. La granja de Pepito sitúa los versos en un escenario rural, con Pepito y los animales de su granja. Cambia el lugar y los personajes, se mantiene la lectura rimada en voz alta.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342159",
-        "isbn-9791370342968"
+        "isbn-9791370342159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "361b74bf51d6e43d",
-  "origen": "copilot-web"
+  "fuente_hash": "65ef9c4f031178df",
+  "origen": "meta-web"
 }

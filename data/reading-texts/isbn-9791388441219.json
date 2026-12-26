@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista novela gráfica 3 reúne relatos dibujados del panorama nacional e internacional, variados en tono y estilo. Plan B Publicaciones suma 256 páginas de Varios autores, con selección de historias de novela gráfica.",
+      "texto": "Se lo recomendaría a lectores de novela gráfica que quieren una antología variada en tono y estilo. Reúne historias nacionales e internacionales en 256 páginas de revista.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Relatos dibujados de distintos géneros y sensibilidades forman el contenido de Revista novela gráfica 3. El número 3 del título lo sitúa como entrega de una revista, no como novela gráfica única de un solo autor.",
+      "texto": "Relatos dibujados de géneros y sensibilidades distintas forman un caleidoscopio de aventuras. La selección busca mostrar el momento actual de la historieta sin un único hilo conductor.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Revista novela gráfica 2 es la entrega anterior por numeración de la misma revista. Manga Issho nº 08: 8 (Universo Planeta Manga) también es antología, pero de manga europea y con más de 300 páginas, frente a las 256 de Revista novela gráfica 3.",
+      "texto": "Manga Issho nº 08 antologa manga europea en más de 300 páginas para todos los gustos. Revista novela gráfica 3 mantiene formato revista, pero con novela gráfica nacional e internacional.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388102486",
-        "isbn-9791388074615"
+        "isbn-9791388102486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "2b00f59e66e73f33",
   "origen": "meta-web"
 }

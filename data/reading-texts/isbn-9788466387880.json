@@ -4,46 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "400 páginas de misterio de Alex Michaelides componen esta lectura para adultos. La editorial la incluye solo en misterio, sin la clasificación psicológica de otros títulos suyos del catálogo.",
+      "texto": "La paciente silenciosa interesa a lectores de thriller psicológico construido alrededor de un silencio inexplicable. Alicia Berenson deja de hablar después de disparar a su marido, y Theo Faber intenta comprender qué ocurrió. La investigación se desarrolla en The Grove, una unidad psiquiátrica de seguridad donde la paciente permanece ingresada.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El mutismo de Alicia Berenson convierte un asesinato doméstico en un enigma clínico y criminal. Theo Faber consigue trabajar en The Grove para investigar las razones de su silencio. La novela combina la relación entre terapeuta y paciente con una búsqueda de la verdad que cuestiona las motivaciones de ambos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados, tapa dura y 400 páginas definen la presentación de Penguin Bolsillo fechada el 2025-10-15. Es la novela de misterio de Alex Michaelides en castellano, clasificada en misterio y thriller y disponible solo en Tapa dura. Su catálogo afín la agrupa en Pack Alex Michaelides (contiene: La paciente silenciosa | La furia | Las Doncellas) (Best Seller | Ficción).",
+      "texto": "La paciente silenciosa cuenta con una edición especial de tapa dura y cantos pintados publicada por Penguin Bolsillo. Incluye la traducción de Laura Manero Jiménez y conserva las 400 páginas de la historia de Alicia Berenson. El acabado decorativo de los cantos constituye su principal diferencia material.",
       "evidencias": [
         "titulo",
         "edicion",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "autores",
-        "genero_amazon",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos), comparte autor y misterio en 400 páginas frente a una extensión menor del otro volumen. Pack Alex Michaelides (contiene: La paciente silenciosa | La furia | Las Doncellas) (Best Seller | Ficción) la agrupa con dos novelas más.",
+      "texto": "La paciente silenciosa comparte con Las Doncellas el uso de una investigación psicológica para esclarecer crímenes violentos. En La paciente silenciosa, Theo Faber intenta romper el silencio de una mujer que mató a su marido; Las Doncellas desarrolla una serie de asesinatos en Cambridge relacionados con un círculo universitario elitista.",
       "evidencias": [
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466391450",
-        "isbn-9788466381949",
-        "isbn-9788466382748"
+        "isbn-9788466391450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "885bf757fd557bb9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ce0b143daf7f04c",
+  "origen": "copilot-web"
 }

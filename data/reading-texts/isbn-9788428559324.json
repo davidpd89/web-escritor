@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Construye Tu Tiburón Gigante En 3D (Aprender, jugar y descubrir) anuncia construcción en 3D de un Tiburón Gigante. David Hawcock lo firma en 48 páginas para público infantil.",
+      "texto": "De 5 a 10 años, encaja con parejas de adulto y menor que prefieren armar una figura marina antes que seguir un relato. David Hawcock combina fichas sobre el escualo con piezas encajables.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "48 páginas en tapa blanda es la edición de Editorial San Pablo en castellano. Construye Tu Tiburón Gigante En 3D (Aprender, jugar y descubrir) no tiene otro formato disponible.",
+      "modulo": "esta_edicion",
+      "texto": "Reúne 48 páginas y 1780 g en tapa blanda de Editorial San Pablo, con ilustraciones especializadas, datos sobre el gran tiburón blanco e instrucciones paso a paso. Incluye piezas desmontables para armar sin pegamento una figura de 90 cm.",
       "evidencias": [
         "numero_paginas",
+        "medidas_y_peso",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 48 páginas, 30 × 21 × 2 cm y 1780 g responden al soporte de maqueta troquelada más que a un libro de lectura lineal. De 5 a 10 años conviene repartir el encaje de piezas para evitar roturas.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construye tu Dragón gigante en 3D (Aprender, jugar y descubrir) comparte la construcción en 3D y Aprender, jugar y descubrir, pero el modelo es un Dragón gigante. Construye Tu Tiburón Gigante En 3D (Aprender, jugar y descubrir) propone un Tiburón Gigante.",
+      "texto": "Con Construye tu Dragón gigante en 3D comparte el montaje sin adhesivos a gran escala, pero cambia la criatura mitológica por anatomía oceánica. Frente a Megadino TRex, desplaza el interés prehistórico hacia fauna marina actual.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788428569293"
+        "isbn-9788428569293",
+        "isbn-9788428567428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1eb9036926cd4f80",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a71aee302ccdb796",
+  "origen": "gemini-web"
 }

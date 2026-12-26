@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ve y pon un centinela (Narrativa) encaja en una búsqueda de Harper Lee dentro de los clásicos que Lumen reedita en 2025. La etiqueta Narrativa del título y sus 304 páginas lo separan de un texto breve: es una novela completa para leer seguida.",
+      "texto": "La revisión adulta de las certezas infantiles interesará a lectores de Matar a un ruiseñor y de narrativa social. La novela profundiza en la dificultad de mantener los vínculos afectivos cuando las creencias heredadas entran en conflicto con los principios personales y los cambios políticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9788426433114 identifica la salida de Lumen en tapa blanda, fechada en 2025. El tomo en castellano reúne 304 páginas y no tiene réplica en Kindle ni en audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Jean Louise Finch vuelve a su localidad natal a los veintiséis años y encuentra motivos para cuestionar la imagen que conservaba de su familia. La evocación del pasado y las tensiones alrededor de los derechos civiles sostienen una narración sobre el desengaño y la autonomía moral.",
       "evidencias": [
-        "isbn13",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Matar a un ruiseñor (Narrativa), también de Harper Lee, es la comparación directa dentro del catálogo. Ve y pon un centinela (Narrativa) tiene 304 páginas, así que el contraste empieza por una extensión menor que la de su afín más cercano.",
+      "texto": "Matar a un ruiseñor ofrece el antecedente narrativo de los personajes y recuerdos familiares que reaparecen en Ve y pon un centinela. Aunque esta última fue escrita antes, su perspectiva adulta permite reconsiderar las relaciones personales y las convicciones asociadas al universo de la primera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791387652616",
         "isbn-9788426433152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b5cafa672882a02",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "548e58140d7ab55e",
+  "origen": "chatgpt-web"
 }

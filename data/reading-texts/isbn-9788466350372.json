@@ -4,18 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para lectores de relatos terapéuticos con personas amarillas y emoción estancada. Cada historia trae póster como cartel de película antes del relato, en 216 páginas.",
+      "texto": "Los relatos de Albert Espinosa interesan a quienes buscan historias breves sobre emociones difíciles de resolver. Cada narración presenta personajes vinculados a su universo amarillo y pretende ofrecer una forma de acompañamiento emocional. La estructura permite leer las historias por separado, sin seguir una novela continua.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los personajes amarillos protagonizan narraciones concebidas para trabajar sentimientos que permanecen sin resolver. Cada historia se aproxima al lenguaje cinematográfico y comienza con un cartel imaginario de película. Esa presentación visual establece una relación entre el relato breve, las emociones y las imágenes del cine.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos para curar el alma reúne estos relatos con otros libros e inédito en un volumen. Si nos enseñaran a perder, ganaríamos siempre mira la vida de lejos, sin pósters cinematográficos por relato.",
+      "texto": "Si nos enseñaran a perder, ganaríamos siempre comparte la reflexión sobre experiencias difíciles de interpretar. Cuentos para curar el alma reúne este libro con otras historias de Albert Espinosa, por lo que permite ampliar la lectura dentro de la misma propuesta narrativa. Finales que merecen una historia funciona como volumen independiente de relatos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788466362207"
@@ -25,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "175682ded4ad1576",
-  "origen": "meta-web"
+  "fuente_hash": "ddd116b0dd15ffb8",
+  "origen": "copilot-web"
 }

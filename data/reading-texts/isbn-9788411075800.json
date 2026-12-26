@@ -4,54 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en la ciencia ficción que aborda cuestiones relacionadas con el poder y la política. Su enfoque temático se aleja de las lecturas centradas exclusivamente en la aventura espacial o la tecnología, y sus 512 páginas requieren tiempo para desarrollar la narración.",
+      "texto": "Conviene a lectores de ficción política y distópica interesados en el cierre narrativo de Almudena Grandes. En 512 páginas, sitúa en una España futura un régimen de felicidad impuesta donde un grupo corriente intenta desarmar la propaganda oficial.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras un Gran Apagón, nuevas pandemias y cuerpos de Vigilantes, el conflicto enfrenta a ciudadanos comunes con un poder tecnocrático. Alcanza el nº 19 en Ficción política el 26 de diciembre de 2026 y convive con ediciones en tapa blanda, Kindle y audiolibro.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "mas_vendidos_amazon",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada pertenece a la Colección Especial y presenta la novela de Almudena Grandes en tapa dura. Maxi-tusquets la publicó en castellano el 26 de marzo de 2025, con una extensión de 512 páginas. Su ISBN 9788411075800 identifica esta presentación concreta de la obra.",
+      "texto": "Esta tirada de Maxi-tusquets en tapa dura reúne la última novela de la autora, concebida como cierre de su trayectoria y con eco directo en su catálogo. Frente a El lector de Julio Verne, traslada la supervivencia colectiva desde la posguerra a un futuro vigilado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura proporciona una cubierta rígida a una novela de 512 páginas, adecuada para conservarla después de la lectura. Al tratarse de una edición limitada, su presentación física también tiene interés para quienes reúnen obras de Almudena Grandes, aunque resulta menos práctica para el transporte diario.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El lector de Julio Verne: Episodios de una guerra interminable (Biblioteca Almudena Grandes) comparte autora con esta novela, pero pertenece a una serie narrativa vinculada a la guerra. La diferencia para el lector está en el planteamiento: Todo va a mejorar: Edición limitada a precio especial (Colección Especial) aborda el poder y la política desde la ciencia ficción.",
+      "texto": "Comparte con La madre de Frankenstein el pulso de personajes que resisten bajo presión, pero cambia el archivo histórico por la anticipación institucional. Se aparta de Escalera interior al estructurarse como novela coral de denuncia pública.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483833889",
-        "isbn-9788411077781"
+        "isbn-9788411077774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d7fa6c9a2f63639",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1f2872286218c2c2",
+  "origen": "gemini-web"
 }

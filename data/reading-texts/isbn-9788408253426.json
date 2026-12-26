@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores jóvenes que siguen el romance de Ariana Godoy y buscan una novela de 416 páginas para leer de forma seguida, en la edición de Crossbooks. También encaja con quien ya leyó otros títulos de la autora y quiere otra historia de romance juvenil, pero no con quien busque un ensayo, una novela histórica o una historia para adultos ajena a ese universo.",
+      "texto": "Desde los 14 años, Mi amor de Wattpad interesa a lectores de romance juvenil relacionado con la escritura en internet. Jules publica relatos en Wattpad y establece una relación inesperada con Evan, uno de sus críticos. La atracción entre ambos convive con las dificultades emocionales de él y sus cambios de actitud.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en Kindle y en audiolibro, con 416 páginas. La tapa blanda sirve para la lectura seguida, el Kindle para llevarla en el móvil y el audiolibro para escucharla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, la novela presenta una relación sentimental con comportamientos contradictorios y dificultades para establecer confianza. Evan arrastra una experiencia familiar traumática que influye en su trato con Jules. Los acercamientos físicos y los rechazos repentinos generan una tensión emocional que puede resultar incómoda para lectores sensibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wattpad funciona como punto de encuentro entre Jules, una adolescente que empieza a compartir sus cuentos, y Evan, un lector especialmente crítico. El intercambio literario se transforma en una relación afectiva marcada por la reserva emocional de él. La novela combina creación escrita, comunicación digital y las dificultades de una primera relación compleja.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Mi final de Wattpad (Ficción), de Ariana Godoy, este libro es Mi amor de Wattpad (Ficción), también de Ariana Godoy. Ambos son romance juvenil de la misma autora, pero cada uno cuenta una historia distinta.",
+      "texto": "Mi amor de Wattpad inicia la relación de Jules y Evan que continúa en Mi final de Wattpad. La primera entrega se centra en el encuentro a través de la escritura digital y en las contradicciones de Evan; la continuación desarrolla las dudas de Jules cuando Shane también le declara sus sentimientos. Ambas exploran la confianza y la incertidumbre amorosa.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408277101"
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4fd74e5938ab29b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8054684301901526",
+  "origen": "copilot-web"
 }

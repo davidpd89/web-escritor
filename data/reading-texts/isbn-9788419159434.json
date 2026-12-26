@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca del XIX sitúa La futura revolución española de Lucas MALLAD Y PUEYO en una colección de textos de ese siglo. Su lectura interesa a quien sigue historia, poder y política desde una voz de época.",
+      "texto": "Causas, obstáculos y revolución probable ordena Lucas Mallada para lectores de pensamiento español del siglo XIX. Su futura revolución se lee junto al desastre del 98 visto por españoles y norteamericanos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "200 páginas en tapa blanda componen La futura revolución española: 0 (Biblioteca del XIX), de Lucas MALLAD Y PUEYO. Ediciones 19 lo publicó en castellano el 9 de marzo de 2026. Entre los formatos disponibles figura solo esa tapa blanda.",
+      "modulo": "esta_edicion",
+      "texto": "Ediciones 19 lo coloca en Biblioteca del XIX con epílogo de Germán Rueda sobre 1898. El índice suma introducción propia y tres partes sobre colonialismo español, expansión de Estados Unidos y enfrentamiento directo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Qué revolución era necesaria y cuál probable se pregunta Mallada antes del choque con Estados Unidos. El epílogo contrasta colonialismo disperso y apático con la expansión territorial norteamericana.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica) también mira un proceso revolucionario, pero centrado en Francia y en esos años. Voces Jóvenes Para Regenerar La Democracia Española, en cambio, plantea la regeneración democrática desde autores varios.",
+      "texto": "Reiniciar España también habla de revuelta y fin de una época, pero contra el globalismo actual. Cuba no existe explica una revolución convertida en tiranía, lejos de Mallada y del 98.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387939632",
-        "isbn-9791388088100"
+        "isbn-9788410943001",
+        "isbn-9791399182019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bccc1b2387735bc8",
+  "encargo": 2,
+  "fuente_hash": "5e06b0229bcde5e4",
   "origen": "meta-web"
 }

@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes) plantea un caso infantil en 77 páginas. Gusta a quien busca misterio en cómic y no a quien prefiere narrativa sin viñetas.",
+      "texto": "A partir de 6 años, se recomienda a niños que resuelven misterios jugando, no solo escuchando. Eva y su abuelo Oso Holmes buscan flor de agave en jardín botánico de Osera entre 15 enigmas, laberintos y datos de abejas y miel.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kristyna Litten entrega Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes) en tapa dura, con 77 páginas. Para un cómic infantil de misterio, la cubierta rígida protege esquinas y lomo en relecturas. Las 77 páginas dan una lectura más larga que un álbum, sin llegar a novela extensa.",
+      "modulo": "como_se_utiliza",
+      "texto": "Quince enigmas se entrelazan con historia: laberintos, juegos de búsqueda y pistas sobre plantas. Polinización, abejas y elaboración de miel aparecen mientras se avanza caso a caso.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años, tapa dura de 77 páginas da para varias sesiones sin perder hilo del caso. Formato amplio facilita laberintos y búsquedas visuales con adulto cerca si hace falta.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Brigada Felina 1 - Los guardianes de isla Brumosa (Mi primer cómic), de Susanna Isern, también es cómic infantil con grupo protagonista. Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes) se organiza en torno a un caso concreto, la flor desaparecida.",
+      "texto": "Detective stanley y el ladrón de guante verde también visita jardín botánico, el de Huesópolis, con detective jubilado buscando mañana tranquila. Sarah Holmes nº 01 pasa a cómic de intriga y amistad ante agujas del Big Ben.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448873226"
+        "isbn-9788468377162",
+        "isbn-9788491749202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d430344bcdf2e1e6",
+  "encargo": 2,
+  "fuente_hash": "08389ecd83a08033",
   "origen": "meta-web"
 }

@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "20 lecciones ordenan El arte de escribir en 20 lecciones (Manuales), de Antoine Albalat, en Editorial Berenice. Es un manual de escritura de 240 páginas.",
+      "texto": "Los escritores principiantes y quienes desean pulir su prosa encontrarán una formación centrada en la técnica literaria. Antoine Albalat parte de que escribir es una habilidad que puede adquirirse mediante el estudio de buenos modelos y la identificación de errores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Berenice edita El arte de escribir en 20 lecciones (Manuales) en tapa blanda, con 240 páginas. No figura edición en Kindle para Antoine Albalat en los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Aprende a escribir: Métodos, disciplinas y talentos de los grandes autores contemporáneos (Lengua y Comunicación), de Álvaro Colomer, comparte el aprendizaje de la escritura con El arte de escribir en 20 lecciones (Manuales). Álvaro Colomer anuncia métodos de autores contemporáneos; Antoine Albalat organiza su propuesta en 20 lecciones.",
+      "modulo": "contenido_y_uso",
+      "texto": "Las 20 lecciones combinan ejemplos literarios, procedimientos de escritura y consejos para corregir defectos expresivos. El planteamiento permite estudiar los recursos empleados por distintos escritores y trasladar ese aprendizaje a la elaboración de textos propios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escribir prompts eficaces para Dummies comparte con este manual el interés por aprender a redactar mediante técnicas concretas. Bonaventura Di Bello trabaja la formulación de instrucciones para sistemas de inteligencia artificial, mientras que Antoine Albalat estudia los recursos expresivos de la creación literaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410214484"
+        "isbn-9791254990926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8cf32e624b019a3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df297234cc01b5c3",
+  "origen": "chatgpt-web"
 }

@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Palabra de perro interesa a lectores de teatro que buscan reinterpretaciones de clásicos desde conflictos actuales. Juan Mayorga parte libremente de El coloquio de los perros, de Cervantes, y sitúa a Cipión y Berganza en una jaula. Su conversación convierte la memoria personal y la posibilidad de ser escuchado en cuestiones centrales de la obra.",
+      "texto": "Interesa a lectores de teatro desde los 16 años que quieren volver a Cervantes desde una fantasía libre. Cipión y Berganza descubren en una jaula que comparten el don de la palabra.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
         "titulo"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Millones de personas tratadas como animales y reducidas al silencio dan filo político a la obra desde los 16 años. Contarse la vida hacia atrás mezcla alegría, temor y dolor en una sola noche juntos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Cipión y Berganza descubren que pueden comunicarse entre sí y aprovechan una noche compartida para reconstruir sus vidas. Berganza comienza a narrar sus recuerdos en orden inverso, buscando el origen de esa capacidad inesperada. La situación teatral relaciona el reconocimiento de la propia identidad con el derecho a hablar y con las consecuencias de imponer silencio a otros.",
+      "texto": "Una noche de conversación ordena la memoria de Berganza en busca del origen de su hablar. La lectura propone escucha como liberación: por fin alguien oye una vida contada entera.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Así que pasen cinco años comparte con Palabra de perro el uso de situaciones alejadas del realismo cotidiano para examinar la experiencia humana. Federico García Lorca desarrolla el conflicto mediante sueños, máscaras y una vida aplazada, mientras que Juan Mayorga utiliza el diálogo entre dos perros encerrados. Ambas obras conceden importancia a la palabra y a la representación teatral de conflictos interiores.",
+      "texto": "1936 reúne a varios autores, entre ellos Juan Mayorga, en torno al verano de ese año. Casa de muñecas / Hedda Gabler trata libertad y matrimonio en Ibsen, frente a dos perros que se cuentan la vida.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788410909571"
+        "isbn-9788410907652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4388833efb56aed8",
-  "origen": "copilot-web"
+  "fuente_hash": "0d4ac185e5b09f3b",
+  "origen": "meta-web"
 }

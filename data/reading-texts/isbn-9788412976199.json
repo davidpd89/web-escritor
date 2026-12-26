@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieren volúmenes breves, de 78 páginas, de Claudia Masin. Quien busque narrativa larga o un ensayo desarrollado encontrará aquí una lectura corta y poética.",
+      "texto": "A partir de 15 años, 78 páginas de Claudia Masin se recomiendan a lectoras de poesía de memoria y vínculos. Mujer Maravilla atraviesa obra como figura de empoderamiento y esperanza ante daño.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única edición, de Editorial Manos de Pan en tapa blanda, deja La mujer maravilla y yo en 78 páginas que caben en un bolso y se leen sin la rigidez de una tapa dura. Ese formato ligero conviene para llevar la poesía de Claudia Masin encima y abrirla por cualquier página, aunque se marca antes si se transporta sin funda. No hay edición digital, así que no se puede leer en el móvil ni ajustar el tamaño de letra.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 15 años para heridas, identidad y amar lo dañado para revertir daño. Padre e hija, amistades íntimas y pareja que reconstruye hogar piden lectura sin prisa.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Primera edición española de obra latinoamericana ya publicada en Argentina combina memoria personal y reflexión crítica. Historias, encuentro y conversación aparecen como poder reparador frente a vínculos heridos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La materia sensible (POESIA) en autora, Claudia Masin, y en terreno poético, aunque este título incorpora a la mujer maravilla en su enunciado. Frente a Curar y ser curados: Poesía y reparación, también de Claudia Masin, aquí no se anuncia la reparación como tema central.",
+      "texto": "La materia sensible también hiere como raíces que levantan asfalto, con rebelión y desobediencia frente a dolor. Curar y ser curados pasa a ensayos, poemas en prosa, sobre palabra que encuentra daño.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412145809",
@@ -39,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8d04e2ad01e5c75",
+  "encargo": 2,
+  "fuente_hash": "10573d4e0bff4e4f",
   "origen": "meta-web"
 }

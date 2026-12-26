@@ -1,40 +1,38 @@
 {
   "id": "isbn-9786630622447",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a principiantes de bachillerato, primeros cursos y profesorado sin base previa en electrónica ni código. Carlos Marín recorre en 284 páginas montajes paralelos para Arduino UNO y ESP32, desde la ley de Ohm hasta apps en MIT App Inventor.",
+      "texto": "Interesa a estudiantes de bachillerato y docentes sin experiencia previa en electrónica y programación. Carlos Marín trabaja Arduino UNO y ESP32 a la vez, con cada montaje dibujado y programado para ambas placas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Sensores, motores, pantallas y enlaces WiFi o Bluetooth articulan un temario con diez montajes sin microcontrolador. El enfoque prioriza el banco de pruebas escolar y doméstico, con fichas técnicas, glosario y código comentado para resolver incidencias cotidianas.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye 16 capítulos, 104 ejemplos y proyectos, diez sin microcontrolador, fichas de sensores, glosario y 16 retos. Va de ley de Ohm y multímetro a WiFi, Bluetooth y aplicaciones en MIT App Inventor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dista de Cerebro y pantallas en su propósito: allí se examina el impacto cognitivo del uso de pantallas, mientras aquí se programa hardware. Con Reacción en cadena comparte el gusto por acercar fenómenos físicos a lo cotidiano, pero cambia la química por el taller práctico.",
+      "texto": "Inteligencia artificial con Python guía hacia machine learning y deep learning, salto distinto a montar sensores con dos placas. Introduccion a la robotica inteligente con ros 2 y python se centra en ROS 2 y proyectos reales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423371310",
-        "isbn-9791370093945"
+        "isbn-9788426742803",
+        "isbn-9788426742124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f4ba448746ebcef2",
-  "origen": "gemini-web"
+  "fuente_hash": "3d33e787b8f77fbf",
+  "origen": "meta-web"
 }

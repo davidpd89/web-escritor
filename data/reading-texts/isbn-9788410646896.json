@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Continuidad fantástica para lectores juveniles marca El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL), de Pedro Urvi, el título lo identifica como el n.º 2. No resulta adecuado para quien desconoce el arranque de la saga ni para quienes prefieren divulgación o ensayo.",
+      "texto": "El segundo año de Lasgol en la escuela de Guardabosques continúa la historia iniciada en El Hijo del Traidor. Se recomienda desde los 12 años y amplía el conflicto hacia una invasión encabezada por Darthor. La formación de los aprendices queda condicionada por una guerra en la que intervienen criaturas del hielo y fuerzas sobrenaturales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle permiten elegir entre papel y pantalla en El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL). La edición de Harpercollins reúne 448 páginas en rústica para biblioteca personal, mientras que Kindle facilita cargar la entrega en el móvil durante viajes.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, El secreto del rey introduce una amenaza militar que pone en peligro tanto a los habitantes del reino como a los aprendices de Guardabosques. La presencia de troles, ogros y enormes criaturas hostiles intensifica el componente fantástico. El riesgo de muerte y las situaciones bélicas son los principales elementos sensibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Darthor amenaza el reinado de Uthar mediante una invasión acompañada por fuerzas procedentes del hielo. Paralelamente, Lasgol y sus compañeros intentan avanzar en su preparación como guardabosques. La historia entrelaza el aprendizaje de habilidades con su aplicación ante peligros reales, desplazando el conflicto escolar hacia una guerra abierta.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, es el precedente inmediato con el mismo autor y tono de aventura juvenil. La Reina Druida (El Sendero del Guardabosques, Libro 16) (JUVENIL), también de Pedro Urvi, mantiene el mismo ciclo pero corresponde a una etapa muy posterior de la serie.",
+      "texto": "El Hijo del Traidor presenta a Lasgol y el inicio de su formación, mientras que El secreto del rey desarrolla su segundo año bajo la amenaza de Darthor. Acero y magia 2 comparte el formato de continuación fantástica juvenil y la importancia de la amistad. Aquí el conflicto se organiza alrededor de una invasión y sus consecuencias para los aprendices.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410646889",
-        "isbn-9788410643642"
+        "isbn-9791387517229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b54da7e0aa9cd74d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8b616f52c9b1ea90",
+  "origen": "copilot-web"
 }

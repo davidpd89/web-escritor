@@ -4,48 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una estación en el infierno interesa a adultos que buscan a Arthur Rimbaud en castellano con acompañamiento crítico. Pedro Gandía firma traducción, prólogo y notas en el número 60 de Averso Poesía. Las 136 páginas permiten leer el texto rimbaudiano junto a ese aparato de Pedro Gandía.",
+      "texto": "Lectores de poesía en prosa confesional tienen el largo poema de 1873 de Arthur Rimbaud en edición bilingüe. La voz de un condenado busca reconciliarse con su identidad rompiendo sintaxis y vocabulario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una estancia en un Hades psicológico ordena estados emocionales como pensamiento en voz alta. Ritmo, armonía y experimentación verbal producen intensidad al margen de moldes establecidos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Averso Poesía numera el volumen como 60 y lo distingue por la traducción, el prólogo y las notas de Pedro Gandía. Esa combinación separa esta Una estación en el infierno de una edición sin aparato crítico.",
+      "texto": "Pedro Gandía traduce, prologa y anota esta edición bilingüe de Averso Poesía en 136 páginas. Permite cotejar la ruptura formal de Rimbaud con el original sin pasar a su obra completa.",
       "evidencias": [
         "titulo",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda forman la única opción registrada de Averso Poesía. El dato de extensión corresponde a una edición que suma prólogo y notas de Pedro Gandía al texto de Arthur Rimbaud.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "titulo",
+        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra reunida: Edición bilingüe de Miguel Casado (POESÍA) reúne obra de Arthur Rimbaud en edición bilingüe, mientras Una estación en el infierno se limita a ese título con traducción de Pedro Gandía. Marginalia: Poemas excluidos (1972-2024): 63 cambia de autor, pues es de Pedro Gandía.",
+      "texto": "Obra reunida ofrece edición bilingüe amplia de Arthur Rimbaud por Miguel Casado. Un matrimonio infernal antologa a Paul Verlaine y Rimbaud; aquí un solo poema de 1873 concentra la confesión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387605773",
-        "isbn-9791388327322"
+        "isbn-9788411783163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70d3a9be2f1d9984",
+  "encargo": 2,
+  "fuente_hash": "4419a431959c9550",
   "origen": "meta-web"
 }

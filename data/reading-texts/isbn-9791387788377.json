@@ -4,14 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sentido y sensibilidad interesa a lectores de romance clásico que buscan conflictos entre prudencia y pasión. Elinor y Marianne Dashwood pierden su estabilidad familiar tras la muerte de su padre y afrontan relaciones sentimentales difíciles. La novela contrapone el autocontrol de Elinor con la entrega emocional de Marianne para examinar los riesgos de ambas actitudes.",
+      "texto": "A partir de 15 años, encaja con lectores atraídos por contrastes de temperamento entre hermanas tras una caída económica. Jane Austen contrapone la cautela de Elinor con el impulso de Marianne.",
       "evidencias": [
+        "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 15 años resulta accesible, con desengaños sentimentales, estrecheces materiales y presión de reputación. No incluye violencia gráfica, aunque sí decepciones afectivas marcadas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La muerte del padre obliga a las Dashwood a abandonar su casa y ajustar expectativas matrimoniales. El conflicto enfrenta contención social y entrega sin reservas hasta que ambas revisan sus certezas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio comparte con Sentido y sensibilidad la crítica a las normas sociales que condicionan las relaciones amorosas. Orgullo y prejuicio centra el conflicto en los prejuicios entre sus protagonistas; Sentido y sensibilidad lo desarrolla mediante dos hermanas con temperamentos opuestos. Estuche Jane Austen reúne ambas novelas para comparar esas perspectivas.",
+      "texto": "Con Orgullo y prejuicio comparte el tablero de matrimonios y reputación, pero aquí la tensión se reparte entre dos hermanas de polos opuestos. Frente a Estuche Jane Austen, se centra en un solo clásico en vez de reunir tres.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bfeb7d39c0f4c11e",
-  "origen": "copilot-web"
+  "fuente_hash": "be74d4af47052164",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "448 páginas de Maitena forman Todas las superadas, humor y cómic para lectoras y lectores adultos. Se lee por viñetas sueltas y permite volver a una página sin retomar una trama larga. Quien busque narrativa juvenil o prosa seguida encontrará otro tipo de libro.",
+      "texto": "Recopilación de humor gráfico para quien busque el ciclo completo de Superadas en un tomo de 448 páginas. Maitena afina el sarcasmo sobre exigencias domésticas y sociales.",
       "evidencias": [
-        "numero_paginas",
         "autores",
-        "titulo",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Todas las superadas llega en tapa dura con 448 páginas, formato adecuado para regalar y para releer en casa. La cubierta rígida protege un tomo grueso de humor gráfico. Para mochila diaria resulta más aparatoso que un libro flexible.",
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una sucesión de golpes cortos con filo irónico, pensada para abrirse por cualquier página. El conflicto gira en torno al desajuste entre lo que se espera de la protagonista y lo que ocurre.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todas las mujeres alteradas, de Maitena, comparte autora y humor con Todas las superadas, y pone a las mujeres en el título. Las mujeres de mi vida, de Maitena, repite autora y centro femenino con otro enunciado. La elección entre ellos se hace por título y por completar la serie de volúmenes de Maitena.",
+      "texto": "A diferencia de Lo mejor de Felipe, anclado en la tira clásica de personaje fijo, aquí manda el retrato coral de situaciones. Frente a Todas las mujeres alteradas, conserva la misma autora pero cambia el ángulo de la serie.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426431387",
-        "isbn-9788426434005"
+        "isbn-9788426434005",
+        "isbn-9788426433824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "159b9f6faba4e872",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dcb1ea35e4f0c492",
+  "origen": "gemini-web"
 }

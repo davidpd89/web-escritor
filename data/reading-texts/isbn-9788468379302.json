@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lola ya tiene corona, joyas y cetro para la fiesta de su amiga Kari. Es el cuarto título de la serie y encaja con lectores infantiles que siguen sus desastres breves, aquí pendientes de un vestido rosa prestado.",
+      "texto": "Para niños desde los 6 años aficionados a los disfraces y las celebraciones, esta cuarta aventura de Lola ofrece humor cotidiano. Los preparativos de una fiesta de princesas permiten reconocer situaciones familiares relacionadas con compartir pertenencias y negociar con los hermanos.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La corona, el cetro y el vestido proporcionan referencias concretas que ayudan a seguir el conflicto de la protagonista. Con 96 páginas y encuadernación flexible, el volumen mantiene una extensión apropiada para consolidar el hábito de leer sin acompañamiento constante.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un poco Lola. Más miedosa que un caballero pone el problema en las volteretas en cama elástica, no en preparar un disfraz. Un poco Lola. Más grande que un hada gira en torno a unos patines sin dinero para comprarlos.",
+      "texto": "Un poco Lola. Más grande que un hada plantea otra situación en la que la protagonista desea conseguir un objeto concreto. Allí necesita dinero para adquirir unos patines; en esta ocasión, el obstáculo consiste en obtener permiso para utilizar un vestido de su hermana.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788468379296",
         "isbn-9788468378848"
       ]
     }
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b29ccd65cfb798e4",
-  "origen": "meta-web"
+  "fuente_hash": "d4a3fcf82426b5a3",
+  "origen": "chatgpt-web"
 }

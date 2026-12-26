@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apto para lectores juveniles desde 12 años que aceptan empezar en funeral de asesinado menor de 24 años. Solo ocho personas despiden a Ben, muerto a golpes por tíos que le odiaban.",
+      "texto": "Un funeral con apenas ocho asistentes abre una novela para lectores adolescentes interesados en personajes contradictorios. El argumento explora las huellas que deja una persona capaz de despertar afecto, fascinación y temor entre quienes la conocieron.",
       "evidencias": [
-        "genero_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de edad comienza a los 14 años. La historia contiene referencias explícitas a un asesinato mediante una agresión física, además de abordar el odio, la muerte prematura y el duelo de las personas vinculadas al fallecido.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Funeral con solo ocho personas abre historia de Ben, asesinado a golpes antes de los 24 por tíos que le odiaban. Fascinación, rechazo, imán y miedo definen a alguien de quien conviene permanecer lejos. Qué queda en memoria y recuerdos de los que quedan forma respuesta en 268 páginas.",
+      "texto": "La muerte violenta de un joven constituye el inicio de una historia sobre las contradicciones de los afectos. A partir de su despedida, la novela plantea qué permanece de una persona en la memoria de quienes compartieron parte de su vida.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "LOS MEDINA (Periscopio): 103 presenta a don Nicolás, capo temido por barrio y ciudad, desde jóvenes del clan. Ben se abre tras asesinato y funeral escaso, preguntando qué hacemos con memoria y recuerdos. Una lectura mira jerarquía familiar viva; la otra, ausencia de muerto joven y ocho despedidas.",
+      "texto": "Los Medina introduce una familia cuyo dirigente despierta temor y cuya reputación está rodeada de rumores. Ben comparte la ambivalencia ante figuras inquietantes, pero concentra su conflicto en la muerte, los recuerdos y la relación emocional con quien ya no está.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788468363424"
@@ -33,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0af372f32e491456",
-  "origen": "meta-web"
+  "fuente_hash": "91b9d0f0507c9ec4",
+  "origen": "chatgpt-web"
 }

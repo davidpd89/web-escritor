@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Travis Chen firma Puca (Galo Pinto BD), cómic y novela gráfica de 66 páginas editado por Antela Editorial. Galo Pinto BD identifica su marco editorial y la extensión marca una lectura gráfica breve. También se clasifica en arte y diseño, dato útil frente a un álbum narrativo convencional.",
+      "texto": "De 6 a 9 años, sirve para primeros lectores de aventura en viñetas: Travis Chen despliega 66 páginas tras un desalojo. Traducido por Alba De Evan Freijedo, sostiene una trama de trayecto y apoyo mutuo.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Puca (Galo Pinto BD), de Travis Chen, sale en castellano en tapa blanda de Antela Editorial, con 66 páginas. Su clasificación en cómic y novela gráfica y en arte y diseño corresponde a ese único impreso, fechado el 1 de septiembre de 2026. No figura tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensado entre 6 y 9 años, el conflicto arranca con una expulsión a manos de orcos pero resuelve el avance en clave de camaradería. No presenta escenas cruentas ni giros complejos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un anuncio hacia un castillo orienta a Puca tras perder su hogar, convirtiendo el viaje en prueba de resistencia. El conflicto nace de los obstáculos imprevistos del trayecto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pájaro y la serpiente (Las Tres Noches 3), de Borja González, se identifica como parte de Las Tres Noches. Puca (Galo Pinto BD) se presenta bajo Galo Pinto BD, y Shin Zero, 2, de Guillaume Singelin, Mathieu Bablet, marca en su título una segunda entrega.",
+      "texto": "Frente a COLS - La cara B, de tono musical y fanzine juvenil, este título se apoya en la fábula de camino para infancia. Se distancia de Cartier-Bresson. Alemania 1945, anclada en el relato histórico de posguerra.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419437150",
-        "isbn-9791399152418"
+        "isbn-9791399121605",
+        "isbn-9788494859700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "829537e8024591a7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d8d503ab46c9e108",
+  "origen": "gemini-web"
 }

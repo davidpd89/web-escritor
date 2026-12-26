@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 3 a 5 años según Amazon —y con referencia de 3 a 6 años en su texto—, este título de 12 páginas está pensado para lectura compartida con manipulación. Combina una merienda sencilla con elementos físicos para manos pequeñas. No es una novela infantil convencional sino un objeto lúdico de corta extensión.",
+      "texto": "De 3 a 6 años, resulta atractivo para pequeños lectores que disfrutan imitando actividades domésticas mediante el juego. La preparación de una merienda con Nina y Leo ofrece una situación cotidiana que pueden explorar levantando solapas y utilizando las figuras de los protagonistas.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Dos figuras extraíbles para montar permiten prolongar la escena de la merienda fuera de la lectura lineal. Las solapas, los troqueles y el cierre de lazo invitan a buscar y nombrar objetos en cada página. Funciona como apoyo de observación y juego simbólico guiado por un adulto.",
+      "texto": "Durante la lectura, el niño ayuda a preparar la merienda explorando los escenarios y descubriendo los elementos ocultos bajo las solapas. Después puede extraer las figuras de Nina y Leo para representar situaciones relacionadas con la historia o inventar sus propias escenas.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "El formato de cartón con cierre de lazo reúne 12 páginas concebidas para la manipulación infantil. Las figuras extraíbles, los troqueles y las solapas permiten alternar momentos breves de lectura con actividades que requieren coordinación manual y participación directa.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Nina y Leo, 1. Veo, veo... ¿Qué hay en casa?: ¡Con dos figuras para montar y jugar! (Castellano - A PARTIR DE 3 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR, JUGAR Y PINTAR), POP-UPS - Otros libros) repite la misma mecánica de personajes y escondite en el hogar. En el país de los cuentos: Busca, encuentra ¡y aprende a contar! desplaza el foco hacia el conteo y las escenas amplias.",
+      "texto": "Nina y Leo, 1. Veo, veo... ¿Qué hay en casa? mantiene la combinación de personajes manipulables, narración y descubrimiento, con una propuesta centrada en el entorno doméstico. Veo, veo... ¡A merendar! orienta ese mismo juego hacia la preparación de una comida cotidiana.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788469646878",
-        "isbn-9788469646762"
+        "isbn-9788469646878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdd90da8f2517967",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "84a085cb9d256dd7",
+  "origen": "chatgpt-web"
 }

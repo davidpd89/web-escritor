@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última noche de Hipatia, de Eduardo Vaquerizo Rodríguez, se orienta al público juvenil interesado en la ciencia ficción. La referencia a Hipatia sitúa a una figura histórica en el centro del título, mientras que la clasificación editorial combina ciencia ficción, narrativa juvenil y relatos.",
+      "texto": "A quien busque amor trágico y razón contra fanatismo se lo recomendaría por Hipatia en Alejandría del siglo IV. Eduardo Vaquerizo Rodríguez la pone al frente de Biblioteca amenazada por Iglesia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Discípulo de tierras lejanas oculta secreto: recorrió abismos del tiempo para encontrarla y quizá salvarla. Últimos días clásicos quedan a puertas de oscuridad medieval, con filósofa matemática amada por ciudad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Franco: Una historia alternativa: 135 comparte con La última noche de Hipatia la presencia de una figura histórica en el título y la participación de Eduardo Vaquerizo Rodríguez. La diferencia está en su planteamiento anunciado: el primero presenta expresamente una historia alternativa sobre Franco, mientras que el segundo se identifica con la ciencia ficción juvenil y toma a Hipatia como referencia.",
+      "texto": "Coramante rescata conocimientos en biblioteca de civilización olvidada tras guerra. La última noche de Hipatia defiende Biblioteca viva de Alejandría antes de que fanatismo la apague.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891768"
+        "isbn-9788498891614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cdd0d3f6bc7b812",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e791da576e634c1a",
+  "origen": "meta-web"
 }

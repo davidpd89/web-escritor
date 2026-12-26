@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El origen de Superpatata interesa a niños que quieren comenzar la serie y conocer cómo nació su peculiar superhéroe. Supermax intenta detener al Doctor Malévolo tras el robo de una estatua, pero termina convertido en patata. Esta primera entrega explica su transformación y utiliza el humor para cuestionar qué hace poderoso a un héroe.",
+      "texto": "Quien empieza la serie entre los 4 y los 8 años debe abrir El origen de superpatata, primer volumen de once. Supermax intenta recuperar una estatua robada por el Doctor Malévolo y termina convertido en una patata triste e inofensiva.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Supermax pierde su aspecto en 64 páginas dirigidas a niños de 4 a 8 años. El límite de seis viñetas por página y los cantos romos hacen legible la transformación para quien se estrena con el cómic.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Superpatata 4 - La venganza de Malicia La Maligna y El origen de superpatata combinan villanos extravagantes y transformaciones imposibles. El primer volumen presenta al Doctor Malévolo y la conversión de Supermax en patata; el cuarto introduce una inyección que agranda a un pollo y una trampa preparada por Malicia. Ambos desarrollan conflictos independientes dentro de la misma serie.",
+      "texto": "Zort III, el rey extraterrestre traslada el peligro fuera de la ciudad, con un coleccionista de alienígenas llegado en nave. El origen de superpatata se concentra antes en el museo, la estatua robada y el golpe que deja a Supermax con cuerpo de patata.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448874025"
+        "isbn-9788448873981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c4c238efda3b8b65",
-  "origen": "copilot-web"
+  "fuente_hash": "43d653f746365a38",
+  "origen": "meta-web"
 }

@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de historia interesados en El Día D y dispuestos a abordar 864 páginas de Antony Beevor. No encaja con quien busque una síntesis corta o ficción sobre el mismo periodo.",
+      "texto": "La historia del desembarco de Normandía está dirigida a lectores que buscan una reconstrucción extensa de la campaña aliada. El libro sigue los preparativos, los combates iniciales y el avance por territorio francés. También examina las discrepancias entre mandos y el sufrimiento de civiles y soldados, más allá de las decisiones militares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro de bolsillo, aunque sus 864 páginas forman un volumen grueso. En Kindle ocupa menos espacio y facilita transportarlo o retomarlo en distintos dispositivos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Beevor analiza la invasión desde la planificación hasta las dificultades de consolidar el avance aliado. El relato contrapone las operaciones militares con sus consecuencias sobre la población francesa. Las rivalidades entre responsables militares y las pérdidas humanas impiden reducir la campaña a una sucesión de victorias.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ardenas 1944: La última apuesta de Hitler comparte autor, Antony Beevor, y el marco de la guerra. Este título se centra en El Día D, mientras que el otro pone el foco en las Ardenas y en Hitler.",
+      "texto": "Stalingrado también combina el análisis de una gran batalla con las experiencias de quienes participaron en ella, pero se desarrolla en el frente oriental. Berlín. La caída reconstruye el final de la guerra europea. El Día D se concentra en la invasión de Normandía y en las dificultades militares y humanas de la campaña posterior.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416771202"
+        "isbn-9788484327059",
+        "isbn-9788498928433",
+        "isbn-9788484327066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bba678483ca24b0b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "93b3e74d7f5683eb",
+  "origen": "copilot-web"
 }

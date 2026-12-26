@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "800 páginas abren Canción de Hielo y Fuego 1 con Juego de tronos, de George R. R. Martin. Amazon lo sitúa en fantasía de mitos, leyendas y sagas.",
+      "texto": "Primer volumen para quien entra en Poniente por Robert Baratheon y el Trono de Hierro. Arrebató el poder al último rey loco Targaryen tras una guerra sangrienta y ahora su dominio se tambalea.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En Poniente los veranos e inviernos duran generaciones, Robert Baratheon ocupa el Trono de Hierro tras arrebatárselo al último rey loco Targaryen y el Muro del norte se tambalea. Seres de ojos azules y fríos en los bosques anuncian caminantes blancos y la llegada del invierno.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo fecha el 2025-11-20 esta versión con cantos pintados del inicio de Canción de Hielo y Fuego. El título recuerda además la serie Juego de Tronos de HBO, y son 800 páginas en tapa dura de fantasía y aventuras.",
+      "texto": "Edición especial con cantos pintados en tapa dura, de 800 páginas, dentro de la nueva edición de los cinco títulos publicados. Penguin Bolsillo la presenta para fans y para quien empieza la saga.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Canción de hielo y fuego reúne los cinco títulos por el 30º aniversario de Juego de tronos. Este volumen suelto con cantos pintados abre la saga con Baratheon, el Muro y caminantes blancos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466393225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4600cbc8a9326514",
+  "encargo": 2,
+  "fuente_hash": "e2ab4dfd2e00a132",
   "origen": "meta-web"
 }

@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romain Pujol lleva a Avni a su entrega 9 en un cómic infantil de humor y aventuras de 64 páginas. Quien busque novela larga sin dibujos o lectura adulta quedará fuera de este planteamiento.",
+      "texto": "Desde los 6 años, los aficionados a las historietas de humor encontrarán otra aventura de Avni centrada en las emociones. Sus cambios de aspecto y comportamiento permiten reconocer las diferencias entre estar alegre, sentirse triste y tener ganas de compartir juegos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las transformaciones de Avni ofrecen situaciones cómicas que se pueden interpretar a través del dibujo de Vincent Caut. El volumen tiene 64 páginas y permite comentar cómo los colores, las formas y los gestos del personaje expresan su estado de ánimo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa blanda hacen un cómic ligero para mochila, recreo y lectura repetida. Para conservar la colección, la cubierta flexible se dobla antes que una rígida si se guarda sin cuidado.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Avni 1. Animal verdaderamente no identificado (Txikiberri) comparte personaje y autor, Romain Pujol, desde el inicio de la serie. Avni 6. ¡Una vida rosa chicle! (Txikiberri) suma a Vincent Caut, mientras que Avni 9. Una bola de energía avanza hasta la entrega 9.",
+      "texto": "Avni. Animal verdaderamente no identificado introduce al personaje mediante su incorporación al colegio. Una bola de energía recupera ese entorno escolar para explorar cómo cambia la convivencia cuando el protagonista pierde las ganas de participar en las travesuras.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417575847",
-        "isbn-9788419670397"
+        "isbn-9788417575847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bd2891d1568b9d0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "253db0827922d6d6",
+  "origen": "chatgpt-web"
 }

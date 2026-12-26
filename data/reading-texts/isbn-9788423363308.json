@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público interesado en la narrativa de misterio de María Oruña encontrará El camino del fuego dentro de Los libros del Puerto Escondido. Booket publica esta entrega en castellano dentro de su catálogo de ficción de misterio.",
+      "texto": "Para quien sigue a Valentina Redondo y acepta salir de su territorio en el quinto caso. Oliver la lleva a Escocia, al castillo de Huntly, donde un despacho oculto reabre el rastro de Lord Byron.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un muerto en plena rehabilitación convierte una visita familiar en investigación sobre los Gordon. El siglo XIX, con Jule Berlioz y Mary Macleod, no es fondo pintoresco: su camino prohibido deja dudas que llegan hasta la prensa actual.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El final del hombre: Serie Sofía Luna, 1 (Crimen y misterio) comparte con El camino del fuego su pertenencia a una serie de narrativa criminal. La diferencia documentada entre ambos títulos es su posición dentro de sus respectivas series: el primero figura con el número 1 y el segundo con el 5.",
+      "texto": "El albatros negro cambia Highlands y manuscritos por tesoro en la ría de Vigo y galeón hundido. Las deliciosas historias de la taberna Kamogawa apuesta por crimen amable japonés; este caso escocés mantiene muerte, patrimonio familiar y secreto literario.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408309826"
+        "isbn-9788466388740",
+        "isbn-9788466390897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed744af0017f23b3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1939d0cdeed83e9d",
+  "origen": "meta-web"
 }

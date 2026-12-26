@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El componente de terror distingue este volumen de Dioses y monstruos dentro de la fantasía romántica juvenil publicada por Molino. La lectura reúne ambos géneros en 464 páginas y lleva la numeración 2.2 en su título.",
+      "texto": "Segunda parte del arco Trono de Dioses y monstruos, recomendada desde los 16 años para lectores que siguen el duelo y la transformación de Dianna. Su deseo de vengar a su hermana choca con los intentos de Samkiel por protegerla y con la amenaza militar de Kaden. La historia interesa por sus personajes moralmente ambiguos y el conflicto entre amor y destrucción.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, aborda la muerte de una hermana, deseos de venganza y situaciones de guerra. Dianna atraviesa un duelo que condiciona sus decisiones, mientras Samkiel contempla sacrificar su vida para salvarla. La violencia fantástica, la pérdida familiar y las relaciones emocionalmente extremas pueden resultar delicadas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fantasía romántica oscura centrada en el duelo y la amenaza de una guerra inminente. Dianna busca vengarse después de perder a su hermana, pero los secretos de quienes la rodean complican sus decisiones. Samkiel intenta protegerla mientras Kaden y su ejército obligan al grupo a afrontar nuevos combates y sacrificios.",
+      "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trono de monstruos (Dioses y monstruos 2.1) (Ficción crossover) es el volumen más próximo por su numeración dentro de la serie. Ambos títulos comparten el número principal, mientras que El despertar de la reina maldita (Dioses y monstruos 3.1) (Ficción crossover) introduce el siguiente número principal de Dioses y monstruos.",
+      "texto": "Trono de monstruos presenta el deterioro emocional de Dianna y el intento de Samkiel de impedir que se entregue a la violencia, mientras Trono de dioses desarrolla las consecuencias del duelo y la amenaza de Kaden. El despertar de la reina maldita continúa después la lucha por el poder con Nismera y una rebelión que agrava la desconfianza entre los protagonistas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427241206",
@@ -28,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52dd2a8c222f83a8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1a9fa1bf1c69c180",
+  "origen": "copilot-web"
 }

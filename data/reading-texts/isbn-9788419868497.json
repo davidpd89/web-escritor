@@ -4,37 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 4 de Harry Potter [ediciones ilustradas interactivas], dentro de Narrativa juvenil. Harry Potter y el cáliz de fuego se ofrece aquí ilustrado a color y con sorpresas interactivas.",
+      "texto": "Interesa a coleccionistas de Harry Potter que quieren el cuarto volumen como objeto de regalo, no solo como novela. El texto íntegro se acompaña de ilustraciones a color en casi todas las páginas y sorpresas de ingeniería en papel.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 608 páginas van en tapa dura de Salamandra. Es una edición ilustrada a color, sin otro formato en la lista de esta ficha.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La Copa Mundial de Quidditch, el Lago Negro y la Marca Tenebrosa oscurecen el tono para lectores desde los 14 años. El peligro crece respecto a los cursos anteriores, aunque el envoltorio ilustrado suavice la lectura compartida.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Leer y desplegar se alternan: cada sorpresa interactiva convierte una escena conocida en un pequeño descubrimiento manual. La novela sigue completa, pero el ritmo se detiene en ilustraciones y mecanismos de papel.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Karl James Mountford ilustra este cuarto volumen tras los tres primeros de MinaLima, con acabados de lujo en tapa dura. Salamandra mantiene el texto completo, traducido por Adolfo Muñoz García y Nieves Martín Azofra.",
+      "evidencias": [
+        "sinopsis_editorial",
         "formatos_disponibles",
         "editorial",
-        "titulo"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes continúa la serie tras este volumen. Frente a sus ilustraciones de Xavier Bonet, el cáliz de fuego se distingue por ser edición ilustrada interactiva a color.",
+      "texto": "Harry Potter y el prisionero de Azkaban (edición MinaLima) comparte ilustraciones y sorpresas interactivas, con otro estudio al frente. Harry Potter y la piedra filosofal (edición MinaLima) abre la colección, mientras este tomo llega al torneo y la Marca Tenebrosa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275844",
-        "isbn-9788418174605"
+        "isbn-9788419275202",
+        "isbn-9788418174070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4026d9de677df0ff",
+  "encargo": 2,
+  "fuente_hash": "73a93e9636751772",
   "origen": "meta-web"
 }

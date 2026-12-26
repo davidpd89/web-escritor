@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan ficción de Margaret Atwood en un volumen de 512 páginas. Quien prefiera lecturas breves o libros infantiles puede encontrarlo largo para ese momento.",
+      "texto": "Funciona como segunda entrega de la serie El cuento de la criada para lectores que ya conocen el régimen. Ocupa 512 páginas y desplaza el misterio final de Offred hacia nuevas testigos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "saga_amazon",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en edición de bolsillo facilita llevar las 512 páginas fuera de casa. El Kindle reduce todavía más el peso y permite leer en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Reconstruye las grietas de la república teocrática entrecruzando tres relatos separados por más de una década. El interés reside en cómo se filtra la información desde dentro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El cuento de la criada (Best Seller | Ficción), de Margaret Atwood, porque comparten autora y presentación. También se acerca a 1984 (Áncora & Delfín), de George Orwell, aunque la autoría y el título marcan una propuesta diferente.",
+      "texto": "Comparte con El cuento de la criada la arquitectura de Gilead, pero cambia la claustrofobia de un solo testimonio por una investigación coral. Respecto a Penélope y las doce criadas, prioriza la intriga de régimen sobre el mito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466377478",
-        "isbn-9788423365050"
+        "isbn-9788466390927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b95fd55ebecfe693",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "68ae2384fa488e08",
+  "origen": "gemini-web"
 }

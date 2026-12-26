@@ -4,20 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "48 páginas de álbum ilustrado cuentan cómo un elixir de juventud convierte en niños a los habitantes del pueblo galo. Astérix y Obélix viajan al reino de Nubia por semillas de baobab que Panorámix necesita.",
+      "texto": "Desde los 10 años, los seguidores de Astérix y Obélix pueden leer la aventura de la película en formato de álbum ilustrado. Una poción transforma a los habitantes de la aldea en niños y obliga a buscar un remedio en Nubia. El humor procede del contraste entre los guerreros galos y una situación que altera su vida cotidiana.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 48 páginas están recomendadas desde los 10 años y presentan la historia de la película mediante un álbum ilustrado. La aventura combina imágenes y texto para seguir el viaje de Astérix y Obélix hacia Nubia. La extensión permite completar el relato en una lectura breve, con el humor característico de sus protagonistas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los normandos. Edición especial comparte protagonista y a René Goscinny. Astérix. El reino de Nubia. El álbum de la película es el álbum oficial de la nueva película, con Olivier Gay también en la autoría.",
+      "texto": "Astérix y los normandos. Edición especial también utiliza el humor para enfrentar a los galos con visitantes de otra cultura. El reino de Nubia desarrolla una expedición motivada por una poción que transforma a la aldea. Ideafix y los irreductibles, 9 comparte el universo galo, pero concede el protagonismo a los animales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788469646472"
@@ -26,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef229824f9903e7e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d006fe03adefe85d",
+  "origen": "copilot-web"
 }

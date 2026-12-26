@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren probar Kaiju 8 con el primer número de Naoya Matsumoto antes de seguir la serie. No encaja con quien busca los tres primeros números juntos o un tomo avanzado de la colección.",
+      "texto": "Primer volumen de MM Kaiju, para lectores de manga de acción interesados en transformaciones y combates contra monstruos. Kafka Hibino trabaja retirando restos de criaturas mientras sueña con incorporarse a las Fuerzas de Defensa. Su transformación en uno de esos seres convierte una aspiración profesional en un conflicto de identidad y supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 208 páginas correspondientes al número 1 de la serie. Ese formato ligero permite probar la historia sin comprometerse con un volumen triple. Para continuar, la colección sigue con otros números de Kaiju 8.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comercial comienza a los 9 años, pero la historia incluye ataques de monstruos y un protagonista que trabaja con sus cadáveres. Estos elementos pueden resultar desagradables para lectores sensibles a la violencia y las transformaciones corporales. Sus 208 páginas corresponden al inicio de una historia de ciencia ficción y acción.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El manga plantea una historia de acción fantástica en un Japón sometido a frecuentes ataques de criaturas gigantes. Kafka desea combatirlas, pero acaba convertido en una de ellas y pasa a ser identificado como Kaiju N.8. El conflicto enfrenta su antigua vocación con una nueva condición que lo sitúa del lado de los seres perseguidos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Shonen Starter Set Kaiju 8 nº 1+2+3 (Manga Shonen), MM Kaiju 8 nº 01 1,95 (Manga Manía) ofrece solo el primer número de Naoya Matsumoto, mientras el otro reúne los números 1, 2 y 3. Ambos son la puerta de entrada a Kaiju 8, pero este volumen sirve para una primera toma de contacto y el otro para leer tres entregas seguidas.",
+      "texto": "Shonen Starter Set Kaiju 8 reúne los tres primeros volúmenes de la misma historia, mientras que MM Kaiju 8 nº 01 permite comenzar únicamente por la entrega inicial. Kaiju 8 Side B nº 01 amplía el universo mediante una serie derivada. La diferencia principal está entre seguir el conflicto central de Kafka y explorar una narración complementaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788411610339"
+        "isbn-9791387919016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acebb44bbabb42ac",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "514fe25551a91775",
+  "origen": "copilot-web"
 }

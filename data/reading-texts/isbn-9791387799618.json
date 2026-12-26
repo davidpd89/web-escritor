@@ -4,51 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias ligadas a historia y a poder y política, contado desde dentro. No encaja con quien prefiera una introducción breve o ajena al testimonio militar, porque Recuerdos de un soldado: Las memorias del militar alemán que cambió la forma de hacer la guerra: 23 (Malentendido) de Heinz Guderian suma 704 páginas.",
+      "texto": "A partir de los 18 años, interesa a lectores de historia militar que buscan testimonios directos de la Segunda Guerra Mundial. Heinz Guderian reconstruye los acontecimientos desde su posición dentro del ejército alemán, por lo que su relato aporta una perspectiva personal del conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las memorias de Heinz Guderian se presentan en un volumen de 704 páginas publicado por El Desvelo. Su extensión permite desarrollar tanto el testimonio sobre las campañas militares como las reflexiones políticas y el llamamiento final dirigido a la juventud alemana.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda las memorias de un militar alemán presentadas como quien cambió la forma de hacer la guerra, desde la mirada autobiográfica. El enfoque es el del propio protagonista, Heinz Guderian, en edición de El Desvelo incluida en biografías y memorias, historia y poder y política.",
+      "texto": "El deterioro del ejército alemán y las discrepancias entre sus mandos articulan buena parte de la reflexión histórica. El testimonio relaciona las carencias materiales, las decisiones institucionales y el desgaste humano con la desintegración política del Tercer Reich.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 704 páginas, esa encuadernación resulta manejable para la lectura continuada y para subrayar en papel, con el volumen completo en un solo tomo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, que se centra en Adolfo Suárez, Recuerdos de un soldado: Las memorias del militar alemán que cambió la forma de hacer la guerra: 23 (Malentendido) de Heinz Guderian presenta memorias de un militar alemán. Respecto a Concepción Arenal: La caminante y su sombra (Españoles Eminentes), de Anna Caballé, comparte la inclusión en biografías y memorias, pero cambia de protagonista y de contexto histórico.",
+      "texto": "Mi familia nazi ofrece otra aproximación a la memoria alemana vinculada al nazismo. Bas von Benda-Beckmann examina el silencio heredado después de aquel periodo, mientras que Recuerdos de un soldado recoge la interpretación de un militar que participó directamente en los acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788430628537",
-        "isbn-9788430619283"
+        "isbn-9788467081602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7e0c515f56a7959",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c72d466d42c97d6a",
+  "origen": "chatgpt-web"
 }

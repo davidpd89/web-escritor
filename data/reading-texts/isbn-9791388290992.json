@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando León solís titula su novela La gran novela andaluza y Platero Editorial la incluye en misterio. Quien busque una novela de misterio con ese título encuentra aquí esa combinación explícita.",
+      "texto": "Se recomienda a lectores de suspense que prefieren amistad y secretos antiguos a investigación policial al uso. Esperanza y Alberto afrontan huesos desenterrados en Sierra Morena y silencio que truncó escribir juntos La gran novela andaluza.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Novela de suspense en Andalucía donde tormenta expone huesos sin nombre y reabre pasado creído olvidado. Policía cierra caso; para protagonistas, hechos ocultos ponen a prueba amistad inquebrantable, lealtad y verdadero sentido de justicia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero Editorial publica La gran novela andaluza, de Fernando León solís, en castellano y en tapa blanda, con 230 páginas. Su publicación editorial es el 28 de abril de 2026 y no consta en Kindle ni en audiolibro.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Alarcón y el caso protestante, de Adrián Fonseca, anuncia un caso concreto en su título, como novela de misterio. Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso, sitúa su referencia urbana en Bilbao frente a La gran novela andaluza de Fernando León solís.",
+      "texto": "El asesino que murió de viejo coloca ambición, violencia y secretos en Valladolid de finales de los años 60. La gran novela andaluza cambia época y escenario: Sierra Morena, huesos sin nombre y dos amigos marcados por silencio impuesto.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791388290671",
-        "isbn-9791387673406"
+        "isbn-9791387673437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "375258a566b3c2cb",
+  "encargo": 2,
+  "fuente_hash": "000032d6fad37f92",
   "origen": "meta-web"
 }

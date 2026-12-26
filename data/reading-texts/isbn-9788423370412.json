@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que siguen series de investigación y quieren una entrega de 368 páginas con sello editorial de género. No encaja con quien busque relato breve o ensayo, porque Serpientes en el paraíso: 5 (Áncora & Delfín) es una novela incluida en misterio.",
+      "texto": "El quinto caso de Petra Delicado interesa a lectores que siguen las investigaciones de la inspectora creada por Alicia Giménez Bartlett. Serpientes en el paraíso continúa la serie después de Muertos de papel. La novela pertenece al género policial y se presenta en una edición rediseñada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 368 páginas de Alicia Giménez Bartlett que aguantan bien la lectura continuada y el préstamo. Es el formato de Serpientes en el paraíso: 5 (Áncora & Delfín) para esta edición de Ediciones Destino.",
+      "modulo": "encaje_documentado",
+      "texto": "Petra Delicado protagoniza una nueva investigación dentro de una serie de novelas policíacas. Serpientes en el paraíso ocupa el quinto lugar y mantiene el enfoque de procedimientos policiales asociado al personaje. La lectura se integra en una sucesión de casos, con una investigación distinta en cada entrega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, tono y serie con Muertos de papel: 4 (Áncora & Delfín) y Un barco cargado de arroz: 6 (Áncora & Delfín), todos firmados por Alicia Giménez Bartlett. Serpientes en el paraíso: 5 (Áncora & Delfín) mantiene el mismo universo pero el título lo identifica como el n.º 5, por lo que conviene haber seguido la secuencia.",
+      "texto": "Muertos de papel presenta el caso anterior de Petra Delicado, mientras que Un barco cargado de arroz corresponde al siguiente. Serpientes en el paraíso ocupa el quinto lugar de la serie y mantiene a la misma investigadora. Los tres títulos pertenecen a una sucesión de novelas policíacas con casos diferenciados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423370399",
@@ -38,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c2246629176267e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1adb9af47ae66901",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela de hechos reales encuentran el caso de Jean-Claude Romand contado por Emmanuel Carrère. El 9 de enero de 1993 mató a su mujer, sus hijos y sus padres tras mentir desde los dieciocho años fingiendo ser médico.",
+      "texto": "Jean-Claude Romand fingió ser médico, mentía desde los dieciocho años y mató a su mujer, sus hijos y sus padres en 1993. Interesa a quien lee novela de hechos reales sobre impostura, soledad y una vida vacía sostenida durante años.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Emmanuel Carrère asistió al proceso y reconstruye horas vacías en parkings y bosques del Jura. El relato busca comprender una vida sostenida por la mentira hasta la cadena perpetua.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Carrère asistió a su proceso y reconstruye día tras día una vida de soledad, impostura y ausencia. Las horas en parkings de autopistas o en los bosques del Jura sustituyen al trabajo que Romand decía tener.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Koljós también mezcla historia real y mirada íntima, pero sobre la familia de Carrère y su madre Hélène. El adversario se concentra en Romand y su impostura, comparado con A sangre fría de Truman Capote.",
+      "texto": "Koljós recorre la historia familiar de Emmanuel Carrère cruzada con los siglos XX y XXI. El adversario se concentra en Jean-Claude Romand, su falsa condición de médico, las horas en parkings y bosques del Jura y el crimen del 9 de enero de 1993.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788433949097"
@@ -32,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3170d6b8b4f7b9a6",
+  "fuente_hash": "a158169f483a10c5",
   "origen": "meta-web"
 }

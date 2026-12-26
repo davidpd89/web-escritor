@@ -3,33 +3,55 @@
   "familia": "infantil",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "A los lectores desde los 8 años que quieran descubrir Harry Potter les corresponde comenzar por esta novela. La historia acompaña a un niño criado por sus tíos que recibe una noticia inesperada sobre sus orígenes y su futuro en una escuela de hechicería.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "El formato de bolsillo combina una cubierta ilustrada por Jonny Duddle con un marcapáginas incluido como regalo. Penguin Bolsillo publicó esta versión en castellano el 2026-07-16, con encuadernación en tapa blanda.",
+      "texto": "Esta publicación de Penguin Bolsillo incorpora la cubierta ilustrada por Jonny Duddle y un marcapáginas de regalo. Sus 288 páginas contienen la primera aventura de la serie en la traducción castellana de Alicia Dellepiane Rawson.",
       "evidencias": [
         "titulo",
         "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
+        "numero_paginas",
+        "traduccion",
+        "saga_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación desde los 8 años corresponde a una novela de 288 páginas publicada en bolsillo. Por su extensión, plantea una lectura continuada para niños que empiezan a abordar historias largas sobre personajes, escenarios y acontecimientos mágicos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición clásica con la portada ilustrada por Dolores Avendaño] 1) (edición especial con cantos pintados): Con Cantos Pintados/ Sprayed Edges contiene la misma novela de J.K. Rowling. Las diferencias entre ambas versiones afectan al diseño de cubierta y a los cantos pintados que incorpora la edición clásica especial.",
+      "texto": "Harry Potter y la cámara secreta continúa la trayectoria del protagonista después de su descubrimiento de la magia. La edición especial de Harry Potter y la piedra filosofal con cantos pintados ofrece la misma historia inicial en una presentación con acabados decorativos diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788418796746",
-        "isbn-9788419868282"
+        "isbn-9788466393645",
+        "isbn-9788419868282",
+        "isbn-9788419275806",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cf0e114eda9d561",
+  "encargo": 2,
+  "fuente_hash": "c323623810876214",
   "origen": "chatgpt-web"
 }

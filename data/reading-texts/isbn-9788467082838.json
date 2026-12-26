@@ -4,47 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la cocina que siguen MasterChef o desean preparar recetas asociadas a Camilla, ganadora de la temporada 14. Su planteamiento como recetario vinculado al concurso responde a un interés culinario, frente a quienes buscan un manual especializado en nutrición o alimentación terapéutica.",
+      "texto": "Indicado para seguidores de MasterChef que quieren replicar platos de raíz italiana en casa sin perder el guiño televisivo. Shine y RTVE reúnen en 192 páginas de Editorial Espasa propuestas de Camilla, la finalista Annie y el jurado. Disponible en tapa blanda (615 gramos) y Kindle, sirve tanto de recuerdo de temporada como de recetario.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El libro reúne recetas vinculadas a Camilla, ganadora de la temporada 14 de MasterChef. Sus 192 páginas conforman un recetario en castellano destinado a trasladar a la cocina doméstica el interés culinario generado por el concurso.",
+      "texto": "Incluye elaboraciones como Panzanella, Calzone de Terni, Cheesecake de bacalao o Castagnole junto a aportaciones de Jordi Cruz, Pepe Rodríguez y Marta Sanahuja. Sirve como recetario temático de temporada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las recetas de sus 192 páginas desde la encimera y marcar las preparaciones que se desean repetir. La edición Kindle facilita llevar el recetario en un dispositivo compatible y consultar las preparaciones o sus ingredientes durante la compra.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la vinculación con MasterChef y la autoría de Shine y RTVE con Comer en familia con MasterChef y La Biblia de MasterChef. Las recetas: Todas las recetas que necesitas para cocinar como el mejor. El primero orienta su propuesta hacia las comidas familiares y el segundo plantea un repertorio culinario general, mientras que este volumen gira alrededor de las recetas de Camilla.",
+      "texto": "Guarda afinidad con La Biblia de MasterChef. Las recetas en el sello televisivo de referencia. Cambia el recorte: este volumen de Editorial Espasa prioriza el repertorio de Camilla, frente al compendio general.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467080988",
         "isbn-9788467077650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "740405706dac0206",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "991cd553a5446743",
+  "origen": "gemini-web"
 }

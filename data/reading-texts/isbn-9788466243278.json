@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca casos criminales sin resolver contados en formato divulgativo. Con 224 páginas, funciona para lectura por capítulos. No encaja con quien quiere ficción o tratado legal.",
+      "texto": "Adecuado para lectores atraídos por expedientes abiertos y lagunas probatorias en homicidios reales. Alberto Jiménez García reúne 224 páginas con 30 casos, y ocupó el puesto 334 en Procesos y práctica legal el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura. Con 224 páginas, resiste la consulta repetida y el préstamo. No existe en tapa blanda ni en Kindle en los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Treinta homicidios sin cierre policial ni judicial componen un recorrido fragmentario por la fractura del orden. Invita a revisar qué piezas faltan más que a esperar una resolución definitiva.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El paralelo más directo es Asesinos en Serie: 1 (Criminología), del mismo Alberto Jiménez García y misma edición en tapa dura. Frente a La Ciencia Forense de Agatha Christie: 2 (Investigación Criminal), que analiza ficción, Crímenes sin Resolver: 2 (Criminología) trata casos reales.",
+      "texto": "Comparte el interés por el método probatorio con La Ciencia Forense de Agatha Christie, pero prescinde de la ficción detectivesca para abordar sumarios reales. Con Grandes Robos de la Historia coincide en el formato breve, aunque cambia la espectacularidad por la incógnita.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466246118",
-        "isbn-9788466242745"
+        "isbn-9788466243285"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94c88cca2a22ef5a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2931bab13019c461",
+  "origen": "gemini-web"
 }

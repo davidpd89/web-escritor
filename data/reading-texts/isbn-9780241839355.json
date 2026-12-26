@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensada para lectores juveniles a partir de 12 años atraídos por la mitología comparada, esta enciclopedia de 208 páginas reúne figuras de distintas tradiciones. Quien espere una novela de trama continua o un tratado académico extenso hallará en su lugar fichas en 3D, cronologías y diagramas.",
+      "texto": "Se lo recomendaría a niños desde 9 años curiosos por dioses, héroes y monstruos de todo el mundo. Rey Mono de China, araña Anansi de África occidental y Baba Yaga eslava muestran variedad visual.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "208 páginas en tapa dura o Kindle, 1350 g y formato grande desde 9 años piden consulta en mesa. Ilustraciones 3D, fotografías, cronologías y diagramas permiten entrar por personaje o reino mágico.",
+      "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Mitos y leyendas (Mundo 3D): Héroes, dioses y monstruos como nunca antes los habías visto (Enciclopedia visual juvenil) no aplica comparación externa por ser el mismo título; tomando en su lugar Los aztecas (Civilizaciones antiguas para niños): La vida en la era de un gran imperio (Enciclopedia visual juvenil), ambos comparten el formato enciclopédico de DK sobre el pasado. Se separan en el alcance narrativo: aquí conviven figuras como el Rey Mono de China, Anansi y Baba Yaga frente al foco histórico de un imperio concreto.",
+      "texto": "Los aztecas comparte enciclopedia visual juvenil, pero se centra en imperio, rituales y vida cotidiana. La Biblia ilustrada usa mapas y yacimientos para acontecimientos bíblicos, no mitos mundiales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9780241837702",
         "isbn-9780241839379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af5ec476e7ac122f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "45f927a936372b6f",
+  "origen": "meta-web"
 }

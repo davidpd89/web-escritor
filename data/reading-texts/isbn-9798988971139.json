@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de poesía y viajes, con rutas, vivencias y tradiciones en el título de Bernardo Pérez de Buerres Ramírez. Sus 172 páginas permiten avanzar por partes y detenerse en piezas concretas sin seguir una trama única. No encaja con quien busca una novela juvenil de acción continua ni con quien prefiere solo relatos.",
+      "texto": "Los recuerdos y las conversaciones cotidianas se convierten en textos breves situados entre la poesía y el relato. Recomendado de 15 a 18 años, interesa a lectores de escritura autobiográfica con elementos ficticios. Bernardo Pérez de Buerres Ramírez utiliza experiencias de distintos lugares para reflexionar sobre las diferencias culturales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, práctica para leer por partes durante un viaje, guardar en una mochila y subrayar pasajes. Sus 172 páginas dan para varias sesiones, no para una sola tarde breve. Para regalo a un lector juvenil es ligero; para consulta repetida en casa, el papel facilita volver a una página marcada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "De 15 a 18 años es la edad recomendada para estas piezas de carácter personal. El contenido parte de recuerdos, encuentros y situaciones habituales que se transforman mediante recursos de ficción. Las experiencias descritas incluyen diferencias culturales y perspectivas personales, sin que la presentación destaque violencia ni otros elementos especialmente delicados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las pequeñas historias mezclan acontecimientos recordados con modificaciones literarias de personas y situaciones. Los viajes y las conversaciones proporcionan ejemplos de cómo el entorno cultural condiciona la interpretación de una experiencia. La forma de casi poesía permite alternar observación, memoria y ficción sin construir una narración continua.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la fórmula Casi Poesía con Casi Poesía: La Demencia Luminosa de Casimiro: Novo Codex Editions y el mismo autor. Se diferencia porque aquí el título subraya rutas, vivencias y tradiciones.",
+      "texto": "La Demencia Luminosa de Casimiro también utiliza una escritura próxima al poema narrativo, pero construye el retrato de un pintor mediante imágenes extravagantes. Encuentros con la Tercera Edad comparte la atención a las experiencias personales y al humor cotidiano. Rutas, Vivencias y Tradiciones amplía el enfoque hacia recuerdos de viajes y diferencias culturales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9798993187211",
@@ -36,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3cf5c1963552161",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cab809e6ca2ae27f",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Investigators: Destapa El Misterio / Investigators: Take the Plunge, de John Patrick Green, encaja con lectores de Infantil y juvenil que buscan Cómic y novela gráfica con Misterio y thriller. No encaja con quien quiere novela sin viñetas o sin el formato de cómic.",
+      "texto": "De 7 a 10 años, conviene a seguidores del humor absurdo en viñetas: John Patrick Green lleva a Mango y Brash bajo tierra en 208 páginas. Alfaguara Infantil propone una misión con enredo de alcantarillado.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Investigators: Destapa El Misterio / Investigators: Take the Plunge, de John Patrick Green, está en Tapa blanda en la edición de Alfaguara Infantil, con 208 páginas. Ese volumen resulta ligero para mochila y lectura por ratos, y al ser tapa blanda se abre bien para seguir viñetas de Cómic y novela gráfica.",
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado entre 7 y 10 años, el volumen de 208 páginas en tapa blanda mantiene un avance episódico fácil de retomar. Su peso de 431 g resulta manejable para llevar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), de John Patrick Green, comparte autor, John Patrick Green, y la serie de misterio en cómic. InvestiGators 2 - De cabeza al váter (Misterios y risas), de John Patrick Green también es del mismo autor, por lo que mantiene el tipo de caso y humor, pero cambia la entrega dentro de la colección.",
+      "texto": "Enlaza con InvestiGators 1 - Agentes con muchos dientes por el equipo de caimanes, pero aquí el conflicto gira en torno a limpiar su nombre tras el atasco de Crackerdile. Cambia respecto a InvestiGators 3 - Hasta luego, cocodrilo, que continúa el arco en otra entrega.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410190139",
-        "isbn-9788410489455",
+        "isbn-9788410489165",
         "isbn-9798890988461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c8b965b21311b89",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "161cfcf75abd0fa6",
+  "origen": "gemini-web"
 }

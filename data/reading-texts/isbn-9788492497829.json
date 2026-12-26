@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una revolución mundial no violenta es la propuesta que anuncia el título publicado por Manuscritos. Quien sigue debates de poder y política encuentra aquí ese planteamiento, marcado como SIN COLECCION.",
+      "texto": "Protagonistas del 15-M interesan a lectores de movilizaciones españolas desde 15 de mayo a 15 de octubre. Protestas masivas, repercusión internacional y temas de 19J, MPI y 17S se relatan como documento.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hacia una revolucion mundial no violenta (SIN COLECCION) se presenta en 192 páginas de tapa blanda de Manuscritos. La edición en castellano data de 2011-11-01 y lleva la marca SIN COLECCION en el título. Al faltar Kindle y audiolibro, la única vía es ese volumen impreso.",
+      "modulo": "esta_edicion",
+      "texto": "Fotografías documento en color y blanco y negro muestran manifestaciones, rutas, asambleas y actividades. Siete rutas de Marchas por España y a Bruselas ocupan tapa blanda de 192 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Revolución mundial no violenta se cuenta desde orígenes del 15-M hasta movilizaciones mundiales. Derechos de autor se destinan a difusión y traducción en otras lenguas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pensar el 15m y otros textos (SIN COLECCION) comparte la marca SIN COLECCION y el terreno político, pero se centra en el 15m. Hacia una revolucion mundial no violenta (SIN COLECCION) amplía la escala a una revolución mundial.",
+      "texto": "Pensar el 15m y otros textos gira a momentos de cambio, viejas máscaras y sabiduría interior de autores orientales y occidentales, no al relato documental de asambleas y marchas. Declaración Universal de Derechos Humanos vuelve a la Resolución 217 A adoptada en París en 1948, lejos de las movilizaciones de mayo a octubre.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791399026368",
         "isbn-9788492497836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93e061e40f30daf6",
+  "encargo": 2,
+  "fuente_hash": "f0d395bf1ca0e6ba",
   "origen": "meta-web"
 }

@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio de la casa torcida combina terror y narrativa juvenil, con un misterio como eje anunciado en el título. Sus 210 páginas encajan con lectores jóvenes interesados en historias inquietantes y enigmas; resulta menos adecuado para quienes evitan el terror o buscan una novela realista sin elementos de suspense.",
+      "texto": "A partir de 14 años, lectores juveniles de fantasmas entrarán con Eloy y Xana Castro al Torto de Ponte Ao Ceo. La familia Castro nunca permitió cruzar puertas del pazo maldito hasta ahora.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El misterio de la casa torcida tiene una edición en tapa blanda de 210 páginas, publicada por Munyx Editorial. El formato permite llevar la novela en papel y conservarla después de la lectura; su extensión es menor que la de una obra de varios cientos de páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 14 años para pazo maldito, sucesos extraños y voces del pasado que Eloy puede escuchar. Xana Castro pide ayuda para investigar casa familiar cerrada durante generaciones, con terror juvenil sobrenatural.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Xana pide ayuda a Eloy, compañero interesado en lo paranormal, aunque hacerle favor sea lo último que le apetece. Investigar antigua casa familiar vence reticencia ante tentación de entrar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Drácula (CLÁSICOS - Clásicos a Medida) y El instituto de los muertos son referencias próximas a El misterio de la casa torcida por su vinculación con el terror y los escenarios inquietantes sugeridos por sus títulos. La obra de Marta Cruces se distingue por su clasificación juvenil y por reunir el misterio y el terror en 210 páginas.",
+      "texto": "Tumbas de sangre también parte de pueblo tranquilo donde nunca pasa nada, Minerías. Phobia se abre con alguien que afirma saber todo sobre tu pasado, en thriller de Wulf Dorn más adulto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469833322",
-        "isbn-9788409937332"
+        "isbn-9788415945949",
+        "isbn-9786073862493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5e439e3e1813cd1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "dcc029a0029ce429",
+  "origen": "meta-web"
 }

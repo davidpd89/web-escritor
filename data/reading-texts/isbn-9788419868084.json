@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Varita luminosa e tinta invisible definen esta propuesta de J.K. Rowling para público infantil. El centro está en hechizos y pociones de Harry Potter, no en una novela de la serie.",
+      "texto": "De 8 a 16 años, encaja con fans que quieren retos de Hogwarts más que una historia seguida. Pregunta por criaturas del Lago Negro, el hechizo Engorgio sobre una araña y la poción multijugos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra lo publica en tapa dura con 64 páginas. Es el único formato de los formatos disponibles para El libro de hechizos y pociones (libro oficial) (Harry Potter): Con una varita luminosa para leer la tinta invisible.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se juega completando retos y leyendo notas secretas con la varita luminosa incluida. También sirve para practicar hechizos, conocer profesores y aprender cómo deshacerse de un boggart.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Son 64 páginas en tapa dura para un arco amplio, de 8 a 16 años. El formato de actividades permite entrar por un reto suelto, sin la continuidad que pide una novela de la saga.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia comparte el planteamiento interactivo con varitas. La diferencia está en el uso: aquí la varita luminosa sirve para leer la tinta invisible, mientras que aquel título se presenta como guía oficial de hechizos.",
+      "texto": "Duelo con varitas también es oficial e interactivo, pero trae dos varitas para enfrentarse. El libro de hechizos y pociones se usa en solitario o en grupo con varita luminosa, tinta invisible y retos.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -35,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4eff32cde1b489f3",
+  "encargo": 2,
+  "fuente_hash": "ecf7d88ab8a206ce",
   "origen": "meta-web"
 }

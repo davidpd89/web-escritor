@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amanda Black 2 - El amuleto perdido, de Juan Gómez-Jurado y Bárbara Montes, encaja con lectores infantiles que ya siguen la serie y buscan fantasía con misterio y aventuras. Quien no haya leído el primer volumen puede perderse referencias, pues el título lo identifica como el n.º 2.",
+      "texto": "Los aficionados de 9 a 12 años a las casas encantadas y los planes secretos encontrarán esos ingredientes en la segunda entrega. La desaparición de un brazalete obliga a Amanda y Eric a investigar su paradero mientras la tía Paula intenta proteger la reputación familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 192 páginas aguantan la relectura y el regalo. En Kindle se lleva entero en el móvil, y el audiolibro sirve para escucharlo en trayectos.",
+      "modulo": "edad_y_formato",
+      "texto": "Adecuado para edades comprendidas entre los 9 y los 12 años, presenta 192 páginas con ilustraciones de David G. Forés. La investigación incluye una ambientación sobrenatural y situaciones de peligro, disponibles para lectura en tapa dura o Kindle y escucha en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y mundo con Amanda Black 1 - Una herencia peligrosa, aunque esta segunda entrega gira en torno a un amuleto distinto. Frente a Amanda Black 3 - El último minuto (Juan Gómez-Jurado y Bárbara Montes), cambia la misión y se mantiene la mezcla de fantasía, misterio y aventuras.",
+      "texto": "Amanda Black 1 - Una herencia peligrosa introduce el legado familiar que da origen a la colección. El amuleto perdido desarrolla esas responsabilidades mediante la búsqueda de un brazalete cuyo paradero conduce a los protagonistas hasta una mansión encantada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788417921378",
-        "isbn-9788418054525"
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a00bee260ada6398",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d56c92efcb838a58",
+  "origen": "chatgpt-web"
 }

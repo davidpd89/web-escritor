@@ -4,39 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un Estegosaurio protagoniza Megadino Estegosaurio (Aprender, jugar y descubrir) de David Hawcock. Son 48 páginas dentro de Aprender, jugar y descubrir para público infantil.",
+      "texto": "De 5 a 10 años, conecta con quienes disfrutan armando figuras prehistóricas mientras repasan datos del Jurásico superior. David Hawcock aporta el diseño con traducción de Sara Loro Jiménez y arte de Rudolf Farkas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "traduccion",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial San Pablo publica Megadino Estegosaurio (Aprender, jugar y descubrir) en tapa blanda y en castellano. La extensión es de 48 páginas, sin otro formato disponible.",
+      "modulo": "esta_edicion",
+      "texto": "Incluye láminas desmontables sin pegamento en 48 páginas y 1280 g de tapa blanda, con traducción de Sara Loro Jiménez. Las ilustraciones de Rudolf Farkas acompañan las notas sobre el estegosaurio.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "edicion",
+        "traduccion",
+        "otros_papeles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas, 1280 g y tapa blanda, el formato prioriza el ensamblaje manipulativo sin pegamento frente a la lectura corrida. La franja de 5 a 10 años encaja para seguir instrucciones en mesa con apoyo de Rudolf Farkas en las ilustraciones.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "idioma",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Megadino TRex (Aprender, jugar y descubrir) comparte Megadino y Aprender, jugar y descubrir, pero su dinosaurio es un TRex. Megadino Estegosaurio (Aprender, jugar y descubrir) se diferencia por el Estegosaurio del título.",
+      "texto": "Con Construye Tu Tiburón Gigante en 3D comparte la mecánica de piezas sin cola, pero aquí el modelo corresponde a un herbívoro acorazado. Frente a Megadino TRex, cambia el depredador carnívoro por la morfología del estegosaurio.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
+        "isbn-9788428559324",
         "isbn-9788428567428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78b0434d63527010",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b431fc7bd052094c",
+  "origen": "gemini-web"
 }

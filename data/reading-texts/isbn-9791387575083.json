@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La paciente del ala 9 (THRILLER), de Naomi Williams, presenta un misterio asociado a una paciente y a un espacio identificado como ala 9. El título delimita una figura central y una localización concreta, dentro de la narrativa de intriga. Su clasificación corresponde al misterio y thriller.",
+      "texto": "Suspense psicológico de consulta cerrada, pensado para quienes disfrutan de espejos inquietantes entre terapeuta e interna. Naomi Williams plantea en 320 páginas el caso de Laura Winters.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Newton Compton Editores ofrece La paciente del ala 9 (THRILLER) en tapa dura y Kindle. La edición impresa tiene 320 páginas, está publicada en castellano y lleva el ISBN 9791387575083. El volumen de Naomi Williams pertenece a la línea identificada como THRILLER.",
+      "modulo": "encaje_documentado",
+      "texto": "La sangre ajena hallada junto a Laura y los ecos con el marido de la psicóloga siembran duda sobre quién miente. Newton Compton Editores lo publica en tapa dura y Kindle con traducción de Xavier Beltrán Palomino.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen en la pensión de las flores (THRILLER), de R. L. Killmore, comparte con La paciente del ala 9 (THRILLER), de Naomi Williams, la presencia de un espacio delimitado como referencia del misterio. La diferencia está en el planteamiento anunciado: el primero sitúa un crimen en una pensión, mientras que el segundo identifica a una paciente vinculada al ala 9.",
+      "texto": "Frente a El laberinto de los diez sospechosos, cambia la cacería coral por un duelo íntimo de memoria y confianza. De Anfitrión cero se aleja al prescindir de la ciencia ficción distópica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387788698"
+        "isbn-9788412985993",
+        "isbn-9791387575564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b248b708cdc129d1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "feac284109946d7a",
+  "origen": "gemini-web"
 }

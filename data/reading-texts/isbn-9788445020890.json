@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El embrujo se publica dentro de Biblioteca Silvia Moreno-Garcia, la colección que lleva el nombre de Silvia Moreno-García. Minotauro lo edita en castellano con 416 páginas, una extensión considerable para quien siga esa biblioteca y busque el título centrado en un embrujo.",
+      "texto": "Para lectores de terror gótico con brujería, Silvia Moreno-García, autora de Gótico, cruza tres mujeres y tres épocas. Minerva estudia el manuscrito de Tremblay en Massachusetts en los años 90 y siente una presencia en el campus.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una misma sombra une a Nana Alba y su encuentro con brujas en el México de 1900, a Tremblay y a Minerva. La carrera académica, ya agotadora, se vuelve mortal cuando esa inquietud heredada se convierte en brujería activa.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "416 páginas en tapa blanda es la edición impresa de Minotauro para El embrujo (Biblioteca Silvia Moreno-Garcia). Constan además Kindle y audiolibro, así que Silvia Moreno-García queda disponible en papel, digital y audio con el mismo título.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El horror acecha, de Fran Moreno, comparte el campo semántico del horror que sugiere El embrujo. Difieren en autoría y en encuadre: Silvia Moreno-García va en Biblioteca Silvia Moreno-Garcia.",
+      "texto": "Cosamala convierte un crimen real de la guerra civil en historia de brujas gótica. La casa de las gardenias es debut juvenil gótico de Isabel Cañas; este relato salta entre épocas y campus.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399246902"
+        "isbn-9798890988843",
+        "isbn-9788432251436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "020c384cb7dc7f08",
+  "encargo": 2,
+  "fuente_hash": "eced0f044be58665",
   "origen": "meta-web"
 }

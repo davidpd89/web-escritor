@@ -1,42 +1,40 @@
 {
   "id": "isbn-9791387810566",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mentiras (Serie Mindf*ck #4) encaja con lectores interesados en historias que combinan romance y thriller dentro de una serie. El título lo identifica como el n.º 4 y la edición cuenta con 248 páginas. No es la opción correspondiente a quienes buscan una obra presentada como independiente o una lectura ajena al suspense.",
+      "texto": "El cuarto volumen de Mindf*ck encaja con lectores de la serie interesados en sus dilemas psicológicos y morales. La voz narrativa de un experto en detectar engaños permite explorar cómo la implicación sentimental puede alterar la percepción de la verdad y la justicia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mentiras (Serie Mindf*ck #4) está disponible en tapa dura y Kindle. La edición física de Contraluz consta de 248 páginas y permite incorporar el volumen a una colección en papel. Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles sin llevar el ejemplar físico.",
+      "modulo": "encaje_documentado",
+      "texto": "La seguridad profesional del narrador empieza a desmoronarse ante un caso que cuestiona sus principios. Los secretos acumulados por los habitantes de un pueblo y sus sentimientos hacia Lana introducen un conflicto entre la búsqueda de respuestas, la empatía y la responsabilidad moral.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mentiras (Serie Mindf*ck #4) puede compararse con Ángel escarlata (Serie Mindf*ck #3), otra obra de S.T. Abby perteneciente a Mindf*ck. Comparten autoría y su identificación dentro de la misma serie, pero el título del primero señala el n.º 4 y el del segundo el n.º 3. La diferencia principal para el lector es la entrega concreta que adquiere.",
+      "texto": "Ángel escarlata (Serie Mindf*ck #3) constituye el antecedente inmediato de esta novela, mientras que Rojo sangre (Serie Mindf*ck #5) completa la historia. Mentiras ocupa el tramo previo al desenlace y concentra su tensión en el descubrimiento de engaños y la pérdida de certezas morales.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387810580",
         "isbn-9791387810542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68013447d9007b4e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d8b5901577dc994a",
+  "origen": "chatgpt-web"
 }

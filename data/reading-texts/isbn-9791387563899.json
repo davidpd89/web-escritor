@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ocho dramas de Henrik Ibsen, escritos entre 1877 y 1890, forman este volumen para lectores y estudiantes de teatro moderno. Las piezas examinan las tensiones entre libertad individual y convenciones familiares. Desde Los pilares de la sociedad hasta Hedda Gabler, la selección permite estudiar la evolución de su crítica a los valores victorianos.",
+      "texto": "A partir de 14 años, lectores de teatro encontrarán ocho dramas de Henrik Ibsen en 800 páginas. De Los pilares de la sociedad a Hedda Gabler, cuestionan familia y sociedad victorianas.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 14 años para obras consideradas escandalosas en su época. El conflicto con modelo de familia, matrimonio y convenciones sociales sigue siendo su materia delicada.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La selección reúne obras que cuestionaron las normas familiares y sociales de su época. Casa de muñecas, Espectros y Un enemigo del pueblo forman parte de un recorrido que sitúa los conflictos personales dentro de estructuras colectivas. La lectura consecutiva permite observar distintas formas de convertir las contradicciones sociales en enfrentamientos dramáticos.",
+      "texto": "Casa de muñecas, Espectros, Un enemigo del pueblo y El pato silvestre se leen aquí en secuencia cronológica. Su influencia sobre Strindberg y Chéjov ayuda a situar el teatro moderno.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Teatro I reúne ocho obras de Ibsen en una nueva traducción de Cristina Gómez-Baggethun. El trabajo forma parte del proyecto Ibsen in Translation, impulsado por el Ministerio de Exteriores de Noruega, NORLA y el Centro de Estudios Ibsenianos. Sus 800 páginas abarcan los dramas publicados entre 1877 y 1890.",
+      "texto": "Cristina Gómez-Baggethun firma una nueva traducción tras varios años de trabajo. El proyecto Ibsen in Translation, con NORLA y el Centro de Estudios Ibsenianos, respalda esta reunión de ocho dramas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Estuche Henrik Ibsen reúne los ocho dramas de Teatro I y amplía la selección con cuatro piezas escritas posteriormente. Casa de muñecas / Hedda Gabler reduce el recorrido a dos obras centradas en el matrimonio, la identidad y la libertad personal, acompañadas de prólogo y notas. Teatro I permite estudiar conjuntamente ocho textos publicados entre 1877 y 1890.",
+      "texto": "Casa de muñecas / Hedda Gabler reduce la selección a dos dramas con prólogo y notas sobre libertad y matrimonio. Estuche Henrik Ibsen añade Teatro II a estos mismos ocho dramas iniciales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388306549",
@@ -43,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b427d35c50d21bf5",
-  "origen": "copilot-web"
+  "fuente_hash": "f170496bbcf74cce",
+  "origen": "meta-web"
 }

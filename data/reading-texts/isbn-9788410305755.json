@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Séptimo tomo de ocho interesa a lectores juveniles de manga deportivo con duelo y vecindad. Mitsuru Adachi fuerza prórroga de Seishû contra Ryûô, candidato al campeonato, mientras a Kô le ocurre algo extraño.",
+      "texto": "Séptimo tomo de Cross Game, recomendado desde los 14 años para lectores que siguen la trayectoria deportiva y sentimental de Kô. La prórroga contra el Ryûô coincide con una situación extraña que afecta al protagonista, mientras la llegada de una nueva vecina remueve recuerdos de Wakaba. El interés reside en cómo el béisbol y el duelo personal avanzan simultáneamente.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Partido en prórroga convive con sexto verano desde muerte de Wakaba. Chica mudada junto a Kitamura deja atónitos a todos y reabre pasado en plena competición contra Ryûô.",
-      "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cross Game 8 (Shônen) anuncia pasado que sacude corazones en octavo tomo de Mitsuru Adachi. Cross Game 7 deja prórroga contra Ryûô, problema de Kô y nueva vecina de Kitamura como tensión previa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, combina competición deportiva intensa con recuerdos de una muerte que sigue afectando a los personajes. La aparición de una joven junto a la familia Kitamura introduce una perturbación emocional relacionada con Wakaba. El duelo y la incertidumbre sobre el estado de Kô pueden resultar delicados para lectores sensibles a la pérdida de personas cercanas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Manga juvenil de maduración personal donde un partido decisivo de béisbol se entrelaza con acontecimientos del pasado. El Seishû consigue prolongar su enfrentamiento con el Ryûô, pero la situación de Kô introduce incertidumbre deportiva. Paralelamente, una nueva vecina altera el equilibrio emocional de quienes recuerdan a Wakaba.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cross Game 6 desarrolla el torneo preliminar y el enfrentamiento inicial con el Ryûô, mientras Cross Game 7 lleva ese duelo hasta la prórroga y añade una conmoción vinculada a Wakaba. Cross Game 8 continúa la dimensión emocional de la serie con un regreso del pasado, por lo que resulta la continuación natural de las tensiones abiertas aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788410305748",
         "isbn-9791387962715"
       ]
     }
@@ -33,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "26c8896b04056753",
-  "origen": "meta-web"
+  "fuente_hash": "d66a7e5948ce843e",
+  "origen": "copilot-web"
 }

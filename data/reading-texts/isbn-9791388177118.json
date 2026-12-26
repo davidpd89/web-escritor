@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "BTS da título a El Universo de BTS, de Saumya Malik, dirigido a público juvenil. Son 160 páginas en torno a BTS, en una edición de Reverté Management (rem).",
+      "texto": "A fans de BTS desde los 16 años les recomiendo este homenaje de Saumya Malik. Citas, curiosidades, anécdotas y trivias celebran música, historia y mensaje de la banda. Incluye tarjeta aleatoria de uno de los 7 miembros.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Kindle son los dos formatos de El Universo de BTS. La edición impresa de Reverté Management (rem) tiene 160 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque es de celebración para fans: citas inspiradoras y datos para poner a prueba lo que se sabe. La conexión con millones de personas en todo el mundo da el marco. La tarjeta exclusiva coleccionable añade azar a la compra.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ghiblipedia reúne más de 200 secretos del mundo de Studio Ghibli. El Universo de BTS reúne citas, anécdotas y trivias de una banda con tarjeta aleatoria. Ambos son homenajes para fans; cambia el cine animado por la música y el coleccionable.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445022405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c009a1b7dd2b2dd",
+  "encargo": 2,
+  "fuente_hash": "315ef2960f975920",
   "origen": "meta-web"
 }

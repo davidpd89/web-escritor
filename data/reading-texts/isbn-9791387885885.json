@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público son los lectores juveniles que prefieren las historias románticas en formato de cómic. El título lo identifica como el n.º 4, por lo que encaja menos con quienes buscan el comienzo de la colección o desean leer una novela convencional.",
+      "texto": "El cuarto volumen de Los problemas de Atami continúa la historia para lectores desde los 12 años que siguen la serie. La elección de universidad y las dudas sobre las relaciones sentimentales amplían las preocupaciones de sus personajes. El regreso del antiguo club de admiradores de Atami recupera una de las complicaciones de su vida escolar.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 176 páginas en castellano y permite disfrutar de la narración gráfica sin depender de una pantalla. Su encuadernación favorece una lectura manejable y facilita guardar el ejemplar junto a los demás volúmenes.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años marcan la edad mínima recomendada para este volumen de Los problemas de Atami. El contenido gira alrededor de inquietudes adolescentes, relaciones amorosas y decisiones sobre la universidad. También aparece la atención que despierta Atami entre sus admiradores, una situación que puede suscitar preguntas sobre la intimidad y las relaciones sociales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La vida sentimental de Adachi y la reaparición del club de admiradores de Atami sostienen los conflictos de esta entrega. La proximidad de la universidad introduce decisiones sobre el futuro junto a las preocupaciones amorosas. El manga mantiene el interés en las relaciones entre compañeros y en las complicaciones de recibir una atención especial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los problemas de Atami núm. 01: 1 y Los problemas de Atami núm. 03: 3 comparten con este libro la autoría de Asa Tanuma y el marco de una misma colección. Se distinguen por su numeración: el primero constituye el punto de entrada según el título y el tercero ocupa la posición inmediatamente anterior a este volumen.",
+      "texto": "Los problemas de Atami núm. 03 plantea las dudas iniciales sobre el enamoramiento y un regalo misterioso de San Valentín. Este cuarto volumen desplaza parte de la atención hacia la universidad, Adachi y el regreso de antiguos admiradores. Ambos siguen las relaciones adolescentes de Atami, pero corresponden a momentos distintos de la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387885236",
         "isbn-9791387885748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7dbf45fa99a20067",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "07f978a98977043a",
+  "origen": "copilot-web"
 }

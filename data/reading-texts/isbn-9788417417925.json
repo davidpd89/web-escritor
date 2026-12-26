@@ -1,49 +1,38 @@
 {
   "id": "isbn-9788417417925",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dugongo, de Ale Oseguera, se clasifica como narrativa contemporánea y se publica en Caballo de Troya. Sus 280 páginas lo dejan en una novela de extensión media, con un título de una sola palabra, Dugongo. La fecha editorial es 2026-03-05.",
+      "texto": "Novela de Ale Oseguera para lectores de prosa híbrida que toleran el ensayo y la crónica dentro de la ficción. Sigue a Lula, una migrante mexicana en Barcelona que viaja por el Sudeste Asiático.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Caballo de Troya ofrece Dugongo en tapa blanda de 280 páginas y también en Kindle. Así, la novela de Ale Oseguera puede leerse en el impreso en castellano o en su versión Kindle. La fecha editorial es 2026-03-05.",
+      "modulo": "encaje_documentado",
+      "texto": "El desplazamiento geográfico funciona como espejo de la depresión, el duelo y los trámites familiares pendientes. Su conflicto examina las jerarquías geopolíticas y el peso del origen sin ofrecer un regreso lineal.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Galápagos, de Fátima Vélez, comparte con Dugongo un título de una sola palabra y una presentación sin subtítulo explicativo. La diferencia visible está en la palabra elegida: Galápagos nombra un lugar, mientras Dugongo, de Ale Oseguera, no nombra un lugar en su título. Dugongo además se clasifica como narrativa contemporánea y suma 280 páginas.",
+      "texto": "Con Bariloche comparte la exploración del desarraigo, pero sustituye el anclaje barrial por un trayecto transcontinental. Frente a El enunciado y la constelación, aborda el duelo desde el cuerpo migrante y la crítica histórica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417417741"
+        "isbn-9788420403663",
+        "isbn-9791388051081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f1b247bca428c18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "653dd21703e9b690",
+  "origen": "gemini-web"
 }

@@ -1,43 +1,37 @@
 {
   "id": "isbn-9791387810696",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manual, de Iván Redondo, se incluye en poder y política según Contraluz. Su título, sin subtítulo, presenta el contenido como manual.",
+      "texto": "Los lectores interesados en la asesoría política española encontrarán unas memorias profesionales narradas en primera persona. La trayectoria de Iván Redondo permite conocer cómo su formación, sus primeros empleos y sus decisiones profesionales precedieron a su llegada a la Moncloa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "432 páginas en tapa dura o edición en Kindle son las opciones de El manual. Contraluz publica el impreso en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La adolescencia en un barrio obrero de Donosti y el descubrimiento del terrorismo de ETA aportan contexto a su formación política. El enfoque autobiográfico relaciona esas experiencias con las lealtades, los errores y las decisiones que posteriormente marcaron su ejercicio profesional.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Manual Del Dictador: Por qué la mala conducta es casi siempre buena política: 124 (Biblioteca de Ensayo / Serie mayor), de Bruce Bueno de Mesquita, Alastair Smith, explica su enfoque en el subtítulo, frente al título seco El manual. Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin, delimita su asunto a la elección pública.",
+      "texto": "La cara oculta de Sheinbaum comparte la atención a las personas que participan en el ejercicio del poder político. El manual aporta una perspectiva autobiográfica desde la asesoría gubernamental española, mientras que el otro volumen investiga la figura de una presidenta mexicana.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788418859786",
-        "isbn-9798905937378"
+        "isbn-9786073880244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50d37a14cab3fc1a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "328a6fcdc09c4c83",
+  "origen": "chatgpt-web"
 }

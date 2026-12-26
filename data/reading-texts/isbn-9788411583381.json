@@ -4,55 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libby Walden firma un volumen infantil de 12 páginas centrado en la localización visual de dinosaurios. El título lo identifica como el n.º 2 de la serie Busca y encuentra. Dinosaurios.",
+      "texto": "Niños de 5 a 8 años que disfrutan buscando detalles tienen dinosaurios escondidos entre llanuras, cielos y ríos. Hay un dinosaurio buceador, un pinball prehistórico y un meteorito destructor tras solapas gigantes.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Busca y encuentra. Dinosaurios: Volume 2 se planteaba como una propuesta de búsqueda y observación sobre dinosaurios en sus 12 páginas. Combel Editorial lo publicó en castellano el 2 de febrero de 2026.",
+      "texto": "Las solapas gigantes se levantan para destapar sorpresas entre dinosaurios de todo tipo. El juego consiste en rastrear en páginas enormes elementos concretos como el buceador o el meteorito destructor.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cubierta rígida de 12 páginas marca la única edición registrada para Busca y encuentra. Dinosaurios: Volume 2 en castellano. Corresponde a Tapa dura · Combel Editorial, con ISBN 9788411583381 y fecha de publicación del 2 de febrero de 2026. Combel Editorial no ofrece variantes en tapa blanda ni en formato digital dentro de esta ficha.",
+      "modulo": "edad_y_formato",
+      "texto": "Dinosaurios se recomienda de 5 a 8 años en 12 páginas grandes con solapas. El formato ancho deja espacio para escenas llenas de detalles donde buscar sin que el texto pese.",
       "evidencias": [
-        "formato_edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "idioma",
-        "edicion",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Busca dinosaurios (Mezcla y encuentra) coincide en el juego de rastreo con dinosaurios, aunque Busca y encuentra. Dinosaurios: Volume 2 figura como segunda entrega numerada de su título. En contraste con Bitmax 18: ¿Quién quiere a Evo? - La Novela Gráfica para Primeros Lectores (Bitmax & Co.): Volume 18, se apoya en la dinámica de búsqueda puntual en lugar de una novela gráfica secuencial.",
+      "texto": "Busca dinosaurios también esconde dinosaurios en cada página para encontrarlos. Esta propuesta añade solapas gigantes y retos extravagantes como un pinball prehistórico o un dinosaurio buceador.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411583299",
         "isbn-9791370342364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cbd670359b2916c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b1af3d561d1266e0",
+  "origen": "meta-web"
 }

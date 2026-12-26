@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de sentido de Miles interesa a adolescentes que disfrutan de las novelas de crecimiento personal. Su llegada al internado Culver Creek permite explorar el descubrimiento de la independencia, el enamoramiento y las preguntas que surgen al afrontar una tragedia.",
+      "texto": "Va para lectores de 12 a 17 años atraídos por internados, primeras libertades y preguntas sin respuesta. Miles memoriza últimas palabras y entra en Culver Creek buscando su Gran Quizá.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Una Alaska autodestructiva y una tragedia sin resolver dividen el relato entre Antes y Después para 12 a 17 años. El sentido de la existencia y vivir tras la pérdida pesan en la segunda parte.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La división del relato entre un antes y un después concede especial importancia a un acontecimiento que transforma la experiencia de Miles. Su interés por las últimas palabras de figuras célebres introduce una dimensión existencial en la relación que establece con Alaska Young.",
+      "texto": "Salir de una vida sin emoción lleva a Miles al mundo de Alaska Young, que le roba el corazón. La estructura en Antes y Después convierte la búsqueda del destino en duelo y preguntas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un final, de Hollywood comparte la importancia de las relaciones afectivas en la construcción de la identidad. Buscando a Alaska sitúa esa experiencia en un internado y añade una reflexión sobre la libertad recién adquirida y las consecuencias emocionales de una tragedia.",
+      "texto": "Mil veces hasta siempre pone a Aza ante un fugitivo y su propia espiral de pensamientos. Ciudades de papel hace desaparecer a una joven dejando pistas para su amigo de la infancia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419514295"
+        "isbn-9788415594918",
+        "isbn-9788415594284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6c60edf3ff41b1f6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "64460e7ec0d70001",
+  "origen": "meta-web"
 }

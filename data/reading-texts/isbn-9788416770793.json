@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gustave Le Rouge concentra Los últimos días de Paul Verlaine (Narrativa) en el tramo final de Paul Verlaine. Athenaica Ediciones lo incluye en narrativa contemporánea, con 264 páginas. Quien lee vidas acotadas a unos últimos días, y no biografías completas, tiene aquí ese recorte.",
+      "texto": "El último año de Paul Verlaine, entre calle Descartes y hospitales, cuenta Gustave Le Rouge para lectores de poesía francesa. Tres amigos íntimos lo acompañan mientras reconocimiento público y penuria rigurosa conviven.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "264 páginas en tapa blanda forman la edición de Athenaica Ediciones de Los últimos días de Paul Verlaine (Narrativa). Salió en castellano el 9 de marzo de 2026. Los formatos disponibles se reducen a esa tapa blanda.",
+      "modulo": "esta_edicion",
+      "texto": "Inédito hasta ahora en español, llega en traducción de Antonio Álvarez de la Rosa desde la edición de 1911 ampliada en 1923. Maurice Barrès firma el prólogo original y F.-A. Cazals aporta dibujos junto a citas de Verlaine.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Devoción y crudeza se ajustan contra moralistas biempensantes en el Barrio Latino de fin de siglo. El multitudinario entierro con Mallarmé, Rodin, Toulouse-Lautrec y Huysmans cierra el rostro doliente de la bohemia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) también acota una vida a un periodo breve, un año concreto. Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) abarca en cambio la vida de Plinio.",
+      "texto": "El canon del Modernismo también retrata escritores por primera vez en español, en el universo mitteleuropeo de Franz Blei. Los confidentes se centra en Pilar de Valderrama y Antonio Machado, lejos de Verlaine, la calle Descartes y los hospitales.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388032813",
-        "isbn-9788418708459"
+        "isbn-9788419969385",
+        "isbn-9788437650708"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29333539dd21fb42",
+  "encargo": 2,
+  "fuente_hash": "3d5951f184fae78e",
   "origen": "meta-web"
 }

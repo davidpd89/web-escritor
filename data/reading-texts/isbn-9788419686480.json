@@ -4,42 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio y el terror en formato de manga son los principales puntos de interés para el público juvenil de este volumen. Quienes prefieran historias tranquilas o novelas escritas íntegramente en prosa encontrarán una propuesta alejada de sus preferencias.",
+      "texto": "Segunda entrega de diez en As the Gods Will: La secuela, pensada para quienes ya conocen el tablero de Yasuto Akashi. Reúne 376 páginas y 466 gramos traducidos por Natalia Mintegui en Distrito Manga.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 376 páginas y encuadernación flexible, el ejemplar físico permite seguir la colección en tapa blanda. Su extensión ofrece margen para repartir la lectura en varias sesiones y conservar el volumen junto a otras entregas de la serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, por violencia física en rondas eliminatorias y deshumanización forzada. El giro de juegos aparentes a supervivencia mortal resulta duro para lectores sensibles, sobre todo tras la ruptura con su amigo de infancia. Exige margen para el terror escolar sin concesiones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una pelea con su amigo de infancia lleva a los ausentes a un recorrido paralelo mientras el centro escolar entra en fase letal. El conflicto exige elegir entre conservar lazos o quedar con vida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As the Gods Will: La secuela 3 (Shônen) y As the Gods Will: La secuela 4 (Shônen) pertenecen a la misma serie de Muneyuki Kaneshiro y Akeji Fujimura. Este ejemplar, cuyo título lo identifica como el n.º 2, ocupa una posición anterior en la numeración de la colección.",
+      "texto": "Enlaza con As the Gods Will: La secuela 3 en el avance de las pruebas, aunque conserva el arranque de segunda etapa. Frente a As the Gods Will: La secuela 6, todavía no entra en el tramo intermedio avanzado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419819925",
         "isbn-9788419686497",
         "isbn-9788419686725",
         "isbn-9788419290960",
-        "isbn-9788419686749"
+        "isbn-9788419686749",
+        "isbn-9788419819789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2925edbad2fe56c6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b441ab2d7f0bcb38",
+  "origen": "gemini-web"
 }

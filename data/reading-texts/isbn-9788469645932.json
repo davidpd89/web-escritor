@@ -4,35 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para bebés desde los 0 años que se acercan a los libros mediante la exploración táctil. Responde a una etapa anterior a la lectura autónoma, por lo que su finalidad difiere de la de los cuentos destinados a niños que empiezan a leer solos.",
+      "texto": "Con 2 años cumplidos, los pequeños pueden acompañar a Conejita mientras explora los sonidos de su entorno. El libro propone seguir caminos con el dedo y atravesar troqueles para avanzar. Esta interacción trabaja la coordinación manual mediante una actividad táctil vinculada al relato.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad principal consiste en seguir con el dedo el recorrido asociado a la coneja. El adulto puede acompañar al bebé, mostrarle cómo realizar el movimiento y permitir que lo repita durante la exploración de las páginas.",
+      "texto": "Conejita escucha distintos sonidos mientras el lector sigue con el dedo una línea marcada en cada página. Al llegar al final del camino, un troquel permite continuar el recorrido. La actividad se realiza mediante movimientos de la mano y puede acompañarse de una lectura en voz alta.",
       "evidencias": [
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura proporciona un soporte para apoyar el libro mientras el bebé realiza los movimientos con el dedo. Sus 12 páginas permiten repetir la actividad durante distintos momentos de lectura compartida.",
+      "modulo": "edad_y_formato",
+      "texto": "¿Dónde vas, Conejita? ofrece 12 páginas manipulativas para niños desde los 2 años. Sus recorridos táctiles y aberturas permiten practicar la precisión de los dedos, mientras las ilustraciones de Lemon Ribbon acompañan una historia centrada en la percepción de sonidos.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una propuesta equivalente de Joshua George es Sigue con el dedo. ¿Dónde vas, Abeja? (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros). Los dos libros comparten el ejercicio de seguimiento con el dedo desde los 0 años, aunque cada uno presenta un animal diferente.",
+      "texto": "Sigue con el dedo. ¿Dónde vas, Abeja? utiliza los mismos recorridos táctiles y troqueles para ejercitar la motricidad fina. La diferencia está en la historia: Abeja busca reunirse con sus amigas, mientras que Conejita explora lo que percibe mediante el oído.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788469645925"
@@ -41,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8316fde1bcb7363a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "34e76c30072a69fc",
+  "origen": "copilot-web"
 }

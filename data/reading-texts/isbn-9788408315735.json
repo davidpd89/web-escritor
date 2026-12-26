@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La inteligencia artificial y si nos sobrepasará ocupan este volumen de Stephen Hawking de 80 páginas. Quien busque programación práctica o ciencia ficción no encontrará ese contenido en un libro de breves respuestas.",
+      "texto": "A lectores de riesgos de la inteligencia artificial les recomiendo esta pregunta breve de Stephen Hawking. Crear una inteligencia que sobrepase competencias humanas trae ventajas y riesgos. Vida inteligente más allá de la Tierra entra también.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La pregunta por la inteligencia artificial ocupa 80 páginas en libro de bolsillo de Booket, con tapa blanda. Su extensión corta encaja en lecturas de trayecto y permite volver a respuestas concretas sin manejar un tomo grueso. No constan Kindle ni audiolibro para leerlo en el móvil o escucharlo.",
+      "modulo": "esta_edicion",
+      "texto": "Booket lo edita en bolsillo, uno de cuatro volúmenes de Breves respuestas a las grandes preguntas. Cada libro lleva prólogo de científicos nacionales. La traducción es de David Jou y son 80 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
         "editorial",
-        "formatos_disponibles"
+        "edicion",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Advertencia y exploración se combinan: qué gana y qué arriesga la humanidad con una inteligencia artificial superior. Otras formas de vida inteligente amplían la pregunta fuera de la Tierra. Futuro de la especie queda al fondo del prólogo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Qué hay dentro de un agujero negro?: Breves respuestas, grandes preguntas (Biblioteca Stephen Hawking) comparte autor y colección con ¿Nos sobrepasará la inteligencia artificial?: Breves respuestas, grandes preguntas (Biblioteca Stephen Hawking). La diferencia está en el asunto: agujeros negros frente a inteligencia artificial.",
+      "texto": "¿Sobreviviremos en la Tierra? responde brevemente otra gran pregunta en el mismo formato. ¿Nos sobrepasará la inteligencia artificial? pone el riesgo en una mente creada que supere la humana. Cambia la amenaza planetaria por la competencia intelectual.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491998754",
-        "isbn-9788408315698"
+        "isbn-9788408315100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e3fa923f8fc19a9",
+  "encargo": 2,
+  "fuente_hash": "c93ef169acd0c3b3",
   "origen": "meta-web"
 }

@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las sirenas y de los libros-regalo ilustrados para leer en compañía. Quien busque una novela larga o una historia sin elementos fantásticos no lo encontrará aquí.",
+      "texto": "Desde 8 años, reino oculto en cuevas de coral: se recomienda a lectores infantiles fascinados por sirenas. Magela Ronda, con ilustración de Mireia Martínez, cuenta tipos, avistamientos, escamas, juegos y peinados entre peces multicolores.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege sus 96 páginas en la lectura compartida y en el regalo. Su extensión corta lo hace manejable para leer en sesiones breves.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se hojea como libro-regalo de consulta fantástica, saltando de estrellas de mar a tesoros y paisajes marinos según la curiosidad. Preguntas sobre dónde se han avistado o cómo se peinan ordenan la exploración.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Noventa y seis páginas en tapa dura grande, 21,5 por 26,5 cm, encajan desde 8 años como objeto para mirar despacio. Extensión mayor que álbum breve, pensada para volver a tipos y juegos de sirenas.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Cuentos de Andersen (Cuentos fantásticos), que también reinterpreta relatos conocidos con ilustraciones grandes. Frente a ese volumen de cuentos clásicos, El Libro Secreto de las Sirenas (LITERATURA INFANTIL - Libros-Regalo) se centra en un único mundo de sirenas.",
+      "texto": "Cuentos de Andersen lleva a bosques encantados con grandes ilustraciones y relatos de Hans Christian Andersen. El Libro Secreto de las Sirenas deja el cuento cerrado por saber fantástico sobre cuevas, escamas y tesoros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370344191"
@@ -34,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15d8db2deed9bf35",
+  "encargo": 2,
+  "fuente_hash": "4d26fda1f372f72c",
   "origen": "meta-web"
 }

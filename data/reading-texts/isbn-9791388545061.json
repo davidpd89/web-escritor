@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatro meses saliendo llevan Subaru Tosaka y Yohei Yumoto cuando se acerca la graduación de Yohei. Makoto Taji centra el tomo en una obra artística conjunta y en la inseguridad ante Maki.",
+      "texto": "El segundo tomo de Good Morning Sunshine interesa a lectores desde los 14 años que siguen la relación de Subaru y Yohei. La próxima graduación introduce incertidumbre sobre su futuro. Un proyecto artístico conjunto y los celos relacionados con un antiguo profesor ponen a prueba la confianza entre ambos.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, el manga presenta una relación sentimental entre universitarios y conflictos de inseguridad. Subaru teme la cercanía de Yohei con Maki, un profesor al que admira. Los celos y la posibilidad de separarse después de la graduación aportan tensión emocional sin recurrir a amenazas externas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Juvenil desde 12 años, Shōjo y Yaoi se cruzan en este BL universitario de Makoto Taji. Subaru Tosaka estudia Diseño en Bellas Artes y Yohei Yumoto, Pintura al óleo, con graduación cercana. Una obra conjunta y la ayuda de Maki mueven inseguridad y decisiones de futuro.",
+      "texto": "Subaru propone crear una obra conjunta con Yohei antes de que termine su etapa universitaria. La colaboración de Maki introduce dudas sobre la confianza de la pareja. El conflicto relaciona el proceso artístico con los cambios que acompañan a la graduación y la incertidumbre sentimental.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Good Morning Sunshine nº 01: 1 (Manga Boys Love) cuenta cómo la admiración de Subaru Tosaka se hizo sentimiento. Kase y Yamada nº 02: 2 (Manga Yuri) sigue a Kase y Yamada en un festival, frente a la graduación de Yohei Yumoto.",
+      "texto": "Good Morning Sunshine nº 01 presenta el comienzo de una relación nacida de la admiración. El segundo volumen examina cómo cambia esa relación ante la graduación y los celos. Kase y Yamada nº 02 comparte el romance afectuoso y las experiencias cotidianas, pero sigue a otra pareja.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28dd64d144d9fa4f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "007c740b11130fcc",
+  "origen": "copilot-web"
 }

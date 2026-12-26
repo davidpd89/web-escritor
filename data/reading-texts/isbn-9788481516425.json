@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doña Rosita La Soltera (Lorca) lleva a Doña Rosita en el título y Amazon lo clasifica en Teatro. Federico García Lorca ocupa 96 páginas en Editorial Comares, con publicación editorial en julio de 1998.",
+      "texto": "Doña Rosita La Soltera interesa a lectores que estudian el teatro de Federico García Lorca y su historia editorial. La obra apareció por primera vez en Buenos Aires en 1938, después de la muerte del autor. La ausencia del manuscrito utilizado para aquella publicación plantea cuestiones sobre la transmisión del texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia editorial de Doña Rosita La Soltera permite estudiar una obra dramática publicada después de la muerte de Federico García Lorca. Losada editó el texto en Buenos Aires en 1938. La desaparición o falta de identificación del original empleado introduce una dificultad para reconstruir su transmisión textual.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) empareja a Doña Rosita con Bernarda Alba en el número 4 de Teatro completo. Este volumen, Doña Rosita La Soltera (Lorca), la presenta sola, sin ese acompañamiento en el título.",
+      "texto": "La casa de Bernarda Alba y Bodas de sangre permiten ampliar la lectura del teatro de Federico García Lorca mediante otras piezas dramáticas. Doña Rosita La Soltera añade el interés de una publicación póstuma cuya primera edición apareció en Buenos Aires. Su historia textual constituye un aspecto particular de esta obra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469833704",
-        "isbn-9788497933353",
-        "isbn-9788421825488",
-        "isbn-9788437622453"
+        "isbn-9788437622453",
+        "isbn-9788437605609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d32161f749a21c9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "de34104918ec3a21",
+  "origen": "copilot-web"
 }

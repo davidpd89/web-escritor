@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien siga la serie Roma Caput Mundi de Andrea Frediani y busque una novela histórica de 480 páginas. Quien no haya leído la primera entrega puede perderse, porque esta continúa la secuencia de la serie.",
+      "texto": "Roma dividida entre Constantino y Licinio en clave bélica. Andrea Frediani lleva la intriga a una guerra civil marcada por traiciones y el pulso de Sexto Martiniano. Conviene a lectores de épica imperial sin reparos ante las batallas crudas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Newton Compton Editores. Sus 480 páginas se llevan bien fuera de casa y se leen en sesiones tranquilas; para este título no hay otra presentación disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "El pacto frágil entre cuñados estalla en campañas sangrientas y puñaladas dentro de la propia familia. La novela apoya su avance en el choque de ambiciones y en la sombra del expretoriano sobre el poder. Encaja si se busca reconstrucción militar con drama palaciego.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda editada el 16 de febrero de 2026 por Newton Compton Editores con traducción de Juan Carlos Postigo Ríos. Cuenta con 480 páginas y un formato ligero de 330 gramos para seguir la campaña de Nueva Roma. Mantiene la etiqueta de la serie sin añadidos críticos.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "traduccion",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último pretoriano (KING) es la entrega anterior de la misma serie y del mismo autor, Andrea Frediani. La última batalla: Roma Caput Mundi (KING) es la entrega posterior, así que El último césar: Roma Caput Mundi (KING) queda en medio del recorrido.",
+      "texto": "A diferencia de La última batalla, que mira al ocaso tras la muerte de Constantino, aquí el choque central enfrenta al emperador con Licinio. Con El último pretoriano comparte el arco de crisis romana, pero aprieta el conflicto sucesorio en el frente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387575359",
-        "isbn-9791387788537"
+        "isbn-9791387788537",
+        "isbn-9791387575359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6f71973614aefd1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "35fa1652a34cf5cc",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque divulgación científica e historia en torno a la sal encontrará en Sal: Historia de la única piedra comestible, de Mark Kurlansky, una obra de 576 páginas. Su planteamiento encaja con lectores interesados en el recorrido de este elemento desde la ciencia y la historia.",
+      "texto": "Conecta con quienes leen historia económica y cultural a través de un solo elemento. Mark Kurlansky sigue el rastro de la sal en 576 páginas, traducidas por Ana Duque de Vega para Ediciones Península.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Península ofrece Sal: Historia de la única piedra comestible en Tapa blanda y Kindle. La referencia impresa corresponde a la fecha 2026-07-01, en idioma es y con 576 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Vincula perforaciones precursoras del petróleo, guerras, monedas y ritos antiguos con la mesa cotidiana. El enfoque cruza ciencia, geografía y política sin perder el hilo narrativo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mark Kurlansky figura también en Sal: Historia de la única piedra comestible, vinculada en el catálogo a otra obra de su firma. En contraste con Dinosaurios en la cena: Cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles (DIVULGACIÓN), de Edward Dolnick, este título se centra en la sal.",
+      "texto": "Frente a Armas, gérmenes y acero, acota el macrorelato a un mineral concreto para explicar imperios y rutas. Con Las Estrellas Orientales comparte el método de Kurlansky, pero cambia el béisbol caribeño por la economía global.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411005173"
+        "isbn-9781594485145",
+        "isbn-9791388387692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cff79c0376a7bb6d",
+  "encargo": 2,
+  "fuente_hash": "1eedcae77cad0238",
   "origen": "gemini-web"
 }

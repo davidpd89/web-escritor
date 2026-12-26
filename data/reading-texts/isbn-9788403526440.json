@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación), de David Bach, plantea la creación de riqueza mediante un plan de actuación. Su enfoque combina economía y desarrollo personal, con las finanzas como asunto central. Está orientado a quienes buscan una propuesta práctica relacionada con sus objetivos económicos.",
+      "texto": "Indicado para quienes quieren ordenar ahorro e inversión sin llevar contabilidad minuciosa. David Bach plantea un método por reglas fijas, vertido al español por Alejandra Ramos Aragón. Sus 256 páginas priorizan la ejecución automática.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Aguilar actualiza esta entrega en tapa blanda con referencias a impuestos, aplicaciones y herramientas actuales. Revisa el planteamiento original del autor para adaptarlo a rutinas digitales.",
+      "evidencias": [
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación) tiene 256 páginas en tapa blanda. Aguilar publica esta edición en castellano, firmada por David Bach. El volumen impreso contiene la propuesta de planificación económica anunciada en el título.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Como ser millonario: Una historia verídica. Tú también puedes serlo, de Antonio Prieto, comparte con El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación) el objetivo de alcanzar riqueza económica. La diferencia está en el planteamiento: Antonio Prieto anuncia una historia real, mientras que David Bach presenta un plan para conseguir ese objetivo.",
+      "texto": "Con Padre Rico, padre Pobre coincide en el objetivo de ganar autonomía económica, pero este volumen baja a un mecanismo concreto de transferencias y pagos. Frente a El ikigai del dinero, deja de lado el enfoque de propósito para centrarse en la operativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409859313"
+        "isbn-9788466392747",
+        "isbn-9788466376266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f3652c3c20b3257",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9adedaabd082bbd6",
+  "origen": "gemini-web"
 }

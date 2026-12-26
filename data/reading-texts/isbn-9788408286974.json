@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y aventuras que quieren empezar una serie, porque el título lo identifica como el 1. Su extensión de 432 páginas lo aleja de quien busque una lectura infantil muy breve.",
+      "texto": "El inicio de Criaturas imposibles interesa desde los 12 años a lectores de fantasía con mundos paralelos. Christopher cruza desde la realidad cotidiana hasta el Archipiélago, donde conoce a Mal. Su viaje introduce dragones, centauros, sirenas y otras criaturas cuya supervivencia depende de conservar la magia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única edición es en tapa dura de Destino Infantil & Juvenil, en castellano, para el primer tomo de la serie de Katherine Rundell. Con 432 páginas de fantasía, aventuras y narrativa juvenil, la encuadernación rígida ayuda a conservar el lomo durante una lectura larga y a presentarlo como regalo. Quien lo vaya a transportar cada día debe contar con ese grosor, porque no consta Kindle entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años son la edad recomendada para esta fantasía de 432 páginas. La historia presenta un mundo amenazado donde Christopher y Mal deben proteger a criaturas mitológicas. El conflicto gira alrededor del peligro que corre la magia del Archipiélago y de las dificultades de una misión que afecta a todos sus habitantes.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Christopher atraviesa una frontera entre el mundo cotidiano y un Archipiélago habitado por seres mitológicos. Allí conoce a Mal y participa en una misión para impedir la desaparición de la magia. La aventura combina exploración de un territorio fantástico, amistad y protección de criaturas como dragones, centauros y unicornios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Criaturas imposibles 2. El rey envenenado: Gran fenómeno internacional (La isla del tiempo), de Katherine Rundell, su continuación directa. La semejanza es de serie y autoría; la diferencia es que Criaturas imposibles: Gran fenómeno internacional: 1 (La isla del tiempo) abre el recorrido.",
+      "texto": "Criaturas imposibles 2. El rey envenenado continúa la exploración del Archipiélago con una misión de rescate y encuentros con dragones. Criaturas imposibles 3. El Intrépido incorpora bandidos y la búsqueda de tres tesoros. El primer libro presenta el acceso a ese mundo y establece la amenaza contra su magia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408310112"
+        "isbn-9788408310112",
+        "isbn-9788408328209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7dffbcb03287911",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ed05de1255a95e6c",
+  "origen": "copilot-web"
 }

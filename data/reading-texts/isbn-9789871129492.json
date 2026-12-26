@@ -4,44 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, se orienta a lectores infantiles y juveniles interesados en aventuras submarinas con elementos de ciencia ficción. Su inclusión en Clasicos Para La Juventud / Youth Classics identifica esta edición con la lectura de obras clásicas adaptadas al público joven.",
+      "texto": "De 7 a 10 años, niños que se acercan a Julio Verne tienen aquí su viaje submarino en edición juvenil. La presentación recuerda sus Voyages extraordinaires y obras como Cinco semanas en globo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics) tiene 126 páginas en tapa dura. Cinco Ediciones y Contenidos publicó esta edición en castellano en 2006. El volumen pertenece a Clasicos Para La Juventud / Youth Classics y presenta la aventura submarina de Jules Verne en una extensión de 126 páginas.",
+      "modulo": "esta_edicion",
+      "texto": "Cinco Ediciones y Contenidos lo publica en tapa dura dentro de Clasicos para la Juventud, con traducción de Vicente Guimeré. La redacción corre a cargo de Edinson Saguez en esta versión de 126 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "edicion",
+        "titulo",
+        "traduccion",
+        "otros_papeles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 7 y los 10 años, sus 126 páginas presentan el viaje submarino de Julio Verne en formato juvenil. La edición en tapa dura de Cinco Ediciones y Contenidos incluye traducción de Vicente Guimeré.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "edicion",
+        "editorial",
+        "traduccion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vuelta al mundo en 80 días (cómic), de Jules Verne, comparte con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics) el interés por los viajes extraordinarios. El primero anuncia un recorrido alrededor del mundo en formato cómic, mientras que el segundo centra la aventura en un viaje submarino y se presenta como un clásico juvenil de 126 páginas en tapa dura.",
+      "texto": "Mi biblioteca Julio Verne reúne en estuche Vuelta al mundo en 80 días y Veinte mil leguas de viaje submarino. Este volumen ofrece solo el viaje submarino, en la colección Clasicos para la Juventud.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408270874"
+        "isbn-9788427256972"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbfaec3ff507b8d3",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "fe21f37c645901ff",
+  "origen": "meta-web"
 }

@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de un tesoro en Sierra Madre es el conflicto que anuncia El tesoro de Sierra Madre: 154, de B. Traven. La obra pertenece a la narrativa de aventuras y a los clásicos, con una localización concreta que define el escenario de la historia. El título la identifica con el número 154.",
+      "texto": "La búsqueda de oro en Sierra Madre interesa a lectores de aventuras donde la ambición económica tiene consecuencias morales. B. Traven utiliza la situación precaria de tres hombres desempleados para construir una narración de creciente tensión dramática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El tesoro de Sierra Madre: 154 cuenta con una edición de 352 páginas en tapa blanda, publicada por Editorial Acantilado. También figura en Kindle, mientras que la edición impresa en castellano tiene fecha editorial del 2009-03-13.",
+      "modulo": "encaje_documentado",
+      "texto": "La explotación de una mina representa para los protagonistas una posibilidad de escapar de la pobreza. El conflicto narrativo surge de las consecuencias de perseguir esa riqueza, de modo que la expedición funciona también como una crítica de la codicia y sus efectos humanos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La nave de los muertos: 163 comparte con El tesoro de Sierra Madre: 154 la narrativa de B. Traven y la identificación numérica de sus títulos. El primero sitúa su referente en una nave, mientras que El tesoro de Sierra Madre: 154 anuncia una búsqueda vinculada a Sierra Madre. Canasta de cuentos mexicanos ofrece otra estructura, identificada expresamente como una colección de cuentos mexicanos.",
+      "texto": "La isla del tesoro comparte la tradición de aventuras construidas alrededor de la búsqueda de riquezas. Robert Louis Stevenson sitúa esa búsqueda dentro del imaginario de la piratería, mientras que El tesoro de Sierra Madre traslada el conflicto a una explotación minera y a las consecuencias de la ambición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788492649228",
-        "isbn-9798623860002"
+        "isbn-9791387952853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee6b0f82ef2af8f0",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0a45b6a3ae8b71a0",
+  "origen": "chatgpt-web"
 }

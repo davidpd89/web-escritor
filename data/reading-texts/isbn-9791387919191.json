@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien sigue manhwas de acción desde los 12 años tiene aquí el segundo tomo de Jae-hwan. Tras el tutorial, el Caos y la fortaleza de la Gorgona convierten el avance en una duda sobre lo humano.",
+      "texto": "Para lectores desde 12 años que siguen el manhwa tras el tutorial inicial. Jae-hwan avanza por el Caos con Mino y llega a la fortaleza de la Gorgona preguntándose qué significa ser humano allí.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación parte de 12 años, con 280 páginas y 543 g en tapa blanda. Seres extraños e inquietantes y una fortaleza hostil marcan el tono, más de extrañeza que de gore descrito.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina combates y exploración de un mundo extraño junto a Mino. El conflicto deja de ser solo sobrevivir cuando las respuestas sobre ese lugar cuestionan qué significa ser humano.",
+      "texto": "Completado el tutorial, el viaje deja de ser aprendizaje de reglas y pasa a respuestas incómodas. Mino acompaña, pero la pregunta central en la Gorgona es de identidad, no solo de combate.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest Emblem of Roto II también sigue a un joven que viaja con aliados buscando respuestas. Allí pesan la pérdida y la memoria; aquí el tutorial superado abre un Caos más inquietante y filosófico.",
+      "texto": "The World After the Fall nº 05 lleva el ascenso de Jae-hwan a combates que deciden un mundo al borde del caos. Dragon Quest Emblem of Roto II nº 02 sigue a Aros sin recuerdos; aquí el héroe sí recuerda y duda de su humanidad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388102394",
         "isbn-9791388545146"
       ]
     }
@@ -33,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "32eae23681b73799",
+  "fuente_hash": "8926c5f0fb934e0b",
   "origen": "meta-web"
 }

@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Una herencia en juego: Contiene: Una herencia en juego | El legado Hawthorne | La jugada final | Los hermanos Hawthorne (Best Seller | Ficción), de Jennifer Lynn Barnes, reúne cuatro títulos en Tapa blanda y encaja con quien busca Romance, Misterio y thriller y Narrativa juvenil en edición de Penguin Bolsillo. No encaja con quien quiere un único volumen suelto o con quien no disfruta de tramas juveniles con misterio y romance.",
+      "texto": "Interesa a lectores desde 12 años que quieren la serie completa en estuche. Cuatro títulos siguen a Avery, heredera inesperada, entre acertijos, secretos familiares y romance.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde 12 años, aunque incluye peligro mortal, apuestas millonarias, secretos familiares y romance juvenil. La mansión concentra códigos, parientes hostiles y presión por conservar fortuna, elementos a valorar si se busca lectura sin tensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Avery hereda fortuna de Tobias Hawthorne y convive con parientes que quieren recuperarla. Grayson y Jameson protagonizan además problemas familiares e infiltración en apuestas londinenses.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El legado Hawthorne (Una herencia en juego 2) (Best Seller | Ficción), de Jennifer Lynn Barnes, comparte autora y sigue la misma historia de misterio con romance para lector juvenil, pero allí es una sola entrega y aquí vienen cuatro. Comparado con La jugada final (Una herencia en juego 3) (Best Seller | Ficción), de Jennifer Lynn Barnes, mantiene tono, público y autoría, con la diferencia de que el estuche permite leer la saga sin comprar volumen a volumen.",
+      "texto": "Una herencia en juego abre la serie con Avery llegando a la mansión. El legado Hawthorne continúa pistas y desconfianza; el estuche reúne también La jugada final y Los hermanos Hawthorne.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387652500",
+        "isbn-9791387652517",
         "isbn-9791387871390",
-        "isbn-9791387652517"
+        "isbn-9791387652524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1627ab32f309834f",
+  "encargo": 2,
+  "fuente_hash": "67f56abecd4ffd5d",
   "origen": "meta-web"
 }

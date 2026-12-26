@@ -1,46 +1,38 @@
 {
   "id": "isbn-9791387745349",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Milton firma Poesía lírica: 1304 en Visor Libros, con el número 1304 incorporado al título. La editorial lo incluye en poesía, y la precisión lírica delimita el tipo de poesía anunciado.",
+      "texto": "Los sonetos y poemas breves de John Milton permiten conocer una faceta distinta del autor de El Paraíso perdido. Interesa a lectores de poesía inglesa barroca y literatura humanista. La antología reúne composiciones religiosas, elegíacas y de inspiración clásica relacionadas con sus convicciones y su contexto histórico.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La selección incluye sonetos escritos por Milton en inglés e italiano, junto con Lícidas y el díptico formado por L'Allegro e Il Penseroso. Los poemas relacionan experiencias biográficas con creencias religiosas y referencias grecolatinas. Su lectura permite observar cómo el pensamiento del autor se expresa en formas líricas diferentes de su gran epopeya.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Visor Libros edita a John Milton en castellano el 29 de abril de 2026, en tapa blanda de 160 páginas, ISBN 9791387745349. Poesía lírica: 1304 registra únicamente tapa blanda. El volumen 1304 se ofrece, según ese registro, en ese impreso de 160 páginas.",
-      "evidencias": [
-        "editorial",
-        "autores",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "isbn13",
-        "titulo",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Mares y halagos: Variaciones poéticas: 1301, de Carmen Verde Arocha, comparte numeración cercana, 1301 frente a 1304. Poesía lírica: 1304 se distingue por la autoría de John Milton.",
+      "texto": "El Paraíso perdido desarrolla una epopeya cristiana sobre la rebelión de Satán y la caída humana, mientras Poesía lírica reúne sonetos, elegías y otras composiciones breves. Ambas obras comparten el pensamiento religioso de Milton. Historia del corazón también utiliza la poesía para explorar la condición humana, pero desde una sensibilidad contemporánea.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387745318"
+        "isbn-9788491813941",
+        "isbn-9791399043624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec4546401d2bdc48",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f86e7d69bf482935",
+  "origen": "copilot-web"
 }

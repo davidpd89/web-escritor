@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Caravias Aguilar firma Fantasía y leyenda, un volumen de 264 páginas vinculado a aventuras y relatos. Quien busca fantasía en piezas de relato, más que una saga numerada, tiene aquí esa referencia.",
+      "texto": "La reunión de dos novelas breves interesa a lectores de fantasía alegórica y relatos construidos alrededor de leyendas. Sueño de realidad altera la percepción temporal para cuestionar la existencia cotidiana. Los ecos del miedo explora el origen de la reputación maldita de un pueblo mediante explicaciones legendarias.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La primera novela utiliza una realidad distorsionada para representar el absurdo de la vida diaria. La segunda investiga por qué el nombre de La Mamola despierta temor y rechazo. Ambas desarrollan conflictos relacionados con la incertidumbre y recurren a lo fantástico cuando las explicaciones racionales resultan insuficientes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Avant Editorial publica Fantasía y leyenda en tapa blanda, con 264 páginas en castellano. No aparecen Kindle ni audiolibro entre sus formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "SIZIGIA: El renacer de la leyenda: 1, de Tamara Allegue, también pone la leyenda en el centro del título. Fantasía y leyenda no se anuncia como entrega numerada, mientras que SIZIGIA: El renacer de la leyenda: 1 sí lleva ese número.",
+      "texto": "La hija del emperador también se interesa por las creencias y los conflictos de una sociedad, pero los sitúa en un contexto histórico protagonizado por Juana de Austria. Fantasía y leyenda abandona esa reconstrucción para explorar una realidad temporalmente alterada y el miedo asociado a un lugar considerado maldito.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399318111"
+        "isbn-9791388206078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ac6a12c9a4af094",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "420c8c25415872cd",
+  "origen": "copilot-web"
 }

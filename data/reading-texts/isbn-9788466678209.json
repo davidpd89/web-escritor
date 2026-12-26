@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica con crímenes en el Monasterio de Piedra, de 560 páginas. Quien no disfrute de la intriga histórica ni de la ambientación de época encontrará aquí poco que le retenga.",
+      "texto": "Atrae a lectores de misterio histórico que disfrutan con pesquisas en entornos cerrados. Alberto Caliani sitúa la trama en 560 páginas publicadas por Ediciones B, con nº 32 en Historia del siglo de oro y de la edad moderna temprana en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 560 páginas aguantan mejor la relectura y el regalo; en Kindle se lleva entero en el móvil y evita cargar un volumen pesado.",
+      "modulo": "encaje_documentado",
+      "texto": "La reaparición de Daniela, dada por muerta cuatro años atrás en Nuévalos, abre un cerco de raptos y campanas. Dino D’Angelis y Charlène Dubois chocan contra el miedo local mientras desenredan intereses ocultos en torno al Monasterio de Piedra. Alcanzó el nº 64 en Thrillers históricos en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con El puño del emperador (Best Seller | Ficción), de Alberto Caliani. Ambos son novelas históricas de Alberto Caliani, pero Siempre vienen de noche: Los crímenes del Monasterio de Piedra (Histórica) se centra en crímenes en un monasterio y el otro en el puño del emperador.",
+      "texto": "El puño del emperador comparte el cruce entre investigación y época de Alberto Caliani, pero traslada la tensión a la frontera del Danubio en el siglo II. La catedral de los muertos mantiene el terror histórico, sin la pareja enviada por Carlos V.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788413147833"
+        "isbn-9788413147833",
+        "isbn-9791388015830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3b478e168c651d2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "102039627029c57a",
+  "origen": "gemini-web"
 }

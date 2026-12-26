@@ -4,47 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes desean comenzar Harry Potter desde el principio o completar su lectura disponen de la serie íntegra en este estuche. La recopilación comprende desde Harry Potter y la piedra filosofal hasta Harry Potter y las Reliquias de la Muerte.",
+      "texto": "Interesa a lectores desde 9 años que quieren saga completa de Harry Potter en un solo estuche. Incluye siete títulos, desde piedra filosofal hasta Reliquias de la Muerte, en bolsillo.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación parte de 9 años para conjunto completo, aunque lectura seguida atraviesa siete novelas de extensión creciente. Estuche tipo baúl pesa como objeto de regalo y colección doméstica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La colección reúne siete novelas de fantasía pertenecientes al mismo universo narrativo creado por J.K. Rowling. Entre los volúmenes incluidos figuran Harry Potter y el cáliz de fuego y Harry Potter y la Orden del Fénix, además de las entregas iniciales y finales.",
+      "texto": "Serie completa en orden para leer formación mágica sin buscar volúmenes sueltos. Cámara secreta, prisionero de Azkaban, cáliz de fuego, Orden del Fénix y misterio del príncipe quedan entre inicio y cierre.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta las novelas en castellano dentro de un estuche con forma de baúl. Los ejemplares tienen formato de bolsillo y pertenecen a la colección cuyas portadas están ilustradas por Jonny Duddle, concebida en este estuche como regalo navideño.",
+      "texto": "Estuche Envío especial - Correo por Lechuza en forma de baúl, edición bolsillo Penguin con portada ilustrada por Jonny Duddle según título. Traducciones de Alicia Dellepiane Rawson, Adolfo Muñoz García, Nieves Martín Azofra y Gemma Rovira Ortega.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "idioma",
         "titulo",
+        "edicion",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas comparte la presentación en estuche y el ilustrador de las portadas. La diferencia está en su alcance: aquel reúne las entregas iniciales y este contiene la saga completa.",
+      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) contiene solo tres primeras novelas. Estuche de lujo Harry Potter se orienta a casa Gryffindor con mapas; este reúne siete títulos completos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418796487",
         "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37fecd60bcfbec75",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "956cc82ae10affb1",
+  "origen": "meta-web"
 }

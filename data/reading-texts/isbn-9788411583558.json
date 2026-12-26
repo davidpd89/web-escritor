@@ -4,50 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan un libro de cartón de 16 páginas con peluche incluido, que la editorial incluye en fantasía e infantil. No encaja con quien busca novela o libro sin objeto añadido, porque el pack está pensado como conjunto de lectura y juego.",
+      "texto": "De 0 a 5 años, gato juguetón Minino prepara pastel para compartir en pack regalo para lectores bebés e infantiles con peluche. Libro con mecanismos móviles invita a acompañarlo mirando mundo con curiosidad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de cartón de Combel Editorial para mirar y nombrar, con el peluche a mano para acompañar la escena del pastel. Con 16 páginas, permite sesiones cortas y el formato resiste el uso repetido.",
+      "texto": "Mover mecanismos móviles mientras se lee y jugar a ser pasteleros con peluche de Minino convierte cuento en actividad. Ilustraciones de Xavier Salomó Fisa acompañan pastel compartido.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura como libro de cartón y llega como pack con peluche, según el título Pack Minino y el pastel + peluche. Las 16 páginas en cartón hacen que sea manejable y duradero para lectura en regazo.",
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 5 años, tapa dura de 16 páginas en un pack de 24,5 por 30 centímetros y 421 gramos. El tamaño grande responde al regalo con peluche y a manos pequeñas que mueven mecanismos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Ticniks 3 Vampi: Volume 3, de Meritxell Martí Orriols, comparte autoría de Meritxell Martí Orriols y el público infantil, pero se diferencia en formato: aquel es volume 3 y este es un pack de cartón con peluche. Ambos están en infantil, pero este añade el componente de objeto para jugar mientras se lee.",
+      "texto": "Ticniks 4. Katúa también es de Meritxell Martí Orriols y tiene peluches que cobran vida, pero es cómic de aventuras y magia desde 5 años, en un barco con Tina y la abuela Enriqueta. Ticniks 3 Vampi lleva un murciélago peluche a un castillo de leyenda.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788411584142",
         "isbn-9788411583251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd3afa2677d9f0f7",
+  "encargo": 2,
+  "fuente_hash": "a91a688e87fb3cf1",
   "origen": "meta-web"
 }

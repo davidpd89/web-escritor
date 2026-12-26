@@ -3,31 +3,35 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Haru rompe casi una década de silencio: se recomienda a lectores de novela literaria pausada. Flavia Company entrelaza narraciones donde lo cotidiano toca lo eterno y lo íntimo se abre a lo universal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El regreso de la voz de Haru organiza una estructura de relatos entrelazados que relacionan experiencias íntimas con preguntas universales. La obra plantea que el valor de los acontecimientos reside también en sus efectos posteriores, más allá de las emociones inmediatas. El amor, la muerte y la continuidad de la existencia aparecen dentro de una narración de orientación reflexiva.",
+      "texto": "Una guía sin mapa convierte cada página en refugio y cada suceso en algo que leer por sus resultados. El conflicto no es una intriga externa, sino aceptar lo que acontece y su importancia verdadera.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llave también utiliza la transformación personal como eje, pero desarrolla esa búsqueda mediante una vuelta al mundo en solitario. Un corazón orgulloso presenta un conflicto más concreto: una escultora en los Estados Unidos de los años treinta debe afrontar una disyuntiva personal. Los nueve libros apuesta por una composición de narraciones donde Haru reflexiona sobre el tiempo y el significado de lo vivido.",
+      "texto": "La isla de la última verdad se anuncia desde secretos con los que se vive pero no se muere. Los nueve libros cambia el secreto por voz recuperada, tiempo, amor y literatura en narraciones encadenadas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410180949",
-        "isbn-9789992083130"
+        "isbn-9788408318101"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e4c07539d88d1776",
-  "origen": "copilot-web"
+  "fuente_hash": "97656af07a23bfde",
+  "origen": "meta-web"
 }

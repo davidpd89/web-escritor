@@ -4,47 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maisy, su casa y su jardín ocupan el título de Lucy Cousins, con solo 3 páginas en Combel Editorial. La editorial lo incluye en infantil, y esa extensión lo aleja de un cuento con relato desarrollado. La fecha editorial es el 2 de febrero de 2026, en castellano.",
+      "texto": "Niños de 2 a 5 años que conocen a Maisy pueden montar a sus amigos y jugar en su casa y jardín. Hornear un pastel, trabajar fuera o bañarse se convierte en escenas para manipular, no solo para escuchar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "idioma",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Maisy y sus amigos vienen como personajes para montar dentro de la casa y el jardín. Se suma un librito de actividades, así que el juego alterna colocar figuras, hornear un pastel imaginario y cuidar el jardín.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Combel Editorial publica La casa y el jardín de Maisy, de Lucy Cousins, en tapa dura con 3 páginas. Es una edición en castellano con fecha editorial del 2 de febrero de 2026. Tapa blanda, Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Maisy se dirige a niños de 2 a 5 años con solo 3 páginas y un formato grande de montar. El tamaño y las piezas encajan con manos pequeñas que todavía no siguen un cuento largo seguido.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diez ardillitas anuncia diez ardillitas, una cantidad y unos animales concretos. La casa y el jardín de Maisy se limita a la casa y el jardín de Maisy en 3 páginas, sin conteo de ardillitas.",
+      "texto": "El pequeño triceratops también trae piezas pretroqueladas para montar una historia, pero con dinosaurios y un cuento. La casa y el jardín de Maisy cambia el escenario prehistórico por pastel, baño y jardín doméstico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411583534"
+        "isbn-9791370342234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c8052b84d0bfbc5",
+  "encargo": 2,
+  "fuente_hash": "260122c2cc7e02a7",
   "origen": "meta-web"
 }

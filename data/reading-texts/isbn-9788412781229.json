@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de narrativa contemporánea que prefieren novelas de cierta extensión, con 388 páginas. Quien busque relatos breves o fantasía juvenil encontrará aquí otra clase de lectura.",
+      "texto": "Interesa a lectores de comunidades rurales perseguidas y memoria asturiana. Martín, periodista madrileño, vive seis meses en braña estudiando vaqueiros de alzada y enfrentando fantasmas.",
       "evidencias": [
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Letra R es en tapa blanda y suma 388 páginas de narrativa contemporánea en castellano. El papel permite leer Donde vaya la vaca blanca por tramos y prestarlo, aunque su extensión hace que pese más en la bolsa que una novela corta y no consta en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Familia vaqueira enseña forma de vida y paralelismos con lucha de Martín lo vuelven uno más. Descubrimiento y aceptación defienden costumbres frente a olvido, con momentos de principios del siglo XX.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cementerio de la tierra ajena comparte autoría con Donde vaya la vaca blanca, porque ambos son de Ricardo Pérez García. La diferencia inmediata está en el título y en el asunto que cada uno anuncia.",
+      "texto": "El cementerio de la tierra ajena vuelve a Asturias con Hamid en 1934 y guerra. Donde vaya la vaca blanca entra por braña y vaqueiros, frente a tiempo que queda en La vida al final.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399181500"
+        "isbn-9791399181500",
+        "isbn-9788433949356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f14d6271559fa59",
+  "encargo": 2,
+  "fuente_hash": "8d7b63a75354a8fb",
   "origen": "meta-web"
 }

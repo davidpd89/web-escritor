@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en la novela histórica y en el misterio y thriller. Quien busque una novela sin dibujos puede no encontrar aquí lo que busca.",
+      "texto": "En viñetas de Gregorio Muro Harriet y Carlos Varela, quien sigue crímenes históricos puede entrar en Gallarta en 1898. Pablo Sáenz investiga al Carbonero desde el Hospital Minero de Triano. Jacinta, hija de Gonzalo Urízar, se une en 112 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Harriet Ediciones en castellano solo se ofrece en tapa dura, con 112 páginas. La cubierta rígida protege las páginas dibujadas y hace que el ejemplar aguante bien la relectura y el regalo. Por su extensión breve, se puede leer en una o dos sesiones y volver con facilidad a las viñetas clave.",
+      "modulo": "encaje_documentado",
+      "texto": "Una niña en saco de carbón y la desaparición de Lina, de cuatro años, marcan a Niko, Pablito y su hermana. Quince años después, la obsesión por el Carbonero choca con la atracción por Jacinta. Minas, hospital y culpa familiar sostienen la investigación.",
       "evidencias": [
-        "editorial",
-        "idioma",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo), de Xavier Dorison, Thimothee Montaigne, Toda la sangre sabe a hierro comparte el relato histórico en cómic. Se diferencia en la autoría y en la extensión: aquí firman Gregorio Muro Harriet y Carlos Varela en 112 páginas.",
+      "texto": "From Hell Edición a color trae de vuelta a Jack en novela gráfica de Alan Moore y Eddie Campbell. Toda la sangre sabe a hierro busca al Carbonero entre Gallarta, Portugalete y Triano. Un asesino conocido frente a otro apodado por sacos de carbón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467981971"
+        "isbn-9788413422978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bbfcdbb29024b43",
+  "encargo": 2,
+  "fuente_hash": "88ccc10d28347229",
   "origen": "meta-web"
 }

@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 5 años, Oriol Garcia Molsosa presenta un álbum ilustrado sobre objetos mágicos de los cuentos clásicos. Madame Blablá y su catálogo ponen el humor y la fantasía en primer plano.",
+      "texto": "A partir de 4 años, los niños que reconocen objetos de los cuentos tradicionales pueden disfrutar del catálogo de Madame Blablá. Cada doble página presenta un artículo mágico con instrucciones, recomendaciones comerciales y opiniones de personajes conocidos. El humor procede de tratar esos elementos fantásticos como productos de una tienda.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "48 páginas en tapa dura forman el álbum ilustrado de Combel Editorial sobre Madame Blablá. Está en castellano, con publicación editorial el 1 de septiembre de 2026. Tapa dura es el único formato disponible, pensado para lectores a partir de 5 años.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 4 años, las 48 páginas ilustradas de Madame Blablá se organizan en entradas independientes dedicadas a objetos de cuentos. El esquema de descripción, uso y valoración se repite en cada doble página. Esta estructura permite detenerse en referencias conocidas y explorar el álbum sin seguir una historia continua.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "San Jorge y el dragón. Un gran día: Volume 2 comparte autor, Oriol Garcia Molsosa, pero se centra en San Jorge y el dragón y es Volume 2. Superpatata: El origen de Superpatata (Mamut 6+) también usa humor infantil, aunque marca Mamut 6+.",
+      "texto": "El maravilloso catálogo de Madame Blablá comparte con San Jorge y el dragón la recuperación de elementos de relatos tradicionales. San Jorge y el dragón presenta una leyenda mediante escenas desplegables; Madame Blablá reúne objetos de varios cuentos y los transforma en artículos comerciales. La lectura pasa de seguir una aventura a reconocer referencias mediante descripciones humorísticas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411583510",
-        "isbn-9788415051251"
+        "isbn-9788411583510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f65169f4ce4ce73",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9fe92782bc12fafc",
+  "origen": "copilot-web"
 }

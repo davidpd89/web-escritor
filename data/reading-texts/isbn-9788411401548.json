@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie hasta el nº 21 y quiere mantener la numeración completa. Dragon Ball Super nº 21 (Manga Shonen), de Akira Toriyama, Toyotarô, con 192 páginas, no encaja con quien busque lectura sin continuidad previa.",
+      "texto": "Desde los 8 años, este tomo puede interesar a lectores de manga que disfruten resolviendo misterios junto a sus héroes. La investigación de Trunks sobre un disco y las maniobras de un doctor desconocido aportan intriga a la aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ofrece 192 páginas de Planeta Cómic para guardar junto al resto de la saga. En Kindle esas 192 páginas se llevan en el móvil y dejan ampliar viñetas para ver detalles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 8 años en adelante. El peligro surge de los planes de un doctor que utiliza a un alumno para recuperar un objeto y de los indicios de que el ejército Red Ribbon podría estar preparando nuevas acciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El contenido de un disco despierta el interés de Trunks después de los acontecimientos del monte Butterfly. La intervención del alumno Beta en los planes de un doctor misterioso introduce una disputa por la información y una posible conexión con el ejército Red Ribbon.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Dragon Ball Super nº 02: 2 (Manga Shonen), de los mismos autores, Dragon Ball Super nº 21 (Manga Shonen) es un tomo mucho más avanzado de la misma colección. Ambos son manga shonen en tapa blanda y comparten autores Akira Toriyama, Toyotarô.",
+      "texto": "Dragon Ball Super nº 22 continúa la intriga relacionada con el ejército Red Ribbon al presentar sus planes de conquista mundial. Dragon Ball Super nº 23 desplaza el interés hacia Cell Max, mientras que el tomo 21 concede mayor importancia al misterio del disco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491468295"
+        "isbn-9788411618502",
+        "isbn-9791387780746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c53acb2d0e85b36",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cd60477ec2548c72",
+  "origen": "chatgpt-web"
 }

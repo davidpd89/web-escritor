@@ -4,57 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca clásicos de Benito Pérez Galdós y novela histórica extensa para leer con tiempo. No encaja con quien quiere una lectura breve o actual, porque este volumen reúne 1416 páginas de la Cuarta serie en tapa dura.",
+      "texto": "Cuarta serie de los Episodios nacionales entre 1847 y 1868. Benito Pérez Galdós recorre desde Las tormentas del 48 hasta el exilio borbónico con el marqués de Beramendi como testigo. Conviene a lectores dispuestos a afrontar un bloque de 1416 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La fusión entre nobleza y burguesía enriquecida convive con guerras exteriores, conspiraciones y crisis cortesanas. El conflicto histórico funciona como espejo de la España posterior al desastre del 98. Encaja si se busca crónica política densa y polifónica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Episodios nacionales. Cuarta serie: La era Isabelina. Edición de Dolores Troncoso. Introducción de Carmen Luna Sellés: 1157 (Áncora & Delfín) en tapa dura de Ediciones Destino con 1416 páginas y fecha 2009-06-09",
+      "texto": "Tomo en tapa dura de Ediciones Destino publicado el 9 de junio de 2009 con 1830 gramos. Incorpora edición de Dolores Troncoso e introducción de Carmen Luna Sellés dentro de Áncora & Delfín. Reúne en un solo volumen toda la etapa isabelina.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
+        "editorial",
         "fecha_publicacion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura según formatos disponibles. Sus 1416 páginas en tapa dura resisten mejor el peso y la consulta continuada de la Cuarta serie. Al ser un volumen único de gran extensión, la encuadernación rígida facilita tenerlo abierto sobre mesa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "medidas_y_peso",
         "titulo",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Trafalgar: Episodios nacionales (Colección Milano - Novela), de Benito Pérez Galdós, comparte autor y pertenencia a Episodios Nacionales, pero este volumen corresponde a la Cuarta serie: La era Isabelina con 1416 páginas. El lector que viene de Trafalgar encuentra aquí la misma autoría con otra etapa histórica y un tomo unitario en tapa dura de Ediciones Destino",
+      "texto": "Frente a Trafalgar, centrada en un episodio bélico fundacional, este ciclo abarca dos décadas de mutaciones institucionales y bolsas. Con Episodios Nacionales comparte la ambición de friso nacional, pero desplaza el eje hacia la sátira de la corte isabelina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491819622",
+        "isbn-9788420693712",
         "isbn-9791388282188",
-        "isbn-9788420693712"
+        "isbn-9788491819622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13e4877fd43dd693",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d32642f3d26ebd6b",
+  "origen": "gemini-web"
 }

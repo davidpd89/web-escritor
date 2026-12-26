@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance de Anna Todd que ya conocen la Serie After. El título lo identifica como Serie After, 0, y no encaja con quien busca una novela breve, porque tiene 480 páginas.",
+      "texto": "Antes de ella retrocede al periodo de Hardin anterior a su relación con Tessa dentro de la serie After. Interesa a lectores que ya conocen a la pareja y quieren comprender mejor el pasado emocional de él. La historia parte de su sensación de vacío antes de encontrar una relación que modifica su experiencia afectiva.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee en papel como libro de bolsillo de 480 páginas. En Kindle se lleva en el móvil y evita cargar el volumen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, esta entrega de After presenta una historia sentimental vinculada al malestar emocional de Hardin. Su pasado se describe mediante la ausencia de felicidad y la importancia que adquiere posteriormente Tessa. La dependencia afectiva sugerida por ese planteamiento puede resultar delicada para lectores que estén explorando sus primeras relaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hardin aparece definido por una etapa de insatisfacción anterior a conocer a Tessa. La novela funciona como complemento de la serie After al retroceder respecto a la relación central. Su premisa permite examinar el contraste entre la vida emocional previa del personaje y la importancia que atribuye después al vínculo amoroso.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con After. Almas perdidas (Serie After 3), de Anna Todd, por compartir serie y autora. Se diferencia de After. En mil pedazos: Serie After, 2 (Bestseller) por el número que muestra cada título.",
+      "texto": "After. En mil pedazos presenta una crisis de confianza cuando la relación de Tessa y Hardin ya está establecida. Antes de ella retrocede al pasado de Hardin y aporta contexto sobre su situación emocional previa. After. Almas perdidas continúa los conflictos de la pareja con nuevas revelaciones familiares, mientras esta entrega se concentra en sus antecedentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408135678",
-        "isbn-9788408187073"
+        "isbn-9788408187073",
+        "isbn-9788408320128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04e5ca75ae708370",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2e0a2b7d8a29f126",
+  "origen": "copilot-web"
 }

@@ -1,44 +1,39 @@
 {
   "id": "isbn-9791388536144",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cartas que nunca envié pertenece a la poesía y utiliza la correspondencia no enviada como motivo literario. La obra de A. F. Ramírez interesa a lectores atraídos por la expresión poética de las palabras que permanecen sin comunicar.",
+      "texto": "Se recomienda a lectores de poesía de amor y sanación. A. F. Ramírez reúne en 126 páginas historias, sentimientos, lágrimas y risas para salir con la cabeza alta y no arrepentirse de un instante feliz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las cartas que nunca envié tiene 126 páginas en tapa blanda. Talón de Aquiles publica el volumen en castellano con el ISBN 9791388536144.",
+      "modulo": "encaje_documentado",
+      "texto": "Cartas nunca enviadas acumulan muchas historias y sensaciones hasta afirmar que pasar por encima no será fácil. Aprender a sanar y vivir con consecuencias convive con creer que el amor verdadero existe en diferentes formas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, comparte con Las cartas que nunca envié el uso de una forma de escritura personal como referencia poética. La diferencia está en la imagen central: Miguel Ángel Guinea Cabrera recurre a una bitácora vinculada a un instante, mientras que A. F. Ramírez utiliza cartas que nunca llegaron a enviarse.",
+      "texto": "Con todo tu corazón reúne veintisiete cartas de sensibilidad compartida. Cosas por decir(nos) expresa amor, desamor y superación desde la adolescencia, sin el marco de misivas retenidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387650452"
+        "isbn-9791387951665",
+        "isbn-9791387930134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7497f981cc0476d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "44844c0ecd7b15e1",
+  "origen": "meta-web"
 }

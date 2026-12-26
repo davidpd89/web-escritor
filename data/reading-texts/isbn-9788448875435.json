@@ -4,48 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños pequeños que siguen a Estofado y al lobo encuentran aquí un viaje imaginado a la Luna en cohete. Son 10 páginas de cartón de Steve Smallman, con telescopio, amigos y una aventura espacial breve.",
+      "texto": "Bebés y niños de 0 a 3 años que manipulan libros de cartón siguen a Estofado y el lobo mirando el espacio. Con su telescopio imaginan viajar en cohete hasta la Luna junto a sus amigos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Pequeñas manitas reúne en Beascoa el cartón con mecanismos de La ovejita va al espacio, fechado el 2027-02-11. Sus pestañas acompañan el trayecto de Estofado y el lobo hacia la Luna, no una historia larga de La ovejita que vino a cenar.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Beascoa lo presenta en cartón dentro de Pequeñas manitas, pensado para manos pequeñas. Las pestañas y los mecanismos acompañan el viaje de Estofado y el lobo hacia la Luna en solo 10 páginas.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "como_se_utiliza",
-      "texto": "Las pestañas y los mecanismos se manipulan mientras Estofado mira el espacio con su telescopio. El gesto acompaña el paso de observar la Luna a imaginar el vuelo en cohete con sus amigos.",
+      "texto": "Las pestañas y los mecanismos se mueven mientras Estofado y el lobo usan el telescopio e imaginan el cohete. Cada página de cartón invita a tocar, levantar y repetir la escena del viaje a la Luna.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 3 años, sus 10 páginas de cartón resultan manejables para manos pequeñas. El relato breve del telescopio y el cohete a la Luna se apoya en mecanismos que estimulan la manipulación.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ovejita y la casa encantada (La ovejita que vino a cenar. Libro de cartón con mecanismos) (Pequeñas manitas) comparte cartón con mecanismos y 10 páginas en su serie, pero cambia la Luna y el cohete por una casa encantada. El mono que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) presenta en cambio a Tortilla y a un monito que asusta al grupo.",
+      "texto": "La ovejita y la casa encantada cambia el BEEEEEE por el BUUUUUU en otro cartón con mecanismos. Aquí Estofado y el lobo miran por el telescopio y sueñan con volar en cohete hasta la Luna.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448873059",
-        "isbn-9788448874056"
+        "isbn-9788448873059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa02d3c9d37e91cd",
+  "encargo": 2,
+  "fuente_hash": "aad33b9c446c2b40",
   "origen": "meta-web"
 }

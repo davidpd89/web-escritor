@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Ovejero firma Bajo la luna negra (Narrativa), una novela contemporánea breve de Galaxia Gutenberg. Sus 176 páginas la sitúan lejos de las narraciones extensas de la misma colección Narrativa.",
+      "texto": "Relato largo de José Ovejero para lectores de narrativa social que prefieren la incomodidad progresiva al giro policial. Sus 176 páginas siguen a una familia de vacaciones en un pueblo costero.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Narrativa es la colección indicada en Bajo la luna negra (Narrativa), de José Ovejero, publicado por Galaxia Gutenberg en castellano. El ISBN 9791388019753 reúne 176 páginas en tapa blanda, con fecha 2026-09-02. Kindle y audiolibro no figuran para esta novela breve.",
+      "modulo": "encaje_documentado",
+      "texto": "Hace que el robo de un sombrero a un vagabundo desencadene una espiral de recelos y acoso hacia la casa alquilada. El conflicto expone grietas familiares y asimetrías sociales sin vuelta atrás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ama de casa (Narrativa), de Maria Roig, comparte colección Narrativa con Bajo la luna negra (Narrativa). José Ovejero titula desde una imagen nocturna, la luna negra, frente al ámbito doméstico que anuncia Maria Roig.",
+      "texto": "Comparte con Dime, niña bonita la tensión soterrada dentro del núcleo familiar, aunque aquí el catalizador es un encuentro callejero en veraneo. Frente a El niño pan, abandona la posguerra rural por una escena contemporánea de fricción social.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426424785"
+        "isbn-9791387605964",
+        "isbn-9788493868932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ec4552629a5e1ef",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6decbb796741ea09",
+  "origen": "gemini-web"
 }

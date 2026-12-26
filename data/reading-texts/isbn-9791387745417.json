@@ -1,46 +1,42 @@
 {
   "id": "isbn-9791387745417",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viaje hacia los huesos: 1311, de Pelayo Fueyo, es un libro de poesía de 62 páginas. El título lo identifica como el n.º 1311, dato útil para no confundirlo con otros volúmenes numerados. Su brevedad lo sitúa como una lectura poética corta y cerrada.",
+      "texto": "Poemario breve para lectores de lírica contemporánea inclinados a la introspección simbólica y el tono elegíaco. Pelayo Fueyo entrega 62 páginas en Visor Libros, nº 16853 en Poesía el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Visor Libros publica Viaje hacia los huesos: 1311, de Pelayo Fueyo, en tapa blanda de 62 páginas. La edición en castellano es del 2026-05-13 y el título lo identifica como el n.º 1311. Solo consta ese formato impreso para este libro de poesía de 62 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "El desplazamiento no busca un mapa exterior sino un sondeo interior sobre infancia, amor y finitud. Su tensión surge entre la vaguedad del inconsciente y la precisión del símbolo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Baluarte: 1303, de Elvira Sastre, lleva una numeración cercana a la de Pelayo Fueyo. Viaje hacia los huesos: 1311 se distingue por su imagen de los huesos frente al baluarte de Elvira Sastre.",
+      "texto": "A diferencia de Latitud cero, construida como travesía por Ecuador, aquí el trayecto es estrictamente mental. Con Los ojos tras la máscara comparte la meditación identitaria, pero condensa el viaje en 62 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387745332"
+        "isbn-9791388054419",
+        "isbn-9791388054471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1088b3b8fbc22e3d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ccde370fb8dc746f",
+  "origen": "gemini-web"
 }

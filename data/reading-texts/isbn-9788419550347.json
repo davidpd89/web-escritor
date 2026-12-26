@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Margaret Oliphant aparece en centellas con El retrato, identificado por el título como el n.º 19. La referencia editorial a aventuras, fantasía, novela juvenil y relatos convive con una extensión breve de 112 páginas.",
+      "texto": "El terror psicológico victoriano de El retrato interesa a lectores desde los 14 años que disfrutan de presencias sobrenaturales ambiguas. Margaret Oliphant utiliza una pintura familiar para alterar la percepción de Philip después de su regreso al hogar paterno. La amenaza se manifiesta mediante obsesión, influencia mental y una relación inquietante con los muertos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El n.º 19 de centellas, El retrato de Margaret Oliphant, tiene fecha editorial de 2026-04-08 en Aristas Martínez. Solo figura en tapa blanda en castellano, sin versión Kindle registrada. La extensión impresa es de 112 páginas, coherente con una entrega breve de la colección.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años y el relato desarrolla una perturbación psicológica progresiva. Philip experimenta una influencia obsesiva vinculada a un retrato que parece imponerle una voluntad ajena. La pérdida de confianza en la propia percepción y la presencia de la muerte crean una atmósfera inquietante sin depender de una amenaza física constante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Philip regresa a la casa de su padre después de una ausencia difícil y encuentra un retrato recuperado en circunstancias extrañas. La pintura comienza a ejercer una influencia que modifica su estado mental y su relación con el pasado familiar. El relato construye el miedo desde la incertidumbre sobre la conciencia y la posible persistencia de los muertos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Horrores invisibles: 13 (centellas), de Gertrude Barrows, comparte colección y numeración con El retrato: 19 (centellas). Cosechadora universal: 18 (centellas), de John Darnielle, queda numéricamente justo antes en la misma serie editorial.",
+      "texto": "Cartografía interior también relaciona una vivienda con la presencia de un familiar muerto, aunque incorpora el sonambulismo del protagonista. La casa de Maynard utiliza una construcción aislada y una antigua ejecución por brujería para crear una amenaza sobrenatural. El retrato concentra el miedo en una pintura que altera la conciencia de Philip dentro del hogar familiar.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419550187",
-        "isbn-9788419550323"
+        "isbn-9791399008678",
+        "isbn-9791399114041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fe74d1d077c9e5f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4a68326666e13fcc",
+  "origen": "copilot-web"
 }

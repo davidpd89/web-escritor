@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica de aventuras de Muneyuki Kaneshiro y Akeji Fujimura. El título lo identifica como el n.º 1, así que no encaja con quien quiera empezar por un volumen posterior.",
+      "texto": "Inicio de cinco tomos en clave seinen para lectores de manga adulto en blanco y negro. Suma 224 páginas y 290 gramos en Milky Way Ediciones con sentido oriental y sobrecubierta. Encaja con quien prefiere una serie corta de autoría compartida por Muneyuki Kaneshiro y Akeji Fujimura.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso",
+        "editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Grashros, Vol. 1 forma un tomo de 224 páginas de Milky Way Ediciones para leer en papel y seguir el dibujo página a página. Al ser el volumen que identifica el título, el ejemplar físico facilita colocarlo antes de los siguientes en la estantería. Quien lea en transporte llevará un tomo ligero, pero sin alternativa en pantalla dentro de los formatos ofrecidos.",
+      "modulo": "encaje_documentado",
+      "texto": "Abre una crónica coral sobre un grupo humano en cinco volúmenes encuadernados en rústica. El interés reside en el arranque de la serie con cubiertas y sobrecubiertas en edición oriental.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con As the Gods will 1 (Shônen): Universo Manga, de Muneyuki Kaneshiro y Akeji Fujimura, por compartir autores y formato de cómic. Se diferencia por el título de la serie, Grashros, Vol. 1 frente a aquella otra cabecera.",
+      "texto": "Comparte autoría con As the Gods will 1, pero abandona el torneo escolar sobrenatural por un planteamiento adulto de cinco entregas. Frente a Blue Lock nº 30, prescinde del deporte competitivo para abrir un arco distinto.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410305717"
+        "isbn-9791387921675",
+        "isbn-9788410305717",
+        "isbn-9791387962005",
+        "isbn-9788419686480",
+        "isbn-9788419686497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99a2e2e8ae987c68",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9770b6d0e2fae02e",
+  "origen": "gemini-web"
 }

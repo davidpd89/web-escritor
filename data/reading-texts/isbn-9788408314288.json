@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carissa Broadbent firma El pájaro y el corazón de piedra (Edición Deluxe): 3, fantasía con romance; el título lo identifica como el n.º 3. Quien empiece la serie o evite el romance en fantasía no entra por aquí.",
+      "texto": "El tercer libro de Reinos de Nyaxia interesa a lectores que siguen la fantasía vampírica de Carissa Broadbent. Desde los 16 años, plantea un descenso al inframundo protagonizado por Mische y Asar. La misión de resucitar al dios de la muerte enfrenta la fe de Mische con sus sentimientos hacia quien la ha salvado.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "600 páginas en tapa dura de El pájaro y el corazón de piedra (Edición Deluxe): 3 apuntan a conservar la serie de Carissa Broadbent en estantería y a regalar el tomo. No hay tapa blanda ni Kindle entre los formatos disponibles, así que leerlo fuera de casa implica cargar un volumen grueso. En casa, la tapa dura protege mejor una relectura larga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años por una historia con violencia sobrenatural, condenas a muerte y amenazas constantes. Mische ha sufrido una transformación forzosa en vampira y debe afrontar experiencias traumáticas. El conflicto incluye una relación romántica prohibida, traición y decisiones relacionadas con la fe y la supervivencia.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mische recibe dos oportunidades incompatibles para salvarse: ayudar a Asar a devolver la vida al dios de la muerte o traicionarlo por orden del dios del sol. El viaje al inframundo incorpora criaturas peligrosas y pruebas sobrenaturales. La atracción entre ambos convierte la misión en un conflicto entre obediencia religiosa, deseo y redención.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las cenizas y el rey maldito (Edición Deluxe): 2, de Carissa Broadbent, es el volumen anterior según su título. La serpiente y las alas de la noche (Edición Deluxe): 1 abre la secuencia que este n.º 3 continúa.",
+      "texto": "La serpiente y las alas de la noche inicia Reinos de Nyaxia con un torneo vampírico y una alianza romántica entre adversarios. Las cenizas y el rey maldito continúa esa línea narrativa. El pájaro y el corazón de piedra cambia el escenario por el inframundo y sitúa el conflicto sentimental entre Mische, Asar y sus dioses.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408292487",
         "isbn-9788408303633",
-        "isbn-9788408323594"
+        "isbn-9788408292487",
+        "isbn-9788408331490",
+        "isbn-9788408323594",
+        "isbn-9788408323587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e08bc2cb406c6c4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "80568267d805db0e",
+  "origen": "copilot-web"
 }

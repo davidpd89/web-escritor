@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermione Granger da título a Pocket Potters - Hermione Granger (Harry Potter), de J.K. Rowling. Con 32 páginas, se lee como pieza breve de Pocket Potters dedicada a Hermione Granger.",
+      "texto": "Lectores de 7 a 8 años atraídos por Hermione Granger entran por preguntas breves y dibujos. La miniguía trata su asignatura favorita, su amistad con Ron y Harry y el olor de un trol de montaña.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "32 páginas en tapa dura forman Pocket Potters - Hermione Granger (Harry Potter) en Salamandra. La fecha 2025-09-05 identifica esta edición breve de Pocket Potters.",
+      "modulo": "edad_y_formato",
+      "texto": "Son 32 páginas en tapa dura, con poco texto e ilustración a todo color. Hechizos, pociones, encantamientos y puntos para Gryffindor se presentan en formato coleccionable para primeros lectores.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters - Luna Lovegood (Harry Potter) pertenece a la misma serie Pocket Potters dentro de Harry Potter. Aquí el centro es Hermione Granger, mientras que el título afín nombra a Luna Lovegood.",
+      "texto": "Pocket Potters - Harry Potter comparte serie, edad y brevedad de miniguía. Hermione se define por asignaturas, pociones y puntos para Gryffindor; Harry, por quidditch y el mapa del merodeador.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419868442",
         "isbn-9788419868435",
-        "isbn-9788419868855",
         "isbn-9788419868862",
-        "isbn-9788419868602",
-        "isbn-9788419868596"
+        "isbn-9788419868855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbcd641dd7442c80",
+  "encargo": 2,
+  "fuente_hash": "6d1f000edfc46b4c",
   "origen": "meta-web"
 }

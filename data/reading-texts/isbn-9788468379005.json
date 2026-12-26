@@ -4,15 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Formato guante de 6 páginas, recomendado para adultos que inician a bebés en la narración oral mediante figuras de tela. Cada dedo representa a un integrante de la familia Conejito.",
+      "texto": "Interesa a familias con bebés de 0 a 3 años que quieren representar una historia con la mano. Cada dedo del guante de tela encarna a un personaje de la familia Conejito, con un texto sencillo para leer en voz alta. Las ilustraciones de Francesca Ferri acompañan esa pequeña función doméstica.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El guante de tela y sus 6 páginas encajan en ratos cortos de juego compartido con bebés de 0 a 3 años. Cada personaje de la familia Conejito aparece en un dedo, así que leer es también mover la mano y poner voces. El texto sencillo deja espacio para repetir nombres y gestos.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte soporte de tela y brevedad con Pequeños peluches, aunque aquí concentra la escenificación en un núcleo familiar de conejos. Frente a ese título gemelo, reduce la variedad de animales en favor de un parentesco reconocible.",
+      "texto": "Pequeños peluches comparte guante de tela, títeres de dedo y texto sencillo para bebés. Allí cada dedo es un peluche suave sin parentesco entre ellos. En este título, en cambio, los personajes componen la familia Conejito y se presentan como grupo reconocible en la mano.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bf3932d0d9713dd6",
-  "origen": "gemini-web"
+  "fuente_hash": "78219d2f9e7be123",
+  "origen": "meta-web"
 }

@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa breve que siguen la serie indicada en el título como Antes de que se enfríe el café 2. Con 240 páginas, no encaja con quien busca empezar por el primer volumen o leer una novela larga.",
+      "texto": "Segunda novela de la serie de Toshikazu Kawaguchi para quienes desean volver a la mesa de Funikuri Funikura tras el primer título. Son 240 páginas centradas en cuatro clientes acompañados por Kazu.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda funciona como libro de bolsillo de 240 páginas para llevar a diario. En Kindle ocupa menos y permite continuar la serie en el móvil sin cargar el ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "Utiliza la breve ventana temporal del café para que personajes contradictorios encaren sus mayores remordimientos. El conflicto radica en aprender a perdonarse sin quedarse atrapado en lo que no ocurrió.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Antes de que se enfríe el café: 1 (Best Seller | Ficción), de Toshikazu Kawaguchi. Este volumen es el que el título identifica como el n.º 2, así que se diferencia por su lugar posterior en la serie.",
+      "texto": "Forma parte del lote recogido en Estuche Antes de que se enfríe el café, aunque aquí se lee como continuación autónoma de cuatro casos. Respecto a El primer café del día, conserva la atmósfera delicada pero se ancla más en el local original.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466392136",
+        "isbn-9788466379335",
         "isbn-9788466364041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "192e4d1789be0e55",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "774dc7cad204eb37",
+  "origen": "gemini-web"
 }

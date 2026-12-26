@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "París es el escenario nombrado y una influencer muerta, el suceso que anuncia Una influencer muerta en París. Blue Jeans lo publicó con Editorial Planeta el 10 de abril de 2024, en 528 páginas de enigma dirigido a adolescentes.",
+      "texto": "Interesa a lectores juveniles desde 14 años de fama en redes y crimen en gala. Cinco influencers optan a premio en París y Henar Berasategui aparece muerta en baño del teatro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta imprime Una influencer muerta en París en tapa blanda de 528 páginas. Kindle y audiolibro son las otras opciones registradas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con cadáver, manos con sangre, haters y salud mental. Rivalidad, fans obsesionados, dinero de marcas y presión por likes forman contenido delicado.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ana Leyton, tiktoker de diecinueve años y rival de Henar, es hallada junto al cuerpo. Representantes, marcas e intereses convierten premio de cosmética en sospecha entre candidatos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los crímenes de Chopin: 1 pone Chopin y un número de serie en el título, frente a París en Una influencer muerta en París. Ambos son de Blue Jeans; difieren en el referente que cada título anuncia.",
+      "texto": "La última vez que pienso en ti lleva influencers literarios y editoriales a desaparición en Barcelona. Una influencer muerta en París concentra rivalidad en gala de premio, teatro y cadáver inmediato.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408257417"
+        "isbn-9788408300915"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e162c168ec88ad5",
+  "encargo": 2,
+  "fuente_hash": "3a4a8f43efae726e",
   "origen": "meta-web"
 }

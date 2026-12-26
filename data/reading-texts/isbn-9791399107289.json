@@ -1,42 +1,40 @@
 {
   "id": "isbn-9791399107289",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1492 y el arte de navegar marcan el asunto histórico de Alberto Casas en Editorial Niebla. Son 124 páginas en castellano para un título incluido en historia.",
+      "texto": "La navegación de 1492 se interpreta dentro del desarrollo científico, técnico y cultural del Renacimiento. Interesa a lectores de historia de las exploraciones marítimas. Alberto Casas presenta la llegada europea a América como resultado de transformaciones acumuladas en los conocimientos, las artes y las ideas de aquella época.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "124 páginas en tapa blanda forman la edición de Editorial Niebla. Es el único formato disponible recogido.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La expansión marítima vinculada al descubrimiento de América se estudia como parte de un proceso histórico más amplio. El libro relaciona los avances técnicos y científicos con el pensamiento humanista y las transformaciones artísticas del Renacimiento. Su interpretación destaca la acumulación de conocimientos que precedió a los acontecimientos de 1492.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Brevísima Relación De La Destruición [Sic] De Las Indias comparte el horizonte de las Indias en el título. 1492. El arte de navegar se diferencia por anunciar el arte de navegar y la fecha 1492.",
+      "texto": "Américo Vespucio también revisa acontecimientos relacionados con la exploración europea del Nuevo Mundo, aunque se concentra en la atribución histórica de su nombre. Tarteso estudia otra cultura antigua de la Península Ibérica. 1492. El arte de navegar sitúa las expediciones marítimas dentro del desarrollo intelectual y técnico del Renacimiento.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021169068"
+        "isbn-9788417346508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "763e1c9b72944a88",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "afd9bb2305d692ad",
+  "origen": "copilot-web"
 }

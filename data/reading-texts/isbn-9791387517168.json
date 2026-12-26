@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Five Nights at Freddy's | Escalofríos de Fazbear 4 - Acércate más pertenece al terror juvenil y el título lo identifica como el n.º 4 de Escalofríos de Fazbear. Scott Cawthon, Elley Cooper, Kelly Parra y Andrea Waggener firman esta obra vinculada al universo Five Nights at Freddy's. Su clasificación incluye también los relatos.",
+      "texto": "A partir de 9 años, para lectores jóvenes familiarizados con el universo de Five Nights at Freddy's. Cuarto tomo de Escalofríos de Fazbear, firmado por Scott Cawthon, Elley Cooper, Kelly Parra y Andrea Waggener en 232 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Roca Infantil publica Five Nights at Freddy's | Escalofríos de Fazbear 4 - Acércate más en tapa dura y también ofrece una versión Kindle. La edición impresa tiene 232 páginas en castellano y está fechada el 2026-06-18. La diferencia entre las opciones disponibles es el soporte físico o digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El terror se apoya en divorcios, precariedad callejera y pérdidas familiares que refuerzan la amenaza sobrenatural. Roca Infantil lo publica en tapa dura y Kindle con un tono más sombrío que lúdico.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Five Nights at Freddy's | Escalofríos de Fazbear 3 - 1:35 es la comparación más directa por pertenecer a Escalofríos de Fazbear y compartir autores con Five Nights at Freddy's | Escalofríos de Fazbear 4 - Acércate más. Los títulos identifican ambas entregas con los números 3 y 4, respectivamente. Five Nights at Freddy's - Cuaderno de supervivencia, de Scott Cawthon, mantiene la referencia al mismo universo, pero se presenta como cuaderno en lugar de como entrega de Escalofríos de Fazbear.",
+      "modulo": "encaje_documentado",
+      "texto": "Tres relatos independientes siguen a Pete, Kasey y Samantha junto a Susie cuando el vacío atrae criaturas hostiles. Funciona como lectura episódica de sustos breves más que como novela continua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Escalofríos de Fazbear 3 - 1:35 mantiene la estructura antológica y el clima de sobresalto juvenil. Frente a Los ojos de plata, cambia la continuidad de novela gráfica por piezas cortas de desenlace seco.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419283887",
-        "isbn-9788419283207"
+        "isbn-9788419449733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26b2c0d19f2d8e5f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d0acc3aeea78b18e",
+  "origen": "gemini-web"
 }

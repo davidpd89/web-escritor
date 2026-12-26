@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "224 páginas en tapa dura de RBA Libros presentan El gran Gatsby (Clásicos de la literatura), de Francis Scott Fitzgerald, dentro de Clásicos de la literatura. La editorial lo incluye en clásicos y narrativa contemporánea, y consta también en Kindle y audiolibro. Su extensión contenida lo separa de ediciones especiales más voluminosas del mismo título.",
+      "texto": "Lectores de clásico breve que quieren años veinte contados por Nick Carraway. Jay Gatsby, millonario de pasado desconocido, persigue a Daisy Buchanan como sueño americano personificado. Traducción de Miguel Temprano en 224 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Retrato de Long Island en verano de 1922 donde riqueza, enigma y amor perseguido se miran desde Nick. Gatsby hecho a sí mismo encarna aspiración y vacío del sueño americano. La brevedad concentra brillo y huella generacional.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos selectos (Edhasa Literaria), de Francis Scott Fitzgerald, comparte autor en forma de relatos. El gran Gatsby (Clásicos de la literatura) es la novela en 224 páginas de RBA Libros.",
+      "texto": "Cuentos selectos amplía a Fitzgerald en relatos de ambición, fracaso y soledad seleccionados por Carlos Gamerro. Pack Pequeños Tesoros de la Literatura junta El Gran Gatsby con Noches blancas en obras breves. Aquí una sola novela sigue a Gatsby y Daisy.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435011914",
-        "isbn-9791388051050"
+        "isbn-9788418700248",
+        "isbn-9788435011914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea299d95aa643156",
+  "encargo": 2,
+  "fuente_hash": "451ee13763fd57bc",
   "origen": "meta-web"
 }

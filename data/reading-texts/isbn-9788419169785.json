@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para aulas o lectores que buscan la edición escolar del segundo Guardianes. Axlin trabaja en la biblioteca mientras Xein guarda secretos de la Guardia.",
+      "texto": "La segunda entrega de Guardianes de la Ciudadela interesa a quienes disfrutaron investigando criaturas junto a Axlin. El misterio adquiere una dimensión urbana y política cuando las pesquisas de la protagonista alcanzan a las familias aristocráticas.",
       "evidencias": [
-        "genero_amazon",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, resulta adecuada para adolescentes familiarizados con historias de amenazas sobrenaturales. La presencia de monstruos dentro de una ciudad aparentemente protegida introduce situaciones de peligro e incertidumbre que pueden inquietar a lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El centro es la distancia entre Axlin y Xein: ella recopila datos para su bestiario e investiga monstruos dentro de la Ciudadela, él calla por lealtad a la Guardia. Dex y las familias aristocráticas de la ciudad vieja añaden un conflicto social a ese silencio.",
+      "texto": "El ingreso de Xein en la Guardia convierte la confianza entre los protagonistas en uno de los conflictos centrales. Sus obligaciones le impiden compartir información con Axlin, de modo que la investigación fantástica convive con una relación marcada por secretos y sentimientos contradictorios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La misión de Rox (Guardianes de la Ciudadela 3) es la última entrega de la trilogía, con los destinos de los protagonistas entrelazados. Esta edición escolar se queda en el segundo volumen, entre la biblioteca de Axlin y los secretos de Xein.",
+      "texto": "El bestiario de Axlin introduce el mundo amenazado por criaturas que sirve de escenario a esta continuación. La misión de Rox completa la trilogía y prolonga las consecuencias de los descubrimientos que comprometen las relaciones entre sus protagonistas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387871611"
+        "isbn-9791387871611",
+        "isbn-9791387871598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "73cb53824a8c1f29",
-  "origen": "meta-web"
+  "fuente_hash": "12dca29ba9d50339",
+  "origen": "chatgpt-web"
 }

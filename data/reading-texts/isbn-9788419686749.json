@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores juveniles que buscan cómic de misterio y terror y ya conocen la serie. No encaja como primera lectura si se quiere empezar por el inicio, porque el título lo identifica como el n.º 7 de La secuela.",
+      "texto": "Séptimo tomo de diez en As the Gods Will: La secuela, pensado para coleccionistas que ya conocen el tablero de Yasuto Akashi. Suma 396 páginas en edición traducida por Marta Moya.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se vende en tapa blanda de Distrito Manga y es el más extenso de los citados aquí, con 396 páginas. Ese grosor lo hace más cómodo para leer en casa que para llevarlo a diario, y al ser La secuela 7 conviene guardarlo junto a los tomos previos de Muneyuki Kaneshiro y Akeji Fujimura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, por escenas de supervivencia sangrienta y traiciones en clave escolar. La falsa inocencia de los juegos agrava el impacto sobre lectores sensibles ante la amenaza de muerte. Exige tolerancia al suspense físico y moral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un desvío paralelo entrelaza a los ausentes con quienes resisten en el centro educativo. El conflicto mide hasta qué punto cede la ética cuando solo cabe un vencedor entre compañeros. Mantiene el cruce entre historia secundaria y ronda principal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con As the Gods will 4 (Shônen), de Muneyuki Kaneshiro y Akeji Fujimura. Ambos comparten autores y serie; la diferencia visible está en la numeración, ya que este es La secuela 7 según el título.",
+      "texto": "Continúa el bloque de As the Gods Will: La secuela 6, pero estira el margen de páginas hasta 396 en el tramo medio-alto. A diferencia de As the Gods Will: La secuela 2, no arranca la segunda etapa sino que administra su escalada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419290663"
+        "isbn-9788419290960",
+        "isbn-9788419819789",
+        "isbn-9788419686480",
+        "isbn-9788419686725",
+        "isbn-9788419819925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5543812cc63c4e75",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bb765a6b5814d01b",
+  "origen": "gemini-web"
 }

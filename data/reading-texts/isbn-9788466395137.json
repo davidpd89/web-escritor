@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte de Santiago Nasar interesa a lectores de ficción literaria que buscan comprender las causas de una tragedia cuyo desenlace conocen desde el principio. El conflicto nace de la decisión de los hermanos Vicario de vengar el honor de Ángela.",
+      "texto": "Desde los 15 años, convoca a lectores atraídos por la reconstrucción forense de un crimen ya conocido: los hermanos Vicario van tras Santiago Nasar para lavar el honor de Ángela. El relato juega con saltos temporales antes que con el suspenso de quién lo hizo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde 15 años, el eje gira en torno a un asesinato por venganza y a la violencia moral de un pueblo entero. La ambigüedad de los testigos y la crudeza del suceso piden cierta madurez lectora.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un acontecimiento histórico ocurrido en la tierra natal de Gabriel García Márquez sirve de base a esta novela. El narrador reconstruye los hechos mediante avances y retrocesos temporales que incluyen el destino posterior de los supervivientes.",
+      "texto": "Propone una novela breve de estructura fragmentada donde el desenlace se abre paso desde la primera línea. El conflicto enfrenta la memoria colectiva con las omisiones que permitieron la muerte.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA) permite comparar dos formas de escritura vinculadas a acontecimientos reales. La recopilación contiene cerca de doscientos artículos periodísticos, mientras que la historia de Santiago Nasar transforma un hecho histórico en una narración de ficción.",
+      "texto": "Frente a El general en su laberinto, sustituye el ocaso político de un prócer por el ajuste de cuentas en un núcleo local. Con En agosto nos vemos cambia el pulso de crónica fatalista hacia un regreso más íntimo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789588894256"
+        "isbn-9788439748533",
+        "isbn-9788466395076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56083ca2b75a6a73",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d635bafc7843b06a",
+  "origen": "gemini-web"
 }

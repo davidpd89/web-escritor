@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jugando con el azar: 4 (Docencia), de María Ángeles Medina Sánchez, se sitúa en la colección Docencia. El azar es el tema que anuncia el título, con el número 4 incorporado.",
+      "texto": "Pensado para estudiantes de primer curso de Estadística Aplicada y Ciencia de los Datos Aplicada, vinculado a Azar y Probabilidad. María Ángeles Medina Sánchez firma 205 páginas en Ediciones Complutense. Tapa blanda de base docente.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "205 páginas en tapa blanda forman Jugando con el azar: 4 (Docencia), de María Ángeles Medina Sánchez. Ediciones Complutense ofrece solo esa presentación en castellano para su título sobre el azar.",
+      "modulo": "contenido_y_uso",
+      "texto": "Recorre fundamentos de probabilidad, variables unidimensionales, distribuciones discretas y continuas y variables bidimensionales. Incorpora teoría, ejemplos, ejercicios resueltos y propuestos, más un formulario de autoevaluación. Funciona como libro de estudio y repaso.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cata de alimentos en hostelería (Hostelería y Turismo), de Rafael Medina Moreno, también lleva una colección entre paréntesis. Cambia el campo por completo: hostelería y turismo frente al azar de María Ángeles Medina Sánchez.",
+      "texto": "Con Estadística aplicada a las ciencias sociales. Ejercicios resueltos comparte el enfoque práctico mediante problemas, pero aquí se vertebra el temario completo de probabilidad. Frente a 350 problemas de álgebra lineal, integra teoría y autoevaluación guiada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428363297"
+        "isbn-9788436282733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5db23fb131f6bf1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0e7eb946b2947657",
+  "origen": "gemini-web"
 }

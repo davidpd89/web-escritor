@@ -3,31 +3,44 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Guardianes de la Ciudadela reunida en un estuche interesa a quienes desean leer la trilogía completa en orden. La colección permite seguir la evolución de Axlin desde sus primeras investigaciones sobre los monstruos hasta los conflictos que amenazan a toda la Ciudadela.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los adolescentes a partir de 12 años son el público recomendado para esta trilogía. Las amenazas mortales, los desplazamientos de supervivientes y las expediciones a territorios peligrosos introducen situaciones de tensión que conviene considerar en lectores especialmente sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El arco va de la ruta de Axlin entre aldeas a los secretos de la Guardia y la Última Frontera. Leerlo seguido hace visibles los cambios de escenario: caminos, Ciudadela y región del oeste.",
+      "texto": "El conocimiento escrito funciona como herramienta de supervivencia en una sociedad amenazada por criaturas desconocidas. La investigación de Axlin amplía progresivamente el alcance de la historia, hasta incorporar conflictos religiosos, obligaciones institucionales y misiones de rescate.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El bestiario de Axlin suelto sirve para probar el inicio sin cargar con los tres volúmenes. Estuche Guardianes de la Ciudadela es la otra presentación conjunta, centrada en que saber leer salva la vida.",
+      "texto": "El bestiario de Axlin y La misión de Rox corresponden al comienzo y al desenlace de esta misma trilogía. Sus ediciones individuales permiten adquirir las entregas por separado, mientras que el estuche reúne también la novela intermedia y conserva el recorrido narrativo completo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387871598",
-        "isbn-9791387871758"
+        "isbn-9791387871611"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9cb7a99a67bca066",
-  "origen": "meta-web"
+  "fuente_hash": "5654b59fe383bd62",
+  "origen": "chatgpt-web"
 }

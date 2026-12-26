@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Ariza González estudia la correspondencia editorial de Pío Baroja y Vicente Blasco Ibáñez con Estados Unidos. Quien sigue la historia editorial de ambos autores encuentra aquí ese vínculo concreto.",
+      "texto": "Apto para investigadores de historia editorial interesados en cómo desembarcaron en Estados Unidos Pío Baroja y Vicente Blasco Ibáñez. Fernando Ariza González reúne 188 páginas de cartas y notas sobre negociaciones de derechos y acogida crítica.",
       "evidencias": [
         "autores",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sílex Ediciones publica las 188 páginas solo en tapa blanda. Esa encuadernación es la única disponible para el estudio de Fernando Ariza González.",
+      "modulo": "esta_edicion",
+      "texto": "El atractivo de este volumen de Sílex Ediciones reside en la edición crítica y el estudio introductorio que acompañan documentos inéditos. Su tapa blanda de 260 gramos ordena correspondencia vinculada a editores como Alfred A. Knopf y John Macrae.",
       "evidencias": [
+        "edicion",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La proyección internacional de ambos novelistas se lee aquí a través de contratos, traducciones y tiradas desiguales. Más allá del archivo, el enfoque examina la reputación pública en el mercado norteamericano de principios del siglo XX.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La otra historia de los Estados Unidos: 97 (ensayo) comparte Estados Unidos como referencia, pero anuncia una historia general de ese país. Pío Baroja y Vicente Blasco Ibáñez:: Correspondencia editorial con Estados Unidos se concentra en la correspondencia editorial de Pío Baroja y Vicente Blasco Ibáñez.",
+      "texto": "Comparte la atención a figuras de la prensa y la cultura española con Manuel Chaves Nogales. La construcción de un mito, pero cambia el retrato biográfico por el intercambio epistolar. Frente a Como el ave fénix II, desplaza el testimonio del exilio cubano hacia la gestión de catálogos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410476622"
+        "isbn-9788419877796",
+        "isbn-9789709581904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c89143429d22190",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7b78c2f5802f00e8",
+  "origen": "gemini-web"
 }

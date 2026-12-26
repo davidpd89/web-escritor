@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julia Dippel abre con Una canción para invocar una tempestad: 1, identificado en el título como el n.º 1. La canción y la tempestad marcan el arranque para quien quiera empezar por el principio.",
+      "texto": "Quienes disfrutan del romantasy con rivalidades entre pueblos mágicos tienen aquí el comienzo de una saga. La posición de Sintha entre dos comunidades enfrentadas introduce un conflicto de pertenencia que acompaña al misterio criminal y a la tensión romántica.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "528 páginas en tapa dura es la edición impresa de Inlov para Una canción para invocar una tempestad: 1, de Julia Dippel. También consta en Kindle, pero no en audiolibro, así que la elección queda entre el volumen rígido y la lectura digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación parte de los 14 años y comprende situaciones de amenaza, persecución y asesinato. Los métodos despiadados de los vakares y la vulnerabilidad de Sintha ante sus enemigos pueden inquietar a lectores especialmente sensibles a la violencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El aislamiento provocado por una nevada concentra buena parte de la tensión inicial en una posada humana. La convivencia forzada con Arezander combina una investigación criminal con el peligro de que Sintha revele su identidad en un entorno hostil.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una tempestad para matar un beso: La balada del fuego solar 2, de Julia Dippel, repite tempestad y autora. Aquella se identifica como entrega 2 de La balada del fuego solar; esta lleva el n.º 1 en el título.",
+      "texto": "Starside comparte la atracción entre enemigos dentro de un universo fantástico donde existe un peligro mortal. Una canción para invocar una tempestad incorpora una investigación por asesinato y sitúa el conflicto inicial en un refugio del que resulta difícil escapar.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410399327"
+        "isbn-9791387949044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00fa75f9d321907f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "16c11d95b16bb5f0",
+  "origen": "chatgpt-web"
 }

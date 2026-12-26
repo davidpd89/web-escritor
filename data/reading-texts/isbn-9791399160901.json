@@ -1,49 +1,42 @@
 {
   "id": "isbn-9791399160901",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ínsula: 118 es una obra poética de Jorge Andrés Medina publicada por La Garúa Libros. El título incorpora el número 118 y la edición cuenta con 76 páginas, una extensión breve dentro de la producción editorial de poesía.",
+      "texto": "Poemario en dos partes, Nostos y Algos, de Jorge Andrés Medina para lectores de lírica sobre el desarraigo. Evoca el mar antillano y la infancia como territorio de identidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 76 páginas de Ínsula: 118 se presentan en tapa blanda, en una edición en castellano de La Garúa Libros. El volumen de Jorge Andrés Medina está fechado el 2026-03-02 y lleva el ISBN 9791399160901.",
+      "modulo": "encaje_documentado",
+      "texto": "Transforma la ausencia y el daño en materia verbal contenida, sin caer en la postal nostálgica. En 76 páginas y 100 g en tapa blanda sostiene una elegía precisa.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "isbn13"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poliquetos (Poesía. Adonáis), de Jorge Ortega Marcos, comparte con Ínsula: 118 su identificación como poesía. La diferencia visible está en sus referencias editoriales: Poliquetos incorpora Adonáis en el título, mientras que Ínsula: 118 aparece publicado por La Garúa Libros y lleva una numeración propia.",
+      "texto": "Con Topografía marina comparte el paisaje marítimo como mapa de tránsito, pero aquí domina el anclaje antillano. Frente a El libro de familia, reduce el árbol genealógico a una cartografía de origen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432173387"
+        "isbn-9788419132871",
+        "isbn-9791399228496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61192ef308ddc33d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "dbafc6f21a98747a",
+  "origen": "gemini-web"
 }

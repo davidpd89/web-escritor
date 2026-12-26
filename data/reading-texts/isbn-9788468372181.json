@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil de misterio con fantasma, sin plantearse como novela de terror. El narrador recuerda una aparición del año en que el hombre llegó a la Luna. Un objeto valioso perdido durante siete décadas pone en marcha la intriga.",
+      "texto": "El misterio de un objeto desaparecido durante siete décadas atraerá a adolescentes aficionados a reconstruir enigmas antiguos. La presencia de un fantasma introduce un componente sobrenatural en una investigación que tiene su origen en el pasado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las apariciones espectrales y los momentos de miedo forman parte de una historia recomendada desde los 14 años. El componente sobrenatural está al servicio del misterio, por lo que la intención principal de la narración no es provocar terror.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La llegada del hombre a la Luna proporciona la referencia temporal desde la que el narrador recuerda su experiencia. La historia combina una época reconocible con acontecimientos extraordinarios, relatados desde la perspectiva personal de quien los presenció.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El círculo escarlata también arranca con un fantasma visto hace mucho tiempo y continúa esa memoria años después. Las lágrimas de Shiva se centra en la primera aparición y en el objeto perdido durante siete décadas. Enigma inicial con miedo moderado frente a regreso posterior del espectro.",
+      "texto": "El círculo escarlata continúa la línea de los encuentros fantasmales iniciada en Las lágrimas de Shiva. La Fraternidad de Eihwaz también combina intriga y elementos inquietantes, aunque incorpora de manera más expresa el terror, la aventura y la seducción.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788468348964",
-        "isbn-9788468372198"
+        "isbn-9788468372198",
+        "isbn-9788423671649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5e20b73954fba7f3",
-  "origen": "meta-web"
+  "fuente_hash": "17cfcfbcb5824324",
+  "origen": "chatgpt-web"
 }

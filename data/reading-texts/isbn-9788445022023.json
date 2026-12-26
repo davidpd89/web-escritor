@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Ursula K. Le Guin y busca un libro de 240 páginas dentro de Biblioteca Ursula K. Le Guin. Quien prefiera un volumen mucho más extenso o de otra autoría encontrará aquí una extensión media.",
+      "texto": "Lectores de Ursula K. Le Guin que buscan una fábula breve de madurez siguen a Hugh Rogers hasta Tembreabrezi. Irene Pannis considera suyo ese mundo en crepúsculo eterno y recela del recién llegado que huyó de su monotonía.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Minotauro. Sus 240 páginas dan un libro manejable para llevar y leer en varias sesiones.",
+      "modulo": "encaje_documentado",
+      "texto": "Un umbral secreto separa la vida corriente de un refugio amenazado por una presencia oscura. Hugh e Irene deben emprender una misión peligrosa y transformar miedo y desconfianza en un vínculo que marca su destino.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La mano izquierda de la oscuridad (Singular Contemporánea), también de Ursula K. Le Guin. La diferencia visible está en la colección del título: este se presenta en Biblioteca Ursula K. Le Guin.",
+      "texto": "Las llaves del aire reúne relatos sobre fragilidad y fortaleza de vivir, finalistas del Premio Pulitzer de Ficción en 1997. El lugar del comienzo concentra esa mirada en una sola fábula, con Tembreabrezi y la misión compartida de Hugh e Irene.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445020203"
+        "isbn-9788445021989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f6b4f9109943b45",
+  "encargo": 2,
+  "fuente_hash": "720d516be5c9813b",
   "origen": "meta-web"
 }

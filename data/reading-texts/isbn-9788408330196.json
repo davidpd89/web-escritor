@@ -4,16 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Treinta y dos páginas pensadas para primeros lectores o lectura compartida con seguidores del universo Winx Club. Bloom y sus amigas intervienen para sacar adelante el primer concierto de Musa cuando las Trix intentan boicotearlo.",
+      "texto": "A partir de 6 años, gusta a niños que conocen a Bloom y a sus amigas hadas de Winx Club. Musa está a punto de dar su primer concierto, las Trix preparan otro plan y el grupo responde con hechizos, música y amistad.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Musa y su primer concierto ocupan un cuento de 32 páginas pensado desde los 6 años. Bloom y sus amigas ayudan frente a las Trix en una aventura breve de hechizos y música, sin el recorrido de una narrativa larga.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Winx Club: Vuelve la magia. Una magia especial comparte formato breve y reparto, aunque aquí el motor es la preparación de un concierto frente a un sabotaje. Respecto a Winx Club: Vuelve la magia. Un hada nueva en Alfea, prescinde de presentaciones iniciales para ir al lance.",
+      "texto": "Winx Club: Vuelve la magia. Una magia especial cambia el concierto por helados, compras y una trampa con monstruo. Winx Club: Vuelve la magia. Un hada nueva en Alfea cuenta cómo Bloom llega a la escuela de hadas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,7 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e9857a3276b1349",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "b10090639342896e",
+  "origen": "meta-web"
 }

@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 4 a 7 años es la edad que anuncia Valentina. La alfombra voladora, de Giuditta Campello. Son cuentos ilustrados sobre igualdad y respeto a la diversidad, según el propio título.",
+      "texto": "Los lectores de 5 a 7 años aficionados a los viajes mágicos pueden acompañar a Valentina hasta Persia. La princesa de Dondolot y Sami encuentran durante un pícnic una alfombra que pertenece al sultán Ali Bibó. La aventura se organiza alrededor de devolver el objeto a su propietario.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Valentina. La alfombra voladora, de Giuditta Campello, sale en tapa dura con Shackleton Kids. Son 32 páginas de cuentos ilustrados para niños y niñas de 4 a 7 años, según anuncia el título completo. Kindle y audiolibro no figuran entre los formatos disponibles de esta edición en castellano.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La alfombra voladora contiene 32 páginas y está recomendada de 5 a 7 años. Giulia Lutri ilustra el viaje fantástico de Valentina y Sami desde Dondolot hasta Persia. El volumen incorpora un código QR para acceder a una versión animada del cuento.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Valentina. La fiesta de las brujas: Divertidos cuentos ilustrados para niños y niñas de 4 a 7 años / Libros que fomentan los valores de la igualdad y el respeto a la diversidad, de Giuditta Campello, mantiene protagonista, edad y valores, y cambia la alfombra voladora por una fiesta de brujas. Espaguetis (ESP), de Pablo Albo, se aparta de Valentina ya desde el título.",
+      "texto": "Valentina. La fiesta de las brujas también desarrolla una misión fantástica, pero gira alrededor de un hechizo que convierte a los habitantes de Dondolot en sapos. Valentina. El unicornio mágico presenta otra criatura sobrenatural. La alfombra voladora utiliza un viaje hasta Persia y la devolución de un objeto como conflicto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788413617299",
-        "isbn-9791387718220"
+        "isbn-9788413618838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a09735b642653d15",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6e4d8caa49874938",
+  "origen": "copilot-web"
 }

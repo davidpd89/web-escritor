@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que empiezan con Pippi la encuentran viviendo sola en Villa Villekulla con caballo y mono. Maleta de monedas de oro, caramelos y juguetes a su alcance y fuerza para que ningún abusón se salga con la suya.",
+      "texto": "Novela de 7 a 10 años para lectores que buscan el arranque clásico de Villa Villekulla, su caballo, su mono y su maleta de oro. Astrid Lindgren construye un humor irreverente con traducción de Ulla Ljungström y Esther Rubio Muñoz. Ocupó el nº 194 en Libros de acción y aventura para niños el 26 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "traduccion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 144 páginas y 290 g en 14 × 21 cm acompañan el paso a la lectura autónoma de 7 a 10 años. Editorial Kókinos lo edita solo en tapa dura.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi se embarca mantiene a Pippi en Villa Villekulla con caballo y mono como punto de partida. Pippi Calzaslargas es la presentación de 1945, con maleta de oro y confianza que nadie socava, en 144 páginas.",
+      "texto": "A diferencia de Pippi en los mares del sur, concentra la acción en el entorno doméstico y vecinal antes de zarpar. Frente a Pippi se embarca, ofrece la presentación del personaje sin el giro náutico posterior.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417742102"
+        "isbn-9788417742102",
+        "isbn-9788417742119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7b167c297e16c810",
-  "origen": "meta-web"
+  "fuente_hash": "3589b41f69954012",
+  "origen": "gemini-web"
 }

@@ -4,16 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños desde 7 años que siguen a Fabiana reciben juntos El gran concurso y La escuela de baile. El estuche suma una botella térmica y espacio para guardar otros libros de Universal Dance.",
+      "texto": "Los dos primeros libros de Universal Dance permiten a niños desde los 6 años conocer el comienzo de la serie. Fabiana reúne un grupo para competir y después sus integrantes afrontan nuevas exigencias en una escuela de baile. La continuidad relaciona amistad, aprendizaje y trabajo colectivo.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El estuche suma 244 páginas distribuidas entre El gran concurso y La escuela de baile, con recomendación desde los 6 años. Las ilustraciones de Carolina Roda acompañan ambas aventuras. Incluye una botella térmica y permite conservar juntas las primeras entregas de Universal Dance.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Universal Dance 01 - El gran concurso es el primer volumen suelto, con cinco estilos por encajar. Universal Dance 02 - La escuela de baile lleva al grupo al casting de Lola Lumer, sin botella ni estuche.",
+      "texto": "Universal Dance 01 - El gran concurso presenta la creación del grupo y su primera competición. Universal Dance 02 - La escuela de baile continúa con el ingreso en una academia y un casting. El estuche reúne ambas historias y añade una botella térmica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95a047ca88f78103",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "265851c9f9f538d7",
+  "origen": "copilot-web"
 }

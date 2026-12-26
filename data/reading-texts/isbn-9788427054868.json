@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jano y un talismán del trueno dan título a la aventura fantástica de Damián Mollá en MR Narrativa. Su extensión de 272 páginas sitúa la lectura juvenil en una novela completa, no en un relato breve.",
+      "texto": "Desde 14 años, pistas entre leyendas de dioses: se recomienda a lectores juveniles de misterios mitológicos. Damián Mollá mezcla acción y humor cuando un padre desaparece y un talismán familiar pone en riesgo el equilibrio mundial.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Martínez Roca ofrece 272 páginas en tapa blanda y también versión Kindle. La elección queda entre el ejemplar impreso de esa extensión y el archivo digital de Jano y el talismán del trueno (MR Narrativa).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de los 14 años. Hay una desaparición, sectas oscuras, trampas mortales y una organización dispuesta a todo por el poder del trueno, elementos de peligro sostenido.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Aventura de búsqueda contrarreloj con amigos que descifran claves escondidas. El conflicto enfrenta un secreto guardado por una familia con quienes quieren apropiarse de su objeto legendario.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paty Centella y el círculo de las hadas (Astor Jr), de Antonio Sánchez-Escalonilla, comparte el terreno fantástico juvenil, con hadas frente al talismán del trueno de Jano. Damián Mollá concentra el título en un objeto y un protagonista, mientras el otro nombra un círculo.",
+      "texto": "El marinero de la Media luna también gira en torno a un objeto, el Ojo de Balor, del que depende la magia. Aquí el talismán se liga a un padre desaparecido y a curiosidades mitológicas, con humor junto a la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413685786"
+        "isbn-9788468379272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88824e0421cda564",
+  "encargo": 2,
+  "fuente_hash": "c4f7484d6eb069c2",
   "origen": "meta-web"
 }

@@ -4,47 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a niños que disfrutan explorando el mundo mediante libros que incorporan estímulos auditivos. Su naturaleza de atlas lo diferencia de los cuentos infantiles pensados para seguir una historia con personajes.",
+      "texto": "Desde los 6 años, quien se asombra con paisajes puede recorrer 7 escenarios interactivos que suenan al presionarlos. Hay más de 200 sonidos repartidos en 16 páginas de viaje por el planeta. También se juega a buscar las imágenes propuestas en cada paisaje.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se utiliza combinando la exploración de las páginas del atlas con la escucha de sus sonidos. Durante una lectura compartida, el adulto puede detenerse en cada descubrimiento y formular preguntas al niño antes de continuar con otra página.",
-      "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta resistente para un atlas infantil destinado a la exploración repetida. Sus 16 páginas permiten recorrer el contenido en sesiones breves, alternando la observación con la escucha de los sonidos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se presiona una imagen, se escucha su sonido y se puede cambiar al juego de buscar lo indicado. Cada uno de los 7 paisajes se explora por oído y por vista. Los más de 200 sonidos hacen que una misma página dé varias rondas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A los 6 años, 16 páginas en tapa dura de 31 × 31 cm funcionan como láminas grandes para presionar. El formato amplio separa bien las imágenes sonoras de cada paisaje. La extensión breve mantiene el uso en escuchar y buscar.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas del mundo (Atlas con sonidos) comparte autoría y propuesta de exploración auditiva. Atlas de animales con solapas (Atlas con solapas), también de Equipo Todolibro, concentra la atención en la fauna y sustituye la interacción sonora por la exploración mediante solapas.",
+      "texto": "Atlas del mundo organiza sus más de 200 sonidos por 7 continentes, con animales, monumentos y culturas. Mundo asombroso los reparte por 7 paisajes interactivos del planeta. La mecánica de presionar y buscar se comparte, cambia el criterio para recorrerlo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410693111",
         "isbn-9788410696402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4bf2e15f1a9d26d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0e71db269927ec4a",
+  "origen": "meta-web"
 }

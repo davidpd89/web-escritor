@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El eco en el vacío: 6 (im-verso), de Jorge Gutiérrez Diego, pertenece a la poesía y utiliza una imagen relacionada con el sonido y la ausencia en su título. La obra tiene 70 páginas y aparece vinculada a im-verso, con el número 6 como identificación editorial.",
+      "texto": "Encaja con quienes buscan poesía breve sobre el vacío, la memoria y la persistencia tras la pérdida. Jorge Gutiérrez Diego condensa el volumen en 70 páginas de La Jungla de las Letras.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Jungla de las Letras publica El eco en el vacío: 6 (im-verso) en tapa blanda, con 70 páginas en castellano. La edición de Jorge Gutiérrez Diego pertenece a im-verso y presenta una extensión breve para esta obra poética, publicada en julio de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Atraviesa el desgaste amoroso y el silencio en diálogo con ecos de Baudelaire y Pizarnik. El conflicto se juega entre la desolación del desgaste y la búsqueda de un resto de sentido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la entrada de la noche - At night´s door, de Lázaro Castillo, comparte con El eco en el vacío: 6 (im-verso) el uso de imágenes que evocan espacios y situaciones de incertidumbre. La diferencia está en el motivo anunciado: Lázaro Castillo utiliza la llegada de la noche y un título bilingüe, mientras que Jorge Gutiérrez Diego contrapone el eco y el vacío.",
+      "texto": "Frente a Cuando dejó de llover, amplía el desamor hacia una interrogación ontológica sobre la ausencia. Con Inventario del tránsito comparte el territorio de la pérdida, pero prescinde del eje del exilio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789591023100"
+        "isbn-9791399297522",
+        "isbn-9791388007248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64b307486960da3a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ad5e2cb6a0198fab",
+  "origen": "gemini-web"
 }

@@ -4,20 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo Pandilla Paloma interesa a niños que siguen las investigaciones humorísticas de Rock y sus compañeros. Andrew McDonald y Ben Wood reúnen tres misterios relacionados con aves atrapadas, un avestruz fugitivo y una inventora. La confianza entre amigos adquiere importancia ante los nuevos sospechosos.",
+      "texto": "Desde los 7 años, esta segunda entrega encaja con niños que disfrutan de las investigaciones cómicas y los animales humanizados. Las dudas sobre la fiabilidad de Ibisa añaden un conflicto de confianza a las pesquisas de una pandilla dedicada a proteger la ciudad.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La estructura de tres investigaciones facilita distribuir las 224 páginas en distintas sesiones. El caso de las aves embotelladas y la fuga del avestruz proporcionan objetivos diferenciados que ayudan a seguir la acción y formular hipótesis durante la lectura.",
+      "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pandilla Paloma 1 - El misterio de las migas de pan presenta al equipo mediante desapariciones en el parque y el secuestro de murciélagos. El misterio del avestruz fugado mantiene la estructura de tres casos, pero introduce dudas sobre la lealtad de Ibisa. Ambos combinan amistad, investigación y humor absurdo.",
+      "texto": "Pandilla Paloma 1 - El misterio de las migas de pan permite conocer al equipo antes de continuar con sus investigaciones. La segunda aventura amplía los desafíos de la pandilla mediante una fuga de una granja vigilada y las dudas de Rock sobre una inventora.",
       "evidencias": [
-        "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial",
-        "saga_amazon"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788448873554"
@@ -27,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6d552042710da505",
-  "origen": "copilot-web"
+  "fuente_hash": "007482cd83058736",
+  "origen": "chatgpt-web"
 }

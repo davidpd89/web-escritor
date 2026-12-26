@@ -4,32 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de terror y misterio que aceptan una novela de 364 páginas de Lola Llatas. La presentación editorial lo relaciona también con fantasía y misterio, además de terror. Quien evite pasar miedo o busque una lectura breve para empezar encontrará una extensión considerable.",
+      "texto": "Interesa a lectores de thriller sobrenatural de pueblo y muerte que no parece accidente. Lola Llatas sigue a Marcelo tras hallazgo de Pascu, su tío, muerto en acequia y símbolo de ojo inscrito. Pesadillas y visiones perturbadoras sostienen sospecha mientras resto quiere olvidar en 364 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pesadillas y visiones refuerzan sospecha de Marcelo mientras resto quiere olvidar. Ojo inscrito abre puerta inquietante que transforma lentamente vidas de habitantes sin que nadie lo note.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Numak Ediciones. Con 364 páginas, ese formato facilita llevar El ojo inscrito en la mochila y leerlo en trayectos sin el peso de una tapa dura. Si se va a prestar mucho, conviene cuidar la cubierta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El jardín de los balones perdidos: 122 (Ala Delta - Serie azul), también de Lola Llatas. Se diferencia en el enfoque de terror y misterio de El ojo inscrito frente al título afín.",
+      "texto": "El jardín de los balones perdidos es infantil, con balón casi de reglamento y bruja rumoreada de barrio. El ojo inscrito sube a 364 páginas de acequia, Pascu muerto, pesadillas y transformación sobrenatural pueblerina. Marcelo investiga símbolo mientras habitantes cambian lentamente sin darse cuenta.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788414072738"
@@ -38,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f66ee766c01bb301",
+  "encargo": 2,
+  "fuente_hash": "6a34bc73eb8c4129",
   "origen": "meta-web"
 }

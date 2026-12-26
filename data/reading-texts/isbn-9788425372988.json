@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dandy Smith titula La hija equivocada (Novela de intriga) una novela de intriga centrada en una hija. Esa relación familiar y el calificativo equivocada son el gancho declarado por Grijalbo.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Misterio y aventuras son las etiquetas editoriales que acompañan a Dandy Smith en Grijalbo, con tres formatos para elegir. El impreso en tapa blanda llega a 440 páginas; Kindle y audiolibro completan la oferta en castellano. ISBN 9788425372988 y fecha 2026-06-11 identifican esta edición de La hija equivocada (Novela de intriga).",
+      "texto": "Atrae a seguidores de intriga doméstica centrada en la desconfianza entre hermanas. Dandy Smith plantea en 440 páginas el retorno de una joven secuestrada dieciséis años atrás, traducida por Ana Herrera Ferrer.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "isbn13",
-        "fecha_publicacion",
-        "titulo"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El motor narrativo es la negativa de la recién llegada a colaborar con la policía y sus lagunas sobre el pasado común. Esa distancia convierte el reencuentro familiar en una prueba de credibilidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La noche de San Juan (Trilogía de la Noche 1) (Novela de intriga), de Adolfo Rodríguez, comparte la etiqueta Novela de intriga. El de Dandy Smith pone a una hija en el título, frente a la noche de San Juan y la Trilogía de la Noche del afín.",
+      "texto": "Comparte con Anatomía de una coartada el juego de engaños y sospechas, pero ancla el giro en un secuestro infantil sin resolver. Frente a Su dinero, mi venganza, el conflicto se dirime dentro del hogar y ocupa el puesto 1318 en Thrillers psicológicos en diciembre de 2026.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9788425374203"
+        "isbn-9781968387853",
+        "isbn-9791387845568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7674a9a3d7e4188e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d28722fc6487f66b",
+  "origen": "gemini-web"
 }

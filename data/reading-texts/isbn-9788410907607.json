@@ -4,43 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Don Álvaro o la fuerza del sino llega con prólogo y notas, firmado por Duque de Rivas y Fernando Cifuentes Barreda. Esa presentación anotada orienta la lectura de la pieza teatral.",
+      "texto": "El Romanticismo español encuentra aquí una lectura adecuada para estudiantes de literatura y aficionados a la tragedia. El enfrentamiento entre la pasión individual y las exigencias del honor permite estudiar las convenciones dramáticas del movimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La fatalidad condiciona las decisiones de los personajes y convierte sus deseos en una fuente de conflicto dramático. La tensión entre voluntad y destino sostiene una tragedia en la que las convenciones sociales restringen la libertad individual.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Letra Minúscula distingue su propuesta por el prólogo y las notas que acompañan al texto. Son 174 páginas en castellano para esta edición de Don Álvaro o la fuerza del sino.",
+      "texto": "El prólogo proporciona claves interpretativas para acercarse al drama del Duque de Rivas. Las notas acompañan la comprensión del texto original, un apoyo especialmente útil cuando la lectura forma parte del estudio del teatro romántico español.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "174 páginas en tapa blanda contienen Don Álvaro o la fuerza del sino con prólogo y notas. Editorial Letra Minúscula lo publica en castellano el 2026-09-05, con Duque de Rivas y Fernando Cifuentes Barreda en la autoría. Ese impreso es el formato disponible.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El burlador de Sevilla: Edición con prólogo y notas comparte el planteamiento de teatro clásico acompañado de prólogo y notas. Cambia la autoría, Tirso de Molina frente a Duque de Rivas, y también la obra representada en el título.",
+      "texto": "El burlador de Sevilla comparte la importancia dramática del honor, aunque su protagonista desafía deliberadamente las normas morales. Casa de muñecas y Hedda Gabler se acercan al conflicto desde la libertad individual y las convenciones matrimoniales, mientras aquí domina la fatalidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410908413"
@@ -49,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cf28d88f12db736",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "78ca3b20d8b7881c",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a Honoré de Balzac en una obra breve de 64 páginas, clasificada entre los clásicos. El título lo identifica como el n.º 2 de Libros singulares, así que también sirve a quien colecciona esa serie de Punto de Vista Editores. No encaja con quien espere una novela larga ni con quien busque narrativa actual.",
+      "texto": "El debate artístico de La obra maestra desconocida interesa a lectores de clásicos breves sobre creación y obsesión. Honoré de Balzac enfrenta las ideas de Porbus, Poussin y Frenhofer acerca de lo que convierte una pintura en una obra excepcional. La discusión relaciona la búsqueda de perfección con sus posibles consecuencias personales y morales.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Punto de Vista Editores, en castellano. Sus 64 páginas lo hacen manejable para leer en transporte, llevar en el bolso o terminar en una o dos sesiones. Si se va a releer mucho o a guardar en una colección de Libros singulares, conviene protegerlo porque la cubierta blanda se marca con facilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Tres pintores discuten sobre la esencia de la creación artística y las dificultades de alcanzar una obra perfecta. Porbus y Poussin representan figuras históricas, mientras Frenhofer encarna una concepción extrema del talento. La novela utiliza ese enfrentamiento para explorar cómo la entrega al arte puede desembocar en obsesión y en decisiones moralmente conflictivas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La obra maestra desconocida incorpora una nueva traducción de Juan Barja y Patxi Lanceros. Esta edición de 64 páginas añade notas explicativas y un ensayo final dedicado a interpretar el propio relato de Balzac. Los materiales complementarios permiten examinar el debate artístico de los personajes y situar sus implicaciones más allá de la narración.",
+      "evidencias": [
+        "traduccion",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El Padre Goriot: (214 P.)..., de Honoré de Balzac, por compartir autoría clásica. Se diferencia en extensión, porque La obra maestra desconocida: 2 (Libros singulares) tiene 64 páginas.",
+      "texto": "El Padre Goriot también examina las consecuencias de las ambiciones personales, pero lo hace mediante una novela realista sobre dinero y prestigio social. Carta de una desconocida utiliza una narración breve para explorar una pasión persistente y sus efectos. La obra maestra desconocida concentra el conflicto en tres pintores y en los límites de la dedicación artística.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021229908"
+        "isbn-9788410392540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b41aa9cfba2aba8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1299adb81664d261",
+  "origen": "copilot-web"
 }

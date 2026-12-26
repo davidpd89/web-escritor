@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico García Lorca firma este Libro de poemas de 272 páginas en Alianza Editorial, dentro de Biblioteca García Lorca. Quien busca poesía de Lorca en un volumen concreto, sin pasar a una obra completa, tiene aquí esa lectura delimitada.",
+      "texto": "El primer poemario de Federico García Lorca interesa a quienes estudian sus comienzos literarios. Publicado en 1921, reúne composiciones marcadas por la introspección, la ironía y el sentimiento elegíaco. La introducción biográfica y las notas permiten relacionar esos recursos con la evolución posterior de su escritura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Obra completa: 997 (Básica de Bolsillo) reúne la producción completa de Federico García Lorca, mientras Libro de poemas se limita a ese libro. Poesía completa - Federico García Lorca también abarca el conjunto poético, frente a este volumen de Biblioteca García Lorca.",
+      "modulo": "encaje_documentado",
+      "texto": "La mirada interior del joven Lorca sostiene poemas donde conviven el sentimentalismo, la ironía y las imágenes de pérdida. Libro de poemas muestra una etapa de exploración expresiva anterior a sus composiciones posteriores. El lenguaje metafórico y la intensidad elegíaca permiten observar cómo comienza a desarrollar sus recursos poéticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poeta en Nueva York | Sonetos reúne composiciones de otra etapa de Federico García Lorca, vinculada a una expresión poética posterior. El volumen de Biblioteca Castro que incluye Libro de poemas permite situarlo junto a otras obras tempranas. Esta edición se concentra en el primer poemario y su contexto biográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788476004135",
-        "isbn-9789500354059"
+        "isbn-9788466397636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b4d7174dc69b991",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c9b09a37518735b",
+  "origen": "copilot-web"
 }

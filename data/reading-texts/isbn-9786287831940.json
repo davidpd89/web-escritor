@@ -1,44 +1,38 @@
 {
   "id": "isbn-9786287831940",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacarid Portal Arráez escribe Nada se pierde para siempre desde la filosofía y el ensayo, según Bibliomanager. Es una lectura adulta de 200 páginas centrada en esa idea de permanencia que anuncia el título.",
+      "texto": "La ausencia del amor materno interesa a lectores de poesía narrativa sobre heridas familiares y abandono emocional. Nacarid Portal Arráez construye un poemario alrededor de un hombre que crece sin ese afecto. Su experiencia muestra cómo el sufrimiento de otra persona puede transmitirse y condicionar una vida entera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bibliomanager lo publica en tapa blanda y no consta otro formato para este título. Son 200 páginas en castellano en esa única edición recogida.",
+      "modulo": "encaje_documentado",
+      "texto": "Un hombre arrastra desde su nacimiento las consecuencias de no haber recibido cariño de su madre. El poemario relaciona esa carencia con heridas emocionales que proceden de experiencias ajenas y terminan marcando su identidad. La estructura narrativa permite seguir el peso de ese daño heredado a lo largo de una vida.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Voces al margen: mujeres en la filosofía, la cultura y el arte reúne a Sandra Anchondo, Alfonso Ortega Mantecón y Blanca Solano, mientras Nada se pierde para siempre lleva una sola firma, Nacarid Portal Arráez. La teoría de los sentimientos morales (Anotada y ampliada), de Adam Smith, desplaza el foco hacia los sentimientos morales.",
+      "texto": "Cartas del desamor también explora el sufrimiento afectivo mediante una forma íntima, aunque utiliza cartas que nunca fueron enviadas. Nunca se centra igualmente en la experiencia amorosa desde la poesía. Nada se pierde para siempre sitúa el dolor en la relación maternofilial y en las consecuencias de transmitir heridas emocionales entre generaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798665795041",
-        "isbn-9786079897673"
+        "isbn-9791388356346",
+        "isbn-9788410212121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30257baf4d931674",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f557ec74692a81fb",
+  "origen": "copilot-web"
 }

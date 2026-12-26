@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, convence a familias que buscan iniciarse en los números con personajes conocidos. Sus 24 páginas en tapa dura proponen rastrear y contar elementos de Caperucita o Cenicienta.",
+      "texto": "Desde los 3 años, es adecuado para pequeños lectores que empiezan a reconocer cantidades y disfrutan buscando detalles en dibujos. Los personajes de cuentos tradicionales proporcionan referencias familiares para practicar los números, ampliar el vocabulario y mantener la atención durante el juego.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Funciona como lámina de juego compartido en diez escenas ilustradas. Quien acompaña al menor puede pedir que localice objetos y sume cantidades para trabajar atención y vocabulario.",
+      "texto": "El niño observa cada ilustración, localiza los personajes u objetos solicitados y cuenta cuántas veces aparecen. Un adulto puede acompañar la actividad nombrando los elementos encontrados, formulando nuevas preguntas o animando al pequeño a describir lo que sucede en cada escena.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Las 24 páginas en tapa dura contienen 10 escenas ilustradas que permiten realizar actividades breves de observación y recuento. Su planteamiento visual favorece la participación desde los 3 años, incluso cuando el niño todavía necesita ayuda para comprender las consignas escritas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Repite la mecánica de búsqueda y conteo de Un paseo por la naturaleza, pero cambia el bosque por escenarios de cuento. Frente a Mi primer busca y encuentra, no se apoya en la escuela ni en motivos navideños.",
+      "texto": "Un paseo por la naturaleza: Busca, encuentra ¡y aprende a contar! propone la misma combinación de observación y aprendizaje numérico, pero cambia los escenarios de cuentos tradicionales por motivos naturales. Ambos permiten practicar el recuento mediante la identificación de elementos ilustrados.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469646755",
-        "isbn-9788410333963"
+        "isbn-9788469646755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "729b14e0b9d93fd9",
-  "origen": "gemini-web"
+  "fuente_hash": "10f7764630453b0d",
+  "origen": "chatgpt-web"
 }

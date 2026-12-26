@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles que disfrutan de la fantasía narrada mediante el manga shojo. Por su posición dentro de la colección, encaja mejor con quienes ya conocen la serie que con quienes buscan iniciarse en ella o prefieren una novela de fantasía en prosa.",
+      "texto": "El sexto Tokyo Babylon interesa a lectores de manga sobrenatural que siguen los casos de Subaru Sumeragi. Las acciones de una madre dominada por el dolor han provocado una herida grave a Seishirō. Subaru debe afrontar las consecuencias de esa violencia y la posible exposición pública de los delitos cometidos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 166 páginas de manga en castellano. Su extensión permite llevar el volumen durante desplazamientos cotidianos y conservarlo en papel junto a las entregas anteriores y posteriores de la colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Subaru Sumeragi atiende conflictos relacionados con espíritus de personas vivas y fallecidas en Tokio. Una madre que actúa de manera extrema causa una lesión grave a Seishirō. La historia relaciona el sufrimiento familiar con actos violentos y plantea qué ocurrirá cuando los delitos de esa mujer se conozcan públicamente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tokyo Babylon nº 05: 5 (Manga Shojo) y Tokyo Babylon nº 07: 7 (Manga Shojo) comparten serie, autoría de CLAMP y orientación hacia el público del manga shojo. La diferencia entre los tres títulos está en su numeración: corresponden a volúmenes consecutivos de una misma colección.",
+      "texto": "Tokyo Babylon nº 05 también presenta un conflicto familiar oculto tras una relación aparentemente amable, aunque se centra en un anciano cercano a Subaru. Tokyo Babylon nº 07 recupera la actividad de Seishirō y su identidad secreta. Tokyo Babylon 06 desarrolla las consecuencias de una agresión vinculada al dolor de una madre.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387918583",
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "641ff96a304e0e7c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ef280d986220ab4f",
+  "origen": "copilot-web"
 }

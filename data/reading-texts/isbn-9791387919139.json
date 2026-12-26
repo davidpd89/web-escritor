@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Sabueso y otros relatos (Novela gráfica) reúne terror y cómic en 176 páginas, con Gou Tanabe en la autoría. Encaja con quien quiera relatos de terror en formato gráfico. No conviene a quien prefiera solo texto o evite el terror.",
+      "texto": "Desde los 14 años, El Sabueso y otros relatos interesa a lectores de manga de terror cósmico y adaptaciones de Lovecraft. Gou Tanabe convierte tres historias originales en narraciones gráficas sobre profanadores de tumbas, una tripulación submarina y una ciudad anterior a la humanidad. El miedo procede del contacto con fuerzas y lugares que desafían la comprensión humana.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa dura de Planeta Cómic protegen una novela gráfica pensada para mirar con calma. La cubierta rígida ayuda a conservarla junto a otros cómics y a releer relatos sueltos. Es el formato disponible para El Sabueso y otros relatos (Novela gráfica).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial comienza a los 14 años y el contenido incluye profanación de sepulturas, alteraciones mentales y descubrimientos aterradores. Una expedición submarina y otra en el desierto encuentran elementos vinculados al horror cósmico. La presencia de muerte, locura y amenazas desconocidas puede resultar perturbadora para lectores sensibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres relatos de H. P. Lovecraft reciben una adaptación gráfica de Gou Tanabe. Las historias presentan una búsqueda macabra en cementerios, una tripulación afectada por un templo submarino y el hallazgo de una ciudad antiquísima en el desierto árabe. El conjunto explora distintas formas de contacto con lo desconocido dentro de los orígenes del mito de Cthulhu.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Dagón y otros relatos, de Tomás Hijo, comparte la forma de relatos que anuncian ambos títulos. Este se presenta además como novela gráfica y reúne a Gou Tanabe en la autoría.",
+      "texto": "El caso de Charles Dexter Ward nº 01 también adapta a Lovecraft mediante el dibujo de Gou Tanabe, pero desarrolla el misterio de una desaparición en Providence. Los mitos de Cthulhu reúne otra interpretación gráfica del universo lovecraftiano. El Sabueso y otros relatos presenta tres historias independientes sobre tumbas, exploración submarina y descubrimientos arqueológicos perturbadores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445019856"
+        "isbn-9791388545115",
+        "isbn-9788419670496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db452d4d7108998d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e7d474b86590654d",
+  "origen": "copilot-web"
 }

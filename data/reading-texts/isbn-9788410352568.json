@@ -4,53 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marjane Satrapi firma Persépolis, situado en cómic y novela gráfica y también en biografías y memorias. Quien busque una novela gráfica de corte memorialístico tiene aquí 368 páginas.",
+      "texto": "Pensado para lectores de novela gráfica autobiográfica interesados en la revolución islámica iraní. Marjane Satrapi la cuenta desde los ojos de una niña de diez años obligada a llevar velo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Persépolis, de Marjane Satrapi, se distingue aquí por el estuche del 25º aniversario y por la tapa dura de Reservoir Books. Son 368 páginas en castellano, con fecha editorial 2026-06-25. La clasificación combina cómic y novela gráfica, arte y diseño y biografías y memorias.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Reservoir Books limita esta Persépolis a tapa dura con estuche por el 25º aniversario, en un volumen de 368 páginas. No figuran tapa blanda, Kindle ni audiolibro entre los formatos disponibles. Quien busque a Marjane Satrapi en esta presentación compra, por tanto, esa edición especial.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Freddie Mercury: Una biografía (Random Cómics) comparte el cruce de cómic y biografía, centrado en Freddie Mercury. Persépolis, de Marjane Satrapi, se presenta además en edición especial estuche por el 25º aniversario.",
+      "modulo": "esta_edicion",
+      "texto": "25 años después de su primera publicación en francés, el estuche recupera el formato original en cuatro tomos. Suma 368 páginas en tapa dura, con traducción de Carlos Mayor Ortega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La revolución islámica iraní se cuenta desde una niña de diez años que debe aprender a llevar el velo mientras su país cambia de raíz. Injusticia, intolerancia y prohibiciones sobre la música se miran con ironía amarga y humor, y su madurez avanza hacia un deseo claro: huir de un orden que no entiende ni acepta.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperaré sempre tu regreso (MEMORIA GRAFICA) reconstruye en cómic la epopeya de republicanos españoles desde Paco Aura. Persépolis es autobiografía dibujada por su protagonista infantil durante la revolución islámica de su país.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788417247188"
+        "isbn-9788412663167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66d40df4f5e39e0a",
+  "encargo": 2,
+  "fuente_hash": "eb19405e5fc25ec8",
   "origen": "meta-web"
 }

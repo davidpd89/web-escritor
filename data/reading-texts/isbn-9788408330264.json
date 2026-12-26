@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 5 años, Alejandra y Sandra la salamandra protagonizan 48 páginas en letra mayúscula para aprender a leer. Laura Vila usa frases rimadas y vocabulario sencillo en el número 16 de Las Fantasticotas.",
+      "texto": "Con 5 años cumplidos, los lectores que empiezan a reconocer palabras pueden practicar con las aventuras de Alejandra. Las frases rimadas y las mayúsculas facilitan la lectura autónoma. El encuentro con una salamandra que se transforma durante una tormenta introduce una situación fantástica mediante vocabulario sencillo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 48 páginas están pensadas para niños desde los 5 años que comienzan a leer sin ayuda constante. La letra mayúscula, las rimas y las frases breves favorecen el reconocimiento de palabras y la lectura en voz alta. La aventura de Alejandra y Sandra incorpora además información sobre animales.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender a leer con Las Fantasticotas 15. Diego y la amenaza del fuego: En letra MAYÚSCULA para aprender a leer (Libros para niños a partir de 5 años) es el número anterior, con Diego y fuego en vez de Alejandra y una salamandra. Leo solito El libro de la selva (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros) adapta un clásico desde los 3 años.",
+      "texto": "Aprender a leer con Las Fantasticotas 15 comparte las frases rimadas y el planteamiento de primeras lecturas. Diego afronta una amenaza relacionada con el fuego, mientras Alejandra encuentra una salamandra que cambia de forma durante una tormenta. Ambas aventuras utilizan situaciones de peligro sencillas para practicar la lectura.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408317821",
-        "isbn-9788469647141"
+        "isbn-9788408317821"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41558c7820d8c21e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f98651829618c989",
+  "origen": "copilot-web"
 }

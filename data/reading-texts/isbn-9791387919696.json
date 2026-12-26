@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 04 de El hombre invisible y su futura esposa, en Manga Seinen. Iwatobineko lo firma y Planeta Cómic lo incluye en cómic y novela gráfica y novela juvenil.",
+      "texto": "Adecuado para lectores desde los 12 años que disfrutan de romances breves con humor de oficina. Este cuarto tomo de Iwatobineko, traducido por Bárbara Pesquer, alcanzó el puesto 225 en Manga josei el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "editorial",
+        "traduccion",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo edita en tapa blanda, con 128 páginas. Es el único formato que consta para este n.º 04.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El umbral desde los 12 años acompaña un cortejo pudoroso con escenas de convivencia y un capítulo en baños termales. La relación entre Tonome y Yako evita el melodrama pesado o los conflictos adultos.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La iniciativa de Yako choca con la reserva del detective Tonome mientras afloran historias previas del reparto. Funciona como entrega seriada de ritmo ligero, reforzada con extras impresos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maison Ikkoku nº 05/10: 5 (Manga Seinen), de Rumiko Takahashi, comparte Manga Seinen y numeración de serie. Este tomo es el n.º 04 de Iwatobineko; aquel es el 5 de Rumiko Takahashi.",
+      "texto": "Se acerca a Tokyo Girls por el escenario urbano, pero suaviza el desencanto sentimental hacia un tono amable. Frente a Video Girl Ai, deja atrás el giro fantástico para quedarse en el roce laboral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919245"
+        "isbn-9791387919313",
+        "isbn-9788491748519"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16b6cd81bed11af4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "95bd37bab79ff2d7",
+  "origen": "gemini-web"
 }

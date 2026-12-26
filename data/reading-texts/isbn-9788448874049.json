@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Buenas noches, coches! (Cuentos infantiles) es un cuento infantil que relaciona los coches con el momento de dar las buenas noches. David Domínguez firma una obra de lectura infantil cuyo título reúne una temática de vehículos y una referencia al descanso nocturno.",
+      "texto": "De 4 a 8 años, para familias que buscan un cierre calmado antes de apagar la luz. David Domínguez construye en verso el regreso de camiones, tractores y ambulancias a sus garajes.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Buenas noches, coches! (Cuentos infantiles) se publica en tapa dura y Kindle. La edición impresa de Beascoa tiene 24 páginas en castellano y está fechada el 18 de junio de 2026. Kindle ofrece la alternativa digital del cuento de David Domínguez.",
+      "modulo": "como_se_utiliza",
+      "texto": "Su cadencia repetitiva invita a leer despacio en voz alta y a marcar el tránsito del juego al descanso. Las ilustraciones de Juan Carlos Bonache sostienen el reconocimiento visual en cada escena.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 24 páginas en tapa dura y gran formato, resulta manejable para compartir en el regazo antes de dormir. Beascoa también lo ofrece en Kindle, aunque la edición física encaja mejor con el ritual nocturno.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cangrejo que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) comparte con ¡Buenas noches, coches! (Cuentos infantiles) el formato de cuento infantil y una situación cotidiana vinculada al final del día. Steve Smallman utiliza la llegada de un cangrejo a cenar como punto de partida, mientras David Domínguez relaciona los coches con las buenas noches. Los protagonistas anunciados son animales en uno y vehículos en el otro.",
+      "texto": "Comparte la función de arrullo con Buenas noches, Ártico, pero sustituye la fauna polar por maquinaria reconocible del día a día. De El sonido de los vehículos se separa por apostar por la rima serena en vez de botones sonoros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448873028"
+        "isbn-9783912159011",
+        "isbn-9788419898487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30e6fee5d5151670",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "56c312fa6e6be9d2",
+  "origen": "gemini-web"
 }

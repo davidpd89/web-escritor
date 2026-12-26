@@ -3,32 +3,28 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aguilar reúne los más de 70 acertijos y el caso de La coartada perfecta en 224 páginas en tapa blanda. Esa presentación en castellano, fechada el 28 de mayo de 2026, es la única entre los formatos disponibles. Dr. Gareth Moore firma esta entrega identificada en el título como El club del Misterio 2.",
+      "modulo": "para_quien",
+      "texto": "La coartada perfecta es el segundo caso del Club del Misterio y se recomienda a quienes disfrutan resolviendo enigmas conectados. Wobberley Edge recibe a la escritora Verity Winchester mientras aparecen varias víctimas de un asesino. Más de 70 pruebas de lógica, deducción y observación permiten reconstruir los hechos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El club del Misterio 1 - Asesinato en el pueblo: Más de 70 acertijos y un caso por resolver (Inspiración) comparte estructura de acertijos y caso único. Frente a ese asesinato en el pueblo, aquí el eje es La coartada perfecta.",
+      "texto": "La coartada perfecta continúa Asesinato en el pueblo, la primera entrega de El club del Misterio. Asesinato en el pueblo introduce a Rosa Martínez y un cadáver en Wobberley Edge; La coartada perfecta plantea un caso con varias víctimas durante la visita de una novelista policíaca. Ambos utilizan acertijos para avanzar en la investigación.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788403526419",
         "isbn-9786073861854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82b01dc386b63619",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3f3ec6609bd83b75",
+  "origen": "copilot-web"
 }

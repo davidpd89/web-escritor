@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bilbao da título a esta novela de Santiago Valcárcel Alonso, planteada como misterio. Quien busca narrativa contemporánea con ese componente y una extensión contenida encuentra aquí 298 páginas.",
+      "texto": "Novela negra de 298 páginas ambientada en el Bilbao de 1920. Santiago Valcárcel Alonso cruza una epidemia infecciosa con el asesinato de líderes sindicales en los astilleros. Atrae a lectores de intriga histórica con trasfondo obrero.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9791387673406 identifica la salida de Ediciones Beta III Milenio, S.l. fechada el 20 de abril de 2026. Bilbao. Fiebre y veneno (Novela) consta en tapa blanda con 298 páginas en castellano. Kindle y audiolibro quedan fuera de los formatos registrados para Santiago Valcárcel Alonso en esta referencia.",
+      "modulo": "encaje_documentado",
+      "texto": "La investigación sanitaria de Martín Aguirre en el Instituto Pasteur se solapa con crímenes ocultos bajo el contagio. Huelgas, presiones empresariales y servicios municipales nacientes sostienen la tensión. Encaja si gusta el cruce entre medicina forense y crónica urbana.",
       "evidencias": [
-        "isbn13",
-        "edicion",
         "sinopsis_editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El asesino que murió de viejo (Novela), de Ángel Barrios Begoña, este título sitúa el misterio en Bilbao desde el propio nombre. Muerte en la mina (Novela), de Acelino Ramos Ruiz, desplaza en cambio el escenario que anuncia su título a una mina.",
+      "texto": "A diferencia de Cada tarde a las ocho, centrada en el encierro pandémico de 2020, aquí el brote convive con disputas laborales en astilleros. Con Los dos reyes comparte el peso de los conflictos políticos, pero ancla la pesquisa en la ría bilbaína.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387673437",
-        "isbn-9791387673482"
+        "isbn-9788412957297",
+        "isbn-9788420456294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c66c8d6aebade6f5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "655351f84a8a42b9",
+  "origen": "gemini-web"
 }

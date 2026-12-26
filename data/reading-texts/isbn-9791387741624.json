@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras infantiles de novela gráfica que siguen Emmie & sus amigos y llegan a su tercer tomo. Janie nota que sus amigas la dejan de lado y se burlan de su ropa, mientras duda si Maya seguirá siendo su mejor amiga.",
+      "texto": "Tercer volumen de Emmie & Amigos, recomendado desde 9 años para lectoras de novela gráfica escolar. Janie nota burlas por su ropa y gustos mientras Maya duda si siguen teniendo algo en común.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad indicada empieza en 9 años, aunque Janie y Maya viven conflictos de doce: burlas por la ropa, gustos ridiculizados y miedo a perder a la mejor amiga. Son 256 páginas en tapa dura o Kindle, tercer volumen de una saga de cuatro, traducido por Mariola Cortés-Cros.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas",
+        "formatos_disponibles",
+        "saga_amazon",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Brianna se supera pone a Bri ante una fiesta especial, con un idioma que aprender, muchos invitados y un discurso en público que le da miedo. Janie es diferente se queda en el grupo de amigas: bromas sobre cómo viste, gustos burlados y una Maya que se aleja.",
+      "texto": "Izzy está en las nubes trata el valor de ser diferente en el segundo volumen. Janie es diferente desplaza el foco a aceptación propia cuando el grupo popular aparta y la mejor amiga se aleja.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387949099",
-        "isbn-9798890989758"
+        "isbn-9791387741518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7118ed2e2d93bbcc",
+  "fuente_hash": "250178d8a0f97f43",
   "origen": "meta-web"
 }

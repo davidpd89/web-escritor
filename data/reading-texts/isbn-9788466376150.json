@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta el próximo café (Antes de que se enfríe el café 4) (Best Seller | Ficción), de Toshikazu Kawaguchi, encaja con lectores de fantasía y narrativa contemporánea. Sus 200 páginas ofrecen una extensión relativamente breve; quien busque una novela independiente debe considerar que el título la identifica como el n.º 4 de una serie.",
+      "texto": "Cuarto volumen de la serie de Toshikazu Kawaguchi para quienes disfrutan de relatos corales sobre culpas pasadas y serenidad. En 200 páginas siguen el paso por el local el profesor Kadokura, Sunao y Mutsuo, Hikari y Michiko.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo de Penguin Bolsillo reúne las 200 páginas de Hasta el próximo café (Antes de que se enfríe el café 4) (Best Seller | Ficción) en una edición física compacta. También está disponible en Kindle, que permite llevar la lectura en formato digital y prescindir del volumen de papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula cuatro visitas breves —desde una propuesta rechazada hasta la despedida de un perro— bajo la condición de regresar antes de que se enfríe la taza. El conflicto consiste en cambiar la mirada sobre lo ocurrido sin borrarlo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de que se enfríe el café: 1 (Best Seller | Ficción) es la comparación más directa para Hasta el próximo café (Antes de que se enfríe el café 4) (Best Seller | Ficción): ambos pertenecen a la serie de Toshikazu Kawaguchi. El primero se identifica como el n.º 1 y el segundo como el n.º 4, por lo que ocupan posiciones distintas dentro de la misma colección.",
+      "texto": "Enlaza con El primer café del día en la estructura de cuatro retratos íntimos, aunque aquí pesa más la reconciliación con silencios cotidianos. Con Cuando el café esté listo comparte el cierre de ciclo, pero antecede a sus protagonistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466364041"
+        "isbn-9788466379335",
+        "isbn-9788466391375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2884236bd50e9b13",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "625130a9fb346fc9",
+  "origen": "gemini-web"
 }

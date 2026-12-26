@@ -1,48 +1,38 @@
 {
   "id": "isbn-9791387753887",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mariano Calvo Haya firma Lo inacabado (Eria), un libro de poesía de 106 páginas. Su extensión breve lo sitúa entre los poemarios cortos de Eolas Ediciones, sin la amplitud de una antología.",
+      "texto": "Lo inacabado interesa a lectores de poesía sobre decisiones pendientes y emociones que permanecen sin expresar. Mariano Calvo Haya reúne motivos como las cartas no enviadas, las despedidas y las declaraciones aplazadas. La referencia a la revolución amplía esa idea de postergación desde la vida íntima hasta la transformación colectiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "106 páginas en tapa blanda forman Lo inacabado (Eria), de Mariano Calvo Haya, en Eolas Ediciones, con fecha de publicación del 2026-06-01 e ISBN 9791387753887. Es un libro de poesía breve y su único formato es ese impreso en castellano, sin Kindle ni audiolibro. Quien lo busque en digital no encontrará otra vía entre los formatos de esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "La espera y la postergación constituyen el núcleo de Lo inacabado. Los asuntos dolorosos, las cartas y las declaraciones amorosas aparecen como acciones que se dejan para otro momento. La mención de la revolución introduce una dimensión política en una reflexión que comienza con las dificultades personales para actuar.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la deriva (Eria), de Bartolomé Ferrando, comparte con Lo inacabado (Eria) la referencia Eria en el título. Animalia: (A la rueda, rueda) (Eria), de Cecilia Domínguez Luis, añade el subtítulo entre paréntesis y cambia de autoría.",
+      "texto": "Lo inacabado comparte con A la deriva una poesía de imágenes que sugieren estados interiores sin desarrollar una narración convencional. A la deriva utiliza asociaciones entre paisaje, luz y música; Lo inacabado recurre a cartas, despedidas y decisiones aplazadas para relacionar la experiencia íntima con la posibilidad de cambio colectivo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387753757",
-        "isbn-9791387753788"
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36eff7d779c298a0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "07635e462a89ce13",
+  "origen": "copilot-web"
 }

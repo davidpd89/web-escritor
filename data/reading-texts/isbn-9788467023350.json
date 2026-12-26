@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aventuras de Huckeleberry Finn: 1 (Clásica), de Mark Twain, encaja con quien busca Clásicos y Aventuras en tapa blanda. Con 382 páginas, es una lectura de fondo para seguir una travesía larga en primera persona. No encaja con quien quiere novela breve actual o relato sin trasfondo de época.",
+      "texto": "Aventuras de Huckeleberry Finn interesa a lectores de aventuras con una fuerte crítica moral de la esclavitud. Huck y Jim recorren el río en busca de libertad, aunque cada uno huye de una forma distinta de sometimiento. Mark Twain deja que la voz infantil de Huck conduzca una narración donde el humor convive con la denuncia social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, que es la edición de Austral Editorial con 382 páginas. Ese soporte permite subrayar, prestar y releer sin depender de batería. No hay Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "La huida de Jim ante la amenaza de ser vendido convierte el viaje fluvial en una reflexión sobre la esclavitud. Huck, que también escapa de las normas de su entorno, cuenta los acontecimientos desde su perspectiva infantil. La combinación de sátira, superstición y realismo permite que una aventura aparentemente traviesa adquiera consecuencias éticas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El príncipe y el mendigo: 89 (NUEVA FONTANA), del mismo Mark Twain, comparte autor y colección de clásicos, pero cambia el río por la corte y el intercambio de identidades. Con Las aventuras de Tom Sawyer, también de Mark Twain, comparte universo y referencia editorial en clásicos, mientras este título toma a otro protagonista para el viaje. Quien ya leyó Tom Sawyer encontrará aquí la misma época con recorrido distinto.",
+      "texto": "Aventuras de Huckeleberry Finn comparte con El príncipe y el mendigo la crítica de Mark Twain a las desigualdades sociales mediante protagonistas jóvenes. El príncipe y el mendigo utiliza la confusión entre dos identidades para examinar el privilegio; Huckeleberry Finn convierte la fuga de Huck y Jim en una confrontación directa con la esclavitud.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416827947",
-        "isbn-9788408326656"
+        "isbn-9788412804607",
+        "isbn-9788416827947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbd279d110d1468d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ce350a3ee4af4a77",
+  "origen": "copilot-web"
 }

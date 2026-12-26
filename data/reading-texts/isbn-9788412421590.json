@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de narrativa contemporánea que prefieren una extensión de 132 páginas de Socorro Venegas. La edición de Editorial Contraseña es en castellano y permite una lectura concentrada en pocas sesiones. No es para quien busque una novela larga, fantasía o un ensayo.",
+      "texto": "La búsqueda del padre ausente interesa a lectores de novelas breves sobre secretos y heridas familiares. Andrea recibe una llamada después de diez años sin contacto y decide investigar antes de reunirse con él en Denver. Su paso por San Luis Potosí permite reconstruir recuerdos de una familia marcada por un acontecimiento trágico.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se conserva el ejemplar físico breve de Editorial Contraseña, útil para subrayar y regalar. En Kindle se lee en el móvil o en un lector y no ocupa espacio en la bolsa. Con 132 páginas, la diferencia práctica es transporte frente a objeto físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Andrea debe decidir si responde a la petición de un padre que desapareció de su vida durante una década. Antes de viajar a Denver, visita a su abuela paterna en San Luis Potosí para comprender las razones de aquella ausencia. La investigación personal se entrelaza con recuerdos familiares relacionados con una tragedia que alteró sus vínculos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La noche será negra y blanca se presenta en una edición de tapa blanda de Editorial Contraseña, publicada en 2024. Sus 132 páginas recuperan la primera novela de Socorro Venegas, aparecida originalmente en 2009. La narración mantiene como eje la búsqueda de Andrea y la reconstrucción de una historia familiar marcada por la ausencia.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vestido de novia comparte autora, Socorro Venegas, y una extensión parecida dentro de la narrativa contemporánea. La noche será negra y blanca se diferencia por su título centrado en la noche y por tener 132 páginas. Elegir entre ambos es decidir por el motivo del título, no por la extensión.",
+      "texto": "Vestido de novia también reconstruye una relación interrumpida mediante recuerdos, pero aborda la muerte de un marido y la vida posterior de su viuda. Leche de silencio utiliza memoria y testimonios para explorar las experiencias femeninas y los silencios heredados. La noche será negra y blanca centra su intriga en una hija que intenta comprender la desaparición de su padre.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412856767"
+        "isbn-9788412856767",
+        "isbn-9788483933848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "920762e0727f81cb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f666f0ec59331218",
+  "origen": "copilot-web"
 }

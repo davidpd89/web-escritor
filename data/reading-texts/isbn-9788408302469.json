@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles aficionados al fútbol y a la comparación entre Messi y Ronaldo que anuncia el título. Con 160 páginas, no es un cuento ilustrado breve para primeros lectores.",
+      "texto": "Messi y Cristiano Ronaldo se comparan en un libro de fútbol recomendado desde los 7 años. Matt Oldfield y Seth Burkett presentan sus trayectorias mediante cifras, anécdotas e ilustraciones, con una estructura que invita a valorar los argumentos a favor de cada jugador.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 160 páginas. Es el formato en papel para que un lector infantil lo lleve en la mochila y lo relea en casa.",
+      "modulo": "edad_y_formato",
+      "texto": "La rivalidad deportiva entre Lionel Messi y Cristiano Ronaldo se presenta desde los 7 años en 160 páginas ilustradas. El contenido combina estadísticas y curiosidades, de manera que la lectura se organiza alrededor de comparaciones concretas y no de una biografía extensa de cada futbolista.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara directamente con GOAT. Pelé vs. Maradona (Los GOAT del fútbol), de los mismos autores, Matt Oldfield y Seth Burkett. Comparten serie y planteamiento de duelo; cambia la pareja de futbolistas del título.",
+      "texto": "GOAT. Pelé vs. Maradona mantiene la comparación entre dos futbolistas mediante datos e ilustraciones, pero cambia a los protagonistas históricos. El gran libro de los mundiales de fútbol amplía el enfoque hacia la historia de la competición, mientras que Messi vs. Ronaldo plantea una rivalidad individual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408302483"
+        "isbn-9788408302483",
+        "isbn-9791387709624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5344fb7b3205a150",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8c347939a48ff5b5",
+  "origen": "copilot-web"
 }

@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro-diorama de las flores (Ciencia y Naturaleza), de Michael Scott, une flores y diorama dentro de Ciencia y Naturaleza. Folioscopio lo clasifica en Divulgación científica y Arte y diseño, con 112 páginas fechadas el 2026-02-11.",
+      "texto": "Más de 50 especies de flores se presentan a lectores desde los 10 años interesados en botánica e ilustración. Michael Scott combina descripciones de sus características con imágenes detalladas. Las piezas extraíbles permiten convertir parte del volumen en una composición tridimensional de papel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa dura de Folioscopio, ISBN 9788410380127, forman El libro-diorama de las flores (Ciencia y Naturaleza). No consta tapa blanda ni Kindle para esta edición en castellano de Michael Scott.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "titulo",
-        "idioma",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro-diorama de las flores relaciona la observación botánica con la representación artística. Las ilustraciones muestran diferencias de formas y colores entre especies de distintos lugares. El mecanismo de piezas desmontables añade una dimensión manual que permite examinar los contornos vegetales fuera de la página.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Floripedia: Una exploración de la belleza y el arte de las flores (CONOCIMIENTO), de Colvin, también trata las flores desde la belleza y el arte. El libro-diorama de las flores (Ciencia y Naturaleza) se distingue por el diorama y por Ciencia y Naturaleza.",
+      "texto": "El libro-diorama de las mariposas también combina divulgación naturalista con una estructura visual centrada en formas y colores. El libro-diorama de las flores sustituye los insectos por más de cincuenta especies vegetales e incorpora piezas extraíbles para construir una representación tridimensional.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419043610"
+        "isbn-9788410380134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91168e0d90db63b7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "429078d5a166a0b1",
+  "origen": "copilot-web"
 }

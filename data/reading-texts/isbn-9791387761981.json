@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desfibrilador (Poesia) reúne los intereses de quienes buscan poesía y relatos vinculados al ámbito juvenil. El volumen publicado por Lunwerg Editores comprende 200 páginas y se sitúa entre las lecturas relacionadas con cuestiones sociales y familiares.",
+      "texto": "A lectores de poemario íntimo les recomiendo este expediente clínico de Gilraen Eärfalas. Una paciente de 25 años vive su mal de amores como arritmias, pruebas y cirugías de urgencia. Cada día de internamiento es una etapa del duelo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "De la nota de ingreso al alta voluntaria, la medicina nombra pérdida, abandono, duelo y memoria. Dependencia emocional, herida paterna, infancia y traumas se entrelazan con terminología médica. Aprender a no reanimar lo que ya murió cierra el recorrido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo constituye una lectura afín por su vinculación con la expresión poética. Desfibrilador (Poesia) incorpora también la dimensión del relato dentro de su planteamiento literario.",
+      "texto": "Topografía marina propone poética del desplazamiento, tránsito y mapas incompletos. Desfibrilador se desplaza por un expediente clínico, de ingreso a alta voluntaria, tras un mal de amores. Ambos usan una metáfora sostenida; cambia el mar por el corazón que insiste en latir.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9788419132871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b36ad53f7f56d9e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3cc585ee39097833",
+  "origen": "meta-web"
 }

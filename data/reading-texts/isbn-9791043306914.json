@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los dos primeros volúmenes de Wistoria interesan a lectores juveniles que quieren comenzar la historia de un aprendiz de mago sin poderes. El protagonista compensa esa carencia mediante su dominio de la espada. El pack permite conocer el planteamiento inicial de la serie antes de continuar con sus enfrentamientos posteriores.",
+      "texto": "Manga shônen de inicio para quien quiera entrar en Wistoria con sus dos primeros volúmenes reunidos. Omori Fujino plantea en 192 páginas un protagonista sin magia que compensa con esgrima.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada desde los 12 años, con duelos fantásticos y presión escolar en un entorno mágico. La traducción de Ruben Suárez conserva un tono de acción directa apto para lectura juvenil.",
+      "evidencias": [
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El protagonista aspira a convertirse en mago pese a no disponer de capacidades mágicas. Su habilidad con la espada constituye la principal diferencia respecto a quienes dominan los hechizos. Los dos primeros volúmenes presentan ese conflicto de formación y superación, que sirve de base para las aventuras posteriores de Wistoria.",
+      "texto": "Abre la serie con el contraste clásico entre carencia mágica y destreza física, empaquetado como reclamo editorial. El conflicto gira en torno a sostenerse en una academia dominada por hechiceros.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wistoria. Wand & Sword, 10 continúa la trayectoria del aprendiz cuando ya ha conseguido acceder a la Torre y debe enfrentarse a magos privilegiados. Pack Wistoria reúne las dos primeras entregas, centradas en establecer su falta de poderes y su habilidad con la espada. Wistoria. Wand & Sword, 11 desarrolla posteriormente una investigación sobre un traidor.",
+      "texto": "A diferencia de Wistoria. Wand & Sword, 10, que ya avanza en el recorrido de Will Serfort, este pack funciona como puerta de entrada. Con Wistoria. Wand & Sword, 11 comparte mundo y reparto, sin el giro de traición posterior.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791043309854",
@@ -35,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "75d0b3ab26443e84",
-  "origen": "copilot-web"
+  "fuente_hash": "6ca5892b13589a59",
+  "origen": "gemini-web"
 }

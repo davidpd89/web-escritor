@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santiago Mazarrasa firma Casilla vacía dentro de la narrativa contemporánea de Alianza Editorial. Sus 232 páginas sitúan la lectura en una extensión media, sin serie indicada en el título.",
+      "texto": "Cuatro amigos se reúnen para pescar frente al Cantábrico antes de que un accidente transforme definitivamente sus vidas. Interesa a lectores de narrativa generacional sobre duelo y precariedad. Santiago Mazarrasa relaciona la pérdida con la emigración, el trabajo insatisfactorio y las formas de evasión de quienes permanecen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Alianza Editorial ofrece Casilla vacía en tapa blanda y en Kindle. La versión impresa suma 232 páginas; la digital mantiene el mismo título de Santiago Mazarrasa sin encuadernación.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Una jornada de pesca en Santander reúne a cuatro amigos que recuerdan a quienes abandonaron su entorno. La muerte de uno de ellos durante el regreso convierte aquella conversación en una despedida definitiva. Los supervivientes intentan afrontar la ausencia entre trabajos rutinarios, desplazamientos y consumo recreativo de drogas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cruz torcida, de Sally Carson, comparte vecindad de catálogo con Casilla vacía como narrativa contemporánea breve. Afterwork, de Laia Castel, ofrece otra opción contemporánea, mientras Santiago Mazarrasa queda identificado por Alianza Editorial y sus 232 páginas.",
+      "texto": "Las alas de la mariposa también utiliza la amistad entre varias personas para explorar dificultades vitales, pero sigue a cuatro mujeres unidas por un vínculo duradero. Casilla vacía concentra el conflicto en una pérdida repentina y sus consecuencias generacionales. El peso del silencio comparte la preocupación por las segundas oportunidades, aunque incorpora viajes temporales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370092344",
-        "isbn-9788467081282"
+        "isbn-9781837009473",
+        "isbn-9791387868673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f8ec091d375904b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4a46c8d7ff3ce9b5",
+  "origen": "copilot-web"
 }

@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y la ciencia del cáncer, contada como biografía de la enfermedad. No encaja con quien busque un manual médico breve o un texto de consulta rápida, porque son 840 páginas de ensayo.",
+      "texto": "Para lectores de divulgación médica extensa que aceptan 840 páginas de historia y humanidad. Siddhartha Mukherjee, oncólogo e investigador, amplía biografía del cáncer premiada con Pulitzer hasta tratamientos emergentes recientes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El emperador de todos los males (edición ampliada): Una biografía del cáncer, de Siddhartha Mukherjee, solo está disponible en tapa blanda en Debate, en castellano, con 840 páginas. El grosor pide leerlo en casa, con marcapáginas, porque no es un libro para llevar en el bolsillo ni para terminar en una tarde. La tapa blanda permite abrirlo con comodidad para volver a un capítulo o a un pasaje y seguir la edición ampliada en orden.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Crónica desde orígenes a quimioterapia, radioterapia, cirugía y prevención, tras siglo de ensayos y avances pequeños. Enfoque combina ciencia, ética médica y vidas entrelazadas de oncólogos, pacientes y familias con pocas esperanzas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años la ambición de explicar un tema amplio a lo largo de la historia. El de Siddhartha Mukherjee se centra en el cáncer, mientras el de Jared Diamond abarca la historia de la humanidad.",
+      "texto": "Armas, gérmenes y acero explica desigualdades mundiales en trece mil años, también con Pulitzer. Ensayo de una historia médico-quirúrgica de la isla de Puerto Rico es fuente de 1875; Mukherjee actualiza enfermedad compleja hasta futuro terapéutico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388387692"
+        "isbn-9791388387692",
+        "isbn-9782387813794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "925119506d3143a3",
+  "encargo": 2,
+  "fuente_hash": "9d4f2a5bbe61b336",
   "origen": "meta-web"
 }

@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana María López Expósito titula La espía rusa una novela de 300 páginas incluida en arte y diseño por Diwan Mayrit. El espionaje anunciado en el título marca el conflicto para quien busca misterio con una espía como centro. Su extensión la sitúa como lectura de novela, no de relato breve.",
+      "texto": "Una pistola guardada bajo la almohada tras una noche de angustia presenta a Anastasia para lectores de intriga con espía rusa. Al levantarse enciende la radio para oír las últimas noticias del locutor.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "300 páginas en tapa blanda tiene la edición de Diwan Mayrit de La espía rusa. Apareció en castellano el 9 de marzo de 2026. Los formatos disponibles recogen únicamente esa tapa blanda, sin versión Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Despertares repetidos, zapatero donde esconder el arma y radio encendida crean amenaza doméstica inmediata. La escena inicial deja la tensión en lo que anuncien las noticias, no en una explicación previa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El espía de Gibraltar (Novela histórica) comparte el espionaje como eje, aunque su título lo ancla a Gibraltar. Lienzo de sangre: Las doce llaves, 3 (Novela) se diferencia porque el título lo identifica como el n.º 3 de Las doce llaves.",
+      "texto": "La espía del abrigo gris también convierte a una mujer en otra para encontrar a su hijo en la España de posguerra. Lienzo de sangre suma persecuciones, sobornos y venganza, lejos de Anastasia y su radio.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408306108",
-        "isbn-9788425374425"
+        "isbn-9788401042089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5d5275c688a387f",
+  "encargo": 2,
+  "fuente_hash": "32fe8f31265ef919",
   "origen": "meta-web"
 }

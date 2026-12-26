@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane BINGHAM propone Mi familia y su historia (En mis propias palabras) para público infantil. Quien busca historia familiar y tiempo libre en un mismo libro encuentra aquí 96 páginas.",
+      "texto": "Entre 8 y 12 años, jóvenes detectives pueden preguntar cómo era la escuela de la abuela. Jane Bingham propone explorar familia y localidad con fotos, documentos y objetos antiguos. Primer trabajo del tío abuelo abre 96 páginas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Usborne describe Mi familia y su historia (En mis propias palabras) con encuadernación en espiral, aunque el formato disponible citado es tapa blanda. Jane BINGHAM suma 96 páginas en castellano, con ISBN 9781806070114. No constan Kindle ni audiolibro, así que conviene fijarse en esa espiral de 96 páginas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se hacen preguntas a mayores y se registran hallazgos sobre juguetes, ropa, peinados, comida, transporte y vacaciones. Fotos y objetos antiguos sirven como pistas de personas y lugares. Cada tema investigado se anota en el propio libro.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 8 a 12 años, 96 páginas en tapa blanda de 20,3 × 24,6 cm dejan sitio para registrar hallazgos. Preguntas a mayores y temas como comida o vacaciones se trabajan por partes. Formato amplio ayuda a pegar recuerdos familiares y locales.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Origami de animales (Figuras con papel) también es una actividad infantil, centrada en figuras con papel. Mi familia y su historia (En mis propias palabras) orienta la actividad a la familia y su historia, no a animales de papel.",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos plantea enigmas breves para detectives. Mi familia y su historia investiga escuela de la abuela, fotos y objetos antiguos reales. Enigmas inventados cronometrados frente a archivo familiar propio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342326"
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db9b0c60f82db554",
+  "encargo": 2,
+  "fuente_hash": "a4780778823126a8",
   "origen": "meta-web"
 }

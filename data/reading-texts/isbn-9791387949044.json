@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alex Aster abre con Starside una historia de fantasía y romance juvenil, y el título lo identifica como el n.º 1 de Starside. Quien empiece por este volumen entra al principio de esa serie, dentro de Sin límites.",
+      "texto": "Starside inaugura una saga de fantasía juvenil basada en pruebas mortales para conseguir magia. Desde los 16 años, interesa a lectores de romantasy con rivalidad y traiciones antiguas. Aris participa para vengar a su familia y debe enfrentarse a Harlan Raker, el guardia enmascarado que la traicionó años atrás.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, Starside presenta una competición donde los aspirantes pueden morir y la desconfianza resulta esencial para sobrevivir. Aris arrastra la pérdida de su familia y un deseo de venganza relacionado con Harlan. La violencia fantástica, las amenazas divinas y los secretos familiares son los elementos más delicados.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "592 páginas en tapa dura forman la edición en castellano de Alfaguara de Starside (Starside 1) (Sin límites), de Alex Aster, publicada en 2026. No hay tapa blanda, Kindle ni audiolibro entre los formatos recogidos, así que quien quiera empezar Starside en esta edición tiene que asumir ese volumen único en tapa dura. El título lo identifica como el n.º 1, dentro de Sin límites.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada cincuenta años, Starside permite que cincuenta aspirantes compitan por obtener magia mediante una prueba letal. Aris entra impulsada por la venganza, pero su supervivencia puede depender de Harlan Raker, antiguo traidor y guardia del rey. La competición combina alianzas forzadas, secretos familiares y la intervención de poderes divinos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lightlark (Lightlark 1) (Sin límites), de Alex Aster, comparte autora, colección Sin límites y condición de primer volumen señalado en el título. Crowntide (Lightlark 4) (Sin límites) pertenece en cambio a Lightlark y su título lo identifica como el n.º 4, mientras que Starside (Starside 1) (Sin límites) inicia Starside.",
+      "texto": "Starside comparte con El rey de los lobos el inicio de una saga de romantasy con relaciones prohibidas y amenazas sobrenaturales. El rey de los lobos desarrolla una historia vinculada a hombres lobo; Starside organiza su conflicto alrededor de una competición mortal por la magia y del reencuentro de Aris con Harlan, responsable de una antigua traición.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387741273",
-        "isbn-9788419191755"
+        "isbn-9786073874762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e84610bc42d0552",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d93d2a428b4b9340",
+  "origen": "copilot-web"
 }

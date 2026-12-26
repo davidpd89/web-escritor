@@ -1,41 +1,37 @@
 {
   "id": "isbn-9791370331733",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y el ensayo, y en concreto en la huella de España. No encaja con quien busque una novela histórica ni un manual de estudio con ejercicios.",
+      "texto": "Estudiosos de Guerra Civil en literatura francesa encontrarán memoria vivida, recordada y heredada en país vecino. Malraux, Bernanos, Weil y Semprún quedan junto a corpus menos estudiado de brigadistas y corresponsales.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para leer sus 255 páginas en casa o fuera de ella. Su extensión lo hace abordable para una lectura seguida sin exigir una edición de consulta.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trotskistas, estalinistas, anarquistas, intelectuales fascistas y observadores menos militantes amplían foco. Trauma bélico y memoria familiar transmitida por generaciones incluyen conocimiento indirecto desde Francia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Miradas de fuera a dentro comparte el interés por la historia y las culturas, aunque se centra en la antropología en Castilla y León. Joyas, poder y magnificencia, de Varios autores, también es una obra colectiva, pero gira en torno a las joyas y el poder, no a la huella de España.",
+      "texto": "Miradas de fuera a dentro recorre antropología académica y culturas populares de Castilla y León. Joyas, poder y magnificencia estudia hijas de Reyes Católicos y diplomacia, lejos de literatura francesa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413204284",
-        "isbn-9788413204390"
+        "isbn-9788413204390",
+        "isbn-9788413204284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "382bba0eaa3a6f5e",
+  "encargo": 2,
+  "fuente_hash": "751a657cd9995af9",
   "origen": "meta-web"
 }

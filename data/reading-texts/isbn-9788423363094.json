@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que buscan una novela larga, pues Los elegidos (Áncora & Delfín) consta de 512 páginas. No encaja si busca humor breve de supervivencia escolar, aunque Nando López tenga títulos en esa línea.",
+      "texto": "Interesará a lectores de novelas históricas que exploran la libertad afectiva en contextos de represión política. La convivencia de una antigua cantante, un bibliotecario y varios estudiantes permite acercarse a las contradicciones entre la vida privada y las convenciones del franquismo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle. La tapa blanda, con 512 páginas de Ediciones Destino, resiste mejor la lectura prolongada; en Kindle pesa menos y permite llevar las 512 páginas en un solo dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "La actividad teatral universitaria introduce una dimensión política en una historia inicialmente centrada en el matrimonio y sus secretos. Los preparativos de un congreso de escritores relacionado con círculos comunistas clandestinos conectan las decisiones íntimas de los personajes con su entorno cultural.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los elegidos (Novela), de Nando López, es el mismo título con distinta presentación editorial, por lo que la comparación es directa de edición. Dilo en voz alta y nos reímos todos: Manual (gamberro) de supervivencia en Secundaria (Humor), de Nando López, comparte autor con Los elegidos (Áncora & Delfín) pero se separa en tono y público al ser humor.",
+      "texto": "Dilo en voz alta y nos reímos todos convierte las experiencias profesionales de la enseñanza secundaria en materia humorística. Los elegidos también concede espacio a un entorno académico, aunque lo utiliza para desarrollar un conflicto histórico entre la expresión artística, la identidad personal y las restricciones políticas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427047587",
-        "isbn-9788423367290"
+        "isbn-9788427047587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dc912edbf5f6593",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "39efeebcbaa6b582",
+  "origen": "chatgpt-web"
 }

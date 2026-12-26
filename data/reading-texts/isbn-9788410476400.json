@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo Ubú reúne a Ubú bajo el nombre de Alfred Jarry y el 7 de Artes escénicas. Son 512 páginas, una extensión que marca el carácter recopilatorio anunciado por Todo. Quien busque a Ubú reunido en Artes escénicas tiene aquí ese volumen concreto.",
+      "texto": "Lectores de teatro francés que quieren ciclo completo de Ubú en castellano con documentos inéditos. Alfred Jarry reúne Ubú, rey, Ubú encadenado, Ubú cornudo y Ubú en la colina. Almanaques traducidos íntegramente amplían sombra del personaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pepitas de calabaza edita en castellano Todo Ubú: 7 (Artes escénicas), de Alfred Jarry, en tapa blanda. El volumen reúne 512 páginas y se clasifica entre clásicos, humor y teatro, con publicación el 2026-08-26. Para este 7 de Artes escénicas, el formato registrado es el impreso en tapa blanda.",
+      "modulo": "encaje_documentado",
+      "texto": "Gran ciclo ubuesco se lee como conjunto, no obra suelta, con textos y fragmentos donde Ubú se proyecta sobre Jarry. Cuatro piezas principales ordenan redondeada sombra teatral. Documentos esenciales completan mapa del personaje.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición a cargo de Julio Monteverde, nueva traducción y Almanaques por primera vez íntegros en castellano. Pepitas de calabaza suma documentos inéditos en 512 páginas, tapa dura y tapa blanda. Se presenta como más completa hasta la fecha en lengua castellana.",
+      "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "otros_papeles",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres sombreros de copa (Serie roja(+14)), de Miguel Mihura, se identifica por los tres sombreros de copa. Todo Ubú: 7 (Artes escénicas), de Alfred Jarry, se identifica por reunir a Ubú en Artes escénicas.",
+      "texto": "Teatro I reúne Molière con La escuela de las mujeres, El tartufo y Don Juan en canon europeo. Teatro III de Pablo Albarello reproduce teatro del absurdo según Martin Esslin. Aquí Jarry concentra ciclo Ubú y almanaques en un volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420470238"
+        "isbn-9788491053743",
+        "isbn-9791399168822",
+        "isbn-9788491053736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e12bd084dfe08a06",
+  "encargo": 2,
+  "fuente_hash": "b7416ab35be621b3",
   "origen": "meta-web"
 }

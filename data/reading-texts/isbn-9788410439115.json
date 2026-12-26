@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta que acabe la guerra, de Bruno Puelles, se presenta como novela histórica con componente de aventuras. Con 320 páginas, desarrolla una narración extensa centrada en un conflicto bélico anunciado desde el título.",
+      "texto": "Destinado a lectores de aventuras que disfrutan de historias sobre el poder de la literatura en circunstancias adversas. La combinación de periodismo satírico, publicación de ficción por entregas y una expedición peligrosa proporciona una premisa vinculada al oficio de contar historias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hasta que acabe la guerra consta en tapa blanda y Kindle, según los formatos disponibles de Plata. El impreso tiene 320 páginas e ISBN 9788410439115. Su publicación editorial es el 3 de febrero de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Una imprenta recuperada entre los restos de una ciudad destruida permite que Timothy y Chio emprendan una iniciativa editorial. La desaparición del novelista que publica en su periódico transforma ese proyecto en una búsqueda urgente por un territorio devastado por la guerra.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La puerta del fin del mundo: 29 (Las puertas de lo posible) también lleva la firma de Bruno Puelles. A diferencia de ese título vinculado a una serie, Hasta que acabe la guerra se clasifica como novela histórica y aventuras.",
+      "texto": "La puerta del fin del mundo comparte el interés por incorporar cuestiones sociales a una propuesta de ficción. Aquel libro parte de la proliferación de teorías conspirativas, mientras Hasta que acabe la guerra sitúa la actividad periodística y la creación literaria en medio de un conflicto armado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419453532"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e358df81013cd044",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0967f258cad85c76",
+  "origen": "chatgpt-web"
 }

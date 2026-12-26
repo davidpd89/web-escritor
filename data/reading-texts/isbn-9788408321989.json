@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en continuar una serie de novelas románticas, pues el título identifica este volumen como el segundo. Quienes prefieran comenzar por el primer libro de una colección o busquen una lectura sentimental breve encontrarán menos afinidad con esta novela de 416 páginas.",
+      "texto": "Segunda entrega de Vancouver Storm, dirigida a quienes disfrutan del romance fingido y la puya entre bandos rivales. Stephanie Archer construye en 416 páginas el vínculo con Rory Miller, con traducción de María Cárcamo Ramos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 416 páginas se presentan en una edición de bolsillo con encuadernación en tapa blanda. Este formato permite alternar la lectura en casa con los desplazamientos habituales y conservar el ejemplar junto al resto de la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "Una expareja sirve de chispa para pactar un noviazgo simulado con el antiguo alumno y estrella del hielo. El conflicto surge cuando la cercanía y el trato protector difuminan el acuerdo inicial.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tras el hielo (Vancouver Storm, 1) (Novela) y Cómplices (Vancouver Storm, 3) (Novela) pertenecen a la misma serie de Stephanie Archer. La numeración presente en los títulos coloca este libro entre ambos, una diferencia relevante para quienes siguen el orden de la colección.",
+      "texto": "Con Tras el hielo mantiene el universo del equipo y el humor, pero sustituye la convivencia de asistente por el pacto de fachada. Respecto a Cómplices, cambia la amistad previa por el pique de rivalidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408322030",
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15b7067069369b72",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5ce76c9cda032797",
+  "origen": "gemini-web"
 }

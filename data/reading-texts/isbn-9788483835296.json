@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos de Almudena Grandes que prefieren piezas separadas a una novela larga, en 256 páginas. Permite leer por unidades y dejar el libro entre relato y relato sin perder un hilo único. No encaja con quien busque una única historia extensa o una trama continuada de principio a fin.",
+      "texto": "Destinado a aficionados al cuento largo que siguen decisiones obstinadas en edades muy distintas. Almudena Grandes reúne siete piezas en 256 páginas con Maxi-tusquets. Ocupó el nº 330 en Ficción sobre mujeres contemporáneas el 26 de diciembre de 2026.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, en libro de bolsillo de Maxi-tusquets con 256 páginas. Ese tamaño facilita llevarlo a diario y leer un relato por trayecto sin cargar una novela grande. Para conservarlo junto a otros títulos de Almudena Grandes, ocupa menos espacio en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "De Miguela y Malena hasta las protagonistas de El vocabulario de los balcones o La buena hija, cada relato mide el pulso contra lo inevitable. El motor común es torcer el destino por seducción o razón. Se edita en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Escalera interior (Biblioteca Almudena Grandes), de Almudena Grandes, por compartir autora y permitir contrastar registros. Se diferencia porque Modelos de mujer: 1 se clasifica como relatos y suma 256 páginas en libro de bolsillo. Quien prefiera leer por piezas tiene aquí la opción fragmentada frente a una lectura continuada.",
+      "texto": "Con Escalera interior comparte la galería de figuras femeninas, pero sustituye la crónica periodística por ficciones breves cerradas. Frente a Voces que cuentan, prescinde de la viñeta gráfica para trabajar la prosa narrativa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788413415123",
         "isbn-9788411077774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3be7025d6f74b0f6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f91ccdd40280287b",
+  "origen": "gemini-web"
 }

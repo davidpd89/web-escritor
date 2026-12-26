@@ -1,44 +1,39 @@
 {
   "id": "isbn-9788498891577",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los propios dioses: 118, de Isaac Asimov, encaja con lectores adultos de ciencia ficción que buscan una novela de 264 páginas de un autor clásico del género. No encaja con quien prefiera narrativa contemporánea sin ese marco, ni con quien busque relatos breves para leer a ratos.",
+      "texto": "Interesa a lectores de ciencia ficción especulativa que disfrutan de dilemas científicos con consecuencias para civilizaciones enteras. La Bomba de Electrones proporciona energía abundante mediante un intercambio con otro universo, pero amenaza la estabilidad de ambos mundos. La novela combina el rechazo a las advertencias científicas con una perspectiva alienígena de biología y organización social diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, en la edición de Alamut de 264 páginas. Esa presentación protege mejor el ejemplar de Isaac Asimov para conservarlo en la estantería y releerlo, aunque resulta menos flexible que una tapa blanda para llevarlo de viaje.",
+      "modulo": "encaje_documentado",
+      "texto": "Ciencia ficción de universos paralelos centrada en un avance energético que puede provocar una catástrofe. Mientras algunos científicos humanos intentan advertir del peligro, en el ParaUniverso una tríada de seres busca comprender las consecuencias del intercambio de materia. El conflicto enfrenta los beneficios inmediatos de una tecnología con sus riesgos físicos y éticos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El Fin de la Eternidad / The End of Eternity, de Isaac Asimov, por compartir autor y terreno de ciencia ficción. Se diferencia por el título, Los propios dioses: 118, y porque esta edición de Alamut tiene 264 páginas en tapa dura.",
+      "texto": "Los Propios Dioses presenta la misma premisa de intercambio de materia entre universos con leyes físicas distintas, por lo que constituye una alternativa editorial de la propia novela. El Fin de la Eternidad también explora las consecuencias de intervenir en procesos físicos extraordinarios, pero se centra en viajes temporales, mientras Los propios dioses desarrolla una crisis energética y científica entre realidades paralelas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786287897472",
         "isbn-9786287897571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e38f81cd53236629",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ac3fc782a16c5ec2",
+  "origen": "copilot-web"
 }

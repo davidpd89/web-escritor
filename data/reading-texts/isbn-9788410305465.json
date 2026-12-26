@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última dinastía (Distrito Manhua), de Mo Fei, pertenece a la narrativa gráfica juvenil vinculada al terror y al misterio. Su título sitúa una dinastía como referencia central y la denominación Distrito Manhua identifica la línea de publicación. La combinación de ambas temáticas orienta la lectura hacia una historia gráfica de intriga.",
+      "texto": "Lectores de manhua de terror romántico siguen a Gao Ying al llegar a Guangzhou para estudiar Bellas Artes. La residencia cerrada lo obliga a alojarse en un hotel antiguo con un dueño aristócrata Qing.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La última dinastía (Distrito Manhua) reúne 280 páginas en tapa dura. Distrito Manga publica esta edición en castellano, identificada con el ISBN 9788410305465. El volumen de Mo Fei pertenece a la línea Distrito Manhua y utiliza encuadernación rígida.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Dieciséis años es la edad recomendada ante hotel maldito, crimen atroz sin resolver y demonio latente. Sucesos inquietantes y una lucha de siglos ponen a Gao Ying ante un umbral difícil de desandar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un estudiante recién llegado sospecha que hotel y propietario esconden secretos de siglos. Encerrar a un demonio por el bien de la humanidad convierte la estancia forzada en destino.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As the Gods will 1 (Shônen): Universo Manga, de Muneyuki Kaneshiro y Akeji Fujimura, comparte con La última dinastía (Distrito Manhua) su pertenencia a la narrativa gráfica de origen asiático. La diferencia está en su identificación editorial: As the Gods will se presenta como shônen numerado dentro de Universo Manga, mientras que La última dinastía pertenece a Distrito Manhua y se relaciona con el terror y el misterio juvenil.",
+      "texto": "Caminando con la muerte 2 pone a la familia Kurosu pendiendo de un hilo en su segundo tomo. La última dinastía concentra el peligro en un hotel de Guangzhou, su dueño Qing y un crimen antiguo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410305717"
+        "isbn-9788410305816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0306d1dd8264fb6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "db2375d2b47b2715",
+  "origen": "meta-web"
 }

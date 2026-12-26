@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "220 páginas de poesía reúne La vida corriendo hermosa hacia los desagües: 27 (Aura), de Carlos Barral Álvarez. Quien busca un poemario extenso en la colección Aura tiene aquí su número 27.",
+      "texto": "Quien busca poemas sueltos para subrayar encuentra aquí un repertorio de Carlos Barral Álvarez. No exige trama ni desarrollo largo, sino versos pensados para anotar, copiar o guardar según el momento. Funciona como un muestrario de estados de ánimo en Eolas Ediciones.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen renuncia al suspense y a la narración continua para ordenar sensaciones en hilera. Nostalgia, alegría, señaldá y euforia se suceden como estampas breves sin un arco argumental. El propio autor plantea el libro como un catálogo cromático de emociones.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "220 páginas en tapa blanda componen La vida corriendo hermosa hacia los desagües: 27 (Aura), de Carlos Barral Álvarez, en Eolas Ediciones. El 27 lo identifica dentro de Aura y la publicación editorial es el 9 de febrero de 2026. No figura Kindle ni audiolibro como formato disponible.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La belleza de la palabra poética: 34 pone la belleza de la palabra poética en primer plano. La vida corriendo hermosa hacia los desagües: 27 (Aura) se diferencia por la imagen de la vida corriendo hacia los desagües y por la colección Aura.",
+      "texto": "Con Atemporal comparte la vocación de mapa emocional en verso, aunque el libro de Carlos Barral Álvarez apuesta por el golpe inmediato frente al recorrido de largo aliento. Frente a Unos poemas después, prioriza el catálogo de registros sobre el refugio íntimo de una sola herida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387753719"
+        "isbn-9789962284642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf1558a65da58db7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df08739891058e45",
+  "origen": "gemini-web"
 }

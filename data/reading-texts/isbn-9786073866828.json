@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del humor gráfico de Trino y de las viñetas sobre el fútbol. Quien busque una novela narrada o un ensayo sobre el Mundial no encontrará aquí ese tipo de lectura.",
+      "texto": "Sátira gráfica de 128 páginas sobre el Mundial 2026. Trino caricaturiza árbitros, locutores y rituales de sofá entre México, Estados Unidos y Canadá. Conviene a aficionados al fútbol con gusto por el chiste rápido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda en castellano, con 128 páginas de humor gráfico de Trino sobre el Mundial. Ese volumen corto se lee en una sentada, se lleva bien en la mochila y se presta a releer viñetas sueltas o a regalarlo. Quien prefiera leer en el móvil o escuchar el libro deberá buscar otra vía, porque aquí solo está disponible este formato físico.",
+      "modulo": "encaje_documentado",
+      "texto": "En lugar de crónica táctica, el álbum exagera las manías de la retransmisión y la fe supersticiosa de la afición. El humor funciona por acumulación de estampas reconocibles. Encaja como lectura ligera en torno al torneo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Ja-já de Rius / Rius's Ha-Ha, de Luis Gantús, comparte el humor dibujado desde la tradición mexicana. El libro de Trino se centra en el Mundial, mientras el de Luis Gantús parte de otra mirada cómica y de otro autor.",
+      "texto": "A diferencia de Zipi y Zape. Futbolerías, pensada como aventura infantil de patio, aquí manda la burla adulta sobre medios y sedes. Con Mortadeluxe comparte el gag de trazo exagerado, pero acota el blanco al espectáculo televisivo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073842204"
+        "isbn-9788402431592",
+        "isbn-9788402432063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad1c8e0edcfbb02d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bd17b7c4651618ea",
+  "origen": "gemini-web"
 }

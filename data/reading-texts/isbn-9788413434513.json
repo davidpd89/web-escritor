@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un lobo feroz anunciado en el bosque pone a prueba a lectoras y lectores pequeños en 32 páginas ilustradas. Anne Derenne usa humor e ironía y personajes escondidos tras arbustos, piedras o árboles.",
+      "texto": "Desde los 4 años, el aviso de un lobo peligroso convierte la lectura en un juego de valentía y curiosidad. Anne Derenne invita a observar los escondites del bosque y cuestionar las apariencias. El humor surge de las advertencias dirigidas al lector y de las sorpresas que aparecen al avanzar.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Las 32 páginas ilustradas están recomendadas desde los 4 años y permiten una lectura participativa. El libro interpela directamente al niño para que busque personajes entre árboles, piedras y arbustos. La combinación de advertencias y humor facilita compartir la experiencia con un adulto hasta llegar al desenlace.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Arta Game - Busca y encuentra también pide localizar elementos ocultos. Aquí la búsqueda ocurre dentro de una historia de Anne Derenne que interpela al lector y guarda un final inesperado.",
+      "texto": "Alerta: ¡Nos llevan al bosque! también utiliza una excursión forestal como escenario de humor infantil. Peligro, ¡hay un lobo en el bosque! transforma ese espacio en un juego de observación y falsas amenazas. Minitwins nº 06 comparte el planteamiento de aventura cómica, pero sigue a personajes recurrentes en formato de cómic.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387972165"
+        "isbn-9791387781347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53c1f45ea523cb33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8a244cae5c9090e9",
+  "origen": "copilot-web"
 }

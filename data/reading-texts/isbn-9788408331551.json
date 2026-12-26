@@ -4,50 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trilogía Evermore, 1 identifica a Rose in chains (Trilogía Evermore, 1): Edición limitada (Colección Especial) como arranque de trilogía. Briony Rosewood, princesa de Eversun, es capturada tras la guerra con Bomard y subastada a Toven Hearst.",
+      "texto": "Apertura de la trilogía Evermore, orientada desde los 16 años a lectores de fantasía romántica de corte bélico. Julie Soto desarrolla en 608 páginas la caída de Briony Rosewood, con traducción de María Cárcamo Ramos.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Ajustada a partir de 16 años, gira en torno al cautiverio, la subasta y la derrota militar. La violencia política y la desigualdad entre bandos sostienen un clima áspero.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Romantasy con princesa despojada de su magia, familia Hearst con secretos y rebelión latente. Julie Soto pone a Briony entre la venganza contra su enemigo y la posibilidad de que él sea su esperanza.",
+      "texto": "Sitúa a una princesa sin magia bajo custodia de Toven Hearst tras perder Eversun frente a Bomard. El conflicto nace de buscar aliados dentro de la casa enemiga sin renunciar a la sublevación.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket fecha Rose in chains (Trilogía Evermore, 1): Edición limitada (Colección Especial) el 2027-01-08, en libro de bolsillo de 608 páginas. Constan tapa blanda y Kindle.",
+      "texto": "Se presenta como tirada limitada de bolsillo en Booket, en versión de María Cárcamo Ramos. Conserva 608 páginas en tapa blanda, bolsillo y Kindle para iniciar el ciclo.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
+        "editorial",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de Hierro. Edición Especial Limitada Con Cantos Decorados: 2 (Empíreo / Empyrean) es segunda entrega de Empíreo. El Príncipe de la noche (El Rey De Los Lobos) es segundo título de El Rey de los Lobos, con hombres lobo; este volumen abre Evermore con Briony Rosewood.",
+      "texto": "Coincide en trama inicial con Rose in chains, pero cambia el acabado comercial por esta edición limitada de bolsillo. Frente a Vine of Hearts, figura en el puesto 155 de Novelas juveniles de fantasía oscura en diciembre de 2026.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "edicion",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9786073880435",
-        "isbn-9786073950664"
+        "isbn-9788408319313",
+        "isbn-9788408331049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "247444a90d3348d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ff9f7cda408e9023",
+  "origen": "gemini-web"
 }

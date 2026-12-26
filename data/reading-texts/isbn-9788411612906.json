@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para lectores de western moderno en cómic, en el libro 1 de 2 de That Texas Blood. Joe Bob Coates duda de su eficacia como sheriff del condado de Ambrose tras una pelea por una cazuela.",
+      "texto": "Para lectores desde 14 años de western moderno en cómic, con sheriff en duda. Joe Bob Coates se cuestiona tras un enfrentamiento por una cazuela en el condado de Ambrose, Texas.",
       "evidencias": [
-        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de 14 años y recopila los números 1 a 6 en 176 páginas. Muerte misteriosa de un hermano, traición y sangre pasada disparan una espiral de violencia al volver Randy Terrill desde Los Ángeles.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Randy Terrill vuelve de Los Ángeles tras la muerte misteriosa de su hermano y desata violencia con raíces de traición y sangre. Recopila los números 1 a 6 en 176 páginas.",
+      "texto": "El regreso de un escritor a casa choca con un sheriff que ya duda de su eficacia. Lo podrido en Texas no es un tiroteo aislado, sino raíces viejas de traición que reabren el condado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "That Texas Blood nº 02 retrocede a septiembre de 1981, con secta asesina, niño muerto y hermana desaparecida en un rancho. Son of Violence cambia Texas por escuela de Ginza y alerta sobre Ken Komatsubara.",
+      "texto": "That Texas Blood nº 02 retrocede a septiembre de 1981, con secta asesina, niño muerto y hermana desaparecida. Son of Violence sigue a Ken Komatsubara, de diez años, en Ginza; aquí mandan Ambrose, sheriff y hermano muerto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0d559d24fba53b21",
+  "fuente_hash": "8a3a9317b4b4f8dd",
   "origen": "meta-web"
 }

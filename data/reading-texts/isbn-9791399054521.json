@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ceci protagoniza Ceci y los objetos rotos, volumen 5 de La Sonrisa del Gato según su título. Élodie Shanta firma un cómic infantil de fantasía de 64 páginas centrado en objetos rotos.",
+      "texto": "A partir de 6 años, rana Ceci que regenta herbolario protagoniza cómic de Élodie Shanta para lectores infantiles de fantasía animal. Rata malhumorada rompe espejo sin disculparse y deja mapa e ingredientes de poción misteriosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ceci y los objetos rotos: 5 (La Sonrisa del Gato), de Élodie Shanta, se publica en tapa dura con Galimatazo. Este cómic tiene 64 páginas en castellano y fecha de 2026, como volumen 5 de La Sonrisa del Gato. No figura tapa blanda ni Kindle.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 6 años y franja de 6 a 8, tapa dura de 64 páginas y 17 por 23 centímetros da lectura breve ilustrada. Traducción de María Serna Aguirre y aventura con Chispa y Mota encajan en primera novela gráfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "genero_amazon",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Superpatata: El origen de Superpatata (Mamut 6+), de Artur Laperla, comparte el cómic infantil y un protagonista con nombre propio. Ceci y los objetos rotos, de Élodie Shanta, es el volumen 5 de La Sonrisa del Gato y gira en torno a objetos rotos.",
+      "texto": "Criaturas míticas 1 también es de La Sonrisa del Gato, preguntando si mitos antiguos aún cuentan algo en invierno interminable. Alas de fuego pone dragones ante destino y profecía, lejos de herbolario de Ceci.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415051251"
+        "isbn-9791399054552",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e38c012eeb0d7e0",
+  "encargo": 2,
+  "fuente_hash": "036788b542fbb169",
   "origen": "meta-web"
 }

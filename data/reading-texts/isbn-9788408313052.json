@@ -4,39 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nightshade abre Universidad Sorrowsong como número 1 de 2, dentro del romance y el misterio juveniles desde 12 años. Autumn Woods sitúa el arranque en aventuras, misterio y romance, antes del desenlace de la bilogía.",
+      "texto": "Desde 16 años, el arranque de Universidad Sorrowsong atrae a lectores de misterio juvenil con rivalidad marcada: Ophelia entra becada para esclarecer la muerte de sus padres. Alex Corbeau-Green concentra la sospecha.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial",
-        "genero_amazon",
-        "autores"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, combina vigilancia anónima, élite excluyente y el duelo de Ophelia por la muerte de sus padres en Escocia. El tono resulta más tenso que el de un romance escolar convencional y figura entre los títulos juveniles de citas e intimidad. La rivalidad con Alex Corbeau-Green añade presión constante.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Articula una intriga de campus donde la coartada de venganza de Ophelia se agrieta ante la proximidad con Alex Corbeau-Green. El conflicto gira entre exigir justicia por la muerte de sus padres y responder a un acosador. Sus 432 páginas sostienen el giro de enemigos a amantes en Universidad Sorrowsong.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Crossbooks publica esta versión de 432 páginas como Edición con cantos tintados, en tapa blanda. Ese acabado en los cantos la distingue del estuche que reúne Nightshade y Daybreak y de la edición limitada a precio especial.",
+      "texto": "Crossbooks publica este primer volumen en tapa blanda con cantos tintados y traducción de Selena González Rodríguez. Sus 432 páginas y 451 gramos fijan el punto de partida de la bilogía.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
+        "editorial",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "afines_catalogo"
+        "medidas_y_peso",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Universidad Sorrowsong 2. Daybreak continúa directamente esta historia como desenlace de la bilogía, mientras que aquí todo empieza. Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) comparte misterio romántico juvenil, sin la Universidad Sorrowsong de Autumn Woods.",
+      "texto": "Frente a Universidad Sorrowsong 2. Daybreak, establece el tablero de sospecha y el primer choque en Escocia antes del estallido final. Con Estuche Universidad Sorrowsong, ofrece el inicio aislado frente al paquete completo.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408324485",
-        "isbn-9788427255876"
+        "isbn-9788408328018"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e19603ade1131cf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc67d9d971714267",
+  "origen": "gemini-web"
 }

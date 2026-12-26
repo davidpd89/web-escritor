@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juveniles a partir de 12 años que ya conocen el mundo de Divergente hallan aquí el cierre de la duología La sexta facción, con 448 páginas. Encaja con quienes buscan ciencia ficción distópica y tensión romántica centrada en las decisiones de Tris.",
+      "texto": "El segundo y último libro de La sexta facción interesa a lectores desde los 14 años que conocen la historia de Tris. Esta duología recupera el universo de Divergente desde una perspectiva diferente. El desenlace continúa las consecuencias de una elección que alteró su trayectoria en Chicago.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación desde los 14 años corresponde a una historia de ciencia ficción distópica. Tris afronta nuevos conflictos derivados de una decisión anterior. La presión de las elecciones personales y las amenazas propias de su entorno constituyen los elementos de tensión descritos.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tris regresa a un Chicago distópico tras una elección que altera su rumbo y precipita el desenlace de la serie. El conflicto gira en torno a los nuevos retos de supervivencia y lealtad dentro de ese entramado.",
+      "texto": "La sexta facción retoma el universo de Divergente mediante una trayectoria alternativa para Tris. El segundo volumen continúa las consecuencias de su elección y cierra la duología. La premisa utiliza un escenario distópico conocido para explorar cómo una decisión puede modificar el desarrollo de una historia.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sexta facción 1 - La sexta facción abre el dilema de las cinco facciones con Beatrice Prior, mientras La sexta facción 2 - El último testimonio resuelve el arco de la duología. Divergente reúne el ciclo original completo, por lo que aquí el lector entra en una etapa posterior de Veronica Roth.",
+      "texto": "La sexta facción 1 inicia la nueva trayectoria de Tris y precede directamente a El último testimonio. Divergente 1 presenta el universo original y sus conflictos entre facciones. El segundo volumen de la duología continúa una interpretación distinta de ese mundo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788427257627",
+        "isbn-9788427257672",
+        "isbn-9788427257757",
         "isbn-9791388147999",
         "isbn-9791388147920"
       ]
@@ -38,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6af49329b438da85",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "495c46fc9ca0bb13",
+  "origen": "copilot-web"
 }

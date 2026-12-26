@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de narrativa breve contemporánea encontrarán en El amanecer de un marido / The Dawn of a Husband una muestra de esta faceta literaria de Héctor Abad Faciolince. El volumen reúne relatos en 208 páginas.",
+      "texto": "Conveniente para lectores de narrativa breve atraídos por las grietas de la pareja. Héctor Abad Faciolince reúne dieciséis piezas sobre deseo apagado, celos y reproches domésticos. Debolsillo lo edita en 208 páginas de bolsillo, ligeras para llevar.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada relato parte de una escena íntima —una cama compartida sin deseo, un memorial de agravios— y deja entrar el narcotráfico y la violencia como ruido de fondo. La propuesta sostiene una melancolía seca antes que el giro de intriga.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la narrativa breve con 21 Relatos contra el acoso escolar: 276 (Gran Angular). Mientras este último reúne textos de distintos escritores alrededor del acoso escolar, El amanecer de un marido / The Dawn of a Husband pertenece a la producción individual de Héctor Abad Faciolince.",
+      "texto": "Con Ahora y en la hora comparte la lucidez ante el desgaste y la violencia, pero allí manda la crónica de guerra y aquí el cuento íntimo. Frente a El olvido que seremos, abandona el memorial familiar por estampas de pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491074564"
+        "isbn-9788410496316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "661099066976eb79",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "64502ab5570091c2",
+  "origen": "gemini-web"
 }

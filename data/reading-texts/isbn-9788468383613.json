@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ernesto busca novia en un programa de citas júnior y lo emparejan con Félix, en 340 páginas desde 12 años. Fernando Lalana sostiene el enredo porque la grabación en falso directo no se detiene.",
+      "texto": "Lectores de 12 años de humor juvenil siguen a Ernesto en un programa de citas júnior de televisión. Busca novia, pero lo emparejan con Félix y el director decide seguir grabando en falso directo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Ernesto y Félix son conducidos a una cena romántica ante una audiencia de récord, con edad indicada de 12 años. El enredo gira sobre la exposición televisiva y sobre que nada es lo que parece.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon",
-        "autores"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ernesto entra en un programa júnior buscando novia y queda emparejado con Félix ante las cámaras. La grabación en falso directo impide corregir el error y empuja a ambos a una cena romántica televisada. Fernando Lalana desarrolla ese enredo en 340 páginas, con una audiencia de récord mirando.",
+      "texto": "El falso directo impide corregir el emparejamiento de Ernesto con Félix. El programa sigue adelante a toda costa y convierte la cita televisada en el centro del enredo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual para no heredar casas embrujadas (Humor juvenil) cambia el plató por una casa con un fantasma. No mires dentro del váter (Humor juvenil) enfrenta a Niki Zas con su primo y un retrete de teletransportación.",
+      "texto": "Manual para no heredar casas embrujadas sitúa el humor en Mansión Julieta y un fantasma. Cómo ligar en Prime Time lo traslada a un plató, donde una cena romántica se graba ante mucha audiencia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468383606",
-        "isbn-9788468383583"
+        "isbn-9788468383606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd8872c3f56790c4",
+  "encargo": 2,
+  "fuente_hash": "8f1ed0c111b792d9",
   "origen": "meta-web"
 }

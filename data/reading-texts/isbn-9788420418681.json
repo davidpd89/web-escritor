@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en recetas de cupcakes y en cocinar con un libro ilustrado de Alma Obregón. No encaja con quien busca una novela o un recetario general sin ese foco en cupcakes.",
+      "texto": "De 9 a 12 años, está pensado para preadolescentes que preparan dulces rápidos, batidos y acabados festivos con amigos. Alma Obregón firma 136 páginas en Alfaguara. Alcanzó el nº 465 en Libros infantiles de concina el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato manejable para consultar sus 136 páginas en la cocina. Esa extensión breve facilita llevarlo a la mesa de trabajo sin ocupar como un volumen grueso.",
+      "modulo": "edad_y_formato",
+      "texto": "Pensado para preadolescentes de 9 a 12 años, reúne 136 páginas de recetas rápidas y acabados DIY para noches de pijamas o repasos de exámenes. Publicado por Alfaguara en tapa blanda de 18.5 × 1.1 × 24.8 cm y 436 g, no indica edición Kindle.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cuentos para minichefs: 5 cuentos con 5 recetas para los peques de la casa (Cuentos para regalar) en la autoría de Alma Obregón y en dirigirse a peques que cocinan. Se diferencia porque aquel combina cuentos con recetas, mientras este se centra en cupcakes.",
+      "texto": "Con Cuentos para minichefs comparte la cocina pensada para menores, pero aquí se prescinde del marco narrativo familiar. Respecto a Objetivo: Cheesecake perfecto, simplifica el paso a paso para grupos jóvenes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408265887"
+        "isbn-9788408265887",
+        "isbn-9788416449200",
+        "isbn-9788403512979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e04be4bf7e5ab917",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "32860b40f55856fb",
+  "origen": "gemini-web"
 }

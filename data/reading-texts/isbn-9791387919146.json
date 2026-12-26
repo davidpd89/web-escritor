@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y fantasía que siguen Twisted Wonderland Savanaclaw nº 01: 1 (Disney Manga), de Yana Toboso. El título lo identifica como el n.º 01. Quien busque narrativa solo en texto, sin formato manga, no encaja con esta edición de 178 páginas.",
+      "texto": "Desde los 12 años, el primer tomo de Twisted Wonderland Savanaclaw interesa a lectores de manga escolar con magia y mundos paralelos. Yû continúa su vida en la Academia Night Raven después de llegar a Twisted Wonderland. La proximidad del torneo Magical Shift introduce inquietud en una escuela donde los estudiantes aprenden artes mágicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Planeta Cómic. Sus 178 páginas se leen en papel, con el peso propio de un tomo de manga. No hay opción Kindle en los formatos disponibles para leerlo en el móvil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 12 años y la historia presenta a una estudiante trasladada inesperadamente a un mundo desconocido. Yû debe adaptarse a una academia de magos mientras aumenta la tensión antes de una competición escolar. Los elementos sensibles se relacionan con el desconcierto inicial y la incertidumbre dentro del entorno académico.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Yû llega a Twisted Wonderland después de encontrarse con un carruaje negro y comienza a estudiar magia en la Academia Night Raven. Su incorporación a este mundo desconocido exige acostumbrarse a una nueva vida escolar. La proximidad del torneo anual de Magical Shift introduce inquietud entre los estudiantes y establece el conflicto de esta primera entrega de Savanaclaw.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Twisted Wonderland Octavinelle nº 01: 1 (Disney Manga), también de Yana Toboso y también identificado en el título como el n.º 01, aunque cambia Savanaclaw por Octavinelle. Black Butler 35, de Yana Toboso, comparte autoría, pero su título lo sitúa en el número 35 frente al inicio que marca este tomo.",
+      "texto": "Twisted Wonderland Octavinelle también adapta el universo del juego mediante magia, secretos y una investigación inquietante. As Old as Time utiliza personajes Disney para plantear una versión alternativa de una historia conocida. Twisted Wonderland Savanaclaw se concentra en la Academia Night Raven y en las tensiones previas a una competición mágica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467985016",
-        "isbn-9791387921521"
+        "isbn-9791387921521",
+        "isbn-9791387920753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee1b0dff363c528b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "881a58af79c8c742",
+  "origen": "copilot-web"
 }

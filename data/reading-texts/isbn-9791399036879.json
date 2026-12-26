@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La composición (Especial) (Libros de América) es una obra infantil de Antonio Skármeta. Su identificación como parte de Libros de América y su extensión de 52 páginas permiten situarla entre las publicaciones infantiles breves, con un título centrado en la composición.",
+      "texto": "Desde los 8 años, lectores jóvenes que toleran relatos graves encuentran aquí un dilema moral en la escuela. Antonio Skármeta sitúa a Pedro ante una redacción impuesta por un militar en plena dictadura. Pide conversación posterior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 52 páginas de La composición (Especial) (Libros de América) se presentan en tapa dura. Ediciones Ekaré publica esta edición en castellano de la obra de Antonio Skármeta, fechada en diciembre de 2025. El volumen lleva las identificaciones Especial y Libros de América.",
+      "modulo": "esta_edicion",
+      "texto": "Pertenece a Biblioteca Ekaré - Grandes Clásicos con formato ampliado y un apéndice sobre su gestación, dibujos y publicación. Mantiene las ilustraciones de Alfonso Ruano. Aporta trastienda editorial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cincuenta y dos páginas en tapa dura, de 22,5 por 20,5 centímetros y 352 gramos, se ajustan a partir de los 8 años. El espacio permite detenerse en el contraste entre aula y radio nocturna. Lectura breve pero densa.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas) comparte con La composición (Especial) (Libros de América) su presentación como edición especial de una obra literaria. Frances Hodgson Burnett firma la primera, identificada como conmemorativa, mientras que Antonio Skármeta aparece en una publicación vinculada a Libros de América. La diferencia comprobable está en el carácter conmemorativo de una edición y la identificación editorial de la otra.",
+      "texto": "Vinculado a Neruda por Skarmeta por la firma de Antonio Skármeta, pero cambia el registro hacia la fábula infantil sobre represión cotidiana. Allí el foco es otro; aquí manda el pulso de un niño.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058489"
+        "isbn-9789507314209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49a8c3671a4d5c39",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "79883c11267e2278",
+  "origen": "gemini-web"
 }

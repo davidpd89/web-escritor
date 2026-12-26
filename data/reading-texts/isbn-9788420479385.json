@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Olive Kitteridge, de Elizabeth Strout, encaja con quien disfruta de los relatos de narrativa contemporánea centrados en la vida cotidiana. Quien busque una novela larga de trama continua o lecturas infantiles no encontrará aquí ese planteamiento.",
+      "texto": "Lectores de ficción coral áspera, centrada en fricciones domésticas sin moraleja. Elizabeth Strout sigue durante treinta años en 336 páginas a la maestra jubilada Olive Kitteridge y a su entorno en Crosby.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se llevan con facilidad y se prestan bien a la lectura pausada de relatos. En Kindle, el mismo texto se lee entero en el móvil sin cargar con el volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada escena expone grietas entre vecinos, matrimonios y padres e hijos mientras Olive mide su propia dureza frente al duelo. Alfaguara lo edita en tapa blanda, Kindle y audiolibro con traducción de Rosa Pérez Pérez.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ay, William (Best Seller | Ficción), de Elizabeth Strout, comparte autora con Olive Kitteridge (Literaturas) y el mismo terreno de la narrativa contemporánea. Luz de febrero (EDICIÓN BESTSELLER), de Elizabeth Strout, también es de la misma autora, así que quien quiera seguir su voz encontrará continuidad, mientras que Olive Kitteridge (Literaturas) se organiza como relatos.",
+      "texto": "Con Luz de febrero comparte pueblo y protagonista, pero aquel volumen concentra el foco en la vejez de Olive junto a Jack Kennison. Frente a Ay, William, cambia el dúo de exesposos por un mosaico más amplio de Maine.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466364133",
-        "isbn-9791387574550"
+        "isbn-9791387574550",
+        "isbn-9788466364133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fdf990531c04d95",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8b4c31dd8f3f14de",
+  "origen": "gemini-web"
 }

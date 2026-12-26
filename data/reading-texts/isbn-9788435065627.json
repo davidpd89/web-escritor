@@ -4,24 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cato y Macro vuelven a Roma en el año 62 d. C., tras la campaña de Britania, para liderar las cohortes urbanas. Quien siga a Quinto Licinio Cato tiene aquí una entrega situada en la capital bajo Nerón, no en un frente de batalla.",
+      "texto": "Seguidores de Quinto Licinio Cato llegan al libro XXIV en la Roma del año 62 d. C. bajo Nerón. Cato pretendía vivir tranquilo en su villa tras la campaña de Britania, pero lo llaman a liderar las cohortes urbanas que deben mantener el control de la ciudad.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Nerón decide ejecutar brutalmente a más de cuatrocientos esclavos y Roma huele a anarquía y conspiración, con edad indicada de 16 años. Cato y Macro quedan además con sus vidas en las sangrientas manos de un emperador volátil, entre intrigas más peligrosas que una batalla.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "genero_amazon"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La ejecución de más de cuatrocientos esclavos por Nerón dispara el clima de anarquía y conspiración en Roma. El conflicto de Simon Scarrow es político y urbano: intrigas en la corte y una guarnición por instruir.",
+      "texto": "Cato debe salvar una Roma al borde del colapso al mando de las cohortes urbanas, una guarnición de hombres a los que ya no se puede llamar soldados. Necesita a Macro para instruirlos, porque la posible rebelión intimida menos que la política y las intrigas de Nerón.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caudillo de Britania: Carataco, rebelde a Roma II (Narrativas Históricas), también de Simon Scarrow, arranca en el año 43. Tirano de Roma se sitúa en el año 62, con Cato y Macro al frente de las cohortes urbanas en la capital.",
+      "texto": "Caudillo de Britania se sitúa en el año 43 d. C. con Carataco rebelde a Roma en Britania. Tirano de Roma avanza al 62 d. C., deja el frente británico y encierra a Cato y Macro en la propia capital, controlando cohortes urbanas bajo Nerón.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1ca0667e6df7b08",
+  "encargo": 2,
+  "fuente_hash": "35bc205955397d06",
   "origen": "meta-web"
 }

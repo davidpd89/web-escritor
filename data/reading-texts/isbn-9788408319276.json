@@ -4,36 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público juvenil interesado en convertir la lectura en una actividad participativa mediante pruebas, juegos y desafíos. Su planteamiento práctico responde a intereses distintos de los de quien busca una novela o una historia de ficción.",
+      "texto": "Desde los 14 años, Bookish Activity Book interesa a lectoras que disfrutan comentando romances y personajes de ficción. Judit Mallol reúne crucigramas sobre tropos, pruebas de personalidad y actividades para imaginar finales alternativos. El cuaderno permite registrar preferencias lectoras y crear elementos relacionados con los libros favoritos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 112 páginas de actividades relacionadas con la afición lectora. El soporte de papel permite realizar los ejercicios por escrito y conservar las respuestas en el propio ejemplar.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, el cuaderno utiliza referencias a romances literarios, relaciones entre enemigos y personajes que despiertan atracción. Las actividades incluyen preguntas sobre preferencias sentimentales ficticias y reacciones emocionales ante las novelas. No se describen escenas explícitas; el contenido se centra en la afición lectora.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bookish Activity Book convierte las preferencias lectoras en actividades creativas y de reflexión. Los crucigramas trabajan tropos románticos, mientras los tests exploran gustos sobre personajes y relaciones ficticias. También permite diseñar marcapáginas, imaginar ediciones especiales y modificar desenlaces de novelas conocidas por la lectora.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Bookish Activity Book se presenta como un cuaderno de actividades de 112 páginas publicado por Crossbooks, con ilustraciones de Judit Mallol. Su formato reúne espacios para colorear, escribir, resolver acertijos y registrar lecturas. La combinación de ejercicios creativos y pruebas sobre preferencias literarias distingue este volumen de un diario lector convencional.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 30 misiones para ver el mundo con otros ojos: Retos de fotografía con móvil para descubrir, crear y contar historias el planteamiento basado en desafíos creativos. Judit Mallol centra las actividades en la afición lectora, mientras que Gustavo Duarte trabaja la creatividad mediante la fotografía.",
+      "texto": "Bookish Activity Book comparte con Mi diario de lecturas la posibilidad de conservar impresiones sobre los libros favoritos. Mi diario de lecturas se centra en recordar historias leídas; Bookish Activity Book añade crucigramas de tropos, tests sobre personajes románticos y propuestas para diseñar marcapáginas o imaginar finales diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409910434"
+        "isbn-9788402431530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0df71eeaa1915748",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "44dde93a37d72295",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fire force 08, de Atsushi Ohkubo, pide haber seguido la serie hasta este punto, porque el título lo identifica como el n.º 08. Norma Editorial lo sitúa entre fantasía, aventuras y público juvenil en formato de cómic.",
+      "texto": "Quienes busquen un duelo fratricida en clave de manga: este tomo enfrenta a Shinra con su hermano menor, Shô. El reencuentro llega cargado de violencia y supone un punto de inflexión para el grupo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial publica Fire force 08 en tapa blanda, con 192 páginas en castellano. No consta otra opción entre los formatos disponibles para este tomo concreto.",
+      "modulo": "encaje_documentado",
+      "texto": "El ascenso de Shô al frente de los Caballeros enemigos convierte el lazo familiar en amenaza directa. La premisa mide si el escuadrón resiste el empuje de su espada sin que se quiebre el rumbo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fire Force 11 continúa la misma serie de Atsushi Ohkubo en un tomo posterior al 08. Frente a Fire force 21, también posterior, este volumen queda antes en el orden numérico que marca el título.",
+      "texto": "Enlaza con Fire Force 11, donde se miden las secuelas de aquel combate contra Shô ante el comandante Burns. Cambia el registro respecto a Fire Force 15, que abre sospechas sobre las escrituras y Amaterasu.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467946512",
-        "isbn-9788467937220"
+        "isbn-9788467937220",
+        "isbn-9788467937268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1506a8f99d4c4684",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e3da9967abcd413c",
+  "origen": "gemini-web"
 }

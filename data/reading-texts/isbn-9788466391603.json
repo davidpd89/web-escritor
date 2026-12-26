@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charlotte (Best Seller | Ficción), de David Foenkinos, se cataloga como novela histórica para adultos con 216 páginas. Penguin Bolsillo la edita en castellano como libro de bolsillo. El nombre de la protagonista domina el título, sin subtítulo añadido.",
+      "texto": "La reconstrucción literaria de la vida de Charlotte Salomon interesará a lectores de novelas biográficas sobre artistas. David Foenkinos relaciona la creación de una obra autobiográfica con la persecución antisemita, el desarraigo y las circunstancias familiares de la pintora alemana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial",
-        "edicion"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "216 páginas en libro de bolsillo de Penguin Bolsillo conviven con la opción en Kindle para Charlotte (Best Seller | Ficción). El impreso citado es tapa blanda y la fecha es 2026-02-12. No figura audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El exilio de Charlotte Salomon en Francia enfrenta la necesidad de expresarse artísticamente con una amenaza política creciente. La conservación de su trabajo adquiere especial importancia dentro de una narración donde la creación personal constituye una forma de preservar la propia existencia.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Número dos: El nuevo libro del aclamado autor de La delicadeza (Best Seller | Ficción) comparte autor y colección con Charlotte (Best Seller | Ficción). La protagonista nombrada en este título marca la diferencia frente al número del otro.",
+      "texto": "La esposa alemana comparte la reconstrucción novelesca de experiencias vinculadas a la Segunda Guerra Mundial. Kelly Rimmer toma como referencia histórica la Operación Paperclip, mientras Charlotte concentra su atención en la trayectoria de una pintora judía perseguida por el nazismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466390743"
+        "isbn-9788408315797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "504d1d3d50b9bb93",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4dc62ab0979dce64",
+  "origen": "chatgpt-web"
 }

@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca novela histórica con un enigma ligado al Papa Luna en el título. Quien prefiera narrativa contemporánea de José Ángel Mañas encontrará aquí un planteamiento histórico y 386 páginas de extensión.",
+      "texto": "Adecuado para aficionados a las intrigas eclesiásticas de largo aliento y recreación documental. José Ángel Mañas despliega en 386 páginas la figura de Benedicto XIII, con opciones en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición en castellano de La Esfera de los Libros. Para El enigma del Papa Luna (NOVELA HISTÓRICA), de José Ángel Mañas, ese formato hace más llevaderas las 386 páginas si se lee en el transporte o se guarda en una bolsa. Si se busca un ejemplar rígido para regalo o para conservar en estantería, esta edición no ofrece esa presentación.",
+      "modulo": "encaje_documentado",
+      "texto": "Desde Peñíscola, el sobrino y capitán Rodrigo revisa tres décadas de servicio buscando el origen del cisma. La trama enlaza diplomacia, obstinación y memoria. El conflicto enfrenta fidelidad familiar con fractura histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación por autoría es Historias del Kronen (Best Seller | Ficción), también de José Ángel Mañas. La diferencia está en el marco: El enigma del Papa Luna (NOVELA HISTÓRICA) anuncia historia y enigma, mientras el otro título no remite a un personaje histórico.",
+      "texto": "Historias del Kronen abandona el archivo medieval de José Ángel Mañas por el retrato urbano nocturno. La Toffana desplaza el foco hacia una figura ligada al veneno y la justicia en otro contexto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466379052"
+        "isbn-9788466379052",
+        "isbn-9788467082555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b671035393323a5b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "94afe2dde2339e75",
+  "origen": "gemini-web"
 }

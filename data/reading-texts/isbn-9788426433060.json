@@ -4,30 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Así va el mundo! reúne a Mafalda en otro tomo de La pequeña filosofía de Mafalda, de Quino. La extensión es breve, 40 páginas en castellano.",
+      "texto": "Quienes buscan las preguntas amplias de Mafalda sobre responsabilidad colectiva tienen aquí el cuaderno adecuado. En 40 páginas contrasta su preocupación por la humanidad con banalidades adultas y asuntos comunes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura avanza por interrogantes: qué hacer si todo va mal y quién debería ocuparse. Las respuestas llegan como reflexiones contundentes e inesperadas, no como programa ni como aventura continuada.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa blanda componen la edición de Lumen. Los formatos disponibles se limitan a esa tapa blanda.",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La injusticia (La pequeña filosofía de Mafalda) pertenece a la misma serie de Quino y también se organiza alrededor de un tema. Este volumen anuncia el mundo en su título, frente a la injusticia del otro.",
+      "texto": "La injusticia concentra la protesta en no dejar la justicia a los adultos. ¡Así va el mundo! reparte la carga entre futuro humano, banalidades y responsabilidad compartida en el mismo formato breve.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426432988"
@@ -36,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99e2ec420946bdf0",
+  "encargo": 2,
+  "fuente_hash": "4b06ea7f2c9f6bbc",
   "origen": "meta-web"
 }

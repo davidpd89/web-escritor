@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Manuel Caballero Bonald firma En los celestes mástiles del tiempo (Los Tres Mundos), clasificado en poesía. El tiempo y los celestes mástiles dan imagen al título en 256 páginas.",
+      "texto": "A nuevos lectores de Caballero Bonald les recomiendo esta antología del centenario como puerta de entrada. Va de poemas iniciales a composiciones tardías en 256 páginas. Nicole Brezin selecciona y Luis García Montero prologa.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Seix Barral ofrece En los celestes mástiles del tiempo (Los Tres Mundos) en tapa blanda y en Kindle. El impreso de José Manuel Caballero Bonald suma 256 páginas, con isbn13 9788432249891. La fecha editorial de la edición en castellano es el 13 de mayo de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Lirismo íntimo se adentra en lenguaje cada vez más elaborado y consciente de su poder. Memoria, tiempo, identidad en conflicto e insumisión ética articulan etapas. Se sostiene como libro autónomo, no solo como muestra.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Seix Barral prepara la antología especialmente para conmemorar 100 años del nacimiento. Selección de Nicole Brezin y prólogo de Luis García Montero la distinguen. Panorámica representativa frente a obra completa.",
       "evidencias": [
         "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Somos el tiempo que nos queda. Obra poética completa (Contemporánea), de José Manuel Caballero Bonald, comparte autor y la palabra tiempo en el título. En los celestes mástiles del tiempo (Los Tres Mundos) se presenta en Los Tres Mundos, frente a la obra poética completa de aquel.",
+      "texto": "Somos el tiempo que nos queda reúne obra poética completa por el centenario. En los celestes mástiles del tiempo selecciona recorrido con prólogo de García Montero. Cambia el todo en 1140 páginas por la antología manejable para empezar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432251214"
@@ -40,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c4809e9a014cf96",
+  "encargo": 2,
+  "fuente_hash": "5875cbb1f5fd14ef",
   "origen": "meta-web"
 }

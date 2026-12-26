@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manos de pobre: 10 (Aristas Gráfica), de Silvia Bezos, pertenece a una colección de narrativa gráfica y tiene 144 páginas. El título la identifica con el número 10 de Aristas Gráfica, y su clasificación editorial la relaciona tanto con el cómic como con la narrativa contemporánea.",
+      "texto": "Los trayectos en metro de lunes a domingo atraen a quien lee cómic social con humor. La protagonista piensa la desigualdad y el esfuerzo entre referencias pop, sin salir de su rutina semanal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aristas Martínez edita Manos de pobre: 10 (Aristas Gráfica) en tapa dura, con 144 páginas. El volumen de Silvia Bezos está publicado en castellano y lleva el número 10 dentro de la colección Aristas Gráfica.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años se sigue bien su mirada sobre desigualdad y acceso al conocimiento. El humor y las referencias pop aligeran un asunto adulto, el de cómo las estructuras sociales condicionan las aspiraciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada desplazamiento en metro abre una reflexión sobre clase, cultura y meritocracia. La semana completa da forma al relato: no hay una gran peripecia, sino pensamientos encadenados durante la rutina de la protagonista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, comparte con Manos de pobre: 10 (Aristas Gráfica) el formato de narración gráfica. Bloom se identifica como cómic infantil juvenil y lleva el número 01, mientras que la obra de Silvia Bezos figura en Aristas Gráfica con el número 10 y se relaciona editorialmente con la narrativa contemporánea.",
+      "texto": "Tensión de rotura también usa el cómic para pensar, aunque gira hacia la pérdida, la memoria y la soledad. Manos de pobre se queda en la desigualdad cotidiana y lo cuenta con humor y cultura pop.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413426129"
+        "isbn-9788419550255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e71c5ed2b51f93e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "302f24171c007316",
+  "origen": "meta-web"
 }

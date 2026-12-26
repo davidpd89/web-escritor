@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de misterio que quieren empezar por el título identificado como 1 y asumir una novela de 400 páginas. Quien evite el género policial o busque una lectura muy breve no encajará igual.",
+      "texto": "Enero sangriento abre la serie Harry McCoy con un asesinato y un suicidio en Glasgow durante 1973. Interesa a lectores que quieran conocer el origen de este detective y sus métodos poco ortodoxos. La investigación conduce hacia la familia Dunlop y enfrenta al policía con las diferencias entre los sectores privilegiados y los barrios marginales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda funciona como libro de bolsillo para llevar las 400 páginas fuera de casa. En Kindle se lee en pantalla y en audiolibro se sigue escuchando, útil si se prefiere no cargar el ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "Un joven dispara contra una chica en plena calle antes de quitarse la vida. McCoy sospecha que existe una trama detrás del suceso y utiliza contactos ajenos a los procedimientos oficiales. Sus pesquisas conectan a los poderosos Dunlop con Stevie Cooper, antiguo compañero de orfanato del detective, y revelan una ciudad dividida por la desigualdad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Hijos de febrero: 2, también de Alan Parks, porque la numeración de ambos títulos marca orden de lectura. Este volumen lleva el 1 y aquel el 2, de modo que conviene empezar por Enero sangriento: 1.",
+      "texto": "Hijos de febrero continúa la serie y profundiza en la adolescencia de McCoy mientras investiga asesinatos vinculados a una familia mafiosa. Enero sangriento presenta sus métodos y sus relaciones con los bajos fondos. Bobby March vivirá para siempre desarrolla otra investigación múltiple, con desapariciones de menores y la muerte de un músico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411070560"
+        "isbn-9788411070560",
+        "isbn-9788411072236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f1711417c06eb5d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8db14ff430c14cee",
+  "origen": "copilot-web"
 }

@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álbum ilustrado en tapa dura de 56 páginas: Pep Molist recrea un relato de los Pirineos sobre tres apariciones ligadas a la nieve. Interesa a lectores de fábulas breves con fuerte carga simbólica.",
+      "texto": "Álbum ilustrado de 8 a 15 años para quienes buscan relatos de raíz folclórica con tensión simbólica. Pep Molist reelabora una leyenda de los Pirineos sobre tres nacimientos ligados a la nieve.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "De 8 a 15 años se presenta en tapa dura de 56 páginas, 400 gramos y 19.5 × 1 × 26 cm, traducido por Laia Molist. Las láminas de Sebastià Serra sostienen el contraste entre frío y abrigo.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La Marmota y el Tejon Patinan en Invierno comparte el escenario invernal del mismo autor, aunque allí manda una lectura inicial de animales. El gigante de la nieve trabaja el mito rural con ilustraciones de Sebastià Serra.",
+      "texto": "La Marmota y el Tejon Patinan en Invierno comparte el escenario nevado y la autoría de Pep Molist, pero adopta un tono de primera lectura lúdica sin el peso mítico de esta leyenda pirenaica. Aquí el foco recae en la simbología de tres nacimientos invernales y las láminas de Sebastià Serra.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "autores",
+        "otros_papeles",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -27,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65e18c4da65dd66e",
+  "encargo": 2,
+  "fuente_hash": "21e53aeac8dc9985",
   "origen": "gemini-web"
 }

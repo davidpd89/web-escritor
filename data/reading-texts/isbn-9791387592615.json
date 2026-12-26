@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El juego de la muerte: 116, de Tom Hindle, está incluido por Atico de los Libros en misterio y novela juvenil. Sus 360 páginas y su publicación el 30 de marzo de 2026 lo sitúan como novela juvenil extensa dentro de ese terreno. El título concentra la atención en un juego vinculado a la muerte.",
+      "texto": "El misterio de recinto cerrado atraerá a aficionados a las investigaciones con un grupo limitado de sospechosos. La celebración de Nochevieja, las identidades asignadas durante un juego detectivesco y el aislamiento provocado por una tormenta articulan la intriga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Atico de los Libros edita El juego de la muerte: 116, de Tom Hindle, en tapa blanda de 360 páginas y en Kindle. La versión en castellano está fechada el 30 de marzo de 2026 y la editorial la incluye en misterio y novela juvenil. No consta tapa dura, de modo que las presentaciones son el impreso en tapa blanda y la edición digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 16 años. El argumento contiene un asesinato, amenazas y situaciones de miedo derivadas del encierro, además de enfrentamientos personales que adquieren una dimensión peligrosa conforme avanza la investigación.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una representación detectivesca se convierte en una investigación auténtica cuando muere uno de los participantes. La imposibilidad de abandonar el caserón obliga a examinar las relaciones entre los invitados, sus secretos y las posibles motivaciones del responsable.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El juego de Dante (Matchstories thriller) comparte la palabra juego y la etiqueta thriller. Tom Hindle lo formula como El juego de la muerte: 116, con numeración propia en el título.",
+      "texto": "El juego de Dante comparte la utilización del peligro y la violencia como motores del suspense, aunque se aproxima al thriller juvenil de corte slasher. El juego de la muerte recupera la estructura detectivesca clásica mediante un crimen cometido durante una reunión privada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408320302"
@@ -42,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "910e88f0ba8e9fba",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0305518977a94232",
+  "origen": "chatgpt-web"
 }

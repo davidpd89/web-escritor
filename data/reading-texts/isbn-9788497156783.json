@@ -4,42 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca medieval acoge este texto de Pascasio Radberto sobre el cuerpo y la sangre del Señor. El título lo identifica como el n.º 2, así que conviene situarlo junto a otros volúmenes de la colección. Editorial Ciudad Nueva lo clasifica en religión y espiritualidad, con referencias a la Edad Media.",
+      "texto": "Tratado medieval para estudiosos de historia de la teología y debates sacramentales del siglo IX. Pascasio Radberto despliega 376 páginas en Editorial Ciudad Nueva, en tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
         "editorial",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "376 páginas forman el ejemplar en tapa blanda de Editorial Ciudad Nueva. Kindle ofrece la alternativa digital para El cuerpo y la sangre del Señor: 2 (Biblioteca medieval), de Pascasio Radberto. Ambas opciones están en castellano y la publicación se fecha el 17 de febrero de 2026.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de 430 g en Biblioteca medieval de Editorial Ciudad Nueva, con introducción y traducción de Marcos Torres. Incorpora la Epistola ad Fredugardum a partir de la edición crítica de Beda Paulus de 1969.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "idioma",
+        "edicion",
+        "medidas_y_peso",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la presencia real y la comunión sacramental desde fuentes bíblicas y patrísticas, situando la polémica carolingia del siglo IX y la réplica a Fredugardo. Aborda su huella posterior hasta el Concilio de Trento en 376 páginas editadas por Ciudad Nueva. En tapa blanda y Kindle de 430 g, marcó el nº 7198 en Cristianismo el 26 de diciembre de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El sacramento del altar: 3 (Biblioteca Medieval), de Guillaume de Saint-Thierry, comparte colección y materia sacramental, con el altar como centro frente al cuerpo y la sangre del Señor. El Espíritu Santo: 11 (Biblioteca de Patrística), de Cirilo, Santo, Obispo de Jerusalén, cambia de colección y de tema.",
+      "texto": "El sacramento del altar comparte el tratado eucarístico medieval, pero corresponde a otro autor y momento de la tradición. Teología del Amor en el pensamiento de Alfonso Gálvez aborda la doctrina desde un marco moderno.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788497157094",
-        "isbn-9788497156943"
+        "isbn-9781953170620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ae952ead82fd390",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "770e28c6fe1c5d71",
+  "origen": "gemini-web"
 }

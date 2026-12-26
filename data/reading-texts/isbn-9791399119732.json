@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Poe breve y perfectamente estructurado. Diez relatos de 1833 a 1845 incluyen Manuscrito hallado en una botella, Berenice, William Wilson, El pozo y el péndulo y El gato negro. Cierran El corazón delator y Valdemar en 208 páginas de ambientes extraños y hechos inexplicables.",
+      "texto": "Antología introductoria para lectores jóvenes o principiantes que quieran diez piezas breves de Edgar Allan Poe en un solo tomo. Gribaudo Kids reúne 208 páginas traducidas por David León Gómez, nº 2789 en Antologías de fantasía el 26 de diciembre de 2026.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "traduccion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada relato introduce una fisura psicológica o sobrenatural que altera el orden cotidiano hasta el cierre. El interés reside en la arquitectura cerrada de sus giros y obsesiones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La máscara de la muerte roja y otros cuentos góticos selecciona terror gótico en Penguin. Cuentos de terror amplía a catorce relatos; Relatos fantásticos ordena diez piezas por fechas entre botella y Valdemar.",
+      "texto": "A diferencia de La máscara de la muerte roja y otros relatos, apoyada en ilustración contemporánea, aquí prima la selección compacta de diez títulos. Con Cuentos de terror comparte el repertorio de Edgar Allan Poe, pero acota el índice.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788491057659",
         "isbn-9788467083927",
-        "isbn-9788414073575"
+        "isbn-9788445023273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ed62bdd99e8e3eca",
-  "origen": "meta-web"
+  "fuente_hash": "f69a55497553d399",
+  "origen": "gemini-web"
 }

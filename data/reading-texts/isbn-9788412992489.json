@@ -4,46 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Habitat, de Simon Roy, es para quien lee ciencia ficción en viñetas y busca un volumen cerrado de 112 páginas. Grafito Editorial lo clasifica también junto a ensayo y relatos, una mezcla que lo aleja de la novela gráfica seriada por entregas. Salió en castellano el 16 de abril de 2026.",
+      "texto": "Ciencia ficción gráfica de 112 páginas sobre una colonia a la deriva. Simon Roy retrata cuatro generaciones de barbarie en la nave Soleri tras fallar su rumbo. Atrae a lectores de distopía dura y sociología especulativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
-        "editorial",
         "sinopsis_editorial",
-        "idioma",
-        "fecha_publicacion"
+        "autores",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Papel flexible o nada? Habitat solo consta en tapa blanda de Grafito Editorial, con 112 páginas en castellano. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles para esta edición del 16 de abril de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "El choque entre seguridad e ingeniería se agrava cuando un recluta imprime un arma prohibida. La pérdida progresiva del saber operativo sostiene el descenso a la supervivencia brutal. Funciona si atrae el cilindro cerrado sin redención.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Primer Cuchillo: 10 reúne a Simon Roy con Daniel Bensen, Artyom Trakhanov y Jason Wordie, un equipo más amplio que el de Habitat. Habitat lleva solo la firma de Simon Roy y se presenta como volumen único de 112 páginas.",
+      "texto": "A diferencia de Black Paradox, centrada en el horror sobrenatural, aquí el peligro nace del colapso ecológico y tribal de una nave. Con Primer Cuchillo comparte el paisaje poshumano, pero cambia las ruinas terrestres por un hábitat orbital.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417507053"
+        "isbn-9788417507053",
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfbda3c38e2f95c6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "715390d3a7261bac",
+  "origen": "gemini-web"
 }

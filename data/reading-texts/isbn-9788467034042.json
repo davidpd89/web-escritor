@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La zapatera prodigiosa nombra a su protagonista en el título y aparece como número 1 de Contemporánea. Con 192 páginas en Austral Editorial, es una pieza teatral de Federico García Lorca para leer como obra completa, no como antología poética.",
+      "texto": "La zapatera prodigiosa interesa a lectores que estudian las farsas de Federico García Lorca y su tratamiento de la identidad femenina. La protagonista se enfrenta a un pueblo que la rodea de burlas y expectativas. La música y el ritmo escénico permiten representar el conflicto entre sus aspiraciones y la realidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La zapatera representa el enfrentamiento entre los deseos individuales y las limitaciones impuestas por su entorno. Federico García Lorca utiliza la farsa, las intervenciones musicales y una escenificación deliberadamente alejada del realismo. El pueblo actúa como una presión colectiva que condiciona la libertad de la protagonista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos), comparte autor y forma teatral, pero cambia la protagonista anunciada en el título. Bodas de sangre: Edición para ESO y Bachillerato se presenta para ese tramo escolar, mientras esta edición figura en Contemporánea.",
+      "texto": "La zapatera prodigiosa en su edición para ESO y Bachillerato presenta la misma combinación de comedia y conflictos sentimentales con materiales de apoyo escolar. El maleficio de la mariposa también utiliza una forma teatral simbólica, pero representa el amor imposible mediante animales. Esta versión incorpora el análisis crítico de Joaquín Forradellas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469833704",
-        "isbn-9788419237767"
+        "isbn-9788419360076",
+        "isbn-9788466348263"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fe4f789c9af1690",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6e005abe1f8e9f06",
+  "origen": "copilot-web"
 }

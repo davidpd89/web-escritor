@@ -1,38 +1,30 @@
 {
   "id": "isbn-9791387810757",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Morgana, de Nerea Riesco, se clasifica en fantasía y ocupa 544 páginas en la edición de Contraluz en castellano. Ese tamaño encaja con quien quiere una lectura larga de género fantástico y acepta dedicarle varias sesiones. Quien busque una novela breve, realista o de no ficción encontrará aquí una extensión y una clasificación distintas.",
+      "texto": "A lectores de leyenda artúrica les recomiendo a Morgana desde Tintagel, hija del duque de Cornualles y lady Igraine. Úter Pendragón y Merlín trazan un plan de traición y muerte. Nerea Riesco la saca del papel de villana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "544 páginas aguantan mejor la relectura y el regalo en tapa dura. En Kindle, Morgana se lleva entero en el móvil sin cargar el volumen físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Desterrada a un convento, Morgana aprende curación y conocimiento hasta ser acusada de brujería. En Ávalon su destino se liga a Arturo, nacido de la usurpación que mató a su padre. Debe elegir entre bruja resentida o salvadora de los suyos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El elefante de marfil (Novela histórica) comparte autora, Nerea Riesco, con Morgana, así que la comparación sirve para quien ya conoce su firma. Frente a la marca histórica de ese título, Morgana se clasifica en fantasía y suma 544 páginas en tapa dura y Kindle. La decisión entre ambos pasa por el género buscado ahora, no por la extensión, porque Morgana ya exige una lectura larga.",
+      "texto": "El elefante de marfil sigue tres generaciones marcadas por un pacto entre musulmanes y cristianos. Morgana sigue una vida marcada por la mentira que funda la leyenda artúrica. Ambos cargan herencias antiguas; cambia la saga familiar por Tintagel y Ávalon.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425374593"
@@ -41,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f32f8cd6bced127c",
+  "encargo": 2,
+  "fuente_hash": "6da97cd80e8c10ae",
   "origen": "meta-web"
 }

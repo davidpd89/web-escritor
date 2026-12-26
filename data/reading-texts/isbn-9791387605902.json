@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaziel es el protagonista de Insobornable: Vida de Gaziel, biografía firmada por Francisco Fuster. El subtítulo Vida de Gaziel deja claro que se sigue una trayectoria vital concreta en 296 páginas.",
+      "texto": "Pensada para quienes siguen la historia de la prensa y las polémicas culturales del siglo XX. Francisco Fuster reconstruye la trayectoria de Agustí Calvet, Gaziel, en la primera biografía en castellano sobre su figura.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Contrasta los elogios de Josep Pla con las críticas de Josep Benet para medir una reputación disputada. En 296 páginas examina su horizonte peninsular y europeo sin ocultar contradicciones.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Galaxia Gutenberg ofrece Insobornable: Vida de Gaziel en tapa dura, con 296 páginas, y también en Kindle. La elección es entre el volumen encuadernado en tapa dura y la lectura en Kindle de la misma obra de Francisco Fuster.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, también se presenta como vida de una figura histórica, Plinio. Insobornable: Vida de Gaziel cambia de personaje y de época al centrarse en Gaziel.",
+      "texto": "Con Un señor de Barcelona comparte el archivo de la burguesía y las letras catalanas, pero adopta el examen biográfico externo. Frente a Azaña. Los que le llamábamos don Manuel, se detiene más en la disputa crítica sobre su legado.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418708459"
+        "isbn-9788423371037",
+        "isbn-9788432244414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c23633dad154299e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "11464fab6e3a96c2",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fantasía de aventuras de Brandon Sanderson encuentra en El Imperio Final una lectura vinculada a Trilogía Original Mistborn. Sus 680 páginas corresponden a un volumen individual de esta serie de fantasía.",
+      "texto": "Una ladrona callejera aprende el poder de los nacidos de la bruma para lectores que empiezan Mistborn. Un genio del crimen prepara la treta definitiva contra el lord Legislador en un mundo de ceniza y niebla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta versión especial de El Imperio Final. Penguin Bolsillo publicó el volumen en castellano el 20 de noviembre de 2025.",
-      "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Mistborn - Trilogía original (edición especial limitada): (contiene: Nacidos de la Bruma | El Pozo de la Ascensión | El Héroe de las Eras): 1;2;3 (Campaña | Edición con cantos tintados) reúne las novelas de la misma trilogía. La diferencia está en el alcance de la lectura: El Imperio Final constituye un volumen individual, mientras que la recopilación contiene la serie original completa.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea rebelión y golpe imposible tras el fracaso de un héroe anterior. La noche de brumas, el emperador inmortal y el aprendizaje de la joven ladrona sostienen la tensión de infiltración.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos pintados, la tapa dura y la traducción de Rafael Marín Trechera distinguen esta versión especial del primer Mistborn. Su atractivo es empezar la trilogía en objeto de colección sin comprar aún el estuche completo.",
       "evidencias": [
         "titulo",
+        "edicion",
+        "traduccion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mistborn - Trilogía original incluye también El Pozo de la Ascensión y El Héroe de las Eras en estuche. El Héroe de las Eras ilustrado es el cierre, frente a este inicio de rebelión y aprendizaje.",
+      "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -40,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2405b222cabd9942",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d636406e9d42eaa6",
+  "origen": "meta-web"
 }

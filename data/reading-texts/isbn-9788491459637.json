@@ -4,20 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Suricatas, castores, erizos y zorros esperan escondidos en un álbum de 4 páginas de PRIMEROS LECTORES. Quien comparte lectura con niños pequeños puede adivinar qué animal habita bajo tierra, junto al río o entre ramas.",
+      "texto": "De 1 a 3 años, la búsqueda de animales escondidos permite practicar la observación y las primeras palabras. Conejos, castores, suricatas y otros animales aparecen relacionados con sus refugios. Las preguntas repetidas invitan al niño a anticipar quién vive bajo tierra, entre ramas o junto al río.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El formato de cuatro páginas y tapa dura está pensado para niños de 1 a 3 años. Las ilustraciones de MAURIZIA RUBINO acompañan preguntas breves sobre animales y lugares donde viven. La extensión permite repetir el juego de adivinación y compartir la lectura sin exigir reconocimiento de letras.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "genero_amazon"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Quién es mi cachorro? (PRIMEROS LECTORES), de Dami Editore, comparte la adivinanza animal y la estructura de pregunta. La diferencia está en el foco: madrigueras y refugios aquí, crías de la vaca o la gata en el otro título.",
+      "texto": "¿Quién es mi cachorro? propone identificar las crías de distintos animales mediante preguntas repetidas. ¿Quién hay en la madriguera? utiliza el mismo procedimiento de observación, pero relaciona cada especie con su escondite. Los dos libros trabajan vocabulario animal y anticipación de respuestas mediante páginas que se abren para revelar una sorpresa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -27,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10799f804d26cbc6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c7c88a9f67a9a203",
+  "origen": "copilot-web"
 }

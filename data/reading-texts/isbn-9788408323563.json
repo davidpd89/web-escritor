@@ -4,56 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 576 páginas en formato de bolsillo, Acelerando en rojo: Edición limitada a precio especial (Colección Especial) responde a quienes buscan romance juvenil de extensión amplia. La propuesta de Iryna Zubkova. ir_zu se apoya en la etiqueta de edición limitada dentro de Booket.",
+      "texto": "Desde los 16 años, Acelerando en rojo interesa a lectores de romance deportivo ambientado en la Fórmula 1. Asher Vega intenta salvar su carrera mientras Chiara Roux comienza a trabajar en la escudería Altrossa. Los enfrentamientos entre ambos se complican por secretos personales y la presión de los patrocinadores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la novela desarrolla una relación sentimental marcada por conflictos laborales y experiencias dolorosas del pasado. Asher afronta la posibilidad de perder apoyos profesionales, mientras Chiara intenta reconstruir su vida. La tensión emocional y los enfrentamientos personales son los contenidos delicados identificables en la premisa.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Asher Vega necesita recuperar la confianza de su equipo y sus patrocinadores para mantener su posición en la Fórmula 1. La llegada de Chiara Roux a Altrossa introduce una relación profesional conflictiva. La atracción se desarrolla entre discusiones y secretos que ambos intentan mantener ocultos mientras afrontan sus problemas personales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta entrega el 2026-07-01 como libro de bolsillo en castellano, identificándola como edición limitada a precio especial dentro de Colección Especial. Consta de 576 páginas y figura con el ISBN 9788408323563.",
-      "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
-        "idioma",
-        "titulo",
-        "numero_paginas",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Acelerando en rojo: Edición limitada a precio especial (Colección Especial), en su presentación de libro de bolsillo de Booket. Sus 576 páginas concentran la tirada en una encuadernación flexible.",
+      "texto": "Acelerando en rojo se presenta en una edición limitada de bolsillo dentro de la Colección Especial. Esta publicación recoge la primera novela de Iryna Zubkova. ir_zu, ambientada en el mundo de la Fórmula 1. El volumen mantiene la historia de Asher Vega y Chiara Roux en la escudería Altrossa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Aquello que dejamos atrás: Edición limitada a precio especial (Colección Especial), de María Vaquero, comparte el sello de Colección Especial y el precio promocional, pero cambia la firma y el recorrido propio de Iryna Zubkova. ir_zu. Frente a Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, no arrastra la numeración de serie que sí lleva ese título.",
+      "texto": "Amor sin frenos también desarrolla un romance dentro de la Fórmula 1, aunque corresponde al cierre de una serie. Aquello que dejamos atrás destaca las relaciones de apoyo entre personajes como elemento sentimental. Acelerando en rojo concentra el conflicto en un piloto cuya carrera peligra y una recién llegada a su escudería.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326984",
-        "isbn-9788408325635"
+        "isbn-9788427055803",
+        "isbn-9788408326984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5014f893508a4d4e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ac18bde11b31debf",
+  "origen": "copilot-web"
 }

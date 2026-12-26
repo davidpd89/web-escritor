@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alicia en el País de las Maravillas (VINTAGE), de Lewis Carroll, se clasifica en fantasía, clásicos, aventuras e infantil y juvenil. VINTAGE distingue esta presentación del País de las Maravillas.",
+      "texto": "Doble volumen clásico desde 7 años para lectores infantiles y adultos que disfruten del disparate verbal. Lewis Carroll reúne aquí las dos aventuras de Alicia en 288 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "288 páginas en Tapa dura de Newton Compton Editores, en castellano, forman Alicia en el País de las Maravillas (VINTAGE), de Lewis Carroll. Su fecha es 2026-07-06 y no se ofrece en Kindle ni en Tapa blanda esta versión VINTAGE.",
+      "modulo": "como_se_utiliza",
+      "texto": "Sirve tanto para lectura compartida en voz alta como para relectura atenta de sus acertijos y dobles sentidos. Newton Compton Editores lo presenta en tapa dura, tapa blanda y audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Apto desde 7 años por su humor absurdo, aunque su extensión de 288 páginas y el peso de los juegos idiomáticos piden acompañamiento. La edición encaja en biblioteca familiar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A través del espejo recoge solo la segunda mitad del ciclo para quienes ya conozcan la madriguera. Alicia en el Pais de las Maravillas N/e ofrece una aproximación escolar más acotada.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468200392",
+        "isbn-9788493869243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d2b429cb6a336fb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89fed57fb2f637dd",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a familias con niños pequeños que buscan cuentos breves de animales para leer en voz alta y mirar despacio. Son doce historias cercanas, de amistad, curiosidad, respeto y empatía, con ilustraciones impactantes a doble página en un volumen de 384 páginas.",
+      "texto": "Interesa a familias con niños desde los 3 años que buscan cuentos breves de animales para leer en voz alta. Son doce historias cercanas sobre amistad, curiosidad, respeto y empatía, con ilustraciones a doble página llenas de color.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "384 páginas en tapa blanda forman un recopilatorio grueso, de más de un kilo, para elegir un cuento cada vez desde los 3 años. Cada relato breve y su ilustración a doble página permiten sesiones cortas sin leer el volumen seguido.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuéntame un cuento espeluznante mezcla brujas, fantasmas sensibles y ogros vegetarianos con un terrorcito amable. Estos doce cuentos se quedan en animales, amistad, curiosidad, respeto y empatía sin sustos.",
+      "texto": "Cuéntame un cuento espeluznante cambia los animales amables por brujas, fantasmas y ogros vegetarianos con un miedo suave. Érase una vez reúne clásicos como Los tres cerditos y Caperucita roja, mientras aquí las doce historias giran en torno a animales y valores cotidianos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786313075041"
+        "isbn-9786313075041",
+        "isbn-9788408232865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "04f28d8a07dd3ccd",
+  "fuente_hash": "5a2497c0a4b40740",
   "origen": "meta-web"
 }

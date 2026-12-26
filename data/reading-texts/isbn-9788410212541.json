@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge del Río Pérez titula su poemario Cuerpos desnudos: 1, incluido en poesía por El Semillero. El título lo identifica como el n.º 1 y pone los cuerpos desnudos como motivo anunciado. Son 68 páginas en castellano, una extensión breve para un poemario.",
+      "texto": "Especialmente indicado para lectores de poesía narrativa que prefieren las imágenes cotidianas a la abstracción. Los poemas de Jorge del Río Pérez observan la vulnerabilidad humana a través de encuentros corrientes, experiencias hospitalarias y situaciones de precariedad.",
       "evidencias": [
-        "autores",
-        "titulo",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuerpos desnudos: 1, de Jorge del Río Pérez, suma 68 páginas en castellano en tapa blanda de El Semillero. No consta Kindle, tapa dura ni audiolibro entre los formatos disponibles para esta edición. El ISBN es 9788410212541 y la fecha editorial, el 16 de febrero de 2026.",
+      "modulo": "esta_edicion",
+      "texto": "El poemario incorpora un prólogo firmado por Nadia Fabo Andrés que precede a los textos de Jorge del Río Pérez. Se publica dentro de El Semillero, en un volumen de 68 páginas encuadernado en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "isbn13",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Urdimbre, de Jorge Merino Molinero, comparte el poemario breve como forma en el catálogo. Cuerpos desnudos: 1 se diferencia por nombrar los cuerpos en el título y llevar numeración.",
+      "texto": "Con gusto derramada comparte la atención poética al cuerpo, aunque Carilda Oliver Labra concede especial protagonismo al deseo femenino. Cuerpos desnudos desplaza esa mirada hacia la enfermedad, las pérdidas y las circunstancias materiales de la existencia.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399121759"
+        "isbn-9791399187762"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: «transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
-  "fuente_hash": "da2f08259a53564e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3d8de1cc8d05af38",
+  "origen": "chatgpt-web"
 }

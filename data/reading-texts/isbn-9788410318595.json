@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y familias que buscan cuentos para conversar sobre la bondad y los vínculos entre las personas. Su orientación hacia la educación en valores mediante una aventura responde a un interés diferente del de quienes buscan explicaciones teóricas sobre el comportamiento humano.",
+      "texto": "De 4 a 8 años, El tesoro que nos une interesa a niños que están aprendiendo a resolver conflictos con amabilidad. Desirée Bela-Lobedde presenta situaciones como pedir perdón, acompañar a alguien solo y ayudar en clase. El cuento relaciona esos gestos con la empatía y la capacidad de ofrecer segundas oportunidades.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 48 páginas, una extensión adecuada para compartir el cuento en sesiones de lectura familiar. La cubierta rígida aporta resistencia al manejo frecuente y a las relecturas, especialmente cuando el libro pasa de las manos de los adultos a las de los niños.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 4 y los 8 años, este cuento de 48 páginas presenta escenas de convivencia infantil centradas en decisiones concretas. Sus personajes afrontan situaciones como reconciliarse después de una discusión o ayudar a un compañero. La edición está disponible en tapa dura y formato digital.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pecadoras capitales (Random Cómics) comparte la participación de Desirée Bela-Lobedde, aunque constituye una obra de autoría colectiva vinculada al cómic. La diferencia reside en el medio narrativo y la autoría: el cuento infantil sobre la bondad está firmado individualmente por Desirée Bela-Lobedde.",
+      "texto": "Pecadoras capitales también reúne aportaciones de distintas creadoras, entre ellas Desirée Bela-Lobedde, pero se presenta como una obra colectiva de cómic. El tesoro que nos une utiliza una narración infantil centrada en gestos cotidianos de bondad. Sus situaciones de perdón, compañía y ayuda ofrecen un enfoque más directamente educativo sobre la convivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417247645"
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cc8888c77dad478",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "852690d33043a0a1",
+  "origen": "copilot-web"
 }

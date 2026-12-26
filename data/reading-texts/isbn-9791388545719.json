@@ -4,23 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Remina da nombre a un planeta descubierto por el profesor Ooguro y se vuelve celebridad de la noche a la mañana. Quien busca horror cósmico de Junji Ito sigue aquí fama, miedo y búsqueda de un culpable.",
+      "texto": "El horror cósmico combinado con la sátira social atraerá a lectores de manga interesados en amenazas de escala planetaria. Junji Ito utiliza la transformación de una joven celebridad en objeto del miedo colectivo para explorar las reacciones humanas ante una catástrofe incomprensible.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial comienza a los 14 años, aunque el planteamiento contiene situaciones de considerable intensidad psicológica. La amenaza de destrucción terrestre, el pánico generalizado y la búsqueda desesperada de un culpable pueden resultar perturbadores para lectores sensibles al horror apocalíptico.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ciencia ficción postapocalíptica y sátira del mundo idol se cruzan cuando el astro amenaza la Tierra. La humanidad entra en pánico mientras la admiración por Remina se vuelve temor.",
+      "texto": "El descubrimiento de un planeta convierte a Remina en una figura admirada por compartir su nombre con el astro. Cuando este amenaza la existencia terrestre, la fascinación pública se transforma en hostilidad, dando lugar a una historia que combina catástrofe cósmica y crítica del comportamiento colectivo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sensor (Novela gráfica) sitúa el terror en Kyôko Byakuya y un pueblo junto al volcán Sengoku. Hellstar Remina (Novela gráfica) amplía la amenaza a un planeta entero y a la celebridad de Remina.",
+      "texto": "Sensor combina también terror, elementos científicos y una dimensión de distopía social, pero inicia su misterio con un encuentro junto a un volcán. Hellstar Remina sitúa el origen de la inquietud fuera de la Tierra y desarrolla sus consecuencias mediante una crisis que afecta al conjunto de la humanidad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
@@ -33,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4143583a32c3ee64",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "281297f646723b13",
+  "origen": "chatgpt-web"
 }

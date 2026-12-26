@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo tomo de Overgeared: Grid ya pagó por suceder al herrero legendario y ahora convierte fabricar objetos en dinero y preparación. Quien venga del inicio verá cómo ayudar a una herrería lo deja rodeado de matones sin arma.",
+      "texto": "La segunda entrega encaja con lectores de cómic fantástico que disfrutan de la progresión de habilidades y el equipamiento. Grid debe transformar sus conocimientos de fabricación en recursos prácticos para defenderse, combinando el desarrollo de sus capacidades con nuevos desafíos de combate.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Destinado a lectores desde los 12 años, incluye intimidación por parte de individuos violentos y enfrentamientos con armas. La situación de indefensión del protagonista constituye el principal elemento de tensión descrito, dentro de una aventura centrada en superar obstáculos.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una espada antigua y una armadura olvidadas en el taller cambian un aprieto sin defensa en combate equipado. El conflicto junta oficio, progresión de habilidades y peligro físico cuando la buena racha de Grid se corta.",
+      "texto": "Las capacidades artesanales de Grid le proporcionan ingresos, pero su intento de ayudar a una herrería lo enfrenta a un grupo de agresores. El descubrimiento de equipamiento antiguo le permite afrontar una situación que pone a prueba las habilidades adquiridas durante su transformación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Overgeared nº 01: 1 (Manhwa) presenta a Shin Yeong-u, alias Grid, como jugador de bajo nivel en realidad virtual. Dragon Quest: The Adventure of Dai nº 11/25 (Manga Shonen) pone a Dai y Popp en territorio enemigo, sin herrería ni fabricación.",
+      "texto": "Overgeared nº 01 establece el punto de partida de Grid como jugador de escaso nivel dentro de una aventura vinculada a los videojuegos de rol. La segunda entrega desarrolla las consecuencias de su progreso mediante la fabricación de objetos, la obtención de recursos y la aplicación de sus capacidades al combate.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791388102554",
-        "isbn-9791387920838"
+        "isbn-9791388102554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a611068dcdf4ad40",
-  "origen": "meta-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "bcdc17a70a2160c7",
+  "origen": "chatgpt-web"
 }

@@ -3,32 +3,45 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Desde los 11 años, esta primera entrega interesa a lectores de fantasía que disfrutan investigando criaturas desconocidas. La recopilación de conocimientos sobre los monstruos convierte la curiosidad, la observación y la escritura en elementos centrales de la aventura.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aunque se recomienda a partir de los 11 años, la historia presenta amenazas que pueden impresionar a lectores sensibles. Entre ellas figuran los ataques contra viajeros, la destrucción de aldeas y la desaparición de niños a manos de criaturas monstruosas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La premisa convierte leer y escribir en una herramienta de defensa frente a criaturas distintas en cada aldea. El viaje sirve para comparar pesadillas locales y anotar cómo enfrentarse a ellas.",
+      "texto": "La expedición de una escriba por comunidades amenazadas proporciona una estructura de descubrimiento progresivo. Cada territorio plantea problemas de supervivencia diferentes, y la elaboración de un bestiario permite convertir la experiencia acumulada en conocimiento útil para otras personas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía Guardianes de la Ciudadela junta este inicio con El secreto de Xein y La misión de Rox en estuche. Este volumen suelto, de 512 páginas, permite probar la ruta de Axlin antes de comprometerse con los tres.",
+      "texto": "El secreto de Xein desplaza la atención hacia el distanciamiento entre dos personajes que vuelven a encontrarse. El bestiario de Axlin establece el punto de partida de la serie mediante la exploración de aldeas y la investigación de sus amenazas monstruosas.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788418798108",
-        "isbn-9791387871611"
+        "isbn-9788419169785"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1547320eb60dff9a",
-  "origen": "meta-web"
+  "fuente_hash": "def9a34ec58c6246",
+  "origen": "chatgpt-web"
 }

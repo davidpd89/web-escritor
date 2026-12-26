@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una vida, la de Jacques brel, contada en 200 páginas por Salva Rubio, SAGAR. No encaja con quien busque una biografía solo en texto o sin interés por esa figura.",
+      "texto": "Interesa a lectores de biografía en cómic sobre cantantes del siglo XX, en concreto Jacques Brel. Salva Rubio y SAGAR recrean en 200 páginas al cantautor belga de la chanson francesa.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Jacques brel. Una vida en mil compases, de Salva Rubio, SAGAR, está solo en tapa dura de Norma Editorial, con 200 páginas protegidas por una cubierta rígida. Ese formato aguanta mejor la relectura, el préstamo y el regalo, y se conserva mejor en la estantería que una tapa blanda. A cambio, pesa y ocupa más en la mochila, y no hay Kindle ni tapa blanda como alternativa más ligera.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Gaudí. La Sagrada Familia y el éxtasis, de Salva Rubio, Agustin Comotto, por compartir a Salva Rubio y poner un nombre propio en el título. La diferencia está en la figura y el acompañamiento: Jacques brel y los mil compases frente a Gaudí y La Sagrada Familia.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Ansia de novedad y aventura y entrega absoluta a sus sueños ordenan una vida de cumbres altísimas y abismos tenebrosos. El enfoque es biográfico y gráfico, tras Miles en París de los mismos autores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis retrata hombre, mito y ciudad, biografía gráfica de arquitecto frente a cantautor belga. La guerra de Audrey sigue a Audrey Hepburn durante ocupación nazi de Países Bajos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387969332"
+        "isbn-9791387969332",
+        "isbn-9788411618007",
+        "isbn-9788413419435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da2d63115c1d0717",
+  "encargo": 2,
+  "fuente_hash": "a3c865364702d1d6",
   "origen": "meta-web"
 }

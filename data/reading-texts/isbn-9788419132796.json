@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía de Carmen Palomo Pinel es el punto de partida para acercarse a Ereignis (VANDALIA). Sus 176 páginas encajan con quien busca una obra poética en castellano, pero no con quien prefiere una novela de argumento continuo o una lectura narrativa.",
+      "texto": "Ereignis heideggeriano, acontecimiento donde Ser y Hombre se pertenecen, aplica Carmen Palomo Pinel a palabra acontecida para lectores de poesía filosófica íntima. Cada poema pronuncia y oculta ser en corazón y mirada que reconoce belleza en lo roto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ereignis (VANDALIA) puede leerse en tapa blanda o en Kindle. La edición física de Fundación José Manuel Lara reúne 176 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa digital para leerlo en un dispositivo compatible sin transportar el libro.",
+      "modulo": "encaje_documentado",
+      "texto": "Visible e invisible, mínimo e inmenso, cotidiano y sagrado se cruzan con asombro ante materia y fe en significación última. Reflexión, ternura y fragilidad buscan pequeña revelación, decir sin poseer y mirar con gratitud.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Fundación José Manuel Lara lo da en tapa blanda de 176 páginas y Kindle, dentro de VANDALIA. Extensión mayor que poemario breve permite tránsito sostenido entre materia, belleza y conciencia de fragilidad.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dido: 32 (Premio Nacional de Poesía José Hierro) y Monstruos y prodigios (Poesía) comparten con Ereignis (VANDALIA) la autoría de Carmen Palomo Pinel. La diferencia comprobable está en la identidad de cada título: Ereignis (VANDALIA) reúne 176 páginas, mientras que los otros dos permiten continuar explorando la producción de la misma autora.",
+      "texto": "Monstruos y prodigios también viaja por extrañeza visible e invisible, con gigantes y vampiros cansados de Carmen Palomo Pinel. Poemas de cámara ordena cuatro movimientos de cuarteto de cuerda, según Francisco Sevillano Calero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416731138",
-        "isbn-9791388054099"
+        "isbn-9791388054099",
+        "isbn-9791388519918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad21a3cd0901358e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5a302bb2c900bdb5",
+  "origen": "meta-web"
 }

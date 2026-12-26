@@ -3,35 +3,55 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Jonny Duddle firma la ilustración de cubierta de esta versión en castellano. Penguin Bolsillo publicó el volumen el 4 de junio de 2020, con encuadernación en tapa blanda y presentación de bolsillo.",
+      "modulo": "para_quien",
+      "texto": "Cuarta entrega desde 9 años: para lector que ya pasó tres cursos y quiere competición con riesgo real. El cáliz elige a Harry pese al límite de diecisiete años, y Ron y Hermione ayudan ante dragones.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "edicion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dentro de la misma colección de cubiertas ilustradas, Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) corresponde a la entrega anterior. Ambos títulos mantienen la identidad gráfica de Jonny Duddle, pero ocupan posiciones consecutivas en la serie de J.K. Rowling.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se marca a partir de 9 años, con desafíos mortales y magos tenebrosos dentro del Torneo de los Tres Magos. Salir con vida deja de ser frase hecha cuando el cáliz escoge a un menor en Halloween.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Torneo escolar con campeones elegidos ordena la lectura en pruebas y sospecha sobre quién metió su nombre. Hogwarts se abre a competición mayor de edad y Harry queda expuesto sin haber podido apuntarse.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Portada de Jonny Duddle y bolsillo de Penguin Bolsillo distinguen este cuarto tomo manejable. Traducción de Nieves Martín Azofra y Adolfo Muñoz García en 672 páginas y 640 g, para llevar y releer.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial",
+        "traduccion",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harry Potter y el prisionero de Azkaban con portada de Jonny Duddle es paso previo, de dementores. Harry Potter y el cáliz de fuego con ilustraciones de Xavier Bonet repite torneo para lectores más jóvenes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418173028"
+        "isbn-9788418173028",
+        "isbn-9788419275837"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: título: «El título identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "d5279b0d112f747f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3bfe5c78281eab91",
+  "origen": "meta-web"
 }

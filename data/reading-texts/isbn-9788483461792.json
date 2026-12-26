@@ -4,45 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que buscan una novela de 448 páginas de Alejandro Jodorowsky en libro de bolsillo. No encaja con quien evita el formato de bolsillo extenso o busca un manual o un texto breve.",
+      "texto": "El Tarot constituye el elemento central de esta novela visionaria de Alejandro Jodorowsky. Interesa a lectores de ficción simbólica y narraciones relacionadas con el pensamiento esotérico. La obra utiliza los conocimientos del autor sobre las cartas como parte de su propuesta literaria, en lugar de presentarse como una guía de consulta.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "autores",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, libro de bolsillo, sus 448 páginas pesan poco y caben en la mochila para leer fuera de casa. Es el único formato disponible de Penguin Bolsillo para esta edición, más manejable que la tapa dura para una novela larga.",
+      "modulo": "encaje_documentado",
+      "texto": "La novela incorpora el conocimiento de Alejandro Jodorowsky sobre el Tarot dentro de una narración de carácter visionario. Su planteamiento relaciona ficción y simbolismo esotérico, de modo que las cartas forman parte del universo interpretativo del libro. La lectura se orienta hacia el significado de esos elementos, más que hacia el aprendizaje de una técnica de adivinación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección Best Seller | Ficción con Las ansias carnívoras de la nada (Best Seller | Ficción), de Alejandro Jodorowsky y con Cabaret místico (Best Seller | Ficción), de Alejandro Jodorowsky. Los tres son de Alejandro Jodorowsky en castellano, pero El loro de siete lenguas mantiene las 448 páginas en libro de bolsillo y su propio enfoque narrativo.",
+      "texto": "Las ansias carnívoras de la nada también pertenece a la ficción visionaria de Jodorowsky, aunque plantea un misterio sobre personajes sin memoria y de identidad cambiante. Psicomagia aborda directamente sus técnicas simbólicas y terapéuticas. El loro de siete lenguas utiliza el Tarot dentro de una novela, combinando narración y pensamiento esotérico.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788483463079",
-        "isbn-9788483463062"
+        "isbn-9788497936439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ade7cfbdf0203a78",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d53fc8c2519eeb36",
+  "origen": "copilot-web"
 }

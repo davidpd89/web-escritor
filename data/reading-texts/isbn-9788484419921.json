@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños y niñas que quieren un libro de chistes ilustrado de 216 páginas, firmado por Pau Clua y Àlex López. Funciona para leer a saltos, compartir chistes en voz alta y volver a páginas sueltas sin seguir un orden. No encaja con quien busca una historia seguida con personajes, capítulos y desenlace.",
+      "texto": "De 7 a 10 años, para niños que empiezan Súperchistes por el cole. Profesores, directores, lengua, mates y patio sostienen 216 páginas de chistes pegados a su semana, antes de pasar a vacaciones o fútbol en entregas posteriores.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Montena reúne 216 páginas de chistes para niños y niñas. Conviene para leer en casa, compartir en voz alta y llevarlo en la mochila sin el peso de una edición rígida. Al abrirse por cualquier parte, el papel facilita que varios lectores lo hojeen a la vez.",
+      "modulo": "edad_y_formato",
+      "texto": "216 páginas para 7 a 10 años, con tapa blanda, Kindle y audiolibro, permiten leer o escuchar chistes a ratos. Es la entrega 1 de 9 de Súperchistes, centrada en el colegio, y sus 378 g corresponden a recopilatorio ilustrado completo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "saga_amazon",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Mini Súper Chistes 1 - Para reírte a carcajadas: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López, por autoría y planteamiento. Este volumen tiene 216 páginas y se presenta como entrega inicial en su título.",
+      "texto": "Súper Chistes 2 se va a las vacaciones y deja atrás clases, directores y patio por el verano. Esta primera entrega se queda en el colegio, con lengua y mates como blanco, útil si el lector prefiere bromas de su rutina semanal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419975614"
+        "isbn-9788410396890",
+        "isbn-9788410298798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9e0862d9bc9c9ca",
+  "encargo": 2,
+  "fuente_hash": "3da7a70ee71c6cd6",
   "origen": "meta-web"
 }

@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alex Aster abre Lightlark con este volumen, cuyo título lo identifica como el n.º 1 en Sin límites. Alfaguara lo incluye en fantasía, misterio, aventuras y novela juvenil.",
+      "texto": "Lightlark inicia una saga de fantasía romántica sobre seis reinos sometidos a maldiciones. Desde los 16 años, interesa a lectores de competiciones mortales con alianzas y traiciones. Isla Crown representa a Wilding en el Centenario, una prueba donde los gobernantes arriesgan la vida para liberar a sus pueblos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, Lightlark presenta una competición donde los gobernantes pueden morir y la supervivencia exige engañar a otros participantes. Isla afronta riesgos físicos y decisiones morales relacionadas con la traición. La violencia fantástica y la atracción hacia posibles enemigos forman parte de la historia.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "544 páginas tiene Lightlark (Lightlark 1) (Sin límites) en Alfaguara. Hay tapa dura y tapa blanda, además de Kindle y audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada cien años, los líderes de seis reinos compiten en el Centenario para intentar romper sus maldiciones. Isla Crown representa a Wilding, un territorio de mujeres guerreras, y debe decidir en quién confiar. La prueba combina estrategia, engaños y relaciones afectivas que pueden comprometer su misión.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nightbane (Lightlark 2) (Sin límites) continúa la numeración tras este n.º 1, con Alex Aster en ambos. Starside (Starside 1) (Sin límites) cambia Lightlark por Starside y reinicia la cuenta en el n.º 1.",
+      "texto": "Lightlark precede a Nightbane dentro de la misma saga. Lightlark presenta el Centenario y la competición entre soberanos para romper las maldiciones; Nightbane desarrolla las consecuencias de la victoria de Isla, cuando otros gobernantes cuestionan su poder. El conflicto pasa de la supervivencia durante la prueba a las responsabilidades de gobierno.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419507228",
-        "isbn-9791387949044"
+        "isbn-9788419507228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b033b202c93f6d87",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "142cefea67a7270d",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CLAMP firma un manga shojo de 192 páginas para público juvenil interesado en fantasía. El título lo identifica como el n.º 02, así que no es el arranque para quien empieza la serie.",
+      "texto": "Segunda entrega de X, indicada desde los 12 años para lectores que ya conocen el conflicto sobrenatural de Kamui. El enfrentamiento dentro de una barrera espiritual se complica cuando Fuma consigue atravesarla y un sueño anuncia la posible muerte de Kotori. Interesa a quienes buscan fantasía de tono apocalíptico con combates y amenazas personales.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica X nº 02: 2 (Manga Shojo) en tapa blanda como único formato. Sus 192 páginas se leen en papel, con el volumen fácil de guardar junto a otros tomos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, incluye enfrentamientos mágicos, heridas y una visión inquietante de la muerte de Kotori. Kamui se encuentra en una situación vulnerable mientras otros personajes combaten dentro de una barrera espiritual. La amenaza de pérdida y la violencia fantástica pueden resultar intensas para lectores sensibles a las premoniciones trágicas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Manga shōjo de fantasía sobrenatural construido alrededor de un combate y una alteración inesperada de sus reglas. Sorata Arisugawa y Yuto Kigai luchan dentro de una barrera que Fuma logra atravesar, mientras Kamui permanece herido y sufre un sueño perturbador. El conflicto combina peligro físico, protección espiritual e incertidumbre sobre el destino de Kotori.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "X nº 03: 3 (Manga Shojo), de CLAMP, continúa la numeración que X nº 02: 2 (Manga Shojo) muestra en el título. Tokyo Babylon 06 (Manga Shojo), también de CLAMP, cambia de serie manteniendo autoría y línea shojo.",
+      "texto": "X nº 03: 3 continúa la serie de fantasía sobrenatural de CLAMP después del enfrentamiento dentro de la barrera espiritual que marca este volumen. X nº 05: 5 amplía el conflicto hacia la elección de Kamui entre salvar o destruir la Tierra y la reunión de fuerzas enfrentadas, mientras esta segunda entrega se concentra en la irrupción de Fuma y el sueño sobre la muerte de Kotori.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791387919665",
-        "isbn-9791387920296"
+        "isbn-9791387920296",
+        "isbn-9791388102400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d2a9f72e7cc2560",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "16ccb9bca4dc1e10",
+  "origen": "copilot-web"
 }

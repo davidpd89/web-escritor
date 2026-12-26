@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para bebés, según LIBROS PARA BEBÉS, y gira en torno a un conejito. Elephant and Bird Books lo reduce a 3 páginas para mirar y tocar. No encaja con quien busca un álbum con una historia desarrollada.",
+      "texto": "De 0 a 3 años, para quien busca primer objeto de tela con forma reconocible. Conejito, textura suave y cuento rimado estimulan sentidos mientras adulto lee en voz alta y nombra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Edebé es un libro de tela, registrado como Tapa dura. Sus 3 páginas se pasan con las manos y aguantan el uso repetido propio de un bebé. No sirve como libro para leer en voz alta durante un rato largo.",
+      "modulo": "edad_y_formato",
+      "texto": "Solo 3 páginas y 290 gramos, con tamaño 25 por 32 centímetros, lo sitúan entre juguete sensorial y libro. Para bebés manda agarrar y tocar; la rima acompaña sin exigir atención larga.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara directamente con Mi primer perrito. Libro de tela (LIBROS PARA BEBÉS), de Elephant and Bird Books. La propuesta es la misma y cambia el animal, conejito frente a perrito.",
+      "texto": "Mi primer perrito ofrece misma tela multisensorial y cuento rimado, con perrito en lugar de conejito. No hay salto de edad ni de uso: cambia silueta animal y preferencia familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468377445"
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7decd8f380e2bf3",
+  "encargo": 2,
+  "fuente_hash": "3b0e4befc8f1a1e7",
   "origen": "meta-web"
 }

@@ -4,41 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores jóvenes que buscan novelas extensas de fantasía y aventuras encontrarán en este volumen de J.K. Rowling una lectura de 672 páginas. Penguin Bolsillo lo incorpora a su catálogo de clásicos de literatura infantil.",
+      "texto": "En cuarto lugar de la serie, interesa a lectores que ya conocen Hogwarts y quieren el salto a competición mayor. El Torneo de los Tres Magos mete a Harry entre campeones pese al límite de diecisiete años.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publicó este volumen el 2026-07-16 con una ilustración de Jonny Duddle en la cubierta y un marcapáginas de regalo. Presenta el texto en castellano, en formato de bolsillo con encuadernación en tapa blanda.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
-        "formato_edicion",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [ediciones ilustradas interactivas] 4): Un precioso libro regalo profusamente ilustrado a color y repleto de mágicas sorpresas interactivas presenta la misma novela de J.K. Rowling. La diferencia reside en las ilustraciones a color y los elementos interactivos que incorpora esa versión.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 9 años, con 672 páginas que exigen constancia. Dragones, desafíos mortales y magos tenebrosos elevan el peligro respecto a un curso escolar corriente, aunque Ron y Hermione sostienen a Harry.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mezcla torneo por pruebas con intriga sobre quién metió el nombre de Harry en el cáliz. Halloween convierte una celebración en selección imposible y cada desafío acerca la amenaza de los magos tenebrosos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Es bolsillo de Penguin Bolsillo con portada ilustrada por Jonny Duddle y marcapáginas de regalo. La traducción de Nieves Martín Azofra y Adolfo Muñoz García se presenta en un formato manejable de 672 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "edicion",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harry Potter y la Orden del Fénix es la quinta entrega y continúa tras el torneo. El cáliz de fuego se organiza alrededor de campeones y pruebas; el siguiente volumen ya parte de las consecuencias de ese curso.",
+      "evidencias": [
         "afines_catalogo",
-        "edicion"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419868497"
+        "isbn-9788478887422",
+        "isbn-9788419275844",
+        "isbn-9788418174605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62ce30f47e079fc8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "627b707c64d879b6",
+  "origen": "meta-web"
 }

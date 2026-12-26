@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Lucía Orsanic vinculada a familia y crianza. Las tareas tiene 148 páginas, lectura contenida para quien quiere un texto breve y centrado en lo doméstico, no para quien busca una novela extensa de otro género.",
+      "texto": "Conmueve a lectores de narrativa poética que buscan mirar los cuidados domésticos sin idealizaciones. Lucía Orsanic recorre el cansancio, el afecto y los márgenes familiares en 148 páginas publicadas por PLATANAL.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, edición de PLATANAL en castellano. Con 148 páginas, Las tareas de Lucía Orsanic es un volumen ligero que se lleva en el bolso y se subraya sin abrir app. Al no haber Kindle ni audiolibro en los formatos disponibles, el papel es la única opción para lectura, regalo y relectura.",
-      "evidencias": [
-        "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Parte de la premisa de que sostener la vida cotidiana es un gesto político y corporal. El conflicto surge entre la exigencia de perfección y una voz desobediente que observa la infancia desde núcleos diversos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a La que te parió: Antología puertorriqueña de relatos de parto. Vol. 1, de Lucía Orsanic, comparte autora y eje de familia y crianza, pero aquel es antología de relatos de parto y este es una obra de narrativa contemporánea firmada solo por ella. El enfoque cambia de lo coral a lo singular.",
+      "texto": "Con La que te parió comparte el territorio maternal y la mirada crítica, pero aquí manda una voz narrativa continua frente a la antología de partos. Frente a Dugongo, cambia el desarraigo migratorio por la fricción de la casa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399238365",
-        "isbn-9791399238303"
+        "isbn-9791399238303",
+        "isbn-9788417417925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c14437531b50ccfc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a65cfe920a30d951",
+  "origen": "gemini-web"
 }

@@ -4,46 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chernóbil da nombre y escenario a esta poesía de Gonzalo Jiménez Varas. Chernóbil: Zona de exclusión (MARESIA) se concentra en ese lugar en solo 86 páginas. Pie de Página lo publicó en castellano el 17 de febrero de 2026.",
+      "texto": "Poética de raíz documental para quienes buscan imágenes de ruina y crisis ecológica trabajadas con contención. Gonzalo Jiménez Varas reúne 86 páginas en tapa blanda de Pie de Página.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "86 páginas componen la edición en tapa blanda de Pie de Página. Chernóbil: Zona de exclusión (MARESIA), de Gonzalo Jiménez Varas, se ofrece en castellano con ISBN 9791399080285. Esa presentación impresa es la única disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Toma el desastre nuclear como espacio habitable tras el golpe y tensa el oxímoron entre belleza y devastación. Con 505 g y 13 × 0.53 × 19 cm, prioriza la atmósfera sobre la crónica.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de 2026 en la colección Maresia de Pie de Página, abierta con prólogo de Almudena Vidorreta. Reúne los textos en 86 páginas con 505 g y medidas de 13 × 0.53 × 19 cm. Publicado el 17 de febrero de 2026, presenta los poemas en un soporte breve de lectura directa.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
         "editorial",
-        "titulo",
-        "autores",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la deriva (Eria), de Bartolomé Ferrando, sugiere desplazamiento en su título, frente al lugar cerrado que nombra la zona de exclusión de Gonzalo Jiménez Varas. 37, de Alicia Savaxe, reduce su título a una cifra y no señala un territorio concreto.",
+      "texto": "Corte/frecuencia comparte el roce entre lírica y fractura tecnológica, pero gira hacia la incomunicación cotidiana. Bajo el silencio de las palabras desgastadas recorre las etapas de la conciencia sin el anclaje nuclear.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399166828",
-        "isbn-9791387753757"
+        "isbn-9791388356087",
+        "isbn-9791388356513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4079144190e4b45",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a263ed49ba67f7ae",
+  "origen": "gemini-web"
 }

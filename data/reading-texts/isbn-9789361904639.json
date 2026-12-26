@@ -4,18 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La expedición de Jim Hawkins a bordo de la Hispaniola interesa a lectores juveniles de aventuras con piratas y lealtades inciertas. Un mapa encontrado entre las pertenencias de un marinero lo conduce hacia un tesoro escondido. La presencia de Long John Silver introduce una amenaza constante, pues sus verdaderas intenciones permanecen ocultas.",
+      "texto": "Novela de piratas de Stevenson en 184 páginas: se recomienda a lectores juveniles de mapas, Hispaniola y tesoro escondido. Jim Hawkins halla mapa entre pertenencias de marinero muerto en posada y se embarca hacia mares desconocidos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Expedición lleva piratas disfrazados de hombres honestos y a Long John Silver, carismático y traicionero. Isla de secretos convierte avaricia, engaño y violencia en peligro mayor que tormenta. Lealtad cambiante sostiene suspense de supervivencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla del tesoro (Novela gráfica) comparte la búsqueda de un tesoro oculto y el peligro de los piratas que intentan apoderarse de él. El Club de los Suicidas también desarrolla una aventura marcada por secretos y amenazas, aunque su conflicto gira alrededor de una sociedad clandestina. La Isla del Tesoro sitúa esos peligros en una expedición marítima donde Jim Hawkins debe enfrentarse a la traición de Long John Silver.",
+      "texto": "La isla del tesoro (Novela gráfica) presenta mapas secretos y piratas dispuestos a todo por cofre lleno de oro. La Isla del Tesoro cuenta en prosa, en 184 páginas, viaje de Jim Hawkins en Hispaniola con Long John Silver. Viñetas frente a novela.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788410043992",
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "766e1701b23d3bd3",
-  "origen": "copilot-web"
+  "fuente_hash": "eca8aace38301f4e",
+  "origen": "meta-web"
 }

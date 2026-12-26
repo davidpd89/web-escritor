@@ -4,45 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rechazo de Lizzy al matrimonio por interés interesa a lectores de romance clásico sobre las diferencias sociales. Su madre pretende casar a sus cinco hijas con hombres ricos, mientras ella defiende la elección sentimental. La relación con Darcy comienza marcada por la soberbia que Lizzy le atribuye y permite examinar cómo los prejuicios y las primeras impresiones condicionan el amor.",
+      "texto": "A partir de 16 años, atrae a lectores que buscan una edición ilustrada de época para revisitar el choque entre Lizzy y Darcy. Jane Austen articula la presión casamentera de Mrs. Bennet.",
       "evidencias": [
+        "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, presenta presiones matrimoniales, reproches de soberbia y cortejos sin contenido explícito. La comedia social amortigua los desaires entre Lizzy y Mr. Darcy, con una lectura de ritmo clásico.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La familia Bennet considera el matrimonio una vía para asegurar el futuro económico de sus hijas. Lizzy cuestiona esa prioridad y rechaza inicialmente a Mr. Darcy por su comportamiento. La novela desarrolla el conflicto mediante los juicios que ambos personajes forman sobre el otro y la tensión entre las expectativas familiares y la elección sentimental.",
+      "texto": "Propone una comedia de costumbres donde la urgencia de Mrs. Bennet por acomodar a sus cinco hijas choca con el criterio de Lizzy. El conflicto gira en torno a las primeras impresiones y la distancia entre fortuna y afecto.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El 250 aniversario del nacimiento de Jane Austen sirve de marco a esta edición coleccionista de Molino. Incluye un prólogo de George Saintsbury y las ilustraciones realizadas por Hugh Thomson para la edición de 1894. Estos materiales históricos acompañan el texto en un volumen de tapa dura de 432 páginas.",
+      "texto": "Edición coleccionista en tapa dura de Molino con 432 páginas, concebida para el 250.º aniversario del nacimiento de Jane Austen. Reúne el prólogo del crítico victoriano George Saintsbury y las ilustraciones de Hugh Thomson de 1894.",
       "evidencias": [
-        "sinopsis_editorial",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Jane Austen reúne Orgullo y prejuicio con Sentido y sensibilidad, de modo que permite comparar dos historias sobre las expectativas matrimoniales. Esta edición coleccionista se concentra únicamente en la relación entre Lizzy y Mr. Darcy. Su diferencia está en los materiales complementarios: el prólogo de George Saintsbury y las ilustraciones de Hugh Thomson.",
+      "texto": "Frente a Jane Austen, prescinde de acompañar la novela con un segundo título en el mismo lomo. Con Lata Jane Austen comparte la vocación de estantería, pero aquí manda el aparato crítico e ilustrado sobre el lote múltiple.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058304",
         "isbn-9788491057345",
-        "isbn-9788408305200"
+        "isbn-9788491058229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1ea1c39b4f47e8ce",
-  "origen": "copilot-web"
+  "fuente_hash": "48cf8b06256cbc57",
+  "origen": "gemini-web"
 }

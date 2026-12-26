@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un día de fiebre: 53 sitúa a Rubén Abella en la narrativa contemporánea, con mención también a novela juvenil en los datos de Menoscuarto Ediciones. Son 336 páginas para quien decide por esa doble adscripción. La fecha registrada es 2026-04-20.",
+      "texto": "Un terremoto en Madrid durante febrero de 2015 conecta las vidas de varios personajes marcados por pérdidas y conflictos. Interesa desde los 14 años a lectores de novelas corales sobre trauma y relaciones humanas. Rubén Abella entrelaza las historias de una estudiante, un hostelero viudo, un juez, un bombero y una profesora.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Menoscuarto Ediciones asigna el ISBN 9788419964458 a Un día de fiebre: 53, fechado el 2026-04-20. Hay tapa blanda en castellano con 336 páginas. Kindle y audiolibro quedan fuera de la relación de formatos de Rubén Abella.",
-      "evidencias": [
-        "editorial",
-        "isbn13",
-        "titulo",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "numero_paginas",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada para esta novela sobre experiencias traumáticas y conflictos adultos. Aparecen una novatada violenta, el duelo por una víctima de los atentados de Atocha y relaciones sentimentales complicadas. El terremoto desencadena miedo, pero la carga emocional procede principalmente de las historias personales.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El seísmo de febrero de 2015 altera la rutina de Madrid sin provocar una destrucción generalizada. Sus consecuencias conectan a personajes que arrastran heridas anteriores, desde una agresión universitaria hasta una pérdida relacionada con Atocha. La novela utiliza esos encuentros para explorar cómo el miedo modifica decisiones y vínculos personales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La vergüenza es azul: 54, de Isolda Patrón-Costas, comparte la numeración próxima al 53 de Un día de fiebre: 53. Trenviajeros: 52, de Javier Sáez de Ibarra, queda justo antes en esa secuencia numérica.",
+      "texto": "La colmena también utiliza una estructura urbana coral para mostrar vidas diferentes dentro de una misma ciudad. Un día de fiebre conecta a sus personajes mediante un terremoto y las consecuencias emocionales que provoca. El tiempo debido comparte la exploración de relaciones marcadas por recuerdos e incertidumbres, pero concentra su historia en dos protagonistas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419964489",
-        "isbn-9788419964441"
+        "isbn-9791387596903",
+        "isbn-9788466349338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55c3c78292dd02da",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d4efd308821d0cd0",
+  "origen": "copilot-web"
 }

@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orquideísta (Sin colección) pertenece a la narrativa contemporánea y está firmado por Vidya Narine. El título remite a la figura de quien se dedica a las orquídeas, mientras que su identificación editorial es Sin colección. Se sitúa entre las obras de ficción contemporánea destinadas al público adulto.",
+      "texto": "Novela fragmentaria de corte ensayístico, pensada para lectores que aceptan digresiones botánicas y coloniales dentro de una trama mínima. Vidya Narine sigue a Sylvain en París. Resulta próxima a quien lee ficción breve con peso documental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Orquideísta (Sin colección) tiene 176 páginas y se publica en tapa blanda. Las afueras edita en castellano esta obra de Vidya Narine, fechada el 10 de noviembre de 2025. El volumen lleva expresamente la identificación Sin colección junto a su título.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa enlaza cuadernos de naturalistas, estudios de plantas y el oficio de un florista con la historia extractiva. El conflicto no se resuelve en un giro, sino en la tensión entre afecto familiar y legado material. Avanza por asociación lírica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiempo de moscas: 56 (Narrativa) comparte con Orquideísta (Sin colección) su ubicación en la narrativa contemporánea y el uso de una referencia al mundo natural en el título. Nariné Kroyán utiliza las moscas como elemento de identificación, mientras que Vidya Narine remite a las orquídeas mediante la figura del orquideísta. Además, el primero incorpora la identificación 56 (Narrativa), frente a Sin colección en el segundo.",
+      "texto": "La obra maestra desconocida comparte la obsesión por el oficio y el límite de la creación en un entorno parisino, pero cambia el invernadero por el taller pictórico. Los hijos muertos conserva la densidad elegíaca, aunque construye una saga familiar más amplia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418994685"
+        "isbn-9791387624538",
+        "isbn-9788423348725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94c13dadbb3457ba",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "76835e95699ab685",
+  "origen": "gemini-web"
 }

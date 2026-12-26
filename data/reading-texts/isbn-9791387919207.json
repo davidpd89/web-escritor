@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de novela gráfica con romance, firmada por Yudori. El título lo identifica como el n.º 02, así que no encaja con quien busca empezar la serie por este volumen.",
+      "texto": "Segunda entrega para lectores de novela gráfica interesados en las relaciones sentimentales bajo una ocupación militar. Los caminos divergentes de Arisa Jo y Jun Seomoon permiten acercarse a la Corea de 1930 desde las inquietudes personales, amorosas y políticas de sus protagonistas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el tomo de Planeta Cómic protege mejor sus 224 páginas si Los hijos del Imperio nº 02 (Novela gráfica), de Yudori, se va a releer, prestar o guardar junto a otros volúmenes. En Kindle se lleva en el móvil o en un lector sin cargar el libro, a cambio de ver las viñetas en una pantalla más pequeña y ampliarlas para leer detalles. Para regalar o coleccionar encaja mejor el papel; para leer fuera de casa o seguir la serie sin ocupar estantería, la opción digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los 14 años, combina conflictos sentimentales con las consecuencias de la ocupación japonesa de Corea. La radicalización ideológica y el trasfondo de tragedia histórica introducen cuestiones que pueden propiciar conversaciones sobre la libertad individual y colectiva.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El pasado de Arisa condiciona sus nuevas relaciones, mientras Jun busca respuestas en posiciones políticas cada vez más radicales. El contraste entre sus trayectorias sostiene una narración donde los momentos de felicidad personal conviven con la incertidumbre histórica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La boda de las luciérnagas, vol.11, de Oreco Tachibana, también presentado como volumen numerado. Se diferencia de Saquen sus muertos (Sillón Orejero), de Rayco Pulido, porque aquí constan romance y público juvenil.",
+      "texto": "El elefante de marfil comparte el interés por los vínculos amorosos y la influencia del pasado sobre las decisiones personales. Su estructura abarca varias generaciones de una familia, frente al seguimiento de dos protagonistas en la Corea ocupada que propone la obra de Yudori.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388495182",
-        "isbn-9788410332768"
+        "isbn-9788425374593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f128499480a7118",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ab6d3f903fe947e",
+  "origen": "chatgpt-web"
 }

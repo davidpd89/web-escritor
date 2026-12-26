@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mónica Rodríguez firma Nara: 189 (Alandar), narrativa juvenil de 160 páginas. El título lo identifica como el n.º 189 de Alandar, dato útil para ubicarlo en la colección.",
+      "texto": "Interesa a lectores juveniles desde 14 años de Guerra Civil vista por niña que busca hermano. Mónica Rodríguez sitúa a Nara en frente del Ebro, verano de 1938, con gato y versos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda de Editorial Luis Vives forman Nara: 189 (Alandar). Consta solo en tapa blanda, sin Kindle citado.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, con bombas, aviones, hospital de campaña, soldado herido Joan y poeta fusilado. Supervivencia infantil entre balas y traición exige acompañamiento si guerra impresiona.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hermano reclutado tras estallido bélico empuja a Nara a recorrer frente y refugiarse en bosque. Joan herido y hospital cercano convierten búsqueda familiar en supervivencia bajo bombardeo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Leyenda del Cid (Colección Cucaña) nombra una leyenda y a el Cid en el título. Nara: 189 (Alandar), de Mónica Rodríguez, se presenta con el nombre Nara y dentro de Alandar.",
+      "texto": "Ahora que estamos juntos separa a Tòfol de su gemelo Tian al estallar Guerra Civil en España. Nara busca hermano reclutado en Ebro 1938, acompañada por gato y versos de poeta fusilado. Joan, joven soldado herido, y hospital de campaña acercan frente más que separación familiar inicial.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411937801"
+        "isbn-9788408214854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c41203e5fb613e49",
+  "encargo": 2,
+  "fuente_hash": "80881c8c56ed68d0",
   "origen": "meta-web"
 }

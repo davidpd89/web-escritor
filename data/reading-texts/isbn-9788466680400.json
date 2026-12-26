@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Córdoba da título a esta novela histórica de Andrea D. Morales publicada por Ediciones B el 23 de enero de 2025. Alcanza 560 páginas y se ofrece en tapa dura, tapa blanda y Kindle.",
+      "texto": "La cultura escrita del siglo X interesa aquí a lectores de ficción histórica sobre bibliotecas y transmisión del conocimiento. La recuperación de Lubna permite conocer el papel intelectual de las mujeres en el califato mediante una historia que incorpora manuscritos, relaciones sentimentales y disputas cortesanas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de un manuscrito por parte de un médico recién llegado establece el punto de partida de la narración. Su encuentro con una mujer vinculada al entorno del califa entrelaza la investigación bibliográfica con los intereses personales y políticos de la corte cordobesa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La duquesa bastarda (Histórica) repite autora y colección Histórica, con otro personaje central en el título. El rumor de la caracola (Trilogía del Fuego 2) (Grandes novelas), de Sarah Lark, se identifica como segundo volumen de una trilogía.",
+      "texto": "La última Sultana aborda igualmente la historia peninsular musulmana desde una figura femenina relacionada con el poder. La trayectoria de Morayma se vincula a la dinastía nazarí, frente al protagonismo de la actividad intelectual y la conservación de libros en La biblioteca de Córdoba.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466684255",
-        "isbn-9788466681216"
+        "isbn-9788466670579"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea80d7688b5eb472",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f2be301113f234db",
+  "origen": "chatgpt-web"
 }

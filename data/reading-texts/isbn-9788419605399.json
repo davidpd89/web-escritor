@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del cómic de misterio y aventuras y de seguir pistas. No encaja con quien busque una novela sin ilustraciones, porque es un cómic de 192 páginas.",
+      "texto": "De 9 a 12 años, segundo volumen en cómic para lectores autónomos de acción, historia y enigmas. Amy y Dan Cahill renuncian a fortuna, siguen partitura de Mozart por Viena y Salzburgo y esquivan rivales sin escrúpulos.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 192 páginas y leer el cómic en cualquier parte. La edición de Andana Gráfica se presta a la lectura por entregas y a compartirlo entre hermanos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee siguiendo carrera por partituras y monumentos, resolviendo enigmas de Mozart junto a hermanos Cahill. Ritmo visual ágil y rivales estrategas empujan a anticipar siguiente pista familiar.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Novela gráfica en tapa blanda de 192 páginas para 9 a 12 años, con ritmo cinematográfico visual. Guion de Gordon Korman, dibujo de Hannah Templer y traducción de Julia Gómez Sáez facilitan lectura autónoma coleccionable.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Brigada Felina 1 - Los guardianes de isla Brumosa (Mi primer cómic), otro cómic para lectores infantiles. Este libro de Gordon Korman apuesta por el misterio y las aventuras de Las 39 pistas, mientras el otro se presenta como un primer cómic de equipo.",
+      "texto": "Los diarios de Cereza 1 - El zoo petrificado sigue a Cereza, niña de 10 años que sueña ser escritora, en fenómeno francés. Una nota falsa es carrera mortal europea: Mozart, monumentos, partituras centenarias y secreto de linaje Cahill.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788448873226"
+        "isbn-9788420486291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "064a82cfc2c786d1",
+  "encargo": 2,
+  "fuente_hash": "1afabc970f5000e5",
   "origen": "meta-web"
 }

@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tabea Bach abre con El sabor de un nuevo comienzo una serie identificada en el título como el n.º 1 de La flor de la sal. Sus 416 páginas sitúan el arranque en una novela extensa de romance.",
+      "texto": "Primera entrega para lectoras de saga rural romántica en La Palma, en 416 páginas en tapa blanda o Kindle. Tabea Bach sigue a Julia, chef con estrella Michelin que necesita parar antes de romperse y acompaña a su sobrino a la isla.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta edita este primer volumen en tapa blanda, con 416 páginas. Entre los formatos disponibles no figura Kindle, así que la serie empieza aquí en impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Acompañar a su sobrino lleva a Julia a una bahía salvaje y luminosa y a una finca antigua donde sueña abrir restaurante frente al mar. Álvaro, sereno y apasionado en la salina cercana, convierte dejar su antigua vida en decisión central.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La flor de la sal. Un éxito a fuego lento: 2 continúa la misma serie de Tabea Bach y se identifica como el n.º 2. Frente a esa continuación, El sabor de un nuevo comienzo ocupa el inicio, con el nuevo comienzo anunciado en su subtítulo.",
+      "texto": "La flor de la sal. Un éxito a fuego lento regresa a La Palma ya con serie en marcha y restaurante como horizonte. El sabor de un nuevo comienzo plantea llegar con sobrino, descubrir finca y salina y apostar por quedarse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408323228"
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e4f76bcc0e3f487",
+  "encargo": 2,
+  "fuente_hash": "8ab8545c383f6d6d",
   "origen": "meta-web"
 }

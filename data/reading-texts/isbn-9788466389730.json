@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "312 páginas de Freida McFadden en Penguin Bolsillo se clasifican en misterio y thriller doméstico. Quien prefiere un caso independiente y corto tiene esta entrega fechada el 2026-06-04.",
+      "texto": "Atrae a lectores de thriller psicológico sobre identidad oculta y herencia criminal. Nora Davis, cirujana de vida solitaria, esconde que su padre asesinaba mujeres en el sótano mientras ella hacía los deberes.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "genero_amazon",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una joven paciente aparece muerta con el método peculiar del padre de Nora, ya entre rejas. Alguien conoce su origen y busca culparla, de modo que proteger su secreto choca con defenderse de la sospecha.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El recluso (Best Seller | Ficción), de Freida McFadden, es otra novela suelta de la autora; este libro suma 312 páginas. Estuche El secreto de Freida McFadden: Contiene: La mujer de arriba | La profesora | El recluso | Tras la puerta | Nunca mientas (Best Seller | Ficción) lo agrupa con otros cuatro thrillers.",
+      "texto": "Nunca mientas reconstruye a una psiquiatra desaparecida mediante cintas halladas en su mansión. El recluso enfrenta a una enfermera con su exnovio condenado, frente a la cirujana que oculta ser hija de un asesino.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466389747",
         "isbn-9788466391610",
-        "isbn-9788466393393"
+        "isbn-9788466389747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "768fdf7c62d7c9aa",
+  "encargo": 2,
+  "fuente_hash": "2863b5b9a306dd5a",
   "origen": "meta-web"
 }

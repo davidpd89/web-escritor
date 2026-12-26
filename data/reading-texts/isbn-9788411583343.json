@@ -4,39 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pui Lee plantea a los más pequeños una pregunta sonora: ¿Quién hace este ruido? El libro de cartón y sus 10 páginas lo sitúan en la primera infancia.",
+      "texto": "Durante las primeras etapas del aprendizaje, se recomienda a niños que sienten curiosidad por los animales y sus sonidos. El libro combina estímulos auditivos con solapas que esconden distintos animales, entre ellos una cabra, un conejo y un pollito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "¡Pío! se usa siguiendo la pregunta ¿Quién hace este ruido? página a página. Son 10 páginas de cartón para mirar, señalar y responder en voz alta.",
+      "texto": "La actividad consiste en escuchar el ruido de cada página e intentar identificar al animal correspondiente antes de levantar la solapa. Las diez páginas incorporan elementos sonoros y el recorrido termina con el descubrimiento de un espejo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de cartón es la presentación de Combel Editorial para ¡Pío! ¿Quién hace este ruido?, registrada en tapa dura. Son 10 páginas y no hay otra versión. Esa rigidez es la propia de un primer libro para manos pequeñas.",
-      "evidencias": [
-        "edicion",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Insectos: Volume 1 (¡Preparados, listos, corre!) también se dirige a lectores muy pequeños con un tema acotado. Aquí el juego es identificar un ruido a partir de ¡Pío!; allí, el título anuncia insectos.",
+      "texto": "Insectos también convierte la exploración de los animales en una actividad participativa mediante piezas que se desplazan al inclinar el libro. ¡Pío! ¿Quién hace este ruido? utiliza sonidos y solapas para plantear un juego de reconocimiento de animales de granja.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -46,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73905f24353b4cb5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "75a15609017653b8",
+  "origen": "chatgpt-web"
 }

@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que siguen la Serie After de Anna Todd. El título lo identifica como Serie After, 2, así que no encaja como inicio ni con quien busca pocas páginas, porque tiene 640.",
+      "texto": "La segunda novela de After se centra en las consecuencias de una ruptura entre Tessa y Hardin. Interesa a quienes han leído el comienzo de la serie y quieren seguir el conflicto sentimental. Hardin debe afrontar el daño causado mientras Tessa cuestiona la confianza que había depositado en él.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, como libro de bolsillo de 640 páginas para leer en papel. No consta edición digital entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Tessa descubre que su relación con Hardin no respondía a la imagen que había construido de ella. La decepción provoca una separación y obliga a Hardin a intentar reparar sus errores. La novela desarrolla la tensión entre el deseo de reconciliación y la dificultad de perdonar una conducta que ha destruido la confianza.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con After. Almas perdidas (Serie After 3), de Anna Todd, por compartir serie. Se diferencia de After. Antes de ella: Serie After, 0: 2 (Bestseller) por el lugar que indica cada título.",
+      "texto": "After. Almas perdidas continúa la relación de Tessa y Hardin cuando los secretos familiares añaden nuevos conflictos. En mil pedazos se concentra en la ruptura anterior y en la posibilidad de recuperar la confianza. Antes de ella retrocede al pasado sentimental de Hardin, mientras el estuche After permite seguir las cuatro entregas principales en orden.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788408135678",
-        "isbn-9788408187059"
+        "isbn-9788408280156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd89fade2a3f9952",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "32c7b0aee35b1d0d",
+  "origen": "copilot-web"
 }

@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de cómic que buscan historias de misterio y suspense desarrolladas mediante narrativa gráfica. Se aparta de las preferencias de quienes buscan una novela de misterio escrita exclusivamente en prosa.",
+      "texto": "Recomendable a lectores de thriller gráfico interesados en secretos locales y personajes que intentan rehacer su vida. La historia presenta a una adolescente y su madre recién instaladas en Florida. Sus caminos se cruzan con los de una periodista desacreditada que busca recuperar su carrera mediante un encargo aparentemente menor.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de Cheyenne y Rebecca a St. Augustine coincide con la investigación periodística de Jean McKnight. Un artículo sobre el aniversario de la fundación de la ciudad sirve como punto de partida para un relato de intriga. El entorno pantanoso y los intentos de recomenzar introducen una atmósfera de amenaza.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 168 páginas de narrativa gráfica en castellano y permite apreciar la composición de las páginas impresas. En Kindle, una tableta o un dispositivo con pantalla amplia facilita la lectura de las viñetas y sus textos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Wytches. Edición ofrendada volumen 01, que también cuenta con la participación de Scott Snyder. Esta última parte del trauma de una familia que intenta rehacer su vida, mientras que Dark spaces: Buenas obras (Thriller) se presenta como una obra de misterio con un equipo creativo diferente.",
+      "texto": "Wytches también comienza con una familia que se traslada para dejar atrás un trauma, aunque su destino es un pueblo apartado. Coleccionable Joker: Biografía no autorizada vol. 09 plantea el regreso de un enfrentamiento entre enemigos conocidos. Dark Spaces: Buenas obras sustituye ese conflicto por la convergencia de una familia recién llegada y una periodista en busca de redención.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467984873"
+        "isbn-9788410330818",
+        "isbn-9788410330771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20c53bbeb4b298c5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1e031b8171c8348b",
+  "origen": "copilot-web"
 }

@@ -4,55 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alexis Marie firma Sight Unseen. Bajo el mismo hechizo: Edición con cantos tintados con un cruce de fantasía, romance y misterio de corte juvenil. Conviene a lectores que busquen un volumen extenso de 512 páginas con ese registro.",
+      "texto": "Interesa a lectoras de romantasy slow burn desde 16 años, con misterio y magia. Veda Thorne, con maldición mortal, tutora a Antaris y se acerca a Hiram Ellis, padre soltero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 16 años, con maldición mortal, asesino en serie y víctimas en aumento. Romance contenido, secretos letales y niño con pena reflejada marcan el contenido delicado.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lirios araña hechizados guían hacia prolífico asesino mientras Veda y Hiram desentierran secretos. Confiar y dejarse llevar por sentimientos compite con verdad tan devastadora como la maldición.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Planeta identifica Sight Unseen. Bajo el mismo hechizo: Edición con cantos tintados como una tirada en tapa dura de 512 páginas bajo el ISBN 9788408318729. El acabado con cantos tintados y la ficha Tapa dura · Editorial Planeta la diferencian de otras posibles presentaciones en es. Su lanzamiento figura en el catálogo para 2026-04-08.",
+      "texto": "Edición con cantos tintados en tapa dura de Editorial Planeta, traducida por María José Díez Pérez. Son 512 páginas, también en Kindle y audiolibro, para llegada a España de novela viral.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
+        "traduccion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de 512 páginas encabeza la oferta de Editorial Planeta, acompañada por Kindle y audiolibro. La opción impresa incorpora el acabado con cantos tintados que no existe en las variantes digitales.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras), de Anaís Serrada, este título se presenta como edición con cantos tintados de Editorial Planeta. Con Arcanos 1: Fatum, de Javier Santolobo, comparte la etiqueta fantástica, aunque la propuesta de Alexis Marie integra explícitamente romance y misterio.",
+      "texto": "La diosa de la ilusión abre Las Islas Verran con alianza entre enemigos y cantos tintados. Sight Unseen une tutora maldita, padre soltero y lirios hechizados que señalan a un asesino.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409912780",
-        "isbn-9791399119787"
+        "isbn-9788419988935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f6ece7ea9481d6d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "617b9d5d6f5f66ba",
+  "origen": "meta-web"
 }

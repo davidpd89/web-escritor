@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores infantiles que disfrutan de las aventuras relacionadas con el fútbol y la competición deportiva. Sus 256 páginas plantean una lectura de mayor extensión que la buscada por quienes prefieren cuentos breves o publicaciones dedicadas exclusivamente a consultar datos futbolísticos.",
+      "texto": "Desde 7 años, decisiones que cambian el partido: se recomienda a niños futboleros que quieren mandar en la historia. Se empieza como novato, se entrena con un equipo y se busca llegar a la final de copa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas y permite repartir la lectura de la aventura futbolística en varias sesiones. La cubierta flexible resulta práctica para llevar el libro en la mochila y continuar la lectura durante desplazamientos o ratos de ocio.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se avanza eligiendo qué hacer como delantero, desde novato en el patio hasta aspirar a la final de copa. Las decisiones afectan al entrenamiento, al equipo y a momentos dentro y fuera del campo, con múltiples caminos y varios finales. Releer cambiando elecciones permite probar otra carrera.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 7 años, 256 páginas en tapa blanda de Planeta Junior. Aunque parezca largo para esa edad, no se lee entero en cada partida: cada ruta selecciona tramos y deja otros para otra ocasión. Encaja mejor con niños que disfrutan decidiendo que con lectura lineal seguida.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte temática deportiva con El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil). Mientras este último plantea una intriga relacionada con la desaparición de un trofeo, el título del libro de Roland Hall sitúa el interés en la carrera futbolística y la faceta goleadora.",
+      "texto": "Conviértete en cíborg también pone a quien lee a decidir tras despertar con partes biónicas. Aquí las elecciones son deportivas, de entrenamiento y equipo, rumbo a una final, sin operación ni cuerpo modificado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414360002"
+        "isbn-9791399207521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89a9fcb58fe4ba20",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "06892f676e3ada33",
+  "origen": "meta-web"
 }

@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas de yerkh combina la clasificación de cómic y novela gráfica con fantasía, aventuras y orientación juvenil. Sus 100 páginas, firmadas por Pedro F. Medina, Tomeu Pinya y Raül Fernández, encajan con lectores que buscan historias gráficas de esos géneros. No responde a quien prefiere una novela extensa en prosa o una obra realista.",
+      "texto": "El reino de Yerkh ofrece aventuras fantásticas con humor y una crítica al poder de su monarca. Interesa a lectores juveniles de cómic que disfrutan con repartos numerosos y situaciones disparatadas. Gladiadoras, hechiceros, recaudadores y otros habitantes intentan sobrevivir bajo un rey que antepone su riqueza a las necesidades de sus súbditos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 100 páginas de Crónicas de yerkh se presentan en tapa blanda, en una edición de Fandogamia Editorial, C.b. Es un volumen físico de extensión relativamente breve dentro de la narrativa gráfica, que puede guardarse junto a otros cómics o llevarse para leer fuera de casa. El texto está publicado en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Yerkh es un reino fantástico donde personajes de oficios muy distintos comparten una preocupación: sobrevivir al día siguiente. El gobierno de un monarca obsesionado con acumular dinero convierte la vida cotidiana en una sucesión de dificultades. El cómic utiliza la variedad de habitantes, desde caballeros hasta críticos gastronómicos, para desarrollar su humor y sus conflictos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sleepers fable y Crónicas de yerkh comparten la participación de Pedro F. Medina, pero tienen equipos creativos diferentes. En Sleepers fable colaboran Luis NCT y Rubén Solas, mientras que Crónicas de yerkh cuenta con Tomeu Pinya y Raül Fernández. La segunda obra se clasifica como cómic de fantasía y aventuras juveniles, por lo que la comparación permite seguir al mismo autor en proyectos con distintos colaboradores.",
+      "texto": "Sleepers fable también presenta personajes que intentan sobrevivir en un mundo hostil, aunque su escenario está marcado por los restos de una civilización desaparecida. De campesino cuarentón a espadachín legendario comparte el uso de guerreros y estructuras propias de la fantasía. Crónicas de yerkh introduce un enfoque más coral y satírico sobre el gobierno de un reino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410126565"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f85dab5fa90d9ad3",
+  "encargo": 2,
+  "fuente_hash": "cab5d0ca7d1c5e0f",
   "origen": "copilot-web"
 }

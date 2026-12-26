@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detectives de 11 a 13 años protagonizan los 41 casos ilustrados de Enganchados al fútbol: Sub-13 - Los detectives del fútbol: 4. Cada caso trata reglas como el fuera de juego o el saque de banda, con un reto por historia y un cuestionario para la insignia Sub-13.",
+      "texto": "Los 41 casos de fútbol interesan a jóvenes de 11 a 12 años que disfrutan resolviendo preguntas sobre el deporte. Los Curiosos FC investigan situaciones de fuera de juego, arbitraje, táctica y competiciones internacionales. El planteamiento detectivesco convierte cada explicación en un problema que debe resolverse mediante pistas.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial sitúa el libro entre los 11 y 12 años, aunque sus actividades también se presentan para lectores de 11 a 13. Los casos tratan reglas, decisiones arbitrales y acontecimientos históricos del fútbol. Las falsas pistas y los cuestionarios exigen atención y razonamiento, sin que la temática incluya contenidos especialmente delicados.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pistas, pruebas y falsas pistas estructuran historias reales sobre táctica, competiciones, arbitraje y leyendas del Mundial. Plume acompaña el recorrido por las reglas Sub-13, con siete juegos de detectives con soluciones en 96 páginas.",
+      "texto": "Los enigmas del fuera de juego, los saques y las competiciones se presentan como investigaciones deportivas. Cada caso ilustrado combina pistas con una explicación basada en hechos futbolísticos. Los retos, siete juegos y un cuestionario final permiten aplicar las reglas y comprobar la comprensión mediante soluciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enganchados al fútbol: Sub-15 - Los estrategas del juego: 5 sube la edad y pide pensar como un entrenador, mientras este volumen se queda en detectives de 11 a 13 años. Enganchados al fútbol: Sub-9 - Los aprendices del balón: 2 baja a lectores más pequeños que aprenden el balón.",
+      "texto": "Enganchados al fútbol: Sub-15 continúa la progresión hacia conceptos tácticos como la presión y el bloque bajo. Enganchados al fútbol: Sub-13 utiliza investigaciones y pistas para explicar reglas, arbitraje y episodios históricos. El siguiente nivel sustituye parte de esa dinámica detectivesca por una mirada más próxima a las decisiones de un entrenador.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9782489786057",
@@ -39,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fddfdb32ae3e11cd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "475bbb9899c300fd",
+  "origen": "copilot-web"
 }

@@ -4,21 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de grapa bélica y terror nórdico que empiezan Winter Blood en 28 páginas. Spetsnaz rusos buscan tesoro vikingo en Noruega guiados por ex-Ranger, protegidos por amenaza no viva.",
+      "texto": "Un comando Spetsnaz entra en bosques de Noruega tras un tesoro vikingo, guiado por un ex-Ranger. En 28 páginas mezcla acción bélica, terror sobrenatural y mitología nórdica para quien sigue la serie desde su primer especial.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ambición por el tesoro choca con una amenaza que no pertenece al mundo de los vivos y protege lo buscado. El avance militar se convierte así en enfrentamiento con fuerzas ancestrales ocultas bajo la historia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Winter Blood 3 ya tiene supervivientes, maldición extendida y enemigos que regresan. Winter Blood 4 cierra batalla por tesoro en desenlace, frente a esta entrada inicial en bosques.",
+      "texto": "Winter Blood 3 lleva la guerra por el tesoro vikingo a una nueva fase, ya dentro de la misma serie. Este primer especial presenta al comando, al ex-Ranger y la presencia sobrenatural que guarda el objetivo en Noruega.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388003479",
         "isbn-9791388003462"
       ]
     }
@@ -26,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d90a28215cec9533",
+  "fuente_hash": "8a13e11eb169625a",
   "origen": "meta-web"
 }

@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinientas cuatro páginas pensadas para quienes disfrutan de fantasía romántica autoconclusiva con mitología clásica y pactos forzados. Min de Marles, boticaria sometida a lady Clarisse, queda ligada a Euros para elaborar un veneno mortal y disputar un torneo en la Ciudad de los Dioses.",
+      "texto": "Romantasy autoconclusivo para lectores desde 14 años de pactos entre mortal y dios. Min, boticaria sometida por lady Clarisse, libera a Euros y acepta preparar veneno a cambio de libertad.",
       "evidencias": [
-        "numero_paginas",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edición marca desde 14 años, con abusos, torturas a prisioneros inmortales, pociones, venenos y torneo brutal. Atracción creciente y traiciones posibles acompañan viaje a Ciudad de los Dioses.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El relato cruza ecos de Rapunzel y Psique y Cupido mediante un trato letal: fabricar un veneno a cambio de libertad. La tensión crece entre la desconfianza mutua de los protagonistas y las traiciones de un torneo mortal.",
+      "texto": "Mezcla Rapunzel con Psique y Cupido en juegos mortales y pasados tortuosos. Colaboración forzada por desconfianza se vuelve romance mientras Euros busca venganza y Min recuperar autonomía.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El viento del Norte comparte el imaginario de los Anemoi y el pulso de Alexandria Warwick, pero aquí el motor es el torneo de venganza en la Ciudad de los Dioses. En contraste con El viento del Oeste, ofrece un cierre unitario centrado en el pacto entre Min y Euros.",
+      "texto": "El viento del Oeste versiona balada escocesa de Tam Lin en amor prohibido oscuro. El viento del Sur usa Bella Durmiente y Teseo y Minotauro; El viento del Este combina boticaria, dios prisionero y torneo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387739430",
-        "isbn-9788419988669"
+        "isbn-9788419988669",
+        "isbn-9791388108167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a2077c4b0940183",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "5188c0d9ff22e288",
+  "origen": "meta-web"
 }

@@ -4,16 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores juveniles de fantasmas narrados en primera persona y sectas antiguas. Cuatro años después de Villa Candelaria, el narrador encuentra otro espectro en la Mansión Kraken. El verano de 1973 y el Círculo Escarlata oscurecen el tono.",
+      "texto": "Los adolescentes aficionados a los enigmas sobrenaturales encontrarán una intriga vinculada a la Mansión Kraken. El descubrimiento de una secta antigua añade una dimensión de misterio organizado a una historia construida alrededor de experiencias fantasmales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, el contenido resulta adecuado para adolescentes familiarizados con el suspense sobrenatural. La presencia de un espectro hostil y las referencias a una secta siniestra pueden inquietar a lectores especialmente sensibles a estas amenazas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El verano de 1973 enmarca una narración retrospectiva que recupera experiencias ocurridas años atrás. La voz en primera persona permite conocer los acontecimientos desde el recuerdo de quien los vivió, con un contraste entre familiaridad y extrañeza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las lágrimas de Shiva también arranca con un fantasma visto hace mucho tiempo, pero aclara que no es novela de terror. El círculo escarlata trae un segundo espectro menos amable y una secta siniestra. Misterio con miedo contenido frente a amenaza más oscura.",
+      "texto": "Las lágrimas de Shiva constituye la lectura anterior para conocer la primera experiencia fantasmal del narrador. El círculo escarlata recupera ese antecedente, pero cambia el carácter de la aparición y añade una amenaza asociada a una organización secreta.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -26,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bb6a0560bb5dbf37",
-  "origen": "meta-web"
+  "fuente_hash": "7991b5821f6931bc",
+  "origen": "chatgpt-web"
 }

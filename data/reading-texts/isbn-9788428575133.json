@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que quieren explorar y aprender sobre animales en un formato muy breve. No encaja con quien busca una novela, una enciclopedia extensa o una historia con trama continuada.",
+      "texto": "De 3 a 7 años, funciona para primeros lectores curiosos por peces, anfibios, reptiles e invertebrados mediante piezas móviles. David Hawcock firma el desplegable con traducción de María B Bitug.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 16 páginas pensadas para manos pequeñas y uso repetido. La tapa dura resiste mejor golpes y lectura compartida que otras encuadernaciones para este tipo de libro.",
+      "modulo": "como_se_utiliza",
+      "texto": "Despliega solapas, pestañas y figuras tridimensionales para revisar invertebrados, peces, reptiles y anfibios con datos científicos. La traducción de María B Bitug acompaña la consulta visual, y sus 788 g piden mesa o regazo estable.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "traduccion",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 16 páginas en tapa dura y 788 g, prioriza el volumen mecánico sobre el relato corrido. La franja de 3 a 7 años encaja mejor cuando se manipulan pestañas y piezas móviles con acompañamiento.",
+      "evidencias": [
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autor con Camiones: 10 pop ups (Aprender, jugar y descubrir), de David Hawcock, así que mantiene la idea de aprender, jugar y descubrir. Uno se centra en animales, el otro en camiones con desplegables, por lo que cambian tema y tipo de interacción.",
+      "texto": "Con Granja comparte el despliegue de escenas naturales para prelectores, pero amplía el repertorio a fauna marina y grupos taxonómicos. Frente a Camiones: 10 pop ups, cambia vehículos de emergencia por biología comparada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788428573979"
@@ -36,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "838af80871b21372",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d385917addb44a1",
+  "origen": "gemini-web"
 }

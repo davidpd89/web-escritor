@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles que quieren una novela larga de verano siguen a los Melkerson hasta Saltkrakan. Llegan bajo lluvia torrencial a la destartalada Casa del Carpintero alquilada, en 364 páginas de Astrid Lindgren para leer en familia.",
+      "texto": "De 10 a 13 años encaja con preadolescentes que disfrutan de novelas corales de verano, escondites y enredos familiares. Los Melkerson se instalan bajo la lluvia en la Casa del Carpintero de Saltkrakan y encadenan rescates de focas. Combina humor doméstico con un ritmo más largo que un cuento.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Su extensión de 364 páginas exige mayor aguante lector que los títulos breves de la misma autora. Editorial Kókinos lo ofrece solo en tapa dura, con ilustraciones de María Girón Figuerola y traducción de Ulla Ljungström. El formato compacto de 18 × 12 cm resulta denso en volumen.",
+      "evidencias": [
         "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "otros_papeles",
+        "traduccion",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Más aventuras en Bullerbyn sigue a seis niños que juegan con cualquier excusa en capítulos breves. Vacaciones en Saltkrakan alarga el verano a una novela con escondites secretos, rescates de focas y una casa alquilada por arreglar.",
+      "texto": "A diferencia de Las Crónicas de Narnia, prescinde de portales mágicos y hechiceras para anclar el asombro en una isla y su fauna. Frente a Más aventuras en Bullerbyn, amplía el arco narrativo hacia una convivencia estival más extensa y variada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418774942",
         "isbn-9791387686420"
       ]
     }
@@ -26,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "714e95331fa13865",
-  "origen": "meta-web"
+  "fuente_hash": "09e77451b7c394a9",
+  "origen": "gemini-web"
 }

@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía que siguen la colección Libros Inútiles de Ángela Segovia. No encaja con quien busca narrativa juvenil lineal o novela extensa.",
+      "texto": "Poemario-poliedro de nueve lados que resiste confluir en un punto escribe Ángela Segovia para lectores de poesía que rompe códigos. Lenguaje se vuelve barricada y curva en 80 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el volumen resulta breve para una lectura en una tarde y cabe en bolsillo. Es un formato ligero para llevar y releer fragmentos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, con necesidad de violentar la palabra y dinamitar la buena letra como disfraz de mentiras. Poesía decorativa y confortable es el blanco, no un contenido explícito.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Articulaciones múltiples y pugnantes por el desencaje forman todo orgánico e inquietante. Barricada para parapetarse y curva para dar paso lateral a otras formas, límites y sensibilidades.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Amor divino: 16 (Libros Inútiles), de Ángela Segovia, comparte autora y colección Libros Inútiles con distinto número de serie. Con Jara Morta: 28 (Libros inútiles), de Ángela Segovia, mantiene poesía y misma autora, cambiando el título y el orden dentro de la colección.",
+      "texto": "Amor divino también fuerza lenguaje, pero para expresar lo romántico sin dictados comerciales. Mi paese salvaje busca escritura con menos ataduras y más raigambre, revelación interior.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788495291660",
-        "isbn-9788418782305"
+        "isbn-9788495291974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85aecd75118f4e9a",
+  "encargo": 2,
+  "fuente_hash": "1f88e96ec1e4e62f",
   "origen": "meta-web"
 }

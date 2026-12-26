@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragon Ball Super nº 06: 6 (Manga Shonen) pertenece al manga juvenil de fantasía y aventuras; el título lo identifica como el n.º 06. Akira Toriyama y Toyotarô firman esta entrega de Dragon Ball Super. Su numeración permite situarla dentro de la colección.",
+      "texto": "Los preparativos de una competición extraordinaria interesarán a lectores de manga desde los 8 años. El tomo 6 dedica especial atención a las reglas del Torneo del Poder y a los esfuerzos de Goku por reunir un equipo capaz de representar a su universo.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dragon Ball Super nº 06: 6 (Manga Shonen) se ofrece en tapa blanda y Kindle. Editorial Planeta publica la versión impresa en castellano, con 192 páginas y fecha editorial de 2020-07-14. Kindle constituye la alternativa digital de esta obra de Akira Toriyama y Toyotarô.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La orientación de edad establece un mínimo de 8 años. Aunque buena parte del conflicto gira alrededor de la preparación del torneo, su premisa incluye combates entre deidades y la amenaza de exterminio para todos los universos derrotados.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las condiciones impuestas por Zen'ô convierten un torneo de combate en una cuestión de supervivencia colectiva. Goku debe localizar a diez representantes poderosos de su universo, excluidas las deidades, antes de afrontar una competición con consecuencias irreversibles.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super nº 03: El Plan Cero Humanos: 3 (Manga Shonen) permite comparar una entrega con subtítulo argumental con Dragon Ball Super nº 06: 6 (Manga Shonen). El Plan Cero Humanos identifica expresamente un asunto de la primera, mientras que la segunda se distingue por su numeración. Ambas pertenecen a la serie de manga fantástico y de aventuras de Akira Toriyama y Toyotarô.",
+      "texto": "Dragon Ball Super nº 05 desarrolla el combate contra Zamasu y las técnicas especiales de Goku. El tomo 6 abre un conflicto competitivo de mayor alcance, cuya concentración de guerreros procedentes de diferentes universos continúa en Dragon Ball Super nº 08.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788416636495"
+        "isbn-9788413410135",
+        "isbn-9788413415796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "212e7d9f6fe34715",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5295c98e18bfc908",
+  "origen": "chatgpt-web"
 }

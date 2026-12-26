@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Operaciones secretas para resolver mientras haces caca (FICCIÓN) anuncia operaciones secretas como reto en 208 páginas. Quien busca ese planteamiento concreto, firmado por Moore y Ayres, lo distingue así de las misiones hacker.",
+      "texto": "Entrega de Mientras haces caca, pensada para quienes prefieren enigmas tácticos rápidos en sesiones cortas. G. L. Moore y L. Ayres plantean en 208 páginas misiones de infiltración, claves y decisiones bajo presión.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Operaciones secretas para resolver mientras haces caca (FICCIÓN) aparece con Magazzini Salani el 15 de junio de 2026, en castellano y con 208 páginas. Frente a una posible edición digital o en audio, la lista de formatos de su ISBN 9791259577788 se limita a tapa blanda.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Misiones hacker para resolver mientras haces caca (FICCIÓN) comparte la segunda parte del título con Operaciones secretas para resolver mientras haces caca (FICCIÓN). La diferencia nominal está entre misiones hacker y operaciones secretas.",
+      "texto": "Frente a Misiones hacker para resolver mientras haces caca, cambia el asedio digital contra un virus por operaciones militares y rutas de escape. Con Escape room para resolver mientras haces caca comparte el formato de baño, pero aquí manda el guion de unidad especial.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791259577771"
+        "isbn-9791259577771",
+        "isbn-9791388279492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f560ba9a4b1a2a3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dadb07fa123f0065",
+  "origen": "gemini-web"
 }

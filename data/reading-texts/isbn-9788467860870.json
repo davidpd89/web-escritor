@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásicos, narrativa contemporánea y novela juvenil son las tres etiquetas editoriales de El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos), de Ana María Matute. Amazon lo sitúa desde los 12 años en ficción literaria, y sus 128 páginas lo dejan como novela juvenil breve de Anaya Infantil y Juvenil.",
+      "texto": "Desde los 12 años, resulta apropiado para lectores que disfrutan de historias sobre la imaginación y la independencia infantil. El refugio que Jujú encuentra en los libros permite explorar la distancia entre las expectativas familiares y los deseos propios.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada a partir de los 12 años. El abandono durante la infancia, las experiencias de pérdida y la traición forman parte de un proceso de maduración que puede suscitar conversaciones sobre la pertenencia familiar y la autonomía.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las distintas aspiraciones educativas de las tres hermanas contrastan con los intereses del niño al que han adoptado. El desván y la lectura adquieren importancia como espacios propios desde los que el protagonista comienza a construir su identidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Olvidado Rey Gudú, también de Ana María Matute, este título se presenta como ficción literaria desde los 12 años y se queda en 128 páginas. Los niños tontos comparte autora, mientras que El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos) lleva la marca de Clásicos Modernos en el propio título.",
+      "texto": "Los niños tontos comparte la atención a las inquietudes infantiles y la comprensión de sus protagonistas desde su propia sensibilidad. El polizón del Ulises desarrolla esa perspectiva alrededor de una historia familiar donde los libros representan una posibilidad de independencia.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423354054",
         "isbn-9788437635712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90a4832b291da960",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "26fa1e9c19444898",
+  "origen": "chatgpt-web"
 }

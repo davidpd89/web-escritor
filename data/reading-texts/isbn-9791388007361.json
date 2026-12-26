@@ -1,45 +1,43 @@
 {
   "id": "isbn-9791388007361",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carla Suhr firma A: 555, un título mínimo con una letra y el número 555. Quien busque poesía de Valparaíso Ediciones encuentra aquí esa propuesta numerada.",
+      "texto": "Conviene a quienes buscan poesía lírica breve sobre el lazo entre intimidad y comunidad, en 80 páginas de Carla Suhr. Valparaíso Ediciones lo edita en tapa blanda. Avanza por imágenes de memoria y apertura al otro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas",
         "editorial",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Carla Suhr reúne A: 555 en 80 páginas en tapa blanda. Valparaíso Ediciones ofrece solo esa edición en castellano de su poesía numerada.",
+      "modulo": "encaje_documentado",
+      "texto": "El poemario tensa el límite entre el sujeto propio y el entorno social mediante estampas de añoranza y contacto. Carla Suhr trabaja la lengua como puente entre espacios y tiempos distintos. No hay fábula, sino variaciones sobre la cercanía.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madrid, línea 6: 549, de Pilar Bravo de Lallana, comparte con A: 555 el cierre numérico alto, 549 frente a 555. La diferencia está en el arranque: Madrid y una línea 6 frente a la sola letra A de Carla Suhr.",
+      "texto": "Con En esta ciudad turgente comparte el diálogo entre espacio urbano y pertenencia, pero aquí pesa más el tejido relacional que el escenario. Frente a Los ojos tras la máscara, desplaza la indagación identitaria hacia la otredad compartida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388007293"
+        "isbn-9791388054471",
+        "isbn-9788410212787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab2d5b510826dec1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "54d4a538b76a31af",
+  "origen": "gemini-web"
 }

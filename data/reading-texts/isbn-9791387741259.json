@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emilio Aragón lleva a Telmo Lobo a La aventura contra el tiempo dentro de Jóvenes lectores, y el título lo identifica como el n.º 3. Alfaguara lo incluye en fantasía, aventuras e infantil, con 232 páginas.",
+      "texto": "A partir de 9 años, prosigue Telmo Lobo (3 de 4) para quienes ya siguen la persecución de los hermanos Lobo. Emilio Aragón firma 232 páginas en Alfaguara, con nº 178 en Cuentos, fábulas y mitos infantiles en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "232 páginas suma Telmo Lobo 3 - La aventura contra el tiempo (Jóvenes lectores) en la edición de Alfaguara en tapa dura. Kindle aparece como formato alternativo para esta entrega de Emilio Aragón en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 9 años, en tapa dura o Kindle, con 232 páginas ilustradas de ritmo episódico. Un atraco imputado por Vértigo y un salto interdimensional sostienen el avance sin exigir pausa larga.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "formatos_disponibles",
-        "autores",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Telmo Lobo 4 - El desafío de los caballeros, de Emilio Aragón, sigue en numeración a Telmo Lobo 3 - La aventura contra el tiempo (Jóvenes lectores). El conflicto anunciado pasa del tiempo a los caballeros, manteniendo a Telmo Lobo como eje de la serie.",
+      "texto": "Telmo Lobo 4 - El desafío de los caballeros prolonga al mismo cuarteto de hermanos y la firma de Emilio Aragón en el tramo siguiente de la serie. Amanda Black 8 comparte el misterio juvenil con giros, pero prescinde del salto dimensional.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388277146"
+        "isbn-9791388277146",
+        "isbn-9788419378309"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "912b66328d878be9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e0f42a23e47dcbfc",
+  "origen": "gemini-web"
 }

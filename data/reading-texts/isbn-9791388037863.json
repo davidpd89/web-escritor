@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Björn Valberg da título a esta novela juvenil de misterio de Joaquín Cotán Pérez, con 194 páginas. Encaja en lector juvenil que sigue intriga sin pasar a una novela adulta extensa.",
+      "texto": "Interesa a lectores juveniles de thriller detectivesco con música y desaparición sin resolver. Caroline fue secuestrada durante concierto en Estocolmo y, cinco años después, Erik Nilsson retoma investigación por pistas en libretas de Björn.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Samarcanda lo publica en tapa blanda y Kindle. Las letras de Björn Valberg tiene 194 páginas en su edición impresa en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Drama de vocalista de The Picture se convierte en búsqueda donde letras podrían localizar a menor desaparecida. Sin respuestas oficiales, libretas antiguas de composición funcionan como mapa de sospechas.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La promesa de Julia cierra trilogía iniciada con La chica invisible y El puzle de cristal. Las letras de Björn Valberg plantea caso único de Caroline, concierto en Estocolmo y canciones como clave.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408224754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b67692021de8c97e",
+  "encargo": 2,
+  "fuente_hash": "14958264ecebcbf8",
   "origen": "meta-web"
 }

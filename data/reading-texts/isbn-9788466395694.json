@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco cuentos de hadas permiten a los lectores infantiles explorar las tradiciones mágicas del universo de Harry Potter mediante historias independientes. Cada relato incorpora comentarios de Albus Dumbledore sobre sus enseñanzas y detalles relacionados con Hogwarts, mientras que las narraciones combinan humor y situaciones de peligro mortal.",
+      "texto": "Interesa a niños desde 9 años que prefieren cuentos mágicos breves con comentario final. Cinco relatos de hadas combinan humor, peligro de muerte y notas de Albus Dumbledore sobre enseñanzas y Hogwarts.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento cuarenta y cuatro páginas en bolsillo, Kindle o audiolibro para 9 años en adelante. Cada cuento se lee suelto y comentario posterior ayuda a discutir moraleja.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La biblioteca de Hogwarts también incluye Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), un compendio de criaturas mágicas atribuido a Newt Scamander. Ambos títulos amplían el universo de Harry Potter mediante libros pertenecientes a su mundo ficticio, pero este volumen reúne cuentos tradicionales comentados por Albus Dumbledore en lugar de describir animales.",
+      "texto": "Estuche Biblioteca de Hogwarts añade Animales fantásticos y Quidditch a estos cuentos. Animales fantásticos y dónde encontrarlos es compendio de criaturas; Beedle el bardo narra cinco historias con Dumbledore comentando.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466395724",
         "isbn-9788466395687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4f8b6f8d346f6f8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "847133d0907505c2",
+  "origen": "meta-web"
 }

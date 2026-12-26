@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Agatha Christie y en la investigación criminal desde la ciencia forense. No encaja con quien busque una novela nueva de la autora, porque el libro de Alberto Jiménez García estudia su obra en lugar de continuarla.",
+      "texto": "Creado para aficionados al enigma clásico que disfrutan cruzando pistas con técnicas de laboratorio. Alberto Jiménez García, María Mañeru Cámara y Lucía Fernández Díez firman 224 páginas en tapa dura, con el puesto 345 en Procedimientos policíacos el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "otros_papeles",
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, un formato resistente para consultar sus 224 páginas y volver a los pasajes sobre investigación criminal. Esa encuadernación también lo hace más adecuado para conservarlo en la estantería junto a otros volúmenes de la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "Siete planteamientos trasladan el universo de Poirot, Marple y los Beresford a peritajes contemporáneos de toxicología o geolocalización. Funciona como juego de deducción guiada más que como novela de intriga continua.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Enigmas de Agatha Christie: 8, de Alberto Jiménez García, este libro se centra en la ciencia forense y no en los enigmas. Frente a Crímenes sin Resolver: 2 (Criminología), de Alberto Jiménez García, comparte autor y tema criminal, pero aquí el punto de partida es la obra de Agatha Christie.",
+      "texto": "Conecta con Enigmas de Agatha Christie por el uso lúdico del repertorio detectivesco, pero cambia los acertijos biográficos por protocolos forenses. Frente a Crímenes sin Resolver, sustituye expedientes abiertos por enigmas construidos a medida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466243278",
@@ -37,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "178cc0778d558a4e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c8cf999894fbb09d",
+  "origen": "gemini-web"
 }

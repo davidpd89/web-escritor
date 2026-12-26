@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados juveniles a los acertijos encontrarán una investigación que convierte la asignatura de lengua en un desafío. La búsqueda de una profesora desaparecida exige interpretar juegos de palabras y resolver pruebas literarias, con una amenaza que mantiene la incertidumbre hasta la hora límite.",
+      "texto": "Juvenil desde 11 años con misterio de palabras contra reloj. Jordi Sierra i Fabra sitúa a Ana, Tasio y Gaspar ante ocho pruebas tras desaparecer su profesora. Encaja con lectores de intriga escolar de 152 páginas.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Una carta amenazante obliga a Ana, Tasio y Gaspar a utilizar conocimientos literarios que hasta entonces consideraban inútiles. La resolución de ocho pruebas antes de medianoche sostiene el misterio y permite examinar la relación de los estudiantes con el aprendizaje y la figura de su profesora.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensada a partir de 11 años por su tono de aventura y acertijos en el instituto. Incluye una carta con amenaza de muerte antes de medianoche, resuelta como juego de ingenio. No presenta escenas cruentas de violencia física.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Estudiantes reacios a la literatura deben descifrar pistas verbales para evitar un desenlace fatal. El conflicto enfrenta el rechazo inicial al aula con la cooperación urgente. Funciona si atrae el rompecabezas narrativo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato del profesor de matemáticas presenta igualmente un conflicto escolar en el que resolver un supuesto crimen resulta decisivo para los estudiantes. El asesinato de la profesora de lengua desplaza el desafío hacia los enigmas lingüísticos y la interpretación de referencias literarias.",
+      "texto": "Frente a El asesinato del profesor de matemáticas, que gira en torno a ecuaciones tras un tiroteo, aquí el motor son los juegos de lengua. Con El secuestro de la profesora de lengua comparte el escenario docente, pero apuesta por la intriga contra reloj.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414362846"
+        "isbn-9788414362846",
+        "isbn-9788414364093"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "88fb6a994045ebc1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "60048e30e9bb54e1",
+  "origen": "gemini-web"
 }

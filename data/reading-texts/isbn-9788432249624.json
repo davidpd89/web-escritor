@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de misterio y thriller que siguen a la Inspectora Hulda; el título lo identifica como el n.º 3. Quien busque una historia autoconclusiva o una lectura infantil encontrará aquí una entrega seriada de 368 páginas.",
+      "texto": "Tercera entrega de Serie Inspectora Hulda, indicada para seguidores del crimen nórdico con pesquisa contenida y frío extremo. Ragnar Jónasson reúne 368 páginas en Booket, con traducción de Kristinn R. Ólafsson y Alda Ólafsson Álvarez. Alcanzó el nº 510 en Misterios de mujeres detectives el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 368 páginas quedan en edición de bolsillo para leer en papel y transportar con facilidad. En Kindle, el mismo volumen se lleva en el móvil o en lector electrónico sin cargar el ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "Un visitante inesperado en una granja del este de Islandia desata sospechas entre Einar y Erla mientras Hulda Hermannsdóttir arrastra duelos propios. Disponible en tapa blanda de 240 g y Kindle.",
       "evidencias": [
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Los crímenes del sanatorio (Serie Comisario Reykdal 1), de Ragnar Jónasson, por autoría y por formar parte de una serie de crimen. Se diferencia en la protagonista nombrada en el título, la Inspectora Hulda, frente al Comisario Reykdal de aquel.",
+      "texto": "Con Los crímenes del sanatorio comparte el enigma cerrado en escenarios inhóspitos, aunque aquí el foco recae en la inspectora de Reikiavik. Frente a Las Ratitas 17. El misterio del mar, abandona la aventura juvenil para sostener el thriller adulto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251399"
+        "isbn-9788432251399",
+        "isbn-9788408322689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8cb0ddaa09910c5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6018826b187d4570",
+  "origen": "gemini-web"
 }

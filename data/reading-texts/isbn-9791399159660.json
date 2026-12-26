@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spórtula reúne Estudio en escarlata y otras historias (Sherlock Holmes, el canon) en 320 páginas. Arthur Conan Doyle es el autor para quien quiere ese título acompañado de otras historias.",
+      "texto": "Esta recopilación resulta adecuada para quienes quieren conocer los comienzos de Sherlock Holmes y su relación con Watson. Combina la primera novela del detective con relatos sobre investigaciones anteriores. La alternancia entre un caso extenso y episodios breves permite observar distintas etapas de su formación profesional.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sherlock Holmes, el canon figura entre paréntesis en la salida de Spórtula, fechada el 2026-05-12. Son 320 páginas en tapa blanda y en castellano, sin Kindle ni audiolibro citados.",
+      "modulo": "encaje_documentado",
+      "texto": "El volumen presenta el encuentro entre Holmes y Watson mediante una investigación que revela las capacidades deductivas del detective. La novela incorpora después un episodio de ambientación mormona y rasgos del western. Los relatos adicionales retroceden hasta casos anteriores para completar el retrato de sus primeros años.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estudio en escarlata (Biblioteca Sherlock Holmes) se limita en su título a ese caso y a Biblioteca Sherlock Holmes. Las aventuras de Sherlock Holmes (Clasicos) cambia el foco hacia las aventuras, sin mencionar otras historias.",
+      "texto": "Estudio en escarlata: Ediciones icónicas ofrece la novela inaugural por separado y recupera sus ilustraciones originales. El valle del terror desarrolla otro misterio detectivesco a partir de un mensaje cifrado. Estudio en escarlata y otras historias amplía la primera lectura con dos investigaciones anteriores de Holmes.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408255093",
-        "isbn-9791399119756"
+        "isbn-9788491057888",
+        "isbn-9781836472636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e134253e6c41931",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b7d2d3d0d1833c53",
+  "origen": "copilot-web"
 }

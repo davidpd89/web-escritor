@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guernica se relaciona con la poesía y la creación artística. Liliana Díaz Mindurry firma una obra cuyo título remite directamente a Guernica y que la editorial vincula con el arte, el diseño y la narrativa contemporánea, además de la expresión poética.",
+      "texto": "Lectores de poesía que conocen el cuadro de Picasso verán hablar a sus figuras en cincuenta poemas. Liliana Díaz Mindurry nombra al toro, el caballo, la madre con el niño muerto, la mujer del quinqué y la paloma en agonía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada poema inventa mundos posibles desde un personaje o detalle: el guerrero caído, la mujer que se arrastra, la lamparita o la ventana que arde. El malestar y el horror histórico se dicen así, figura a figura, como brutalidad de todos los tiempos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Guernica reúne 219 páginas en una edición de tapa blanda. Editorial Huso publica el volumen de Liliana Díaz Mindurry en castellano, con fecha del 27 de agosto de 2026 y el ISBN 9788412025392.",
+      "modulo": "esta_edicion",
+      "texto": "En español y francés se presenta esta entrega de Editorial Huso, en tapa blanda, con prólogo de Amelia Valcárcel. La autora argentina suma veintiséis libros, cinco editados en España, y su poesía completa hasta 2017 apareció en Buenos Aires.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuerpo enigmático: Bailar y escribir: 246 (Otros títulos) comparte con Guernica el interés por relacionar la expresión escrita con otras manifestaciones artísticas. María Tausiet vincula expresamente la escritura con la danza, mientras que Liliana Díaz Mindurry presenta una obra asociada a la poesía y al arte. Clasicos rimas y leyendas, de Gustavo Adolfo Bécquer, ofrece otra referencia poética, aunque su título anuncia también leyendas.",
+      "texto": "La maldición de la literatura ensaya el Mal-Decir, lo mudo o disimulado en el lenguaje, en prosa teórica. Hace miedo aquí inventa el universo de los Tristes y su miedo vigilado; Guernica concentra el horror en cincuenta poemas sobre figuras concretas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420468792",
-        "isbn-9791388381188"
+        "isbn-9788494576607",
+        "isbn-9788494706271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72d91561e63141ae",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e9624f668bf65293",
+  "origen": "meta-web"
 }

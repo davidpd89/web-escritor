@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Katee Robert firma aquí una novela de romance de 416 páginas publicada por Ediciones Martínez Roca el 2 de julio de 2025. Quien sigue sus series de romance puede situarla junto a Dioses indomables (Wicked Beauty): 3, también de Katee Robert en el catálogo.",
+      "texto": "Cuarto Dark Olympus, para lectoras que siguen a los Trece y quieren Apolo con Casandra. Zeus le propone fingir ser amante en fiesta de una semana a cambio de escapar de Olimpo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 17 años, con pasión imposible de ignorar y ficción erótica entre poderosos despiadados. Intrigas, mentiras, amenaza a ciudad y familia caída en desgracia añaden dureza a romance.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Negociar libertad propia y de su hermana obliga a Casandra a entrar en palacios dorados con secretos oscuros. Anfitrión influyente y brutal convierte fiesta larga en trampa política y erótica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dioses indomables (Wicked Beauty): 3 comparte autora, Katee Robert, y la numeración inmediata anterior en el título. Dioses eléctricos (Electric Idol): Serie Dark Olympus, 2 (Bestseller) también es de Katee Robert, pero su título lo vincula expresamente a Serie Dark Olympus.",
+      "texto": "Dioses indomables, tercero, pone torneo por mano de Helena con Aquiles y Patroclo. Dioses ardientes cierra serie con trato de Zeus, amante fingida y salida de Olimpo como premio.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788427052888",
-        "isbn-9788427052789"
+        "isbn-9788427052888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc8beee6b0797f05",
+  "encargo": 2,
+  "fuente_hash": "80473987e853f9ce",
   "origen": "meta-web"
 }

@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beatrix Potter reúne sus cuentos completos para infancia y para quien quiere tenerlos juntos; no encaja con quien busca un solo cuento breve para una noche. Sus 400 páginas se leen por piezas, a lo largo de muchas sesiones.",
+      "texto": "Desde los 4 años, esta recopilación permite conocer los veintitrés cuentos y poesías de Beatrix Potter. Los relatos conservan su orden original de publicación, importante porque algunos personajes reaparecen en historias posteriores. Es una lectura para recorrer progresivamente el universo de la autora, no un único cuento largo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para sus 400 páginas y protege un volumen pensado para durar y consultarse; no consta tapa blanda entre los formatos disponibles. Beatrix Potter queda en un tomo físico amplio, más de estantería que de mochila.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 400 folios de esta recopilación reúnen lecturas independientes recomendadas desde los 4 años. Su extensión responde a la acumulación de cuentos y poemas, no a una narración continua. Las ilustraciones originales, tanto en color como en blanco y negro, acompañan los textos íntegros y permiten repartir la lectura durante distintas sesiones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento de Peter Conejo, de Beatrix Potter, comparte autora y mundo animal, pero es un cuento suelto frente a Cuentos completos: Cuentos Completos (All Stories in One Volume); El cuento de Jeremías Pescador también aisla un personaje. Beatrix Potter se lee aquí en recopilación o en piezas separadas según la elección.",
+      "texto": "Perico el conejo. Mi primera biblioteca ofrece una selección de cuatro historias de Beatrix Potter, mientras que El cuento de Perico el Conejo presenta una sola narración. Cuentos completos reúne veintitrés cuentos y poesías, mantiene los textos íntegros y respeta la secuencia de publicación, lo que permite reconocer personajes que vuelven a aparecer.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387748487",
-        "isbn-9791388154362"
+        "isbn-9788448875640",
+        "isbn-9788448861872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c97bf33fafd0e25",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6267ecbd2cc405fe",
+  "origen": "copilot-web"
 }

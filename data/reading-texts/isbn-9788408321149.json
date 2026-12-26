@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca las dos entregas de TJ Klune reunidas en un solo volumen, con fantasía y romance en un mismo arco. Quien prefiera una novela suelta o una historia sin componente romántico encontrará aquí un planteamiento distinto.",
+      "texto": "Las dos novelas de Crónicas del mar más azul se reúnen en este estuche para seguir la historia desde el principio. Recomendado desde los 14 años, interesa a lectores de fantasía sobre convivencia y familias elegidas. El recorrido comienza con la inspección de Linus Baker y continúa con los esfuerzos de Arthur Parnassus por proteger a los menores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en un volumen de 1040 páginas que reúne las dos novelas. Esa extensión lo hace más cómodo para leer en casa que para llevarlo a todas partes.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, el estuche reúne dos novelas que tratan la discriminación de menores mágicos y el miedo a quienes son considerados peligrosos. Aparecen referencias al Anticristo, recuerdos de sufrimiento infantil y amenazas contra una familia adoptiva. La extensión conjunta permite desarrollar esos conflictos desde perspectivas diferentes.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La primera novela sigue a Linus Baker cuando debe evaluar un orfanato de Marsyas cuyos residentes son considerados una amenaza. La segunda se centra en Arthur Parnassus, su relación con Linus y la posibilidad de adoptar a los niños. Leídas consecutivamente, muestran el paso de una inspección institucional a la defensa activa de una familia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La casa en el mar más azul: 1 (Novela), de TJ Klune, este pack añade la segunda entrega y permite seguir el arco completo sin cambiar de volumen. Frente a En algún lugar del mar más azul: 2 (Novela), de TJ Klune, el pack empieza desde la primera entrega en lugar de continuar la historia.",
+      "texto": "La casa en el mar más azul permite comenzar la historia de Linus Baker por separado, mientras este estuche incorpora también su continuación. Bajo mi piel comparte el interés por las relaciones afectivas dentro de una aventura, pero presenta otra historia. El pack mantiene unidos los conflictos iniciales de Marsyas y sus consecuencias familiares posteriores.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408320159",
-        "isbn-9788408320005",
+        "isbn-9788408321156",
         "isbn-9788408298120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbfde4cad198d097",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d1be7d3cce6aeef5",
+  "origen": "copilot-web"
 }

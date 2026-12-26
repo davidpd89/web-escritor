@@ -3,30 +3,50 @@
   "familia": "infantil",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Segundo volumen desde 9 años: para quien terminó el primero y quiere misterio dentro de Hogwarts. Dobby advierte, Ron rescata en coche volador y unos susurros preceden alumnos petrificados en pasillos vacíos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "La cubierta ilustrada por Jonny Duddle identifica esta versión de Harry Potter y la cámara secreta publicada por Penguin Bolsillo. Su publicación en castellano, con encuadernación en tapa blanda y formato de bolsillo, data del 4 de junio de 2020.",
+      "texto": "Portada ilustrada por Jonny Duddle en bolsillo de Penguin Bolsillo, con traducción de Adolfo Muñoz García y Nieves Martín Azofra. Tapa blanda de serie, sin aparato ilustrado interior destacado.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "formato_edicion"
+        "editorial",
+        "traduccion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "320 páginas y 318 g a partir de 9 años dan lectura escolar llevadera, pese a predicciones de Dobby cumplidas. Segundo curso breve frente a entregas que luego se disparan en extensión y peligro.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes contiene la misma novela de J.K. Rowling. La diferencia editorial reside en las ilustraciones de Xavier Bonet frente a la cubierta ilustrada por Jonny Duddle que caracteriza este volumen.",
+      "texto": "Harry Potter y el prisionero de Azkaban con portada de Jonny Duddle continúa con Sirius Black y dementores. Harry Potter y la cámara secreta con ilustraciones de Xavier Bonet apunta a lectores más jóvenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796746",
-        "isbn-9788419275813"
+        "isbn-9788418173028",
+        "isbn-9788419275813",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77f6f2f27c606e67",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "9364c67461110114",
+  "origen": "meta-web"
 }

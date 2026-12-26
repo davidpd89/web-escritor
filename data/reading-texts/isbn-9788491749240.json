@@ -4,38 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan con el cómic y disfrutan de la fantasía. No encaja con quien busque una novela larga sin imágenes, porque el título lo identifica como el n.º 01 y consta de 56 páginas de cómic infantil juvenil.",
+      "texto": "Puerta de entrada a Los embrujos de Zora para primeros lectores de cómic que buscan humor amable y convivencia. Judith Peignen y Ariane Delrieu presentan 56 páginas en Planeta Cómic.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
         "numero_paginas",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 56 páginas resisten la relectura y el uso en casa. En Kindle se lleva entero en el móvil o en la tableta para leerlo fuera de casa.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los embrujos de Zora nº 02: 2 (Cómic infantil juvenil), también de Judith Peignen, Ariane Delrieu, continúa la serie con las mismas autoras y el mismo formato. El n.º 01 abre la serie, mientras el n.º 02 sigue la historia en el siguiente volumen.",
+      "texto": "Con Los embrujos de Zora nº 02 comparte el contraste entre la azotea y el instituto, pero aquí se establecen los personajes y el tono pedagógico. Frente a Los embrujos de Zora nº 04, carece del misterio de secuestro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411408028"
+        "isbn-9788411408028",
+        "isbn-9788411618472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68bb5e1a1ceace14",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6b50d19899ee5c23",
+  "origen": "gemini-web"
 }

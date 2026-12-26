@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea y clásicos que buscan una novela de Harper Lee de 416 páginas. Es adecuado para quien quiere una lectura extensa en edición de bolsillo y no necesita un formato infantil o juvenil. Quien prefiera relatos, poesía o un libro corto para pocas sesiones puede orientarse a otro título.",
+      "texto": "La evocación de la infancia desde la memoria adulta interesará a lectores de novelas de iniciación con contenido social. Harper Lee utiliza la perspectiva de los hermanos Finch para explorar los prejuicios raciales, las diferencias de clase y las contradicciones morales de una comunidad.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 416 páginas. Permite llevar una novela extensa en un formato más compacto.",
+      "modulo": "encaje_documentado",
+      "texto": "La defensa judicial asumida por Atticus sitúa a sus hijos ante las desigualdades de la sociedad de Alabama durante los años treinta. El proceso penal funciona como núcleo de un aprendizaje moral donde la convivencia vecinal, las relaciones familiares y las instituciones revelan sus contradicciones.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ve y pon un centinela (Best Seller | Ficción) es otro título de Harper Lee con la misma indicación editorial entre paréntesis. La tierra del dulce porvenir (Narrativa) mantiene la autoría, pero se presenta con otra colección en el título.",
+      "texto": "Ve y pon un centinela recupera a Jean Louise Finch y a su padre, Atticus, mediante el regreso de la protagonista a Alabama. Matar a un ruiseñor presenta el descubrimiento infantil de los prejuicios sociales, mientras la otra novela retoma ese entorno desde una etapa posterior de su vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387871208",
-        "isbn-9788426433138"
+        "isbn-9791387871208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78456786296c4cc3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b6362a08cf5b1f85",
+  "origen": "chatgpt-web"
 }

@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de Wendy Holden y una lectura de extensión media. Con 384 páginas, no encaja con quien busque un relato corto o una novela histórica muy extensa.",
+      "texto": "La historia real de Fredy Hirsch interesa a lectores de ficción histórica sobre la infancia en Auschwitz. Su experiencia como profesor permite conocer el valor de la educación y la imaginación para preservar la dignidad de los menores recluidos en un campo de exterminio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la decisión pasa por ese formato. Sus 384 páginas lo hacen manejable para leer en casa y para llevar en el bolso o la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "El Bloque 31 constituye un espacio donde el teatro, los juegos y la imaginación adquieren una función protectora. La narración explora el coste de mantener ese refugio bajo la autoridad de las SS y la vulnerabilidad personal de un profesor obligado a ocultar su orientación sexual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Audrey íntima: La biografía autorizada (Biografía ilustrada), de Sean Hepburn Ferrer, Wendy Holden. El profesor de Auschwitz (KING) se diferencia porque la editorial lo incluye en novela histórica, mientras el otro se presenta como biografía.",
+      "texto": "La huérfana de Auschwitz comparte la atención a la infancia perjudicada por la persecución nazi y presenta a una protagonista adolescente. El profesor de Auschwitz desarrolla esa preocupación desde la responsabilidad de un educador dentro del propio campo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387761783"
+        "isbn-9791387788193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08a015fd64170480",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "87088a0f76cf0691",
+  "origen": "chatgpt-web"
 }

@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en relatos y quiere leer a G. K. Chesterton con el padre Brown como referencia del título. Sus 344 páginas no encajan igual con quien prefiera una sola novela larga o busque ensayo del mismo autor.",
+      "texto": "Los aficionados al misterio deductivo que valoran las motivaciones humanas tanto como las pistas encontrarán doce casos independientes. El padre Brown resuelve delitos aparentemente inexplicables mediante su conocimiento de las debilidades morales y las contradicciones de las personas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, formato que protege mejor un volumen de 344 páginas pensado para conservar y regalar. No consta en Kindle, así que no es la opción para quien lea sobre todo en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Robos insólitos, identidades engañosas y desapariciones desconcertantes plantean problemas cuya explicación depende de comprender las intenciones humanas. La estructura de relatos independientes permite alternar la resolución de enigmas con reflexiones filosóficas y consideraciones morales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La Época Victoriana en la literatura, también de G. K. Chesterton, por compartir autoría. La diferencia es clara para elegir: este se presenta con el padre Brown en el título, mientras el otro anuncia un tema, la época victoriana en la literatura.",
+      "texto": "Los trabajos de Hércules reúne doce investigaciones protagonizadas por Hércules Poirot, una estructura episódica semejante a la del padre Brown. El candor del padre Brown distingue sus enigmas por la importancia que concede a las tentaciones humanas y a la interpretación moral de los delitos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387687168"
+        "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a024efd2e144521",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3f0736e232abc557",
+  "origen": "chatgpt-web"
 }

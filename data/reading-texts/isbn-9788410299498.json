@@ -4,21 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan narrativa contemporánea de misterio en castellano encontrarán esa combinación en Jotadé (Jotadé 1). La novela de Santiago Díaz publicada por Alfaguara tiene 392 páginas.",
+      "texto": "Jotadé inaugura una serie policial protagonizada por un subinspector gitano que cuestiona las jerarquías. Interesa a lectores de novela negra con investigaciones violentas y protagonistas poco disciplinados. El asesinato de varios hombres en la M30 desencadena una investigación condicionada por la muerte de la hija del comisario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos hombres aparecen destripados y arrojados desde un puente de Madrid, provocando un accidente mortal en el Manzanares. La muerte de la hija del comisario añade presión política y personal a la investigación. Jotadé Cortés debe resolver el caso mientras sus métodos poco ortodoxos y un episodio de su pasado complican su posición.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amo (Jotadé 2) es la referencia más cercana por la denominación compartida de ambos títulos. La numeración distingue Jotadé (Jotadé 1) de El amo (Jotadé 2) dentro de las publicaciones de Santiago Díaz.",
+      "texto": "Jotadé precede a El amo dentro de la misma serie policial. La primera entrega presenta a Cortés investigando una matanza urbana vinculada a posibles ajustes entre clanes; El amo lo enfrenta a una cadena de secuestros y asesinatos de adolescentes. Ambas combinan procedimientos policiales con problemas personales del subinspector.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -28,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a522d064eea6b320",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "280fd14e64b20013",
+  "origen": "copilot-web"
 }

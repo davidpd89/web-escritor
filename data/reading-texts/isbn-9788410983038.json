@@ -4,16 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de Julio Verne lunar encuentran al presidente del Gun-Club y su proyecto en 416 páginas. Construir un cañón gigantesco debe impulsar proyectil y pasajeros hasta la Luna.",
+      "texto": "Interesa a lectores de clásicos que quieren el proyecto lunar de Julio Verne en novela completa. El presidente del Gun-Club pretende lanzar un proyectil hasta la Luna con pasajeros dentro.",
+      "evidencias": [
+        "genero_amazon",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construir un cañón gigantesco capaz de impulsar el proyectil convierte la ingeniería en aventura. La imposibilidad aparente del plan sostiene la tensión antes del viaje alrededor de la Luna.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los quinientos millones de la Begún enfrenta France-Ville humanista y Stahlstadt armamentística en Oregón. Viaje alrededor de la luna se concentra en cañón y proyectil, mientras Mi biblioteca Julio Verne reúne dos aventuras para pequeños exploradores.",
+      "texto": "Mi biblioteca Julio Verne adapta para niños el viaje de Fogg y el submarino de Nemo en estuche. Los quinientos millones de la Begún reparte una fortuna entre parientes dispares, sin cañón lunar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f6f1ca34ef3fbd26",
+  "fuente_hash": "b90ce10b3c91e510",
   "origen": "meta-web"
 }

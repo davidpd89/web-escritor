@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "336 páginas concentran Canciones de sombras y estrellas: 30, de George R. R. Martin, en Ediciones Gigamesh. Aventuras, ensayo y fantasía marcan el tono para un lector adulto de sus textos breves.",
+      "texto": "Tercera entrega de seis antologías de relatos para lectores de George R. R. Martin breve. Incluye Esta torre de cenizas, Los hombres de la estación Aguagrís, La noche de los vampiros y Turno de noche.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Gethsoid de Aath con cara de calamar, fyndii escuálidos y mundos esclavos del Imperio hrangano abren el volumen. Los jaenshi aparecen como artistas no encontrados en otros planetas de la ruta comercial.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición de bolsillo de Gigamesh, 336 páginas, con introducción de George R. R. Martin. El índice mezcla relatos cortos y largos, de Patrick Henry, Júpiter y la pequeña nave espacial de ladrillo rojo a Por un solo ayer.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Una canción para Lya: 29 queda antes de Canciones de sombras y estrellas: 30 en la numeración de George R. R. Martin. Este volumen se incluye en aventuras, ensayo y fantasía, con 336 páginas.",
+      "texto": "Una canción para Lya es la cuarta entrega de las seis antologías de relatos. Canciones de sombras y estrellas es la tercera e incluye La noche de los vampiros y Las canciones solitarias de Laren Dorr.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418701153"
@@ -29,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8296cb6533c5ec75",
+  "encargo": 2,
+  "fuente_hash": "808499909840a862",
   "origen": "meta-web"
 }

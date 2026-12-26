@@ -4,34 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, primer volumen para quien sigue sagas juveniles de familia y secretos. Hailie Monet, a los quince años, pierde a su madre y a su abuela y pasa a vivir con cinco hermanos.",
+      "texto": "Primer volumen de El clan Monet: interesa a lectoras juveniles de drama familiar con secretos. Hailie pierde a su madre y a su abuela y pasa a una villa de Pensilvania con cinco hermanos autoritarios.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 16 años, aunque Hailie tiene quince en la historia. El duelo por su madre y su abuela, la soledad en la villa y los secretos de Will, Vincent, Dylan, Shane y Tony pesan más que el lujo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hailie cambia un hogar modesto por una villa lujosa en Pensilvania con Will, Vincent, Dylan, Shane y Tony. La tensión nace de su soledad entre lujos y de los secretos que sus hermanos le ocultan.",
+      "texto": "Contrasta hogar modesto y cálido con instituto privado, uniforme y ropa cara en Pensilvania. La tensión nace de tenerlo todo y sentirse sola, mientras los hermanos ocultan su vida a la recién llegada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Princesa es el segundo volumen de la misma saga, así que continúa la historia de Hailie tras Tesoro. Tienes fandom 1 - Cuerpo a cuerpo cambia la villa y los hermanos por un sports romance sobre hielo.",
+      "texto": "Princesa es el segundo volumen de la misma saga que recorre Europa. Tesoro plantea la llegada de Hailie y el descubrimiento de sus cinco hermanos; la continuación parte ya de esa convivencia forzada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427258303",
-        "isbn-9788427258983"
+        "isbn-9788427258303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cca7ca3f3b1f486",
+  "encargo": 2,
+  "fuente_hash": "0b2695ef65e2df48",
   "origen": "meta-web"
 }

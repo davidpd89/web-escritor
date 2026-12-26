@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Claudio Stassi firma una novela gráfica de 160 páginas vinculada a la historia. Quien lee historia en viñetas, y no en prosa novelada, tiene en República (novela gráfica) ese formato narrativo.",
+      "texto": "Novela gráfica de 160 páginas sobre la Segunda República, indicada para lectores de historia contemporánea que buscan memoria en viñetas. Conviene a quien prefiere un tomo compacto en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial lo ofrece únicamente en tapa blanda, con 160 páginas. No figuran Kindle ni audiolibro entre los formatos de esta edición.",
-      "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "República: 1 (Novela gráfica), también de Claudio Stassi, es la referencia más cercana por título y autor. La bibliotecaria de Auschwitz (novela gráfica) comparte el lenguaje gráfico histórico, con Antonio Iturbe, Salva Rubio y Loreto Aroca como autores.",
+      "modulo": "encaje_documentado",
+      "texto": "Un tabique derribado en 2008 saca a la luz una cinta de 1931 y el cuaderno de un niño junto al rastro de Niceto Alcalá-Zamora. La trama enlaza hallazgo material y crónica política en Priego de Córdoba.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Jamás tendré 20 años, sustituye la intimidad bélica de una pareja por el rastreo de un archivo escondido. Con American Paranoia comparte la mirada gráfica al pasado, pero aquí pesa la memoria republicana.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411613194",
-        "isbn-9788408298717"
+        "isbn-9788467982640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cb48427770bed6f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ad960021e738564b",
+  "origen": "gemini-web"
 }

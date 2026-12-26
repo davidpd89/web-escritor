@@ -4,28 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de cómic que buscan misterio con risas y una entrega identificada en el título con 3. Sus 208 páginas dan una lectura sostenida; no encaja con quien quiera empezar por la primera entrega.",
+      "texto": "Tercera entrega de la agencia de caimanes: resulta apropiada para lectores habituales del gag policial en 208 páginas. Alfaguara reúne en esta edición la traducción de Mariola Cortés-Cros con la reaparición de Crackerdilo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se transportan bien y aguantan el uso frecuente en casa. En Kindle se lleva en un dispositivo ligero para viajes, aunque las viñetas se comparten mejor en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Queda después de InvestiGators 2 - De cabeza al váter (Misterios y risas) y antes de InvestiGators 4 - Hormigas contra robots (Misterios y risas), de John Patrick Green. Se parece a ambos en autor y serie; se diferencia por el hasta luego, cocodrilo del título.",
+      "texto": "Coincide con InvestiGators 2 - De cabeza al váter en el humor de alcantarilla y urgencia, aunque aquí el conflicto aprieta con una mutación enemiga. Se separa de InvestiGators 4 - Hormigas contra robots, donde el peso recae en la avería de RoboZas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410489455",
@@ -37,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d89371c6b3a1204",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1cd445ebb4906f7f",
+  "origen": "gemini-web"
 }

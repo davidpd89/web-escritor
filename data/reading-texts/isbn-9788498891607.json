@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía que buscan una obra breve de Lorenzo Luengo, de 224 páginas. Quien prefiera narrativa realista o una extensión mucho mayor encontrará aquí un planteamiento distinto.",
+      "texto": "Una joven que vomita objetos con vida extraña abre el muestrario de Lorenzo Luengo para lectores de relatos fantásticos inquietantes. Un librero acosado por supuestos autores de clásicos y un niño inmortal apadrinado por Byron siguen la serie.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Alamut para La biblia de los idiotas: 11 (Marelle), de Lorenzo Luengo. Con 224 páginas, es un volumen ligero para llevar en la mochila, leer en trayectos y guardar sin ocupar el espacio de una edición rígida. A cambio, la cubierta flexible pide más cuidado si se va a prestar o releer muchas veces.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuando la realidad pierde la cabeza, deja víctimas como siluetas marcadas con tiza. Un oficinista mapea lugares imposibles de la literatura y un inventor busca ver tras los hechos reales.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alamut lo publica en 2025 como número 11 de Marelle, en tapa blanda de 224 páginas. Luengo venía de El satanismo contado a los niños y de editar diarios de Nathaniel y Sophia Hawthorne.",
+      "evidencias": [
         "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El don tenebroso: Un ensayo romántico: 52 (Otros títulos), también de Lorenzo Luengo, por compartir autoría. La diferencia está en el título y en la presentación: este volumen se identifica como La biblia de los idiotas: 11 (Marelle).",
+      "texto": "El don tenebroso también mezcla ficción y erudición con Lorenzo Luengo, centrado en Byron, Shelley y el Romanticismo. Estos relatos se quedan en brechas actuales de la cordura, sin profesor francés buscando un amor.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419877765"
@@ -37,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a97455e3ee11bab",
+  "encargo": 2,
+  "fuente_hash": "3103587680ba7772",
   "origen": "meta-web"
 }

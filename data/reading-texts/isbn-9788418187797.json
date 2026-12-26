@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología de literatura y vida define El Libro De Ana María Matute: Antología de literatura y vida, publicado por Blackie Books con 528 páginas. La editorial lo sitúa entre narrativa contemporánea y ensayo, así que responde a quien busca textos de Ana María Matute reunidos con material sobre su vida, no una sola novela.",
+      "texto": "La combinación de biografía y antología interesa a lectores que desean conocer la trayectoria personal y literaria de Matute. Las fotografías, los manuscritos y las anotaciones privadas permiten acercarse a su escritura desde las circunstancias en las que fue desarrollándose.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Jorge de Cascante organiza un recorrido por la experiencia vital de la escritora y su relación con la imaginación literaria. Los fragmentos narrativos conviven con testimonios gráficos, recuerdos personales y documentos que permiten establecer conexiones entre creación y biografía.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Ana María Matute nombra un conjunto de cuentos, mientras que El Libro De Ana María Matute: Antología de literatura y vida anuncia antología de literatura y vida. Los hijos muertos (Contemporánea) lleva la marca Contemporánea, distinta de la propuesta de Blackie Books en tapa dura con 528 páginas.",
+      "texto": "Cuentos de Ana María Matute permite conocer directamente su universo narrativo mediante la ficción breve. El Libro de Ana María Matute amplía esa aproximación al incorporar materiales personales y episodios biográficos que contextualizan su producción literaria.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788423370047",
-        "isbn-9788423348725"
+        "isbn-9788423370047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b00a8ea2d3e7b906",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4e84ed9968c35868",
+  "origen": "chatgpt-web"
 }

@@ -4,53 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La protegida: Edición limitada a precio especial (Colección Especial), de Rafael Tarradas Bultó, pertenece a la novela histórica y también figura vinculada al misterio y al thriller. Sus 624 páginas sitúan esta edición entre las novelas extensas. La combinación de ambas clasificaciones permite identificarla como una lectura de ficción histórica con elementos de intriga.",
+      "texto": "La Barcelona industrial de 1880 atrae a lectores de novela histórica con intrigas familiares y conflictos sociales. Sara trabaja para los Bofarull mientras prepara una venganza relacionada con la muerte de su padre. El asesinato de un obrero y los sabotajes añaden una investigación criminal al enfrentamiento entre trabajadores y propietarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La colonia textil de los Bofarull concentra una historia de ascenso profesional, resentimiento y violencia. Sara aprovecha su talento para el diseño y su cercanía a los propietarios mientras Lourdes intenta proteger el negocio de nuevas amenazas. La novela combina el conflicto de clases con una venganza que nace de la represión de una revuelta obrera.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket presenta La protegida: Edición limitada a precio especial (Colección Especial) como parte de su Colección Especial, con una edición limitada a precio especial. Esta versión de la novela de Rafael Tarradas Bultó está publicada en castellano y tiene fecha editorial del 26 de agosto de 2026. La denominación comercial distingue esta presentación de otras posibles ediciones de la obra.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato de La protegida: Edición limitada a precio especial (Colección Especial) es libro de bolsillo en tapa blanda. La edición de Booket reúne 624 páginas y es la presentación incluida entre los formatos de esta ficha. Su identificación bibliográfica es ISBN 9788467083477.",
+      "texto": "La protegida se publica en una edición limitada de la Colección Especial de Booket, con fecha del 26 de agosto de 2026. Esta presentación de bolsillo reúne en 624 páginas la historia de Sara y la familia Bofarull. Su extensión permite identificarla como una novela histórica larga, con varias relaciones familiares y conflictos alrededor de la industria textil.",
       "evidencias": [
         "titulo",
         "edicion",
-        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hijo del Reich (Novela histórica) es una referencia cercana a La protegida: Edición limitada a precio especial (Colección Especial): ambas son novelas históricas de Rafael Tarradas Bultó. La diferencia identificable está en su presentación editorial: La protegida aparece como edición limitada de la Colección Especial y también se clasifica dentro del misterio y thriller, mientras que El hijo del Reich lleva la identificación de novela histórica en el título.",
+      "texto": "La Toffana comparte con La protegida el protagonismo de una mujer vinculada a la violencia y a una idea personal de justicia. La historia de Giulia Toffana gira alrededor de una figura asociada al asesinato, mientras Sara actúa desde el interior de una familia industrial. El hijo del Reich también combina ficción histórica y secretos, pero traslada el peligro al espionaje nazi.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467081725"
+        "isbn-9788467081725",
+        "isbn-9788467082555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37c766a073f31435",
+  "encargo": 2,
+  "fuente_hash": "2fd553d8c31cea8e",
   "origen": "copilot-web"
 }

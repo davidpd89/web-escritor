@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores jóvenes y adultos inclinados por la mitología comparada y los objetos legendarios. En 64 páginas de tapa dura combina fichas breves con ilustraciones y un cuadernillo oculto de hechizos. Quien espere una novela con trama continua encontrará un inventario.",
+      "texto": "Interesa a lectores de 8 a 16 años que entran en mitos por objetos poderosos. Emanuela Brumana y Marco Guadalupi pasan de Excalibur al Santo Grial, la piedra filosofal y el martillo de Thor.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 64 páginas en tapa dura, con textos breves e ilustraciones, encajan en consulta salteada. Cada artefacto trae origen mítico, poderes atribuidos, leyenda y misterio sobre su posible paradero.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el gusto por el repertorio ilustrado con Mitos y leyendas, aunque aquí el hilo conductor son las reliquias y no los panteones. Frente a Hadas del mundo, amplía el abanico a espadas, talismanes y tesoros de distintas tradiciones con un punto irónico. Se organiza en entradas cortas y textos breves junto a ilustraciones.",
+      "texto": "Mitos y leyendas presenta dioses, héroes y monstruos en enciclopedia visual juvenil. Artefactos mágicos ordena el mito por espadas, amuletos, reliquias y tesoros, con ironía narrativa.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388217128",
         "isbn-9780241839355"
       ]
     }
@@ -27,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c2bcb3dfe15d0c6b",
-  "origen": "gemini-web"
+  "fuente_hash": "159ae21d3b4e5160",
+  "origen": "meta-web"
 }

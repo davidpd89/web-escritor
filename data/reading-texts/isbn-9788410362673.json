@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado a partir de 5 años, este busca y encuentra pone a Doctor Doom escondido entre los Vengadores. Trece escenarios exigen atención visual antes que seguir una trama larga.",
+      "texto": "A partir de 5 años, resulta idóneo para pequeños aficionados a los cómics que disfrutan rastreando escenas saturadas de detalles. Marvel plantea trece láminas ambientadas en enclaves del multiverso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Torre de los Vengadores, edificio Baxter, Wakanda y salones de Asgard son algunos de los trece escenarios por recorrer. Al final de Marvel. ¿Dónde está Doctor Doom? (Varios) están las soluciones y más personajes que buscar en 48 páginas.",
+      "texto": "Invita a localizar personajes ocultos y fragmentos del Teseracto en cada escenario, con soluciones reunidas al final. Favorece la observación sostenida y el juego compartido en mesa.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas en tapa dura y 410 g, ofrece un soporte firme para buscar sin doblar láminas. Su recomendación desde 5 años se ajusta a la densidad visual de cada escena y a su fecha de publicación en diciembre de 2026.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. ¿Dónde están los Vengadores? (¿Dónde está?), de Marvel, pide encontrar a Iron Man, Capitán América, Thor y Hulk. Aquí el objetivo principal es Doctor Doom, que usa fragmentos del Teseracto para hacer colapsar los mundos.",
+      "texto": "Con ¿Dónde están los Vengadores? comparte la mecánica de busca y encuentra superheroica, pero aquí el rastreo se articula en torno a la persecución de un antagonista. Frente a La hora del Doctor Doom, cambia el cuento narrativo por un reto de láminas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418610752"
+        "isbn-9788410362666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e0fc299dece802f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c38aea71864f09c0",
+  "origen": "gemini-web"
 }

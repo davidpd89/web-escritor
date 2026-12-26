@@ -1,48 +1,44 @@
 {
   "id": "isbn-9788498891690",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caja infinita: 128, de Víctor Conde, se clasifica como misterio y thriller y como ciencia ficción. Sus 288 páginas en Alamut plantean una caja infinita como elemento central, con el n.º 128 en el título.",
+      "texto": "A lectores de ciencia ficción con gusto por los bucles mentales. La novela de Víctor Conde arranca con un ejecutivo en Mumbai atrapado entre realidades superpuestas y un revólver en la mesa.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alamut publica La caja infinita: 128, de Víctor Conde, en tapa dura en castellano de 288 páginas, fechada el 2026-06-25. La clasificación registrada combina misterio y thriller con ciencia ficción. No aparecen tapa blanda, Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Quentin Doñarosa despierta esposado en un catre y cada intento de salida abre otro nivel de sospecha. Alamut publica en tapa dura este laberinto de 288 páginas donde la acción nace de no fiarse de la propia memoria.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Disolución (Ciencia Ficción), de Nicholas Binge, anuncia una disolución, mientras La caja infinita: 128, de Víctor Conde, anuncia una caja infinita. Ambos se mueven en la ciencia ficción, pero uno pone el foco en disolverse y el otro en un objeto sin fin.",
+      "texto": "Comparte autor y vértigo especulativo con Nucleogénesis / Déuteros, aunque allí pesa la cosmología y aquí el encierro psíquico. De Leviatán le separa el foco en el monstruo, y de Animal colonial, el pulso realista.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445021941"
+        "isbn-9791399057287",
+        "isbn-9791387962326",
+        "isbn-9791387846251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d4a8d55e8bc1d5a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "904ddf0ece721d79",
+  "origen": "gemini-web"
 }

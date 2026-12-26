@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peppa Pig con volante y sonidos sitúa el libro en público infantil interactivo. Tiene 12 páginas y lo edita PI Kids.",
+      "texto": "Niños desde los 3 años que conocen a Peppa Pig acompañarán a su familia en un paseo en coche. El panel de mandos integrado convierte la lectura en conducción simulada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El volante y los 13 botones de sonidos son los elementos de juego de Peppa Pig. Se usan mientras se recorren sus 12 páginas.",
+      "texto": "El volante de juguete se gira mientras se presionan 6 botones del panel. Suenan 5 sonidos diferentes y 3 melodías en la radio, incluido el arranque del motor.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "PI Kids publica en tapa dura este libro interactivo de 12 páginas en castellano. El volante forma parte de la propuesta de Peppa Pig: Libro sonoro con volante.",
+      "modulo": "edad_y_formato",
+      "texto": "Doce páginas en 20 × 22.5 cm dejan sitio al volante y a los botones. El juego de conducir se plantea desde los 3 años, con Peppa Pig como protagonista.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Disney Stitch: Stitch anda suelto! - libro de escuchar y aprender - libro interactivo con 10 botones de sonidos - PI kids comparte botones e interactividad. Peppa Pig añade volante y 13 botones, frente a los 10 de Stitch.",
+      "texto": "Disney Stitch: Stitch anda suelto! propone escuchar y aprender con 10 botones de sonidos. Peppa Pig: Libro sonoro con volante reduce los botones a 6 y añade girar el volante durante el paseo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9798384604259"
@@ -46,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4e096cf2509a38c",
+  "encargo": 2,
+  "fuente_hash": "086056381f536e0c",
   "origen": "meta-web"
 }

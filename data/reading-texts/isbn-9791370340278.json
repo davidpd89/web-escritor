@@ -4,45 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - Orgullo y prejuicio acerca un clásico de Jane Austen al público juvenil mediante una adaptación de Ariadna Hernández. Sus 72 páginas presentan una versión de extensión reducida, publicada por Susaeta Ediciones dentro de su oferta de narrativa juvenil y clásicos.",
+      "texto": "Lectores desde 12 años que se acercan a Jane Austen sin novela completa tienen una adaptación de Ariadna Hernández. El retrato costumbrista de la sociedad de finales del siglo XVIII se condensa para jóvenes.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Setenta y dos páginas en tapa dura, con ilustraciones de Toni Rodríguez, hacen manejable un clásico juvenil desde 12 años. El formato breve sirve como primera entrada antes de buscar el texto íntegro de Austen.",
+      "evidencias": [
         "numero_paginas",
-        "editorial",
-        "categorias",
+        "formatos_disponibles",
+        "otros_papeles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 72 páginas de Susaeta - Orgullo y prejuicio se presentan en tapa dura y en castellano. Susaeta Ediciones publica esta adaptación de Jane Austen realizada por Ariadna Hernández, con fecha editorial del 19 de junio de 2026.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "autores",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Orgullo y prejuicio comparte con Las aventuras de pinocho —cuento original de Carlo Collodi—: Clásico ilustrado el acercamiento a obras clásicas mediante ediciones destinadas a nuevos lectores. La diferencia está en el tratamiento anunciado: Jane Austen aparece en una adaptación de Ariadna Hernández, mientras que el título de Carlo Collodi destaca su condición de cuento original ilustrado.",
+      "texto": "Susaeta - Las aventuras de Tom Sawyer sitúa a su protagonista en un pueblo del río Misisipi. Pinocho parte de un carpintero y un muñeco de madera; aquí el atractivo es sociedad inglesa adaptada e ilustrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798358148888"
+        "isbn-9788484834328",
+        "isbn-9791370342609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa1daf5a75e8f6d8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "16dbc2c30b9e00e8",
+  "origen": "meta-web"
 }

@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en Siniestro Total y en los recuerdos personales vinculados a su trayectoria. Su naturaleza memorialística y la autoría compartida entre Miguel Costas y Renato Landeira lo sitúan fuera de las preferencias de quienes buscan una historia de ficción.",
+      "texto": "A seguidores de Siniestro Total les recomiendo las memorias de Miguel Costas, de Vigo a llenar estadios. Aprendió guitarra con un trasto canjeado por cupones de supermercado. Luego cogió su Gibson SG y se largó.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Roca Editorial reúne 352 páginas de contenido memorialístico. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y permite incorporarlo a una colección personal de biografías y memorias sin recurrir a un volumen de tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cachondeo punk, resacas, pérdidas y fanfarronería de los noventa se cruzan con pedir ayuda sin debilidad. Del barrio del Calvario a escenarios sudorosos, el viaje es ganar, perder y sobrevivir. Algunas deudas se pagan sobreviviendo, no con dinero.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ni gozo ni calvario recoge memorias de Rosendo Mercado entre música, barrio y escenarios. ¡Esas palmas, coño! recorre Vigo, punk y estadios con Miguel Costas hasta marcharse. Ambos parten del barrio; cambia la trayectoria solista por la banda que se deja.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467082975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fc83f6b26f9de11",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "97a3fff7f5ccf93e",
+  "origen": "meta-web"
 }

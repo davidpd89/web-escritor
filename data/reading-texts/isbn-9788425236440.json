@@ -4,35 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michel Lauricella firma Anatomía artística: Antología, un volumen de 400 páginas. Quien busca anatomía artística reunida en antología encuentra aquí un tomo extenso, no un cuaderno por partes.",
+      "texto": "Quienes practican dibujo anatómico o escultura y necesitan consulta integral de huesos, músculos y pliegues hallan aquí una compilación de 400 páginas. Michel Lauricella, traducido por Unai Velasco Quintela, firma la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "ISBN 9788425236440 identifica el tomo de Editorial GG en tapa blanda, con 400 páginas y fecha 2026-03-18. Anatomía artística: Antología también está en Kindle. La diferencia práctica es entre un volumen impreso extenso de Michel Lauricella y su lectura digital en castellano. No consta tapa dura para esta antología.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne tres ejes de su serie con más de doscientos dibujos inéditos y notas de taller parisino. En tapa blanda y 1450 gramos, ocupa el nº 21 en Figuras humanas en el arte el 26 de diciembre de 2026.",
       "evidencias": [
-        "isbn13",
-        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "titulo",
-        "autores",
-        "idioma"
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatomía artística 6: Manos y pies (SIN COLECCION), de Michel Lauricella, se limita a manos y pies. Anatomía artística: Antología, en cambio, se presenta como antología de 400 páginas.",
+      "texto": "Se complementa con Anatomía artística 6: Manos y pies al sumar la visión global del torso y las articulaciones a las extremidades. Difiere de El mejor taller de dibujo en la densidad académica de sus láminas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425232619"
@@ -41,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ec024d50de4bb1f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8f651e7f4b894ed9",
+  "origen": "gemini-web"
 }

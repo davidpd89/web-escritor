@@ -4,47 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer libro de Astralea en edición especial: Delion Antares, regente de Escorpio, e Ivelle, marcada por la Oscuridad, deben salvar el Zodiaco. En 520 páginas, asesinato del emperador y amor prohibido se cruzan.",
+      "texto": "El comienzo de Astralea interesa a lectores desde los 14 años que buscan fantasía romántica con intrigas imperiales. Delion e Ivelle deben proteger un orden gobernado por las doce Casas Zodiacales. La investigación de un asesinato y una atracción peligrosa sostienen el conflicto entre deber, identidad y sentimientos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza en los 14 años. La historia incluye el asesinato de un emperador, rechazo social y una relación amorosa amenazada por un poder destructivo. Ivelle vive marcada por la Oscuridad, mientras Delion debe ocultar un secreto. La violencia política y el peligro sobrenatural aportan tensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Doce Casas Zodiacales ordenan el Imperio Astralea hasta que muere el emperador y crecen las sombras. Oráculo, secreto de Delion y último deseo de la madre de Ivelle empujan una misión común con poder letal.",
+      "texto": "El asesinato del emperador desestabiliza Astralea y obliga a Delion Antares a investigar mientras protege su secreto. Ivelle abandona su aislamiento para cumplir el deseo de su madre. La misión compartida enfrenta el destino impuesto por los astros con una relación sentimental que amenaza la seguridad de ambos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial en tapa dura de Faeris, con 520 páginas frente a la versión corriente de Astralea libro 1. El contenido anunciado es el mismo arranque: Delion, Ivelle y reliquias del Zodiaco.",
+      "texto": "Las reliquias del Zodiaco se presenta en una edición especial de tapa dura y 520 páginas. Es la primera entrega ambientada en Astralea, donde Delion e Ivelle deben afrontar una conspiración imperial y una relación prohibida. La presentación reúne en un solo volumen el inicio de la historia de las doce Casas Zodiacales.",
       "evidencias": [
         "titulo",
         "edicion",
         "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El fin del amanecer: Etérlume libro 1 (Romantasy), de Mei Segura, abre otra serie de la autora fuera de Astralea. La luz de la eternidad: Etérlume libro 2 continúa Etérlume, no las doce Casas ni a Delion e Ivelle.",
+      "texto": "El fin del amanecer también inicia una fantasía romántica de Mei Segura, pero utiliza el regreso al pasado como punto de partida. Las reliquias del Zodiaco organiza su conflicto alrededor de las Casas Zodiacales y un asesinato imperial. Vasmora comparte el romance oscuro y las amenazas sobrenaturales, aunque cierra otra trilogía.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791387739409",
-        "isbn-9788419988850"
+        "isbn-9791387739409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11491943de4348d3",
-  "origen": "meta-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "59dc59afff3bfe1c",
+  "origen": "copilot-web"
 }

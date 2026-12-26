@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Darío Barro titula Luz de obra un libro marcado expresamente como Poesía en Editorial Loto Azul. Sus 60 páginas lo dejan como poemario breve para leer poesía en castellano, con la luz de obra como imagen que organiza el título.",
+      "texto": "A partir de 16 años resulta accesible a lectores jóvenes y adultos que busquen poesía breve sobre vínculos familiares. Darío Barro concentra en 60 páginas un tránsito entre el nacimiento, los hospitales y la vejez. Editorial Loto Azul lo edita en tapa blanda.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Darío Barro aparece en tapa blanda de Loto Azul con Luz de obra (Poesía). Son 60 páginas en castellano, sin Kindle ni audiolibro entre los formatos de la edición.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años encaja por su brevedad, pero trata de frente la enfermedad, la ausencia y el desgaste de los mayores. Los pasillos hospitalarios y la orfandad sostienen una mirada sobria sobre la pérdida. Conviene tenerlo en cuenta ante duelos recientes.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El poemario sigue el curso temporal de una familia, de la sangre compartida a la lucidez ante lo que pasa. Darío Barro enlaza paternidad y memoria doméstica sin apoyarse en anécdota narrativa. La propuesta gira en torno a habitar el presente con lo que queda.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canto de silencio (Poesía), de Paz Martín-Pozuelo, comparte la indicación de poesía en el título. Luz de obra (Poesía) se diferencia por la imagen de la obra frente al silencio de ese otro título.",
+      "texto": "Con El estado que guardan las cosas comparte la meditación sobre el deterioro y lo que resiste, aunque Luz de obra ancla el paso del tiempo en el parentesco. Frente a Galería de intimidades, reduce el foco confesional para abrirlo a casas y hospitales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387838461"
+        "isbn-9791388449109",
+        "isbn-9791399099171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "735c7870f03c031b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "108360c42667b896",
+  "origen": "gemini-web"
 }

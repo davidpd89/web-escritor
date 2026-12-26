@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 9 años, la séptima novela de Pánfilo interesa a lectores de Minecraft que disfrutan de historias de entrenamiento y desafíos. El viaje a Aetheria permite al protagonista ingresar en una Academia de guerreros, aunque las clases dificultan su búsqueda de una forja de la eternidad. La preparación apunta hacia un enfrentamiento con Herobrine.",
+      "texto": "Adecuado desde los 9 años para aficionados a Minecraft que disfrutan de las historias de entrenamiento y superación. La llegada de Pánfilo a una academia de guerreros combina sus ambiciones personales con las dificultades de adquirir nuevas habilidades.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Esta entrega narrativa de 256 páginas está recomendada desde los 9 años y permite abordar una aventura de mayor extensión. Las obligaciones académicas de Pánfilo y su búsqueda de una forja extraordinaria establecen objetivos simultáneos durante la historia.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Diario de un aldeano pringao presenta el deseo inicial de convertirse en guerrero, mientras que Aventurero desarrolla su formación en la capital. Minecraft. Diario de un aldeano pringao. Héroe continúa esa trayectoria con el ingreso en el Gremio de Aventureros. La séptima entrega se centra en las exigencias de la Academia y la búsqueda de una forja legendaria.",
+      "texto": "Minecraft. Diario de un aldeano pringao. Héroe continúa las aspiraciones de Pánfilo tras su incorporación al Gremio de Aventureros. Frente a los desafíos de esa nueva etapa, Aventurero desarrolla su formación en la Academia y la búsqueda de una forja de la eternidad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408154044",
-        "isbn-9788408305125"
+        "isbn-9788408305125",
+        "isbn-9788408154044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c8250b5faf18b148",
-  "origen": "copilot-web"
+  "fuente_hash": "dc58d2871fb4b7a0",
+  "origen": "chatgpt-web"
 }

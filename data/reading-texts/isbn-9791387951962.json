@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "62 páginas de poesía de Alejandro Arzayus García, con Genealogía de la herida como título y el número 347 de ITES. La clasificación juvenil y poética marca un poemario corto, no una novela extensa.",
+      "texto": "Las heridas familiares transmitidas entre generaciones interesan a lectores de poesía introspectiva desde los 16 años. Alejandro Arzayus García utiliza verso libre e imágenes de invierno para relacionar ausencia paterna, infancia y memoria. El poemario aborda la fragilidad emocional como una experiencia heredada que también puede convertirse en resistencia.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Genealogía de la herida: 347 (ITES), de Alejandro Arzayus García, sale solo en tapa blanda de Olé Libros. Son 62 páginas en castellano para un poemario juvenil, sin Kindle ni audiolibro que permitan leerlo o escucharlo en otro soporte.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, Genealogía de la herida desarrolla temas de abandono emocional, culpa familiar y tristeza persistente. Las imágenes de frío, encierro y cicatrices acompañan referencias a relaciones paternas difíciles y amores perdidos. El tono sombrío y la presencia de sufrimiento heredado pueden afectar a lectores sensibles a los conflictos familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La herida aparece como una experiencia transmitida mediante silencios y relaciones familiares incompletas. Alejandro Arzayus García utiliza imágenes estacionales, recuerdos infantiles y figuras paternas para construir una genealogía emocional. El verso libre combina ausencia, culpa y resistencia sin presentar una resolución definitiva del dolor.",
+      "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romancero gitano (Contemporánea), de Federico García Lorca, remite a una obra clásica identificada por el romancero. Genealogía de la herida: 347 (ITES) es un poemario actual de Alejandro Arzayus García en 62 páginas.",
+      "texto": "El peso y la intemperie también representa el sufrimiento como una experiencia corporal, más allá de la conciencia. Rosaleda & otros falsos hálitos aborda ausencia, memoria y fragilidad mediante poesía. Genealogía de la herida concentra esos motivos en la transmisión familiar del dolor y utiliza imágenes de invierno y paternidad para desarrollar su perspectiva.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467036152",
-        "isbn-9788446035350"
+        "isbn-9791399008289",
+        "isbn-9789709575118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f16c4e9e3b3ea954",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5b77ab6e371f67a9",
+  "origen": "copilot-web"
 }

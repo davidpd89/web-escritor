@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tokyo Babylon nº 05: 5 (Manga Shojo), de CLAMP, pide seguir la serie por orden, pues el título lo identifica como el n.º 05. Planeta Cómic lo clasifica en cómic y novela gráfica y novela juvenil.",
+      "texto": "Quinto volumen de Tokyo Babylon, recomendado desde los 12 años para lectores que siguen los casos sobrenaturales de Subaru Sumeragi. El encuentro con un anciano aficionado a los animales introduce un conflicto íntimo relacionado con la soledad y los deseos frustrados. Interesa a quienes prefieren una fantasía urbana donde los problemas humanos tienen tanto peso como los fenómenos espirituales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "174 páginas en castellano suma Tokyo Babylon nº 05: 5 (Manga Shojo), de CLAMP, en tapa blanda de Planeta Cómic con fecha del 2026-03-18. No figura Kindle ni audiolibro entre los formatos, así que este volumen juvenil de cómic y novela gráfica se lee en papel.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, aborda problemas familiares, aislamiento emocional y deseos personales que permanecen insatisfechos. Subaru interviene en situaciones relacionadas con personas vivas y fallecidas, por lo que la presencia de espíritus forma parte del relato. El tratamiento de la soledad y los conflictos domésticos puede resultar delicado para lectores sensibles a estas cuestiones.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Manga shōjo de fantasía sobrenatural ambientado en Tokio. Subaru Sumeragi utiliza sus capacidades como onmyouji para intervenir en problemas espirituales, pero el vínculo que establece con un anciano revela dificultades familiares y una aspiración incumplida. El conflicto combina investigación paranormal y drama personal, con atención a las heridas que no resultan visibles.",
+      "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tokyo Babylon 06 (Manga Shojo), de CLAMP, continúa la numeración tras este n.º 05 de Tokyo Babylon. X nº 02: 2 (Manga Shojo), también de CLAMP, cambia de serie y de numeración dentro del Manga Shojo.",
+      "texto": "Tokyo Babylon 06 continúa las aventuras mágicas de Subaru Sumeragi, mientras este volumen combina su actividad como onmyouji con el descubrimiento de los problemas familiares de un anciano al que le unen los animales. X nº 03 también pertenece al manga sobrenatural de CLAMP, pero desarrolla una serie distinta, frente a los casos espirituales y los conflictos personales de Tokyo Babylon.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791387918057",
         "isbn-9791387919665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4fa9ec727ed6aac",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9b9b777a14db5e90",
+  "origen": "copilot-web"
 }

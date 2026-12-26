@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en publicaciones vinculadas a ciclos literarios y firmadas por varios autores. Encaja menos con quienes buscan una novela convencional centrada en el desarrollo de una trama.",
+      "texto": "Muestra coral de diez generaciones, pensada para lectores que rastrean voces disidentes fuera del canon habitual. Iván Vergara, Diego Ernesto Solar y Carlos Ramírez Kobra articulan en 216 páginas el ciclo Nuevas Miradas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne en 216 páginas una publicación de poesía y relatos vinculada a los diez años del ciclo Nuevas Miradas. El ejemplar físico permite alternar la lectura continuada con la consulta puntual de textos y utilizar marcadores para recuperar fragmentos de interés. También ofrece la posibilidad de incorporar anotaciones manuscritas durante la relectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Reúne poéticas nacidas entre finales de los ochenta y los dos mil bajo el impulso de disputar legitimidades literarias. Editorial Ultramarina C&d lo publica en tapa blanda con 505 gramos.",
       "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de las cosas que vibran (ESPASAesPOESÍA) comparte la poesía y la participación de Iván Vergara. Mientras ese volumen aborda el universo mediante la expresión poética, este libro reúne la firma de varios autores bajo un título que conmemora un ciclo literario.",
+      "texto": "Frente a Almenara, amplía el espectro a una década de trayectorias hispanohablantes en vez de acotar un intercambio andaluz y marroquí. Con Atlas de las cosas que vibran comparte autoría en el entorno, pero cambia el monográfico por el mosaico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467084702"
+        "isbn-9788467084702",
+        "isbn-9788410073951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "509744adc589d6fd",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "50e9d824bedcdbab",
+  "origen": "gemini-web"
 }

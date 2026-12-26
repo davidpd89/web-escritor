@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren reunir El cuento de la criada y Los testamentos de Margaret Atwood en un mismo pack. Quien solo busque uno de los dos títulos puede preferir comprarlo por separado.",
+      "texto": "Pensado para quien prefiere abordar de golpe el arco completo de Gilead. Margaret Atwood junta en 416 páginas el retrato inicial de Defred y su continuación coral.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de bolsillo. Es la opción en papel para tener ambos títulos juntos y prestarlos o regalarlos como conjunto.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula la opresión reproductiva de los años ochenta con la arquitectura interna del régimen quince años más tarde. El conflicto avanza desde la supervivencia íntima hasta el desgaste del poder.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Reúne ambos títulos en un solo volumen de bolsillo pensado para lectura seguida. Su rasgo distintivo frente a entregas sueltas es el emparejamiento editorial bajo un mismo lomo.",
+      "evidencias": [
         "edicion",
-        "titulo"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Penélope y las doce criadas (Best Seller | Ficción), también de Margaret Atwood, la comparación es de autoría compartida con un título centrado en Penélope. Frente a 1984 (Áncora & Delfín), de George Orwell, cambia la autoría y también la presentación editorial que muestra cada título.",
+      "texto": "Dialoga con El cuento de la criada y Los testamentos al incorporar ambos textos en el recorrido, pero ahorra el salto entre compras separadas. A diferencia de Penélope y las doce criadas, se ancla en la distopía moderna.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466390927",
-        "isbn-9788423365050"
+        "isbn-9788466377478",
+        "isbn-9788466377416",
+        "isbn-9788466390927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "752b7f22ce594279",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7d22f0ea2c5b039a",
+  "origen": "gemini-web"
 }

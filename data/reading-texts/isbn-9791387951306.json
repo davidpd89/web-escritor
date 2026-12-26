@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Lacomba publica Terminará con la tormenta: 58 (Cum Sideris Narrativa) dentro de Cum Sideris Narrativa, con el 58 en el título. Olé Libros lo vincula al misterio y a la novela juvenil.",
+      "texto": "Desde 16 años, conviene a lectores de thriller policíaco con Valencia alterada por clima. Javier Lacomba enfrenta a Elisa Maldonado y Daniel Torres con Alter Ego y luchas internas de UCAS.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada parte de 16 años, pese a aparecer también entre libros juveniles. Asesinos en serie por todo país, psicópata Alter Ego y obituarios de víctimas como relatos pueden resultar duros; se suma relación tormentosa y luchas de poder en UCAS.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "División UCAS nace ante explosión de asesinos en serie en país. Firma de Alter Ego convierte obituario en relato, y caza exige a inspectores liberar monstruos propios.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Olé Libros ofrece Terminará con la tormenta: 58 (Cum Sideris Narrativa), de Javier Lacomba, en castellano y tapa blanda. Sus 448 páginas lo convierten en un volumen extenso dentro de Cum Sideris Narrativa, con ISBN 9791387951306. La fecha indicada es 2026-02-10 y no consta Kindle ni audiolibro.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de Madama Butterfly: 69 (Cum Sideris Narrativa), de José María García González, comparte colección Cum Sideris Narrativa con Terminará con la tormenta: 58 (Cum Sideris Narrativa). La diferencia visible está en el secreto de Madama Butterfly frente a la tormenta que nombra Javier Lacomba.",
+      "texto": "Punto de partida vuelve a orígenes de doctora Scarpetta y lado oscuro humano, con forense al centro. Der Sandmann, 1936 sitúa misterio en Valencia republicana; aquí Valencia es futura y climática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388285257"
+        "isbn-9791388147678",
+        "isbn-9788419349576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad0ead8b0ec40171",
+  "encargo": 2,
+  "fuente_hash": "fd0db55b7f72bf49",
   "origen": "meta-web"
 }

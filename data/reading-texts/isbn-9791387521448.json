@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Walter Benjamin y la reproducibilidad técnica de la obra de arte ocupan 304 páginas en la colección LECTURAS DE FILOSOFÍA de Abada Editores. Amazon lo ubica en Estudio y trabajo, Universitarios y Humanidades, y la editorial en filosofía y ensayo.",
+      "texto": "Dirigido a lectores de teoría estética y estudios culturales que quieran cotejar redacciones del ensayo de Walter Benjamin. Reúne en 304 páginas notas y versiones redactadas entre 1935 y 1939.",
       "evidencias": [
         "autores",
-        "titulo",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Abada Editores presenta en tapa blanda de 500 g un conjunto de borradores y notas al cuidado de Antonio Gómez Ramos. Evita depender de una única redacción fijada en vida del autor.",
+      "evidencias": [
         "editorial",
-        "genero_amazon",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las tensiones editoriales, políticas y materiales acompañan al argumento sobre cine y técnica. Permite seguir cómo cambiaron los conceptos en cada etapa de escritura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra completa, de Walter Benjamin, forma parte de la traducción al español de la edición más completa de sus obras, un alcance mayor que este título concreto sobre reproducibilidad técnica. Ser-Arte (LECTURAS DE HISTORIA DE LAS IDEAS), de Juna Miguel Hernández León, comparte el terreno del arte desde otra colección y otro autor.",
+      "texto": "Mientras Constelaciones de Lo Cotidiano reúne selecciones amplias del autor, este volumen concentra el debate en torno a un único ensayo y sus variantes. Frente a El enredo, antepone la historia textual y política del medio a una indagación contemporánea.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387521530",
-        "isbn-9791387521370"
+        "isbn-9786076393376",
+        "isbn-9788477747413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22a65c8506e80598",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8f34170db42ae126",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El décimo cómic de Diario de un aldeano pringao interesa a niños que siguen los enfrentamientos de Pánfilo con la Entidad.303. La llegada a la mansión de un evocador introduce un nuevo adversario interesado en Biscote, marcada por una antigua maldición. La aventura combina persecución, magia y sospechas sobre las intenciones del desconocido.",
+      "texto": "Recomendado desde los 6 años a seguidores de Minecraft que prefieren las aventuras con enigmas mágicos. La visita a la mansión del evocador introduce una incógnita alrededor de Biscote y de las verdaderas intenciones del personaje interesado en su maldición.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "El décimo volumen de Aldeano cómics presenta 48 páginas y está dirigido a niños desde los 6 años. Su formato gráfico permite acompañar la lectura del misterio que rodea a Biscote mediante las expresiones de los personajes y las escenas de aventura.",
+      "evidencias": [
+        "saga_amazon",
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Diario de un aldeano pringao. Cómic 11 continúa el enfrentamiento con la Entidad.303 mediante una misión de rescate e infiltración. Minecraft. Diario de un aldeano pringao. Cómic 9 desarrolla una expedición hacia las Tierras Lejanas. El evocador misterioso sitúa el peligro en una mansión y en el interés de su propietario por una niña maldita.",
+      "texto": "En busca de las Tierras Lejanas presenta al grupo durante una expedición hacia territorios remotos. La guarida de la Entidad desarrolla después una operación de rescate, frente al misterio sobre una maldición infantil y las motivaciones del evocador que distingue esta entrega.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408308997",
-        "isbn-9788408293989"
+        "isbn-9788408293989",
+        "isbn-9788408308997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "74475b885e747060",
-  "origen": "copilot-web"
+  "fuente_hash": "fddc5ae5b229698b",
+  "origen": "chatgpt-web"
 }

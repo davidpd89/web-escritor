@@ -4,35 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "100 hechos y personajes componen La historia rescatada, de José María Zavala. Esa cifra marca una lectura por episodios históricos en 424 páginas, editadas por Custodian Movies, S.l. el 2023-05-24. El subtítulo califica esos hechos y personajes como deslumbrantes, dentro de un libro de historia.",
+      "texto": "Cien historias insólitas con enigmas orientan a lectores de anécdota histórica sorprendente. Condes de Barcelona con Gary Cooper, Stalin, monje de Montalbán y Carlos III abren el muestrario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Custodian Movies, S.l. publica La historia rescatada: 100 hechos y personajes deslumbrantes en tapa blanda. La edición en castellano alcanza 424 páginas, con ISBN 9788412440874 y fecha 2023-05-24. Es el único formato registrado para este volumen.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pregunta por Nerón de los Borbones, Godoy, Gabriele Amorth, Nostradamus y Franco con CIA y bomba atómica. El enfoque es rescate de tesoros y pasajes de ida y vuelta, no historia lineal.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las páginas secretas de la historia: Hechos insólitos e inquietantes enigmas de todas las épocas (Éxitos) también reúne hechos de distintas épocas. La historia rescatada los cifra en 100 hechos y personajes; el título afín subraya enigmas de todas las épocas.",
+      "texto": "Las páginas secretas de la historia reúne hechos insólitos y enigmas de todas las épocas. 1939 examina cien últimos días de Guerra Civil, frente a cien personajes variados y neurocirujano de 10.000 cerebros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788401017575"
@@ -41,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbc832172bb58247",
+  "encargo": 2,
+  "fuente_hash": "097aea9fd155b988",
   "origen": "meta-web"
 }

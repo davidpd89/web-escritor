@@ -4,43 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anthony Burgess firma La naranja mecánica, novela de 256 páginas en Singular Contemporánea. Austral Editorial la incluye entre ensayo, narrativa contemporánea y ciencia ficción. Es un volumen cerrado de esa colección, sin número de entrega.",
+      "texto": "Clásico distópico de 256 páginas para quienes toleran sátira brutal, reformatorios y experimentos con el idioma. Anthony Burgess entrega esta edición en Austral Editorial, traducida por Juan Pascual Martínez Fernández. Ocupó el nº 39 en Ciencia ficción humorística el 26 de diciembre de 2026.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa dura componen La naranja mecánica de Anthony Burgess. Austral Editorial la publica en castellano dentro de Singular Contemporánea. No aparece en tapa blanda, Kindle o audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Las correrías de Alex a los quince años derivan en un intento estatal de reeducación que cuestiona el libre albedrío. El argot nadsat añade fricción formal a una crónica de humor negro. Se publica en tapa dura de 330 g.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mecanoscrito del segundo origen (Contemporánea), de Manuel de Pedrolo, comparte la referencia mecánica del título con otro planteamiento de origen. Accelerando: 122, de Charles Stross, se identifica con el número 122, frente a Singular Contemporánea en Anthony Burgess.",
+      "texto": "Con La mano izquierda de la oscuridad comparte el peso especulativo dentro del sello, pero aquí el laboratorio es el callejón y el castigo. Frente a Burton & Cyb, cambia la aventura espacial desatada por la sátira penal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408148173",
-        "isbn-9788498891621"
+        "isbn-9788445020203",
+        "isbn-9791370520144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa28cca824930f38",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8368f9c1edbc215e",
+  "origen": "gemini-web"
 }

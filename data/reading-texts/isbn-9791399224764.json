@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otoño y asombro titulan las notas de Antonio Chicharro Chamorro en el número 16 de SYL-LABAM. La editorial lo incluye en ensayo y suma 208 páginas, una extensión mayor que la de otras entregas breves del autor en Alhulia.",
+      "texto": "Un ensayo híbrido entre memoria lectora y crítica literaria para quien siga la trayectoria de Antonio Chicharro Chamorro. Reúne cinco apartados, de Granada a estampas de México, y cierra con una entrevista.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El balance de fuentes textuales y vivencias ordena estas 208 páginas publicadas por Alhulia. La conversación final con Antonio Alías prolonga el examen sobre el funcionamiento social de la literatura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estampas de México (SYL-LABA) comparte autor y una colección de nombre cercano, pero orienta su título hacia México. Fulgor de brasa: La poesía y poética de Antonio Carvajal (MIRTO ACADEMIA) se centra en Antonio Carvajal, frente a las notas de otoño de este volumen.",
+      "texto": "Aspectos de Teoría de la Literatura comparte el mismo autor, pero adopta un registro académico e institucional. Antonio Machado y Baeza a través de la crítica estrecha el foco hacia una figura y un enclave concretos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788412382488",
-        "isbn-9788494441967"
+        "isbn-9791387583590",
+        "isbn-9788433816382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d290c0f1e7010c1f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "57ce05d503b6337b",
+  "origen": "gemini-web"
 }

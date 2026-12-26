@@ -4,32 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Ximena Maier que buscan cómic y memorias en un mismo tomo de 232 páginas. Una casa portuguesa se presenta desde el título como un espacio concreto, así que conviene a quien acepta un relato personal y gráfico antes que una trama de ficción cerrada. No encaja con quien quiere novela en prosa, sin dibujo ni componente autobiográfico.",
+      "texto": "A los lectores de memorias gráficas interesados en abandonar la vida urbana les ofrece una experiencia familiar concreta. La mudanza a una propiedad deteriorada cerca de Évora permite examinar las dificultades prácticas y las satisfacciones de construir una existencia diferente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La restauración de una vivienda rural, la jardinería y los encuentros con los vecinos sirven para abordar el cambio de vida familiar. La narradora combina humor y observación visual para explorar el descubrimiento de una nueva vocación y el disfrute de una vida más pausada.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Lumen, con 232 páginas, sin Kindle entre los formatos disponibles. Es una edición para leer en casa, releer y conservar en estantería junto a Cuaderno del Prado si ya se tiene. Quien prefiera leer en el móvil o viajar ligero tendrá que asumir el tomo impreso.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuaderno del Prado, también de Ximena Maier. Comparten autoría y formato gráfico, pero Una casa portuguesa pone el foco en una casa portuguesa y el otro en el Prado.",
+      "texto": "Cuaderno del Prado comparte la observación del entorno desde la sensibilidad de una ilustradora. Una casa portuguesa desplaza esa atención hacia los trabajos domésticos y las relaciones familiares, mientras que el otro volumen concentra la mirada en la experiencia de visitar un museo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788426432933"
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "551047c3a108adae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "330bb61b0341597e",
+  "origen": "chatgpt-web"
 }

@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y narrativa contemporánea que siguen a Cristina Cerrada en una novela de 224 páginas de Lumen. No encaja con quien busca casos para jóvenes lectores ni una historia en viñetas. Su extensión se lee en pocas sesiones sin llegar a una novela larga.",
+      "texto": "Los lectores de novela negra ambientada en ciudades españolas encontrarán en Gadir un misterio de extorsiones y deudas. Cádiz y Ceuta proporcionan el escenario de una investigación relacionada con fotografías comprometedoras y negocios clandestinos. Suso Corbacho, un abogado con problemas económicos, protagoniza una narración marcada por sucesivas revelaciones y muertes.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Suso Corbacho acepta reunirse con Zallas por petición de su padre y debe localizar al Pespá para saldar una deuda con el Califa. Unas fotografías comprometedoras tomadas en el local Gadir conectan ambos encargos con una trama criminal. La búsqueda avanza por Cádiz mediante encuentros peligrosos y descubrimientos sobre acontecimientos anteriores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen consta solo en tapa blanda, con 224 páginas. Es un volumen ligero para leer fuera de casa y guardar con otra narrativa de Cristina Cerrada. No consta Kindle ni audiolibro, así que no hay opción de pantalla o escucha.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La hora de Charlie (Serie Negra), también de Cristina Cerrada y también centrada en el misterio. Este título aparece como Gadir (Narrativa), de Lumen y con 224 páginas, frente a la Serie Negra del otro. Quien ya leyó uno encuentra en el otro a la misma autora con otra colección editorial.",
+      "texto": "La hora de Charlie también utiliza un pasado traumático para impulsar una historia de violencia, pero centra la tensión en dos hermanos. Lo que ocultan los hijos comparte el interés por secretos personales capaces de alterar una vida. Gadir desarrolla su misterio mediante deudas, extorsiones y una investigación por los ambientes criminales de Cádiz.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370310080"
+        "isbn-9791370310080",
+        "isbn-9788410455948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27b6c6d4fbc1462a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3c5551a730026012",
+  "origen": "copilot-web"
 }

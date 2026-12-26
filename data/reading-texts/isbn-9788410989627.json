@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca romance New Adult en una novela breve, de 256 páginas. La mentira más dulce (Lit - New Adult), de Andrea Izquierdo, no encaja con quien evita las historias románticas o busca un libro infantil.",
+      "texto": "Seguidoras de romance limpio con reencuentro tras ocho años tienen librería familiar en riesgo. Allison vuelve por nostalgia y pérdida de puesto soñado; Jaden regenta librería de los Hudson y tormenta la retiene.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de RBA Libros. Ese formato facilita llevar las 256 páginas en el bolso y leer en papel; quien prefiera leer en el móvil no tiene aquí opción Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Acuerdo práctico mueve trama: él la lleva de vuelta si ella entra en certamen de parejas del archipiélago. Premio puede salvar librería, así que fingir vínculo mezcla repostería frustrada, nostalgia y deuda antigua.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Daytona (Matchstories Romántica Contemporánea), de Cristina Prada, por el terreno romántico contemporáneo, aunque cambia la autora y la colección. Frente a Cardinal rule (Wilder Woods 1) (Lo más visto), de Liz Tomforde, aquí no se anuncia sports romance ni serie numerada en el título.",
+      "texto": "Match Point anuncia sport romance para lectoras de Hannah Grace y Liz Tomforde. La mentira más dulce cambia deporte por librería Hudson, certamen de parejas y tormenta que impide marcharse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388222030",
-        "isbn-9788408320388"
+        "isbn-9788427055131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "679b0c41d766144c",
+  "encargo": 2,
+  "fuente_hash": "1791a47343274fe1",
   "origen": "meta-web"
 }

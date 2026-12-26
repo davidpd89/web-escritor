@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el pensamiento de Carl Schmitt sobre el Estado y el individuo. Quien busque una novela, una guía práctica o una lectura ligera no encontrará aquí ese tipo de libro.",
+      "texto": "Juristas y lectores de teoría política dispuestos a afrontar 94 páginas de formulación cerrada sobre soberanía y sujeto. Carl Schmitt publica en Ediciones Olejnik un estudio breve y exigente.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, en la edición Tapa blanda (Bunko) de Ediciones Olejnik, en castellano. Con 94 páginas, es un volumen corto que se lee en pocas sesiones y se guarda sin ocupar apenas sitio. Al no haber Kindle ni audiolibro, quien prefiera leer en el móvil o escuchar tendrá que optar por esta edición en papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la tensión entre arquitectura estatal y posición individual desde una indagación filosófico-jurídica. El texto rehúye el comentario coyuntural y privilegia la coherencia sistemática.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y materia con Legalidad y legitimidad (Sin coleccion), de Carl Schmitt, centrado también en el orden jurídico y político. Frente a ese título, El valor Del Estado Y El Significado Del Individuo pone el foco en el Estado y en el individuo, no en la legalidad y la legitimidad.",
+      "texto": "A diferencia de Legalidad y legitimidad, más volcada en la crisis institucional, este opúsculo se concentra en el estatuto conceptual. Con Nomos de la tierra comparte el mismo autor, pero sin su escala geohistórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498361216"
+        "isbn-9788498361216",
+        "isbn-9788484446033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ec34eef2195d2a0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6a08ac75e7fc8774",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren reunir textos de Ramón del Valle-Inclán en un solo volumen de 568 páginas. No encaja con quien busque una única obra breve o una primera lectura ligera del autor.",
+      "texto": "Lectores de Valle-Inclán que siguen sus Obras completas tienen aquí el tomo 3 de 6, segundo de novelas. Reúne el ciclo carlista escrito entre 1908 y 1910 y Tirano Banderas, de 1926, clave de la novela de dictador.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, pese a sus 568 páginas, por lo que conviene apoyarlo al leer durante sesiones largas. Ese formato reduce el peso frente a una edición encuadernada rígida y facilita guardarlo junto a otros volúmenes del autor.",
+      "modulo": "encaje_documentado",
+      "texto": "La guerra carlista se narra como asunto épico de todo un pueblo, con un cuadro amplio y complejo. Después, Tirano Banderas cambia de escenario y de ambición, y abre un linaje narrativo sobre el poder dictatorial en el siglo XX.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se sitúa junto a Comedias bárbaras. Primeros dramas (Obras completas Valle-Inclán 2) (Contemporánea | Narrativa) y Luces de bohemia. Farsas y esperpentos (Obras completas Valle-Inclán 4) (Contemporánea | Narrativa) por formar parte de la misma serie de obras completas. Frente a Luces de bohemia | Divinas palabras (Contemporánea | Narrativa), que nombra dos piezas concretas, este volumen se identifica solo por su número dentro del conjunto.",
+      "texto": "Luces de bohemia. Farsas y esperpentos continúa las Obras completas con teatro, no con novela. Comedias bárbaras. Primeros dramas también es dramaturgia, mientras este volumen permite seguir la evolución narrativa hasta Tirano Banderas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466337472",
-        "isbn-9788466339766",
-        "isbn-9788466339704"
+        "isbn-9788466339704",
+        "isbn-9788466337472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26914279af6de56d",
+  "encargo": 2,
+  "fuente_hash": "2755cd5a42c56da1",
   "origen": "meta-web"
 }

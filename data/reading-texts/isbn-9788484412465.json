@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Varios autores firman Vaya semana para ser pasota! (Sin coleccion), catalogado en Romance, Juvenil y Narrativa juvenil. Montena lo publicó el 2005-01-01 con 160 páginas, una extensión corta frente a novelas juveniles de mayor recorrido. El plazo de una semana del título marca el marco temporal que el lector debe esperar.",
+      "texto": "Interesa a lectoras de 11 a 15 años que disfrutan amistad puesta a prueba por un enamoramiento compartido. Holly, Tansy, Jade y Cleo se alteran ante un extranjero guapísimo llegado a su pequeña ciudad.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena mantiene Vaya semana para ser pasota! (Sin coleccion) en tapa blanda desde el 2005-01-01. El ejemplar suma 160 páginas en castellano y se presenta Sin coleccion en el título. Tapa blanda es el único formato recogido para esta narrativa juvenil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Ponerse roja al mencionar al extranjero, pensar solo en él y tener problemas de consciencia marcan el tono entre los 11 y 15 años. El riesgo es romper una amistad hasta ahora indestructible.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una semana especial convierte a cuatro amigas del alma en rivales posibles por el mismo chico. La lectura se mueve entre sobresaltos del corazón y lealtad al grupo que se mete en líos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Si se pone junto a La bendicion del oficial del cielo 07. ED. Especial: 7, de Varios autores, este título no anuncia número de serie ni edición especial. También se separa de Untitled Sl6101, de Varios autores, porque su título sí anticipa una semana y la figura del pasota.",
+      "texto": "Dibujo técnico 1 Bachillerato RADIX es material escolar de dibujo, sin amigas ni enamoramiento. Lengua castellana y Literatura 1 Bachillerato Lengua cooficial RADIX también es manual de curso, frente a esta semana de sobresaltos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256101",
-        "isbn-9788467973198"
+        "isbn-9788421883976",
+        "isbn-9788421883860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a07e26b236da8dee",
+  "encargo": 2,
+  "fuente_hash": "58802bdd45158ea5",
   "origen": "meta-web"
 }

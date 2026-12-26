@@ -1,43 +1,39 @@
 {
   "id": "isbn-9791370204600",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El oso y yo (Naturaleza, deporte y aventura), de Alvaro Arribas Moreno, se presenta como una obra de relatos vinculada a la naturaleza y la aventura. Su título establece una relación entre una voz en primera persona y un oso, mientras que la referencia editorial incorpora también el deporte.",
+      "texto": "La fauna de Somiedo interesa a lectores de naturaleza que disfrutan de la observación de animales en libertad. Álvaro Arribas relata encuentros con osos pardos, lobos, rebecos y otras especies del monte cantábrico. Su experiencia como guía y naturalista aporta una mirada cercana a los ritmos y peligros de la vida salvaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Almuzara ofrece El oso y yo (Naturaleza, deporte y aventura) en tapa blanda y Kindle. La edición impresa de Alvaro Arribas Moreno tiene 288 páginas en castellano, mientras que Kindle proporciona la alternativa digital de esta publicación.",
+      "modulo": "encaje_documentado",
+      "texto": "Álvaro Arribas reconstruye experiencias de observación de fauna en los montes de Somiedo. Los encuentros con osas, venados, zorros y pequeños animales permiten conocer comportamientos y relaciones entre especies. La narración combina escenas concretas con una reflexión personal sobre el silencio, la paciencia y la conservación del entorno natural.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El otro Melville (Colección Clásicos de la Naturaleza), de Herman Melville, comparte con El oso y yo (Naturaleza, deporte y aventura) la presencia de la naturaleza como marco de referencia. La diferencia está en su presentación: Herman Melville figura dentro de la Colección Clásicos de la Naturaleza, mientras que Alvaro Arribas Moreno vincula expresamente su obra con un oso, el deporte y la aventura.",
+      "texto": "El otro Melville también recupera una dimensión literaria relacionada con la naturaleza y los animales, aunque parte de la trayectoria de un autor clásico. Laly Llama: El Origen - Perú introduce la geografía y la diversidad natural desde una aventura infantil. El oso y yo ofrece testimonios de observación de fauna salvaje en Somiedo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399115901"
+        "isbn-9791399115901",
+        "isbn-9786120335383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a294042db98c631",
+  "encargo": 2,
+  "fuente_hash": "5beb1578fc7060d7",
   "origen": "copilot-web"
 }

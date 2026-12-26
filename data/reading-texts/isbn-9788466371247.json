@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen la serie M. de Antonio Scurati y buscan la segunda entrega de 592 páginas en castellano. Quien quiera un libro de viajes o una novela romántica corta no encaja con esta propuesta de Penguin Bolsillo.",
+      "texto": "El segundo volumen de M. interesa a lectores que siguen la transformación del fascismo italiano en dictadura. Antonio Scurati reconstruye el periodo de 1925 a 1932, cuando Mussolini intenta concentrar el poder político en su persona mientras afronta conflictos internos, oposición parlamentaria y amenazas contra su vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Están Tapa blanda y Kindle, con 592 páginas en libro de bolsillo. La tapa blanda se maneja bien para 592 páginas de lectura continua, el Kindle aligera el traslado y permite búsqueda de nombres.",
+      "modulo": "encaje_documentado",
+      "texto": "M. 2 sigue la consolidación del poder de Mussolini después de su ascenso político. Las disputas dentro del partido, los intentos de asesinato y la relación con Hitler muestran las tensiones de un régimen que pretende controlar la vida pública italiana. El relato avanza hasta el aniversario de la marcha sobre Roma.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo figura M. 1 - El hijo del siglo (Best Seller | Ficción) del mismo autor. M. 2 - El hombre de la providencia (Best Seller | Ficción) es la segunda entrega tras esa primera.",
+      "texto": "M. 1 - El hijo del siglo narra el ascenso inicial de Mussolini y debe leerse antes de esta entrega. M. 2 - El hombre de la providencia desarrolla la consolidación del régimen entre 1925 y 1932. M. 3 - Los últimos días de Europa continúa la serie hacia las alianzas fascistas y la crisis europea.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466371254",
+        "isbn-9788420437941",
         "isbn-9788466355780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfb2fc81d7390e46",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a6983b6f0ef3394c",
+  "origen": "copilot-web"
 }

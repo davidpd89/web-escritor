@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un solo río. (Libros de autor), de Adrián Valiente, pertenece al ámbito del arte y diseño y forma parte de Libros de autor. El título establece el río como referencia temática, mientras que su pertenencia a esa colección lo sitúa entre publicaciones centradas en propuestas de autor. Su enfoque corresponde a una obra artística presentada bajo un título propio.",
+      "texto": "Fotolibro desde 16 años para quien busque una lectura visual pausada sobre territorio y cauce. Adrián Valiente enlaza el Ebro, el Jalón, el Jiloca y el Pancrudo en sentido inverso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 168 páginas de Un solo río. (Libros de autor) se presentan en tapa dura. La Fábrica Editorial publica esta edición en castellano, identificada con el ISBN 9791387960315. El volumen de Adrián Valiente forma parte de Libros de autor y utiliza una encuadernación rígida.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las tomas realizadas entre 2022 y 2024 vertebran estas 168 páginas en tapa dura de La Fábrica Editorial. Prioriza la atmósfera y la continuidad del agua frente a la cartografía convencional.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los guardianes del arte.: Conversaciones con grandes coleccionistas. (Libros de autor), de Dani Levinas, comparte con Un solo río. (Libros de autor) su pertenencia a Libros de autor y su relación con el arte. El primero anuncia conversaciones con coleccionistas como estructura y asunto central; el segundo, firmado por Adrián Valiente, toma un río como referencia temática y presenta una propuesta de autor diferente.",
+      "texto": "Elizabeth comparte el formato de libro de autor y el archivo prolongado, pero gira hacia el retrato íntimo de tres décadas. Bestiario de los Andes cambia el cauce documental por la ilustración mitológica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418934636"
+        "isbn-9789907023978",
+        "isbn-9791387960414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4840c4820750a24b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8ed7ac8d1a57e878",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, resulta apropiado para jóvenes interesados en la biología, los animales y la fotografía de naturaleza. Las composiciones visuales permiten comparar colores, texturas y estructuras de elementos tan distintos como los escarabajos, las conchas marinas y los cristales.",
+      "texto": "A partir de 9 años, lectores atraídos por la composición visual en biología hallan aquí un mosaico de cristales, hongos, conchas e insectos. Ben Hoare reúne láminas con traducción de Dulcinea Otero Piñeiro.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Antología de aves extraordinarias y Las formas de la naturaleza permiten orientar la curiosidad hacia la diversidad del mundo natural. La primera concentra su atención en las aves, mientras que la segunda amplía el campo de observación a insectos, anfibios, hongos y formaciones minerales mediante composiciones fotográficas.",
+      "modulo": "edad_y_formato",
+      "texto": "Marcado desde 9 años, DK lo edita en tapa dura de 96 páginas y 1230 g con 28,7 × 1,7 × 36,9 cm el 12 de noviembre de 2026, también en Kindle. Alcanza el puesto nº 33 en Libros infantiles de bichos y arañas el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Antología de aves extraordinarias amplía el catálogo más allá de las plumas para comparar geometrías entre reinos naturales. Con Enciclopedia del océano cambia la inmersión marina por un cruce transversal de formas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241773536"
+        "isbn-9780241773536",
+        "isbn-9788410553903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c35522e0c5982a2c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1c1b53bae1c3a6f",
+  "origen": "gemini-web"
 }

@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Liliana Muñoz firma Los umbrales en Editorial Tránsito, dentro de la narrativa contemporánea. Sus 176 páginas plantean una lectura breve de ficción actual en castellano, sin serie ni orden previo que seguir.",
+      "texto": "Los últimos años de Yoli se cuentan desde la memoria familiar y la reflexión sobre el envejecimiento. Interesa a lectores desde los 14 años que busquen una narración íntima sobre cuidados, recuerdos y vínculos entre generaciones. Liliana Muñoz combina conversaciones cotidianas, escenas de infancia y observaciones sobre el deterioro físico.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los umbrales, de Liliana Muñoz, se vende en tapa blanda de Editorial Tránsito y en Kindle. El impreso tiene 176 páginas en castellano; la opción digital reproduce ese mismo título sin encuadernación, y no hay audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La vejez de Yoli, una mujer nonagenaria, es el centro de una lectura recomendada desde los 14 años. La enfermedad, la dependencia y la proximidad de la muerte aparecen junto a escenas familiares y momentos de humor. El tratamiento es contenido y afectuoso, aunque las situaciones relacionadas con el deterioro corporal pueden afectar a lectores que hayan vivido experiencias semejantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Yoli y su entorno familiar permiten a Liliana Muñoz explorar cómo se conserva una vida mediante recuerdos y conversaciones. El relato alterna experiencias personales, observación de los cuidados y reflexión literaria. Entre Mérida y Barcelona, las visitas médicas conviven con anécdotas domésticas que muestran distintas formas de acompañar a una persona mayor.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Crónicas del gato viajero (Narrativa), de Hiro Arikawa, anuncia en su título crónicas y un gato viajero como centro. Los umbrales, de Liliana Muñoz, se presenta solo con ese título breve y 176 páginas en Editorial Tránsito.",
+      "texto": "El imposible retorno también relaciona memoria, humor y nostalgia, pero sitúa sus recuerdos en el Japón de la infancia. Ceniza comparte la atención a la proximidad de la muerte, aunque la contempla mediante la experiencia de un animal. Los umbrales adopta una perspectiva familiar y autobiográfica sobre el envejecimiento de Yoli.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788426430601"
+        "isbn-9788433952271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45ca4bd924123a3c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ca139bc288d3166a",
+  "origen": "copilot-web"
 }

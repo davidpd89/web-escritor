@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público son los lectores infantiles interesados en el fútbol internacional y el entretenimiento vinculado al Mundial. El planteamiento deportivo se aleja de los intereses de quienes buscan cuentos tradicionales o lecturas recreativas sobre otras aficiones.",
+      "texto": "A partir de 8 años, Modo carrera 5 interesa a niños que han seguido la colección y quieren dirigir una selección nacional. La entrega final sustituye la gestión de un club por la preparación de un Mundial. Permite escoger jugadores, organizar concentraciones y afrontar eliminatorias mediante partidos resueltos con dados.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 144 páginas se presentan en una edición de tapa blanda destinada al uso recreativo. La cubierta flexible permite llevar el ejemplar en la mochila y utilizarlo durante distintos momentos de tiempo libre.",
+      "modulo": "como_se_utiliza",
+      "texto": "Modo carrera 5 se juega seleccionando una plantilla nacional y tomando decisiones sobre la concentración y las ruedas de prensa. Cada encuentro del Mundial se disputa mediante tiradas de dados. El objetivo es superar las eliminatorias con el equipo creado, combinando planificación deportiva y resultados determinados por el juego.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 8 años, las 144 páginas de Modo carrera 5 contienen una simulación del Mundial de fútbol. La actividad se organiza alrededor de la selección de jugadores, las decisiones del seleccionador y los partidos con dados. Como cierre de la colección, cambia el objetivo de ascender divisiones por superar una competición internacional.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Modo carrera 3. Primera división: Crea tu club (Libros de entretenimiento) y Modo carrera 4. Champions y Liga Europa: Crea tu club (Libros de entretenimiento) comparten autor y temática deportiva con este volumen. Guillermo Aramberri distingue las propuestas por su ámbito futbolístico: la competición nacional, las competiciones europeas y el Mundial.",
+      "texto": "Modo carrera 5 continúa el sistema de Modo carrera 4, dedicado a Champions y Liga Europa. Modo carrera 4 permite crear un club y disputar competiciones europeas; Modo carrera 5 convierte al jugador en seleccionador nacional y añade decisiones sobre concentraciones y ruedas de prensa. Ambos utilizan dados para resolver los encuentros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408297437",
         "isbn-9788408302094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e3427a28ec5c301",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "626c8d6bf7a9a109",
+  "origen": "copilot-web"
 }

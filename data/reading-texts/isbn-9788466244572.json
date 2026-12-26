@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien disfruta con historias de fugas reales contadas en formato divulgativo. Con 224 páginas, se lee por casos sueltos. No encaja con quien busca ensayo teórico o ficción carcelaria.",
+      "texto": "Pensado para aficionados a relatos reales de ingenio y supervivencia bajo custodia extrema. Alberto Jiménez García reúne 224 páginas en tapa dura sobre huidas de castillos, campos y penales federales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura. Sus 224 páginas le dan cuerpo para estantería y para consulta ocasional. No hay versión en tapa blanda ni digital en los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La planificación, el riesgo y los contextos revolucionarios o carcelarios sostienen este cuarto tomo de Libsa. Combina documentación histórica con un montaje ágil de episodios cerrados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Asesinos en Serie: 1 (Criminología) por compartir autor, Alberto Jiménez García, y tono divulgativo para público interesado en hechos reales. Frente a Grandes Robos de la Historia: 3 (Criminología), que trata robos, este título se centra en fugas según indica su propio título.",
+      "texto": "Comparte el pulso de crónica de sucesos con Grandes Robos de la Historia, pero cambia el botín y el fraude por la ruptura de encierros. Frente a Asesinos en Serie, prioriza la pericia técnica sobre el perfil homicida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466242745",
-        "isbn-9788466243285"
+        "isbn-9788466243285",
+        "isbn-9788466242745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "972c55d852a1a468",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4505e48f397ad08b",
+  "origen": "gemini-web"
 }

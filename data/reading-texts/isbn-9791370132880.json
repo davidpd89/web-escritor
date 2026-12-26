@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic que buscan a Alan Moore y Dave Gibbons juntos en Archivos dc watchmen. Son 512 páginas, una extensión que pide lectura por sesiones y no una sentada breve. No encaja con público infantil ni con quien prefiera misterio o ciencia ficción en novela sin dibujo.",
+      "texto": "Quien busque la edición de Panini España con las doce entregas originales de Watchmen tiene aquí un tomo de 512 páginas con extras de archivo. Alan Moore y Dave Gibbons despliegan una historia donde Nixon sigue en el Despacho Oval tras Vietnam. Incluye entrevistas de época y un recorrido entre bambalinas por su creación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, pese a sus 512 páginas, así que conviene leerlo apoyado y guardarlo con cuidado. Para transporte diario resulta voluminoso por extensión.",
+      "modulo": "encaje_documentado",
+      "texto": "Los vigilantes ilegalizados en un Estados Unidos alterado sostienen una intriga que arranca con un asesinato. El volumen deconstruye el arquetipo heroico a partir de esa pesquisa global. Sirve a lectores interesados en cómo se levantó la obra mediante el material documental añadido.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con V de Vendetta (Edición deluxe) (Segunda Edición), de Alan Moore, por compartir autoría en cómic adulto. Se diferencia porque aquí firman Alan Moore y Dave Gibbons y el título remite a watchmen.",
+      "texto": "Frente a Archivos dc: relatos del green lantern corps, este volumen cambia la antología clásica por una trama cerrada de conspiración. Comparte con Superman: ¿Qué fue del hombre del mañana? el trabajo de Alan Moore y Dave Gibbons, pero apuesta por el revisionismo político en lugar del relato imaginario.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416796809"
+        "isbn-9791370582005",
+        "isbn-9788410330542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef4481240b58eaa7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "78050aedc626c034",
+  "origen": "gemini-web"
 }

@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casaca Roja nº 01: 1 (Ciencia ficción) es un cómic de ciencia ficción vinculado también a la fantasía y las aventuras. El título lo identifica como el n.º 01, y la obra de Geoff Johns, Bryan Hitch, Andrew Currie y Brad Anderson aparece además relacionada con la novela juvenil.",
+      "texto": "Interesa a lectores de cómic histórico con inmortalidad, sociedad secreta y encuentros con figuras célebres. Geoff Johns sigue a Simon Pure, soldado británico y granuja, desde el fallido asesinato de George Washington en Trenton en 1776, muriendo y resucitando infinidad de veces.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años marca la edad recomendada para 248 páginas en tapa dura con intento de asesinato, ritual accidental, muertes repetidas y resurrecciones. Simon se ha codeado y peleado con Benedict Arnold o Albert Einstein, y la sociedad secreta pretende usarlo para destruir Estados Unidos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Casaca Roja nº 01: 1 (Ciencia ficción) en tapa dura y también figura una versión Kindle. La edición impresa tiene 248 páginas en castellano y corresponde al trabajo de Geoff Johns, Bryan Hitch, Andrew Currie y Brad Anderson.",
+      "modulo": "encaje_documentado",
+      "texto": "Un ritual accidental tras fallar el asesinato de George Washington vuelve inmortal a un soldado británico. La pregunta es el origen de sus poderes y cómo quiere usarlos la sociedad secreta.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rook: Exodus nº 01: 1 (Ciencia ficción) comparte con Casaca Roja nº 01: 1 (Ciencia ficción) el formato de cómic, la ciencia ficción y la participación de Geoff Johns y Brad Anderson. Ambos títulos se identifican como el n.º 01, pero corresponden a obras distintas: Rook: Exodus cuenta también con Jason Fabok, mientras que Casaca Roja incluye a Bryan Hitch y Andrew Currie.",
+      "texto": "Geiger 02 continúa otra serie de Geoff Johns con Gary Frank en ciencia ficción. Casaca Roja recopila los números 1 a 7 de REDCOAT y suma material adicional de Geiger de 80 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388101533"
+        "isbn-9791387919597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0c87f6126f5c220",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "42d66746deb84b83",
+  "origen": "meta-web"
 }

@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan historias donde la fantasía comparte protagonismo con las relaciones románticas y las aventuras. Sus 640 páginas requieren mayor dedicación que una novela breve y su combinación de géneros se aleja del romance estrictamente realista.",
+      "texto": "Las Islas Perdidas de Orelia sirven de escenario a un romantasy autoconclusivo para lectores juveniles. Iduna descubre que una profecía la sitúa frente al heredero de Krissand, mientras Enok, un Cambiapieles condenado, debe acabar con ella para salvar su propia vida.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El mar de los Ocultos desarrolla una disputa por el poder después de la muerte del gobernante de Krissand. Las Escrituras Sagradas señalan a Iduna como posible sucesora, pero Enok recibe una misión que amenaza su vida. La intriga combina profecía, persecución y conflictos entre linajes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Pertenece a una colección especial de ediciones limitadas publicada por Booket en formato de bolsillo. El volumen contiene 640 páginas en castellano y se presenta con encuadernación en tapa blanda.",
+      "texto": "El mar de los Ocultos se presenta en una edición limitada de Booket, dentro de la colección especial. Reúne una historia autoconclusiva de 640 páginas ambientada en las Islas Perdidas de Orelia, posterior a La tierra de los Dorados. La trama puede leerse de forma independiente.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda combina las dimensiones habituales del libro de bolsillo con una extensión de 640 páginas. Su encuadernación facilita el transporte durante una lectura prolongada, aunque el número de páginas supone un volumen considerable.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tierra de los Dorados (Literatura fantástica) comparte la autoría de Hermanas Greemwood y el componente fantástico. Frente a esa coincidencia de género y autoría, esta obra reúne también elementos románticos y de aventuras dentro de una edición de bolsillo.",
+      "texto": "La tierra de los Dorados comparte la fantasía romántica y las relaciones con seres poderosos, pero gira alrededor de una prueba mortal y una rebelión. El mar de los Ocultos traslada el conflicto a una sucesión política en las Islas Perdidas de Orelia y puede leerse de forma independiente.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408319634"
@@ -49,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70594f31b4336591",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0aa5d5bffbefd6a2",
+  "origen": "copilot-web"
 }

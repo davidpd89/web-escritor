@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Furia lleva el n.º 3 de Crónicas vampíricas en su título, para quien ya ha pasado por las entregas anteriores. L. J. Smith lo ubica entre fantasía, romance, terror y novela juvenil.",
+      "texto": "El tercer volumen de Crónicas Vampíricas interesa a lectores que disfrutan del componente sobrenatural de la serie. La transformación de Elena y la aparición de una fuerza hostil desplazan parte de la atención hacia los peligros compartidos por los protagonistas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en libro de bolsillo de Booket corresponden a Furia, junto a Kindle y audiolibro. L. J. Smith no tiene tapa dura entre los formatos disponibles de esta tercera entrega.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los animales sometidos a una influencia asesina y las dificultades de Elena para dominar sus nuevos impulsos aportan contenido inquietante. La lectura está recomendada desde los 14 años, con situaciones de violencia sobrenatural y amenazas que afectan al conjunto de la población.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Elena afronta una nueva condición mientras sus sentimientos hacia los hermanos Salvatore siguen divididos. La aparición de fuerzas oscuras capaces de controlar a los animales convierte el conflicto sentimental en una lucha compartida contra un enemigo común.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Invocación (Crónicas Vampíricas, 4): Edición limitada a precio especial (Colección Especial) sigue a Furia en la numeración de la serie. L. J. Smith continúa Crónicas vampíricas desde Furia, n.º 3 según su título, hacia Invocación en Colección Especial.",
+      "texto": "Conflicto ocupa el lugar inmediatamente anterior a Furia, e Invocación continúa la saga después de este volumen. La tercera entrega destaca por el cambio experimentado por Elena y por la necesidad de que los protagonistas colaboren frente a una amenaza sobrenatural compartida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788408316374",
         "isbn-9788408319788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24849d8f167563a3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dea62d5f2eb80223",
+  "origen": "chatgpt-web"
 }

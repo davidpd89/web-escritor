@@ -4,15 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El encargo de Nochebuena de un sastre interesa a niños que disfrutan de cuentos ilustrados sobre cooperación y pequeños animales. Beatrix Potter presenta a un artesano que necesita terminar un trabajo especialmente difícil. La intervención de unos ratones habilidosos convierte el problema en una historia de ayuda inesperada.",
+      "texto": "Los niños desde los 6 años aficionados a los cuentos de animales encontrarán una historia de ayuda mutua ambientada en Nochebuena. Un sastre de Gloucester recibe un encargo que no consigue resolver por sí solo. La intervención de unos ratones introduce el elemento fantástico en una situación de trabajo artesanal.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El sastre de Gloucester contiene 64 páginas y está recomendado desde los 6 años. Es un cuento ilustrado de Beatrix Potter sobre un encargo de Nochebuena y la ayuda inesperada de unos ratones. Esta edición en tapa dura incorpora la traducción de Julia Viejo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "traduccion",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento de Los dos ratoncitos malvados también utiliza ratones como protagonistas, pero desarrolla una travesura dentro de una casa de muñecas. El sastre de Gloucester presenta a estos animales como ayudantes de un artesano ante un compromiso navideño. El cuento de Jeremías Pescador comparte el humor y la presencia de animales en una aventura breve.",
+      "texto": "El cuento de Jeremías Pescador comparte el humor y los animales humanizados de Beatrix Potter, pero desarrolla una excursión de pesca que se complica. El cuento de Los dos ratoncitos malvados pertenece a la misma tradición ilustrada. El sastre de Gloucester sitúa la colaboración de los ratones en un taller durante los preparativos navideños.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f3211a56bf2c70f1",
+  "fuente_hash": "4a1e52084f110926",
   "origen": "copilot-web"
 }

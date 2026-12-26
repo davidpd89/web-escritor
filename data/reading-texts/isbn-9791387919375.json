@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga de narrativa contemporánea que siguen la serie y llegan a su tercer volumen. Quien busque una historia cerrada en un solo tomo o una lectura de aventuras encontrará aquí otro registro.",
+      "texto": "El tercer tomo encaja a quien sigue a Akari, Kanoko y Jin con sus tres gatos. Ami Uozumi mueve ahora la cita de Akari con Nagahama, editor conocido en la librería.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se prestan a la lectura tranquila en papel y a guardar la colección en orden. En Kindle se lleva entero en el móvil y conviene a quien lee manga en pantalla sin acumular tomos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación es de 14 años, pese a protagonistas de más de 30 y 40 años. El contenido delicado es leve: dudas amorosas, una cita y algo inesperado que Akari descubre.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres compañeros de piso, sin ser familia ni amantes, comparten días con Mikazuki, Fû y Gii. Sus amoríos avanzan como la luna creciente, sin cerrar todavía hacia el plenilunio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vidas en Luna creciente nº 02/04: 2 (Manga Josei) es el tomo anterior de la misma autora y la lectura previa natural para este tercer volumen. Vidas en Luna creciente nº 04/04: 4 (Manga Josei) cierra la serie, así que este nº 03/04 queda en medio del recorrido completo de Ami Uozumi.",
+      "texto": "Vidas en Luna creciente nº 04/04 cierra la convivencia de los tres compañeros y sus gatos. Este tercer volumen deja la cita de Akari en un descubrimiento inesperado, aún sin desenlace.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387918231",
         "isbn-9791387920524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31fee841c657821f",
+  "encargo": 2,
+  "fuente_hash": "3e002452b78df8f6",
   "origen": "meta-web"
 }

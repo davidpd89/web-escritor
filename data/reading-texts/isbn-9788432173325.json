@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quo Vadis? (Clásicos para jóvenes), de Henryk Sienkiewicz, se presenta como una novela histórica destinada al público juvenil. La edición pertenece a Clásicos para jóvenes, una identificación que sitúa esta versión dentro de la lectura de clásicos para ese público. Ediciones Rialp publica el título en castellano.",
+      "texto": "La Roma de Nerón sirve de escenario a esta novela histórica sobre el amor entre Marco Vinicio y Ligia. Recomendada de 12 a 16 años, interesa a lectores juveniles de clásicos con conflictos políticos y religiosos. La relación entre un oficial romano y una joven cristiana enfrenta el poder imperial con una forma de vida distinta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Quo Vadis? (Clásicos para jóvenes) se ofrece en tapa blanda y Kindle. La edición impresa de Ediciones Rialp tiene 274 páginas en castellano y corresponde al ISBN 9788432173325. Kindle permite acceder digitalmente a esta versión de la obra de Henryk Sienkiewicz.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja recomendada es de 12 a 16 años y la edición tiene 274 páginas. La historia transcurre bajo el gobierno de Nerón, descrito como un emperador cruel, y presenta una relación amorosa condicionada por la posición de una joven rehén. El contexto incluye abuso de poder, desigualdad y tensiones religiosas que pueden requerir cierta madurez lectora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Marco Vinicio pertenece al entorno militar de una Roma gobernada por Nerón y se enamora de Ligia, una rehén cristiana. La diferencia entre sus posiciones sociales y religiosas sostiene el conflicto sentimental. La novela utiliza la corte imperial y sus contradicciones morales para relacionar una historia personal con el poder político del siglo I.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Horóscopo también desarrolla una trama histórica entre personajes vinculados a las clases privilegiadas, aunque se ambienta en la Francia del siglo XVIII. El juicio del agua comparte la presencia de una sociedad marcada por injusticias y creencias religiosas. Quo Vadis? sitúa esos conflictos en la Roma de Nerón y los relaciona con el cristianismo primitivo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021255839",
+        "isbn-9788425376597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9a3e654c9543c3b",
+  "encargo": 2,
+  "fuente_hash": "74b0d8357225b9a3",
   "origen": "copilot-web"
 }

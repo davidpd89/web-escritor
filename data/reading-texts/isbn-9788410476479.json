@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las locas que no lo eran: 131 (Ensayo), de Carmen V. Valiña, cruza ensayo, historia y ciencia en 128 páginas. El título cuestiona la etiqueta de locas y el n.º 131 lo identifica dentro de Ensayo. Quien busque historia con enfoque de ensayo tiene aquí esa combinación concreta.",
+      "texto": "Investigación de archivo para lectores de historia social y de la medicina interesados en reclusiones arbitrarias. Carmen V. Valiña reúne 128 páginas en Pepitas de calabaza, nº 39 en Psiquiatría el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pepitas de calabaza edita Las locas que no lo eran: 131 (Ensayo), de Carmen V. Valiña, en tapa blanda de 128 páginas. Es una edición en castellano del 2026-05-13, identificada como el n.º 131 dentro de Ensayo. Los formatos disponibles se reducen al impreso, sin Kindle ni audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Rescata cartas e informes del Manicomio de Conxo para devolver voz a mujeres internadas por transgredir normas sociales. El enfoque es de reparación documental frente al diagnóstico clínico.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El género en público: Historias, mujeres, biologías (Serie General Universitaria), de María Jesús Santesmases, cruza historias, mujeres y biologías. Carmen V. Valiña concentra el foco en las locas que no lo eran, con una pregunta más cerrada.",
+      "texto": "A diferencia de Breve viaje por la España de las brujas, articulada como ruta y ensayo antropológico, este texto se ancla en expedientes asilares. Con Calavera comparte la mirada cultural, pero centra el foco en el encierro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387639495"
+        "isbn-9788412536591",
+        "isbn-9788434441187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c0d356149aff29f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bb166b0ef72ddb8b",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kalambu 2 - Segunda partida (Siete Pruebas), de Bruno Puelles, encaja con lectores infantiles que ya conocen la primera partida y quieren seguir la serie. Sus 232 páginas piden lecturas seguidas. No encaja con quien no ha leído la primera entrega o busca una novela para adultos.",
+      "texto": "Para lectores de 9 a 12 años que disfrutaron de la primera aventura de Kalambu y buscan nuevos desafíos fantásticos. Esta continuación concede mayor importancia a la cooperación entre jugadores, especialmente ante la incorporación de una participante mucho más pequeña.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El funcionamiento del juego pertenece a la trama narrativa: los participantes deben afrontar una nueva partida y colaborar para sobrevivir. El hallazgo del pokepet de Gato desencadena el regreso al escenario fantástico y modifica las prioridades de quienes ya conocen sus peligros.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 232 páginas aguantan mejor la relectura y el uso frecuente. En Kindle, la novela completa se lleva en el móvil sin peso. La tapa dura conviene para regalar y guardar en la estantería.",
+      "modulo": "edad_y_formato",
+      "texto": "La segunda entrega tiene 232 páginas y está recomendada para la franja de 9 a 12 años. Su argumento incorpora amenazas contra los participantes del juego, incluida una niña de casi seis años, por lo que presenta situaciones de peligro y suspense dentro de la fantasía infantil.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kalambu. Primera partida: Primera Partida (Siete Pruebas) comparte autoría con Bruno Puelles y la serie Siete Pruebas. Kalambu 2 - Segunda partida (Siete Pruebas) es la segunda partida, mientras que el otro título es la primera. Ambos ofrecen fantasía y aventuras infantiles, pero con episodios distintos.",
+      "texto": "Kalambu. Primera partida presenta la experiencia inicial de los jugadores en el escenario fantástico al que regresan en esta continuación. Segunda partida recupera ese peligro compartido, pero introduce la necesidad de proteger a Mochi y convierte la colaboración en una prioridad frente a la competición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419688200"
@@ -37,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49c63ca38b29aaac",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2a007f87ec96f5a8",
+  "origen": "chatgpt-web"
 }

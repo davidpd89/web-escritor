@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga y romance que siguen la serie, pues el título lo identifica como el n.º 3 de 3. Quien no haya leído los volúmenes anteriores empezaría por el cierre numerado de la serie.",
+      "texto": "Interesa a lectoras desde 14 años que cierran la trilogía de Aoi y Ryota. An Momose los muestra ya pareja y conviviendo, pero con menos tiempo al empezar a trabajar y soledad callada.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No puedo ser solo tu amigo nº 03/03: 3 (Manga Boys Love), de An Momose, consta únicamente en tapa blanda en la edición en castellano de Planeta Cómic. Sus 178 páginas cierran la serie en tomo impreso de manga de romance, para leer las viñetas en papel y guardarlo junto a los volúmenes anteriores. Al no constar Kindle ni audiolibro, no hay opción para terminarla en el móvil o escucharla. Como volumen fino, se lleva en una bolsa sin el peso de una novela larga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 14 años como edad recomendada, el contenido delicado es romance, convivencia y dificultad para decir que uno se siente solo. No manda el escándalo, sino el desgaste de callar para no molestar a la pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es tomo de cierre sobre vida adulta compartida tras confesión y aceptación de las madres. El conflicto pasa del enamoramiento a horarios laborales, esfuerzo de Ryota y sinceridad pendiente de Aoi.",
+      "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es No puedo ser solo tu amigo nº 02/03: 2 (Manga Boys Love), también de An Momose. Comparten serie, autoría y extensión; este volumen es el que el título identifica como el n.º 3.",
+      "texto": "No puedo ser solo tu amigo nº 02/03 todavía gira en torno a buscar trabajo y ser pillados besándose. Este tercero estabiliza la convivencia y pregunta cómo cuidar el vínculo cuando falta tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788411619059"
@@ -39,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a12f9a229b72f5d5",
+  "encargo": 2,
+  "fuente_hash": "88c12a3a5dd12734",
   "origen": "meta-web"
 }

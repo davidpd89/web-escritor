@@ -1,48 +1,37 @@
 {
   "id": "isbn-9791370117405",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien necesite un manual práctico sobre el IRPF actualizado al año 2026 encuentra aquí una obra de consulta técnica editada por Editorial Colex S.L. Sus 1022 páginas en castellano cubren esta rama fiscal dentro del área del derecho.",
+      "texto": "Asesores fiscales que preparan el IRPF 2026 en comunidades de régimen común tienen una obra práctica de 1022 páginas. Elementos del impuesto, rentas y bases se estudian antes de llegar a cuotas y deducciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 1022 páginas en castellano dedicadas al IRPF de 2026, el único formato registrado es la tapa blanda bajo el sello Colex. La ficha de Editorial Colex S.L. asocia esta tirada al ISBN 9791370117405, sin alternativa digital ni en tapa dura. No hay edición más ligera en el catálogo, de modo que la consulta recae por completo en ese tomo impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Rentas, bases, cuotas, deducciones y gestión ordenan el estudio del impuesto. El enfoque práctico y el límite al régimen común dejan fuera los regímenes forales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la misma colección de Editorial Colex S.L. para 2026, Vademecum | IRPF: Vademecum práctico IRPF 2026 se ocupa de materia tributaria, mientras que Vademecum | LABORAL: Vademecum práctico laboral 2026 atiende a la normativa de trabajo. Respecto a Vademecum | FAMILIA: Vademecum práctico Familia 2026, el cambio de ámbito lleva del derecho fiscal al derecho civil familiar.",
+      "texto": "Vademecum | LABORAL aplica el formato práctico 2026 a contrato, despido, jornada y salario. Vademecum | IRPF traslada esa consulta por bloques a rentas, deducciones y gestión del impuesto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370118747",
         "isbn-9791370117467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c666174b42814ba9",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6a79c5e96178e8c3",
+  "origen": "meta-web"
 }

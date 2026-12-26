@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Northranger, de Rey Terciero, es una novela gráfica de romance juvenil. Su propuesta combina una historia romántica con narración gráfica, por lo que el componente visual forma parte de la lectura. Hachette publica la obra en castellano dentro de su oferta de cómic juvenil.",
+      "texto": "Los aficionados adolescentes al romance gráfico encontrarán una reinterpretación contemporánea de La abadía de Northanger. El escenario rural y la relación entre Cade y Henry permiten explorar los primeros sentimientos amorosos mediante situaciones de convivencia, humor e incertidumbre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La presión social sobre la orientación afectiva constituye un conflicto importante en esta historia recomendada desde los 14 años. Los desacuerdos relacionados con las expectativas familiares y religiosas pueden resultar especialmente cercanos a adolescentes preocupados por el rechazo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Northranger puede elegirse en tapa blanda o Kindle. La edición impresa de Hachette tiene 240 páginas, mientras que Kindle ofrece la alternativa digital de esta novela gráfica de Rey Terciero. La extensión indicada corresponde a la versión en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "El trabajo estival en un rancho texano crea las circunstancias para que dos jóvenes establezcan una relación de confianza. Las obligaciones cotidianas y el contacto con los caballos acompañan un conflicto sentimental donde expresar los propios afectos implica asumir riesgos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta, Savanna Ganucheau, comparte con Northranger la narración gráfica dirigida al público juvenil. La diferencia está en su presentación: Bloom nº 01 (Cómic infantil juvenil) se identifica como una entrega numerada, mientras que Northranger se presenta como una obra de romance juvenil sin numeración en el título.",
+      "texto": "Conviértete en mi estrella comparte la reinterpretación de una historia clásica desde la perspectiva de personajes que necesitan afirmar su identidad. Northranger traslada esa búsqueda a un romance de verano condicionado por las expectativas sociales de una comunidad rural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788413426129"
+        "isbn-9791387664985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9592dc59e3ff35d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ecf433c95d5ac831",
+  "origen": "chatgpt-web"
 }

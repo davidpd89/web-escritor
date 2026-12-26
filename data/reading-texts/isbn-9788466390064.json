@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de novela histórica interesados en el poder y la política como materias narrativas. La extensión de 744 páginas y la numeración del volumen encajan menos con quienes buscan una lectura histórica breve o desean empezar por el primer título de la serie.",
+      "texto": "La cuarta entrega de M. interesa a lectores de novela histórica que siguen el ascenso y la caída del fascismo italiano. Antonio Scurati reconstruye la decisión de Mussolini de entrar en la Segunda Guerra Mundial y las consecuencias militares y políticas de su alianza con Hitler.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta las 744 páginas en una edición de bolsillo con encuadernación flexible, pensada para quienes desean conservar el ejemplar físico en un formato compacto. Kindle evita transportar un volumen de esa extensión y permite adaptar la presentación del texto durante sesiones prolongadas de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "M. 4 parte de la invasión alemana de Polonia en septiembre de 1939 y sigue el cambio de posición de Mussolini. La presión de los dirigentes fascistas y la confianza en una victoria rápida lo llevan a intervenir en la guerra. La narración examina las consecuencias de esa decisión para Italia.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "M. 2 - El hombre de la providencia (Best Seller | Ficción) y M. 3 - Los últimos días de Europa (Best Seller | Ficción) comparten autoría con este volumen de Antonio Scurati. Los títulos distinguen las entregas por su numeración, mientras que el presente libro se identifica como el n.º 4.",
+      "texto": "M. 3 - Los últimos días de Europa precede a esta etapa de la serie histórica. M. 4 - La hora del destino se concentra en la entrada de Italia en la Segunda Guerra Mundial y las decisiones de Mussolini. M. 1 - El hijo del siglo reconstruye el comienzo de su trayectoria hacia el poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466371247",
-        "isbn-9788466371254"
+        "isbn-9788466371254",
+        "isbn-9788466355780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "941a3c47eb9bdd91",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2f9c3b3c37c08873",
+  "origen": "copilot-web"
 }

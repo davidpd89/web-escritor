@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Once 9. La jugadora que invocaba la tormenta encaja con lectores infantiles a los que gustan las aventuras con fútbol y toques de fantasía. El título lo identifica como el n.º 9, por lo que quien no conozca la serie llegará a un equipo y a unas tramas ya en curso.",
+      "texto": "Para lectores desde los 9 años que disfrutan descubriendo leyendas y costumbres de otros lugares mediante aventuras fantásticas. La novena entrega de Los Once incorpora una celebración del Ramadán y una expedición nocturna por las montañas del Rif.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 352 páginas y cómodo para leer en casa o llevar a entrenamientos y viajes. Su tamaño lo hace fácil de guardar en la mochila sin ocupar demasiado.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 352 páginas, disponibles en tapa blanda y Kindle, están dirigidas a niños desde los 9 años. La misión que debe resolverse antes del amanecer proporciona un objetivo narrativo concreto que facilita mantener el interés durante una lectura relativamente extensa.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con Los Once 10. El brazalete dorado, comparte autores, equipo y mezcla de aventuras y fantasía. Este noveno volumen presenta a una jugadora ligada a la tormenta, mientras el décimo continúa la serie con otro objeto y otro reto.",
+      "texto": "El brazalete dorado mantiene el vínculo con el torneo de Tarifa e introduce un objeto relacionado con una figura histórica. La jugadora que invocaba la tormenta concede mayor protagonismo a las leyendas del Rif y a una maldición que amenaza con extenderse por el mundo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408311072"
@@ -33,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80e08e59a3e7efd5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a4da8ce22f504186",
+  "origen": "chatgpt-web"
 }

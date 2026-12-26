@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance en formato cómic que quieren empezar una serie desde el principio. El título lo identifica como el n.º 01; quien prefiera una historia cerrada en un solo volumen tendrá que asumir la continuidad posterior.",
+      "texto": "El comienzo de este manhwa atraerá a lectores de romances palaciegos basados en secretos y engaños. La prohibición matrimonial decretada tras la muerte de una esposa y la aparición de una mujer que finge comunicarse con los difuntos establecen el conflicto inicial.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 320 páginas que se leen como un volumen grueso pero flexible. Es la opción para llevarlo en la mochila o guardarlo junto a los números siguientes de la serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de lectura comienza a los 14 años. Entre los elementos que pueden requerir sensibilidad se encuentran el duelo por la pérdida de la pareja, las restricciones matrimoniales impuestas desde el poder y el engaño relacionado con la comunicación espiritual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia transcurre en la corte de Joseon, donde una prohibición matrimonial altera la vida de sus habitantes. Ye Sorang sostiene una mentira sobre sus facultades espirituales y queda obligada a mantenerla ante el monarca, convirtiendo el engaño en el motor de la intriga.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a The Forbidden Marriage nº 02: 2 (Manhwa) en título, formato y continuidad numerada. A Business Proposal nº 08: 8 (Manhwa) también es manhwa, pero cambia de autoría y ya va por el n.º 08.",
+      "texto": "The Forbidden Marriage nº 02 prolonga las complicaciones sentimentales y palaciegas de Sorang. The Forbidden Marriage nº 04 desplaza la tensión hacia las consecuencias de sus engaños, mientras que este primer volumen establece las circunstancias que la obligan a fingir poderes espirituales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387919566",
-        "isbn-9791387781552"
+        "isbn-9791388101472",
+        "isbn-9791387919566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "984fd0cfa68db0cb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b6f5a02d413f5296",
+  "origen": "chatgpt-web"
 }

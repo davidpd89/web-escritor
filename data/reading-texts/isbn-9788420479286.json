@@ -4,20 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quienes siguen la narrativa criminal de Santiago Díaz, el título El amo (Jotadé 2) lo identifica como el n.º 2. Combina la novela negra con el misterio dentro de la narrativa contemporánea del autor.",
+      "texto": "El amo es la segunda entrega de Jotadé y continúa los casos del subinspector Cortés. Interesa a lectores de novela negra policial con investigaciones prolongadas y conflictos personales. La aparición de una adolescente asesinada después de dar a luz conduce a una serie de secuestros que llevan más de veinte años sin resolverse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El hallazgo de una joven desaparecida años atrás revela un patrón de secuestros y asesinatos relacionados con la maternidad. Iván Moreno y Jotadé Cortés investigan mientras este último afronta problemas con Lola y trata de ayudar a Lucía. La desaparición de otra adolescente acerca el caso al entorno personal del subinspector.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jotadé (Jotadé 1) es la lectura más directamente relacionada por la numeración que figura en ambos títulos. Los dos volúmenes pertenecen a la misma secuencia narrativa de Santiago Díaz, con El amo (Jotadé 2) situado después de Jotadé (Jotadé 1).",
+      "texto": "El amo comparte con Jotadé (Jotadé 1) el protagonismo del subinspector Cortés y las investigaciones criminales en Madrid. Jotadé (Jotadé 1) comienza con dos hombres destripados y arrojados desde un puente de la M30, en un posible ajuste de cuentas entre clanes. El amo desarrolla una investigación sobre adolescentes secuestradas y asesinadas después de dar a luz, con conexiones personales para el subinspector.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -27,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca5dc52750ab43c6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "49e67aaf016803eb",
+  "origen": "copilot-web"
 }

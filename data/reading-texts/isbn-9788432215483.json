@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Rosa Montero y busca La ridícula idea de no volver a verte (Biblioteca Breve), de 240 páginas. No encaja con quien busque novela de ficción extensa, sino un texto ligado a biografía y ensayo.",
+      "texto": "Interesa a quien busca duelo sin solemnidad, entre Marie Curie y memoria personal. Rosa Montero lee el diario que Curie empezó al morir su esposo y lo incluye al final del libro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda en los formatos disponibles. La edición en castellano en tapa blanda permite lectura cómoda y subrayado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sexo, buena muerte, ciencia e ignorancia, relaciones entre hombres y mujeres y literatura salvadora se cruzan con fotos y anécdotas. El enfoque es íntimo y burlón, a medio camino entre recuerdo propio y época compartida.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misma autora que El peligro de estar cuerda (Novela). La ridícula idea de no volver a verte (Biblioteca Breve) parte de una reflexión personal ligada a la memoria, mientras El peligro de estar cuerda (Novela) explora la relación entre creatividad y mente.",
+      "texto": "El peligro de estar cuerda defiende el valor de ser diferente desde otro ensayo personal. Cuentos verdaderos reúne crónicas de El País sobre Atocha y la Transición; aquí el centro es Curie, viudez y ganas de vivir.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251252"
+        "isbn-9788432251252",
+        "isbn-9788466378437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff77f85b8256b6c8",
+  "encargo": 2,
+  "fuente_hash": "6eb95b2df90c4d89",
   "origen": "meta-web"
 }

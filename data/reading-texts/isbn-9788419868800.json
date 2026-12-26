@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los jóvenes aficionados al universo de Harry Potter encuentran una guía interactiva centrada en los encantamientos y los enfrentamientos mágicos. Entre sus actividades figura la recreación del duelo entre Harry y Draco.",
+      "texto": "A partir de 7 años, gusta a niños que prefieren jugar a duelos antes que leer una novela larga. Trae dos varitas con sensor y hechizos como Desmaius y Expelliarmus para practicar movimientos en pareja.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Las dos varitas incluidas incorporan sensores que detectan el movimiento y reproducen hasta cinco efectos sonoros. El lector puede practicar los gestos de hechizos como DESMAIUS y EXPELLIARMUS, mientras los sonidos se suceden de manera aleatoria.",
+      "texto": "Se usa agitando las dos varitas incluidas, que emiten hasta cinco efectos de sonido de forma aleatoria. La guía enseña movimientos y permite recrear Harry contra Draco o al Ejército de Dumbledore en el Departamento de Misterios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Son 40 páginas en tapa dura, pensadas para sesiones cortas de juego desde los 7 años. El peso está en las varitas con sensor y en los sonidos, no en una lectura continuada de principio a fin.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El libro de hechizos y pociones (libro oficial) (Harry Potter): Con una varita luminosa para leer la tinta invisible también incorpora un accesorio mágico que interviene en la lectura. Su varita permite revelar mensajes ocultos, mientras que este volumen utiliza accesorios sonoros para simular combates.",
+      "texto": "El libro de hechizos y pociones también es interactivo, pero con una varita luminosa para tinta invisible y retos sobre Hogwarts. Duelo con varitas cambia la búsqueda de notas por enfrentamiento sonoro entre dos jugadores.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fe188eb34b8aafd",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3602bd6ef3a2de04",
+  "origen": "meta-web"
 }

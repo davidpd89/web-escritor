@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marrakech y un tren nocturno dan título a la novela de Dinah Jefferies, Tren nocturno a Marrakech: 338 (HQN). Quien busca misterio con un desplazamiento nocturno como marco nominal encuentra aquí ese planteamiento en 416 páginas.",
+      "texto": "Dirigida a seguidores del drama histórico con enigma genealógico y atmósfera exótica de mediados de siglo. Dinah Jefferies trenza en 416 páginas el viaje de Vicky Baudin y Clemence Petier, traducido por Sonia Figueroa Martínez. Pide atención a las lealtades ocultas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "416 páginas en tapa blanda forman el Tren nocturno a Marrakech: 338 (HQN) de Dinah Jefferies que Harlequin Ibérica publicó el 10 de junio de 2026. La ficha en castellano, ISBN 9791370172053, no registra Kindle ni audiolibro como alternativas a ese impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Un trayecto nocturno hacia Marrakech reúne a una nieta en busca de su origen con una abuela atrincherada en una kasbah del Atlas. El conflicto estalla cuando un asesinato amenaza con sacar a la luz el pasado de Clemence.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hasta que tu muerte nos separe (Tapa negra), de Peter Swanson, comparte el misterio, aunque su título remite a la muerte y no a un viaje. Tren nocturno a Marrakech: 338 (HQN) se distingue por situar Marrakech y el tren nocturno en primer plano.",
+      "texto": "Con El espía de Gibraltar comparte el cruce entre memoria histórica y sospecha, pero aquí el motor es un secreto de familia en Marruecos. Frente a Las claves secretas del cosmos, deja de lado la arqueología especulativa por el melodrama de intriga.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370202361"
+        "isbn-9788425374425",
+        "isbn-9791387575472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a74aa0e7538b0c1f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7851c614f38f423b",
+  "origen": "gemini-web"
 }

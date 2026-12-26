@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joshilyn Jackson sitúa a las mujeres en el centro de una novela de 384 páginas clasificada en familia y crianza y narrativa contemporánea. El título anuncia un corazón indómito, de modo que el conflicto se plantea desde ese carácter atribuido a sus protagonistas.",
+      "texto": "Lectoras de saga familiar con secretos de abuelas vuelven con Leia a la casa de infancia. Debe anunciar maternidad en solitario ante Rachel y Birchie, referente tradicional de la comunidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Joshilyn Jackson publica con Newton Compton Editores en tapa dura y en castellano. Son 384 páginas, con fecha editorial del 13 de abril de 2026, y no figuran tapa blanda ni Kindle. Quien quiera leerla en digital no encuentra esa opción entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Birchie y Wattie comparten casa victoriana, miradas cómplices y verdades enterradas durante décadas. Revelarlas puede cambiar destino familiar e imagen que Leia tiene de sí misma.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando la abuela bailaba bajo la lluvia cruza tres generaciones, amor prohibido en guerra y secreto desde 1945. El corazón indómito de las mujeres concentra el pasado en Birchie, Wattie y el regreso de Leia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423371570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a1ff086d4c0c09d",
+  "encargo": 2,
+  "fuente_hash": "f55a74b0e1351d1a",
   "origen": "meta-web"
 }

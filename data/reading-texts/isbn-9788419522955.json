@@ -4,18 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El inicio de Herederos está pensado para jóvenes aficionados a las aventuras fantásticas protagonizadas por equipos de héroes. El regreso de Mordred obliga a reunir adolescentes con habilidades diferentes, cuya capacidad para colaborar resulta tan importante como sus poderes individuales.",
+      "texto": "Entre los 9 y los 12 años, constituye una puerta de entrada al universo Amanda Black para aficionados a los equipos de héroes. Al inaugurar una serie con nuevos protagonistas, permite descubrir una aventura donde las habilidades individuales deben complementarse mediante la cooperación.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La película maldita y El legado de los héroes desarrollan misiones peligrosas dentro del universo Amanda Black. La primera sigue a Amanda durante una investigación en Hollywood, mientras que la segunda introduce un reparto colectivo de protagonistas y recupera personajes de la tradición artúrica.",
+      "modulo": "edad_y_formato",
+      "texto": "Dirigido a lectores de 9 a 12 años, reúne 208 páginas con dibujos interiores en blanco y negro de David G. Forés. Puede leerse en tapa dura o Kindle y también escucharse en audiolibro, según las preferencias de lectura del público infantil.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "otros_papeles",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 10 - La película maldita comparte el universo narrativo y el componente de misterio, pero sitúa a su protagonista en un rodaje de Hollywood. El legado de los héroes inicia una aventura colectiva centrada en reunir a varios adolescentes y encontrar un líder para el equipo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419910547"
@@ -25,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c399cbace283e869",
+  "fuente_hash": "190f0d47a6e257fc",
   "origen": "chatgpt-web"
 }

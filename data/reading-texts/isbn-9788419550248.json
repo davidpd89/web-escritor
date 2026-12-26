@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "320 páginas de fantasía firma K-Ming Chang en Bestiario: 20 (centellas), publicado por Aristas Martínez. El 20 y centellas lo colocan dentro de una colección numerada, dato útil si se busca ese volumen concreto y no otro de la serie.",
+      "texto": "El debut novelístico de K-Ming Chang puede interesar a lectores de narrativa contemporánea que buscan componentes familiares y mitológicos. Traducida por Javier Calvo Perales, la obra reúne intereses propios de la ficción social y de las historias relacionadas con distintas generaciones.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "mas_vendidos_amazon",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aristas Martínez lo edita en tapa blanda de 320 páginas. Es el único formato registrado para Bestiario: 20 (centellas).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Bestiario está recomendado para lectores a partir de los 16 años. Esta primera novela de K-Ming Chang se inscribe en la narrativa familiar y social, con una vertiente mitológica que amplía sus posibles intereses literarios más allá de la ficción realista.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los componentes familiares, sociales y mitológicos coinciden en esta primera novela de una autora que también cultiva la poesía. Esa combinación sitúa la lectura entre diferentes tradiciones narrativas, aunque no se conocen detalles suficientes para precisar su conflicto central.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Horrores invisibles: 13 (centellas), de Gertrude Barrows, comparte centellas con Bestiario: 20 (centellas). Se diferencian en el número de colección y en la imagen del título: horrores invisibles frente a bestiario.",
+      "texto": "El detective que tenía mariposas en el estómago ofrece una historia de acción con un marcado componente surrealista. Bestiario puede interesar igualmente a quienes buscan narrativa alejada del realismo estricto, aunque su orientación temática se sitúa en las relaciones familiares, la ficción social y la mitología.",
       "evidencias": [
         "afines_catalogo",
+        "genero_amazon",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788419550187"
+        "isbn-9788494756542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc753f62fb21c1ca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc05e54da1f79bd9",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "160 páginas de narrativa contemporánea forman Helena de nada: 5 (Oscilaciones), de Makenna Goodman, en Mutatis Mutandis Editorial. El título lo identifica como el n.º 5 de Oscilaciones y pone a Helena, de nada, como centro nominal de una novela breve.",
+      "texto": "Una casa idílica en mitad del campo y su antigua propietaria, Helena, atrapan a un profesor caído en desgracia. Desde los 18 años, la visita inmobiliaria se vuelve oferta de una vida pegada a la tierra.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mutatis Mutandis Editorial edita Helena de nada: 5 (Oscilaciones), de Makenna Goodman, en Tapa blanda de 160 páginas, en castellano, el 11 de marzo de 2026. No hay Kindle ni audiolibro para este n.º 5 de Oscilaciones.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación adulta, desde los 18 años, acompaña una noche en la que el precio de la casa se revela extraño. Helena impregna cada rincón a través de historias contadas por la agente inmobiliaria.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Comprar la casa equivale a comprar entrada a una vida sencilla que el profesor siempre vio inalcanzable. La presencia de Helena convierte la visita en relato sobre la vida que ella eligió.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Angie de las Torres Blancas (HARPER FICCIÓN) también nombra a una mujer en el título, pero la sitúa en las Torres Blancas frente a Helena de nada: 5 (Oscilaciones). Atentado (Narrativa (Circe)) nombra un atentado, no a Helena.",
+      "texto": "El misterio de la lavandería de Yeonnam-dong sitúa consuelo y soledades en Seúl, con un local donde el tiempo se detiene. Cleopatra y Frankenstein sigue a Cleo en Nueva York, lejos de la casa rural y Helena.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410645592",
-        "isbn-9788477653288"
+        "isbn-9791388001260",
+        "isbn-9788408308409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b3a46f367830f01",
+  "encargo": 2,
+  "fuente_hash": "4c75b18a87dcb267",
   "origen": "meta-web"
 }

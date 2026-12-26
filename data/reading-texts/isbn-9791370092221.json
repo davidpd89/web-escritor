@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jan Potocki es el autor de Manuscrito encontrado en Zaragoza (El libro de bolsillo - Literatura), con Zaragoza en el título y 376 páginas. Alianza Editorial lo incluye en fantasía y clásicos y lo publica en castellano.",
+      "texto": "Clásico de relatos encajados para lectores dispuestos a perderse en catorce jornadas de prodigios y sátira. Jan Potocki despliega en 376 páginas el tránsito de Alfonso van Worden durante la Guerra de la Independencia.",
       "evidencias": [
         "autores",
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "376 páginas suma la tapa dura en castellano de Alianza Editorial para Manuscrito encontrado en Zaragoza (El libro de bolsillo - Literatura). El ISBN 9791370092221 identifica esa encuadernación rígida fechada el 2026-04-30, sin Kindle recogido.",
+      "modulo": "encaje_documentado",
+      "texto": "Un manuscrito hallado en una casa vacía abre una cadena de historias de bandidos, cabalistas y peregrinos. La traducción de José Luis Cano sostiene el contraste entre terror gótico e ironía ilustrada.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "editorial",
-        "titulo",
-        "isbn13",
-        "fecha_publicacion"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Golem (El libro de bolsillo - Literatura), de Gustav Meyrink, comparte El libro de bolsillo - Literatura y cambia Zaragoza por el Golem. Cuentos completos (El libro de bolsillo - Literatura), de Charles Perrault, también comparte colección y se anuncia como cuentos completos frente al manuscrito de Jan Potocki.",
+      "texto": "A diferencia de Ulises, centrado en el conflicto bélico de Troya, aquí la acción avanza por digresiones y enigmas encadenados. Con El pequeño dragón Coco y el castillo encantado no comparte público, pese a los viajes fantásticos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491043799",
-        "isbn-9791370092214"
+        "isbn-9788424676995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "350bf5ab1a885379",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "53feb41010c25888",
+  "origen": "gemini-web"
 }

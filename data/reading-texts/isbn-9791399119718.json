@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que empiezan a familiarizarse con los cuentos y para familias que incorporan la lectura al momento de acostarse. Su estructura de relatos independientes responde a una necesidad distinta de la de quienes buscan una novela infantil de argumento continuado.",
+      "texto": "Orientado a familias que leen antes de acostar a niños desde 4 años. Erika Torre reúne diez fábulas cortas, traducidas por Silvia Iriso e ilustradas por Claudio Cerri, pensadas para bajar el pulso.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "autores",
+        "traduccion",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 88 páginas frente al uso repetido durante las lecturas nocturnas. Su encuadernación facilita conservar el ejemplar como parte de la biblioteca infantil y compartirlo entre adultos y niños.",
+      "modulo": "edad_y_formato",
+      "texto": "Encuadernado en tapa dura cuadrada de 88 páginas, con un peso de 658 g que invita a leerlo en la cama o en el regazo. Su extensión breve acompaña la transición hacia el sueño sin exigir tramas largas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte finalidad con 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney). El volumen de Erika Torre se presenta como una recopilación de primeros cuentos, mientras que el de Disney incorpora personajes conocidos y consejos relacionados con el sueño infantil.",
+      "texto": "Con Cuentos infantiles para dormir a partir de 3 años comparte el propósito de acompañar la hora de acostarse, aunque aquí pesa más la estructura de fábula clásica. Frente a El superpoder de ser tú, privilegia la calma nocturna sobre el trabajo emocional explícito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419487803"
+        "isbn-9783697102530",
+        "isbn-9788408291442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8399c432b841255",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ac79b026a0bfd045",
+  "origen": "gemini-web"
 }

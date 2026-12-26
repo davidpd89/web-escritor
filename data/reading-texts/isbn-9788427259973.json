@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles desde 12 años con gusto por la Regencia y el juego interactivo encuentran en estas 256 páginas un cruce entre novela y elección. Sirve a quien prefiere decidir matrimonios, reputaciones o carrera literaria en lugar de seguir una trama fija.",
+      "texto": "Las decisiones de Elizabeth Bennet interesan a lectores desde los 16 años que conocen las novelas de Jane Austen. El libro permite escoger entre distintos caminos sentimentales y personales dentro de la sociedad de la Regencia. El humor surge de las convenciones sociales y de las consecuencias de cada elección.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El relato sitúa al lector dentro del universo de Orgullo y Prejuicio y otras novelas de Jane Austen, donde cada desvío afecta al decoro. El conflicto radica en equilibrar escándalo social, conveniencia económica y ambición propia.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, la propuesta utiliza el romance y las restricciones sociales de la Regencia como elementos de juego. Las decisiones pueden conducir a compromisos inconvenientes o escándalos públicos. La dificultad procede principalmente de comprender las convenciones de las novelas de Jane Austen y sus consecuencias.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El lector participa en el universo de Jane Austen y decide cómo desarrollar su propia trayectoria. Las elecciones permiten perseguir un matrimonio ventajoso o una carrera literaria. La estructura interactiva convierte las normas sociales y las expectativas románticas en obstáculos que deben resolverse.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A doce pasos de ti plantea un romance contemporáneo lineal, sin el formato de decisiones ni el decorado de época de Tú eres Elizabeth Bennet. A Business Proposal nº 10 traslada los enredos sentimentales al cómic coreano, lejos del pastiche austeniano.",
+      "texto": "La abadía de Northanger también utiliza el humor para examinar las expectativas sentimentales dentro del universo de Jane Austen. Tú eres Elizabeth Bennet transforma esas convenciones en decisiones del lector. A Business Proposal nº 10 comparte el romance condicionado por relaciones sociales, aunque pertenece a una historia contemporánea en formato manhwa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387918552",
-        "isbn-9791399124552"
+        "isbn-9788408293910",
+        "isbn-9791387918552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5608142543f1450",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7cab11f5bddb24ef",
+  "origen": "copilot-web"
 }

@@ -1,47 +1,39 @@
 {
   "id": "isbn-9791388519918",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas de cámara, de Francisco Sevillano Calero, pertenece al género poético. Su título utiliza la referencia a la cámara para identificar esta propuesta literaria. Talón de Aquiles publica el volumen en castellano, dentro de su oferta de poesía.",
+      "texto": "Lectores de poesía que disfrutan el juego formal encontrarán un cuarteto de cuerda en verso. Francisco Sevillano Calero ordena 80 páginas en Allegro, Adagio, Scherzo y Finale, entre vinilo agotado, bombilla que titila, deseo, memoria y silencio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Poemas de cámara tiene 80 páginas en tapa blanda. Talón de Aquiles publica esta edición en castellano, firmada por Francisco Sevillano Calero. El volumen impreso corresponde a la obra poética identificada con el ISBN 9791388519918.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada poema actúa como partitura breve que se enciende y se apaga, entre encinas, páramos meseteños y objetos como una camisa manchada o unas llaves. Dialoga con Neruda y Gertrude Stein y ajusta cuentas con la poesía impostada y el clasicismo acartonado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo referente al alma, de Carla Laredo, comparte con Poemas de cámara, de Francisco Sevillano Calero, su vinculación con la expresión poética. La diferencia está en las imágenes anunciadas: Carla Laredo sitúa el alma como referencia central, mientras que Francisco Sevillano Calero utiliza la cámara para identificar su propuesta. Ambos títulos presentan enfoques distintos desde sus propias referencias.",
+      "texto": "Detrás del nombre, de Antonio Wollstein, indaga en palabra y silencio entre lo íntimo y lo colectivo, sin estructura musical. Dios me hizo el agujero de la boca, de Kaveh Akbar, medita sobre fe y duda en edición bilingüe, frente a estos cuatro movimientos de cámara.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388122132"
+        "isbn-9791399291933",
+        "isbn-9791387748777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6ce27844b6a276d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "85a88c9c04ee1c5e",
+  "origen": "meta-web"
 }

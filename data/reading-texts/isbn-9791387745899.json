@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve de Benjamín Prado en La edad de los fantasmas: 1289. Son 70 páginas, una lectura corta para ir poema a poema. Quien quiera su poesía completa o una novela de misterio encontrará aquí un volumen mucho más fino.",
+      "texto": "Lectores de la poesía de Benjamín Prado encuentran un poemario breve, de 70 páginas, publicado por Visor Libros. Su autor suma trece novelas, entre ellas las siete protagonizadas por el detective Juan Urbano. Esa brevedad lo separa de sus recopilaciones extensas y lo deja como lectura poética concentrada.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Visor Libros de 2025. Con 70 páginas es muy ligero para llevar encima y releer fuera de casa. No consta otro formato entre los disponibles, así que no hay opción de pantalla en esta ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "El volumen se sitúa en la línea poética de un novelista conocido por Mala gente que camina y Operación Gladio. La lectura es la de un libro de poemas autónomo, no un episodio de Juan Urbano.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Ya no es tarde: 897 porque ambos son de Benjamín Prado. Este se titula La edad de los fantasmas: 1289 y se queda en 70 páginas. Título y extensión ayudan a no confundirlo con otros volúmenes suyos del catálogo.",
+      "texto": "Acuerdo verbal reúne ocho libros de poesía de Prado publicados entre 1986 y 2014, con un recorrido mucho más amplio. Ya no es tarde, en cambio, es un poemario suelto de celebración y amor. Este título, posterior y de solo 70 páginas, se lee como entrega breve frente a la recopilación completa.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
         "numero_paginas"
       ],
       "enlaces": [
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9b3d0c305dc13c5",
+  "encargo": 2,
+  "fuente_hash": "1d703e6d3fc2cf59",
   "origen": "meta-web"
 }

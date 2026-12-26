@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thomas Pynchon firma A oscuras (Andanzas), publicado por Tusquets Editores para lectores adultos. El título breve y sus 400 páginas apuntan a una novela extensa dentro de Andanzas.",
+      "texto": "Quien sigue a Thomas Pynchon puede entrar por Milwaukee en 1932, con Hicks McTaggart convertido en detective privado. El encargo de rescatar a una heredera de Wisconsin lo lleva en transatlántico a Europa y a Hungría. Son 400 páginas traducidas por Vicente Campos González.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Thomas Pynchon firma A oscuras (Andanzas) en Tusquets Editores, referencia ISBN 9788411077651. Son 400 páginas en castellano y tapa blanda, fechadas el 2026-05-13. Kindle figura como segunda opción; el audiolibro no consta.",
+      "modulo": "encaje_documentado",
+      "texto": "Un caso rutinario de heredera fugitiva se convierte en trama que Hicks no entiende ni sabe abandonar. Nazis, agentes soviéticos, contraespías británicos, mentalistas y músicos de swing lo rodean en Hungría. Solo bailar bien en la era de las big bands le sale a favor.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "isbn13",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas), de Alan Parks, comparte Andanzas y nombra Glasgow, además de abrir la Serie Joseph Gunner. A oscuras (Andanzas) no anuncia ciudad ni serie en su título, a diferencia de Una tumba en Al Ándalus (Serie Gonzalo de Berceo 3) (Andanzas), de Lorenzo G. Acebedo.",
+      "texto": "Koljós entrelaza historia familiar e historia de los siglos XX y XXI en la construcción de Emmanuel Carrère. A oscuras pone ese siglo en una trama detectivesca de 1932, de Milwaukee a Hungría tras una heredera. Uno acumula memoria y el otro desorienta a su detective.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411077958",
-        "isbn-9788411078290"
+        "isbn-9788433949097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c7e5413ee8d4979",
+  "encargo": 2,
+  "fuente_hash": "e0d7811058e2548c",
   "origen": "meta-web"
 }

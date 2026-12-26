@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura regional del Este y en cómo una zona construye su propia voz literaria. Quien busque una novela o una antología de relatos encontrará un ensayo de 202 páginas, más analítico que narrativo.",
+      "texto": "La literatura del Este uruguayo se estudia a través de autores y revistas poco presentes en el canon nacional. Interesa a investigadores de literatura regional y cultura uruguaya. Yanina Vidal coordina ensayos sobre figuras como Amalia Barla y Álvaro Figueredo, atendiendo a las relaciones entre Maldonado y el centro cultural montevideano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 202 páginas se manejan bien para la lectura seguida y para volver a capítulos concretos. Es la única presentación disponible, práctica para anotar y consultar durante el estudio o la lectura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las revistas M.A.T. e Iscariote permiten reconstruir parte de la actividad literaria vinculada a Maldonado. Los ensayos examinan también las obras de Amalia Barla, Álvaro Figueredo y María Díaz de Guerra. El enfoque cuestiona la escasa visibilidad de las escrituras regionales y analiza sus tensiones con el centro cultural montevideano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nuestra Raza (1917): Prensa e intelectualidad afrodescendiente en Uruguay, de Yanina Vidal comparte autora y atención a la vida cultural uruguaya, pero se centra en prensa e intelectualidad afrodescendiente. La voz de la Sudestada: Literatura regional en el Este, de Yanina Vidal, se centra en cambio en la literatura de una región concreta.",
+      "texto": "Nuestra Raza también recupera publicaciones e intelectuales uruguayos mediante ensayos de investigación histórica. La voz de la Sudestada concentra esa recuperación en autores y revistas del Este del país. Ambos libros permiten estudiar tradiciones culturales que han recibido menos atención que las vinculadas a los centros de reconocimiento nacional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781257912797"
@@ -35,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ccfbefecb6ab447",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "be4511b9a3358589",
+  "origen": "copilot-web"
 }

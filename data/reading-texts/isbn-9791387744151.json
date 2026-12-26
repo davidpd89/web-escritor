@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a seguidores de Adèle en volumen 13 hartos de Jennifer, pesadilla andante pegajosa como chicle y empalagosa. Ni Owen, creado como peor horror, supera receta de padres de Jennifer según Adèle.",
+      "texto": "El tomo 13 de La terrible Adèle interesa a lectores desde los 8 años que disfrutan de personajes infantiles sarcásticos. Adèle considera insoportable a Jennifer y compara su comportamiento con el de Owen, utilizando exageraciones y comentarios mordaces como fuente de humor.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Súper besos babosos tiene 80 páginas y está recomendado desde los 8 años. Las ilustraciones de Diane Le Feyer acompañan el humor verbal de Adèle, centrado aquí en su rechazo al comportamiento afectuoso de Jennifer y en las comparaciones con Owen.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Ajax 3 sigue a gato que no quiere abrir ojos ante dueña que quiere deshacerse de él. Adèle 13 se centra en Jennifer pegajosa como chicle y empalagosa, peor incluso que Owen para Adèle.",
+      "texto": "La terrible Adèle 14 Pedo atómico continúa la serie después de Súper besos babosos. Ajax 3 comparte el humor relacionado con una dueña problemática, pero utiliza la perspectiva de su gato. El tomo 13 se concentra en los comentarios sarcásticos de Adèle sobre Jennifer.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387744205"
+        "isbn-9791387744434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "351cf3ac73982431",
-  "origen": "meta-web"
+  "fuente_hash": "888ebe26fbee1068",
+  "origen": "copilot-web"
 }

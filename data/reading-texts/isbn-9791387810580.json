@@ -1,35 +1,30 @@
 {
   "id": "isbn-9791387810580",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rojo sangre (Serie Mindf*ck #5) se dirige a quienes buscan una lectura de romance y thriller dentro de una serie. El título lo identifica como el n.º 5 de Mindf*ck y su extensión es de 304 páginas. No responde a la búsqueda de una novela independiente de la serie ni a la de una lectura clasificada exclusivamente como romántica.",
+      "texto": "La quinta entrega de Mindf*ck está dirigida a lectores que han seguido la evolución sentimental y criminal de la saga. Su desenlace resulta especialmente pertinente para quienes buscan romances oscuros donde el afecto, la violencia y las decisiones irreversibles permanecen enfrentados.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rojo sangre (Serie Mindf*ck #5) puede elegirse en tapa dura o Kindle. La edición física de Contraluz tiene 304 páginas y permite conservar esta entrega de la serie en papel; Kindle facilita llevar el libro en un dispositivo compatible y continuar la lectura sin transportar el volumen. La elección depende de si se prefiere una edición física o digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Una venganza próxima a completarse obliga a la protagonista a afrontar las consecuencias de sus actos y la posibilidad de perder a Logan Bennett. La narración en primera persona sitúa el conflicto entre sus objetivos criminales y el deseo de conservar una relación amorosa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rojo sangre (Serie Mindf*ck #5) se relaciona directamente con Mentiras (Serie Mindf*ck #4), también de S.T. Abby. Ambos títulos pertenecen a la misma serie y están clasificados como romance y thriller. El primero se identifica como el n.º 5 y el segundo como el n.º 4, por lo que representan entregas distintas de una misma colección narrativa.",
+      "texto": "Mentiras (Serie Mindf*ck #4) precede directamente a Rojo sangre dentro de la misma historia. La quinta novela lleva el conflicto hacia sus consecuencias definitivas, con una protagonista que debe afrontar el coste sentimental de su venganza y la imposibilidad de abandonar sus planes.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387810566"
@@ -38,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "308f4b55703f9388",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "573eafb0b145c06a",
+  "origen": "chatgpt-web"
 }

@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos grotescos reunidos por Varios autores en Antología del cuento grotesco: 1 (Clásica) orientan la elección hacia quien busca relatos breves de tono extraño. Quien prefiera una novela continuada o un solo autor encontrará aquí una antología, no una historia única.",
+      "texto": "Interesa a lectores de cuento clásico que quieren lo grotesco reunido en quince piezas maestras. Poe, Kafka, Nabokov, Faulkner, Galdós y Gógol deforman físicamente la realidad en sus relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "300 páginas en Tapa blanda hacen manejable esta antología para leer relatos sueltos y llevarla encima. Al constar solo ese formato, la decisión se reduce a si ese volumen impreso encaja con el uso previsto.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada relato parte de una distorsión física que desordena lo real y obliga a buscar sentido. La lectura salta entre épocas y autores comparando cómo el individuo moderno se transforma en esa deformación.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de los dieciocho. Antología de cuentos (Contemporánea) comparte con Antología del cuento grotesco: 1 (Clásica) la forma de antología de cuentos de Varios autores. La diferencia visible está en el rótulo: contemporánea frente a clásica y grotesco.",
+      "texto": "Incredible science fiction recopila historietas de ciencia ficción de EC en un solo volumen, con imagen y viñetas. AVE FÉNIX: la tierra renace es antología solidaria por Valdeorras, frente al grotesco clásico de Poe y Kafka.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408309819"
+        "isbn-9788412927269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3cc1d5646e74468",
+  "encargo": 2,
+  "fuente_hash": "257e74565583a7d1",
   "origen": "meta-web"
 }

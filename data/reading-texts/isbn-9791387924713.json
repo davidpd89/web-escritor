@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de dark romance universitario, como indica el subtítulo, en una novela de 528 páginas. El título lo identifica como el n.º 1, así que quien busque una historia autoconclusiva debe tener en cuenta esa numeración.",
+      "texto": "Primer volumen de Legado de Dioses para quienes buscan abrir el ciclo de Rina Kent con un acoso psicológico sin concesiones. Sus 528 páginas, traducidas por Elena Martínez, alcanzan el nº 7 en Romance gótico el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato resistente para una novela de 528 páginas y para conservarla en la estantería. No hay una opción digital entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Descubrir la crueldad oculta tras el magnetismo de Killian Carson convierte cualquier huida en trampa. El conflicto surge de la asimetría entre quien observa sin ser juzgado y quien intenta escapar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Rina Kent, y serie con God of Ruin (Legado de Dioses 4) (Lo más visto), aunque el título de aquel lo identifica con un número posterior. También se relaciona con Hermoso veneno (DARK ROMANCE), de la misma autora.",
+      "texto": "A diferencia de Hermoso veneno, articulada en torno a la revancha en un círculo cerrado, aquí pesa el arranque depredador en solitario. Con God of Ruin comparte el tono sombrío, pero fija las reglas iniciales del grupo.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387724429",
-        "isbn-9788415955627"
+        "isbn-9788415955627",
+        "isbn-9791387724429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62a21f471be932e3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ca5a8d89302c65be",
+  "origen": "gemini-web"
 }

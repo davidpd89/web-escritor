@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sofía Segovia firma De lector a escritor como manual para contar historias, con título también en inglés. Sus 296 páginas lo plantean como recorrido formativo y no como novela. Grijalbo lo publicó el 2025-03-18.",
+      "texto": "Enseña a construir historias y está dirigido a lectores que quieren iniciarse en la escritura de ficción. También puede servir a autores principiantes que necesitan criterios para escoger un género, desarrollar personajes y mejorar los diálogos o las descripciones de sus relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo lo edita en tapa blanda como único formato disponible para De lector a escritor. Son 296 páginas en castellano, con fecha editorial 2025-03-18. No hay alternativa digital entre los formatos indicados.",
+      "modulo": "contenido_y_uso",
+      "texto": "El manual combina explicaciones sobre recursos narrativos con ejemplos y actividades destinadas a ponerlos en práctica. Puede utilizarse durante la preparación de una historia o para revisar un borrador, identificando procedimientos que funcionan y otros que conviene evitar.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El murmullo de las abejas ofrece una oportunidad de observar en una novela los recursos narrativos que interesan a quien estudia escritura creativa. De lector a escritor cambia la experiencia de lectura por un aprendizaje práctico, con explicaciones y ejercicios aplicables a historias propias.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798890983930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6856d16fdb31205b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "75c86c9f3c02d506",
+  "origen": "chatgpt-web"
 }

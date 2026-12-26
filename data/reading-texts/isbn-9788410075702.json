@@ -4,47 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuestra pluma (LGTBIQ+) pone LGTBIQ+ en el título de Néstor Barbosa y Durii Editorial lo sitúa entre ensayo y narrativa contemporánea. Son 248 páginas fechadas el 20 de marzo de 2026. Esa doble adscripción lo aleja de una novela presentada solo como ficción.",
+      "texto": "Lectores adultos de ficción LGBTQ+ seguirán a Matías al volver a su ciudad natal. Secretos, manipulación y reencuentro con primer amor reabren adolescencia robada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "248 páginas impresas en tapa blanda o lectura en Kindle son las opciones de Nuestra pluma (LGTBIQ+), de Néstor Barbosa. Durii Editorial fecha la salida el 20 de marzo de 2026, en castellano. Audiolibro y tapa dura no figuran entre las opciones.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 18 años, por heridas de adolescencia robada y pasado de manipulación. Escritura como posible cura de cicatrices del alma marca tono íntimo, no juvenil ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Años de ausencia terminan en regreso y enfrentamiento con secretos familiares o sociales no detallados. Pregunta central: si escribir puede curar lo infligido al primer amor.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Psicopompo (Panorama de narrativas), de Amélie Nothomb, se acerca por la narrativa contemporánea. Nuestra pluma (LGTBIQ+) se diferencia al nombrar LGTBIQ+ en el título y al firmarlo Néstor Barbosa en Durii Editorial.",
+      "texto": "La madama sitúa hambre, miedo, cárceles y fusilamientos en Castellón de posguerra. Nuestra pluma vuelve a ciudad natal y primer amor, frente a asesinato escolar en El lugar de los secretos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433949233"
+        "isbn-9788491872429",
+        "isbn-9788410234192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7eaae92f1ae6d28c",
+  "encargo": 2,
+  "fuente_hash": "83e8df29359876af",
   "origen": "meta-web"
 }

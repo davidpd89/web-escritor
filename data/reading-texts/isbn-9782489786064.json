@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes de 15 a 17 años encuentran en 84 páginas estadísticas, dinero y fichajes más allá del marcador. Vida interna de los clubes, preparación física y táctica completan el enfoque de analista.",
+      "texto": "El análisis estadístico del fútbol interesa a jóvenes de 15 a 17 años que quieren entender las decisiones de clubes y entrenadores. El sexto volumen explica los goles esperados, las cláusulas de rescisión y las relaciones entre posesión y resultados. También incorpora preparación física, táctica y aspectos económicos del deporte.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja de 15 a 17 años corresponde a un contenido que introduce estadísticas avanzadas, economía deportiva y normativa sobre fichajes. La sentencia Bosman y los goles esperados requieren interpretar conceptos técnicos. No hay contenidos narrativos sensibles; la exigencia principal está en comprender datos y relaciones entre decisiones deportivas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Historias reales ilustradas, cada una con reto, conviven con siete juegos y cuestionario final con soluciones. xG, cláusula de rescisión y sentencia Bosman de 1995 muestran el nivel de análisis.",
+      "texto": "Los goles esperados, las cláusulas de rescisión y la relación entre posesión y victoria sirven para estudiar el fútbol desde el análisis de datos. El libro incorpora también cuestiones sobre preparación física, organización de clubes y fútbol adaptado. Cada explicación ilustrada termina con un reto y se complementa con siete juegos y soluciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enganchados al fútbol: Sub-18 - Los futuros entendidos: 7 se ocupa de Reglas de Juego, tecnología y dinero entre bastidores. Este Sub-17 se diferencia por penalti, Bosman y fútbol en silla de ruedas eléctrica.",
+      "texto": "Enganchados al fútbol: Sub-18 continúa el análisis del deporte hacia las reglas internacionales, la tecnología y la economía de los clubes. Enganchados al fútbol: Sub-17 introduce estadísticas, fichajes y decisiones tácticas. El siguiente nivel amplía esas cuestiones hacia el funcionamiento institucional y los cambios reglamentarios.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9782489786071",
@@ -37,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2b076b68f5ad2de",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e79f9128d1279de3",
+  "origen": "copilot-web"
 }

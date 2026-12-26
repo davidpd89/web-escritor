@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Rodrigo, Miguel Alonso y David Alegre firman una historia global de la guerra civil española. Quien busca una visión amplia, no centrada solo en lo militar, tiene aquí 640 páginas sobre ese conflicto.",
+      "texto": "Quien estudia el siglo XX europeo encontrará una historia global de la guerra civil española desde 1936. Javier Rodrigo, Miguel Alonso y David Alegre coordinan aportaciones de unos cincuenta especialistas, en su mayoría por debajo de los cincuenta años.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Galaxia Gutenberg publica las 640 páginas en tapa dura y también en Kindle. Entre ambas opciones cambia el soporte para un volumen extenso de Javier Rodrigo, Miguel Alonso y David Alegre.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Campos de concentración, fascismo, retaguardia, sanidad, paisaje y necropolítica amplían el foco más allá del golpe de 1936. La tesis sostiene que el conflicto se prolongó de forma irregular o sucia hasta los años cincuenta.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "España en armas: Una historia militar de la Guerra Civil española trata el mismo conflicto desde lo militar. La guerra civil española: Una historia global amplía el marco a una historia global, frente a ese enfoque militar concreto.",
+      "texto": "España en armas, de E. R. Hooton, se presenta como historia militar de la Guerra Civil española. Este volumen coral la trata como guerra transnacional y laboratorio europeo, con exilio, identidad y violencia depuradora.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467081961"
@@ -35,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73735fc2e5ab71fd",
+  "encargo": 2,
+  "fuente_hash": "7e1dcfcbafa60201",
   "origen": "meta-web"
 }

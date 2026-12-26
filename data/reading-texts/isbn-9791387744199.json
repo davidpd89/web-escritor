@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una preciosa vaquilla da título al tomo que el propio nombre identifica como Ariol 4, cómic infantil de humor y aventuras de Emmanuel Guibert. Quien ya sigue a Ariol entra por el cuarto volumen; quien empieza, sabe que hay entregas anteriores.",
+      "texto": "Niños a partir de 7 años que se ríen con primeros amores escolares encontrarán aquí a Ariol tras Pétula en clase. Imagina decirle que la ama, pero al volverse ella no le salen las palabras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en rústica, en castellano y con ISBN 9791387744199: así presenta Kómikids Ariol 4. Una preciosa vaquilla desde el 2026-03-11. Los formatos disponibles se limitan a ese tomo impreso de Emmanuel Guibert, sin Kindle ni audiolibro en la ficha de formatos.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 7 años, 128 páginas de cómic en tapa blanda sostienen una lectura autónoma breve por viñetas. Emmanuel Guibert escribe y Marc Boutavant ilustra, con traducción de Pilar Garí Aguilera.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "autores",
-        "formatos_disponibles"
+        "otros_papeles",
+        "traduccion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ariol 10. Bailarines por un día, de Emmanuel Guibert, sigue al mismo personaje en un tomo posterior de la serie. Anatol Lapifia Vol.3 ¡Nadie A La Vista!, de Anne Didier, Olivier Muller, cambia de protagonista y de autores dentro del cómic infantil.",
+      "texto": "Ariol 10. Bailarines por un día lleva a Ariol y Pétula al baile con toda la clase. Una preciosa vaquilla es más íntima: el pupitre, el olor de Pétula y la timidez de un burro pequeño enamorado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387744236",
-        "isbn-9788412399721"
+        "isbn-9791387744236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4fcdcefba7ad768",
+  "encargo": 2,
+  "fuente_hash": "bae78a09938b4556",
   "origen": "meta-web"
 }

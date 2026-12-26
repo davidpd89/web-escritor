@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran formato de El Principito permite a lectores infantiles y coleccionistas apreciar las ilustraciones de Saint-Exupéry con mayor detalle. La historia conserva su dimensión filosófica mediante el encuentro entre un aviador aislado y un visitante inesperado. La edición concede especial importancia a la presentación visual del relato.",
+      "texto": "Quienes buscan una relectura de sobremesa desde 8 años hallan aquí la avería en el Sahara y el encuentro con el principito. La traducción de Bonifacio del Carril acompaña una fábula sobre el aislamiento.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "traduccion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados, los detalles dorados y el tamaño extragrande distinguen esta edición de El Principito. Las ilustraciones originales de Saint-Exupéry se reproducen en un formato que permite observarlas con mayor amplitud. El acabado de tapa dura responde a una presentación de colección.",
+      "texto": "Salamandra imprime en tapa dura extragrande, con cantos pintados y remates dorados, las acuarelas originales junto a la versión de Bonifacio del Carril. El gran formato realza el encargo del cordero en la arena.",
       "evidencias": [
-        "sinopsis_editorial",
+        "editorial",
         "edicion",
-        "autores"
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Marcado a partir de 8 años, suma 96 páginas y 1040 g en 29,54 × 1,7 × 37,57 cm, editado el 13 de octubre de 2022, también en Kindle. Alcanza el puesto nº 47 en Ficción infantil sobre valores el 26 de diciembre de 2026.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Principito Pop-up añade desplegables para interactuar con las escenas del relato, mientras que esta edición prioriza el tamaño de las ilustraciones y los acabados. El Principito: Ediciones icónicas ofrece la misma fábula en una presentación más breve. La versión de lujo destaca por conservar las acuarelas originales en gran formato.",
+      "texto": "Frente a El Principito. Edición original con las acuarelas del autor conserva las láminas del autor, pero apuesta por acabados de vitrina con cantos tintados. Con El Principito (Pop-up Edition) prescinde del despliegue móvil para sostener una lámina continua.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058380",
+        "isbn-9788410346925",
+        "isbn-9788498381498",
         "isbn-9788498386707",
         "isbn-9788408317449"
       ]
@@ -36,6 +51,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4a0cb2e0e4957414",
-  "origen": "copilot-web"
+  "fuente_hash": "56716382c6369842",
+  "origen": "gemini-web"
 }

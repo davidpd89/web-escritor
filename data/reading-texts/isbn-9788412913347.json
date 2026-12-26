@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una antología taurina desde Berceo a Sabina, con Las cien mejores poesías taurinas: (De Gonzalo de Berceo a Joaquín Sabina) (Cultura popular), de Andrés Amorós. No es para quien busca manual práctico de toreo, porque su inclusión es en arte y diseño, relatos, poesía.",
+      "texto": "Lectores de poesía y tauromaquia encontrarán 100 poemas de 78 poetas, de Gonzalo de Berceo a Joaquín Sabina. Andrés Amorós selecciona y comenta cada texto en 384 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 384 páginas. La tapa blanda facilita abrirlo por cualquier poema y marcar favoritos, con cuerpo para antología.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 9 años, pero son 384 páginas de antología comentada, no un álbum infantil. El contenido sensible es la tauromaquia misma: 100 poemas de tema taurino, de Berceo a Sabina, con comentarios de Andrés Amorós.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cien poemas de 78 poetas permiten leer la poesía española siguiendo un solo motivo, el toro, desde sus inicios hasta hoy. Cada texto lleva comentario de Andrés Amorós, así que la antología funciona también como lección de literatura y de tauromaquia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Palabras de amor, de Andrés Amorós, mantiene autor y poesía, pero Las cien mejores poesías taurinas: (De Gonzalo de Berceo a Joaquín Sabina) (Cultura popular) construye antología de tema taurino con arco desde Berceo a Sabina. Respecto a Se canta lo que se pierde: Los 50 mejores poemas españoles, comentados. Del Arcipreste de Hita a Antonio Carvajal: 84 (Periplos), de Andrés Amorós, cambia el comentario de cincuenta poemas por una selección centrada en toros.",
+      "texto": "Se canta lo que se pierde selecciona 50 poemas españoles comentados sin limitarse a lo taurino, del Arcipreste de Hita a Antonio Carvajal. El arte del toreo, en cambio, explica lidia, ganaderías, plazas y maestros en forma enciclopédica, sin antología poética.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418016042",
+        "isbn-9788413847818",
         "isbn-9788419969347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "228752e935241f77",
+  "encargo": 2,
+  "fuente_hash": "d1cebc4879ab184c",
   "origen": "meta-web"
 }

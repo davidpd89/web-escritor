@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen narrativa contemporánea en castellano y buscan una novela de extensión media. Sus 184 páginas se adaptan a una lectura de varios días. No encaja con quien busque un relato infantil o una obra de consulta.",
+      "texto": "El animal sobre la piedra interesa a lectores de narrativa experimental que aceptan una historia construida alrededor de un suceso inexplicable. Daniela Tarazona presenta una novela breve cuyo inicio anuncia un acontecimiento extraordinario en la casa de la protagonista. Los detalles cotidianos, como la compra de carne, conviven con insinuaciones perturbadoras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, sin Kindle ni audiolibro en esta ficha. Con 184 páginas, se lee en varios días sin resultar pesado. Sirve tanto para leer en casa como para llevarlo en el bolso.",
+      "modulo": "encaje_documentado",
+      "texto": "La novela parte de un acontecimiento extraordinario ocurrido en el hogar de la protagonista. Daniela Tarazona introduce referencias a la carne, los insectos y las sensaciones físicas para crear una atmósfera de extrañeza. Su presentación evita explicar de antemano el fenómeno y deja que el lector descubra progresivamente sus consecuencias.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con El corazón habitante (NARRATIVA (NOVELA)), también de Daniela Tarazona. El animal sobre la piedra añade a Guillermo Quijas-Corzo López como segundo autor, mientras el otro título lleva solo la firma de Tarazona. Quien siga a Tarazona puede comparar ambas obras.",
+      "texto": "El animal sobre la piedra comparte con El corazón habitante (NARRATIVA (NOVELA)) el interés por experiencias que desafían la percepción habitual de la realidad. El corazón habitante explora las fronteras del tiempo y la imaginación; El animal sobre la piedra parte de un acontecimiento inexplicable en una casa. Las referencias a la carne y los insectos introducen una extrañeza física en situaciones cotidianas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94ab2f23df5246e5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8c72319314f19b26",
+  "origen": "copilot-web"
 }

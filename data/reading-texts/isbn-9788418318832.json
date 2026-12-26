@@ -4,48 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ariana Godoy abre DARKS con Heist. Cazar o ser cazado, novela juvenil de romance y misterio. El título lo identifica como el n.º 1, dato clave antes de seguir la serie.",
+      "texto": "La primera entrega de Darks interesa a lectores de 16 a 17 años que buscan misterio con romance juvenil. Leigh vive en Wilson, una comunidad religiosa donde la llegada de los Steins coincide con varias muertes. Su acercamiento a Heist introduce una atracción que dificulta separar las sospechas de los sentimientos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 16 y los 17 años, Heist presenta muertes sospechosas, secretos familiares y una relación marcada por la desconfianza. Wilson mantiene normas religiosas estrictas y una actitud hostil hacia los recién llegados. La presión social, la amenaza criminal y la tensión emocional entre Leigh y Heist pueden resultar inquietantes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La tranquilidad aparente de Wilson se rompe cuando una familia adinerada se instala en el pueblo y comienzan a producirse muertes. Leigh intenta descubrir qué ocultan los Steins, pero necesita acercarse a Heist para avanzar. La novela entrelaza el suspense criminal con una relación de atracción y recelo en una comunidad religiosa cerrada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Montena publicó en mayo de 2021 esta edición revisada por la autora, vinculada a Wattpad. Esa revisión de Ariana Godoy distingue Heist. Cazar o ser cazado dentro de DARKS.",
+      "texto": "Heist cuenta con una edición revisada por Ariana Godoy publicada por Montena. El volumen contiene 448 páginas y corresponde a la primera entrega de Darks. Esta presentación mantiene la historia de Leigh y Heist en Wilson, con la revisión de la autora como principal característica editorial diferenciadora.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "448 páginas están en tapa blanda, Kindle y audiolibro. Heist. Cazar o ser cazado permite elegir entre leer el tomo de Montena o escucharlo.",
-      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad) precede a Heist dentro de DARKS, según su numeración. Sigue mi voz: Por la autora de A través de mi ventana (edición revisada por la autora) (Wattpad) comparte autora y revisión, fuera de esa numeración.",
+      "texto": "Heist se relaciona directamente con Fleur, su precuela dentro de Darks. Fleur parte de una matanza familiar que la superviviente no consigue recordar; Heist desplaza el misterio a Wilson, donde Leigh investiga a los Steins tras varias muertes. La relación entre Leigh y Heist añade un conflicto romántico al suspense.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788418798719",
-        "isbn-9788419169624"
+        "isbn-9791387871697",
+        "isbn-9788418798719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c74db52eb5de5024",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bd5440be6e6b7e54",
+  "origen": "copilot-web"
 }

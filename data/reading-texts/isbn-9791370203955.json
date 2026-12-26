@@ -1,46 +1,37 @@
 {
   "id": "isbn-9791370203955",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Don Felipe de Austria, el principe negro, centra la obra de Antonio Llaguno en Memorias y biografías. Almuzara la clasifica como novela histórica para lectores adultos interesados en ese personaje.",
+      "texto": "La vida de Muley Xeque interesa a lectores de biografías históricas sobre exilio, religión y poder político. El príncipe marroquí llega al Imperio español después de conflictos dinásticos y se convierte al cristianismo. Su nueva identidad como don Felipe de Austria lo sitúa entre el favor de Felipe II y las sospechas hacia los conversos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Almuzara fechó el 23 de junio de 2026 la edición en castellano de Antonio Llaguno. Son 160 páginas en tapa blanda dentro de Memorias y biografías, con ISBN 9791370203955. Don Felipe de Austria el principe negro (Memorias y biografías) carece de tapa dura, Kindle y audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria de Muley Xeque permite examinar las relaciones entre religión, legitimidad dinástica y pertenencia cultural a finales del siglo XVI. Su bautismo en El Escorial adquiere valor político bajo el patrocinio de Felipe II. La biografía novelada incorpora el exilio italiano y las dificultades de vivir como converso bajo la vigilancia inquisitorial.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La embajada a samarcanda (Novela Histórica), de Antonio Torremocha Silva, comparte la novela histórica con Don Felipe de Austria el principe negro (Memorias y biografías). Antonio Llaguno se concentra en Don Felipe de Austria, frente al viaje a samarcanda que anuncia el otro título.",
+      "texto": "ALÍ BEY también presenta a un personaje que cruza fronteras culturales y religiosas, aunque su protagonista es un ilustrado y espía del siglo XVIII. Don Javier de Borbón-Parma examina otra figura principesca marcada por convicciones políticas. Don Felipe de Austria el principe negro reconstruye una conversión religiosa condicionada por la diplomacia de Felipe II.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370201210"
+        "isbn-9791370203221",
+        "isbn-9791370204891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57655fa004fe0409",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "307ca7fc9c9749c8",
+  "origen": "copilot-web"
 }

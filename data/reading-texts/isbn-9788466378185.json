@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "152 páginas en libro de bolsillo reúnen esta obra breve de Mijaíl Bulgákov. Quien quiere una primera toma de contacto corta con el autor, antes de su novela sobre Margarita, tiene aquí ese paso previo.",
+      "texto": "Un experimento que acelera el crecimiento de organismos interesa a lectores de ciencia ficción satírica y humor negro. Mijaíl Bulgákov convierte un descubrimiento científico mal gestionado en una sucesión de criaturas monstruosas y decisiones burocráticas absurdas dentro de la sociedad soviética.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "152 páginas en libro de bolsillo, con fecha de 2026-04-30, forman la presentación de Penguin Bolsillo para Los huevos fatales (Contemporánea | Narrativa). Mijaíl Bulgákov consta aquí únicamente en tapa blanda, bajo el ISBN 9788466378185. No aparecen tapa dura, Kindle ni audiolibro como vías alternativas para esta obra breve.",
+      "modulo": "encaje_documentado",
+      "texto": "Los huevos fatales presenta una innovación científica que acaba provocando consecuencias imposibles de controlar. El uso irresponsable de un rayo experimental produce seres monstruosos y expone la incompetencia administrativa. La fantasía funciona como crítica de la confianza ciega en el progreso y en las decisiones del poder.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "fecha_publicacion",
-        "editorial",
-        "titulo",
-        "autores",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El maestro y Margarita (nueva traducción) (Edición conmemorativa) (Contemporánea | Narrativa) comparte autor, Mijaíl Bulgákov, en edición conmemorativa. Los huevos fatales (Contemporánea | Narrativa), en cambio, se queda en 152 páginas de bolsillo.",
+      "texto": "El maestro y Margarita comparte la sátira de la sociedad soviética mediante situaciones fantásticas, aunque desarrolla una historia de amor y acontecimientos sobrenaturales. Los huevos fatales construye su conflicto alrededor de un experimento científico descontrolado. La fábrica de Absoluto también explora las consecuencias inesperadas de una invención tecnológica.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466387767"
+        "isbn-9788466387767",
+        "isbn-9791399246308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee126edc2074f87d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f625d652968b4b9",
+  "origen": "copilot-web"
 }

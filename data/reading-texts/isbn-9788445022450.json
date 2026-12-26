@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Expediente Hermes: Premio Minotauro 2025 (Ciencia Ficción) suma 496 páginas de Sabino Cabeza Abuín. Quien sigue ese premio y busca una novela larga de ciencia ficción tiene aquí el dato central en el título.",
+      "texto": "Interesa a aficionados al thriller de ciencia ficción que prefieran un cuarto cerrado espacial con sospechoso artificial. Sabino Cabeza Abuín sitúa en 496 páginas a la jefa de seguridad Durga Deckett y al humanoide Hermes Lagrange.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket presenta Expediente Hermes: Premio Minotauro 2025 (Ciencia Ficción) como Libro de bolsillo, recogido como Tapa blanda. Sabino Cabeza Abuín suma 496 páginas en castellano, con ISBN 9788445022450. Tapa blanda es el único formato de la lista para esta edición de Booket.",
+      "modulo": "encaje_documentado",
+      "texto": "Investigar el asesinato de la Condesa Planck a bordo del SC Schettino convierte un crucero del siglo XXII en examen de identidad. Booket edita este Premio Minotauro 2025 en tapa blanda y bolsillo (310 g).",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "isbn13"
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Disolución (Ciencia Ficción), de Nicholas Binge, comparte la etiqueta Ciencia Ficción que lleva Expediente Hermes en el título. Sabino Cabeza Abuín añade Premio Minotauro 2025 y 496 páginas, datos que no figuran en ese título afín.",
+      "texto": "A diferencia de Artemisa, centrada en un golpe lunar de supervivencia económica, aquí el motor es una pesquisa a bordo con testigo biónico. Frente a SuprAdalid, reduce la escala de mutación global a un caso de cabina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445021941"
+        "isbn-9791388147470",
+        "isbn-9788445021477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6629498971f58398",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8e427ca05b32c109",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Búho y sus recuerdos dan título y centro a Los recuerdos de Búho, de Patricia Casasola, un álbum infantil de 40 páginas. Triqueta Verde lo sitúa también entre familia y crianza y autoayuda, así que la memoria de Búho se lee en clave infantil y familiar, no como relato juvenil largo.",
+      "texto": "De 5 a 8 años, este álbum ayuda a hablar de los olvidos de una persona querida mediante la historia de Búho. Interesa especialmente para lecturas compartidas entre niños y adultos. Sus amigos escriben recuerdos comunes cuando él empieza a perder la memoria, de modo que la historia permite conversar sobre el afecto y la continuidad de los vínculos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura forman la edición de Triqueta Verde, SLU de Los recuerdos de Búho, de Patricia Casasola. Publicada el 12 de marzo de 2026 en castellano, no ofrece tapa blanda ni formato digital entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Los recuerdos de Búho está recomendado para niños de 5 a 8 años y tiene 40 páginas ilustradas por Sara Sánchez. Su extensión permite compartir la historia en una sesión de lectura y detenerse en las conversaciones que suscita. La pérdida de memoria del protagonista introduce una cuestión delicada mediante la ayuda que recibe de sus amigos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tesoro que nos une también trabaja los vínculos personales mediante una historia infantil, aunque centra su enseñanza en la bondad. En una noche de luna trata la inseguridad de una niña que acaba de llegar a otra ciudad. Los recuerdos de Búho aborda una dificultad diferente: cómo acompañar a alguien cuya memoria se debilita y conservar las experiencias compartidas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410318595",
+        "isbn-9791399248807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a084126e73a1434d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "968cd3ee9e1557f6",
+  "origen": "copilot-web"
 }

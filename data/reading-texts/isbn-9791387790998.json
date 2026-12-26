@@ -1,48 +1,38 @@
 {
   "id": "isbn-9791387790998",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Berto García titula Entropía este volumen de poesía de 152 páginas. Ediciones Trea lo publica en castellano dentro de poesía. El concepto de entropía es el rasgo que lo identifica frente a otros títulos poéticos.",
+      "texto": "Adecuado para lectores de poesía que buscan un balance amplio de Berto García en edición bilingüe asturiano-castellano. Reúne veinticinco años de escritura con versos limpios y preguntas directas. Funciona tanto para cotejar idiomas como para seguir una voz sostenida.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Berto García publica Entropía en tapa blanda con Ediciones Trea. Son 152 páginas en castellano de poesía, con fecha editorial de 2026-01-05. No consta tapa dura, Kindle ni audiolibro para este volumen poético.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone un recorrido lírico que alterna escenas de autorretrato, realismo seco y reivindicación contenida. La nostalgia aparece bajo la forma de la señaldá, sin caer en el lamento ornamental. Su fuerza reside en el contraste entre contención formal y carga íntima.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando dejó de llover, de Yago Gómez Duro, comparte el terreno de la poesía. Entropía (Poesía), de Berto García, se distingue por el concepto que le da título frente a la lluvia de aquel.",
+      "texto": "Frente a Poesía para los que no leen poesía, no funciona como puerta de entrada divulgativa, sino como antología de trayectoria en dos lenguas. Comparte con Aire claro la atención al instante breve, aunque aquí pesa más el arraigo asturiano. Se aleja de la forma narrativa de AMA a Ese Perro.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388007248"
+        "isbn-9791387745257",
+        "isbn-9791388449161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b25c24b38502daa1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a0b0b02f090e8abd",
+  "origen": "gemini-web"
 }

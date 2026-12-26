@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de cuentos ligados: Tim Keppel encadena piezas breves entre Colombia y Estados Unidos con memoria familiar y humor seco. Cada historia tira de un hilo propio —padres falibles, matrimonios rotos, ciudades que pesan— hasta dejar una punzada de lucidez sin recurrir a la trama continua.",
+      "texto": "Interesa a lectores de cuentos que forman una vida. Tim Keppel mueve narrador entre Estados Unidos y Colombia, infancia y adultez, padres falibles, matrimonios rotos y familiares heridos por guerra.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El tránsito entre la infancia y la adultez sostiene el volumen, con escenas de extrañamiento y vínculos que se abren o se cierran. No hay intriga de largo aliento sino estampas firmes y concisas donde la melancolía convive con sentencias breves sobre lo vivido.",
+      "texto": "Relatos nuevos y selectos trazan geografía emocional entre pertenencia y extrañamiento. Madres difíciles, anhelos de paternidad y ciudades destino se atan con melancolía y humor en texto firme y conciso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Milagros selectos reúne decálogo de cuentos, muchos desde historias reales. Otras Aguas compone una sola vida entre Estados Unidos y Colombia, con familia, guerra y paternidad como hilos recurrentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399126204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "9a6682d4f5b380c4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muñecas chinas (Grandes novelas), de Lisa See, suma 512 páginas en Ediciones B para quien lee novela histórica larga. El título pone a las muñecas chinas en el centro y la colección Grandes novelas marca el tipo de edición narrativa.",
+      "texto": "Tres mujeres de orígenes diferentes intentan abrirse camino en un club de San Francisco entre 1938 y 1948. Interesa a lectores de novela histórica centrada en amistad, ambición y conflictos de identidad. Lisa See relaciona sus aspiraciones artísticas con las consecuencias del ataque a Pearl Harbor y una traición que amenaza su vínculo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones B ofrece Muñecas chinas (Grandes novelas), de Lisa See, en tapa blanda de 512 páginas y también en Kindle. La novela sale en castellano el 2026-02-26, así que la elección es entre el impreso extenso y el digital.",
+      "modulo": "encaje_documentado",
+      "texto": "La amistad entre tres jóvenes se desarrolla en un ambiente de espectáculo y aspiraciones profesionales durante una década de cambios históricos. El ataque japonés a Pearl Harbor altera sus posibilidades de futuro y aumenta los riesgos personales. La novela utiliza una traición inesperada para poner a prueba la confianza entre mujeres que habían construido proyectos comunes.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El círculo de mujeres de la doctora Tan (Best Seller | Ficción), de Lisa See, comparte autora, pero centra a la doctora Tan frente a las muñecas chinas. Hijas del sol y la luna, también de Lisa See, narra tres mujeres chinas en Los Ángeles a finales del siglo XIX.",
+      "texto": "Hijas del sol y la luna también sigue a mujeres chinas que buscan sobrevivir en Estados Unidos, aunque se ambienta en Los Ángeles a finales del siglo XIX. El círculo de mujeres de la doctora Tan presenta una amistad femenina condicionada por las normas sociales de la China antigua. Muñecas chinas traslada esas tensiones a San Francisco entre 1938 y 1948, con el ataque a Pearl Harbor como acontecimiento que altera la vida de las protagonistas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466361347",
@@ -41,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66e439e72b7662ca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f1c2289e59b8c9c5",
+  "origen": "copilot-web"
 }

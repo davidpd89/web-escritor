@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de las aventuras y de los libros de fantasía e infantil con un protagonista animal. No encaja con quien busque una novela juvenil extensa, porque El viaje de Fernando el Caracol tiene 40 páginas.",
+      "texto": "De 2 a 7 años, encaja con pequeños lectores aficionados a los animales y a las aventuras ilustradas. Los mapas y preparativos del protagonista ofrecen una manera cercana de conversar sobre la frustración que aparece cuando una actividad deseada no sale según lo previsto.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las ilustraciones de Alexandra Májová Hetmerová acompañan una historia de 40 páginas encuadernada en tapa dura. Su extensión permite compartir el cuento con los niños más pequeños y detenerse a comentar los obstáculos que aparecen durante la expedición.",
+      "evidencias": [
+        "otros_papeles",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de Koala Ediciones. Sus 40 páginas y la cubierta rígida aguantan bien la lectura repetida y el uso en casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a ¨que Pasa En Un Hormiguero? (Descubriendo el mundo en castellano), de Stepánka Sekaninová, por la misma autoría y el interés por el mundo de los animales pequeños. Se diferencia de 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, por su extensión breve y su público infantil.",
+      "texto": "Isla concede protagonismo a la narración visual mediante un cómic que prescinde de las palabras. El viaje de Fernando el Caracol también incorpora ilustraciones, pero desarrolla su aventura alrededor de una meta concreta y de la necesidad de modificar los planes iniciales.",
       "evidencias": [
-        "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491428961",
-        "isbn-9789871129492"
+        "isbn-9791399026566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecaecb1e5082a2bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3983215105133385",
+  "origen": "chatgpt-web"
 }

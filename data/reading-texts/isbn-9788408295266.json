@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a público infantil que disfruta del ocio y de crear su club desde Tercera división. El título lo identifica como el n.º 1, por lo que sirve como punto de entrada y no como continuación.",
+      "texto": "Desde los 8 años, Modo carrera 1 inicia una experiencia de gestión futbolística en papel para niños aficionados a crear equipos. El jugador comienza en Tercera División y debe diseñar su club, elegir futbolistas y disputar una temporada. Los resultados se resuelven con dados y el objetivo es conseguir el ascenso.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Destino Infantil & Juvenil contiene las 144 páginas en castellano de Tercera división, la entrega que abre la propuesta de crear un club. Su poco grosor facilita hojearlo, marcar páginas y transportarlo a diario en la mochila. Es la edición en papel de Guillermo Aramberri publicada el 2024-11-27.",
+      "modulo": "como_se_utiliza",
+      "texto": "Modo carrera 1 comienza asignando nombre, escudo y equipaciones a un club propio. Después se seleccionan los jugadores y se prepara la alineación para cada partido de Tercera División. Las tiradas de dados permiten simular los encuentros y avanzar por la temporada hasta intentar ascender a Segunda División.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 8 años, las 144 páginas de Modo carrera 1 permiten desarrollar una temporada futbolística mediante actividades de diseño y juego. El formato de 18 × 24 cm sirve de soporte para crear el equipo y seguir sus partidos. La propuesta combina decisiones deportivas con tiradas de dados y puede utilizarse en varias sesiones.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La referencia siguiente es Modo carrera 2. Segunda división: Crea tu club (Libros de entretenimiento), de Guillermo Aramberri. Ambos comparten autor y planteamiento, pero este se sitúa en Tercera división y aquel en Segunda división.",
+      "texto": "Modo carrera 1 precede a Modo carrera 2 dentro de la colección de simulación futbolística. Ambos permiten diseñar un club y jugar partidos con dados; Modo carrera 1 comienza en Tercera División y plantea el primer ascenso, mientras Modo carrera 2 continúa el recorrido competitivo en Segunda División.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408295273"
@@ -38,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23ac25808d9b3c3d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "63632c1a7f943781",
+  "origen": "copilot-web"
 }

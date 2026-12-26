@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "256 páginas sitúan El asesinato del perdedor (Contemporánea | Narrativa) entre las novelas breves de Camilo José Cela en Penguin Bolsillo. La editorial lo coloca en narrativa contemporánea, en castellano, con publicación del 15 de abril de 2021.",
+      "texto": "Primera novela tras el Nobel de 1989: se recomienda a lectores de Camilo José Cela maduro y torrencial. Un juez acosa a pareja descubierta besándose y magreándose en local público, hilo de España negra.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Planteamiento sencillo desata anécdotas, diálogos escacharrantes y cruces de personajes reales y ficticios. Humor, procacidad, lirismo, barbarie y sabiduría obligan a revisar prejuicios sobre el género novela.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cristo versus Arizona (Contemporánea | Narrativa) comparte autor y colección con El asesinato del perdedor (Contemporánea | Narrativa). Santa Balbina, 37, gas en cada piso y otras novelas cortas (Contemporánea | Narrativa) se presenta como conjunto de novelas cortas, una forma distinta de acercarse a Camilo José Cela.",
+      "texto": "La familia de Pascual Duarte es primera novela de Cela e hito de posguerra española. El asesinato del perdedor llega tras Nobel de 1989 con juez, pareja acosada y torrente maduro.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466342308",
-        "isbn-9788466354974"
+        "isbn-9788466349314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45bf030e4e6605da",
+  "encargo": 2,
+  "fuente_hash": "5d699bb709af33b9",
   "origen": "meta-web"
 }

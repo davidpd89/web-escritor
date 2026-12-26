@@ -4,53 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romance y narrativa contemporánea definen la ubicación editorial de Gente normal, de Sally Rooney. Son 256 páginas en castellano, en libro de bolsillo de Penguin Bolsillo, para quien busca una novela breve de esa autora sin entrar en una serie numerada.",
+      "texto": "Segunda novela de Sally Rooney para quien lee amistad y amor que no consiguen encontrarse. Marianne vive en una mansión y la madre de Connell limpia allí. Inga Pellisa Díaz traduce 256 páginas de malentendidos.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Verano y Campaña | Ahora por menos forman parte del título de esta versión limitada de Gente normal. Penguin Bolsillo la edita como libro de bolsillo de 256 páginas en castellano, diferenciada por esa presentación estacional.",
+      "modulo": "encaje_documentado",
+      "texto": "Compañeros de instituto sin palabra pública coinciden cada tarde en casa de Marianne. Popularidad de Connell y soledad de ella se invierten con sexo, poder y silencios. Años de relación preguntan si se puede cambiar quién se es.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en libro de bolsillo conviven con Kindle y audiolibro para Gente normal. Sally Rooney queda disponible en tapa blanda y en esos dos formatos, sin tapa dura entre los disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Edición limitada de Verano en libro de bolsillo de Penguin Bolsillo, con 256 páginas. Inga Pellisa Díaz traduce la novela ganadora del Costa Novel Award e Irish Novel of the Year. Marianne y Connell se ofrecen también en bolsillo y audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "titulo",
-        "autores",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sigue mi voz (edición limitada · Verano): Por la autora de A través de mi ventana (edición revisada por la autora) (Campaña | Ahora por menos) comparte con Gente normal la presentación limitada de Verano y Campaña | Ahora por menos. Ariana Godoy firma Sigue mi voz, mientras Sally Rooney firma Gente normal.",
+      "texto": "Conversaciones entre amigos debuta con Francés, Bobbi, Melissa y Nick en Dublín bohemio. Gente normal concentra a Marianne y Connell entre instituto, mansión y tardes secretas. Cuatro adultos ambiguos frente a dos jóvenes que se malentienden.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387871680"
+        "isbn-9788466353618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd1f1b941dbbe908",
+  "encargo": 2,
+  "fuente_hash": "65ffc5630876366e",
   "origen": "meta-web"
 }

@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Booket publica La serpiente y las alas de la noche: 1 (Novela), de Carissa Broadbent, fantasía con romance; el título lo identifica como el n.º 1. No encaja con quien evite series largas de 576 páginas.",
+      "texto": "Desde los 16 años, el primer Reinos de Nyaxia interesa a lectores de fantasía oscura con competición mortal y romance. Oraya es humana, pero participa en el Kejari, un torneo dominado por vampiros. Para sobrevivir necesita colaborar con Raihn, uno de sus adversarios más peligrosos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket reduce La serpiente y las alas de la noche: 1 (Novela) a libro de bolsillo en tapa blanda, con 576 páginas más llevaderas a diario. No hay Kindle entre los formatos disponibles, así que no se puede aligerar en el móvil ni leer en lector electrónico. Para mochila y transporte gana frente a un tomo rígido, aunque se marca más con el uso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, La serpiente y las alas de la noche presenta un torneo donde perder significa morir. Oraya compite contra vampiros entrenados para matar y debe establecer una alianza arriesgada con Raihn. La violencia letal, las amenazas constantes y la atracción entre enemigos son los elementos más intensos de la historia.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Oraya ha sido criada por el rey de los Nacidos de la Noche, pero su condición humana la coloca en desventaja frente a los vampiros de Obitraes. El torneo Kejari ofrece al vencedor un deseo y castiga a los derrotados con la muerte. Su alianza con Raihn enfrenta la necesidad de sobrevivir con una atracción potencialmente peligrosa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las cenizas y el rey maldito: Serie los Reinos de Nyaxia, 2 (Novela) sigue a este primer volumen de Carissa Broadbent. El pájaro y el corazón de piedra: Serie los Reinos de Nyaxia, 3 (Novela) marca el tercer paso de la serie.",
+      "texto": "Las cenizas y el rey maldito continúa la historia de los Reinos de Nyaxia después del torneo de Oraya. El pájaro y el corazón de piedra pertenece también al universo vampírico de la serie, pero ocupa su tercera entrega. La serpiente y las alas de la noche establece el conflicto inicial mediante el Kejari y la alianza entre Oraya y Raihn.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408314288",
-        "isbn-9788408331490",
         "isbn-9788408303633",
-        "isbn-9788408323594"
+        "isbn-9788408323594",
+        "isbn-9788408314288",
+        "isbn-9788408331490"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53f33daa1c9b2e1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8d51975a72d3524f",
+  "origen": "copilot-web"
 }

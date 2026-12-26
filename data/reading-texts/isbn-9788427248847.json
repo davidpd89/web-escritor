@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público juvenil interesado en las aventuras fantásticas con componente romántico es el destinatario editorial de El despertar de la reina maldita (Dioses y monstruos 3.1) (Ficción crossover). Amber V. Nicole combina esas vertientes narrativas en un volumen de 416 páginas.",
+      "texto": "Entrega 3.1 de Dioses y monstruos, indicada desde los 16 años para lectores que conocen la lucha de Dianna y Samkiel. Nismera intenta conservar el trono mientras una revuelta amenaza los reinos y los protagonistas afrontan heridas y desconfianzas. Interesa a quienes prefieren romantasy de personajes ambiguos, intrigas de poder y relaciones emocionalmente conflictivas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, contiene amenazas de guerra, heridas físicas y relaciones marcadas por la desconfianza. Nismera está dispuesta a conservar su posición mediante decisiones perjudiciales para otros, mientras Dianna teme perder lo que le queda. La serie se presenta para lectores de romance intenso y personajes moralmente grises, con situaciones de violencia fantástica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Romantasy oscura centrada en una crisis de poder y una rebelión que amenaza distintos reinos. Nismera busca consolidar su dominio mientras Dianna y Samkiel intentan recuperarse de conflictos anteriores. La dificultad para confiar el uno en el otro complica su respuesta ante la diosa de la guerra y convierte la relación sentimental en parte del enfrentamiento político.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La diosa de la guerra (Dioses y monstruos 3.2) (Ficción crossover) comparte con este volumen el ciclo narrativo Dioses y monstruos. La distinción entre ambas publicaciones de Amber V. Nicole está en sus respectivas numeraciones, 3.1 y 3.2.",
+      "texto": "La diosa de la guerra continúa la amenaza de Nismera y obliga a Dianna y Samkiel a colaborar tras nuevas pérdidas, mientras El despertar de la reina maldita desarrolla la fase previa de desconfianza y rebelión. Trono de dioses presenta un conflicto anterior marcado por la venganza de Dianna y el peligro del ejército de Kaden.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427248854"
+        "isbn-9788427248854",
+        "isbn-9788427246997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a30db51bd27348db",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1cded38de0c7d513",
+  "origen": "copilot-web"
 }

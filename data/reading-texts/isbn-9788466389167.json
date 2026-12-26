@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan ficción vinculada a la historia tienen en El niño que perdió la guerra (Julia Navarro) una novela de narrativa contemporánea. Sus 640 páginas corresponden a una lectura de extensión considerable.",
+      "texto": "Para lectores de novela histórica entre Madrid 1938 y Moscú 1939, con un niño de cinco años en el centro. Clotilde dibuja para diarios republicanos y su marido decide enviar a Pablo a la Unión Soviética contra su voluntad.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Borís Petrov cruza una España en llamas y Anya acoge a Pablo junto a Igor en Moscú. Poesía y música, sospechosas para el poder, unen a dos madres frente al terror estalinista y el Gulag.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una familia moderna y El niño que perdió la guerra (Julia Navarro) pertenecen a la producción narrativa de Julia Navarro. La primera gira alrededor de la familia de Martha y Thomas, mientras que la segunda combina narrativa contemporánea e historia.",
+      "texto": "Por si un día volvemos parte de huir de un crimen involuntario, con exilio y regreso como eje. Una Familia Moderna / A Modern Family mira identidad contemporánea; este relato cruza Guerra Civil, Stalin y cultura como resistencia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408299592",
+        "isbn-9798890989444",
         "isbn-9788401033797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fed1296af37b2c70",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e3ff36e7e6323bf9",
+  "origen": "meta-web"
 }

@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que buscan una historia extensa dentro de una serie narrativa. El título lo identifica como el n.º 2 de la Serie Reino, por lo que se ajusta menos a quienes prefieren comenzar una colección desde su primer volumen.",
+      "texto": "Segunda parte de El Reino, en bolsillo de 456 páginas: se recomienda a lectores de Jo Nesbo que vienen de Carl y Roy Opgard. Carl lleva el balneario ostentoso, Roy la gasolinera y el sueño de la mayor montaña rusa de madera, con traducción de Lotte Katrine Tollefsen.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo reúne 456 páginas en una edición física pensada para facilitar su transporte. Kindle permite prescindir del volumen impreso, mientras que el audiolibro ofrece la posibilidad de seguir la historia durante desplazamientos o tareas cotidianas.",
+      "modulo": "encaje_documentado",
+      "texto": "Una autopista estatal amenaza balneario y parque soñado justo cuando el alguacil roza pruebas de crímenes pasados. Defender pueblo, apellido y hermano exige ensuciarse las manos sin bajarse de la marcha.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El reino (Serie Reino 1) (Best Seller | Ficción) comparte autoría y serie, y su título lo identifica como el n.º 1 frente al n.º 2 de este volumen. Sin piedad (Harry Hole 14) también pertenece a la narrativa de misterio de Jo Nesbo, pero sitúa su investigación en el ámbito policial.",
+      "texto": "El reino abre la Serie Reino y presenta el punto de partida de los hermanos en Os, antes del triunfo relativo. El rey de Os los encuentra con balneario y gasolinera en marcha, autopista estatal amenazando proyectos y alguacil cerca de probar crímenes pasados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466359900",
-        "isbn-9791387740382"
+        "isbn-9788466359900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf0ad4fe7391ee8a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "bcb223c7b2fb635c",
+  "origen": "meta-web"
 }

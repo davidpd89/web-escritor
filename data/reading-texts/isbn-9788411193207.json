@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enric Sánchez reúne relatos en 208 páginas, con Diana como editorial. Quien prefiere leer piezas separadas antes que una novela continua encuentra esa estructura en Y mientras tanto la vida (Relatos).",
+      "texto": "Colección de 208 páginas nacida de boletines y crónicas breves, pensada para seguidores de Vidas contadas. Sirve a quienes leen estampas íntimas en ratos sueltos, en tapa blanda o Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cartas y escenas de memoria revisan rupturas, amistades y lugares abandonados sin construir un argumento único. El conflicto surge del contraste entre la fugacidad de lo vivido y el deseo de conservarlo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los pájaros nunca miran atrás mientras vuelan: La libertad que proviene del desapego (Relatos), de Shiva Ryu, comparte la forma de relatos. Y mientras tanto la vida (Relatos) se diferencia por la firma única de Enric Sánchez y por no llevar el desapego en el título.",
+      "texto": "A diferencia de Los pájaros y otras historias de cine, prescinde de la ficción de género o el guion clásico para sostener un tono confesional. Con El inventario de las sombras comparte la brevedad, pero con pulso autobiográfico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411192163"
+        "isbn-9791388299438",
+        "isbn-9791388032189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2006776b2ee3faef",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "97699478fc0f0c5f",
+  "origen": "gemini-web"
 }

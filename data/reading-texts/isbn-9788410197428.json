@@ -4,51 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Priorato del Naranjo (edición limitada) (Campaña Ahora por menos) se dirige a lectores de fantasía que buscan una novela extensa con componentes de aventura. Sus 864 páginas la alejan de las lecturas breves y de quienes prefieren historias que puedan terminarse en pocas sesiones.",
+      "texto": "La disputa entre reinos, religiones y criaturas legendarias sostiene esta novela de fantasía épica. Recomendada desde los 14 años, interesa a lectores de historias extensas con varias protagonistas y conflictos políticos. Samantha Shannon alterna las intrigas de la corte de Inys con el aprendizaje de una futura jinete de dragón.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años marcan la recomendación para una historia de 864 páginas con asesinatos, amenazas de destrucción y conflictos religiosos. La reina Sabran IX afronta peligros dentro de su corte, mientras Ead Duryan utiliza magia clandestina para protegerla. La violencia y la tensión política forman parte de una narración fantástica de gran extensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La continuidad de la Casa de Berethnet depende de que Sabran IX tenga una heredera, mientras una amenaza antigua vuelve a despertar. Ead Duryan protege a la reina mediante poderes prohibidos y Tane afronta una decisión que compromete su formación como jinete de dragón. Las diferencias religiosas entre Este y Oeste amplían el conflicto más allá de la sucesión monárquica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El Priorato del Naranjo (edición limitada) (Campaña Ahora por menos) se presenta en formato de bolsillo bajo el sello Roca Bolsillo. Esta edición limitada reúne 864 páginas en castellano con encuadernación en tapa blanda.",
+      "texto": "La edición limitada de El Priorato del Naranjo se presenta en formato de bolsillo con traducción de Jorge Rizzo Tortuero. Reúne la novela completa de Samantha Shannon en 864 páginas. Su extensión conserva las distintas líneas narrativas sobre la corte de Inys, los dragones y las tensiones religiosas entre territorios.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
+        "traduccion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y formato de bolsillo, con 864 páginas. Esta presentación permite reunir una novela de fantasía extensa en un volumen de cubierta flexible, aunque su número de páginas sigue siendo relevante para el transporte y la lectura fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Era de Huesos 3 - La canción del mañana (Best Seller | Ficción) comparte autoría con El Priorato del Naranjo (edición limitada) (Campaña Ahora por menos), pues ambos son de Samantha Shannon. El primero se identifica en su título como una entrega numerada, mientras que el segundo se presenta aquí como una edición limitada de una novela de fantasía y aventuras.",
+      "texto": "La canción del mañana también presenta una protagonista enfrentada a amenazas políticas y poderes extraordinarios, aunque transcurre en un Londres distópico. El Priorato del Naranjo desarrolla esos conflictos en un mundo de reinos, religiones y dragones. El clan sin nombre comparte la fantasía de aventuras organizada alrededor de una serie, pero pertenece a otra trilogía.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410197220"
+        "isbn-9788410197220",
+        "isbn-9791388365164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed3b522a8fba60e5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b5f9ec485c722321",
+  "origen": "copilot-web"
 }

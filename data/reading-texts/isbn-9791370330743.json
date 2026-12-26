@@ -1,44 +1,39 @@
 {
   "id": "isbn-9791370330743",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sofia Gonzalez Gomez firma Deseo de ser libres, un ensayo de 160 páginas vinculado a historia y política y actualidad. Quien busque una novela o una lectura infantil no encontrará aquí ese planteamiento.",
+      "texto": "Adecuado para lectores interesados en la disidencia cultural de los años cincuenta y sesenta. Sofia Gonzalez Gomez recorre en 160 páginas las protestas de 1956 y su eco en librerías y revistas. Exige atención a nombres propios del mundillo intelectual.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sofia Gonzalez Gomez publica Deseo de ser libres en Editorial Comares, en tapa blanda y con 160 páginas. Es un ensayo breve para llevar a una clase, una reunión o un viaje corto y anotar al margen sin cargar un tomo pesado. Si se prefiere pantalla, escucha o una encuadernación rígida para la estantería, esas vías no aparecen disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo una generación que no vivió el frente intentó abrir grietas en el régimen mediante prensa, aulas y ficción. Reúne a figuras como Carmen Martín Gaite, Carlos Barral y José Luis Aranguren. El enfoque privilegia el archivo cultural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bases conceptuales y evolución histórica del pensamiento panibérico acota su tema al pensamiento panibérico, frente al título más abierto de Deseo de ser libres. Cuatro fronteras: Una reinterpretación de la geopolítica europea desplaza el foco hacia la geopolítica europea.",
+      "texto": "El periódico de la democracia revisa medio siglo de historia española desde la trayectoria de un diario, mientras este ensayo se detiene en un brote universitario. Usted debería saber: La historia secuestrada de la monarquía mira hacia la monarquía y sus secretos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411024730",
-        "isbn-9788417951665"
+        "isbn-9788484877615",
+        "isbn-9788439747161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b38eb1108d975e9e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1ec1a73d95da5707",
+  "origen": "gemini-web"
 }

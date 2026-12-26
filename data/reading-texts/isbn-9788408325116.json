@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen misterios escolares con protagonistas de su edad. No encaja con quien busca una novela para adultos o un manual de autoayuda sin trama.",
+      "texto": "Desde los 6 años, Los PATIO 3 se recomienda a lectores de misterios escolares que también trabajan sus emociones. Es la tercera entrega de la colección y plantea un sabotaje durante un concurso de inglés. Óscar, Paula, Alba e Isaac investigan mientras afrontan comparaciones, preocupaciones y la sensación de ser diferentes.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, de Destino Infantil & Juvenil, sus 128 páginas aguantan el uso diario en la mochila y el préstamo entre compañeros; el título lo identifica como el n.º 3. En Kindle, Los PATIO 3. El enigma del concurso imposible se lleva entero en la tableta para releer pistas del concurso imposible.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años, las 128 páginas de Los PATIO 3 permiten seguir una investigación escolar con espacio para reflexionar sobre las emociones. La edición de tapa dura combina las pistas del concurso saboteado con el recurso del Mando del Poder, que transforma sentimientos difíciles en acciones comprensibles. También está disponible en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 3 y continúa a Los PATIO 1. El misterio de la carta dorada y Los PATIO 2. El caso de las croquetas azules, de los mismos autores, Anna Morató García, Núria Aparicio Marcos. Mantiene el colegio y el enigma, mientras que los títulos de Creo en ti dejan el misterio para centrarse en cuentos de decisiones y hábitos.",
+      "texto": "Los PATIO 2 utiliza una anomalía en el comedor para desarrollar un misterio relacionado con los nervios y las preocupaciones. Los PATIO 3 traslada la investigación a un concurso de inglés y añade el problema de las comparaciones personales. Ambos mantienen el entorno escolar y el Mando del Poder como recurso para comprender las emociones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320289",
-        "isbn-9788408320265",
-        "isbn-9788448852788"
+        "isbn-9788408320265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8b7adc7a3700faa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0270b88330416180",
+  "origen": "copilot-web"
 }

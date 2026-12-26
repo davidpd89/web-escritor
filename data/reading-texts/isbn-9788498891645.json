@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción dispuestos a abordar 504 páginas de Arthur C. Clarke. El título lo presenta como trilogía, así que no responde a quien busque una pieza breve y única.",
+      "texto": "Aficionados a la ciencia ficción dura y a la arqueología del género hallan aquí tres novelas tempranas de Arthur C. Clarke. Alamut publica 504 páginas en tapa dura de 850 g, traducidas por Julián Díez González. Anticipa cohetes reutilizables y estaciones.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 504 páginas, la tapa dura ayuda a que Trilogía del espacio: 124 mantenga la encuadernación durante una lectura larga por sesiones. Funciona bien para dejarlo en casa, retomarlo y consultar el avance sin forzar el lomo. Para viajes o lectura en transporte, ese volumen se vuelve incómodo frente a un formato digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Consorcios lunares, estancias orbitales y un hundimiento en polvo fino ponen a prueba el cálculo técnico de los personajes. Arthur C. Clarke construye tramas de ingeniería y rescate. El suspense nace de la física.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura de Alamut con traducción de Julián Díez González que reúne Preludio al espacio e Islas en el cielo inéditas en castellano, junto a nueva traducción de Naufragio en el mar de la Luna. Aporta valor de rescate editorial.",
+      "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con La ciudad y las estrellas: 120, de Arthur C. Clarke, por autoría y género. La diferencia principal está en el planteamiento del título: trilogía frente a un solo título numerado.",
+      "texto": "Con Cita con Rama comparte la fascinación de Arthur C. Clarke por las estructuras orbitales, pero aquí prima el arranque histórico de la astronáutica. Frente a El fin de la infancia, cambia la especulación evolutiva por problemas técnicos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788498891591"
+        "isbn-9788419260048",
+        "isbn-9788445002698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "017846a19abd7764",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cc39e61fe2ab9ed1",
+  "origen": "gemini-web"
 }

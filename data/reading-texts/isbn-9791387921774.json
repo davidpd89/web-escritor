@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Battle Beast protagoniza Invencible: Battle Beast nº 01: 1 (Superhéroes), de Robert Kirkman, Ryan Ottley y Annalisa Leoni. El título lo identifica como el n.º 01 dentro de ese personaje.",
+      "texto": "Tomo único derivado de Invencible para seguidores del cómic de superhéroes que busquen combates cósmicos sin rodeos. Robert Kirkman, Ryan Ottley y Annalisa Leoni reúnen 168 páginas, nº 181 en Cómics y novelas gráficas de superhéroes el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic edita Invencible: Battle Beast nº 01: 1 (Superhéroes) en tapa dura con 168 páginas y también en Kindle. Son 168 páginas en un tomo de superhéroes.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 17 años, encaja con público adulto o juvenil mayor habituado a violencia explícita y carnicería intergaláctica. Sus 580 gramos en tapa dura reflejan un volumen compacto pero contundente.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un guerrero condenado por su propia sed de sangre recorre el cosmos buscando quien lo mate antes de dañar a los suyos. El conflicto gira en torno a esa búsqueda suicida frente a rivales de escala viltrumita.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Invencible nº 04/06: 4 (Superhéroes), de Robert Kirkman, Ryan Ottley, Cory Walker, sigue la línea principal de Invencible, frente al foco en Battle Beast. The Walking Dead nº 05/08: 5 (Terror), de Robert Kirkman, Charlie Adlard, pasa al terror.",
+      "texto": "A diferencia de El poder del fuego nº 06/06, centrada en un cierre fantástico de tono abrasador, aquí manda el choque de fuerzas del universo Invencible. Con Invencible nº 04/06 comparte el equipo creativo, pero aísla a un secundario letal.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410471665",
-        "isbn-9788410471184"
+        "isbn-9791388103469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f5acb4728a2137f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b4f4810d5106ed58",
+  "origen": "gemini-web"
 }

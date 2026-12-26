@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las mujeres de mi vida pone a las mujeres en el centro de 304 páginas de humor y cómic de Maitena. Sirve para leer viñetas en ratos sueltos y volver a páginas concretas sin seguir una trama única. Quien busque una novela en prosa, con capítulos continuados, encontrará otro formato de lectura.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Maitena suma 304 páginas en tapa dura, un volumen pensado para quedarse en casa, prestarse y regalarse. La tapa dura protege mejor las viñetas en relecturas frecuentes que una cubierta flexible. Para llevarlo a diario hay que contar con ese grosor.",
+      "texto": "Antología de viñetas para quienes busquen un recorrido panorámico por la obra de Maitena. Sus 304 páginas condensan maternidad, pareja y cuerpo en piezas breves de humor observacional.",
       "evidencias": [
         "autores",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como muestrario retrospectivo más que como serie cerrada, mezclando piezas conocidas con bocetos y material inédito. El conflicto surge del contraste entre expectativas sociales y vida cotidiana.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición revisada en tapa dura de Lumen fechada el 30 de abril de 2026, con prólogo de Flavita Banana. También convive en el catálogo con tapa blanda y Kindle.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todas las mujeres alteradas, de Maitena, comparte autora y protagonismo femenino con Las mujeres de mi vida. A calzón quitado (La Volátil), de Agustina Guerrero, cambia de autora manteniendo el humor gráfico.",
+      "texto": "A diferencia de Todas las mujeres alteradas, centrada en un único ciclo, este volumen cruza varias etapas de la autora. Frente a Todas las superadas, amplía el abanico con inéditos y revisiones.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426434005",
-        "isbn-9788426403377"
+        "isbn-9788426434258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b9c4f23b735d35e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2d9d6505a85faaf5",
+  "origen": "gemini-web"
 }

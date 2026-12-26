@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles que empiezan a familiarizarse con el cómic y disfrutan de las aventuras con elementos de misterio. Sus 80 páginas ofrecen una extensión limitada para iniciarse en la narrativa gráfica, frente a quienes ya buscan novelas largas escritas íntegramente en prosa.",
+      "texto": "Primer volumen de Brigada felina entre 7 y 9 años para primeros lectores que empiezan solos. Susanna Isern convoca felinos a recuperar el rubí de la duquesa Zafira Garra Real. Viñetas dinámicas y texto accesible ocupan 80 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 9 años, 80 páginas en tapa dura de 16,13 × 22,23 cm combinan imagen y texto accesible. Al final, una parte narrativa da un paso más tras las viñetas. Trampas y misterios en isla remota sostienen confianza lectora.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para manipular y releer las 80 páginas de este cómic infantil. Kindle permite llevarlo en un dispositivo electrónico, aunque el tamaño de la pantalla condiciona la comodidad con la que se observan las viñetas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Brigada Felina 2 - El secreto de Zarpafilada comparte autora, serie y componente de aventuras con este cómic. Los títulos distinguen ambos volúmenes por su numeración y por el motivo de cada aventura: los guardianes de una isla y un secreto.",
+      "texto": "Guille detective y el misterio del libro roto deja pistas en el libro más antiguo de la biblioteca. Brigada Felina 1 persigue un rubí robado y escondido en isla remota para Zafira Garra Real. Misterio bibliotecario frente a rescate felino con trampas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448873639"
+        "isbn-9791387614317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "184205a8862509fd",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5833df1d6eb63a16",
+  "origen": "meta-web"
 }

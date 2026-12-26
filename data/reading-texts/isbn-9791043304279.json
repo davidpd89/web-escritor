@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hachi y Maruru dan nombre a una serie de Yuri Sonoda cuyo título identifica este volumen como el n.º 6. Pika Ediciones lo clasifica como cómic y narrativa juvenil, dentro de Seinen - Maruru y Hachi.",
+      "texto": "A partir de 12 años, para seguidores de manga costumbrista centrado en animales. Sexto volumen de Los amigatos Hachi y Maruru, con guion y dibujo de Yuri Sonoda en 144 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "autores",
-        "editorial",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pika Ediciones encuadernó en tapa dura el tomo de Yuri Sonoda fechado el 18 de junio de 2026. Son 144 páginas en castellano dentro de Seinen - Maruru y Hachi, con ISBN 9791043304279. Tapa blanda, Kindle y audiolibro no figuran entre sus formatos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El conflicto gira en torno a la distancia física y al cuidado mutuo sin estridencias dramáticas. Pika Ediciones lo edita en tapa dura con traducción de Marta Gallego E., manteniendo un tono amable.",
       "evidencias": [
+        "sinopsis_editorial",
         "editorial",
         "formatos_disponibles",
-        "autores",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "isbn13"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Acompaña los retos separada de Hachi y Maruru mientras se acerca su reencuentro en la calle. Funciona como entrega de continuidad breve para quienes ya conocen el vínculo de ambos gatos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alya a veces me susurra en ruso, 8 (Shônen - Alya), de SunSunSun, también es un manga seriado de Pika Ediciones en su catálogo afín. Aquí el centro son Hachi y Maruru, mientras que aquel título gira en torno a Alya y a los susurros en ruso.",
+      "texto": "Con Fukuneko. Los gatos de la felicidad coincide en el afecto felino, pero aquí pesa más el realismo callejero que el componente de deidades. De The Fable se aleja por completo al prescindir de la sátira criminal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791043306877"
+        "isbn-9791043306778",
+        "isbn-9782811699178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f82ce5a9e620468b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "60ed28ef09e7f913",
+  "origen": "gemini-web"
 }

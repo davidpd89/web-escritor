@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Lena Rivera suma aquí 672 páginas en Debolsillo, en una novela de ambiente histórico y trama familiar. Quien viene de su libro sobre varias generaciones unidas por una Singer puede seguir con una lectura más larga de la autora.",
+      "texto": "Aficionadas a historias de mujeres a lo largo de un siglo convulso reconocerán ese recorrido en Manuela. Su vínculo con Alexandra, la costura aprendida en la mansión y la ausencia de Telva sostienen el interés principal.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El lujo de la mansión y la pobreza de origen separan a Manuela de Alexandra sin impedir su vínculo. La guerra las pone a prueba cuando Telva parte a Rusia y la madre intenta recuperarla muchos años después.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Debolsillo fecha el 2025-01-02 esta edición limitada de Ana Lena Rivera, con 672 páginas. Se distingue de Las herederas de la Singer (edición limitada) (Campaña | Ahora por menos) por editorial, extensión y fecha.",
+      "texto": "Debolsillo ofrece esta edición limitada en libro de bolsillo, con tapa blanda, Kindle y audiolibro entre los formatos. El texto es la novela de Manuela y Telva ya conocida por Las herederas de la Singer de su autora.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "numero_paginas",
         "titulo",
-        "afines_catalogo"
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las herederas de la Singer (edición limitada) (Campaña | Ahora por menos) articula cuatro generaciones en torno a una máquina de coser; este título de Ana Lena Rivera llega a 672 páginas. La hermana perla (edición limitada) (Las Siete Hermanas): La historia de CeCe (Campaña | Ahora por menos), de Lucinda Riley, forma parte de Las Siete Hermanas.",
+      "texto": "La casa de huéspedes sitúa su arranque en Madrid en 1937 con Elvira y Ángela separadas por una explosión. Las herederas de la Singer sigue a mujeres unidas por una Singer, mientras aquí manda la ausencia de Telva.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466377249",
-        "isbn-9788466387828"
+        "isbn-9788466389037"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4ac0b4069452830",
+  "encargo": 2,
+  "fuente_hash": "fdafeaeac7316c25",
   "origen": "meta-web"
 }

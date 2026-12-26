@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prince y Purple Rain ocupan el título en su 40 Aniversario, dentro de Música. Andrea Swensson escribe para quien sigue a Prince y quiere un volumen centrado en ese disco y esa etapa.",
+      "texto": "Volumen conmemorativo para seguidores de la música pop y rock que desean desmenuzar canción a canción un disco de 1984. Andrea Swensson despliega 176 páginas en Libros Cúpula. Figuró en el nº 340 en Historia de la música y crítica el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Prince & Purple Rain. 40 Aniversario (Música), de Andrea Swensson, sale en Libros Cúpula en tapa dura con 176 páginas. Es el único formato disponible, sin Kindle ni audiolibro, para un volumen centrado en Prince y en Purple Rain. Quien lo quiera leer tendrá que hacerlo en esa edición impresa en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura por los cuarenta años del álbum, fechada el 1 de abril de 2026, con prólogo de Maya Rudolph y reproducciones de archivo. El formato de 18 × 12 × 18 cm y 1530 g refuerza su carácter de objeto conmemorativo. Incluye fotografías de época.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Raíces en Minneapolis, dinámicas con The Revolution, banda sonora y rodaje posterior articulan una crónica discográfica. El enfoque recorre notas, premios y piezas derivadas sin perder el contexto biográfico. Se edita en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Mr. Moonlight: Brian Epstein y la creación de los Beatles (Música), de Philip Norman, ambos miran la música desde una figura y un momento concretos. Prince & Purple Rain. 40 Aniversario se ancla en un álbum; el otro, en Brian Epstein y la creación de los Beatles.",
+      "texto": "Con El punk en 50 canciones comparte la lectura cultural del sonido, pero aquí se concentra en un solo álbum y su universo visual. A diferencia de Extremoduro: De Profundis, no sigue la trayectoria entera de un grupo sino el hito de 1984.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448049461"
+        "isbn-9788448050153",
+        "isbn-9788448045333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "159cd915439721d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9b1eefb38b0f32d1",
+  "origen": "gemini-web"
 }

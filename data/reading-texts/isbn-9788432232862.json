@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "960 páginas hacen de La noche de los tiempos la novela más extensa de este conjunto de Antonio Muñoz Molina. Booket la publica en la Biblioteca A. Muñoz Molina como narrativa contemporánea.",
+      "texto": "Atraerá a lectores de amor clandestino en año previo a guerra civil española, en novela de 960 páginas. Ignacio Abel, arquitecto, llega a estación de Pennsylvania en octubre de 1936 tras escapar vía Francia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esposa e hijos incomunicados tras frentes conviven con recuerdo de mujer de su vida. Negrín, Moreno Villa y Bergamín transitan entre ficción, crispación social y fanatismos ideológicos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sefarad (Biblioteca A. Muñoz Molina) comparte colección y autor, con un título de una palabra frente a La noche de los tiempos. Ardor guerrero (Biblioteca Breve) cambia de colección a Biblioteca Breve.",
+      "texto": "Ardor guerrero cronica servicio militar, juventud e intolerancia en cuartel posterior. El jinete polaco consagró a Antonio Muñoz Molina con memoria familiar de Mágina, no huida de Ignacio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432232329",
-        "isbn-9788432248979"
+        "isbn-9788432248979",
+        "isbn-9788432243356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52b26414a368c283",
+  "encargo": 2,
+  "fuente_hash": "8280398c1109139f",
   "origen": "meta-web"
 }

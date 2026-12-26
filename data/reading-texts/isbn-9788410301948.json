@@ -4,18 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para fans infantiles de Ladybug que leen aventuras breves con ilustraciones. Marinette pierde un libro de historia con su nombre y teme que Alya descubra su identidad. El tercer volumen mezcla museo, momias y secreto personal en 96 páginas.",
+      "texto": "Fans de Ladybug y Cat Noir siguen aquí el tercer tomo de La biblioteca rosa. Marinette pierde un libro con su nombre y debe recuperarlo antes de que Alya ate cabos sobre su identidad.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 96 páginas ilustradas, la aventura se lee como un episodio largo en París. La edad señalada es 8 años y la acción se concentra en el museo del Louvre, entre momias vivientes y un ritual ancestral.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Regreso a la Grecia de los mitos transporta a Juan y Jara a buscar los ojos de Antenea entre monstruos. Esta momia está muy viva se queda en París, con Jalil convertido en El Faraón y Nefertiti como amenaza ritual. Viaje mítico frente a misión urbana con identidad secreta.",
+      "texto": "Regreso a la Grecia de los mitos lleva a Juan y Jara tras los ojos de Antenea, con monstruos míticos. Aquí el mito egipcio entra en el Louvre y el riesgo principal es que Alya descubra quién es Ladybug.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781836069522"
@@ -25,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e1a7f5a77df2a015",
+  "fuente_hash": "bf5f38dd5a88173e",
   "origen": "meta-web"
 }

@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Love Com nº 17/17 (Manga Shojo), de Aya Nakahara, marca en el título el cierre de la serie, así que pide haber seguido los tomos anteriores de Love Com. Planeta Cómic lo sitúa entre romance, juvenil y cómic y novela gráfica, con 208 páginas para quien lee manga shojo en orden hasta el final.",
+      "texto": "Cierre de serie en 208 páginas, pensado desde 12 años para quienes siguieron el choque de estaturas entre Risa Koizumi y Atsushi Ôtani. Aya Nakahara remata el recorrido con traducción de Daruma Serveis Lingüistics S.L. Pide haber seguido la relación.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas en tapa blanda componen Love Com nº 17/17 (Manga Shojo), de Aya Nakahara, en Planeta Cómic. El tomo final sale en castellano el 2026-02-25 y solo en ese impreso, sin Kindle ni tapa dura entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años resulta amable y accesible, sin aristas más duras que las inseguridades de instituto y el paso a la vida adulta. El humor costumbrista suaviza cualquier roce.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne al grupo tras graduarse para comprobar cómo evoluciona una pareja nacida de la burla y el orgullo mutuo. El conflicto abandona el enredo escolar por la continuidad del vínculo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Llegando a ti nº 24/30 (Manga Shojo), de Karuho Shiina, también es Manga Shojo numerado, pero su título marca 24/30 frente al 17/17 de Love Com. Nana nº 01/07: 1 (Manga Shojo), de Ai Yazawa, empieza una serie en el 1 en lugar de cerrarla.",
+      "texto": "Comparte comedia romántica juvenil con Hace falta más que una cara bonita para enamorarme nº 08, pero llega al desenlace de pareja consolidada tras el instituto. Frente a Un secreto entre ella y yo nº 02/03, prioriza el gag físico y el cierre coral.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388100307",
-        "isbn-9788411618250"
+        "isbn-9791387918286",
+        "isbn-9791387920708"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9e220eecc139810",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "11912ac2d9551d9e",
+  "origen": "gemini-web"
 }

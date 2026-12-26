@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere Ciencia ficción en formato breve y directo. El fin de la infancia (Ciencia Ficción) de Arthur C. Clarke, con 225 páginas, encaja con quien busca clásicos del género, no con quien quiera saga de mil páginas.",
+      "texto": "Novela breve de 225 páginas para lectores atraídos por paradojas filosóficas. Luis Domènech firma la traducción de esta edición de Editorial Planeta, ligera con 160 gramos. Resulta manejable para quien quiere una historia cerrada de ciencia ficción especulativa sin compromisos de saga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial",
+        "medidas_y_peso",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 225 páginas invitan a lectura de fin de semana; en Kindle se lleva entero en el móvil y permite ajustar letra. La edición de Editorial Planeta mantiene ambos soportes.",
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de visitantes que erradican miserias y traen prosperidad desemboca en una fractura cultural. El conflicto reside en aceptar una armonía impuesta que cierra el horizonte humano. La premisa examina qué ocurre tras la extinción de la raza humana como cierre evolutivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cita con Rama (ed. ilustrada) (Nova), los dos son de Arthur C. Clarke y Ciencia ficción, pero El fin de la infancia es novela independiente de 225 páginas, mientras Cita con Rama es inicio de saga con nave-mundo. Difiere el tipo de conflicto y la extensión.",
+      "texto": "Comparte el vértigo especulativo de Una odisea espacial, aunque condensa el desenlace en un volumen ágil sin sagas de seguimiento. Frente a Las fuentes del paraíso, sustituye la hazaña ingenieril por una disyuntiva colectiva.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419260048"
+        "isbn-9788466343220",
+        "isbn-9788498891317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d22d7065d11cb56",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e2785914e1aac855",
+  "origen": "gemini-web"
 }

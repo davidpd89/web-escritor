@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Tierra y sus rocas son el centro de Los susurros de las rocas: Relatos de la Tierra, de Anjana Khatwa. La obra se sitúa en la divulgación científica y relaciona su asunto con la historia y la ciencia. Su planteamiento, anunciado como relatos de la Tierra, ofrece una aproximación narrativa a ese conocimiento.",
+      "texto": "Lectores de ciencia divulgativa que acepten alternar estratigrafía con relatos de origen y memoria. Anjana Khatwa enlaza en 400 páginas Stonehenge, Lalibela, los Andes y el pounamu de Aotearoa/Nueva Zelanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los susurros de las rocas: Relatos de la Tierra puede adquirirse en tapa blanda o Kindle. La edición impresa de Alianza Editorial tiene 400 páginas en castellano y lleva el ISBN 9791370092443. Kindle constituye la alternativa digital al volumen de tapa blanda.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La escala geológica dialoga con el testimonio íntimo en esta edición de Alianza Editorial traducida por Dulcinea Otero-Piñeiro. Examina cómo las formaciones rocosas sostienen ciudades, ritos y vínculos humanos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras La guía WTF del universo recorre paradojas físicas y cosmológicas, este libro ancla la especulación en lugares tangibles. Frente a Aparece un mundo, desplaza la exploración de la conciencia hacia el registro mineral.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491999621",
+        "isbn-9791387904456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8baba70c9d59f2d9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "79fd3a20f3c0ea43",
+  "origen": "gemini-web"
 }

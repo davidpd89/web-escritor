@@ -4,15 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El octavo Marcus Pocus se recomienda a primeros lectores que disfrutan con la magia, el humor y las aventuras ilustradas. Un encargo de pizza para Merlín lleva a los protagonistas hasta Camelot, donde deberán afrontar un problema mayor que el reparto. La historia es independiente y utiliza capítulos breves.",
+      "texto": "Primeros lectores desde los 6 años tienen en Marcus Pocus una aventura autoconclusiva de magia y humor. Es el octavo tomo de una serie de nueve, spin off de Anna Kadabra, con capítulos breves e ilustraciones de David Sierra Listón. El pedido de pizza para Merlín lleva a Marcus y sus amigos hasta un Camelot en ruina.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Capítulos breves e ilustraciones reparten las 128 páginas para lectores de 6 años en adelante. La trama de Camelot en ruina se sigue sin haber leído los tomos anteriores de Marcus Pocus.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Marcus Pocus 9. Ruedas embrujadas también plantea una misión independiente para Marcus y sus amigos, pero cambia el viaje a Camelot por una competición de vehículos en Suncity. Pizzas y dragones utiliza un encargo mágico como punto de partida y sitúa el conflicto en un reino amenazado por la decadencia.",
+      "texto": "Marcus Pocus 9. Ruedas embrujadas cambia Camelot por el gran rally anual de Suncity. Anna Kadabra. El Gran Libro de Anna Kadabra lleva al Club de la Luna Llena de viaje al reino de Oz.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9e1ea8be0fff8703",
-  "origen": "copilot-web"
+  "fuente_hash": "cc28beeb5b8e8e2f",
+  "origen": "meta-web"
 }

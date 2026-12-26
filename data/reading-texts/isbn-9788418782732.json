@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sangre de las promesas: Litoral - Incendios - Bosques - Cielos: 74 (Libros robados), de Wajdi Mouawad, reúne Litoral, Incendios, Bosques y Cielos. Son 508 páginas de teatro, no una sola pieza breve.",
+      "texto": "A partir de 16 años, lectores de teatro contemporáneo encontrarán Litoral, Incendios, Bosques y Cielos reunidos. Wajdi Mouawad compone una tetralogía de 508 páginas sobre recomponer lo perdido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "508 páginas en tapa blanda reúnen Litoral, Incendios, Bosques y Cielos en La sangre de las promesas: Litoral - Incendios - Bosques - Cielos: 74 (Libros robados), de Wajdi Mouawad. Ediciones la Uña Rota lo publica con fecha 2026-02-23. Solo consta tapa blanda entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 16 años para un volumen de 508 páginas con Litoral, Incendios, Bosques y Cielos. La intensidad viene de la infancia herida, la vida entregada hasta perderla o aniquilarla y el deseo de recomponer lo perdido.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Litoral nace arrancado del mar, Incendios del deseo, Bosques de la montaña y Cielos de los pájaros, según Wajdi Mouawad. Leer las cuatro obras seguidas convierte palabras elementales en una búsqueda del otro en el cruce de caminos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía del infinito (LIBROS ROBADOS), de Angélica Liddell, comparte colección y agrupación en trilogía, frente a los cuatro títulos de Wajdi Mouawad. Dämon: El funeral de Bergman: 64 (Libros robados) se centra en un funeral y en Bergman.",
+      "texto": "Los demonios y otras adaptaciones teatrales reúne seis adaptaciones de Albert Camus, cuatro inéditas en castellano. Luces de bohemia y Divinas palabras vuelven al esperpento crítico de Valle-Inclán.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418782527",
-        "isbn-9788495291462"
+        "isbn-9788466358149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caf4122949862c88",
+  "encargo": 2,
+  "fuente_hash": "0959765edae9285c",
   "origen": "meta-web"
 }

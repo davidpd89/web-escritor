@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kidan Adane cierra la trilogía Immortal Dark, por lo que este volumen exige los anteriores. Desde los 12 años según su clasificación juvenil, aunque el viaje a Etiopía y el vampiro ancestral elevan la escala.",
+      "texto": "El cierre de Immortal Dark está dirigido a lectores desde los 16 años que hayan seguido la evolución de Kidan. Su combinación de romance entre enemigos, mitología vampírica y decisiones irreversibles recompensa especialmente a quienes conocen los conflictos de las entregas anteriores.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada a mayores de 16 años, esta conclusión presenta violencia sangrienta, relaciones sentimentales atravesadas por el odio y amenazas contra la humanidad. Su intensidad emocional y los sacrificios exigidos a la protagonista pueden resultar perturbadores.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Convertirse en Sabia es el objetivo de Kidan para salvar a Yusef y devolver a GK su humanidad. Enemies to lovers y vampiro x humana resumen el conflicto romántico dentro de la fantasía.",
+      "texto": "Kidan viaja a Etiopía para recibir la enseñanza de un vampiro ancestral y alcanzar el poder de una Sabia. La posibilidad de salvar a sus seres queridos exige enfrentarse a las consecuencias de sus propios actos, dentro de una fantasía donde el amor y la supervivencia entran en conflicto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Steelborn: Hija del acero (Steelborn 1) (Sin límites) abre serie con enemies to lovers y una misión mortal. Infernal Vow (Saga Immortal Dark 3): Un amor salvaje. Una historia ancestral. Un desenlace inmortal (Sin límites) hace lo contrario: cierra una trilogía de vampiros ya empezada.",
+      "texto": "Steelborn: Hija del acero también combina la atracción entre enemigos con secretos y amenazas mortales. Mientras aquella novela inicia una historia marcada por una misión peligrosa, Infernal Vow culmina un conflicto vampírico en el que pesan los sacrificios acumulados durante toda la trilogía.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788419982827"
@@ -32,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c7d49939eafafca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7933c1cd7690f577",
+  "origen": "chatgpt-web"
 }

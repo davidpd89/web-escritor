@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fútbol y supercracks de 2026 ocupan 336 páginas para público infantil aficionado a este deporte. Quien no siga el fútbol o busque una novela tendrá aquí un libro de ocio centrado en jugadores.",
+      "texto": "Desde los 7 años, los aficionados al fútbol pueden repasar la temporada 2024-25 mediante datos y cuestionarios. El recorrido incluye la rivalidad entre Real Madrid y Barça, los enfrentamientos de la Premier League y las competiciones europeas. Combina información sobre futbolistas con actividades para comprobar conocimientos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle evita cargar las 336 páginas en viajes y permite leer en tableta o móvil. Tapa blanda se presta mejor a compartirlo entre hermanos o amigos y a hojearlo en grupo.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 7 años marcan la edad recomendada para esta guía de fútbol, organizada alrededor de partidos, jugadores y competiciones. Sus 336 páginas reúnen estadísticas, historias deportivas y preguntas, por lo que permite consultar apartados concretos sin seguir una narración continua. El contenido corresponde a la temporada 2024-25.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "GOAT. Messi vs. Ronaldo (Los GOAT del fútbol) comparte a Matt Oldfield y Seth Burkett entre sus autores. Supercracks del fútbol 2026 reúne además a Emily Stead y John Murray y no se limita a dos nombres en el título.",
+      "texto": "GOAT. Messi vs. Ronaldo y GOAT. Pelé vs. Maradona se centran en comparar parejas de futbolistas. Supercracks del fútbol amplía el recorrido a los acontecimientos de la temporada 2024-25, con presencia de LaLiga, Premier League y torneos europeos. Añade estadísticas y cuestionarios en lugar de organizarse alrededor de una única rivalidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408302483",
         "isbn-9788408302469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4a081b5efabff06",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "faca6931abdc66b1",
+  "origen": "copilot-web"
 }

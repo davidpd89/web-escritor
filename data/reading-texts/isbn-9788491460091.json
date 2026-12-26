@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La segunda entrega de la edición en 21 tomos de Nana atraerá a lectores de historias sobre independencia y amistad. Las diferencias de carácter entre Nana Komatsu y Nana Oosaki permiten explorar dos maneras de afrontar las relaciones sentimentales y construir una vida en Tokio.",
+      "texto": "Segundo tomo de la serie de 21 entregas de Nana para lectores que disfruten del choque de caracteres bajo un mismo techo. Ai Yazawa entrega 192 páginas en Planeta Cómic, nº 28 en Manga josei el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, resulta accesible por edad de catálogo y trata relaciones fallidas sin explicitud gráfica. Conviene enlazarlo tras el debut para seguir el historial afectivo de Komatsu.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La llegada a una gran ciudad y la decisión de compartir vivienda establecen las bases del vínculo entre las protagonistas. Sus personalidades contrapuestas generan una dinámica narrativa centrada en las aspiraciones individuales y el apoyo mutuo ante las dificultades.",
+      "texto": "La ingenuidad sentimental de Nana Komatsu y la firmeza de Nana Oosaki convergen al compartir piso en Tokio. El conflicto nace de ajustar expectativas dispares en una ciudad exigente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 04/07: 4 (Manga Shojo) retoma la convivencia como elemento de conflicto, esta vez dentro de una relación sentimental con Takumi. El segundo tomo de la edición en 21 volúmenes sitúa el foco en el piso compartido por las protagonistas y el nacimiento de su amistad.",
+      "texto": "A diferencia de Nana nº 04/07, donde la convivencia gira en torno a Takumi y secretos mayores, aquí pesa el arranque de la casa compartida. Con Nana nº 01/21 comparte el tono inicial, pero estrecha el vínculo.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491460084",
         "isbn-9791387780364"
       ]
     }
@@ -33,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "25ce06293ddcce6e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "122f8849567c66a0",
+  "origen": "gemini-web"
 }

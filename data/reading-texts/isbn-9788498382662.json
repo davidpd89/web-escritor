@@ -4,46 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la piedra filosofal es el punto de entrada a la serie fantástica de J.K. Rowling: el título lo identifica como el n.º 1. Su clasificación infantil y juvenil, junto con sus componentes de fantasía y aventuras, la sitúa entre las lecturas de iniciación a este universo narrativo.",
+      "texto": "Para lectores de 8 a 12 años que se estrenan en la serie con el primer volumen. Cartas en Privet Drive, tíos que las confiscan y Hagrid al cumplir Harry once años abren la plaza en Hogwarts.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 256 páginas de Harry Potter y la piedra filosofal se presentan en una edición de bolsillo de Salamandra. El volumen está publicado en castellano, utiliza encuadernación de tapa blanda y se identifica mediante el ISBN 9788498382662.",
+      "modulo": "edad_y_formato",
+      "texto": "256 páginas en tapa blanda o bolsillo y 240 g de 8 a 12 años hacen arranque ligero de llevar. Sobre de pergamino, sello de lacre púrpura y tíos que confiscan cartas ocupan el inicio sin tomo intimidante.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
         "formatos_disponibles",
-        "isbn13"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal (edición MinaLima) (Harry Potter [ediciones ilustradas interactivas] 1): Un precioso libro regalo profusamente ... y repleto de mágicas sorpresas interactivas corresponde a otra presentación de la misma obra de J.K. Rowling. La diferencia está en la edición: MinaLima incorpora ilustraciones y elementos interactivos, mientras que Harry Potter y la piedra filosofal (Harry Potter 1) se presenta como libro de bolsillo de Salamandra.",
+      "texto": "Harry Potter y la cámara secreta continúa en segundo curso con Dobby y petrificados. Harry Potter y la piedra filosofal con cantos pintados repite inicio en edición especial de lujo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498388879",
-        "isbn-9788418174070",
+        "isbn-9788498386325",
         "isbn-9788419868282",
-        "isbn-9788419275806"
+        "isbn-9788419275806",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f877dcf319e81ad0",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1237ca4e5fab7d53",
+  "origen": "meta-web"
 }

@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro puede matar combina fantasía, romance y misterio dentro del ámbito de la romantasy. Kate Eberle firma una obra cuyo título introduce una amenaza vinculada directamente a un libro, mientras su clasificación editorial también la relaciona con las aventuras. Su planteamiento reúne elementos sentimentales y de intriga.",
+      "texto": "Mash-up de intriga y humor metaliterario, pensado para quienes disfrutan de citas torcidas y persecuciones. Kate Eberle sigue en 400 páginas a Roxie tras toparse con Jack y aliarse con el escritor Grant.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Este libro puede matar se publica en tapa blanda y Kindle. La edición impresa de Suma de Letras tiene 400 páginas en castellano y está fechada el 18 de junio de 2026. Kindle ofrece la alternativa digital de esta novela de Kate Eberle.",
+      "modulo": "encaje_documentado",
+      "texto": "La sospecha de habitar una novela negra dispara pistas y giros constantes hasta el desenlace. Suma de Letras lo edita en tapa blanda, Kindle y audiolibro con traducción de Noemí Jiménez Furquet.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) comparte con Este libro puede matar la combinación de fantasía, romance y misterio. Anaís Serrada identifica su obra como una historia oscura de carácter sobrenatural y vinculada a Saga en las sombras, mientras Kate Eberle presenta una amenaza relacionada con un libro. La primera anuncia expresamente su pertenencia a una saga; la segunda destaca el peligro asociado al objeto de su título.",
+      "texto": "Frente a Las termas, cambia el misterio de pueblo y folclore juvenil por una farsa policial adulta con diálogos rápidos. De Una marea oscura y letal se separa al prescindir de criaturas fantásticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409912780"
+        "isbn-9791387906177",
+        "isbn-9788410085428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d10f783f0816c615",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "7441a22bef35fd83",
+  "origen": "gemini-web"
 }

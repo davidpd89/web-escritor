@@ -3,33 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "265 páginas tiene Otra cosa es permanecer, de Paula Romina, publicado por Paripébooks Editorial el 6 de marzo de 2026. Es una edición en castellano de narrativa contemporánea. La única presentación disponible es en tapa blanda.",
+      "modulo": "para_quien",
+      "texto": "Atrae a lectores de narrativa contemporánea breve que toleren un planteamiento conceptual y seco, sin trama expansiva. Paula Romina concentra en 265 páginas y tapa blanda un volumen ligero de 295 g y 21 × 14 cm, pensado para quien lee fijándose en el detalle material más que en el arco de personajes.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "categorias",
-        "formatos_disponibles"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La negativa a tirar una fotografía dispara una indagación sobre cómo destruir químicos tóxicos sin quemarlos. La premisa convierte un objeto doméstico en dilema. El conflicto nace de resistirse al borrado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atentado (Narrativa (Circe)), de Amélie Nothomb, comparte el terreno de la narrativa con un título de una sola palabra. Otra cosa es permanecer, de Paula Romina, se anuncia en cambio desde una frase completa sobre permanecer.",
+      "texto": "El paladar explora la obsesión por un detalle concreto en clave narrativa, mientras aquí el foco recae en la conservación de copias fotográficas. El secreto de la maestra plantea un arco de ficción más convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788477653288"
+        "isbn-9788426438225",
+        "isbn-9788425377242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d81c8521bd46878c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cdf698b762da8b46",
+  "origen": "gemini-web"
 }

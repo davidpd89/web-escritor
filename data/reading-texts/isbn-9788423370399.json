@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que siguen la serie Áncora & Delfín y quieren una entrega de 368 páginas en castellano. No encaja con quien busca no ficción práctica o un caso autoconclusivo sin continuidad de saga.",
+      "texto": "El cuarto caso de Petra Delicado interesa a lectores de crímenes relacionados con secretos y personajes influyentes. La inspectora y Fermín Garzón investigan el asesinato de Ernesto Valdés, un periodista especializado en escándalos. La cantidad de personas perjudicadas por sus publicaciones complica la identificación del culpable.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Ediciones Destino en castellano, con 368 páginas. Ese formato de tapa blanda de 368 páginas permite leer Muertos de papel: 4 (Áncora & Delfín) seguido y guardarlo en la estantería de misterio sin ocupar como un gran formato.",
+      "modulo": "encaje_documentado",
+      "texto": "Ernesto Valdés aparece asesinado en su domicilio después de una carrera dedicada a divulgar información comprometedora. Petra Delicado y Fermín Garzón descubren relaciones ocultas e intereses enfrentados entre los posibles sospechosos. El misterio utiliza el valor de los secretos como elemento central de la investigación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Serpientes en el paraíso: 5 (Áncora & Delfín) y a Un barco cargado de arroz: 6 (Áncora & Delfín) porque comparten autora, Alicia Giménez Bartlett, y numeración dentro de Áncora & Delfín. Se diferencia en que Muertos de papel: 4 (Áncora & Delfín) corresponde al n.º 4 y tiene 368 páginas, mientras los otros son el 5 y el 6.",
+      "texto": "Serpientes en el paraíso continúa la serie de Petra Delicado con su quinto caso y Un barco cargado de arroz ocupa el sexto lugar. Muertos de papel desarrolla una investigación anterior centrada en el asesinato de un periodista del corazón. El conflicto relaciona información comprometedora, intereses personales y posibles motivos criminales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370412",
-        "isbn-9788423370436"
+        "isbn-9788423370436",
+        "isbn-9788423370412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2051a11f2f0c3039",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dcb05f40aaa91529",
+  "origen": "copilot-web"
 }

@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un rey de papel da título a este episodio de Las aventuras de Candela, firmado por Reyes Maria Martínez Hernández. Es una aventura infantil de 136 páginas, con Candela como protagonista de la serie.",
+      "texto": "A partir de 9 años, seguidores de Candela entrarán en un mundo de papel y origami. Una visita lluviosa de noviembre al Museo de Ciencias acaba con ella atrapada tras un descuido en la sala del castillo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Bambú ofrece tapa blanda y Kindle para Candela y el rey de papel (Las aventuras de Candela). El impreso tiene 136 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Ciento treinta y seis páginas, también en Kindle, son más breves que la aventura de Tres Tierras. Ilustraciones de Mercè López Ascanio acompañan pliegues, figuritas y un universo frágil.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Candela y el cocinero de sueños (Las aventuras de Candela) comparte protagonista, serie y autora. Este episodio cambia al cocinero de sueños por el rey de papel como figura central del título.",
+      "texto": "Candela y el cocinero de sueños busca cuatro elementos con Damián para salvar Tres Tierras. Dinosaurios: Guía para terrícolas mira la Tierra con científicos alienígenas, frente a esta papiroflexia peligrosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410860230"
+        "isbn-9788410860230",
+        "isbn-9780241856734"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "487fc78a834a2983",
+  "encargo": 2,
+  "fuente_hash": "b94070d7d72a04dc",
   "origen": "meta-web"
 }

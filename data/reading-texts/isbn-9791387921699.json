@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca Ciencia ficción y Aventuras en cómic y novela gráfica, con el sello Star Wars: Manga en castellano. No encaja con quien no quiera manga en tapa blanda ni historias ligadas a una franquicia de 208 páginas.",
+      "texto": "Seguidores jóvenes de Star Wars que sueñan con empuñar un sable de luz siguen a Nioka, reparadora en la Suerte Azarosa. Kenny Ruiz la pone a aprender el arma jedi mientras otros la buscan con propósitos siniestros.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un asteroide misterioso entrega a Nioka el objeto que desapareció con los jedi tras la caída de la República. Bajo la Primera Orden, proteger el sable y sobrevivir exige encontrar maestro y entender su poder.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda de Planeta Cómic, con 208 páginas manejables para llevar y coleccionar. Al ser un tomo único numerado como n.º 01, el formato blando facilita guardarlo junto a otros mangas de la editorial.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Team Phoenix nº 03: 3 (Manga: Biblioteca Tezuka), también de Kenny Ruiz, comparte autor y formato manga pero cambia de universo a Star Wars. Con Thor, hijo del trueno, de Kid Toussaint, Kenny Ruiz, NOIRY, coincide en autor y en cómic de aventuras, aunque uno parte de mitología y otro de ciencia ficción.",
+      "texto": "Star Wars. The mandalorian cierra en manga la adaptación de la serie, según Yusuke Osawa. La senda de la espada laser abre en cambio el aprendizaje de Nioka, admiradora de Luke Skywalker, desde el hallazgo del sable.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411124461",
-        "isbn-9788467985603"
+        "isbn-9791387921736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27d26e33552a6e62",
+  "encargo": 2,
+  "fuente_hash": "87fcbe7df22c0c16",
   "origen": "meta-web"
 }

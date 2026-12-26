@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marlene Saravia García titula La Hiedra Dorada un volumen publicado por Tinta Morpho Editorial en castellano. La hiedra dorada es la imagen que declara el título. Su fecha editorial es el 16 de abril de 2026.",
+      "texto": "De 5 a 13 años, La Hiedra Dorada presenta un recorrido fantástico sobre decisiones, esperanza y fortaleza personal. Interesa a familias que buscan un cuento simbólico para conversar sobre situaciones difíciles. Los personajes atraviesan pruebas relacionadas con el encierro, la decepción y la espera, sin perder la posibilidad de cambiar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tinta Morpho Editorial publica La Hiedra Dorada, de Marlene Saravia García, con ISBN 9789930012130 y 96 páginas en tapa blanda. La edición en castellano está fechada el 16 de abril de 2026. Kindle y audiolibro no figuran junto a la tapa blanda.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación abarca de los 5 a los 13 años, aunque las reflexiones simbólicas pueden requerir acompañamiento en los lectores más pequeños. El cuento incluye situaciones de encierro, decepción y espera. El tratamiento se orienta hacia la esperanza y la capacidad de afrontar dificultades, sin describir violencia explícita.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "isbn13",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los personajes recorren un camino de pruebas y encuentros que obliga a tomar decisiones personales. Las situaciones de pérdida de libertad y desilusión se presentan mediante imágenes simbólicas. La historia utiliza esos obstáculos para plantear preguntas sobre el propósito, la perseverancia y la posibilidad de encontrar orientación en momentos difíciles.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de la Dragonlance nº 06/06 La Guerra de la Lanza: 6 comparte piezas breves y un mundo inventado con La Hiedra Dorada. Margaret Weis y Tracy Hickman nombran una guerra de la lanza; Marlene Saravia García nombra una hiedra dorada.",
+      "texto": "Las mil y una noches también utiliza cuentos para explorar decisiones y situaciones difíciles, pero desarrolla relatos encadenados mediante una narradora que busca sobrevivir. La Hiedra Dorada concentra su recorrido en la esperanza y la fortaleza interior. De fuego y hielo comparte el escenario fantástico y los conflictos de transformación, aunque incorpora una lucha entre humanos y seres mágicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445011362"
+        "isbn-9791387752842",
+        "isbn-9791387681418"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7adf42285e3389bf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "41cbdb901ae614fb",
+  "origen": "copilot-web"
 }

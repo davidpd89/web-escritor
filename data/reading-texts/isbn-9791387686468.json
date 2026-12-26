@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños de Pippi, Tommy y Annika parten a rescatar al capitán Calzaslargas capturado en Porto Piluse. Astrid Lindgren los mueve en globo, avión y barco pirata tras mensaje en botella.",
+      "texto": "Pensado de 5 a 8 años para quienes disfrutan de rescates disparatados con piratas y barcos sin tono sombrío. Pippi, Tommy y Annika zarpan hacia Porto Piluse tras hallar una botella con el aviso del capitán Calzaslargas. Globos, aviones y persecuciones sostienen una aventura directa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tapa dura de Kókinos con ilustraciones coloridas de Fabian Göranson, dibujante de cómics. Historia llevada a pantallas en 1970 cobra nueva vida visual en 112 páginas.",
+      "texto": "Editorial Kókinos presenta esta entrega en tapa dura con ilustraciones de Fabian Göranson, dibujante de cómics que renueva el aspecto visual. La versión española reúne el trabajo de traducción de Esther Ljungström, Ulla y Rubio Muñoz. Sus 112 páginas en formato gran folio favorecen la lectura compartida.",
       "evidencias": [
+        "editorial",
         "edicion",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "otros_papeles",
+        "traduccion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 5 a 8 años encaja mejor con lectura en voz alta o capítulos breves que la etiqueta de 3 a 5 años del escaparate. El volumen de 21 × 28 cm pesa 690 g y solo existe en tapa dura, sin alternativa digital. Resulta más cómodo sobre mesa que para llevar de viaje.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi Calzaslargas vive sola en Villa Villekulla con caballo y mono. Pippi en los siete mares sale de casa a Porto Piluse, entre piratas que buscan tesoro del capitán.",
+      "texto": "A diferencia de Pippi Calzaslargas, que presenta el mundo cotidiano de Villa Villekulla, aquí manda el viaje de rescate en alta mar. Con Pippi en los mares del sur comparte el universo de Astrid Lindgren, pero cambia la estancia insular por el acoso continuo de corsarios.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788417742119",
         "isbn-9788417742096"
       ]
     }
@@ -34,6 +49,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3833a5f8a5caac9c",
-  "origen": "meta-web"
+  "fuente_hash": "f23652ab9b6e2a37",
+  "origen": "gemini-web"
 }

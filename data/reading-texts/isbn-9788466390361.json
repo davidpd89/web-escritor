@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una novela breve de Gabriel García Márquez para lectores interesados en su narrativa contemporánea. Sus 144 páginas ofrecen una extensión contenida dentro de la producción literaria del autor.",
+      "texto": "Cada agosto, un transbordador a la isla de la tumba materna marca a lectores de García Márquez y deseo tardío. Ana Magdalena Bach se permite ser otra durante una noche al año pese al paso del tiempo.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Repite un rito de visita y lo vuelve invitación a goce y resistencia. La brevedad concentra duelo, transformación anual y deseo femenino sin saga ni grandes acontecimientos externos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición limitada en bolsillo acerca esta novela breve en formato de campaña. Su interés está en llevarla como lectura corta de García Márquez sin el peso de sus obras mayores reunidas en estuche.",
+      "evidencias": [
+        "edicion",
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores",
-        "genero_amazon"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche esencial Gabriel García Márquez: contiene: Cien años de soledad | El amor en los tiempos del cólera | Crónica de una muerte anunciada | El ... agosto nos vemos (Contemporánea | Narrativa) incorpora esta novela dentro de una selección conmemorativa. La diferencia es el alcance de la lectura: una obra independiente frente a una recopilación de títulos representativos de la narrativa del autor.",
+      "texto": "Crónica de una muerte anunciada arranca con Santiago Nasar esperando un buque el día de su muerte. El general en su laberinto retrata a Simón Bolívar, frente a una mujer que cambia una noche cada agosto.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395120",
+        "isbn-9788439748533",
         "isbn-9788466395137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00bb044671d64e51",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ad0d283f9309ba50",
+  "origen": "meta-web"
 }

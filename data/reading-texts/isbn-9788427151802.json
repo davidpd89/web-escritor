@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños curiosos por la vida diaria en tiempos de Jesús tienen a Tim Dowley con humor y datos curiosos. Pregunta dónde dormían los animales y cómo sabían cenas sin platos ni tenedores.",
+      "texto": "Los pequeños lectores desde los 6 años interesados en las costumbres antiguas encontrarán una introducción al mundo bíblico. Las explicaciones relacionan las historias religiosas con cuestiones materiales como la vivienda, la alimentación y las actividades comerciales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El libro de cartón reúne ilustraciones y un juego final para comprobar lo descubierto. En 32 páginas recorre el Antiguo Testamento y las historias evangélicas desde el día a día.",
+      "texto": "Las ilustraciones humorísticas constituyen un elemento central de esta presentación de las costumbres bíblicas. El trabajo visual ayuda a representar detalles materiales de aquella época, desde la distribución de las viviendas hasta las embarcaciones utilizadas para pescar.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion",
-        "numero_paginas"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cada doble página se explora buscando dónde dormían los animales o cómo eran cenas sin platos ni tenedores. Al final, un juego permite comprobar si se ha descubierto todo.",
+      "texto": "El recorrido por los mercados, las casas y los barcos de Galilea permite organizar la lectura alrededor de preguntas concretas. Al terminar, el juego incluido sirve para comprobar qué datos recuerda el niño y recuperar aquellos detalles que hayan pasado inadvertidos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Los romanos también viaja al pasado para mostrar la vida cotidiana, en su caso de los antiguos romanos. Tim Dowley se queda en la época de la Biblia, entre Galilea, mercados y casas con escaleras exteriores.",
+      "modulo": "edad_y_formato",
+      "texto": "Las curiosidades sobre las comidas y la convivencia con animales domésticos acercan el pasado a experiencias reconocibles durante la infancia. Sus 32 páginas ofrecen una introducción breve que permite alternar la observación de imágenes con las explicaciones históricas.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los romanos comparte la intención de explicar el pasado mediante las actividades cotidianas de sus habitantes. La vida en los tiempos bíblicos aplica esa perspectiva al contexto histórico de las narraciones religiosas, con ejemplos sobre viviendas, pesca y alimentación.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -41,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1054a462c9a22151",
-  "origen": "meta-web"
+  "fuente_hash": "c6eaee508208626c",
+  "origen": "chatgpt-web"
 }

@@ -1,45 +1,40 @@
 {
   "id": "isbn-9788466682770",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El profeta (Histórica) presenta a su figura central desde el título, en un volumen de 512 páginas de José María Zavala. La extensión marca una lectura larga dentro de religión y espiritualidad.",
+      "texto": "Ficción histórica de largo aliento, indicada para quienes buscan seguimiento policial en el siglo I alrededor de Jesús de Nazaret. Lucio Fedro asume el encargo bajo la sombra de su condena. Resulta próxima a lectores atraídos por recreaciones bíblicas extensas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones B edita El profeta (Histórica) en tapa dura, con 512 páginas. No consta otro formato para esta edición en castellano, fechada el 2025-11-13 y con ISBN 9788466682770. La elección se reduce a ese volumen impreso en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto enfrenta la lealtad forzada de un oficial romano con el impacto político de una predicación en el siglo I. José María Zavala entrelaza documentación y peripecia sin abandonar el tono solemne. Avanza como investigación de infiltración.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma Wojtyla: Un retrato desconocido de Juan Pablo II (Fuera de Colección) también gira en torno a una figura religiosa nombrada, Juan Pablo II. El profeta (Histórica) deja a su profeta sin nombre en el título y llega a 512 páginas.",
+      "texto": "Los Doce comparte el interés de José María Zavala por el entorno evangélico, pero cambia la trama de espionaje por retratos de los apóstoles. Últimas noticias de Jesús conserva el mismo eje temático, aunque abandona la ficción para optar por la pesquisa histórica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427047877"
+        "isbn-9788467082586",
+        "isbn-9788467070903",
+        "isbn-9788467080629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59e2a346da5479d7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a05beceace758ae0",
+  "origen": "gemini-web"
 }

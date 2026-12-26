@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abel Ippólito Ruiz firma Kiwi, cómic y novela gráfica de 144 páginas en Jot Down Cómics. El título de una sola palabra no anuncia protagonista, serie ni numeración. La decisión pasa por el sello gráfico y por esa cabecera mínima.",
+      "texto": "Novela gráfica de Abel Ippólito Ruiz para lectores de dramas morales con dilemas de poder. Sigue a Svlak, rey de los Volkoj, cuando rompe la condena sobre su hijo recién nacido y dieciséis años después viaja a buscarlo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Jot Down Cómics publica Kiwi en tapa blanda de 144 páginas, en castellano, con fecha editorial del 3 de marzo de 2026. Es el único formato consignado para Abel Ippólito Ruiz. No hay tapa dura, Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de la matrona deja al joven solo y obliga al monarca a convivir con aquello que apartó de su trono. En 144 páginas en tapa blanda, el conflicto se desplaza desde la regla comunitaria hacia el ajuste interior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pulse Enter para continuar (ABRIGADITOS #4), de Ana Galvañ, anuncia serie y número con ABRIGADITOS #4 y una orden en inglés en el título. Kiwi, de Abel Ippólito Ruiz, se reduce a una palabra sin numeración. Ambos se mueven en el terreno gráfico, pero su presentación editorial difiere.",
+      "texto": "Con Cuentos del reino, vol. 06 comparte la arquitectura de cortes y alianzas, pero aquí pesa más la renuncia solitaria que la intriga dinástica. Frente a Detective Conan nº 21, abandona el caso episódico por un arco trágico cerrado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788492615377"
+        "isbn-9791388055973",
+        "isbn-9788468478258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39834facfcaf2fa3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b8ca2245bc37bff",
+  "origen": "gemini-web"
 }

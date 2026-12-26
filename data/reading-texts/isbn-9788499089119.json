@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carla Montero firma Una dama en juego (Best Seller | Ficción), una novela de 432 páginas en Penguin Bolsillo. Quien sigue a Carla Montero y busca una dama como centro del título tiene aquí esta obra de 2012.",
+      "texto": "Interesa a lectoras de espionaje histórico antes de la Primera Guerra Mundial, con castillo y bailes. Isabel de Alsasúa, aristócrata arruinada, es acogida por su tía en Brunstriech y deseada por Lars y Karel.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo da como libro de bolsillo de 432 páginas y también en Kindle. La opción impresa corresponde a esa edición de bolsillo; la digital mantiene el mismo título de Carla Montero sin volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Reuniones secretas de una secta y asesinatos extraños rompen el glamour navideño de Brunstriech. Isabel pasa de objeto de deseo a pieza en una intriga política donde nadie es lo que parece.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La dama de la niebla (Novela), de Carla Montero, repite dama en el título y autora, con la niebla como elemento diferenciador frente al juego. El jardín de las mujeres Verelli (Novela) desplaza el centro a las mujeres Verelli y a un jardín.",
+      "texto": "El jardín de las mujeres Verelli cruza Barcelona actual e Italia de principios del siglo xx en saga familiar. El invierno en tu rostro mezcla pasión y espionaje desde historia familiar; esta novela encierra el peligro en un castillo europeo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370696",
-        "isbn-9788423370702"
+        "isbn-9788423370702",
+        "isbn-9788423371556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea659e2acd1fc47f",
+  "encargo": 2,
+  "fuente_hash": "e2fc7babdc3797a4",
   "origen": "meta-web"
 }

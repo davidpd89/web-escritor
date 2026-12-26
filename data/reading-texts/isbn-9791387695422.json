@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles interesados en aprender a dibujar mediante instrucciones progresivas y practicar el estilo kawaii. Sus más de 100 propuestas responden a una afición creativa, por lo que encaja menos con quienes buscan una historia de ficción o un manual especializado en técnicas artísticas avanzadas.",
+      "texto": "Dibujar animales, alimentos y criaturas mágicas en estilo kawaii es la actividad central para niños desde los 7 años. Chelen Écija enseña a construir figuras mediante pasos sencillos y añade ejercicios de lettering. El cuaderno permite practicar directamente sobre sus páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Las más de 100 propuestas se trabajan siguiendo instrucciones de dibujo progresivas. El cuaderno incluye modelos de letras decorativas, actividades y espacios destinados a practicar. Los ejercicios permiten repetir trazos, combinar elementos y crear ilustraciones propias de animales, comidas y personajes imaginarios.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda distribuye más de 100 ideas de dibujo en 96 páginas. El formato físico permite consultar los pasos de cada propuesta mientras se practica sobre un cuaderno independiente, sin necesidad de alternar entre aplicaciones o pantallas.",
+      "modulo": "edad_y_formato",
+      "texto": "Universo kawaii está recomendado desde los 7 años y ofrece 96 páginas de actividades. Su formato de 21 × 29 cm deja espacio para dibujar y practicar letras decorativas. Las instrucciones paso a paso permiten comenzar con figuras sencillas y avanzar hacia composiciones personales.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Jape y botwaii: aprende a dibujar mascotas kawaii el aprendizaje del dibujo dentro de la estética kawaii. La diferencia está en el alcance temático: el libro de JAPE se centra en las mascotas, mientras que el de Chelen Écija plantea un repertorio más general de ideas y dibujos.",
+      "texto": "Cómo dibujar cualquier cosa para niños también enseña mediante secuencias ilustradas, pero reúne 365 modelos de temas variados. Universo kawaii se concentra en figuras de estética kawaii y añade lettering. Jape y botwaii comparte ese estilo, aunque se especializa en mascotas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788498748239",
         "isbn-9791370581220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eecf4ee5bb71bb82",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "827fd4a44e720c1c",
+  "origen": "copilot-web"
 }

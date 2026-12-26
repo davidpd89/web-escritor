@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "672 páginas convierten Los mercaderes: 2 (Contemporánea), de Ana María Matute, en una lectura larga de narrativa contemporánea para adultos. Editorial Planeta lo publica en Contemporánea, con publicación editorial el 14 de noviembre de 2017.",
+      "texto": "Las tres novelas reunidas interesan a lectores que buscan recorrer una etapa completa de la narrativa de Ana María Matute. El volumen permite observar distintas perspectivas sobre la maduración personal, las ausencias y las relaciones humanas bajo la influencia de la Guerra Civil.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada novela desarrolla un conflicto independiente dentro de un conjunto relacionado. El despertar adolescente de Primera memoria, la desaparición de un soldado y los monólogos de La trampa ofrecen diferentes formas de aproximarse a las consecuencias íntimas de un mismo periodo histórico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Primera memoria (Contemporánea) y Los soldados lloran de noche (Contemporánea) aparecen junto a este volumen en el catálogo de Ana María Matute. La diferencia visible aquí es el 2 de Los mercaderes: 2 (Contemporánea) y su extensión de 672 páginas frente a esos otros títulos de Contemporánea.",
+      "texto": "Primera memoria y Los soldados lloran de noche pueden leerse también por separado para concentrarse en sus respectivos conflictos. Los mercaderes reúne ambas novelas junto con La trampa, lo que permite apreciar las conexiones entre las tres narraciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423343621",
@@ -30,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f1f1997598849e1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c32e75d468c631a",
+  "origen": "chatgpt-web"
 }

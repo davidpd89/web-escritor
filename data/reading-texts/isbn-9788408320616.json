@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jon Hernández anuncia dos preguntas en el subtítulo: cómo impactará en tu vida y cómo sacarle partido. No Ficción es el paréntesis del título. Editorial Planeta lo incluye en ciencia, economía y ensayo, con 208 páginas.",
+      "texto": "Útil para profesionales y curiosos que buscan un balance directo sobre la automatización cotidiana. Jon Hernández repasa en 208 páginas usos actuales de la IA, y figuró en el puesto 1 de Electrónica y comunicaciones el 26 de diciembre de 2026.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas tiene la edición de Editorial Planeta en tapa blanda. Kindle consta además entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El desplazamiento de puestos, el apoyo emocional en chatbots y la productividad estructuran este libro de Planeta. Adopta un tono divulgativo que alterna ventajas prácticas con advertencias sobre exclusión social.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en la urgencia de adaptarse a la herramienta con Inteligencia Artificial para Mortales, aunque endurece el diagnóstico sobre los riesgos laborales. Con Coexistencia comparte la mirada panorámica, pero aprieta el registro hacia el choque inmediato.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387513788",
+        "isbn-9786076920824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6a089fa7706f2a4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89533b02282a8f4f",
+  "origen": "gemini-web"
 }

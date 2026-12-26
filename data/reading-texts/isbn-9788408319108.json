@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para coleccionistas de Empíreo que quieren saga seguida sin comprar entregas sueltas. Estuche premium en tapa dura reúne Alas de sangre, Alas de hierro y Alas de ónix, suma 2528 páginas y añade tres pósteres de Judit Mallol.",
+      "texto": "Para quien quiere Empíreo seguido en tapa dura, sin buscar cada volumen por separado. El estuche reúne Alas de sangre y Alas de ónix, con Alas de hierro en medio, y suma tres pósteres de Judit Mallol.",
       "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial",
         "formatos_disponibles",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad marcada parte de 14 años, pero el conjunto alcanza 2528 páginas y 3960 g. Romance y fantasía juvenil vienen en bloque: conviene tener claro que son tres novelas largas, no una lectura breve de fin de semana.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "afines_catalogo"
+        "medidas_y_peso",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Estuche premium suma 2528 páginas de saga completa hasta Alas de ónix. Leer en orden evita buscar cada entrega, con pósteres como extra visual de Judit Mallol.",
+      "texto": "Leerlos en estuche convierte la serie en maratón continuo, con traducción de Graciela Romero Saldaña y Víctor Ruiz Aldana. Los pósteres empujan el objeto hacia coleccionismo, además de lectura.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de Hierro en cantos decorados aísla segunda entrega y continuación de Alas de sangre. Alas de ónix coleccionista enriquece tercera; Estuche premium Serie Empíreo junta las tres sin separarlas.",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada se centra solo en el tercer volumen con extras. Alas de Hierro. Edición especial limitada con cantos decorados aísla el segundo; el estuche sacrifica ese lucimiento individual por tener la trilogía junta.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408310129",
         "isbn-9788408326472",
         "isbn-9786073950664"
       ]
@@ -36,6 +48,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "42a4fd1aee655055",
+  "fuente_hash": "2e489725575b4840",
   "origen": "meta-web"
 }

@@ -1,45 +1,41 @@
 {
   "id": "isbn-9788410178939",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nora Ephron reúne Gente a cenar: 362 en 168 páginas de Libros del Asteroide. La cena del título marca el asunto y la extensión breve permite leerlo por piezas sin comprometerse con un volumen largo. El 362 del título ayuda a distinguir esta entrega dentro del catálogo de Libros del Asteroide.",
+      "texto": "Artículos inéditos en español de Nora Ephron, traducidos por Catalina Martínez Muñoz. Conviene a lectores de no ficción ágil que busquen 168 páginas de mordacidad sobre anfitriones, revistas y oficios.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros del Asteroide edita a Nora Ephron en tapa blanda, en castellano, con Gente a cenar: 362. Son 168 páginas y la fecha de publicación es 2026-03-16. No consta Kindle, audiolibro ni tapa dura, por lo que esa cena se lee en el impreso blando.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen mezcla recetas de mesa, vanidades y autorretratos desde una franqueza sin solemnidad. En Antologías de ficción estadounidense alcanzó el puesto nº 1 el 26 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Barbarismos: 200 (Voces / Literatura), de Andrés Neuman, comparte la brevedad numerada, aunque su título lo identifica con el 200. Breve diario, comentado, de un imbécil, de Carlos Marchena González, adopta forma de diario frente a la cena de Nora Ephron.",
+      "texto": "Breve diario, comentado, de un imbécil cultiva la burla de sí mismo en clave de bitácora, mientras Ephron reparte piezas breves de observación social. Con El libro de los motes comparte el gusto por el apunte afilado, pero aquí pesa más la confidencia de redacción.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483932001",
-        "isbn-9791388391279"
+        "isbn-9791388391279",
+        "isbn-9788467080292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a74bee742dd9b1ee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7cc951fd4ca17392",
+  "origen": "gemini-web"
 }

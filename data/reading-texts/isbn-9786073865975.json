@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la cocina desde la ciencia en 224 páginas de Heinz Wuth. No encaja con quien busca narrativa o un recetario infantil.",
+      "texto": "Consulta práctica para cocineros caseros, estudiantes y profesionales que quieren entender qué ocurre en sartén y olla. Heinz Wuth firma 224 páginas en tapa blanda de Penguin Random House Grupo Editorial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, más ligera para mover entre cocina, mesa y estantería. Con 224 páginas se maneja bien para consultar por partes. Si el uso va a ser diario junto a fogones, la cubierta flexible se desgasta antes que una dura.",
+      "modulo": "contenido_y_uso",
+      "texto": "Resuelve dudas sobre cocción, salazón y ácidos con esquemas visuales y ejemplos de despensa. Con 499 g, ocupó el nº 410 en Educación y referencias culinarias el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Esto es ciencia & cocina (Cocina internacional), también de Heinz Wuth, esta edición lleva el título Esto es ciencia y cocina / This Is Science and Cooking. Viene en tapa blanda con 224 páginas. La diferencia útil para decidir es la encuadernación y el peso al usarlo en cocina.",
+      "texto": "Esto es ciencia & cocina retoma la misma base química de Heinz Wuth, pero cambia a Grijalbo y suma opciones en tapa dura y Kindle con alcance juvenil. La ciencia del horneado acota el laboratorio doméstico a masas, fermentos y repostería. Frente a la consulta amplia de 224 páginas de este volumen, ambos ayudan a elegir según el grado de especialización.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788425364044"
+        "isbn-9788425364044",
+        "isbn-9780241837849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d43d08028afdd8e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dc5edbcb4bde22ec",
+  "origen": "gemini-web"
 }

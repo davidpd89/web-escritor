@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "344 páginas ocupa La catira, de Camilo José Cela, dentro de la narrativa contemporánea de Penguin Bolsillo. El título breve contrasta con otros volúmenes del autor que nombran lugares o sucesos.",
+      "texto": "Novela de aventuras por encargo tras estancia en Venezuela en 1953: se recomienda a lectores de Camilo José Cela singular. La dictadura de Marcos Pérez Jiménez pidió promover imagen del país y el llano venezolano ocupó el centro.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Obedecer preceptos clásicos de novela novelesca y captar habla y realidad venezolana puso a Cela en polémica feroz. Único intento aventurero de su trayectoria, desplazado frente a sus otros libros.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cristo versus Arizona (Contemporánea | Narrativa) también es de Camilo José Cela, pero incorpora Arizona al título. La catira se distingue en el catálogo por una única palabra como denominación principal.",
+      "texto": "Nuevas andanzas y desventuras de Lazarillo de Tormes rehace picaresca contemporánea desde Lazarillo. La catira cambia pícaro español por llano venezolano, encargo oficial y habla local captada en 1953.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466354974"
+        "isbn-9788466345965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b2f2e512372fabc",
+  "encargo": 2,
+  "fuente_hash": "e15ad712cf0e6233",
   "origen": "meta-web"
 }

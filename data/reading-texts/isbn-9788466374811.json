@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de Pierre Lemaitre de 320 páginas. No encaja con quien busca narrativa histórica o una lectura infantil, porque su terreno es el misterio.",
+      "texto": "Lectores de novela negra cínica hallan en estas 320 páginas el debut del género de Pierre Lemaitre, con traducción de José Antonio Soriano Marco. Mathilde Perrin mezcla modales de vecina y puntería letal. Encaja con quien prefiere ritmo seco a misterio clásico.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
+        "autores",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construye un tablero de ejecuciones encadenadas donde el conflicto surge cuando los propios encargos vuelven incómoda a la sicaria. El contraste entre jardín suburbano y violencia descarnada marca todo el recorrido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, como libro de bolsillo de Penguin Bolsillo, con 320 páginas de misterio de Pierre Lemaitre. Ese tamaño en papel encaja para llevarlo a diario, leer por tramos y dejarlo a medias sin cargar un volumen rígido. Para regalar a un lector de misterio también funciona como ejemplar único y manejable.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Pack Pierre Lemaitre (contiene: Rosy & John | Alex | Irène) (Best Seller | Ficción), del mismo Pierre Lemaitre, centrado en los casos del comandante Camille Verhoueven. Frente a El ancho mundo (Los años gloriosos 1) (Best Seller | Ficción), también de Pierre Lemaitre, este título se sitúa en el misterio.",
+      "texto": "Comparte pulso narrativo y amargura con El ancho mundo, pero abandona la saga familiar por un thriller de encargo único. Frente a El canto de los grillos, apuesta por el sarcasmo y la sátira criminal antes que por el suspense atmosférico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466396554",
-        "isbn-9788466376846"
+        "isbn-9788466376846",
+        "isbn-9788466389891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8489b4eaba0ebfc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b496ddad28e6ebfa",
+  "origen": "gemini-web"
 }

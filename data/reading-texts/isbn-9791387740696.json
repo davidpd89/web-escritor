@@ -4,46 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Mario elige una imagen precisa, Libro azul con mosca, para un volumen clasificado como relatos. Son 192 páginas publicadas por Reservoir Books el 2026-09-03. La forma breve y esa extensión lo separan de una novela de Luis Mario.",
+      "texto": "Piezas breves para lectores de humor absurdo y prosa experimental que disfrutan con el desconcierto. Luis Mario reúne en 192 páginas escenas donde lo inverosímil se asume sin explicaciones.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reservoir Books edita Libro azul con mosca en tapa blanda como única variante, fechada el 2026-09-03. Son 192 páginas en castellano de Luis Mario, con ISBN 9791387740696. No se registra una segunda opción en tapa dura o en Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como una galería de trampantojos verbales inspirados en la pintura antigua, desde patatas fuera de orden hasta margaritas que responden ecuaciones. El conflicto surge de la fractura lógica dentro de rutinas mínimas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animal print, de Irene Cuevas, usa un título breve en inglés, frente a Libro azul con mosca. 43 Relatos cortos e incomodos, de Gerardo Cosp Oliva, cifra los relatos en 43 en el título, dato que Luis Mario no anuncia.",
+      "texto": "Se aproxima a Las horas quietas por la brevedad de las estampas, aunque aquí prima el disparate conceptual y el trampantojo sobre el retrato realista. Con Las risas de mamá comparte el formato coral, pero acentúa el desvío lingüístico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410352346",
-        "isbn-9791388391033"
+        "isbn-9791388497438",
+        "isbn-9791370206710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d212a2c9a0fdc76e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "984155060ee2643f",
+  "origen": "gemini-web"
 }

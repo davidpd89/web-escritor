@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tercera novela de Las Siete Hermanas interesa a lectores de secretos familiares y romances históricos. El recorrido de Star D'Aplièse permite explorar la búsqueda de los propios orígenes y la dificultad de construir una identidad independiente de los vínculos familiares.",
+      "texto": "La tercera novela de Las Siete Hermanas interesa a lectores de sagas familiares que siguen la búsqueda de los orígenes de las protagonistas. Star D'Aplièse investiga su pasado desde Londres. La historia incorpora la trayectoria de Flora MacNichol en la sociedad eduardiana y combina secretos familiares con romance histórico.",
       "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una librería de antiguo en Londres conecta la investigación contemporánea con la historia de Flora MacNichol. La presencia de Alice Keppel y Beatrix Potter sitúa el conflicto sentimental del pasado en un contexto de convenciones sociales y obligaciones familiares.",
+      "texto": "Star duda entre conservar la seguridad de su relación con CeCe y seguir las pistas dejadas por Pa Salt. Su investigación conduce a una librería londinense y a una historia familiar anterior. La trayectoria de Flora introduce conflictos entre independencia, obligaciones sociales y decisiones sentimentales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La búsqueda de los orígenes de Star D'Aplièse llega en una edición limitada de bolsillo de Penguin Bolsillo. Sus 592 páginas permiten acceder en formato compacto a una historia que alterna la investigación familiar con los acontecimientos de la sociedad eduardiana.",
+      "texto": "La hermana sombra se presenta en una edición limitada de bolsillo del tercer volumen de Las Siete Hermanas. La traducción corresponde a Sergio Lledó Rando y Ana Isabel Sánchez Díez. Esta versión permite acceder a la historia de Star en un formato distinto de las ediciones de tapa dura y tapa blanda.",
       "evidencias": [
         "titulo",
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "traduccion",
+        "formatos_disponibles",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las siete hermanas establece el marco mitológico y astrológico que da unidad a la serie. La hermana sombra desarrolla la búsqueda personal de Star y su dependencia afectiva de CeCe, mientras que La hermana perla continúa el recorrido familiar en la cuarta entrega.",
+      "texto": "Las siete hermanas inicia la búsqueda de los orígenes familiares mediante la historia de Maia. La hermana sombra continúa la serie con Star y una investigación relacionada con Londres. La hermana perla desarrolla después la trayectoria de CeCe, cuya relación con Star resulta importante en este tercer volumen.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788466396486",
@@ -43,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d0e8acf0705fe59d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6729417e01a5698d",
+  "origen": "copilot-web"
 }

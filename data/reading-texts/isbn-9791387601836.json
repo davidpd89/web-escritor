@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CG Drews firma Hazelthorn (VR YA) y la clasificación lo coloca en terror, fantasía y juvenil a la vez. VR YA en el título refuerza ese público joven, mientras terror y fantasía marcan el tipo de historia que cabe esperar de Hazelthorn. Con 368 páginas, no es una lectura breve de iniciación, sino una novela juvenil extensa de CG Drews.",
+      "texto": "Hazelthorn interesa a lectores de terror gótico con mansiones heredadas y relaciones marcadas por la desconfianza. Evander debe investigar el asesinato de su tutor con ayuda de Laurie, quien intentó matarlo años atrás. La casa presenta fenómenos inquietantes, desde musgo que sangra hasta hongos venenosos, y un jardín que amenaza a sus habitantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La herencia de Hazelthorn obliga a Evander a enfrentarse a una casa de la que antes no podía salir. Laurie, responsable de una antigua agresión, se convierte en posible aliado para investigar la muerte del tutor. Los fenómenos vegetales sobrenaturales introducen un peligro físico que conecta los secretos familiares con la amenaza del jardín.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cosamala (Novela Gótica) / Wicked Thing (a Gothic Novel), de Alana S. Portero, se identifica como novela gótica en el título. Hazelthorn (VR YA) se identifica en cambio como VR YA y lo firma CG Drews.",
+      "texto": "Hazelthorn comparte con El derrotero del silencio el interés por amenazas que pueden resultar peores que la muerte. El derrotero del silencio plantea esa inquietud desde un destino aterrador; Hazelthorn la concreta en una mansión donde aparecen hongos venenosos, musgo sangrante y un jardín que reclama algo a sus habitantes.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073948531"
+        "isbn-9791388282256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "580a913fa8165c46",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2977f09ffe1ecc35",
+  "origen": "copilot-web"
 }

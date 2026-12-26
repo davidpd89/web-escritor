@@ -4,50 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en novelas que combinan misterio y ambientación histórica, así como con quienes buscan una lectura extensa de narrativa española. Sus 608 páginas requieren una dedicación diferente de la que supone una novela breve o una colección de relatos independientes.",
+      "texto": "Primer volumen de El Cementerio de los Libros Olvidados para lectores desde 17 años. Daniel Sempere encuentra en 1945 un libro maldito que lo arrastra a intrigas de la ciudad vieja.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 17 años, con 608 páginas de amor trágico y secretos enterrados. Sombras del pasado, laberinto de intrigas y alma oscura urbana piden lector juvenil mayor o adulto.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un padre conduce a su hijo a lugar oculto donde los libros olvidados se guardan. Elegir uno cambia su vida y abre historia de amor cuyo eco atraviesa tiempo y ciudad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por los cantos tintados, un acabado decorativo aplicado a los bordes de las páginas. Editorial Planeta la publica en 2026, en castellano y con encuadernación en tapa dura. El volumen contiene 608 páginas y combina la lectura de la novela con una presentación física orientada a la colección.",
+      "texto": "Edición con cantos tintados en tapa dura de Editorial Planeta, pensada para vivirla por primera vez. Mantiene las 608 páginas y se ofrece también en Kindle, sin ilustraciones interactivas anunciadas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
         "edicion",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege la encuadernación de un volumen de 608 páginas durante la lectura prolongada y las relecturas. Los cantos tintados añaden un componente decorativo para quienes buscan un ejemplar de colección o de regalo, aunque las cubiertas rígidas resultan menos manejables durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte obra y autor con La Sombra del Viento: 1 (Carlos Ruiz Zafón), pero esta edición incorpora cantos tintados. Frente a La Sombra del Viento (edición interactiva): Un libro especial lleno de sorpresas interactivas ilustrado por Pedro Oyarbide: 1 (Autores Españoles e Iberoamericanos), la diferencia está en la presentación: el acabado decorativo de los cantos frente a los elementos desplegables e interactivos.",
+      "texto": "La catedral del mar también llega en edición especial con cantos pintados e historia española de gran fenómeno. La Sombra del Viento se distingue por Cementerio de Libros Olvidados, Daniel y libro maldito en 1945.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408324003",
-        "isbn-9788408163350"
+        "isbn-9788466388177",
+        "isbn-9788408324003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7972361b1999b620",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8b8b461f336e3cb7",
+  "origen": "meta-web"
 }

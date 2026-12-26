@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer del tirón la serie Reino de Jo Nesbo en castellano y en libro de bolsillo. Pack serie reino (contiene: El reino | El rey de Os) (Best Seller | Ficción) reúne dos entregas publicadas por Penguin Bolsillo dentro de misterio; quien busque un único título suelto o no lea thriller nórdico en tapa blanda tiene otras opciones en el catálogo.",
+      "texto": "Quien quiere leer seguida la historia de Roy y Carl en Os tiene El reino y El rey de Os en un pack. Jo Nesbo reúne el regreso de Carl, el balneario y la amenaza posterior sobre sus proyectos.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "formato_edicion",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Secretos familiares salen con la bienvenida a Carl y luego la autopista pone en riesgo los proyectos inmobiliarios. El alguacil de Os busca pruebas de crímenes pasados mientras Roy sueña con un parque de atracciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El reino (Serie Reino 1) (Best Seller | Ficción), que es solo la primera entrega, este pack añade también la segunda en un único lote. Frente a El rey de Os (Serie Reino 2) (Best Seller | Ficción), que continúa la historia, el pack permite empezar por El reino y seguir sin comprar por separado.",
+      "texto": "Minnesota comparte autor y clima de novela negra, pero no sigue a Carl y Roy ni el balneario de Os. Este pack sirve para leer la serie Reino seguida, sin separar regreso y amenaza de autopista.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466359900",
-        "isbn-9788466388559"
+        "isbn-9788466390767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d799287bcca1769e",
+  "encargo": 2,
+  "fuente_hash": "f114388756dcaf4b",
   "origen": "meta-web"
 }

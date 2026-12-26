@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga Josei de Shou Harusono que llegan al cierre de la serie, porque el título lo identifica como el n.º 03/03. No encaja como punto de entrada para quien aún no ha leído los dos tomos anteriores ni para quien busca una novela en prosa.",
+      "texto": "El tercer y último tomo de ¡Brilla en el escenario! interesa a lectores desde los 14 años que siguen a Asahi y su club de teatro. La audición para una nueva obra coincide con los últimos días compartidos con los estudiantes de tercer curso. La relación con Imari y la despedida de sus compañeros dan al cierre un carácter personal y escolar.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Planeta Cómic de ¡Brilla en el escenario! nº 03/03: 3 (Manga Josei) suma 178 páginas en castellano. El papel permite completar en la estantería la serie de Shou Harusono y volver al tomo final sin abrir una aplicación de lectura. Como regalo funciona para quien ya tiene los dos primeros números; para quien empieza, el 03/03 del título avisa de que es el cierre.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, este desenlace aborda sentimientos personales, incertidumbre ante las despedidas y presión por participar en una representación teatral. Asahi intenta comprender mejor a Imari mientras se acerca la separación de sus compañeros mayores. El conflicto sensible es principalmente emocional, vinculado a los cambios en las relaciones escolares.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Asahi participa en una audición para elegir al protagonista de la siguiente obra del Club de Teatro. El consejo de Jabashiri lo impulsa a acercarse a Imari y conocer aspectos de su pasado. La preparación de la representación se entrelaza con el final de la etapa escolar de los compañeros de tercer curso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es con ¡Brilla en el escenario! nº 01/03: 1 (Manga Josei) y ¡Brilla en el escenario! nº 02/03: 2 (Manga Josei), de Shou Harusono. Comparten autoría y serie; este tomo se diferencia porque el título lo identifica como el n.º 03/03, el último de los tres.",
+      "texto": "El segundo tomo de ¡Brilla en el escenario! desarrolla la preparación de una función para el festival cultural y las dificultades que provocan las críticas recibidas. El primero presenta la incorporación de Asahi al Club de Teatro y sus inseguridades ante la primera actuación. Esta tercera entrega cierra la trilogía con una nueva audición, el acercamiento a Imari y la despedida de los compañeros mayores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9791387779368",
-        "isbn-9791387781590"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67e46c17e471f167",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7bb87efde3aa29ef",
+  "origen": "copilot-web"
 }

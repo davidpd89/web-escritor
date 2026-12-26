@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic y novela gráfica que buscan a Joker en La broma asesina y otras historias. Quien prefiera prosa sin viñetas o una lectura infantil tendrá que mirar otro título.",
+      "texto": "Aficionados al cómic de Batman encontrarán una recopilación centrada en la crueldad y los planes del Joker. La historia principal enfrenta al villano con el comisario Gordon y provoca la intervención del héroe. Los relatos adicionales amplían la mirada sobre el personaje, incluso desde la perspectiva de alguien que sueña con ser él.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Joker: La broma asesina y otras historias (DC Pocket) consta solo en tapa dura, en la edición de ECC Ediciones de 144 páginas. La cubierta rígida protege las esquinas al sacarlo de la estantería y al releer historias sueltas, algo útil si se presta o se regala. Quien prefiera leer en pantalla tendrá que buscar otro título, porque aquí la elección es el ejemplar en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La amenaza nace del secuestro de James Gordon y de una agresión que convierte el conflicto en algo personal para Batman. La recopilación añade otras historias sobre los actos del Joker y su influencia en la imaginación de una persona corriente. Propone un cómic criminal y psicológico construido alrededor de un antagonista recurrente.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Alan Moore, con Archivos dc watchmen y con From Hell (nueva edición) (Biblioteca Alan Moore). Frente a esos títulos, este se identifica en su título por Joker y por reunir La broma asesina y otras historias.",
+      "texto": "Archivos dc watchmen también cuestiona las convenciones de los personajes superheroicos, pero aborda el arquetipo del héroe en lugar de concentrarse en un villano. El gran cuando combina amenazas criminales y elementos extraordinarios en una novela ambientada en Londres. Joker: La broma asesina apuesta por relatos gráficos de confrontación y violencia personal.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370132880",
-        "isbn-9788411611398",
-        "isbn-9791370582005"
+        "isbn-9788419680822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "995e40de6a7b143e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eccf8352935e2ad9",
+  "origen": "copilot-web"
 }

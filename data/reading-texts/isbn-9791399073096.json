@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una pera gigante protagoniza el título de Jakob Martin Strid dentro de Ilustres ilustrados. La increíble historia de la pera gigante (Ilustres ilustrados) se clasifica en fantasía, aventuras e infantil y juvenil.",
+      "texto": "Los niños desde los 5 años que disfrutan de aventuras fantásticas ilustradas son el público de este cuento. Jakob Martin Strid utiliza dibujos caricaturescos para narrar las peripecias de Micho y Sebastián en Villasol. Una botella con un mensaje y una semilla misteriosa desencadenan acontecimientos extraordinarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gribaudo Kids lo edita en tapa dura con 112 páginas. Ese es el único formato disponible para esta edición en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "La increíble historia de la pera gigante reúne 112 páginas ilustradas para lectores desde los 5 años. Jakob Martin Strid firma tanto el texto como los dibujos, que presentan una aventura fantástica mediante caricaturas. La traducción española corresponde a Blanca Ortiz Ostalé y se publica en tapa dura.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinosaurios contra alienígenas (Ilustres ilustrados) comparte colección con la historia de la pera gigante. El contraste está en el centro de la aventura: dinosaurios y alienígenas frente a una pera de tamaño desmesurado.",
+      "texto": "Isla también desarrolla una aventura donde fantasía y realidad se mezclan, pero utiliza imágenes sin palabras para contarla. La increíble historia de la pera gigante incorpora una narración escrita y dibujos caricaturescos, con Micho y Sebastián como protagonistas de los sucesos que alteran Villasol.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412763164"
+        "isbn-9791399026566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5499abd1dfe10a8b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bba137d4e9974246",
+  "origen": "copilot-web"
 }

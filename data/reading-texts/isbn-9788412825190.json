@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valkiria acoge La Hermandad de los Vientos (Valkiria), de Alicia del Rey, en clave juvenil de fantasía y aventuras. La hermandad del título marca un grupo como centro de la propuesta.",
+      "texto": "Juvenil desde 15 años con barco volador sin capitán. Tres corsarios que se detestan comparten una rosa de los vientos que activa recuerdos ocultos mientras el Consejo de los Reinos corre peligro. Quien busque héroes clásicos de manual se topa con una tripulación dispuesta a saltarse la ley.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Valhalla Ediciones publica La Hermandad de los Vientos (Valkiria), de Alicia del Rey, en tapa blanda con 308 páginas en castellano. La fecha citada es el 30 de abril de 2026 y no hay Kindle ni audiolibro como alternativa. Valkiria queda así unida a esa única presentación impresa.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensada a partir de 15 años por el tono de aventura y conspiración en los Ocho Reinos. Hay traiciones, combates y una amenaza política sobre la Reina de Cristal, aunque el humor y la camaradería rebajan la crudeza. El enfrentamiento entre compañeros unidos por la fuerza aporta tensión sin caer en el terror.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los Maestros de la Memoria dejan de ser un mito cuando tres piratas enfrentados deben investigar un complot. En lugar de caballeros impecables, el motor de la trama es la desconfianza mutua a bordo de la única nave sin capitán. Funciona si atrae la intriga palaciega mezclada con picaresca aérea.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los Protectores (Valkiria), de Carlos Jiménez Cuesta, comparte Valkiria, pero cambia hermandad por protectores en el título. Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., anuncia una trilogía y una esfera, elementos que no aparecen en el título de Alicia del Rey.",
+      "texto": "Frente a Las naves del destino, cambia el mar tradicional por un barco volador y un reparto de corsarios en guerra fría. Con El aprendiz de Argéntea comparte el gusto por los mundos fantásticos, pero aquí no hay vocación de héroe ejemplar sino un encargo urgente contra el Consejo de los Reinos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412825183",
-        "isbn-9781953540522"
+        "isbn-9791387690380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2bff45764b13741",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "09d90c9dfd5aabff",
+  "origen": "gemini-web"
 }

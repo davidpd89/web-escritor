@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Querida tía Agatha (Fuera de Órbita) de Beatriz Martín Vidal, con 40 páginas en tapa dura. Encaja con lectores que disfrutan de fantasía en formato corto ilustrado; no encaja con quien quiera novela larga de solo texto.",
+      "texto": "A partir de 12 años, conecta con lectores que buscan humor absurdo y contradicción entre texto e imagen. Beatriz Martín Vidal condensa en 40 páginas la coartada de tres sobrinas. Requiere fijarse en los márgenes.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa dura, edición de Thule en castellano. Con 40 páginas, la tapa dura facilita la lectura en manos pequeñas y el préstamo.",
+      "modulo": "edad_y_formato",
+      "texto": "Su tapa dura de 40 páginas y formato amplio encaja con lectores desde 12 años que disfrutan del álbum ilustrado. La brevedad favorece una lectura ágil con relecturas atentas. No exige el tiempo de una novela juvenil.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En este catálogo figura Caperuza (Trampantojo), también de Beatriz Martín Vidal. Querida tía Agatha (Fuera de Órbita) y Caperuza (Trampantojo) comparten autoría y tono de álbum para público infantil, pero pertenecen a colecciones distintas, Fuera de Órbita y Trampantojo.",
+      "texto": "Caperuza reelabora episodios de un cuento clásico en viñetas, mientras este título contrasta una carta prosaica con fauna insólita. El truco más asombroso del mundo centra el prodigio en un solo número.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788416817405",
         "isbn-9788416817740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49dbcd8e36cc4703",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ec7feff76eb09069",
+  "origen": "gemini-web"
 }

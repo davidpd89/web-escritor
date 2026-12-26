@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere narrativa contemporánea de José Ángel Mañas en un libro de bolsillo de Penguin Bolsillo, con 256 páginas que se leen sin el compromiso de una novela extensa. También encaja si se busca ficción para llevar fuera de casa, porque la edición es de bolsillo y en tapa blanda. No encaja con quien pide novela histórica, un cómic o una lectura infantil, ni con quien prefiere una edición grande para la estantería.",
+      "texto": "Dirigido a lectores de ficción urbana sin concesiones que busquen un clásico generacional en bolsillo. José Ángel Mañas concentra en 256 páginas el vértigo de Carlos. Pide estómago ante la crudeza moral.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "edicion",
-        "categorias",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda en libro de bolsillo de Penguin Bolsillo, con 256 páginas pensadas para llevar Historias del Kronen (Best Seller | Ficción) en un bolso o en una mochila pequeña. Ese tamaño facilita leerlo en trayectos y sacarlo sin ocupar una mesa entera. A cambio, quien subraye mucho o lo relea a menudo notará una cubierta flexible menos resistente que una tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Un estudiante acomodado encadena noches de exceso y desprecio hasta precipitarse hacia el derrumbe. La premisa prescinde de redención fácil. El conflicto surge de llevar cada límite un paso más allá.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Presentada como edición definitiva en bolsillo dentro de Penguin Bolsillo, reúne el texto en tapa blanda de 256 páginas. Facilita el acceso económico al título sin añadir aparato crítico extenso.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El enigma del Papa Luna (NOVELA HISTÓRICA), de José Ángel Mañas, por compartir autor. Se diferencia porque aquel título se anuncia como novela histórica y este se sitúa en narrativa contemporánea.",
+      "texto": "El enigma del Papa Luna cambia el registro de José Ángel Mañas hacia la crónica cismática en Peñíscola. Entre visillos explora la búsqueda de libertad femenina en otro clima social y temporal.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410942578"
+        "isbn-9788410942578",
+        "isbn-9788466381802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bcaf803573c155e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6af5d3ffb3b20d87",
+  "origen": "gemini-web"
 }

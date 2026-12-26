@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El corresponsal (Autores Españoles e Iberoamericanos), de David Jiménez, encaja con quien disfruta de tramas con tensión y fondo político en 344 páginas. Quien busca una lectura ligera o sin intriga puede preferir otro título del autor.",
+      "texto": "El periodismo durante la Revuelta Azafrán interesa a lectores de ficción política sobre dictaduras y corresponsales de guerra. Miguel Bravo llega a Birmania para cubrir las protestas de monjes budistas. La represión lo enfrenta a los riesgos del oficio y a relaciones personales que complican su estancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 344 páginas quedan bien para conservar y regalar. En Kindle se lleva entero en el móvil y permite avanzar en trayectos sin cargar el volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Miguel Bravo recibe su primera gran oportunidad profesional como corresponsal en Birmania. La dictadura reprime las manifestaciones y mantiene a los periodistas encerrados en su hotel. Su amistad con Daniel Vinton y la relación con Nann Lay introducen vínculos personales en una historia sobre miedo, censura y búsqueda de la verdad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El corresponsal se presenta en tapa dura dentro de la colección Autores Españoles e Iberoamericanos. Esta publicación recoge una novela de David Jiménez inspirada en acontecimientos reales relacionados con la Revuelta Azafrán. La historia sigue al periodista Miguel Bravo durante la represión de las protestas en Birmania.",
+      "evidencias": [
+        "edicion",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El botones de Kabul (Novela), también de David Jiménez, comparte autor con El corresponsal (Autores Españoles e Iberoamericanos), pero cambia el escenario y el tipo de conflicto. La comparación ayuda a decidir si se prefiere la vertiente histórica o la trama de intriga contemporánea.",
+      "texto": "El botones de Kabul también utiliza experiencias de corresponsal de guerra para construir una ficción, aunque se centra en trabajadores de un hotel afgano. El lugar más feliz del mundo reúne crónicas periodísticas reales sobre conflictos y personajes. El corresponsal desarrolla una trama novelada durante la represión de la Revuelta Azafrán.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408251682"
+        "isbn-9788408251682",
+        "isbn-9788494139161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91a62285b7c7b7bd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4a4dbb0be57efdb8",
+  "origen": "copilot-web"
 }

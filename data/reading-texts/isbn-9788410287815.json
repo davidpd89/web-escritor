@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sonido de las monedas (Novela Gráfica), de Andrés Garrido y Clara Patiño, presenta una narración en formato de novela gráfica vinculada a las aventuras. La descripción editorial también la sitúa en el ámbito juvenil. El título introduce las monedas como elemento identificativo de esta historia.",
+      "texto": "Wéstern gráfico desde 14 años para aficionados a las persecuciones secas y los pactos interesados. Andrés Garrido y Clara Patiño siguen a Luke Fortuna y Estella tras un asesinato en la frontera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El sonido de las monedas (Novela Gráfica) tiene 112 páginas en tapa dura. Nuevo Nueve Editores publica esta edición en castellano. El formato corresponde a una novela gráfica de Andrés Garrido y Clara Patiño.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 14 años por la crudeza del encargo, la avaricia y el sadismo de una figura vestida de blanco que acosa a los protagonistas. El desierto de una América en colonización actúa como espacio hostil sin alivio cómico. Pese a figurar en listados juveniles, su violencia seca exige estómago.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cobrar un encargo tras hallar muerto al patrón, a manos de su esposa Estella, impulsa estas 112 páginas en tapa dura de Nuevo Nueve Editores. Luke Fortuna mide cuánto mal cabe bajo unas monedas mientras ambos avanzan bajo vigilancia. Funciona como wéstern moral de desconfianza mutua más que como aventura luminosa.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray, comparte con El sonido de las monedas (Novela Gráfica) el formato de narración gráfica. La diferencia está en su identificación: Lincoln, integral 1 (Novela Gráfica) se presenta como un integral numerado, mientras que El sonido de las monedas (Novela Gráfica) se identifica por su título y su vinculación con las aventuras. Ambos pertenecen al ámbito del cómic y la novela gráfica.",
+      "texto": "Las 39 pistas. Libro 2: Una nota falsa comparte el formato de historieta de aventura, pero gira hacia el enigma juvenil sin violencia fronteriza. Alas de fuego cambia el polvo colonial por dragones y fantasía infantil.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410287617"
+        "isbn-9788419605399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef891cba276bb7d3",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "068762c836172727",
+  "origen": "gemini-web"
 }

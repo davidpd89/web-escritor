@@ -4,18 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "464 páginas de MrBeast y James Patterson en Harpercollins, dentro de acción y aventura y misterio y thriller. La editorial también lo incluye en narrativa contemporánea y aventuras.",
+      "texto": "Los juegos más peligrosos interesa a lectores de thrillers de supervivencia con pruebas físicas y traiciones entre competidores. Una selección de mil aspirantes conduce a desafíos mortales en la Antártida, el mar y el desierto. La recompensa de mil millones de dólares convierte la cooperación inicial en una lucha donde confiar en otros puede resultar fatal.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La competición comienza con riesgos ambientales extremos, desde hielo mortal hasta aguas con tiburones y tormentas de montaña. Cuando los participantes empiezan a representar una amenaza entre sí, las alianzas se convierten en parte del peligro. Una voz oculta controla las pruebas y añade incertidumbre sobre las verdaderas reglas de supervivencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los juegos más peligrosos: la novela gráfica adapta la misma historia con ilustraciones y 1000 000 000 $ como reclamo. La hora de la araña gira en torno al secuestro de Maggie Rose, caso distinto de James Patterson.",
+      "texto": "Los juegos más peligrosos: la novela gráfica comparte la misma propuesta de competición extrema, pero la traslada a una narración visual. Los juegos más peligrosos desarrolla el peligro mediante una novela de supervivencia con pruebas físicas y enfrentamientos entre participantes. La hora de la araña también utiliza una amenaza mortal como motor del suspense, aunque parte de un secuestro.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ad0b080191103f0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b45b9895df1ebda3",
+  "origen": "copilot-web"
 }

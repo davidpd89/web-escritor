@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil interesados en arte y diseño desde una propuesta visual breve. El jardín (Baobab), de Beatriz Martín Vidal, con 40 páginas y encuadre editorial en infantil, no encaja con quien busque novela juvenil extensa o ensayo adulto.",
+      "texto": "Para chavales desde 6 años que necesiten historias breves sobre cómo cultivar su mundo interior. Beatriz Martín Vidal arma en 40 páginas un álbum sobre la fantasía frente a la prisa. Funciona en voz alta o en formato Kindle.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y en Kindle. En tapa dura, sus 40 páginas lucen mejor como objeto ilustrado para regalo y lectura compartida; en Kindle, El jardín (Baobab) se lleva entero en el móvil para relecturas rápidas.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 40 páginas en tapa dura y su gran formato encajan con la franja de 6 años en adelante. La brevedad permite leerlo de un tirón antes de dormir. También existe edición digital para consulta rápida.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En la escuela (Trampantojo), de Beatriz Martín Vidal comparte autora con El jardín (Baobab). Ambos se dirigen a infantil con foco visual, pero En la escuela trabaja el espacio escolar mientras El jardín se centra en el motivo del jardín desde arte y diseño.",
+      "texto": "Pàjaro gira en torno a partidas y nuevos rumbos sin recurrir a la misma premisa escolar. En la escuela triplica el paginado para desplegar una institución donde cada alumna halla su propio camino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418702945"
@@ -36,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64c373dd6bab8843",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "312841552db45fde",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "52 preguntas más siguen a ¿Por qué no se cae la luna? en el libro infantil de ciencia de Dennis Siva. Nórdica Libros lo resuelve en 64 páginas, de modo que cada pregunta dispone de poco espacio dentro del conjunto. La estructura interrogativa, y no una narración continuada, ordena la lectura.",
+      "texto": "A partir de 7 años, atrae a lectores curiosos que prefieren respuestas breves e ilustradas sobre gravedad, agujeros negros y objetos cotidianos. Dennis Siva firma 64 páginas en Nórdica Libros, traducidas por Ana Flecha Marco. Tapa dura y Kindle.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura o Kindle son las alternativas para las 52 preguntas sobre ciencia de Dennis Siva. Nórdica Libros fija la edición impresa en 64 páginas en castellano. No aparece tapa blanda entre los formatos disponibles de ¿Por qué no se cae la luna?",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 7 años se ajusta a sus 64 páginas ilustradas por Leonard Furuberg en tapa dura y Kindle. Mide 25.98 por 11 por 0.69 cm y pesa 476 g. Permite picotear respuestas sin orden fijo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
+        "otros_papeles",
         "formatos_disponibles",
-        "idioma"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un día de sol: Volume 1 (Mini Méteo), de Combel Editorial, también parte de un fenómeno visible, el sol, dentro de Mini Méteo. Dennis Siva formula 52 preguntas más tras la de por qué no se cae la luna.",
+      "texto": "Con 100.000 por Qués para Niños Inteligentes coincide en el formato de consulta breve, pero aquí el tono es más humorístico y acotado a 52 cuestiones. Frente a Explorar el universo, renuncia al atlas astronómico para abarcar física doméstica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411583190"
+        "isbn-9788562463334",
+        "isbn-9788419043900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94fa55eb81df48c9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2dc8f9f03029a18e",
+  "origen": "gemini-web"
 }

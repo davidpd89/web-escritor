@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores atraídos por piezas breves con tono humorístico en el entorno periodístico tienen en Una nube de periodistas una entrega de Miguel Mena. La ficha la sitúa en humor y relatos dentro del catálogo de Pregunta Ediciones.",
+      "texto": "Indicada para lectores de piezas breves con ironía de redacción y guiños al oficio informativo. Miguel Mena reúne 220 páginas en Pregunta Ediciones.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Doscientas veinte páginas en tapa blanda definen la única edición registrada para este título de Pregunta Ediciones. Salió en castellano en junio de 2026 bajo el ISBN 9791388386008.",
+      "modulo": "encaje_documentado",
+      "texto": "Informadores y cabeceras protagonizan estampas donde el humor convive con el desencanto o el afecto. Cada episodio equilibra la sonrisa fácil con un corte seco que deja el gesto en suspenso.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía de los 80, de Miguel Mena: Incluye las novelas Días sin tregua, Todas las miradas del mundo y Foto movida. comparte autor con Una nube de periodistas, pero cambia el conjunto de tres novelas por un volumen más breve. Frente a Aspirina (SIN COLECCION), de Park Min-gyu: Aspirina (SIN COLECCION), de Park Min-gyu., este libro acota su foco en la prensa.",
+      "texto": "Trilogía de los 80 comparte la mirada de Miguel Mena sobre memoria y prensa, pero encadena novelas extensas frente a la brevedad episódica de este volumen. Tzompantli nuestro de cada día desplaza la sátira hacia el más allá mexicano.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388386084",
-        "isbn-9788412537796"
+        "isbn-9786073880398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce0924314e3906f0",
+  "encargo": 2,
+  "fuente_hash": "035b75fb5d2f43ac",
   "origen": "gemini-web"
 }

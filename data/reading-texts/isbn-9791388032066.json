@@ -4,43 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Samhita Arni cuenta El Mahabhárata contado por una niña: 345 (Las Tres Edades) desde la voz de una niña. Quien busca una entrada juvenil al Mahabhárata, en 352 páginas y dentro de Las Tres Edades, encuentra aquí esa mediación narrativa.",
+      "texto": "Desde 12 años, epopeya india recontada por una niña para jóvenes y adultos curiosos. Samhita Arni empezó a escribirla e ilustrarla a los ocho y la publicó en la India a los doce.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las Tres Edades acoge en tapa blanda las 352 páginas de Samhita Arni, en castellano desde el 29 de abril de 2026. Ediciones Siruela identifica esa salida de El Mahabhárata contado por una niña: 345 (Las Tres Edades) con el ISBN 9791388032066. Kindle y audiolibro no figuran entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada parte de 12 años y el contenido central es la guerra entre Pándava y Káurava. Hay victorias y derrotas terribles, aunque el tono crítico hacia la guerra suaviza la celebración heroica.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dioses, Krishna y el príncipe Árjuna sostienen aventuras y disputas familiares en clave mitológica. La gracia está en la mirada infantil, espontánea y crítica, no en una versión erudita y distante.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de Siruela, traducida por Anne-Hélène Suárez Girard. Conserva autoría e ilustración de Samhita Arni, con colaboración de Enrique Gallud Jardiel, en 352 páginas.",
+      "evidencias": [
+        "edicion",
+        "traduccion",
+        "otros_papeles",
         "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "editorial",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Venganza de Tinta: Saga Mundo de Tinta 4: 19 llega como cuarta entrega de una saga, mientras El Mahabhárata contado por una niña: 345 (Las Tres Edades) reordena un relato épico con voz infantil. Jano y el talismán del trueno (MR Narrativa) anuncia un talismán como motor, frente a la niña narradora de Samhita Arni.",
+      "texto": "Harry Potter y el misterio del príncipe es sexto tomo de una serie fantástica escolar. El Mahabhárata contado por una niña es clásico reversionado y autónomo, con guerra entre familias y mitología india.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387688400",
-        "isbn-9788427054868"
+        "isbn-9788466393638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b894a66d9f63b23",
+  "encargo": 2,
+  "fuente_hash": "63b997346ac07eb2",
   "origen": "meta-web"
 }

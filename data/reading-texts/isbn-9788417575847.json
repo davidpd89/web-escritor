@@ -4,17 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Avni 1 inicia una serie de cómics infantiles sobre la amistad y las diferencias en el colegio. Sus episodios de dos páginas siguen a un alumno nuevo de Animalia cuyos poderes despiertan curiosidad y rivalidades. El humor y las ilustraciones de Vincent Caut acompañan situaciones relacionadas con la integración y el acoso escolar.",
+      "texto": "Los niños de 6 a 8 años que disfrutan del humor escolar encontrarán en Avni un personaje poco convencional. Sus poderes y su aspecto inclasificable permiten tratar la aceptación de las diferencias entre compañeros sin abandonar las situaciones cómicas del recreo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Avni 2. ¡Un superamigo! continúa la serie iniciada en Avni 1 y mantiene a sus personajes escolares. El primer volumen presenta la llegada de Avni a Animalia, sus habilidades y la reacción de León el camaleón. Leerlo antes permite conocer el origen de las relaciones que siguen desarrollándose en las entregas posteriores.",
+      "modulo": "edad_y_formato",
+      "texto": "Las historietas de Avni ocupan dos páginas cada una, una estructura que facilita las primeras lecturas autónomas. Las ilustraciones de Vincent Caut acompañan episodios breves y el álbum reserva un espacio final para jugar con los personajes.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Avni 2. ¡Un superamigo! amplía las relaciones escolares mediante personajes como Bambú, el mejor amigo, y Kyle, el abusón. El primer volumen aborda la aceptación de las diferencias desde la perspectiva de un recién llegado al colegio, mientras que la segunda entrega profundiza en los vínculos entre compañeros.",
+      "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -26,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "14d55d6c90c45ded",
-  "origen": "copilot-web"
+  "fuente_hash": "3055c16197119729",
+  "origen": "chatgpt-web"
 }

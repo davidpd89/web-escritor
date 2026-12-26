@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan una obra breve situada, por su título, en la escuela. Sus 132 páginas lo dejan fuera de quienes prefieren lecturas largas o una novela para adultos.",
+      "texto": "Desde 6 años, convoca a lectores jóvenes atraídos por aulas insólitas y enigmas de vocación. Beatriz Martín Vidal reúne en 132 páginas un recorrido ilustrado donde cada alumna busca su propio destino. Acompaña mejor a quien tolera el simbolismo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato que protege mejor un libro de 132 páginas pensado para releerse o regalarse. No hay opción en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 132 páginas y encuadernación en tapa dura, este ejemplar de 6 años en adelante supera el grosor habitual de un cuento breve. Su formato apaisado de 18 × 12 cm admite lecturas pausadas. La extensión pide algo de constancia.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Caperuza (Trampantojo) porque ambas obras son de Beatriz Martín Vidal y comparten la mención Trampantojo en el título. Frente a El jardín (Baobab), también de Beatriz Martín Vidal, cambia esa mención por Baobab y el escenario que sugiere el título.",
+      "texto": "Caperuza recrea secuencias icónicas de un relato tradicional, mientras aquí el centro es una academia de materias imposibles. El jardín apuesta por el juego imaginativo de una niña sin tiempo, con un desarrollo más breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416817740",
@@ -35,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e363828e47ac7e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6ea8caa8e6df528f",
+  "origen": "gemini-web"
 }

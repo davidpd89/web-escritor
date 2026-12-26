@@ -1,47 +1,42 @@
 {
   "id": "isbn-9788433950116",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Superé a los soldados, de Laura Chivite, es una obra de poesía para lectores adultos. Su título formula una superación en primera persona frente a los soldados, una imagen que introduce una relación de resistencia o confrontación. La Bella Varsovia publica el libro en castellano.",
+      "texto": "Poemario breve de 72 páginas para lectores de lírica actual atraídos por el balance irónico tras la juventud, con ficha de ventas fechada el 26 de diciembre de 2026. Laura Chivite publica en La Bella Varsovia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Superé a los soldados puede adquirirse en tapa blanda o Kindle. La edición impresa de La Bella Varsovia tiene 72 páginas y está publicada en castellano. Kindle ofrece la alternativa digital de la obra poética de Laura Chivite, mientras que las 72 páginas corresponden a la edición en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula una figura vinculada a un magacín literario para interrogar cómo sedimentan los recuerdos y el desencanto. Avanza entre imágenes nítidas y guiños culturales sin hilo narrativo convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Balada de los esqueletos, de Allen Ginsberg, comparte con Superé a los soldados el uso de imágenes relacionadas con la muerte o la violencia dentro de títulos poéticos. Allen Ginsberg recurre a los esqueletos y a la forma de la balada, mientras que Laura Chivite plantea una superación personal frente a los soldados. La diferencia está en esas imágenes y en la voz que anuncia cada título.",
+      "texto": "A diferencia de De las cosas pálidas, inclinada hacia lo inasible, aquí pesa el contraste entre guion público y huella íntima. Con En silencio, un cuerpo en guerra comparte cuerpo y memoria, pero con otro temple.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433929464"
+        "isbn-9788433947116",
+        "isbn-9791399177541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4147404b21aeff4b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "922817902a274bd3",
+  "origen": "gemini-web"
 }

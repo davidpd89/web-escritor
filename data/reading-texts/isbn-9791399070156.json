@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mathilde Forget titula Riesgo para la salud una obra de narrativa contemporánea también vinculada editorialmente a novela juvenil. Su extensión de 144 páginas la sitúa entre las novelas breves del catálogo.",
+      "texto": "Interesa a lectores de novela breve sobre infancia que vuelve como cárcel. La narradora se separa de la mujer que ama, su hermana entra en psiquiátrico e investiga muerte materna.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Riesgo para la salud, de Mathilde Forget, permite elegir entre tapa blanda y Kindle en Editorial Tránsito. La referencia impresa, fechada el 2026-04-08, suma 144 páginas en castellano. No figura tapa dura ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con suicidio materno, ingreso psiquiátrico de hermana y ruptura amorosa. Mathilde Forget trata esos hechos en 144 páginas traducidas por Alba Pagán.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "traduccion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La madre saltó de torre de castillo cuando la hija pequeña tenía ocho años. Buscar respuestas pretende soltar complejo de Bambi y desprenderse de un regreso constante a la infancia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sé morir, de Elena Mesa, pone la muerte en el título, un riesgo corporal más extremo que el anunciado por Riesgo para la salud. Madelaine antes del alba, de Sandrine Collette, nombra en cambio a una protagonista y un momento del día.",
+      "texto": "Cómo no ser vista presenta a Elisa, de quince años, que no puede llorar. Riesgo para la salud mira a narradora joven que investiga suicidio materno tras separación e ingreso de su hermana.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399017120",
-        "isbn-9788412901849"
+        "isbn-9788419689382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af02cde402f19741",
+  "encargo": 2,
+  "fuente_hash": "ced0fdb5e583dce1",
   "origen": "meta-web"
 }

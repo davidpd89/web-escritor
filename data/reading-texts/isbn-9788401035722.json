@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muñecas rotas (Éxitos) sitúa a Javier Reverte en el misterio, con historia y narrativa contemporánea en su clasificación editorial. Son 224 páginas para quien busca esa combinación firmada por Javier Reverte.",
+      "texto": "A lectores de novela negra histórica les recomiendo esta obra póstuma de Javier Reverte en el Madrid tardofranquista. En la Navidad de 1967, fanáticos ultraderechistas atacan clubes de homosexuales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El comisario Valor, héroe militar, alcohólico y clandestinamente homosexual, investiga con el inspector Sánchez. Una banda quiere imponer la Ley de Vagos y Maleantes con intimidación y violencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Plaza & Janés publica Muñecas rotas (Éxitos) en tapa blanda, con 224 páginas. Kindle aparece como alternativa para el mismo título de Javier Reverte.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Confines: Navegando aguas árticas y antárticas (Obras diversas), de Javier Reverte, comparte autor, pero es un libro de navegación ártica y antártica. Muñecas rotas (Éxitos) se sitúa en el misterio, así que el parecido está en la firma y no en el tipo de relato.",
+      "texto": "Confines navega aguas árticas y antárticas con humor viajero de Javier Reverte. Muñecas rotas cambia el viaje por novela negra en Madrid, con Valor frente a ataques ultraderechistas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401040146"
+        "isbn-9788466390422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3745cfab8773a3a",
+  "encargo": 2,
+  "fuente_hash": "d4ec8a278eacc47d",
   "origen": "meta-web"
 }

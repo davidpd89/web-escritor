@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gareth Brown plantea una fantasía de aventuras de 504 páginas alrededor de puertas que no deberían abrirse. Quien prefiera realismo o una novela corta encontrará una lectura larga de género fantástico.",
+      "texto": "Para lectores que disfrutan de novelas de fantasía narradas como aventuras con suspense y descubrimientos sucesivos. Cassie recibe un libro que permite atravesar distancias y épocas, pero pronto descubre sus peligros. La relación con su amiga Izzy y la existencia de una biblioteca secreta amplían el misterio.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro de las puertas: Algunas puertas no deberían abrirse nunca..., de Gareth Brown, tiene 504 páginas de fantasía y aventuras en tapa blanda, Kindle y audiolibro. El papel deja el tomo visible para quien guarda fantasía en casa; Kindle aligera una novela larga para leer fuera y el audiolibro permite seguirla caminando o viajando sin pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Un regalo inesperado introduce a una librera en una realidad donde ciertos libros conceden poderes extraordinarios. Cassie e Izzy deben protegerse de quienes podrían utilizar esos objetos para hacer daño. La novela combina viajes imposibles, amenazas y vínculos personales para explorar las consecuencias de controlar semejante magia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sociedad de los objetos extraordinarios (Éxitos literarios) comparte autor, Gareth Brown, y gusto por lo extraordinario. Aquí el elemento central anunciado son las puertas, frente a los objetos de ese otro título.",
+      "texto": "La sociedad de los objetos extraordinarios también presenta artefactos mágicos codiciados y una persecución peligrosa, pero su protagonista investiga para una organización secreta. El Lobo que viajaba en el tiempo comparte el desplazamiento entre épocas, aunque lo utiliza para descubrir formas de vida del pasado. El libro de las puertas propone una aventura de suspense para un público adulto.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388136030"
+        "isbn-9791388136030",
+        "isbn-9791039583350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48bce0f4f85674fa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9bae8d10f4d00add",
+  "origen": "copilot-web"
 }

@@ -4,54 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romancero gitano en edición ilustrada sitúa a Federico García Lorca junto a Ilu Ros. La propuesta interesa a quien quiere leer esos poemas acompañados por el trabajo gráfico de Ilu Ros, no en una edición solo textual.",
+      "texto": "Romancero gitano interesa a lectores de Federico García Lorca que desean explorar sus poemas mediante una interpretación visual. Ilu Ros acompaña los romances con ilustraciones que dialogan con símbolos como la luna, el caballo y la sangre. La edición permite observar cómo las imágenes contemporáneas reinterpretan una obra publicada originalmente en 1928.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los romances de Lorca combinan tradición popular, musicalidad y un lenguaje simbólico dominado por el deseo y la muerte. El agua, los cuchillos y los animales adquieren significados que van más allá de su presencia literal. La lectura exige atender a esas asociaciones poéticas, que construyen una atmósfera oscura y emocional.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Romancero gitano (edición ilustrada) acredita a Federico García Lorca e Ilu Ros como autores en la edición de Lumen fechada el 2026-09-03. Esa doble firma distingue el volumen de una edición solo textual de Federico García Lorca: Ilu Ros aparece en la autoría y el propio título anuncia el carácter ilustrado. Las 176 páginas en castellano corresponden a esa presentación concreta.",
+      "texto": "La edición ilustrada de Romancero gitano aparece cuando se cumplen 90 años de la muerte de Federico García Lorca. Ilu Ros aporta una nueva interpretación gráfica del poemario, presentada en tapa dura por Lumen. Sus imágenes acompañan los versos y ofrecen otra forma de aproximarse a los símbolos que caracterizan la obra.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Lumen ofrece Romancero gitano (edición ilustrada) en tapa dura, con 176 páginas en castellano. Quien compare encuadernaciones tiene aquí una sola vía de compra para la versión de Federico García Lorca e Ilu Ros: el tomo ilustrado en tapa dura fechado el 2026-09-03.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion"
+        "edicion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romancero gitano: 1 (Literatura ilustrada) ofrece el mismo título de Federico García Lorca con Ricardo Cavolo en lugar de Ilu Ros. Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) amplía el contenido al sumar Poema del Cante Jondo, mientras aquí el volumen se centra en Romancero gitano ilustrado.",
+      "texto": "Manos de primavera también presenta la poesía de Federico García Lorca acompañada de ilustraciones, aunque reúne una selección de sus versos con dibujos de Aitor Saraiba. Romancero gitano conserva la unidad de un poemario concreto y utiliza las imágenes de Ilu Ros. Una trilogía rural comparte su universo de pasiones y muerte, pero pertenece al teatro.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417858407",
-        "isbn-9788446035350",
-        "isbn-9788437601144"
+        "isbn-9788426455604",
+        "isbn-9788417671419",
+        "isbn-9791370093525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dbdd265eb4d848e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f142b7f0bb2579c2",
+  "origen": "copilot-web"
 }

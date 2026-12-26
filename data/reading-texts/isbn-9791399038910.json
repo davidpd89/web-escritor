@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Barcelona desaparece ya en el título Barcelona no existe: 56, de David Castillo. Esa negación de la ciudad define el punto de partida para quien busque una ficción construida sobre su ausencia.",
+      "texto": "Novela breve de 160 páginas en tapa blanda, orientada a lectores de distopía sucia que toleren exceso químico y violencia callejera. David Castillo publica este título en Pez de Plata, traducido por Enrique Mercado.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encargo a un periodista de setenta y ocho años para pacificar una Barcelona partida en facciones estalla tras un asesinato. En 160 páginas en tapa blanda, David Castillo combina pesquisa degradada con neón, decadencia y consumo de drogas. Propone una distopía urbana de calle sin épica institucional.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pez de Plata edita Barcelona no existe: 56, de David Castillo, en tapa blanda. Son 160 páginas en castellano, con fecha 2025-09-22, el 56 en el título y el ISBN 9791399038910. Entre los formatos disponibles aparece solo Tapa blanda, sin una opción en Kindle ni en audiolibro para este título.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Agente del tiempo, de Brenda Peynado, pone el acento en un agente y en el tiempo, frente a la Barcelona negada por David Castillo. Binti: Fuego sagrado, de Nnedi Okorafor, se organiza alrededor del nombre Binti, mientras aquí el referente es una ciudad concreta.",
+      "texto": "A diferencia de Divergente 3 - Leal, articulada como aventura juvenil de facciones, aquí la división urbana es abyecta y sin épica redentora. Cambia la fantasía de La última luna por un noir especulativo de calle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412931457",
-        "isbn-9788412571738"
+        "isbn-9788427055384",
+        "isbn-9791388147951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b6a708c15bcc60d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c5bdc18f5b4dbfce",
+  "origen": "gemini-web"
 }

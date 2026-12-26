@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quienes buscan clásicos de H. P. Lovecraft, En las montañas de la locura ofrece una lectura de 192 páginas. Austral Editorial publica este título dentro de su catálogo de narrativa clásica en castellano.",
+      "texto": "Una expedición científica a la Antártida sirve de entrada al terror cósmico para lectores interesados en exploraciones y civilizaciones perdidas. Lovecraft presenta seres extraterrestres anteriores a la humanidad y los restos de su historia. El descubrimiento transforma la investigación geológica en una experiencia de amenaza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los integrantes de una expedición antártica encuentran pruebas de una civilización llegada de otro astro en tiempos prehistóricos. Su historia incluye criaturas biológicamente extrañas y seres artificiales que casi provocaron su desaparición. El relato combina investigación científica, ruinas remotas y una sensación creciente de horror.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa de H. P. Lovecraft, Cuentos de H. P. Lovecraft reúne varios textos breves del escritor. En las montañas de la locura presenta un título concreto de su producción narrativa en un volumen de 192 páginas.",
+      "texto": "En las montañas de la locura y otros relatos también incluye la expedición antártica y sus descubrimientos, pero presenta el texto dentro de una recopilación. En las montañas de la locura concentra la lectura en esa narración, traducida por Calvert Casey, sin otros relatos indicados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788445020616"
+        "isbn-9788417430047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac243212c4e888ff",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ecf04246d3560314",
+  "origen": "copilot-web"
 }

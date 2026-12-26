@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y biografías que siguen a Alfonso Zapico y buscan una ruta como hilo del título. Sus 208 páginas lo distinguen de un álbum breve y dan espacio a un recorrido más desarrollado. No encaja con quien prefiera solo texto sin dibujo o una biografía escrita en prosa.",
+      "texto": "Apropiado para lectores interesados en la cocina documental de un cómic y en rutas literarias europeas. Alfonso Zapico recorre Dublín, Trieste, París, Zúrich y Angoulême en 208 páginas de Astiberri Ediciones.",
       "evidencias": [
-        "categorias",
         "autores",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en la edición de Astiberri Ediciones, formato cómodo para hojear sus 208 páginas y guardar en estantería. Es la única opción disponible indicada para esta edición. Al ser cómic, el papel permite ver cada página completa sin depender de pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Funciona como bitácora previa a Dublinés, intercalando etapas de investigación con anécdotas de taller. El enfoque privilegia el proceso de campo antes que la biografía académica.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Café Budapest (Sillón Orejero), también de Alfonso Zapico. La diferencia visible está en el título: uno nombra una ruta y el otro una ciudad en el nombre del café.",
+      "texto": "Con Los puentes de Moscú comparte el trazo observador de Zapico, pero allí manda el diálogo político y aquí el desplazamiento geográfico. Frente a Ramón Rubial, sustituye el retrato histórico por un diario de ruta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410332867"
+        "isbn-9788418309885",
+        "isbn-9791387927400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d8db0fef3571583",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4d0e5bd588280b48",
+  "origen": "gemini-web"
 }

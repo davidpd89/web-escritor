@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kiyoshi, el exorcista 1 (Shônen), de Shoichi Usui, encaja con lectores juveniles que disfrutan de la fantasía y las aventuras en formato manga. Quien busque novela en prosa o historias sin elementos fantásticos no encontrará aquí ese tipo de lectura.",
+      "texto": "Kiyoshi, el exorcista comienza una serie para aficionados a los héroes poderosos que tienen dificultades para vencer sus miedos. La primera misión de Kiyoshi Harai establece una contradicción entre su extraordinaria capacidad para combatir demonios y su carácter tímido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 216 páginas que se leen por tomos. Ese formato conserva las viñetas y el orden de lectura tal como se publicó en la edición de Distrito Manga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de lectura comienza a los 12 años. Aunque aparecen fantasmas y enfrentamientos demoníacos, el tratamiento cómico de las dificultades del protagonista acompaña los momentos dramáticos y forma parte esencial del tono de la historia.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La falta de valentía de un exorcista excepcional constituye el principal recurso cómico de este comienzo. El contraste entre sus habilidades y su inseguridad permite construir situaciones en las que enfrentarse al propio miedo resulta tan importante como derrotar al adversario.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kiyoshi, el exorcista 2 (Shônen), de Shoichi Usui, continúa la misma serie y el mismo autor, por lo que es la lectura siguiente para quien termine este primer tomo. Kiyoshi, el exorcista 3 (Shônen), de Shoichi Usui, sigue con esa línea de comedia de batallas de exorcismo, con un club de ocultismo y un hombre enigmático que ataca Naraku, y por eso no conviene empezar por él sin haber leído los anteriores.",
+      "texto": "Kiyoshi, el exorcista continúa en el segundo volumen con una prueba para alcanzar el nivel Paladín Cross. Ambos desarrollan las capacidades del protagonista, pero la primera entrega presenta su incorporación a las misiones y la siguiente introduce un desafío formal de ascenso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791387962166",
-        "isbn-9791387962173"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "470db29e7c4292bb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0da7449a45e95557",
+  "origen": "chatgpt-web"
 }

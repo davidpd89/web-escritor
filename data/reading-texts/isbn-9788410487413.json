@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen la obra de Juan José Saer y disfrutan de una novela de 282 páginas. No encaja con quien busque misterio, aventuras o una lectura ligera de entretenimiento.",
+      "texto": "Indicada para lectores de prosa exigente que valoran la observación minuciosa, las repeticiones y el tiempo detenido. Juan José Saer articula en 282 páginas una jornada de fin de año alrededor de Wenceslao. Pide paciencia ante su cadencia cinematográfica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 282 páginas se llevan bien en el bolso y se prestan a una lectura pausada. El formato blando resulta cómodo para leer la novela en casa o fuera sin cuidar un volumen rígido.",
+      "modulo": "encaje_documentado",
+      "texto": "Una reunión familiar que culmina con un cordero asado gira en torno a la muerte de un hijo y la falta de la esposa. El conflicto es de contención y registro: cómo sostener el rito cuando la pérdida vacía la escena.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Glosa: 5 (Biblioteca Juan José Saer) comparte autor y colección con el libro, por lo que resulta la comparación más directa para quien sigue a Juan José Saer. La grande: 3 (Biblioteca Juan José Saer) también pertenece a la misma biblioteca del autor, aunque es otro título de la serie y no el cuarto volumen que indica El limonero real: 4.",
+      "texto": "Con Glosa comparte el universo de Juan José Saer y la densidad del recuerdo, pero aquí domina el duelo doméstico sobre la conversación de calle. Frente a La grande, reduce el abanico coral a una ceremonia concentrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410487420",
         "isbn-9788410487475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf169464bb9adeab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc96b2a20bf98183",
+  "origen": "gemini-web"
 }

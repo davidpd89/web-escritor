@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de relatos breves de ciencia ficción con un tono cotidiano y una temática centrada en el café, especialmente seguidores de Toshikazu Kawaguchi; su formato de tapa blanda lo hace cómodo para lecturas ligeras. No es la opción más adecuada para niños pequeños ni para quienes buscan novelas históricas o de gran carga épica.",
+      "texto": "Cofre de tres entregas para lectores que prefieren abordar de golpe el ciclo inicial de Toshikazu Kawaguchi en Funikuri Funikura. Reúne Antes de que se enfríe el café, La felicidad cabe en una taza de café y El primer café del día.",
       "evidencias": [
-        "categorias",
         "autores",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Emplea la fantasía temporal como excusa mínima para revisar palabras no dichas, duelos y reconciliaciones en torno a una mesa. El conflicto surge de aceptar las reglas del local y el límite del presente.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La felicidad cabe en una taza de café (Antes de que se enfríe el café 2) (Best Seller | Ficción), de Toshikazu Kawaguchi, y a Antes de que se enfríe el café: 1 (Best Seller | Ficción), de Toshikazu Kawaguchi, pues los tres forman parte del mismo universo de cuentos sobre el café y comparten el estilo ligero del autor. A diferencia de esos volúmenes, este estuche reúne tres relatos distintos en una sola edición, mientras que los otros son obras únicas, lo que brinda al lector una experiencia más variada en una sola compra.",
+      "texto": "Agrupa el arranque que luego prosigue en Hasta el próximo café, donde se amplía el abanico de clientes con el mismo tono contemplativo. Frente a La felicidad cabe en una taza de café, ofrece el arco completo de tres volúmenes en vez de una sola parada.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466373883",
-        "isbn-9788466364041"
+        "isbn-9788466376150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37e49a02040b8745",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "encargo": 2,
+  "fuente_hash": "608b17a750f85b82",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La familia Zarigüeya / The Opossum Family, de María Del Sol Peralta, presenta una propuesta infantil cuyo título combina español e inglés. La familia de zarigüeyas constituye el referente de la obra, vinculada también al arte y diseño. Su extensión de 64 páginas permite situarla entre las lecturas infantiles breves.",
+      "texto": "De 9 a 12 años, interesa a niños que disfrutan de historias familiares protagonizadas por animales. La llegada de las crías a la madriguera permite conversar sobre las responsabilidades domésticas, los cambios en la convivencia y la colaboración entre los miembros de una familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 64 páginas del libro de María Del Sol Peralta están encuadernadas en tapa blanda. Esta presentación de La familia Zarigüeya / The Opossum Family lleva el ISBN 9786287659452. Su fecha de lanzamiento editorial es 2026-06-23.",
+      "modulo": "edad_y_formato",
+      "texto": "La combinación de narración y música permite plantear una actividad compartida entre niños y adultos. Sus 64 páginas y su formato amplio, de 22,25 por 28,5 cm, favorecen una lectura familiar que puede alternarse con canciones y movimiento corporal.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "titulo",
-        "isbn13",
-        "fecha_publicacion"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mimos y meriendas comparte la búsqueda de una experiencia lúdica vinculada a la ternura y el disfrute de actividades creativas. Su propuesta consiste en colorear dibujos, mientras que La familia Zarigüeya incorpora una historia sobre convivencia doméstica que invita también a cantar y bailar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408306955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b9f315d1704fbed",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "24e387302e43de05",
+  "origen": "chatgpt-web"
 }

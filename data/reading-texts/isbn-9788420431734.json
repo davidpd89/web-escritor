@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a John Berger en ensayo, economía y arte y diseño. El tamaño de una bolsa (Literaturas) tiene 232 páginas en tapa blanda de Alfaguara y se incluye en economía, ensayo e historia; quien busque ficción, cómic o guía infantil no encaja.",
+      "texto": "Ensayos urgentes de John Berger para quien resiste un orden económico mundial inhumano en compañía. Rembrandt, pintores rupestres, un campesino rumano y antiguos egipcios entran en la bolsa. Pilar Vázquez Álvarez traduce 232 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, 232 páginas en castellano editadas por Alfaguara en formato Literaturas. El tamaño de una bolsa (Literaturas) es un ensayo de 232 páginas manejable para lectura anotada y para llevar en bolso, con edición en tapa blanda de Literaturas.",
+      "modulo": "esta_edicion",
+      "texto": "La cubierta reproduce un dibujo inédito regalado por Berger a Hans Jürgen Balmes, su traductor al alemán. Alfaguara recupera el libro del ganador del Premio Booker en tapa blanda. Pilar Vázquez Álvarez firma la traducción castellana de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "editorial",
-        "titulo",
-        "categorias",
-        "formato_edicion"
+        "formatos_disponibles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Dos o más personas unidas forman una bolsa de resistentes contra explicaciones oficiales falsas. Perros en media luz, un locutor de radio y habitaciones de hotel conviven con Rembrandt. Arte e historia sostienen una convicción política compartida.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Encuentros y despedidas: Sobre imágenes y personas (Alianza Ensayo), del mismo John Berger, comparte mirada sobre imágenes y personas. El tamaño de una bolsa (Literaturas) y Encuentros y despedidas: Sobre imágenes y personas (Alianza Ensayo) se mueven en ensayo, con el mismo autor y distinto sello.",
+      "texto": "Encuentros y despedidas compone un mosaico sobre arte, injusticia y olvido entre imágenes y personas. El tamaño de una bolsa reúne a Rembrandt, un campesino rumano y perros para resistir juntos. Mirar imágenes frente a formar una bolsa de resistentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370092658"
@@ -44,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6f0675a832206bf",
+  "encargo": 2,
+  "fuente_hash": "2dc5e74a5bb1fda3",
   "origen": "meta-web"
 }

@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores jóvenes o de formación filosófica disponen en 212 páginas de dos piezas breves de León Tolstói. Siruela reúne en tapa blanda el relato sobre Ivan Ilich junto a la parábola equina.",
+      "texto": "Desde 14 años, este volumen doble sirve a lectores jóvenes que afrontan clásicos morales sin rodeos: reúne La muerte de Ivan Ilich e Historia de un caballo. El contraste entre el peso de la muerte y el arrinconamiento de la vejez marca el tono.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado a partir de 14 años, gira en torno al agotamiento vital, la proximidad del fallecimiento y el trato hacia los mayores. Pide disposición ante una gravedad existencial sin consuelo fácil.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ambos textos enfrentan al lector con la certeza del final y el desgaste físico de la edad avanzada. El conflicto surge cuando la proximidad de la muerte o el arrinconamiento desnudan las prioridades cotidianas.",
+      "texto": "Articula dos piezas breves que examinan cómo cambia la escala de valores cuando el final se vuelve inminente. El conflicto enfrenta la conciencia del límite con la indiferencia de quienes rodean al anciano.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La muerte de Iván Ilich ofrece solo una de las piezas, mientras este volumen suma Historia de un caballo para ampliar el contraste. Frente a Anna Karénina, cambia la arquitectura de novela río por dos parábolas breves.",
+      "texto": "Frente a La muerte de Iván Ilich, añade el contrapunto de la vejez animal y el rechazo social de Historia de un caballo. Con La felicidad conyugal, sustituye el examen del matrimonio por una meditación sobre el ocaso.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491056218",
-        "isbn-9788491058397"
+        "isbn-9788410907904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f59ce56fa75cc96",
+  "encargo": 2,
+  "fuente_hash": "fcfdf6462b29570f",
   "origen": "gemini-web"
 }

@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y aventuras que siguen Digimon Adventure v-tamer. No encaja con quien empieza desde cero sin querer ponerse al día, porque el título lo identifica como el n.º 4.",
+      "texto": "Cuarto volumen de DIGIMON ADVENTURE, responde a lectores que acompañan el pulso de torneo y rescate de Taichi y Zero. Tenya Yabuno, Hiroshi Izawa y Akiyoshi Hongo firman 160 páginas en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, el formato habitual para coleccionar la serie en la estantería. Son 160 páginas en papel, una extensión media para leer de una sentada o en dos ratos.",
+      "modulo": "encaje_documentado",
+      "texto": "La eclosión de Arkadimon y el cruce con el Alias de Neo tensan la marcha hacia el castillo de Demon. La premisa encadena escaladas de poder. El conflicto se resuelve en duelos contrarreloj.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Digimon Adventure v-tamer 03: 3, con los mismos autores, Tenya Yabuno, Hiroshi Izawa y Akiyoshi Hongo, y el tomo inmediatamente anterior. Digimon Adventure v-tamer 08: 8 mantiene esa autoría, pero adelanta la historia hasta el plan de Neo contra el Digimundo.",
+      "texto": "Digimon Adventure v-tamer 03 prepara el terreno con el choque en el Árbol Celestial, mientras este cuarto tomo precipita el enfrentamiento en el Cubo Enmascarado. Digimon Adventure v-tamer 01 sienta las bases del vínculo inicial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467967296",
-        "isbn-9788467982091"
+        "isbn-9788467967272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0f5927458b95c06",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b104de553eb46f5e",
+  "origen": "gemini-web"
 }

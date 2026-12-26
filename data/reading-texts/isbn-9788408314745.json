@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien sigue la serie de Netflix en novela tiene aquí a Sophia creando vínculo con Estrella. Morticela amenaza Isla Unicornio y obliga a las nuevas amigas a proteger academia y unicornios.",
+      "texto": "A partir de 8 años, conviene a seguidores de Academia Unicornio que buscan una novela unitaria de 160 páginas en torno a Sophia y Estrella. Planeta Junior lo vincula a la serie. Adecuado para lectores ya asentados.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Orientado a partir de 8 años, este volumen de 160 páginas y 505 g exige sostener una trama continua frente a la amenaza de la reina Morticela. Mantiene el tamaño compacto de 18 × 12 cm de Planeta Junior en tapa blanda y Kindle, aunque con mayor peso en mano. Encaja mejor cuando el lector ya aguanta novelas cortas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. Sophia encuentra su unicornio resume ese vínculo en cuento de 32 páginas para fans. La invitación de Sophia lo desarrolla en novela de 160 páginas con destino y lucha.",
+      "texto": "Comparte escenario isleño con Academia Unicornio. El templo secreto, pero cambia el muestrario de tres historias por una amenaza central de la reina Morticela. A diferencia de Academia Unicornio. Sophia encuentra su unicornio, desarrolla el vínculo en formato novelado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788408314707",
         "isbn-9788408314660"
       ]
     }
@@ -25,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "daa3113d0e51fe96",
-  "origen": "meta-web"
+  "fuente_hash": "a4d306ad6b10e029",
+  "origen": "gemini-web"
 }

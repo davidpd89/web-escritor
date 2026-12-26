@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para quien leyó Todas las hadas del reino y quiere su continuación. Felicia vuelve con su príncipe desencantado, pero descubre una orden de ejecución firmada por sus padres.",
+      "texto": "A partir de los 12 años, esta continuación interesa a lectores que disfrutan de reinterpretaciones de los cuentos de hadas. La historia cuestiona la idea del final feliz mediante las consecuencias políticas y personales de las decisiones tomadas por sus personajes.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La novela se recomienda desde los 12 años e incorpora conflictos familiares de cierta dureza. Una ejecución ordenada en secreto, la declaración de una guerra y las represalias sobrenaturales introducen situaciones alejadas de la visión más amable de los cuentos tradicionales.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El cuento se tuerce después del final feliz: Vestur entra en guerra con la reina Crisantemo. Un cofre de madera y viajeros con cuentas pendientes con las hadas madrinas sostienen la búsqueda.",
+      "texto": "Las consecuencias de un crimen convierten una situación aparentemente resuelta en una crisis entre reinos. La búsqueda de una solución reúne a personajes perjudicados por las hadas madrinas y transforma las convenciones del cuento tradicional en motores de una aventura colectiva.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La misión de Rox cierra una trilogía de monstruos y Guardianes; este libro sigue un universo de hadas en 544 páginas. La ciudad de los cien mundos se anuncia con un juicio por asesinato, un arranque muy distinto.",
+      "texto": "La misión de Rox comparte la importancia de las revelaciones que alteran los vínculos entre personajes y amenazan su entorno. Todos los hombres del rey desarrolla esa tensión mediante conflictos entre monarquías y una revisión del papel protector atribuido a las hadas madrinas.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387871611",
-        "isbn-9788408332244"
+        "isbn-9791387871611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f45251ec173db39b",
-  "origen": "meta-web"
+  "fuente_hash": "142cdbecfc161fb9",
+  "origen": "chatgpt-web"
 }

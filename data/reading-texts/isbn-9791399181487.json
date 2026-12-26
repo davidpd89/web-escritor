@@ -4,39 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el teatro y en los libros y el arte, a quienes les atraiga un texto breve. Quien busque una novela extensa no la encontrará aquí, porque El bibliófilo enamorado (Largo Recorrido), de Alexis Martin, tiene 96 páginas.",
+      "texto": "Aficionados al teatro cómico y a los libros tienen a Aglaüs, dividido entre Margot y su pasión bibliófila. Un tratado de cocina raro y bello desaparece en casa del vecino y las sospechas caen sobre él, mientras Margot guarda un secreto sobre el robo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para un texto de 96 páginas. Esa edición de Trama Editorial se lee en una sentada y se presta a la lectura en voz alta o a la relectura breve.",
+      "modulo": "encaje_documentado",
+      "texto": "Alexis, alcalde y padre de Margot, quiere recuperar el tratado, castigar al ladrón e impedir la boda con su hija. El enredo, representado por primera vez en un teatro guiñol en 1866, se sostiene en la ligereza y en las gracias de los bibliófilos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas), de Fernando Aguado, comparte el interés por el teatro, pero desde los corrales. El bibliófilo enamorado (Largo Recorrido), de Alexis Martin, se centra en un bibliófilo enamorado y se presenta en 96 páginas.",
+      "texto": "Ensalada de sainetes, de José Cedena Sánchez-Cabezudo, reúne piezas breves para interpretar, con alcaldes y enredos populares cercanos a Alexis. Grecia con gracia traslada el deseo y el matrimonio convenido a Lúbrico y Casandra, sin tratado de cocina robado ni bibliófilo sospechoso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419370396"
+        "isbn-9791387638818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbd101d951a5f1b0",
+  "encargo": 2,
+  "fuente_hash": "0b133d933dec9fb0",
   "origen": "meta-web"
 }

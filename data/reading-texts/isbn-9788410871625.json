@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La dermatología es la materia específica del Manual Washington de dermatología (The Washington Manual®), dirigido a lectores que estudian esta especialidad médica o necesitan formación sobre ella. Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD firman este manual técnico de la colección The Washington Manual®.",
+      "texto": "Dirigido a residentes, médicos de atención primaria y estudiantes que consultan patología cutánea a pie de cama. Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD condensan en 384 páginas criterios diagnósticos y terapéuticos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Manual Washington de dermatología (The Washington Manual®) se publica en tapa blanda, con 384 páginas en castellano. Lippincott Williams & Wilkins edita este volumen de Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD. La encuadernación corresponde a una edición impresa de formación médica.",
+      "modulo": "esta_edicion",
+      "texto": "Esta segunda edición incorpora apartados de dermatología pediátrica, geriátrica y estética, además de capítulos sobre pieles de color. Actualiza tratamientos frente a cuadros como el melanoma o el carcinoma de células de Merkel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne morfología de lesiones, subespecialidades y decisiones clínicas orientadas a consulta rápida. Sirve como apoyo de guardia y repaso antes que como tratado exhaustivo de investigación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lippincott. Histología de bolsillo y Manual Washington de dermatología (The Washington Manual®) comparten su orientación hacia el estudio de materias médicas. Lisa M.J. Lee PhD centra el primero en la histología y lo presenta como obra de bolsillo, mientras que Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD dedican el segundo a la dermatología dentro de The Washington Manual®.",
+      "texto": "Se emparenta con Diccionario de Medicina Veterinaria Práctica por su función de consulta rápida en ciencias de la salud. Cambia el paciente y el método: este manual sistematiza cuadros dermatológicos humanos, no términos veterinarios.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410871007"
+        "isbn-9781021231017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba0ce760cde4477c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "7ce9baed474d1868",
+  "origen": "gemini-web"
 }

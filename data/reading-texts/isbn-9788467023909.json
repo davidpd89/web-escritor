@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer teatro de William Shakespeare en una edición de 160 páginas centrada en Ricardo II: 1 (Clásica). No encaja con quien busca narrativa en prosa o una obra contemporánea, porque es un texto dramático clásico.",
+      "texto": "Drama histórico de 160 páginas sobre la caída de un monarca. William Shakespeare retrata la pérdida del trono en 1399 y el ascenso de los Lancaster. Resulta indicado para aficionados a la crónica inglesa y al verso ceremonial.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Austral Editorial para Ricardo II: 1 (Clásica), de William Shakespeare. Con 160 páginas, resulta práctica para llevar a clase, subrayar parlamentos y comparar pasajes sin cargar un tomo rígido. Para regalar o conservar en estantería, conviene asumir que la cubierta flexible se marca antes con el uso continuado.",
+      "modulo": "encaje_documentado",
+      "texto": "La mecánica sucesoria cede paso al examen íntimo de la dignidad y el despojo. Lenguaje cortesano y elegía personal sostienen un conflicto de legitimidad. Sirve si se busca tragedia política con peso lírico.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Austral Editorial publicada el 14 de noviembre de 2006 con 194 gramos. Presenta la traducción de Ángel-Luis Pujante acompañada de estudio histórico y literario. Es el primer título indicado en su catálogo clásico.",
+      "evidencias": [
+        "edicion",
         "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "fecha_publicacion",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Coriolano (Clásica), también de William Shakespeare, por compartir autoría y presentación en la misma línea de clásicos. Se diferencia por la obra elegida: aquí el título es Ricardo II: 1 (Clásica) y en el otro caso es Coriolano (Clásica).",
+      "texto": "Respecto a Coriolano, centrada en el orgullo cívico y el destierro, aquí pesa el ritual de la corona y la abdicación. Con El cuento de invierno comparte la experimentación formal, pero ancla la acción en la memoria dinástica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408299820"
+        "isbn-9788408299820",
+        "isbn-9788467083866"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd1cf8baae5a2b9a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5531b56f2971aa05",
+  "origen": "gemini-web"
 }

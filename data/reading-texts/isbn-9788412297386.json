@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca héroes y mitos del deporte mundial en tiempos sin wikipedia, como anuncia el título de Andrés Amorós, en 232 páginas. Se incluye en biografías y memorias y en ocio y aficiones, así que va de semblanzas y recuerdos deportivos. No encaja con quien busca ficción o un manual de entrenamiento.",
+      "texto": "A partir de 9 años, aficionados nostálgicos encontrarán una treintena de mitos deportivos ilustrados por Carbajo. De Jesse Owens y Lilí Álvarez a Gordillo y Dražen Petrović, en 232 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de El Paseo Editorial de 232 páginas. En papel sirve para leer por semblanzas, volver a un deportista concreto y prestarlo. No consta en Kindle, así que no es formato para consultar en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Fútbol, tenis, automovilismo, ciclismo, atletismo, baloncesto y boxeo se cuentan como cromos literarios. La nostalgia de tiempos sin wikipedia ordena hazañas y claves de otro tiempo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Maestros y amigos: Semblanzas y recuerdos: 48 (Periplos), de Andrés Amorós, por compartir autor. Se diferencia porque este se centra en el deporte mundial según su título.",
+      "texto": "Maestros y amigos también retrata personas admiradas, pero maestros académicos y amigos culturales. Retratos mezcla historias verdaderas y fingidas, sin biografías deportivas ni ilustraciones de Carbajo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417425685"
+        "isbn-9788417425685",
+        "isbn-9788419969163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3592658cba1cbdd",
+  "encargo": 2,
+  "fuente_hash": "78414708fdf0e10d",
   "origen": "meta-web"
 }

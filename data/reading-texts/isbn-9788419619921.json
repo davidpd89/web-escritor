@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hilo rojo une en el título de Thais Alonso una imagen de vínculo con la felicidad. Quien busque una novela contemporánea construida alrededor de esa metáfora tiene en El hilo rojo de la felicidad su señal más clara. Thais Alonso firma una historia presentada sin serie ni número de tomo.",
+      "texto": "Quienes buscan novela contemporánea de giro vital y pacto íntimo tras un diagnóstico límite encuentran aquí un recorrido pautado. Thais Alonso sigue a Daniel Bennett y Amalia Lluch en 294 páginas.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "294 páginas en castellano forman El hilo rojo de la felicidad, de Thais Alonso, en Ediciones Isthar Luna Sol. Se publica en tapa blanda y en Kindle, con fecha 2026-03-19. La novela completa cabe en ese volumen de 294 páginas o en su edición Kindle.",
-      "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Doce citas repartidas en un año obligan a un empresario a revisar culpas, silencios y afectos pendientes. En tapa blanda y Kindle, con 370 gramos, ocupa el nº 9286 en Desarrollo personal y autoayuda el 26 de diciembre de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Felicidad y amor: 68 (Contemporánea) comparte la palabra felicidad, pero suma amor y un 68 en el título. Atentado (Narrativa (Circe)), de Amélie Nothomb, cambia ese hilo rojo por un atentado.",
+      "texto": "Coincide con Antes de saber volver en el viaje interior como detonante, pero estructura el cambio mediante un calendario de encuentros. Difiere de Ofelia ya duerme al centrarse en el balance ante el tiempo tasado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788477653288",
-        "isbn-9788411782265"
+        "isbn-9791388519260",
+        "isbn-9791399273601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06e749507d8afeff",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3f3669c40b052573",
+  "origen": "gemini-web"
 }

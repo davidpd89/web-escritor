@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Te duele?, de Ángela Segovia, encaja con quien lee poesía en castellano y busca un libro muy breve. Sus 64 páginas se leen en una o dos sesiones y sin seguir una trama. Quien busque novela o un poemario extenso no encontrará aquí esa amplitud.",
+      "texto": "Lectores de poesía joven española encontrarán el poemario premiado de Ángela Segovia en 64 páginas. La pregunta que da título al volumen, ¿Te duele?, marca una lectura breve y directa.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, ligera y fácil de llevar. Con 64 páginas, es uno de los volúmenes más cortos de la autora en el catálogo. Conviene para una primera aproximación a su poesía.",
+      "modulo": "encaje_documentado",
+      "texto": "¿Te duele? es un poemario de 64 páginas de Ángela Segovia, distinguido con el V Premio Nacional de Poesía Joven. No propone una trama ni personajes: la lectura se concentra en la pregunta del título y en una voz poética temprana reconocida por ese premio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor divino: 16 (Libros Inútiles) comparte con el libro de Ángela Segovia la autoría y la poesía en castellano. Ambos pertenecen a la misma colección de la autora, aunque cada uno tiene su propio título y su propio número dentro de la serie.",
+      "texto": "Amor divino también indaga en cómo expresar lo romántico tras la apropiación pop de los sentimientos. La hora del abejorro parte de una cáscara de huevo blanda y vacía entre los dedos.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418782480",
         "isbn-9788495291660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "765a69b1e84301c7",
+  "encargo": 2,
+  "fuente_hash": "2fecbf7845d6de34",
   "origen": "meta-web"
 }

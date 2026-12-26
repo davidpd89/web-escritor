@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio J. Jiménez publica Viene del Este en Blackie Books como cómic y novela gráfica. Quien lea novela gráfica encuentra aquí 144 páginas con ese título direccional.",
+      "texto": "Un 22 de marzo cualquiera cruza vidas en la ciudad en esta novela gráfica para lectores de cotidiano y amenaza global. Antonio J. Jiménez muestra enamoramientos, cuidados, nacimientos y trabajo mientras caen bombas en otro lugar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Blackie Books edita Viene del Este en tapa dura. Son 144 páginas en castellano, único formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada capítulo recorre 24 horas y una problemática: individualismo, ceguera mental, tecnologías o percepción selectiva. El tapiz urbano contrasta evasión diaria con un prólogo futuro de bombas y fin del mundo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El prólogo situado en el futuro materializa la amenaza que durante el 22 de marzo solo informan los medios. Ese marco convierte un día normal en posible inicio del fin del mundo dentro de la novela gráfica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Moheeb en el aparcamiento, de Clara Lodewick, sitúa a Moheeb en un aparcamiento ya en el título. Viene del Este, de Antonio J. Jiménez, marca procedencia desde el Este sin nombrar protagonista en el título.",
+      "texto": "Tensión de rotura usa el fotón como icono para pérdida, memoria y soledad. Viene del Este usa la ciudad y un solo día, el 22 de marzo, para cruzar evasiones cotidianas y bombas lejanas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419393760"
+        "isbn-9788419550255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ba51587e3846654",
+  "encargo": 2,
+  "fuente_hash": "ac6ba3e3a4a443a5",
   "origen": "meta-web"
 }

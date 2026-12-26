@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el teatro de Bertolt Brecht y en un volumen con dos títulos destacados. No encaja con quien busca una novela, porque el título lo identifica como Teatro completo, 7.",
+      "texto": "Séptimo volumen del Teatro completo: se recomienda a lectores de Bertolt Brecht que buscan dos piezas de 1938 y 1939 juntas. Vida de Galileo y Madre Coraje y sus hijos llegan traducidas por Miguel Sáenz.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Alianza Editorial, sin alternativa en papel ligero ni en pantalla. Sus 272 páginas reúnen dos títulos de Bertolt Brecht, y la encuadernación rígida facilita volver a una de las piezas, marcar pasajes y guardarlo como volumen de consulta. Para leer en transporte resulta menos cómodo que un tomo flexible, pero gana en conservación y relectura en casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Teatro épico pensado para observación crítica y alejamiento reflexivo, no para intensidad emocional tradicional. El volumen se sitúa tras el exilio y la fundación del Berliner Ensemble a la vuelta a Alemania.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Volumen séptimo de Teatro completo en Biblioteca Brecht, tapa dura de Alianza Editorial con 272 páginas. Reúne Vida de Galileo y Madre Coraje y sus hijos, escritas entre 1938 y 1939, en traducción de Miguel Sáenz. Su valor está en situar ambas piezas dentro de la serie completa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "traduccion",
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La ópera de los tres centavos porque ambos libros son de Bertolt Brecht. Se diferencian en la presentación: este agrupa dos títulos en un volumen y el otro aparece con un único título.",
+      "texto": "Los horacios y los curiacios. Terror y miseria del Tercer Reich. Los fusiles de la señora Carrar es el sexto volumen, con tres piezas de 1934 a 1938. Este séptimo avanza a dos obras de 1938 y 1939.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399130072"
+        "isbn-9788420669847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e4fce6e801b65f3",
+  "encargo": 2,
+  "fuente_hash": "30a77e5af20bb8ec",
   "origen": "meta-web"
 }

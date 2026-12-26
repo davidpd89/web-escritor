@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen manga de aventuras y fantasía y ya conocen la serie. Quien no haya leído los tomos anteriores puede perderse, porque el título lo identifica como el n.º 4.",
+      "texto": "El cuarto tomo de Tougen Anki interesa a lectores de manga de acción desde los 16 años que siguen la rivalidad entre clanes. La amistad de Shiki y Mikado se pone a prueba por sus identidades ocultas, mientras Shinya Momoiwa espía al clan Oni y prepara nuevas maniobras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Distrito Manga en castellano está en tapa blanda y en Kindle, sin audiolibro. La tapa blanda, con 376 páginas, es un tomo más grueso de lo habitual y conviene a quien colecciona la serie en papel y quiere mantener el mismo formato que los tomos anteriores. El Kindle sirve para continuar la serie sin cargar con el tomo físico, por ejemplo al viajar.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La guerra entre demonios y cazademonios continúa en este manga recomendado desde los 16 años. El volumen presenta enfrentamientos, espionaje, engaños y una amistad amenazada por las identidades de sus protagonistas. El conflicto se desarrolla en un contexto de violencia fantástica entre clanes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tougen Anki 4 enfrenta la relación entre Shiki y Mikado con las estrategias de Shinya Momoiwa. La revelación de sus identidades amenaza una amistad construida sin conocer sus respectivos bandos. El espionaje contra el clan Oni acompaña el avance de la batalla hacia su desenlace.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tougen Anki: La leyenda de la sangre maldita 5 (Shônen): La leyenda de la sangre maldita, de Yura Urushibara, es la continuación directa del tomo 4 dentro de la misma serie. Tougen Anki: La leyenda de la sangre maldita 6 (Shônen): La leyenda de la sangre maldita, de Yura Urushibara, sigue la batalla entre demonios y cazademonios, así que conviene leerlos en orden.",
+      "texto": "Tougen Anki 5 continúa directamente la guerra entre demonios y cazademonios, por lo que debe leerse después del cuarto volumen. Orient. Samurai Quest comparte la acción fantástica y los enfrentamientos colectivos, aunque desarrolla otra historia alrededor de la liberación de la isla de Awaji.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788410305113",
@@ -40,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee99a299566feaee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3dfea09bb9712d43",
+  "origen": "copilot-web"
 }

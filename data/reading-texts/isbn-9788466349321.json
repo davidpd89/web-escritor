@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camilo José Cela reúne aquí Pabellón de reposo y Tobogán de hambrientos en un solo volumen de Penguin Bolsillo. Con 576 páginas y clasificación en clásicos y narrativa contemporánea, sirve para leer dos títulos del autor seguidos sin cambiar de edición.",
+      "texto": "Dos novelas breves separadas por casi veinte años: se recomienda a lectores de Camilo José Cela que quieren contrastar etapas. Pabellón de reposo, de 1943, mira sanatorios de tuberculosos; Tobogán de hambrientos, de 1962, acelera con anecdotario cómico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Primera parte sombría como metáfora de posguerra desde experiencia juvenil en sanatorios. Segunda, retrato móvil de sociedad española con decenas de personajes entre amores, odios, sueños y pesares.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La colmena (Contemporánea | Narrativa), también de Camilo José Cela, esta ficha agrupa dos títulos en 576 páginas. La familia de Pascual Duarte (Contemporánea | Narrativa) aparece como un solo título en el catálogo, mientras que aquí la lectura viene emparejada desde la cubierta.",
+      "texto": "Santa Balbina, 37, gas en cada piso y otras novelas cortas reúne siete piezas de 1952 a 1965. Este volumen reduce a dos novelas breves, una de sanatorio y otra cómica de muchos personajes, con salto temporal mayor.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466349338",
-        "isbn-9788466349314"
+        "isbn-9788466342308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed431d68352be370",
+  "encargo": 2,
+  "fuente_hash": "755206dadaac5556",
   "origen": "meta-web"
 }

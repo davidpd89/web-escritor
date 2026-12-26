@@ -4,34 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isla, de Mariana Ruiz Johnson y Lui Mort, se orienta al público infantil que busca historias ilustradas relacionadas con la fantasía y las aventuras. Sus 44 páginas permiten una lectura breve; por su clasificación como cómic y novela gráfica, no responde a quien busca una novela extensa de narrativa convencional.",
+      "texto": "Los niños de 3 a 10 años pueden seguir Isla sin necesidad de leer palabras. Mariana Ruiz Johnson y Lui Mort construyen una aventura visual donde los acontecimientos pueden interpretarse como reales o soñados. El formato permite observar las imágenes y reconstruir la historia mediante sus detalles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 44 páginas de Isla se publican en tapa blanda, en una edición en castellano de Savanna Books. Es un volumen breve que puede transportarse sin cargar con un libro extenso y que permite conservar la lectura en papel. Su formato físico mantiene las páginas reunidas en un ejemplar.",
+      "modulo": "edad_y_formato",
+      "texto": "Isla tiene 44 páginas y está recomendado de 3 a 10 años. Es un cómic sin texto, dibujado por Mariana Ruiz Johnson y Lui Mort, que desarrolla una aventura entre fantasía y realidad. La narración visual permite compartirlo con niños que todavía no leen de forma autónoma.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mantra, de Lui Mort, comparte autoría con Isla, firmado por Mariana Ruiz Johnson y Lui Mort. Ambos permiten seguir el trabajo de Lui Mort, aunque Isla se presenta como un cómic infantil de 44 páginas vinculado a la fantasía y las aventuras. La comparación se apoya en esa autoría común, no en una equivalencia de sus argumentos.",
+      "texto": "Mantra también parte del silencio como elemento de su propuesta, mientras Isla prescinde de las palabras para contar una aventura mediante imágenes. El cómic de Mariana Ruiz Johnson y Lui Mort introduce una experiencia visual abierta a la interpretación entre sueño y realidad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399123784"
@@ -40,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d3926196628b558",
+  "encargo": 2,
+  "fuente_hash": "d9dbc70c82307434",
   "origen": "copilot-web"
 }

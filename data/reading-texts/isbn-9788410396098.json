@@ -4,43 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paula Lafferty mezcla fantasía, romance y novela juvenil en La reina que fue y será (Lo más visto), según Montena. Sus 496 páginas lo hacen una lectura juvenil extensa, con la reina del título como centro visible de la propuesta.",
+      "texto": "Relectura romántica del mito de Ginebra, recomendada desde 16 años para seguidores de fantasía artúrica. Paula Lafferty, traducida por Mariola Cortés-Cros, despliega el salto entre Glastonbury y Camelot en 496 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "edad_recomendada",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensada a partir de 16 años, incluye duelo por la pérdida de pareja, tensión romántica y un conflicto de lealtades marcado por la revulsión y el desamor. La premisa de amnesia forzada y colapso del reino sostiene un tono dramático intenso.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "496 páginas en tapa dura componen La reina que fue y será (Lo más visto), de Paula Lafferty, en Montena. La edición en castellano del 12 de marzo de 2026 no ofrece tapa blanda ni Kindle entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La trama cruza misterio identitario y fantasía cortesana cuando Vera debe recuperar recuerdos antes de que la maldición agote el reino. En Amazon alcanzó el puesto nº 2 en Libros juveniles de mitos y leyendas sobre el rey Arturo el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición en tapa dura de 496 páginas y 653 g incorpora traducción de Mariola Cortés-Cros y se anuncia como primera tirada limitada con cantos pintados. Frente a una lectura digital, el volumen subraya el objeto de estantería.",
+      "evidencias": [
         "formatos_disponibles",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un oscuro olvido (Lo más visto), de Kristen Ciccarelli, comparte sello Lo más visto con La reina que fue y será (Lo más visto). La reina de Paula Lafferty se distingue por poner la corona en el propio título.",
+      "texto": "Un oscuro olvido articula el romance mágico en torno a una maldición previa, mientras aquí el giro parte de la irrupción de Merlín en el presente. Con Donde nace la noche comparte el peso del vínculo amoroso, pero ancla la intriga en el ciclo artúrico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387924454"
+        "isbn-9791387924454",
+        "isbn-9788445018798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee50316c417cef33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a1344d6ac349d5bd",
+  "origen": "gemini-web"
 }

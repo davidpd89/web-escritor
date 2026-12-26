@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conan the barbarian 133-138 usa se recopila aquí como Biblioteca conan el bárbaro 23, fechado en 1982. Bruce Jones, John Buscema, Gil Kane, Marc Silvestri y Steven Grant figuran como autores.",
+      "texto": "Coleccionistas de Conan clásico tienen aquí los números 133-138 de Conan the Barbarian. Continúa la etapa de Bruce Jones con Gil Kane y John Buscema, e incluye el primer cómic de Marvel dibujado por Marc Silvestri, además de correos de lectores.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda recopilan Conan the barbarian 133-138 usa, dentro de Biblioteca conan el bárbaro 23. Panini España lo publica en castellano, con fecha editorial el 1 de septiembre de 2026. Tapa blanda es el único formato disponible para esos números.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Biblioteca conan. Conan el barbaro 24 continúa la serie y contiene Conan the Barbarian 139-144, justo después del 133-138. Conan Rey 2 comparte a Marc Silvestri, pero cambia la etapa a Conan Rey.",
+      "modulo": "encaje_documentado",
+      "texto": "En la Era Hyboria se suceden episodios con una bruja, una pausa temporal y un bosque nocturno, dentro de la etapa de Bruce Jones. La lectura sigue la serie de 1982 tal como salió, con correos de lectores y secciones originales entre historia e historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca conan. Conan el barbaro enlaza con los números 139-144, justo después de los 133-138 reunidos aquí con Gil Kane, John Buscema y el debut de Marc Silvestri en Marvel. Biblioteca marvel. El poderoso thor reúne los números 180-185 de Thor, con Stan Lee y Neal Adams, lejos de la Era Hyboria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370580544",
-        "isbn-9791370133146"
+        "isbn-9791370584115",
+        "isbn-9791370582159",
+        "isbn-9791370584153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cde85f89d7df4a91",
+  "encargo": 2,
+  "fuente_hash": "7e14eac9b5a57aa5",
   "origen": "meta-web"
 }

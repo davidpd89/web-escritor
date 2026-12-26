@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oriol Vlak titula Soy un gato su Comic europeo para Norma Editorial. Son 176 páginas de cómic y novela gráfica.",
+      "texto": "Interesa a lectores de cómic de aventura animal con fondo ecológico y poético. Oriol Vlak sigue a un gato perdido, un lobo sabio y una cría de sirena contra la Gran Fábrica.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los colores desaparecen, el humo satura el aire y la Gran Fábrica devora cuanto toca al expandirse. Rescatar a un amigo se vuelve también frenar un sistema de producción desmesurado y absurdo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas y tapa blanda definen la única presentación registrada por Norma Editorial. Soy un gato (Comic europeo) consta en castellano con fecha 2026-04-17. Su ISBN es 9788467983227.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Colección milo manara 8. Odiseas iniciáticas (Comic europeo) comparte Comic europeo con Soy un gato, pero lleva la firma de Milo Manara. Black Clover 19, de Yuki Tabata, es una entrega numerada frente al título autónomo de Oriol Vlak.",
+      "texto": "Dragon Quest Emblem of Roto II nº 02 sigue a Aros, sin recuerdos, con aliados que buscan su pasado. Soy un gato pone la búsqueda en un animal perdido y en devolver color al mundo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467944754",
-        "isbn-9788467937381"
+        "isbn-9791388545146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc79e5bb77df46d7",
+  "encargo": 2,
+  "fuente_hash": "12227e3065faf1ee",
   "origen": "meta-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensar en otra persona por última vez nombra el conflicto visible de La última vez que pienso en ti (Novela). Blue Jeans lo firma en Booket con 528 páginas, entre el amor adolescente y un enigma por resolver.",
+      "texto": "Interesa a lectores juveniles desde 14 años de thriller en mundo editorial. Ángela Fletcher desaparece en Barcelona antes de Sant Jordi tras publicar primera novela y conocer a Arán.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "528 páginas tiene el libro de bolsillo de Booket de La última vez que pienso en ti (Novela), fechado el 8 de abril de 2026. Junto a esa tapa blanda en castellano constan Kindle y audiolibro, sin tapa dura entre los formatos citados.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con desaparición de escritora joven y cadáver de otra autora emergente. Búsqueda policial frenética y conmoción en Barcelona marcan el contenido delicado.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Festival juvenil, firmas y fiesta literaria se tuercen cuando Ángela no aparece. Hallar otro cuerpo convierte celebración de Sant Jordi en investigación sobre escritoras emergentes en peligro.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una influencer muerta en París sitúa thriller juvenil entre influencers en París en 2023. La última vez que pienso en ti cambia gala por Sant Jordi, editoriales y escritora desaparecida.",
+      "evidencias": [
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408286219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1777b6b5bbb242e",
+  "encargo": 2,
+  "fuente_hash": "1b811d244942692d",
   "origen": "meta-web"
 }

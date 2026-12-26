@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras de manga Josei interesadas en una historia vinculada a la lencería, como anuncia My Garland. Lencería que inspira (Manga Josei). No encaja con quien busca una novela solo de texto o un tomo extenso, porque esta edición de Hiromi Matsuo tiene 108 páginas.",
+      "texto": "A partir de 14 años, quien disfruta la ilustración retro y la historia de la moda tiene aquí un recorrido visual por la lencería. La tienda My Garland sirve de marco para clientas que aprenden a aceptar su cuerpo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, un formato adecuado para conservar y regalar un manga de 108 páginas. Al no figurar Kindle ni audiolibro entre los formatos disponibles, la lectura queda ligada al ejemplar impreso de Planeta Cómic.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 14 años, con la lencería como asunto central de las ilustraciones. El enfoque es histórico y de aceptación corporal, desde los corsés de 1900 hasta diseños de los años 90.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "My Garland funciona como álbum ilustrado con una tienda ficticia como hilo conductor, no como una trama continuada. Cada prenda permite mirar su época y el contexto social y cultural que la rodeaba.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Hiromi Matsuo firma las ilustraciones de aire retro y Mónica Rodríguez Rodríguez consta como traductora. Es una colección en tapa dura de 108 páginas centrada en cien años de prendas íntimas.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Belles Ruelles nº 01 (Manga Josei) porque ambos títulos se presentan como Manga Josei y comparten a Hiromi Matsuo en la autoría. Se diferencian en que Belles Ruelles nº 01 (Manga Josei) suma también a Kotteri y Varios autores, y su título lo identifica como el n.º 01.",
+      "texto": "Belles Ruelles reúne a varias ilustradoras japonesas en una antología a todo color, también con Hiromi Matsuo entre las autoras. Aquí, en cambio, una sola autora ordena el recorrido alrededor de una tienda y de la evolución de la lencería.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387919627"
@@ -36,6 +48,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc9fefc18231997d",
+  "encargo": 2,
+  "fuente_hash": "6ff5f9faeb63b318",
   "origen": "meta-web"
 }

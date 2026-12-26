@@ -1,46 +1,31 @@
 {
   "id": "isbn-9788410239883",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laura Steven plantea La sociedad para chicas sin alma (#Thriller) para lectores juveniles atraídos por una sociedad de chicas y un componente inquietante. Puck lo publica con 416 páginas, una extensión considerable para ese público.",
+      "texto": "Quien busca thriller universitario con ritual oculto puede entrar en la Academia Carvell tras diez años cerrada. Lottie Fitzwilliam investiga los asesinatos de la Torre Norte junto a Alice Wolfe. Laura Moreda Caballero traduce 416 páginas donde otra víctima cae.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Laura Steven publica con Puck La sociedad para chicas sin alma (#Thriller), referencia ISBN 9788410239883. El tomo en castellano suma 416 páginas en tapa blanda y lleva fecha 2026-05-12. No figura Kindle y tampoco audiolibro.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "titulo",
-        "isbn13",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El juego de Dante (Matchstories thriller), de Ángel Fernández, comparte la etiqueta thriller visible en el título, pero sustituye la sociedad de chicas por un juego. Fantasma: 1 (Midian), de Laura Lee Bahr, concentra la amenaza en una figura única, Fantasma.",
+      "texto": "El juego de Dante se presenta como thriller juvenil para amantes del slasher. La sociedad para chicas sin alma mezcla asesinatos sin resolver en Carvell con un ritual que divide el alma en dos. Uno se apoya en el slasher y el otro sospecha dentro de los estudiantes.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320302",
-        "isbn-9788412604276"
+        "isbn-9788408320302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9e954c9aa6dd27c",
+  "encargo": 2,
+  "fuente_hash": "8e3ffdf6cf1090ee",
   "origen": "meta-web"
 }

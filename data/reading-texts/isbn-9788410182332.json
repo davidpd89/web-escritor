@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gregor von Rezzori firma Tras mi rastro: 3 (Memoria de la humanidad), un texto de memoria de 408 páginas. El número 3 y la colección Memoria de la humanidad sitúan la lectura dentro de una serie editorial de De Conatus.",
+      "texto": "Memorias póstumas en vida, publicadas en 1997 y traducidas ahora al español, deja Gregor von Rezzori para lectores de Europa convulsa del siglo XX. Nacido en Chernivtsí en 1914, cosmopolita apátrida cruza nacionalismos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "408 páginas tiene el volumen en tapa blanda de De Conatus. Tras mi rastro: 3 (Memoria de la humanidad) también está en Kindle, única alternativa digital recogida.",
+      "modulo": "esta_edicion",
+      "texto": "Primera traducción al español, de José Aníbal Campos, en tapa blanda de De Conatus con 408 páginas. Último libro publicado en vida también sale en Kindle, dentro de Memoria de la humanidad.",
       "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Niñez en Bucovina, familia aristocrática y dos guerras mundiales explican errabundia posterior. Epochenverschleppung nombra superposición anacrónica de épocas que condena al presente, con mordacidad de outsider.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bobi, de Roberto Calasso, presenta un título de una sola palabra frente a Tras mi rastro: 3 (Memoria de la humanidad), numerado y con colección. Cuando el deporte te abandona (No Ficción), de Julio García Mera, traslada el relato personal al deporte.",
+      "texto": "Creer y tratar de entender también son memorias, de historiador de filosofía y teología durante medio siglo. Concepción Arenal biografía a madre del feminismo español, según Anna Caballé, sin Bucovina.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788433949264",
-        "isbn-9788410075238"
+        "isbn-9788430619283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66023c1383ac1e45",
+  "encargo": 2,
+  "fuente_hash": "d9a72f2967f6464f",
   "origen": "meta-web"
 }

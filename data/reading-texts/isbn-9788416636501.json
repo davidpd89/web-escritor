@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona Dragon Ball Super nº 04: 4 (Manga Shonen) y lleva al día la numeración. Con 200 páginas, no encaja con quien busque historias autoconclusivas sin continuidad.",
+      "texto": "Los lectores desde los 9 años interesados en futuros alternativos encontrarán ese elemento en el tomo 4. La identidad de Goku Black y la búsqueda de una técnica contra un enemigo inmortal combinan misterio, poderes extraordinarios y estrategia de combate.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ofrece 200 páginas manejables de Editorial Planeta para estantería manga. En Kindle permite leer las 200 páginas en vertical y llevar el tomo en el bolsillo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad mínima recomendada es de 9 años. El argumento incluye destrucción en un mundo paralelo, una amenaza de exterminio de la humanidad y enfrentamientos contra un adversario que justifica sus acciones mediante una concepción extrema de la justicia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La identidad de Goku Black permite comprender el origen de la amenaza que afecta al futuro de Trunks. Ante la inmortalidad de Zamasu, Goku aprende el mafûba y emprende junto a Vegeta una nueva intervención en ese escenario temporal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Dragon Ball Super nº 03: El Plan Cero Humanos: 3 (Manga Shonen), entrega anterior, Dragon Ball Super nº 04: 4 (Manga Shonen) continúa con los mismos autores Akira Toriyama, Toyotarô. Ambos son manga shonen en tapa blanda y mantienen formato similar.",
+      "texto": "Dragon Ball Super nº 03: El Plan Cero Humanos introduce el regreso de Trunks desde el futuro. El tomo 4 desarrolla la identidad del enemigo que amenaza ese mundo, mientras que Dragon Ball Super nº 05 continúa el conflicto mediante nuevas técnicas de combate.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788413410135",
         "isbn-9788416636495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1418de9a80c75dd4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "88f8b7dd29484d41",
+  "origen": "chatgpt-web"
 }

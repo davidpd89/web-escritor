@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leviatán (edición integral) (Seinen), de Shiro Kuroi, reúne misterio y ciencia ficción en formato de cómic. Distrito Manga lo presenta como edición integral, no como un tomo suelto de serie abierta.",
+      "texto": "Interesa a lectores de manga seinen de ciencia ficción cerrada y lucha por sobrevivir. Shiro Kuroi encierra estudiantes en una nave a la deriva con oxígeno insuficiente y una sola cápsula.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "540 páginas en tapa dura componen Leviatán (edición integral) (Seinen). Distrito Manga ofrece esa encuadernación como formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Saqueadores hallan el diario de Kazuma en el Leviatán y deducen que un superviviente sigue escondido. Años antes, explosiones dañan el casco y el secreto del oxígeno desata violencia entre pasajeros.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Distrito Manga reúne la edición integral en tapa dura de 540 páginas, traducida por Alèxia Miravet. Se presenta como edición definitiva de un clásico moderno del manga de ciencia ficción.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El incidente Darwin 8 (Seinen), de Shun Umezawa, comparte la marca Seinen con Leviatán (edición integral) (Seinen), pero su título lo numera como entrega 8. Yon Vol. 1, de Camille Broutin, sitúa su conflicto en un internado para señoritas, un escenario escolar distinto.",
+      "texto": "Electric miles mezcla ciencia ficción, misterio y terror en thriller psicológico. Leviatán encierra el terror en una nave, con diario íntimo, hibernación única y secreto mortal.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410305953",
-        "isbn-9791388484063",
-        "isbn-9791388484070"
+        "isbn-9788419949721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fc1e34b89729f05",
+  "encargo": 2,
+  "fuente_hash": "e42c4b1302eb3636",
   "origen": "meta-web"
 }

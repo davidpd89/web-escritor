@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en los videojuegos, los desafíos y las aventuras fantásticas. Sus 256 páginas plantean una lectura más extensa que la de un cuento breve, especialmente vinculada al universo de Roblox.",
+      "texto": "Para niños desde 9 años que juegan a Roblox y quieren esa lógica en novela. Léa, princesa de Royal Home, sale con Arthur tras un eclipse que deja a los adultos postrados en cama.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como una lectura narrativa inspirada en videojuegos, en lugar de como una partida. Sus 256 páginas permiten repartir la aventura en varias sesiones de lectura autónoma o compartida con un adulto.",
+      "texto": "Se lee como misión por siete universos, cada uno con desafío distinto: estilo en Dress to Shine, Borry, mystery party, monstruos de colores y unicornios. No pide mando, pide seguir reglas cambiantes por mundo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 256 páginas sin depender de dispositivos electrónicos. La versión Kindle facilita continuar la aventura en un lector digital o una tableta, con la posibilidad de ajustar el tamaño de la letra.",
+      "modulo": "edad_y_formato",
+      "texto": "El tramo arranca a los 9 años y suma 256 páginas en tapa blanda o Kindle, con 394 g. Siete desafíos cortos ayudan a parar entre mundos sin perder el objetivo de salvar familia y reino.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Roblox Story 2. La invasión de los monstruos: Narrativa (Libros basados en juegos) comparte autoría y ambientación vinculada al videojuego. Frente al desafío de recorrer distintos mundos, ese título plantea una amenaza relacionada con monstruos y el peligro que corre Liam.",
+      "texto": "Roblox Story 2. La invasión de los monstruos trae pesadillas de Léa sobre Liam tras el eclipse. La princesa Eolín y el castillo de las mil estancias juega con puertas imposibles; aquí cada puerta es un universo de juego reconocible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408329930"
+        "isbn-9788408329930",
+        "isbn-9791388206085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "454a921de0a5118a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "18219df4682db847",
+  "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores infantiles de ciencia ficción con alienígena dentro de un niño. Ónix, pura energía, persigue a Borbak, cae en la Tierra y entra en la mente de Guillermo, de doce años. Sobrevivir depende de compartir cuerpo y pensamientos.",
+      "texto": "Desde los 10 años, los aficionados al contacto extraterrestre encontrarán una aventura basada en compartir una mente humana. La naturaleza energética de Ónix introduce una forma de vida alienígena cuya supervivencia exige una relación directa con Guillermo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La historia de Guillermo, un niño de doce años, ofrece un protagonista próximo al público infantil de mayor edad. Sus 224 páginas proporcionan una extensión adecuada para lectores que ya tienen práctica con novelas y pueden seguir una premisa de ciencia ficción.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dan Diésel 4: El enigma de otro mundo investiga una nave caída en Yellow Rock con agentes secretos. El visitante prodigioso pone al extraterrestre dentro de Guillermo para no quedarse sin fuerzas. Misterio externo en un pueblo frente a convivencia mental forzada.",
+      "texto": "El enigma de otro mundo comparte la llegada de una nave extraterrestre a la Tierra como punto de partida del misterio. El visitante prodigioso desarrolla la experiencia desde la necesidad de sobrevivir del alienígena, mientras que el otro relato recurre a una investigación de agentes secretos.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413927558",
-        "isbn-9788413189536"
+        "isbn-9788413927558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e7a5322fe7a408f6",
-  "origen": "meta-web"
+  "fuente_hash": "27b28e7bba098602",
+  "origen": "chatgpt-web"
 }

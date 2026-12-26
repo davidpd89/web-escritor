@@ -1,44 +1,36 @@
 {
   "id": "isbn-9791387748838",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kurt Vonnegut firma Madre Noche, una obra de narrativa contemporánea en edición de Blackie Books. Su lectura se plantea como novela, no como ensayo ni biografía.",
+      "texto": "La doble identidad de un propagandista nazi interesa a lectores de ficción moral sobre culpa y responsabilidad. Howard W. Campbell Jr. trabaja públicamente para el régimen mientras actúa como espía estadounidense. Su historia cuestiona si una intención secreta puede justificar el daño causado por las palabras y los actos visibles.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Blackie Books ofrece Madre Noche en tapa dura de 256 páginas y en Kindle. La alternativa es entre ese impreso y la versión digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Howard W. Campbell Jr. vive en la Alemania nazi y mantiene dos funciones incompatibles: difundir propaganda y colaborar con el espionaje estadounidense. La identidad que construye durante la guerra termina condicionando toda su existencia. La novela examina la distancia entre intención, apariencia pública y responsabilidad por las consecuencias.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuna de Gato / Cat's Cradle, también de Kurt Vonnegut, permite comparar dos novelas del mismo autor. Madre Noche se presenta en tapa dura de Blackie Books, mientras Cuna de Gato / Cat's Cradle añade el título en inglés.",
+      "texto": "Cuna de Gato también utiliza la sátira para cuestionar conductas humanas peligrosas, aunque sitúa el conflicto en una invención científica destructiva. De ningún lugar a ninguna parte relaciona identidad y pasado mediante el regreso de su protagonista a un entorno familiar. Madre Noche concentra esas preguntas en el papel asumido por un propagandista nazi.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387748906"
+        "isbn-9788417496982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d15ddd36a5443d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d96c9fdd2e6e097a",
+  "origen": "copilot-web"
 }

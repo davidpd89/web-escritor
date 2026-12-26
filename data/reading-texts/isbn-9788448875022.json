@@ -4,15 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que ya conocen a Caperucita, Pulgarcito y el lobo escuchan aquí la versión de la abuelita. Lucía Serrano le da la voz para contar la miopía de una, el escondite del otro y el deseo del lobo de no ser siempre el malo.",
+      "texto": "A partir de 7 años, quienes ya conocen los cuentos tradicionales encuentran aquí un giro cómico sobre sus figuras. La abuelita lleva la voz cantante para revisar la miopía de Caperucita, el escondite de Pulgarcito y el papel del lobo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Indicado desde 7 años, Beascoa lo edita en tapa dura de 96 páginas y 788 g con fecha 25 de febrero de 2027. La extensión permite alternar episodios sin perder el hilo de la broma.",
+      "evidencias": [
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Isla Kailandia comparte a Lucía Serrano entre sus autoras y se sitúa en la serie La tribu de Kai. Me quiero mucho es un libro de cartón de la misma autora, pensado para un formato distinto al de estos cuentos recontados.",
+      "texto": "A diferencia de Me quiero mucho, centrado en la autoestima en cartón, aquí predomina la parodia de relatos heredados. Con Isla Kailandia comparte el humor infantil, pero prescinde de una aventura seriada para revisar fábulas conocidas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,7 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77584535384484e6",
-  "origen": "meta-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "d0a1eb0946c7b8c1",
+  "origen": "gemini-web"
 }

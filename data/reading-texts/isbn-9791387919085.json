@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La segunda entrega de Patlabor puede interesar a lectores juveniles de manga sobre robots y cuerpos policiales. La aparición del Brocken obliga a Izumi y sus compañeros a afrontar sus limitaciones mediante un entrenamiento dirigido por una sargento especialmente exigente.",
+      "texto": "El segundo tomo de Patlabor interesa a lectores desde los 12 años que disfrutan de robots, acción policial y rivalidad tecnológica. Izumi y su equipo se enfrentan al Brocken, un modelo desarrollado por Schaft Enterprise. La derrota ante ese adversario obliga al grupo a entrenarse bajo la disciplina de la sargento Kumagami.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 12 años y el conflicto incluye enfrentamientos entre robots policiales y un adversario tecnológicamente superior. La humillación sufrida por el equipo y la severidad de Kumagami añaden tensión profesional. Los elementos sensibles se relacionan con los combates, la presión del entrenamiento y la pérdida de confianza.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La superioridad inicial del Brocken pone en cuestión la preparación de los integrantes de Patlabor. El conflicto tecnológico se complementa con las dificultades del equipo para aceptar la disciplina impuesta por Kumagami y superar el orgullo herido tras su enfrentamiento con el nuevo adversario.",
+      "texto": "El equipo de Izumi descubre que el Tipo 7, conocido como Brocken, supera sus capacidades habituales. La empresa Schaft Enterprise aparece vinculada al desarrollo de ese nuevo rival. La respuesta del grupo consiste en someterse a un entrenamiento exigente dirigido por Kumagami, que convierte el orgullo herido en un problema de preparación y disciplina.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Patlabor nº 04 continúa los enfrentamientos relacionados con nuevos adversarios dentro de la colección. Mientras Patlabor nº 02 centra su conflicto en el Brocken y la preparación del equipo policial, la cuarta entrega introduce al Griffon como una amenaza cuya capacidad de actuación resulta difícil de contener.",
+      "texto": "Patlabor nº 04 continúa la serie con la aparición de Griffon como amenaza tecnológica. Atom the beginning, vol. 20 también utiliza robots y conflictos relacionados con el heroísmo. Patlabor nº 02 concentra la acción en el enfrentamiento con Brocken y en el entrenamiento que debe superar el equipo policial después de quedar en desventaja.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388101632"
+        "isbn-9791388101632",
+        "isbn-9791388495564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7a9bd2ad92437528",
-  "origen": "chatgpt-web"
+  "fuente_hash": "79c9e13a926b9538",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heston Blumenthal plantea ¿Es esto un libro de cocina?: Aventuras en la cocina dentro de Grandes chefs. Son 368 páginas de cocina publicadas por Planeta Gastro.",
+      "texto": "Dirigido a aficionados a la cocina que desean experimentar con los alimentos y desarrollar su creatividad gastronómica. Las recetas de Heston Blumenthal se acompañan de reflexiones sobre las decisiones culinarias y la relación personal con aquello que comemos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Gastro edita este volumen de Heston Blumenthal en tapa dura. Tiene 368 páginas y no consta Kindle.",
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne 70 recetas junto con historias personales y consideraciones sobre la imaginación aplicada a los fogones. Puede utilizarse tanto para preparar platos concretos como para cuestionar hábitos culinarios y explorar alternativas a las preparaciones habituales.",
       "evidencias": [
-        "editorial",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cosas de casa: Recetas imbatibles (Grandes chefs), de Jordi Roca, comparte la colección Grandes chefs. Heston Blumenthal pregunta si es un libro de cocina, mientras Jordi Roca anuncia recetas en el subtítulo.",
+      "texto": "No sé. Y otras certezas comparte el interés por examinar la gastronomía desde la reflexión creativa. Cosas de casa ofrece una alternativa centrada en las preparaciones culinarias, mientras que el volumen de Blumenthal combina recetas experimentales y pensamiento gastronómico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
+        "isbn-9788408312802",
         "isbn-9788408317166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49ceaf0b1a3e44ce",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fe1b0f42ac4ebcc5",
+  "origen": "chatgpt-web"
 }

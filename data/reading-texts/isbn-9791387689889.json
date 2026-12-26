@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "300 páginas de cómic y aventuras reúnen a Terry y los piratas bajo la firma de Milton Caniff. Plan B Publicaciones lo vende como pack en castellano, pensado para seguir la serie en un solo tomo recopilatorio.",
+      "texto": "Lectores de clásicos de prensa que quieren entrar por el inicio disponen de 300 páginas en tapa dura. Milton Caniff sigue a Terry Lee casi en tiempo real, de preadolescente a adulto.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "titulo",
+        "formatos_disponibles",
         "autores",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cartoné, 300 páginas y ISBN 9791387689889 identifican el pack de Plan B Publicaciones del 2026-02-05. No existe una salida digital ni en rústica para esa recopilación de Milton Caniff.",
+      "modulo": "encaje_documentado",
+      "texto": "Melodrama, suspense y humor se mezclan con secundarios que cambian de opinión y cruzan honor y fidelidad patriótica. El ambiente exótico deriva hacia la Segunda Guerra Mundial mientras Terry madura.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "isbn13",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack 2 - Terry y los piratas, de Milton Caniff, continúa la misma serie y autor, frente a este primer pack. Cazadores de leyendas, de Graham Baker y Jordi Bernet, cambia de protagonistas y de equipo creativo.",
+      "texto": "Pack 2 - Terry y los piratas continúa con Burma y Dragon Lady y aventura concatenada toda la semana. Este primer pack se detiene más en crecimiento de Terry, tesoro inicial y secundarios cambiantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388074875",
-        "isbn-9791388074110"
+        "isbn-9791388074875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3dcddbd0db82004",
+  "encargo": 2,
+  "fuente_hash": "6b32d0e4e91275dd",
   "origen": "meta-web"
 }

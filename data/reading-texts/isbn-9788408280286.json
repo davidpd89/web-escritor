@@ -1,42 +1,31 @@
 {
   "id": "isbn-9788408280286",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil en un libro dudú de YOYO de 6 páginas, vinculado al momento de dormir. Es una lectura muy breve. No encaja con quien quiera un cuento extenso o un libro de actividades.",
-      "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Buenas noches pequeña Oveja (Libro dudú), de YOYO, figura en tapa dura y como libro de tela de Yoyo. Sus 6 páginas se pasan con las manos en el momento de dormir y no exigen cuidar hojas de papel. Para llevarlo en el cochecito o usarlo en el regazo, el formato de tela es más adecuado que un álbum convencional.",
+      "texto": "Para bebés a la hora de dormir, como primer libro dudú para abrazar. La pequeña Oveja llega en tejido suave, colores pálidos, bordados y cintas táctiles para estimular sentidos antes del sueño.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Buenas noches pequeño Búho (Libro dudú), también de YOYO. Ambos forman parte de la misma serie de buenas noches. La diferencia es el animal del título: Oveja aquí, Búho en el otro.",
+      "texto": "Buenas noches pequeño Oso repite formato dudú de abrazo, tejido suave y cintas para dormir. Cuentos del mundo para ir a dormir cambia tacto por recopilación de relatos viajeros; la Oveja se queda en objeto sensorial breve.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408280279"
+        "isbn-9788408280293",
+        "isbn-9788408314592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3b0c9613499e80f",
+  "encargo": 2,
+  "fuente_hash": "f03644e0a09c7524",
   "origen": "meta-web"
 }

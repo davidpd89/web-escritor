@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores que buscan el arranque de Holmes y Watson en las calles de Londres, en solo 168 páginas. Crimen, pistas falsas y venganza presentan al detective antes de la larga serie de aventuras que vendría después en Arthur Conan Doyle.",
+      "texto": "La novela inaugural de Sherlock Holmes interesa a lectores que desean conocer el origen de la pareja formada por el detective y Watson. Un asesinato en Londres desencadena una investigación de pistas engañosas y motivos ocultos. Esta presentación ilustrada añade interés para quienes valoran la historia editorial de los clásicos policiacos.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Holmes y Watson deben identificar a un asesino cuya actuación esconde una historia de venganza. El caso combina indicios contradictorios, suspense y reconstrucción de los hechos. La novela establece una forma de investigación basada en observar detalles y relacionarlos hasta descubrir una explicación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos conmemora la publicación de noviembre de 1887 en Beeton's Christmas Annual. Recupera ilustraciones de D.H. Friston y traducción de Esther Tusquets Guillén y Néstor Busquets Tusquets.",
+      "texto": "Penguin Clásicos recupera las ilustraciones originales de D. H. Friston y conmemora la aparición de la novela en 1887. Incorpora la traducción de Esther Tusquets Guillén y Néstor Busquets Tusquets. Su formato de bolsillo reúne en 168 páginas el texto y el material gráfico vinculado a su primera publicación.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Sherlock Holmes reúne el canon completo en Penguin Clásicos Policíacos, pensado para tenerlo todo junto. Estudio en escarlata aísla la primera novela, conmemora su salida en noviembre de 1887 y recupera las ilustraciones originales de D.H. Friston.",
+      "texto": "Sherlock Holmes, el pack de Ediciones icónicas, también incluye Estudio en escarlata, pero permite continuar con otras aventuras y memorias del detective. Estuche Sherlock Holmes amplía todavía más el recorrido hasta abarcar el canon completo. Esta edición individual concentra la atención en el primer caso y sus ilustraciones históricas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491055143",
@@ -34,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c5fe311f76e0eb18",
-  "origen": "meta-web"
+  "fuente_hash": "891ca45cd051d8a7",
+  "origen": "copilot-web"
 }

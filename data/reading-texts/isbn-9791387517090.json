@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nina Rovira plantea romance juvenil en 256 páginas a partir de una amistad que el título pone en tensión. Quien busque fantasía, misterio adulto o una novela muy larga encontrará otro tipo de historia.",
+      "texto": "Los veranos de Selene, Bruno y Leo interesan a lectores de comedia romántica juvenil desde los 14 años. La historia transcurre entre playas, juegos y amistades que evolucionan con el tiempo. El conflicto nace cuando la cercanía entre Selene y Leo empieza a superar los límites de su amistad.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los mejores amigos no se besan, de Nina Rovira, tiene 256 páginas y dos salidas claras: tapa blanda de Roca Infantil o Kindle. En papel es un romance juvenil fácil de prestar, regalar y llevar en la mochila; en digital se lee en el móvil en ratos cortos sin cargar nada. Como la extensión no es larga, la decisión depende más del hábito que del peso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La confusión entre amistad y enamoramiento centra esta novela recomendada desde los 14 años. Selene y Leo deben interpretar sentimientos que cambian durante sus vacaciones de verano, mientras Bruno introduce otra posibilidad romántica. El contenido se orienta a conflictos afectivos adolescentes sin violencia descrita en la premisa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los mejores amigos no se besan desarrolla un romance que cambia a lo largo de varios veranos. Selene comparte vacaciones con Bruno y Leo, pero la amistad con este último adquiere un significado distinto para ambos. La ambientación costera y las reuniones del grupo sostienen una comedia de sentimientos progresivos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "31 días para enamorarte: Cada día, una carta, de Sophie Jomain, comparte el amor juvenil pero anuncia cartas diarias. Los mejores amigos no se besan, de Nina Rovira, parte en cambio de la amistad nombrada en su título.",
+      "texto": "Solo amigos comparte el conflicto de una relación afectiva marcada por la amistad y la distancia emocional. Los mejores amigos no se besan sitúa esa transformación durante varios veranos junto al mar. 31 días para enamorarte también utiliza el verano como marco de una historia romántica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419514790",
         "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d133c7074b04cac1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bc3db6c566460296",
+  "origen": "copilot-web"
 }

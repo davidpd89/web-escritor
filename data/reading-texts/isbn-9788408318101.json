@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una isla y una última verdad dan título a la novela de Flavia Company, clasificada entre misterio y aventuras. Con 144 páginas en Booket, es una ficción breve para quien busca ese cruce sin enfrentarse a una novela larga ni a una serie.",
+      "texto": "A lectores de misterio náutico les recomiendo la confesión del doctor Prendel tras desaparecer cinco años. Gravemente enfermo, cuenta a su amante lo vivido tras el ataque pirata en el Atlántico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket ofrece libro de bolsillo de 144 páginas, además de Kindle y audiolibro. La diferencia aquí es triple: impreso breve, lectura digital o escucha de La isla de la última verdad (Novela).",
+      "modulo": "encaje_documentado",
+      "texto": "Prendel regresa a Nueva York, abandona la medicina y se aísla sin explicar su ausencia. La promesa de publicar su historia tras su muerte convierte la confesión a su amante en relato.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los nueve libros da palabra a Haru tras casi una década de silencio sobre tiempo, amor y literatura. Aquí quien rompe el silencio es Prendel, enfermo, sobre su naufragio y desaparición.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410180635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6888b699fb8ab84",
+  "encargo": 2,
+  "fuente_hash": "ab1f7c4ecba578cd",
   "origen": "meta-web"
 }

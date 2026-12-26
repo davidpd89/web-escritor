@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles en segundo volumen, de 372 páginas, con doble plano de Arturo. Metáfora, amiga fiel, y Alexia, hechicera enigmática, lo acompañan en sueño y realidad amenazada.",
+      "texto": "La conexión entre sueños y realidad atraerá a lectores de fantasía desde los 12 años que hayan comenzado El ejército negro. Esta segunda entrega amplía los misterios de Arturo mediante amenazas simultáneas y la intervención de dos aliadas muy diferentes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Destinado a lectores a partir de los 12 años. La historia incluye amenazas crecientes, traiciones y situaciones de incertidumbre emocional que afectan al protagonista tanto durante sus experiencias oníricas como en los conflictos de su vida cotidiana.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sueños desconcertantes se acercan a día a día mientras amenaza onírica se vuelve más poderosa. Fundación Adragón corre peligro sin precedentes y traiciones pueden quebrar ánimo antes de salvar ambos mundos.",
+      "texto": "Arturo comienza a reconocer conexiones entre sus experiencias durante el sueño y los acontecimientos que afectan a la Fundación Adragón. La ayuda de Metáfora y Alexia resulta fundamental en una aventura donde los peligros de ambos planos adquieren una importancia creciente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ejército negro 7: Arturo cierra saga con liderazgo absoluto y batalla decisiva. Dos reinos oscuros: 3 (Coronas oscuras) sigue huida sin paz de Mirabella y Arsinoe, sin sueños de Arturo ni Fundación Adragón en peligro.",
+      "texto": "El ejército negro 7: Arturo lleva el conflicto de la saga hacia una confrontación épica con las fuerzas de la oscuridad. La segunda entrega se concentra todavía en descubrir las conexiones entre sueños y realidad, por lo que corresponde a una etapa anterior del recorrido narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791399072884",
-        "isbn-9788419467805"
+        "isbn-9791399072884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fb5200dcce08d78e",
-  "origen": "meta-web"
+  "fuente_hash": "29188349f365ae22",
+  "origen": "chatgpt-web"
 }

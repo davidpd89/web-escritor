@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ameishi abre Los misterios de la residencia kaika, vol. 1 en Milky Way Ediciones; el título lo identifica como el n.º 1. Quien empiece la serie tiene aquí el arranque, en cómic y novela gráfica de 202 páginas.",
+      "texto": "Primer volumen de una serie de manga con 202 páginas, indicado para seguidores de enigmas en espacios cerrados. Ameishi sitúa la acción en un inmueble de estilo misión con sótanos y teléfonos en cada cuarto. Sirve como puerta de entrada al ciclo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Milky Way Ediciones publica Los misterios de la residencia kaika, vol. 1 en tapa blanda. Son 202 páginas en castellano, sin Kindle ni otra encuadernación entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Arranca como exploración de escenario antes que como despliegue de intriga, apoyándose en el inventario de estancias y servicios del edificio. El conflicto queda sugerido por el encierro y la promesa de continuidad.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los misterios de la residencia kaika vol. 4, también de Ameishi, continúa la misma residencia kaika en un volumen posterior. Los misterios de la residencia kaika, vol. 1 se diferencia por ser el inicio que marca su título frente a ese vol. 4.",
+      "texto": "Se enlaza con Los misterios de la residencia kaika vol. 4 por compartir edificio y continuidad de autora, pero abre el tablero desde cero. Frente a Bastard vol.2, rebaja el terror doméstico explícito para centrarse en la atmósfera del recinto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388495106"
+        "isbn-9791388495106",
+        "isbn-9791399071399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cff442fe42a5e75",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eb4b5dbf64a71b25",
+  "origen": "gemini-web"
 }

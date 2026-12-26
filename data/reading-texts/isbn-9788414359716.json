@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de los enigmas, las aventuras y el tiempo libre con un toque de misterio. Sus 48 páginas permiten lecturas cortas y compartidas. No encaja con quien busque una novela larga o un misterio sin juegos.",
+      "texto": "Pensado para lectores desde los 7 años que disfrutan resolviendo acertijos y siguiendo competiciones de fútbol. La investigación de una trampa colocada durante un torneo permite participar en el misterio, observar los detalles y formular hipótesis junto a Pequeño Sherlock.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas se manejan bien en casa y aguantan el uso repetido con enigmas; también funciona como regalo. En Kindle se lleva entero en el móvil para leer fuera. La elección depende de si se leerá en papel o en pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas y una presentación en tapa dura, ofrece una lectura breve que admite pausas para intentar resolver cada enigma. Las ilustraciones de Art Grootfontein acompañan una propuesta interactiva adecuada para niños que empiezan a disfrutar de las investigaciones por su cuenta.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS) en que ambos proponen un misterio para lectores infantiles. Se diferencia en que Pequeño Sherlock: El caso de la liga más caótica: Tu primer libro de enigmas (LITERATURA INFANTIL - Pequeño Sherlock), de Pascal Prévot, se centra en un caso, el de la liga más caótica, y en resolver enigmas. El otro gira en torno a los juegos perdidos.",
+      "texto": "El caso del monstruo marino mantiene las investigaciones de Pequeño Sherlock en un escenario relacionado con el mar. El caso de la liga más caótica cambia ese entorno por una competición futbolística, donde los incidentes deportivos proporcionan el motivo para resolver los enigmas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388436581"
+        "isbn-9791388493416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5130a7b7c4d35e5f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "529df1b0740ab676",
+  "origen": "chatgpt-web"
 }

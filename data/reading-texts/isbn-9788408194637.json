@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos para quererte mejor está dirigido a lectores infantiles interesados en cuentos ilustrados. También puede encajar en lecturas compartidas con adultos, mientras que quienes buscan una novela extensa o narrativa de aventuras encontrarán otro tipo de propuesta.",
+      "texto": "De 7 a 11 años, se recomienda a niños que ya leen cuentos seguidos sobre autoestima. Treinta y cinco historias de Álex Rovira y Francesc Miralles trabajan humor, resiliencia, amor y aceptación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Cuentos para quererte mejor incluye ilustraciones de Raquel Díaz Reguera y está publicada en tapa dura por Editorial Planeta. Consta de 176 páginas y salió a la venta el 16 de octubre de 2018.",
+      "texto": "Edición en tapa dura ilustrada por Raquel Díaz Reguera, de 176 páginas, también en Kindle y audiolibro. Reflexiones junto a cuentos convierten faro de autoestima en lectura compartida o escuchada.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen físico de 176 páginas, con las ilustraciones de esta edición, para leerlo o compartirlo en casa. Kindle permite llevar Cuentos para quererte mejor en un dispositivo electrónico y acceder a su lectura sin transportar el ejemplar.",
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 11 años, 176 páginas en tapa dura dan para elegir historia según día, no leer seguido. Montaña rusa de vida y personas seguras e independientes marcan uso por episodios.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion",
-        "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El superpoder de ser tú: 6 cuentos para cultivar la autoestima comparte autores con Cuentos para quererte mejor y también utiliza el formato de cuentos. El Pequeño Gurú: Aprende a estar en calma, aquí y ahora comparte la autoría de Francesc Miralles, pero plantea una propuesta ilustrada centrada en la calma.",
+      "texto": "El superpoder de ser tú reduce a seis cuentos y seis planetas con Carla y gato fosforescente, para niños más pequeños. El Pequeño Gurú busca calma aquí y ahora con sabiduría de India e ilustración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408291442",
@@ -50,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8445f04031bee06",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5ffa6cf3742f06a8",
+  "origen": "meta-web"
 }

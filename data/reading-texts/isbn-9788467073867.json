@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Medida por medida interesa a lectores de teatro que busquen conflictos morales tratados mediante una mezcla de comicidad y gravedad. Shakespeare utiliza la tragicomedia para examinar cómo la sexualidad condiciona la identidad y las decisiones de los personajes. La obra cuestiona la oposición convencional entre virtud y vicio sin convertirla en una defensa moral cerrada.",
+      "texto": "Pieza de 192 páginas en la etapa experimental de William Shakespeare. Tragicomedia tardía donde el deseo y la hipocresía moral definen a los personajes. Conviene a lectores interesados en el giro irónico del dramaturgo tras Hamlet.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cruce entre gravedad legal y comicidad tensa los tópicos de virtud y condena. La obra examina cómo la sexualidad expone contradicciones del poder. Encaja si atrae el teatro ambiguo sin resolución moral simple.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coriolano y Medida por medida presentan conflictos humanos abiertos a interpretaciones políticas y morales. Coriolano desarrolla una tragedia de acción centrada en la supervivencia y las contradicciones del poder; Medida por medida combina situaciones serias y cómicas para examinar el deseo sexual, el perdón y los juicios sobre la conducta personal.",
+      "texto": "A diferencia de El sueño de una noche de verano, más ligera y festiva, aquí el humor convive con el chantaje y el perdón. Con Coriolano comparte la madurez crítica sobre autoridad, pero cambia el choque bélico por el enredo ético.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788467080117",
         "isbn-9788408299820"
       ]
     }
@@ -24,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8a8f2266eebfd9ef",
-  "origen": "copilot-web"
+  "fuente_hash": "543d0c950c64c319",
+  "origen": "gemini-web"
 }

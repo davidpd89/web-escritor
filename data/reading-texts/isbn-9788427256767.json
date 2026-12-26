@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Somos 50 provincias (No ficción crossover) introduce a los lectores infantiles en el conocimiento de las 50 provincias. Eva Delaserra presenta una obra de no ficción vinculada a las guías y los libros de referencia, con una organización temática centrada en la división provincial.",
+      "texto": "Lectores desde 9 años que preguntan por provincias vecinas, platos y tradiciones tienen mapas y curiosidades. Eva Delaserra recorre capitales, personajes destacables y monumentos emblemáticos de cada provincia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Somos 50 provincias (No ficción crossover) ofrece tapa dura y Kindle. La edición impresa de Molino tiene 120 páginas en castellano y está fechada el 18 de junio de 2026. Kindle constituye la alternativa digital de esta obra de Eva Delaserra dedicada a las 50 provincias.",
+      "modulo": "edad_y_formato",
+      "texto": "Ciento veinte páginas grandes en tapa dura, también en Kindle, permiten hojear por provincias desde 9 años. El formato de atlas infantil favorece consultar vecinos y capitales sin leerlo seguido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas del mundo viaja por curiosidades y maravillas de todo el planeta. Mitos y leyendas presenta dioses y monstruos en enciclopedia visual; este libro baja el mapa a las 50 provincias cercanas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9780241839355",
+        "isbn-9788416363469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1a67eb21b3aeb85",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c047c8908245ef8c",
+  "origen": "meta-web"
 }

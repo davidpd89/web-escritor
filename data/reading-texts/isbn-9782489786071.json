@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "16 años o más es el umbral de estas 82 páginas sobre reglas, tecnología y dinero entre bastidores. Grandes competiciones, fútbol femenino y leyendas se suman a ese vistazo interno.",
+      "texto": "La gestión y las reglas del fútbol interesan a jóvenes de 16 a 18 años que buscan comprender el deporte más allá del campo. El séptimo volumen examina tecnologías arbitrales, estadísticas, propiedad de clubes y competiciones. También incorpora cuestiones sobre fútbol femenino y las consecuencias económicas de las decisiones institucionales.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El contenido está recomendado entre los 16 y 18 años y plantea cuestiones sobre normativa, economía y tecnología futbolística. Los lectores deben interpretar cambios reglamentarios, estadísticas y problemas financieros de los clubes. No aparecen contenidos especialmente sensibles; la complejidad está en las decisiones institucionales y sus consecuencias.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Historias reales ilustradas con reto final conviven con once juegos con debates y cuestionario con soluciones. Pase atrás prohibido en 1992, gol de oro y fuera de juego semiautomático marcan el tono.",
+      "texto": "La eliminación del gol de oro, el fuera de juego semiautomático y los balones conectados permiten estudiar cómo cambia el reglamento. El libro también examina modelos de propiedad y dificultades económicas de los clubes. Las explicaciones ilustradas se acompañan de once juegos, debates y un cuestionario con soluciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enganchados al fútbol: Sub-17 - Los expertos del mañana: 6 analiza xG y fichajes para 15 a 17 años. Este Sub-18 se diferencia por balón conectado, clubes de aficionados y quiebra de un club.",
+      "texto": "Enganchados al fútbol: Sub-17 explica estadísticas, fichajes y decisiones tácticas desde una perspectiva de análisis deportivo. Enganchados al fútbol: Sub-18 amplía el enfoque hacia la creación de reglas, las tecnologías arbitrales y la propiedad de los clubes. Ambos trabajan con preguntas y actividades, pero el séptimo volumen incorpora debates institucionales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9782489786064",
@@ -37,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93b1b7c58c8b57c3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8abe6ac2688b7ae4",
+  "origen": "copilot-web"
 }

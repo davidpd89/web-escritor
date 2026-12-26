@@ -4,28 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los relatos de terror y de fantasía escritos por varias voces. Quien busque una novela larga con una sola trama no encontrará aquí esa lectura.",
+      "texto": "Zaragoza de noche y un edificio que nadie recuerda haber visto reciben a lectores de terror íntimo. Ada Menéndez coordina relatos donde cada apartamento guarda una herida, una culpa o un secreto.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Padres que vuelven del recuerdo, criaturas que susurran y niñas entre duelo y esperanza comparten escenario. Lo fantástico y la poesía se cruzan con la memoria para preguntar qué ocurre al cruzar hacia lo temido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 229 páginas relato a relato. La edición de Apache Libros se lleva bien en el bolso y permite retomar cada relato sin perder el hilo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y ambiente de misterio con Los misterios de la casa del arcoiris (Fuera de colección), de Ada Menéndez. Ambos son de Ada Menéndez, pero Edificio umbral: Antología de autores y autoras de Aragón (Fuera de colección) reúne a varios autores y autoras de Aragón y aquel es un solo libro de la misma autora.",
+      "texto": "Los misterios de la casa del arcoiris reparte diez historias luminosas entre diez autoras jóvenes y diez colores. Edificio umbral usa la misma idea de puertas, pero para redención o condena en una Zaragoza extrañamente distinta.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d964e07444c4e22",
+  "encargo": 2,
+  "fuente_hash": "dc588acc983c4fbc",
   "origen": "meta-web"
 }

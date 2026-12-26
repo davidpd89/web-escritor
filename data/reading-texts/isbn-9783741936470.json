@@ -1,44 +1,39 @@
 {
   "id": "isbn-9783741936470",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Udo Bernhart firma The alps (GUIAS DE VIAJE) en una edición de Konemann de 612 páginas. Esa extensión marca una guía amplia para consultar por zonas, distinta de un volumen breve de escapada. GUIAS DE VIAJE en el título aclara su uso práctico frente a un relato de viaje.",
+      "texto": "Viajeros de montaña que miran Alpes en conjunto tienen libro ilustrado de 612 páginas y siete países. Udo Bernhart muestra roca, nieve, hielo, flora, fauna y costumbres conservadas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Konemann edita a Udo Bernhart en tapa blanda, en castellano, con The alps (GUIAS DE VIAJE). Son 612 páginas y la publicación editorial es del 17 de marzo de 2026. No consta Kindle ni tapa dura, así que la guía se maneja en ese impreso voluminoso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cadena de oeste a este forma barrera en medio de Europa con más de 100 picos citados. Diversidad paisajística y lugares dignos de ver mandan sobre rutas prácticas paso a paso.",
       "evidencias": [
-        "editorial",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "titulo",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dolomitas 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) comparte el ámbito alpino, pero se limita a Dolomitas. Atenas de cerca 5 (Guías De cerca Lonely Planet), de Alexis Averbuck, cambia la montaña por una ciudad.",
+      "texto": "Dolomitas 3 ofrece rutas detalladas, experiencias, mapas y consejos para descubrir sin prisas. The alps amplía mirada a siete países y 612 páginas ilustradas, menos guía operativa.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408269502",
         "isbn-9788408316428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aeccfe458292eb6c",
+  "encargo": 2,
+  "fuente_hash": "e7c43d4713e98e54",
   "origen": "meta-web"
 }

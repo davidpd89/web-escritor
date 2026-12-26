@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa contemporánea de Ioana Pârvulescu y asumen una novela de 460 páginas, identificada en el título como el n.º 45 de Narrativa. La edición de Armaenia Editorial en castellano pide varias sesiones, así que no conviene a quien busca lectura infantil, relatos sueltos o un libro para terminar en un fin de semana.",
+      "texto": "La memoria de una casa en Kronstadt interesa a lectores de novelas familiares atravesadas por la historia europea. Ioana Pârvulescu utiliza la imaginación de Ana para convertir el edificio en testigo de varias generaciones. Las experiencias de sus habitantes recorren guerras, cambios políticos y la dictadura comunista de Ceaucescu.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, adecuado para leer y transportar un volumen de 460 páginas. No figura Kindle entre los formatos disponibles para llevarlo en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Ana atribuye pensamientos y emociones a una antigua casa de Kronstadt que ha sobrevivido a guerras, terremotos y bombardeos. Sus habitantes representan distintas generaciones y procedencias dentro de una ciudad sometida a cambios históricos. La novela combina recuerdos familiares y una mirada infantil para reconstruir la vida bajo regímenes autoritarios del siglo XX.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Yo también viví en el comunismo (No ficción), también de Ioana Pârvulescu. Coinciden en autoría, pero aquel se presenta como no ficción y este como narrativa.",
+      "texto": "Yo también viví en el comunismo reúne testimonios reales sobre experiencias cotidianas bajo ese sistema político. El verano eterno también utiliza una ciudad marcada por una amenaza persistente, aunque su conflicto gira alrededor de un incendio forestal. Los inocentes convierte una vivienda de Kronstadt en eje de la memoria familiar durante varias etapas del siglo XX.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399167900"
+        "isbn-9791399167900",
+        "isbn-9791387605032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70e8ba01ac16bb16",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4ae9d34dec7b5b8a",
+  "origen": "copilot-web"
 }

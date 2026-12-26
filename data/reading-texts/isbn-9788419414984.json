@@ -3,29 +3,42 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Guadalmazán. Las 352 páginas en papel facilitan la consulta por capítulos y el préstamo, aunque pesan más que un formato digital para llevar a diario.",
+      "modulo": "para_quien",
+      "texto": "Ensayo de 352 páginas para curiosos de la química aplicada y la cultura material que siguen aromas desde Mesopotamia hasta Arabia. Begoña Imaz Fernández de Trocóniz edita este volumen en Guadalmazán, con el nº 65 en Química el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "mas_vendidos_amazon",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina materias primas, métodos de extracción y farmacopeas antiguas junto a figuras como Cleopatra o Alejandro Magno. Se publica en tapa blanda de 24 × 15.01 × 2.31 cm y 540 g.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Historia Natural del Reino de Granada, de Simón de Rojas Clemente, por unir historia y conocimiento del entorno. Dista de La vuelta al mundo en 80 perros (Estilo de vida), de Juan Pascual Beitia, porque aquí el centro es el perfume y su ciencia, no los animales.",
+      "texto": "Con Remedios naturales para cada estación comparte el uso botánico y de temporada, pero aquí el recorrido se centra en perfumería y alquimia. A diferencia de La vuelta al mundo en 80 perros, ordena el viaje por civilizaciones y fórmulas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788478077588",
+        "isbn-9791388396717",
         "isbn-9791388155024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4de06b410c6e872e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a28decc4b276c74",
+  "origen": "gemini-web"
 }

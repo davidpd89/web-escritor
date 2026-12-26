@@ -4,37 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estuche reúne las tres primeras novelas de Harry Potter para quienes desean comenzar la saga desde su inicio. La selección pertenece a la narrativa infantil de fantasía y aventuras de J.K. Rowling.",
+      "texto": "Desde los 9 años, este estuche permite iniciarse en la saga mediante sus primeras tres aventuras. Los lectores interesados en escuelas de magia pueden acompañar al protagonista desde el descubrimiento de sus poderes hasta la aparición de amenazas cada vez más inquietantes.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta los volúmenes en castellano bajo el nombre Envío especial - Correo por Lechuza. Los libros llevan cubiertas ilustradas por Jonny Duddle y se publican en formato de bolsillo.",
+      "texto": "La presentación Envío especial - Correo por Lechuza reúne las primeras novelas en un estuche de Penguin Bolsillo con cubiertas ilustradas por Jonny Duddle. Las traducciones corresponden a Alicia Dellepiane Rawson y Adolfo Muñoz García.",
       "evidencias": [
         "titulo",
+        "edicion",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El conjunto está recomendado a partir de los 9 años y distribuye la lectura entre varios volúmenes independientes en tapa blanda. Esta organización permite avanzar por cursos escolares sucesivos y establecer pausas naturales entre las aventuras, sin abordar todo el recorrido de una vez.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) comparte con el estuche el ilustrador de las cubiertas. La publicación individual permite adquirir por separado una de las novelas que forman parte del conjunto.",
+      "texto": "Harry Potter y la piedra filosofal permite comenzar individualmente la historia del joven mago, con presentaciones que incluyen cantos pintados o ilustraciones de Xavier Bonet. El estuche amplía ese recorrido al incorporar también las aventuras correspondientes a los siguientes cursos escolares.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418173028"
+        "isbn-9788419868282",
+        "isbn-9788419275806",
+        "isbn-9788466393690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82eea7f8f22a5a6c",
+  "encargo": 2,
+  "fuente_hash": "de59838ef6ac7d82",
   "origen": "chatgpt-web"
 }

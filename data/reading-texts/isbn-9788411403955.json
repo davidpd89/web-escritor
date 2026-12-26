@@ -4,19 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo manga de Rebels interesa a lectores infantiles de Star Wars que siguen a Ezra desde Lothal. Se une a tripulación del Espíritu contra el Imperio mientras Kanan duda por entrenamiento Jedi incompleto. Adoptarlo como padawan lo pone a instruirse en la Fuerza en 176 páginas.",
+      "texto": "Interesa a lectores desde los 8 años que siguen Star Wars Rebels en manga y ya conocen a la tripulación del Espíritu. Es el segundo tomo de tres, con Ezra como padawan de un Kanan que aún duda de su entrenamiento Jedi.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "176 páginas en tapa blanda, también en Kindle, mantienen el formato manga manejable desde los 8 años. Al ser el tomo intermedio de tres, conviene no empezar por aquí si se quiere seguir el aprendizaje de Ezra.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Rebels nº 01 (manga): 1 (Star Wars: Manga) presenta Universo Star Wars también en manga, como arranque de la serie. El nº 02 ya pone a Ezra en el Espíritu y a Kanan como maestro que instruye en la Fuerza. Dudas del maestro pesan tanto como combatir al Imperio.",
+      "texto": "Star Wars. Rebels nº 01 presenta a Ezra y a los rebeldes de Lothal antes de este aprendizaje con Kanan. Star Wars. Tiempos oscuros cambia de etapa y de formato a tomo de cómics Leyendas, con un tono galáctico más sombrío.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411121941"
@@ -26,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ee81173349673be1",
+  "fuente_hash": "77281b0d7142b551",
   "origen": "meta-web"
 }

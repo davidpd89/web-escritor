@@ -1,33 +1,43 @@
 {
   "id": "isbn-9791387713157",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apócrifas: 42, de Lola Nieto, se sitúa en el terreno de los relatos de terror. La combinación de ambas clasificaciones orienta a quienes buscan narrativa breve vinculada al género, en una publicación de Caja Baja.",
+      "texto": "Antología extrema para lectores de terror especulativo dispuestos a ver el lenguaje como un parásito. Lola Nieto encadena relatos desde una beguina del siglo XIII hasta un Seúl distópico. Registró el nº 1029 en Terror el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Conecta piezas de mutación física, ritos cósmicos y duelo en una red donde el dolor actúa como lengua común. Caja Baja edita 300 g en tapa blanda y Kindle, con ecos de Hilma af Klint, Emily Dickinson y Hadewijch de Amberes.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de terror, de Edgar Allan Poe, comparte con Apócrifas: 42 la vinculación con el terror y las formas narrativas breves. La diferencia está en su presentación: Cuentos de terror anuncia expresamente cuentos, mientras que Apócrifas: 42 aparece clasificado como Relatos y publicado por Caja Baja.",
+      "texto": "A diferencia de Cuentos del averno, prescinde del repertorio gótico clásico de vampiros y fantasmas para disolver la frontera humana. Frente a En compañía de monstruos. Bestiario sobrenatural, sustituye el catálogo de criaturas por una indagación filosófica sobre el sacrificio.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083927"
+        "isbn-9788410907812",
+        "isbn-9791399038194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4828482410dff48c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5ea4808648c0b5a5",
+  "origen": "gemini-web"
 }

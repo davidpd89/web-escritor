@@ -4,36 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No queda casi (Kili Kili), de Mauro Entrialgo, pertenece al cómic y al humor. Con 80 páginas, responde a quien busca una obra gráfica de extensión contenida y lectura en papel. No encaja con quien busca una novela larga en prosa o un texto de carácter académico.",
+      "texto": "Penúltimo libro de Herminio Bolaextra tras cuarenta años: se recomienda a seguidores de Mauro Entrialgo que quieren despedida ordenada. Recopila historietas de revista TMEO desde 2010 hasta última aparición en 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 80 páginas de No queda casi (Kili Kili) se presentan en tapa dura, bajo el sello de Astiberri Ediciones. La encuadernación rígida permite conservar el cómic como volumen de biblioteca y facilita su elección como regalo físico. Es una edición pensada para la lectura y consulta en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Redactor de El Caos y Miguelito siguen gamberradas callejeras mientras autor anuncia muerte del personaje creado en 1987. Incorrección asimilada por poderosos vuelve menos discordante al gamberrete. Humor se lee con cierre anunciado y solo un volumen posterior.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lluvias de caracter débil, también de Mauro Entrialgo, comparte con No queda casi (Kili Kili) el humor y el formato de cómic. La principal diferencia editorial es la presentación: No queda casi (Kili Kili) tiene 80 páginas en tapa dura, mientras que Lluvias de caracter débil figura como otra obra del mismo autor. Para quien busca continuidad de autoría, la relación es directa, aunque se trata de títulos independientes.",
+      "texto": "Lluvias de caracter débil mezcla autobiografía adolescente, curiosidades y sátira en historietas sueltas. No queda casi concentra recopilación en Herminio, Miguelito y final de serie tras décadas. Miscelánea nueva frente a penúltima entrega de personaje.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387995195"
@@ -42,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0367feb9ffe3ae5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "32b6f54ed1d80ae4",
+  "origen": "meta-web"
 }

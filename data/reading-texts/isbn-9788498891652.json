@@ -1,51 +1,40 @@
 {
   "id": "isbn-9788498891652",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michael Shaara firma Ángeles asesinos: 16, novela histórica publicada por Alamut. El título lo identifica como el n.º 16, un dato relevante si se busca esa entrega concreta y no otra de la numeración. La edición en castellano suma 336 páginas y está fechada el 2026-01-15.",
+      "texto": "Crónica coral de 336 páginas para aficionados a la historia militar con foco en mandos y tropa. Michael Shaara abre Alamut Serie Histórica con traducción de Manuel de los Reyes García Campos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "saga_amazon",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alamut presenta Ángeles asesinos: 16, de Michael Shaara, en tapa dura con ISBN 9788498891652. Son 336 páginas en castellano, fechadas el 2026-01-15, para esta novela histórica numerada como 16 en el título. Tapa blanda, Kindle y audiolibro no aparecen entre los formatos recogidos.",
+      "modulo": "encaje_documentado",
+      "texto": "En julio de 1863, el avance confederado de Lee hacia Gettysburg confronta a un ejército de la Unión golpeado. El conflicto retrata el desgaste humano detrás de una decisión estratégica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El paciente inglés / The English Patient, de Michael Ondaatje, comparte terreno de novela histórica con otro autor y otro título bilingüe. Los asesinos del emperador. Edición especial con cantos decorados, de Santiago Posteguillo, anuncia cantos decorados y un emperador.",
+      "texto": "Comparte el rigor bélico de El batallón de San Patricio, pero concentra la tensión en tres días decisivos en vez de una campaña fronteriza. Frente a Roma contra Roma, traslada la guerra civil a la artillería del siglo XIX.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073880053",
-        "isbn-9788408326779"
+        "isbn-9791387714451"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35e4ce4a203469a4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "156afb80986aef79",
+  "origen": "gemini-web"
 }

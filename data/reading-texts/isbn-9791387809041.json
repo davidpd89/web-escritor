@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romeo y Julieta Untold: La última congregación (Lo más visto), de Alyssa Woods, une fantasía, romance y narrativa juvenil en 592 páginas. La referencia a Romeo y Julieta y a La última congregación marca una relectura juvenil extensa, dentro de Lo más visto.",
+      "texto": "A partir de 16 años, apunta a lectores juveniles que buscan relecturas oscuras de clásicos con torneos de supervivencia. Alyssa Woods sitúa a Julieta y Romeo entre los Iniciados en 592 páginas de Montena, traducidas por Núria Saurina Eudaldo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena edita Romeo y Julieta Untold: La última congregación (Lo más visto), de Alyssa Woods, en tapa blanda en castellano de 592 páginas, con fecha 2026-06-25. Es una novela juvenil de fantasía y romance sin versión registrada en Kindle. Tampoco constan audiolibro ni tapa dura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcada desde 16 años, concentra duelos fatales, intrigas de linajes y amenazas de exterminio global. Quienes busquen un romance ligero sin violencia de academia encontrarán un tono áspero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reubica a los protagonistas en la Temporada de la Reunión, donde cuatrocientos aspirantes a Edenitas compiten por poderes para frenar a una entidad sin rostro. El conflicto enfrenta la alianza en pruebas crueles con un vínculo nacido bajo sospecha.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un oscuro olvido (Lo más visto) comparte colección con Romeo y Julieta Untold: La última congregación (Lo más visto). Uno parte de Romeo y Julieta y el otro se anuncia por un olvido oscuro.",
+      "texto": "Frente a El reino maldito, cambia el pacto cortesano por un año de iniciación con pruebas mortales. Con Los poderes del mal 1 comparte el peso épico juvenil, pero aquí el motor es la relectura trágica de dos aspirantes.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387924454"
+        "isbn-9788408334736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b59d9e11d2ed747",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "735a9ea037a0ca00",
+  "origen": "gemini-web"
 }

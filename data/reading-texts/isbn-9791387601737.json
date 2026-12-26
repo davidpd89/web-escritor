@@ -1,49 +1,42 @@
 {
   "id": "isbn-9791387601737",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juega Conmigo es el romance de Becka Mack publicado por Vera. La cifra que condiciona la lectura es su extensión: 600 páginas en castellano. No consta número de serie en el título.",
+      "texto": "Romance deportivo de 600 páginas con vecindad forzada. Becka Mack cruza al jugador Garrett Andersen con la bailarina Jennie Beckett, hermana de su capitán. Conviene a lectoras de tramas corales con fricción de vestuario.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "600 páginas impresas en tapa blanda o lectura en Kindle son las dos presentaciones de Vera. Juega Conmigo consta en castellano con fecha 2026-04-20. Becka Mack firma la referencia de ISBN 9791387601737.",
+      "modulo": "encaje_documentado",
+      "texto": "Un acuerdo discreto entre vecinos choca con normas de equipo y recelos familiares. El conflicto crece cuando la complicidad supera el pacto inicial en un volumen de 600 páginas. Se publica en tapa blanda y Kindle.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "autores",
-        "isbn13"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Lo más visto), de Rachel Reid, comparte el juego en el título con Juega Conmigo. Dime que me quede (Romántica Contemporánea), de Donna Kenci, se presenta desde Romántica Contemporánea frente a la edición de Vera.",
+      "texto": "Frente a Cara a cara, situada dentro del mismo vestuario de hockey, aquí el contraste se construye entre pista de hielo y danza profesional. Con Book Lovers comparte el tono de comedia romántica actual, pero cambia el entorno editorial por el deportivo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387972554",
-        "isbn-9788408318262"
+        "isbn-9788408318095",
+        "isbn-9788425373862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dc6cd1cacd744df",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9abdd28009e41540",
+  "origen": "gemini-web"
 }

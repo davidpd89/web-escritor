@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Gómez Garrido firma el número 60 de Colección Perversa con Todo ocurrió en el 2000 en el título. Quien sigue esa colección de Averso Poesía encuentra aquí su entrega fechada en 2026, con el año 2000 como referencia explícita.",
+      "texto": "Puede atraer a lectores de poesía íntima que identifican determinados años con cambios decisivos en sus vidas. José Gómez Garrido convierte sus recuerdos del 2000 en una exploración de los afectos, las pérdidas y las experiencias que modifican nuestra manera de entender el pasado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "98 páginas componen el volumen de Averso Poesía, encuadernado en tapa blanda. No hay otra presentación para este título de José Gómez Garrido.",
+      "modulo": "encaje_documentado",
+      "texto": "El recuerdo de un año decisivo sirve como punto de partida para examinar las relaciones rotas, los sentimientos comprendidos demasiado tarde y las palabras que quedaron sin pronunciar. Las metáforas marítimas articulan ese recorrido entre la pérdida y la posibilidad de cambiar de rumbo.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Galería de intimidades: 58 (Colección Perversa), de Christian Nieto Tavira, comparte colección y numeración cercana con este 60. Grietas de cristal: 56 (Colección Perversa), de Alba Muñoz Carbonell, también pertenece a Colección Perversa, mientras que aquí el título sitúa el foco en el 2000.",
+      "texto": "Grietas de cristal combina composiciones poéticas y narraciones breves para explorar la intimidad humana. Todo ocurrió en el 2000 comparte esa orientación introspectiva, aunque organiza su propuesta alrededor del recuerdo de un periodo decisivo y sus consecuencias emocionales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399099171",
         "isbn-9791399099140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e10c8520c150346e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "864bcbef3edd5acb",
+  "origen": "chatgpt-web"
 }

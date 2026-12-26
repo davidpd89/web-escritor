@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes interesados en el fútbol y en las historias relacionadas con los mundiales. Su planteamiento narrativo lo distingue de los manuales de técnica deportiva y de las recopilaciones de estadísticas futbolísticas.",
+      "texto": "De 12 años en adelante, aficionados al Mundial que preguntan por los países pueden seguir a Peloti. Sus inquietudes ponen nerviosos a los adultos y abren geografía, historia, política y cultura.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Random House Grupo Editorial lo ofrece en tapa blanda de 328 páginas, Kindle y audiolibro. Jorge Valdano abre la propuesta recordando que 48 selecciones son 48 puertas a otros países.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El Mundial de fútbol constituye la referencia temática de una obra concebida como narrativa juvenil. Su autoría colectiva reúne a Gina Jaramillo, Mariana Anzorena, Daniel González, Rafael Igartúa y Sebastián Kohan en una publicación que vincula la literatura con el interés por el deporte.",
+      "texto": "Fronteras como invento o casualidad y complejidades geopolíticas se miran desde el fútbol, no desde alineaciones. El enfoque es irreverente y divertido: conocer el mundo a través de cada selección mundialista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 328 páginas en castellano y está publicada por Penguin Random House Grupo Editorial. Su encuadernación facilita el transporte durante una lectura repartida en varias sesiones, tanto en casa como fuera de ella.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el deporte con El gran teatro del fútbol: Héroes y villanos del deporte que explica nuestro mundo, de Alberto del Campo Tejedor. Mientras este último relaciona el fútbol con la sociedad, Peloti y el mundial / Peloti and the Soccer World Cup aborda la temática futbolística desde la narrativa juvenil.",
+      "texto": "El gran teatro del fútbol recorre estadios míticos y campos de tercera división entre anecdotario y antropología. Peloti y el mundial se dirige a lectores juveniles y pregunta por países, fronteras e historia.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
         "isbn-9788413843858"
@@ -46,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a1239dd1ad1d7e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8ddceda3be205b02",
+  "origen": "meta-web"
 }

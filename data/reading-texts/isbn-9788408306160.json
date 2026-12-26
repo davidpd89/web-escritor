@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de El Ruso, de AlesGF, con una aventura en el espacio. Encaja con lectores infantiles de aventuras y misterio; quien no conozca al personaje puede empezar por el volumen anterior.",
+      "texto": "Segunda aventura de El Ruso, dirigida a lectores de 7 a 10 años que disfrutan participando en misiones de ciencia ficción. El secuestro de la madre del protagonista desencadena una búsqueda por distintos planetas junto a Ales y Team Fantasy. El libro requiere intervenir en la aventura, por lo que combina narración y actividades.",
       "evidencias": [
         "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 10 años, reúne 144 páginas en tapa dura y un formato físico de 16 × 1 × 12 cm. La historia propone una misión espacial con participación directa del lector para ayudar a los personajes. Su estructura interactiva alterna el avance de la aventura con intervenciones relacionadas con el rescate.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 144 páginas vienen en tapa dura, formato resistente para relecturas infantiles. No figura edición digital, así que la lectura es en papel y el ejemplar se presta con facilidad.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Ruso 1. El Ruso y el poder del ¡Davai! (Jóvenes influencers) comparte autor, AlesGF, y serie. La diferencia está en el escenario anunciado: aquí la aventura es en el espacio, mientras que aquel se centra en el poder del ¡Davai!",
+      "texto": "El Ruso y el poder del ¡Davai! presenta los orígenes del protagonista mediante episodios de su infancia y una aventura participativa. Viaje al centro del Cuchillas mantiene la interacción, pero traslada la misión al interior del cuerpo de un compañero, mientras El Ruso y la aventura en el espacio se centra en rescatar a una madre secuestrada por alienígenas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408291374"
+        "isbn-9788408291374",
+        "isbn-9788408315407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f56835901febbfd5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ca02ff993751d1d8",
+  "origen": "copilot-web"
 }

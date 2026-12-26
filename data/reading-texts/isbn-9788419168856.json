@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yoko Kondo firma La barca de cinco colores (Manga), una obra en formato manga de 208 páginas. Quien busca lectura gráfica breve, sin una serie numerada en el título, encuentra aquí un volumen cerrado de Gallo Nero Ediciones.",
+      "texto": "Manga de Yoko Kondo, traducido por Yoko Ogihara y Fernando Cordobés, para lectores de relatos gráficos sombríos y de atmósfera. Sigue a cinco marginados que actúan en una compañía itinerante a bordo de un bote.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas componen el volumen de Gallo Nero Ediciones en tapa blanda. Ese es el único formato recogido para La barca de cinco colores (Manga), sin alternativa en Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda del kudan, criatura asociada a la desgracia, tensa la solidaridad de un grupo unido por la intemperie. En 208 páginas privilegia el desarraigo y el símbolo sobre la acción rápida.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Beethoven: el manga: 0, de Jun Matsuura, comparte con La barca de cinco colores (Manga) el formato manga, aunque su título anuncia un número 0. BECK (edición kanzenban) 17 (Shônen), de Harold Sakuishi, se diferencia por llegar al 17, frente al volumen sin numeración de Yoko Kondo.",
+      "texto": "Con El sinsentido comparte el pulso áspero y la soledad de sus figuras, pero sustituye el retiro rural por una travesía colectiva. Frente a Insurrección, cambia la revuelta histórica por el peregrinaje mítico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416763443",
-        "isbn-9788410305922"
+        "isbn-9788467985269",
+        "isbn-9788412835694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2e8955ab59508ec",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dffdc03c910b0d2c",
+  "origen": "gemini-web"
 }

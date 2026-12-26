@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos novelas navideñas en estuche para lectoras desde 16 años de Cherry Chic y del hotel Merry. Olivia Rivera y Noah Merry pasan de odiarse a superar 25 pruebas retransmitidas en directo.",
+      "texto": "Desde 16 años, reúne a lectoras de comedia romántica navideña que quieran dos novelas de Cherry Chic en estuche. Olivia Rivera odia la Navidad y a Noah Merry, su jefe en el hotel Merry.",
       "evidencias": [
         "edad_recomendada",
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde 16 años, con líos, engaños, reproches y rencor entre empleados y jefe en la primera historia. La segunda traslada a Avery Sinclair y Asher Brooks a un hotel rural de Vermont.",
-      "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 16 años, aunque la clasificación juvenil parta de 12. Hay odio laboral entre Olivia y Noah, reproches, engaños, 25 pruebas retransmitidas en directo y Asher Brooks obsesionado con salir con cuantas más mujeres mejor.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Olivia Rivera odia la Navidad y a Noah Merry, su jefe, mientras los abuelos de Noah fuerzan la unión de sus empleados con 25 días y 25 pruebas retransmitidas en directo. La segunda novela traslada a Avery Sinclair y Asher Brooks a levantar un hotel rural en Vermont, lejos del bullicio de Nueva York.",
+      "texto": "Los abuelos de Noah imponen 25 días y 25 pruebas navideñas retransmitidas en directo para unir empleados. La segunda novela manda a Avery Sinclair y Asher a levantar hotel rural en Vermont, lejos del bullicio de Nueva York.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El paraíso lleva tu nombre ofrece small town romance mediterráneo entre polos opuestos de Cherry Chic. Irresistibles Navidades cambia el Mediterráneo por el hotel Merry, Vermont y dos novelas en estuche.",
+      "texto": "El paraíso lleva tu nombre es small town romance mediterráneo entre polos opuestos, sin hotel Merry ni pruebas de Navidad. Todos los deseos que escribí sin ti es cozy romance de Cherry Chic, frente a este estuche doble navideño.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387871994",
         "isbn-9788408332961"
       ]
     }
@@ -43,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "374b2bf7b0e5be85",
+  "fuente_hash": "e25df6813bbc1db3",
   "origen": "meta-web"
 }

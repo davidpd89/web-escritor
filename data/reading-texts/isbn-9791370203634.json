@@ -1,41 +1,39 @@
 {
   "id": "isbn-9791370203634",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Baltasar Magro firma una novela sobre el místico carmelita encerrado en una celda. Quien busque ficción vinculada a la espiritualidad carmelita encontrará ese conflicto en el subtítulo.",
+      "texto": "A lectores de novela histórica cristiana les recomiendo el cautiverio de fray Juan de la Cruz en la España del siglo XVI. Baltasar Magro cruza celda, castigos y humillaciones con intrigas de la corte. Teresa de Jesús intenta salvar a su colaborador.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Almuzara publica En las noches oscuras en tapa blanda, sin otro formato disponible. La novela de Baltasar Magro sobre el místico carmelita suma 200 páginas en castellano. Su fecha de publicación es el 9 de junio de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Defender una reforma que cuestiona privilegios lleva al fraile a una celda fría y estrecha. Fuera, nobles y consejeros mezclan religión, política y ambición. El conflicto enfrenta resistencia y dignidad contra poder e intereses.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conversos: De Salomón Leví, rabino, a Pablo de Santa María, obispo. Una historia sobre nuestros orígenes también gira en torno a una figura religiosa, aunque centrada en un cambio de identidad. En las noches oscuras se presenta como novela sobre el encierro del místico carmelita.",
+      "texto": "Te he llamado por tu nombre reflexiona sobre perseverancia y espíritu humano en la adversidad. En las noches oscuras pone esa resistencia en fray Juan de la Cruz preso y en Teresa de Jesús maniobrando en la corte. Cambia el marco histórico y el conflicto de la reforma.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370204716"
+        "isbn-9788466379625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e364a00b10881d11",
+  "encargo": 2,
+  "fuente_hash": "d8051f90708bc281",
   "origen": "meta-web"
 }
