@@ -1,45 +1,37 @@
 {
   "id": "isbn-9789879083987",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guillermo R Saba titula Psicopatologia un volumen de 506 páginas publicado por Salerno. Su extensión y el tema único del título lo diferencian de un texto breve de divulgación.",
+      "texto": "La evaluación y el abordaje de casos clínicos se destinan a psicólogos, psiquiatras y estudiantes de estas disciplinas. El manual incorpora situaciones asistenciales reales anonimizadas para estudiar la elaboración de diagnósticos, la valoración del riesgo y las decisiones ante circunstancias críticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "506 páginas en tapa blanda componen Psicopatologia, de Guillermo R Saba, en Salerno. La edición en castellano lleva fecha 2026-10-01 y no incluye Kindle ni audiolibro.",
+      "modulo": "contenido_y_uso",
+      "texto": "El volumen aborda cuadros como las psicosis, el autismo y los trastornos alimentarios mediante explicaciones clínicas y ejemplos asistenciales. Incluye seguimientos de pacientes a lo largo del tiempo, procedimientos gráficos de evaluación, modelos documentales y consideraciones legales relacionadas con la actividad profesional.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional), de Francesc Sainz Bermejo, acota la psicopatología al self. Psicopatologia, de Guillermo R Saba, mantiene el término general sin ese subtítulo.",
+      "texto": "Terapias grupales en el sistema sanitario público comparte la orientación hacia la intervención profesional en salud mental. Su ámbito específico es la psicoterapia de grupo, mientras que Psicopatologia aborda el trabajo en consulta externa mediante casos clínicos, procedimientos diagnósticos y pautas de actuación ante urgencias.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412991338"
+        "isbn-9791370550295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d608c2cf13f0dd87",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8abb9f669535a8e2",
+  "origen": "chatgpt-web"
 }

@@ -1,30 +1,36 @@
 {
   "id": "isbn-9788410572614",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gran Turismo. El clásico de la conducción: XXIX (Videojuegos legendarios) trata el videojuego de conducción Gran Turismo. Su enfoque interesa a lectores que buscan conocer esta propuesta de conducción dentro del ocio digital. El título lo identifica como el n.º XXIX de Videojuegos legendarios.",
+      "texto": "Los seguidores del automovilismo virtual tienen aquí una retrospectiva sobre la búsqueda de realismo en Gran Turismo. El recorrido comienza con su aparición en la primera PlayStation y examina cómo las sucesivas entregas acercaron la experiencia automovilística a los jugadores.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gran Turismo. El clásico de la conducción: XXIX (Videojuegos legendarios) tiene 152 páginas y encuadernación en tapa dura. RBA Coleccionables publica esta edición en castellano, con fecha editorial de junio de 2026. El volumen conserva la identificación XXIX de la colección Videojuegos legendarios.",
+      "modulo": "contenido_y_uso",
+      "texto": "Las diferentes generaciones de consolas de Sony organizan parte del recorrido histórico por la franquicia. El programa GT Academy, las competiciones oficiales y los acuerdos con el sector automovilístico permiten comprender las conexiones establecidas entre la conducción virtual y el deporte real.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pokémon. El juego que creó una industria comparte la perspectiva empresarial sobre franquicias nacidas del entretenimiento digital. Gran Turismo. El clásico de la conducción particulariza ese enfoque mediante las relaciones comerciales y deportivas establecidas con el mundo del automóvil.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410571259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd3f1b03848909f1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c48654ca029e34a1",
+  "origen": "chatgpt-web"
 }

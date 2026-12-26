@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura dramática y en la producción teatral de Hugo Hiriart. Su carácter de antología permite abordar la lectura por obras, frente a quienes prefieren seguir una historia continua propia de la novela.",
+      "texto": "Para lectores de teatro mexicano que quieren redescubrir a Hugo Hiriart en un volumen de 600 páginas. Reúne piezas singulares donde la escena se vuelve juego, pensamiento y asombro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 600 páginas de literatura teatral en castellano. El formato permite señalar diálogos, marcar escenas y consultar diferentes partes de la antología durante sesiones de lectura o estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Intimidad, Simulacros, Camille y Casandra conviven con piezas sobre Clotario Demoniax, Capitán Nemo y El Rey Lear en la antología. Esa variedad muestra escritura diversa y universal de Hugo Hiriart para la escena.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bola negra y otras obras inacabadas reúne proyectos dramáticos de Federico García Lorca y su universo creativo. Habladme en entrando, de Tirso de Molina, es comedia cortesana del Siglo de Oro escrita en 1625.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388599255",
+        "isbn-9788498165050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc1efb8bb9f7ca74",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f707ce7f238357e",
+  "origen": "meta-web"
 }

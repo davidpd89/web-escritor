@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan misterio y suspense en formato de cómic. El título lo identifica como el n.º 12, por lo que se orienta hacia quienes siguen la colección antes que hacia quienes buscan su primera entrega.",
+      "texto": "El duodécimo tomo de Kakegurui interesa a lectores desde los 16 años que siguen las disputas por el Consejo de Estudiantes. La competición electoral entra en una fase donde unos pocos participantes acumulan los votos disponibles. Kirari Momobami organiza un enfrentamiento entre los principales candidatos, lo que exige conocer las rivalidades anteriores.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 256 páginas de narrativa gráfica en castellano. Su encuadernación flexible permite transportar el volumen con mayor comodidad que una cubierta rígida y conservarlo para futuras relecturas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las elecciones de la Academia se desarrollan mediante apuestas y compraventa de votos, con una edad recomendada desde los 16 años. Kirari Momobami reúne a los participantes que concentran mayor poder electoral para enfrentarlos. La tensión procede de la manipulación, la desigualdad entre competidores y las consecuencias de perder influencia dentro del centro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La compra de votos transforma las elecciones del Consejo de Estudiantes en una competición donde la acumulación de recursos determina quién puede seguir participando. Kirari Momobami convoca la Gran Reunión para enfrentar a quienes dominan el recuento. El conflicto examina cómo las reglas de un juego pueden favorecer la concentración del poder y eliminar rivales.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kakegurui Jugadores dementes núm. 09: 9 comparte autoría y colección con el volumen actual, pero presenta una numeración anterior. Kakegurui Twin: Jugadores dementes Núm. 12 también está firmado por Homura Kawamoto, aunque pertenece a una colección diferenciada por su título.",
+      "texto": "Kakegurui: Jugadores dementes núm. 08 presenta el comienzo de las elecciones y el papel de la neutralidad electoral. Kakegurui: Jugadores dementes núm. 11 desarrolla una fase marcada por las maniobras y las mentiras. El duodécimo tomo desplaza la atención hacia la compra de votos y la competición entre quienes han acumulado mayor influencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387885403",
-        "isbn-9791387885939",
-        "isbn-9791370520069",
-        "isbn-9791370520212"
+        "isbn-9791387885380",
+        "isbn-9791387885847",
+        "isbn-9791387885458",
+        "isbn-9791387885649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9382e2736238399",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "07e4a89172b33bc2",
+  "origen": "copilot-web"
 }

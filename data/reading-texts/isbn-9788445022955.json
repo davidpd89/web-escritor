@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos victorianos de fantasmas para Navidad está dirigido a lectores de relatos de terror y literatura sobrenatural clásica. Reúne historias de distintos autores, algunas anónimas y otras vinculadas a nombres conocidos, dentro de una tradición literaria asociada a las celebraciones navideñas victorianas.",
+      "texto": "El lector recomendado quiere fantasmas victorianos más allá de Dickens. Recopila por primera vez trece cuentos de periódicos y revistas navideñas, de autores como Conan Doyle y otros anónimos u olvidados, editados por Tara Moore.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los trece relatos en un volumen de 352 páginas, adecuado para conservar la colección en formato físico. Kindle ofrece una alternativa digital para leer las historias en dispositivos electrónicos, sin necesidad de transportar el libro.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 también reúne contenidos vinculados al terror, con una propuesta de historias de horror en formato de cómic. Cuentos victorianos de fantasmas para Navidad se diferencia por su formato literario y por recuperar trece relatos de la tradición sobrenatural victoriana, asociados a la temporada navideña.",
+      "modulo": "encaje_documentado",
+      "texto": "La tradición era imprimir historias de fantasmas en temporada navideña para leer en invierno junto a chimenea o velas. Son 352 páginas de gama amplia de autores, con traducción de Loredana Volpe, no una novela única.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuéntame un cuento espeluznante mezcla brujas, fantasmas sensibles y zombis bailarines con humor y terror amable. Cuentos victorianos va a tradición de revista navideña, con Conan Doyle y autores olvidados.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411406130"
+        "isbn-9786313075041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a4063a183e2e614",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f1ea452ed1517a05",
+  "origen": "meta-web"
 }

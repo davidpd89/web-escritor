@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía y de las aventuras con animales. El título lo identifica como el n.º 1, por lo que sirve para empezar la serie Magic Animals. No encaja con quien busque una novela larga para adultos o un libro sin elementos fantásticos.",
+      "texto": "Peques de 7 a 10 años empiezan Magic Animals 1 en valle de Blim, mitad niño mitad animal con amuleto. Susanna Isern despierta a Abi pájaro convertida en niña contra planes del mago Otto.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas resultan manejables para lectores infantiles y para leer en casa o en el colegio. En Kindle se lleva entero en el móvil o en la tableta. La elección depende de si se prefiere el ejemplar en papel o la lectura en pantalla.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Destino Infantil & Juvenil con capítulos breves, letra grande y lenguaje adaptado para primeros lectores. Ilustraciones a todo color de Carles Dalmau y páginas en formato cómic facilitan comprensión.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "128 páginas de 14 × 20 cm para 7 a 10 años, recomendada también de 6 a 8, mezclan narrativa y cómic. Es el 1 de 12, arranque breve para aprender a leer con serie larga.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie y autores con Magic Animals 2. La invasión de las ranas gigantes, también de Susanna Isern y Carles Dalmau. El primer volumen abre la serie y el segundo continúa con ranas gigantes, así que quien termine el primero puede seguir el orden con el segundo.",
+      "texto": "Magic Animals 2. La invasión de las ranas gigantes continúa niños, magia y animales en Blim. Magic Animals 3. La ardilla vampira sigue mitad niño mitad animal; este 1 presenta amuleto y a Otto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408271840"
+        "isbn-9788408271840",
+        "isbn-9788408275350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1437198f4e32fce",
+  "encargo": 2,
+  "fuente_hash": "72785331c480a765",
   "origen": "meta-web"
 }

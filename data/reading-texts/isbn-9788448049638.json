@@ -4,53 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi querida Lucía: Edición limitada a precio especial (Colección Especial) se dirige a lectores de misterio que buscan una novela de La Vecina Rubia. Sus 448 páginas corresponden a una lectura extensa dentro del género; no es una obra de consulta ni un libro de relatos breves.",
+      "texto": "Para lectores de thriller psicológico que siguen a una protagonista acorralada por cartas anónimas. Lucía Romasanta, astróloga, madre soltera y redactora del horóscopo más exitoso del país, recibe en el verano de 2002 un manuscrito que la hace responsable de una muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "A la primera carta le siguen otras más violentas, amenazadoras y personales, hasta entrar en las investigaciones de la Policía Judicial como Caso del horóscopo. La pregunta que sostiene la lectura es si Lucía pudo evitar esas muertes y cuánta presión soporta una madre en situación límite.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Mi querida Lucía: Edición limitada a precio especial (Colección Especial) se presenta como una edición de bolsillo de Booket. Consta de 448 páginas en castellano y está encuadernada en tapa blanda. Su denominación distingue esta edición limitada de otras presentaciones de la obra.",
+      "texto": "Lucía Romasanta y el Caso del horóscopo llegan a Booket en bolsillo como edición limitada de Colección Especial. Convive con tapa dura, Kindle y audiolibro para seguir las cartas amenazantes del verano de 2002 en el formato preferido.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 448 páginas de Mi querida Lucía: Edición limitada a precio especial (Colección Especial) en un ejemplar de bolsillo, transportable y fácil de guardar. El audiolibro ofrece la alternativa de escuchar la obra durante desplazamientos o actividades que no requieren atención visual.",
-      "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi querida Lucía: Edición limitada a precio especial (Colección Especial) puede compararse con El hombre ideal porque ambos títulos pertenecen a La Vecina Rubia. El primero está clasificado como misterio y cuenta con 448 páginas; del segundo se destaca la presencia de secretos que terminan por salir a la luz, un punto de comparación temático.",
+      "texto": "La chica del verano cierra la Saga Verano con amistad, madurez y etapas que se cierran entre Laux, Sara y Lucía. Mi querida Lucía cambia ese registro por novela negra: cartas manuscritas, amenazas crecientes, Policía Judicial y una astróloga convertida en centro del caso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448049591"
+        "isbn-9788448049201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48ea68fd339fceb3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "048cfcafdeb2da2f",
+  "origen": "meta-web"
 }

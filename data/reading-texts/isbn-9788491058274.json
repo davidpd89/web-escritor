@@ -4,52 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror y clásicos que quieran leer a Joseph Sheridan Le Fanu en una edición especial conmemorativa de Penguin Clásicos. Sus 128 páginas en castellano lo hacen asumible en pocas sesiones. No encaja con quien busque una novela larga ni con público infantil.",
+      "texto": "Aficionados al terror gótico que buscan el arquetipo del vampiro femenino encuentran aquí su clásico breve. Son 128 páginas de Joseph Sheridan Le Fanu, entre ficción gótica y lésbica según su clasificación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Terror misterioso y cuento de vampiros se cruzan con voces silenciadas y autoridad de la tradición cuestionada. La lectura es gótica y corta, apoyada en esa figura femenina que forjó un arquetipo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial conmemorativa la publica Penguin Clásicos en castellano como libro de bolsillo. Se distingue por ese sello y por reunir la obra en 128 páginas en tapa blanda.",
+      "texto": "Edición especial conmemorativa de Penguin Clásicos en libro de bolsillo, con 128 páginas. Se presenta como clásico del vampiro femenino, con citas de M.R. James y Kirkus Reviews en la cubierta editorial.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción entre los formatos disponibles es la tapa blanda de Penguin Clásicos, como libro de bolsillo. Con 128 páginas cabe mejor en bolso o mochila que una edición grande y se sostiene con una mano. Quien prefiera leer en móvil o escuchar no tiene Kindle ni audiolibro en esta ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Terrores ancestrales: Cuentos espeluznantes de la noche de los tiempos, donde también figura Joseph Sheridan Le Fanu entre varios autores. Frente a esa recopilación de cuentos, Carmilla (edición especial conmemorativa) se presenta como un único título breve.",
+      "texto": "Dracula (De George bess). Edición definitiva lleva al conde Drácula de Bram Stoker al cómic europeo. Carmilla se queda en cambio en novela gótica breve y en el arquetipo femenino del vampiro.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388412066"
+        "isbn-9788467983234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f615c25c713f13b8",
+  "encargo": 2,
+  "fuente_hash": "d32c54e631e859c6",
   "origen": "meta-web"
 }

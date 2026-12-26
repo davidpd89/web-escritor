@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Planeta Manga: Just Friends y prefiere la edición integral en un solo tomo. No es una novela en prosa, porque consta de 296 páginas y la editorial lo incluye en cómic y novela gráfica y novela juvenil.",
+      "texto": "Lectores de manga autoconclusivo tienen a Erika, adolescente solitaria apuntada por su madre a un campamento de verano. Ana Oncina reúne Just Friends con Neko GRL, Mangaka y Not a regular day en edición integral.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, 296 páginas de Planeta Cómic en castellano, Planeta Manga: Just Friends (Integral): 1 reúne la historia completa sin cambiar de volumen y con numeración seguida. La editorial lo edita así para lectura continua en papel y para quien prefiere integral a tomos sueltos.",
+      "modulo": "encaje_documentado",
+      "texto": "Erika esperaba dedicar el verano a sus gustos tranquila y choca con muchos adolescentes en el campamento. Es primer tomo manga original de Ana Oncina, con premio Plata del International MANGA Award.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeta Manga: Just Friends comparte manga de Ana Oncina sin el integral de historias cortas añadidas. Croqueta y Empanadilla 3 cambia Erika y campamento por pareja adulta de croqueta y empanadilla.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413426280",
+        "isbn-9788418809262",
+        "isbn-9788411404402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b456e04ed272d8f1",
+  "encargo": 2,
+  "fuente_hash": "57bd746b0e6248fc",
   "origen": "meta-web"
 }

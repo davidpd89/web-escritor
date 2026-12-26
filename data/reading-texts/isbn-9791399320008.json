@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de los cuentos protagonizados por animales y dinosaurios, especialmente durante la lectura compartida antes de dormir. Sus 28 páginas responden a un momento de lectura breve, más que a las preferencias de quienes buscan novelas infantiles extensas.",
+      "texto": "Entre los 2 y los 4 años, resulta especialmente apropiado para niños que se resisten a terminar de jugar cuando llega la noche. Hilario, un dinosaurio que se vuelve gruñón cuando tiene sueño, les ayuda a reconocer el cansancio mediante una situación divertida y cercana.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un cuento de 28 páginas que el niño puede manejar durante la lectura compartida antes de acostarse. La edición Kindle permite llevarlo en un dispositivo electrónico durante las vacaciones o las noches fuera de casa, sin necesidad de transportar el ejemplar impreso.",
+      "modulo": "como_se_utiliza",
+      "texto": "Durante la lectura, el adulto puede imitar las pisadas del dinosaurio y reducir progresivamente el volumen de la voz. Contar estrellas, cantar la nana y reproducir el ronquido de Hilario permite trasladar las actividades del cuento a la rutina nocturna.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 28 páginas ilustradas en color permiten dedicar un momento breve a la lectura antes de acostarse. Las escenas del dormitorio y del valle de helechos ocupan dobles páginas, mientras que la encuadernación flexible y las hojas de papel favorecen una lectura acompañada.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, el troll Pol y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 10 y Rosa, la dragona Ramona y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 11 comparten autor, personajes recurrentes y propósito de lectura nocturna. La diferencia entre los cuentos de David Valcárcel Crespo reside en la criatura que acompaña a los protagonistas: un dinosaurio, un troll o una dragona.",
+      "texto": "Rosa, sueños risueños y el gato Rosalino incorpora esta aventura del dinosaurio junto con otros cuentos protagonizados por criaturas fantásticas. El recopilatorio permite alternar distintas historias nocturnas, mientras que este volumen individual se concentra en la resistencia a dejar de jugar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399320015",
-        "isbn-9791399320022"
+        "isbn-9791399320046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f391b34a194cbfcd",
+  "encargo": 2,
+  "fuente_hash": "db2e4e87b199ac3c",
   "origen": "chatgpt-web"
 }

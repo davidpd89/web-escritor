@@ -1,28 +1,37 @@
 {
   "id": "isbn-9791388023583",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ciencia y en la historia del espacio, que quieran un libro de 288 páginas sobre ese ámbito. No encaja con quien busque una novela espacial o un manual técnico de astronomía.",
+      "texto": "La exploración espacial entendida desde la ciencia y la cultura interesa a aficionados a la astronomía y la historia. Las referencias a Galileo, Julio Verne y Space Invaders permiten seguir la evolución de las aspiraciones humanas de alcanzar otros lugares del cosmos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para conservar sus 288 páginas y para el regalo. Su encuadernación lo hace adecuado para la estantería y para la relectura, más que para llevarlo doblado en un bolsillo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Más de 500 ilustraciones, junto con fotografías y materiales de archivo, sostienen una historia visual de la exploración del espacio. Los manuscritos vinculados a John F. Kennedy y los documentos científicos muestran cómo las aspiraciones culturales y los avances tecnológicos fueron desarrollándose conjuntamente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cazadores de estrellas comparte la perspectiva histórica sobre la fascinación humana por el universo. Joanne Baker estudia nuestra relación con el cielo desde una dimensión global, mientras Diario espacial concede especial atención a los objetos, documentos y manifestaciones culturales vinculados a la exploración espacial.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430628452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e89f33ab546056f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "869d46091789deff",
+  "origen": "chatgpt-web"
 }

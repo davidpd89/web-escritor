@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela juvenil que buscan ciencia ficción con romance, que es como la incluye la editorial. Divergente 1 - Divergente (Best Seller | Ficción), de Veronica Roth, se mueve en ese cruce y no encaja con quien evita el romance juvenil o la distopía.",
+      "texto": "Arranque en bolsillo para lectores desde 14 años que empiezan la saga por Beatrice en el Chicago distópico. Elegir facción definirá amigos, creencias y lealtades para siempre en 464 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Cinco facciones con valores opuestos obligan a Beatrice a separarse de su familia en Abnegación. Como Tris, oculta un secreto peligroso; la recomendación es a partir de 14 años.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ser quien realmente es choca con quedarse donde nació, y esa elección sorprende a todos. La novela convierte una ceremonia de pertenencia en riesgo personal permanente.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Divergente 1 - Divergente (Best Seller | Ficción) circula en tapa blanda, en libro de bolsillo de Penguin Bolsillo, con 464 páginas. Ese acabado pesa poco, cabe en la mochila y aguanta el uso diario y el subrayado mejor que una edición solo digital.",
-      "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Divergente 2 - Insurgente (Best Seller | Ficción), de Veronica Roth, este primer volumen presenta el mundo, mientras el segundo continúa la trama ya establecida. Frente a Divergente (estuche con: Divergente | Insurgente | Leal | Cuatro) (Best Seller | Ficción), de Veronica Roth, la diferencia es de alcance: uno es solo Divergente 1 - Divergente (Best Seller | Ficción), el otro reúne los cuatro títulos de la saga.",
+      "texto": "Divergente 2 - Insurgente continúa con una elección convertida en sacrificio, para quien ya leyó este arranque. Divergente 1 - Divergente presenta en cambio las cinco facciones y el secreto de Tris desde el principio.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791388147944",
         "isbn-9791388147999",
-        "isbn-9791388147920",
-        "isbn-9788427257757",
-        "isbn-9791388147944"
+        "isbn-9791388147920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "843f53d3add1af7c",
+  "encargo": 2,
+  "fuente_hash": "0f4dd4228fdaa7ab",
   "origen": "meta-web"
 }

@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brujas que se cartean dan nombre al álbum ilustrado infantil de Annie Atkins. Editorial Luis Vives lo incluye en Álbumes ilustrados y lo clasifica para público infantil, con fecha editorial del 2026-10-15. La combinación de brujas, cartas y álbum ilustrado define su propuesta frente a un cuento narrado sin ese marco epistolar.",
+      "texto": "Niños de 4 años que disfrutan con brujas sin susto conocen a cinco brujas y magos de distintos rincones. Se preparan para La Gran Convención de Brujería e interrumpen sortilegios para ayudar a niños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cartas de las brujas (Álbumes ilustrados), de Annie Atkins, consta en tapa dura con Editorial Luis Vives. Son 48 páginas en castellano, con fecha editorial del 2026-10-15 e ISBN 9788414073407. No aparece Kindle ni audiolibro para este álbum ilustrado.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 4 años indicados encajan con un álbum de 48 páginas en tapa dura, traducido por Xesús Fraga. Un perro herido, una cometa atrapada y un peluche perdido dan episodios cortos para leer por partes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sofía, la ratona bruja se gradúa en la Escuela Internacional de Brujas. Cartas de las brujas reúne a cinco personajes adultos camino de una convención, más ocupados en cometas y peluches que en sortilegios.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788414073254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f961d08fe016ef1",
+  "encargo": 2,
+  "fuente_hash": "a030498b1aa4315f",
   "origen": "meta-web"
 }

@@ -4,44 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una traición mística: Antología de relatos (Narrativa) encaja con quien busca relatos de Alejandra Pizarnik en 256 páginas. Interesa a lectores de narrativa contemporánea, no a quien espere guía práctica o novela juvenil de aventuras.",
+      "texto": "Los relatos de Alejandra Pizarnik interesan a quienes buscan una narrativa que desdibuja los límites entre cuento y poema. La antología reúne textos en prosa donde aparecen la ironía, el absurdo y las preguntas sobre el lenguaje. Su estructura fragmentaria permite acercarse a una faceta de la autora distinta de sus poemarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Una traición mística: Antología de relatos (Narrativa), de Alejandra Pizarnik, está en tapa blanda con 256 páginas en castellano, edición de Lumen de 2024. Ese tamaño de 256 páginas cabe en mochila y se lee en dos tardes, sin añadir peso de tapa dura. La edición blanda facilita abrir y cerrar para antología de relatos.",
+      "modulo": "encaje_documentado",
+      "texto": "La escritura de Pizarnik convierte situaciones narrativas en experimentos con el ritmo, la identidad y el significado de las palabras. Sus relatos mezclan humor burlesco, imágenes desconcertantes y reflexiones sobre la muerte y la locura. La separación entre poesía, teatro y narración pierde importancia ante una voz que utiliza recursos de los tres géneros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Luna Miguel se encarga de la selección editorial y firma un prólogo dedicado a la relación entre la prosa y la poesía de Pizarnik. Gabriela Borrelli Azara aporta un epílogo que examina el carácter interior y enigmático de su escritura. Ambos textos acompañan una antología centrada en la producción narrativa de la autora.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo queda en casa: Cuentos escogidos (Narrativa), de Alejandra Pizarnik, comparte autora y familia de relatos con Una traición mística: Antología de relatos (Narrativa). Todo queda en casa ofrece cuentos escogidos y Una traición mística propone antología de relatos, con distinto recorte dentro del mismo catálogo.",
+      "texto": "Poesía completa permite leer de forma extensa la vertiente lírica de Pizarnik, cuyos procedimientos también aparecen en Una traición mística. En esta noche, en este mundo ofrece una selección poética más delimitada, mientras la antología de relatos incorpora humor, escenas narrativas y juegos con los límites de los géneros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426426253"
+        "isbn-9788426424693",
+        "isbn-9788439733423"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7534d8ae1c98638c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a5153917a0d8d1e1",
+  "origen": "copilot-web"
 }

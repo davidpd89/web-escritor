@@ -1,50 +1,51 @@
 {
   "id": "isbn-9788410557611",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil y juvenil que buscan un álbum breve de Fran Pintadera. No encaja con quien necesita una novela larga, porque consta de 14 páginas en tapa dura editada por Ediciones SM.",
+      "texto": "De 3 a 5 años, niños que se resisten a la ducha siguen a Antón Piñón escapando todo el día de su abuela. Fran Pintadera convierte agua con jabón, que a él no le gusta nada, en persecución reconocible en casa. El atractivo no es solo huir: el libro suma sonidos para oír mientras se lee.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Antón Piñón huye del jabón, de Fran Pintadera, solo está en Tapa dura, con 14 páginas en castellano de Ediciones SM. Con tan pocas páginas, la tapa dura permite abrirlo plano para lectura compartida y soporta el manejo repetido.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se usa como libro interactivo: al seguir la huida de Antón frente a su abuela se oyen diferentes sonidos que marcan la diversión. Catorce páginas en tapa dura invitan a repetir la persecución y anticipar cada momento de la ducha evitada. Funciona mejor leído en voz alta, dejando que el niño reaccione a cada sonido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 3 a 5 años, catorce páginas en tapa dura de 21 por 22 cm hacen una lectura muy breve y repetible. El tamaño cuadrado y el grosor de 1,5 cm acompañan un objeto interactivo con sonidos, pensado para manos pequeñas. La huida de Antón y su abuela se concentra sin subtramas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El pulpo asesino (Universo Espanto #2) comparte autor, Fran Pintadera, y el ámbito infantil y juvenil, con distinta extensión y serie. Frente a Terrible monstruo enorme (LIBRE ALBEDRIO), ambos son álbumes del mismo autor para público infantil, pero Antón Piñón huye del jabón suma 14 páginas y pertenece a otra colección de Ediciones SM.",
+      "texto": "Terrible monstruo enorme hace temblar la ciudad cada noche buscando a alguien. Peludópolis, 2 trae oso espantoso en dos historias reversibles, frente a sonidos y ducha evitada por Antón.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387614218",
         "isbn-9791399056877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb9ec8407954b2f6",
+  "encargo": 2,
+  "fuente_hash": "85def3043e3f508d",
   "origen": "meta-web"
 }

@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "84 páginas bastan para el humor de En el tiempo de las calabazas, de Aurora Losa. La brevedad y las calabazas del título marcan una lectura corta, alejada de una novela larga de narrativa contemporánea.",
+      "texto": "Para quien disfruta humor rural con realismo mágico en novela breve de 84 páginas. Dámaso González, médico recién licenciado, se instala en Castrillo de Pelogordo tras oír que un vecino perdió la cabeza entre melones y sigue vivo.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Diagnosticar al vecino vivito resulta menos difícil que lidiar con alcalde, mozos y mozas, solterona beata y alguacil. La comarca de La Calva retrata mundo rural en desaparición con ternura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maclein y Parker, Editorial deja En el tiempo de las calabazas en un único formato, tapa blanda, con 84 páginas. Quien busque la obra de Aurora Losa en Kindle o audiolibro no encontrará esas opciones entre los formatos recogidos.",
-      "evidencias": [
-        "edicion",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "50 sombras de Luisi (Biblioteca Ángel Sanchidrián), de Ángel Sanchidrián, se apoya en un personaje nombrado, Luisi, frente a las calabazas del título de Aurora Losa. American rancio (El asesino de las Holy Cards), de Julio Muñoz Gijón, incorpora un asesino en su subtítulo.",
+      "texto": "Astérix y los normandos pone a normandos a aprender a tener miedo en aldea gala. En el tiempo de las calabazas pone a un médico ante cabeza caída en melonar y pueblo de Castrillo de Pelogordo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445019191",
-        "isbn-9788419188816"
+        "isbn-9788469646472",
+        "isbn-9788469646571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1ffd4e27aa70f57",
+  "encargo": 2,
+  "fuente_hash": "0d57867ebbf347a1",
   "origen": "meta-web"
 }

@@ -1,32 +1,48 @@
 {
   "id": "isbn-9791388391392",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres de Tres, firmado por L. Rozas, encaja con lectores que buscan una lectura breve de 168 páginas bajo el sello de Editorial Cuadranta. Su propuesta mezcla el registro de misterio y thriller con las etiquetas de novela juvenil y poesía que señala la editorial. Resulta adecuado para quien prefiere una extensión contenida frente a novelas extensas.",
+      "texto": "Se recomienda a lectoras y lectores a partir de 16 años de thriller con bosques y leyendas gallegas. L. Rozas pone al inspector Olmo ante tres cuerpos y una simbología extraña en 168 páginas. La niebla difumina lo real y lo oculto.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 16 años, en un thriller de 168 páginas. Hay tres cadáveres envueltos en niebla como macabra ofrenda y crimen con simbología. La frontera entre lo real y lo oculto se difumina en Galicia.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Cuadranta edita Tres de Tres en tapa blanda con 168 páginas y fecha de publicación 2026-11-04. No figuran alternativas digitales ni en audio dentro de los formatos disponibles. La edición en castellano mantiene un formato compacto de bolsillo o rústica estándar.",
+      "modulo": "encaje_documentado",
+      "texto": "Olmo descubre que los tres cadáveres son piezas tardías de un rompecabezas anterior a sus muertes. En una Galicia de bosques y antiguas leyendas debe impedir que un ciclo llegue a su fin. Los secretos esperan en lugar de desaparecer.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Infamia, de Ledicia Costas, se presenta como thriller psicológico literario. Tres de Tres sitúa el crimen en Galicia, entre niebla, bosques y antiguas leyendas. El inspector Olmo sigue una simbología que empezó antes de las muertes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423371303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ce5328f335b744c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "22dda8936bf05c88",
+  "origen": "meta-web"
 }

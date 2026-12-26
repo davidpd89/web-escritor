@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan aprender a desarrollar agentes de inteligencia artificial con Claude Code constituyen el público de este manual. Eden Marco centra la materia en la creación de agentes mediante una herramienta informática concreta.",
+      "texto": "Desarrolladores que ya usan IA para generar código y quieren agentes que comprendan el proyecto tienen 376 páginas de Eden Marco. El salto va de prompts aislados a flujos profesionales reutilizables en terminal e IDE.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 376 páginas de Desarrollo de agentes de IA con Claude Code (INFORMATICA) se reúnen en un único formato comercializado: tapa blanda. Marcombo publica este manual técnico de Eden Marco en castellano, dentro de su oferta editorial de informática, en octubre de 2026.",
+      "modulo": "contenido_y_uso",
+      "texto": "Comandos slash, hooks, memoria persistente, MCP, skills y subagentes se aplican en un proyecto real con Next.js. Sirve para diseñar sistemas multiagente con delegación jerárquica y ejecución paralela sin perder control.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "categorias",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agentes de IA bajo control comparte con el manual de Eden Marco el interés por los agentes inteligentes, aunque plantea su control en lugar de su desarrollo con Claude Code. CriterIA: Piense antes de pedirle a la IA (INFORMATICA) desplaza la atención hacia el criterio del usuario al interactuar con la inteligencia artificial.",
+      "texto": "Agentes de IA en acción. Segunda Edición enseña a diseñar, implementar y evaluar agentes con LLM, MCP y A2A en general. Desarrollo de agentes de IA con Claude Code se ata en cambio a esa plataforma y a Next.js.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788426743251",
-        "isbn-9788426742483"
+        "isbn-9788441553132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f5c14972272093",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fb882c28167fac4c",
+  "origen": "meta-web"
 }

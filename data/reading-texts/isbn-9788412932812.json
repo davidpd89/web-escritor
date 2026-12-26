@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vertiente gallega de la poesía de Federico García Lorca constituye el interés específico de Seis poemas galegos (Biblioteca Lorca). Ya Lo Dijo Casimiro Parker dedica a este conjunto poético un volumen independiente de 78 páginas.",
+      "texto": "Los interesados en la literatura gallega y en la diversidad lingüística de la poesía española encontrarán aquí seis composiciones de Lorca. Escritas principalmente entre 1934 y 1935, permiten conocer una faceta creativa relacionada con sus viajes a Galicia y su contacto con la cultura popular gallega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La relación del poeta con la tradición literaria y musical gallega proporciona el contexto de estas composiciones. Los músicos vinculados a la Residencia de Estudiantes contribuyeron a ese acercamiento cultural, que desembocó en una experiencia de escritura en gallego.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las composiciones se presentan en cuatro lenguas: gallego, castellano, catalán y euskera, con traducciones de Rosalía Fernández Rial, Izaskun Gracia Quintana y Marçal Font. También se reproducen dibujos realizados por Lorca para El Tabernáculo, de Ricardo Molinari, publicado en 1934.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sonetos del amor oscuro (Biblioteca Lorca) comparte el planteamiento de publicar por separado conjuntos poéticos concretos de Federico García Lorca, aunque su eje es el soneto amoroso. Federico García Lorca para niños y jóvenes: 3 (Biblioteca Alba y Mayo, Poesía) se distingue por su orientación hacia lectores infantiles y juveniles, en lugar de centrarse específicamente en los poemas gallegos.",
+      "texto": "Mi primer libro de poemas reúne composiciones de Lorca, Juan Ramón Jiménez y Rafael Alberti en una propuesta de iniciación infantil a la poesía. Seis poemas galegos permite continuar el acercamiento al verso lorquiano mediante una selección vinculada a la cultura gallega y presentada en cuatro lenguas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412932836",
-        "isbn-9788479607135"
+        "isbn-9788420689616",
+        "isbn-9788420777634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fcfb7a89c7e74ef",
+  "encargo": 2,
+  "fuente_hash": "e503385816c2189e",
   "origen": "chatgpt-web"
 }

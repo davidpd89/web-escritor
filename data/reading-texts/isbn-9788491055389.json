@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Funciona para lectores aficionados al misterio clásico y a las tramas detectivescas de extensión contenida; no convence a quienes buscan novelas extensas o ciencia ficción. Sus 208 páginas admiten una lectura seguida.",
+      "texto": "Para lectores que prefieren a Holmes en páramos, maldición familiar y amenaza animal antes que en salones urbanos. Charles Baskerville muere en circunstancias extrañas y un perro diabólico acecha al nuevo heredero en Dartmoor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Corresponde a la edición especial en tapa dura dentro de Ediciones Conmemorativas, publicada por Penguin Clásicos el 2023-05-18. Reúne 208 páginas en castellano con presentación pensada para biblioteca.",
+      "texto": "Edición especial en tapa dura de Penguin Clásicos, de 208 páginas, dentro de Ediciones Conmemorativas. Su brevedad frente a estuches del canon la hace pieza suelta para una aventura popular concreta en Dartmoor. También está en Kindle y audiolibro, pero esta presentación apunta a conservar el volumen en estantería.",
       "evidencias": [
         "titulo",
         "edicion",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sabueso de los Baskerville cuenta el mismo hallazgo en sendero de Dartmoor en otra colección clásica. Las aventuras de Sherlock Holmes cambia páramo por relatos breves ilustrados por Paget; aquí superstición y demostración chocan.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370310059",
+        "isbn-9788491057765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08d008cfe671fea3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1b02d7480129e6f7",
+  "origen": "meta-web"
 }

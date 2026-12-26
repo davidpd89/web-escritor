@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kohei Horikoshi firma el tomo 37 de My Hero Academia para Planeta Cómic, dentro del manga shōnen. Sus 200 páginas se clasifican como cómic y novela gráfica, con fantasía y ciencia ficción para público infantil y juvenil.",
+      "texto": "Para seguidores avanzados de My Hero Academia que llegan al tomo 37 por Shigaraki. Dynamight, Deku y Edgeshot aparecen en plena batalla, sin presentación para recién llegados.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un volumen de combate continuo, con héroes que caen, resisten y se relevan frente a Shigaraki. La llegada de Deku y el esfuerzo de Edgeshot solo pesan si se conoce el momento anterior de la serie.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Shonen Starter Set My Hero Academia nº 1+2+3 (Manga Shonen) reúne el arranque de la serie de Kohei Horikoshi, frente a este tomo identificado como n.º 37. Dragon Ball Color Origen nº 2/8 (Manga Shonen), de Akira Toriyama, comparte el shōnen pero cambia de serie y de autor.",
+      "texto": "Shonen Starter Set My Hero Academia nº 1+2+3 sirve para empezar con los tres primeros tomos y tres postales. Este tomo 37 ya está en la batalla contra Shigaraki, con Deku y Dynamight en primer plano.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788411610308",
         "isbn-9791388102493",
-        "isbn-9791388100284",
-        "isbn-9788416889884"
+        "isbn-9791388100284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66955c1b657f7a96",
+  "encargo": 2,
+  "fuente_hash": "c9b8d6ba7facccdc",
   "origen": "meta-web"
 }

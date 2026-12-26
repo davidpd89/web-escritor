@@ -4,16 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marco Barretta dibuja a un Drácula rechoncho, de aire bonachón, entre niebla, arañas y murciélagos. El cómic suma 96 páginas y cierra con una página de datos sobre Bram Stoker y Vlad III.",
+      "texto": "A partir de 8 años, conviene a lectores que quieren asomarse al castillo gótico sin pesadillas. Marco Barretta rebaja la amenaza con un conde de porte redondo y cierre documental.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 96 páginas en rústica ligera (240 g) y 20.5 cm de alto, se lee de tirón en una tarde. A partir de 8 años equilibra niebla y telarañas con una ficha final sobre Bram Stoker y Vlad III.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frankenstein: ¡De miedo! Los clásicos a nuestra manera (Cómic. Clásicos de miedo), de Marco Barretta, comparte colección y planteamiento de clásico adaptado. Aquí el monstruo del laboratorio se cambia por el castillo de Drácula y la página final sobre Bram Stoker y Vlad III.",
+      "texto": "A diferencia de Dracula, de trazo denso y atmósfera adulta, esta versión desarma el espanto para aula o casa. Con Frankenstein comparte humor y apéndice histórico, pero cambia el taller eléctrico por el feudo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a286ee2ac9fedc67",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4fc3443008801d6c",
+  "origen": "gemini-web"
 }

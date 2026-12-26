@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Concebido para alumnos y técnicos que preparan o aplican el programa IFCD012PO centrado en minería de datos. José Antonio Castillo Romero y Elsa Rubio Duce articulan Data mining: principios y aplicaciones. IFCD012PO en 370 páginas para IC Editorial.",
+      "texto": "Data mining enseña a organizar proyectos de extracción de conocimiento mediante la metodología CRISP-DM. Está pensado para estudiantes y profesionales que necesitan comprender las fases del análisis de datos. José Antonio Castillo Romero y Elsa Rubio Duce explican los problemas descriptivos y predictivos y las técnicas utilizadas para resolverlos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "IC Editorial publica Data mining: principios y aplicaciones. IFCD012PO en tapa blanda, en castellano y con 370 páginas. La edición registrada el 2026-10-05 figura únicamente en este formato impreso.",
+      "modulo": "contenido_y_uso",
+      "texto": "El manual Data mining desarrolla el proceso KDD y las fases de trabajo definidas por CRISP-DM. Incluye fundamentos de bases de datos orientadas a decisiones y métodos para abordar problemas descriptivos y predictivos. Sirve para identificar técnicas adecuadas y organizar un proyecto desde la preparación de datos hasta la extracción de conocimiento.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Inteligencia artificial en el marketing digital, de Elsa Rubio Duce, pero aquí el temario responde al código IFCD012PO y a los principios de minería de datos. Frente a Organización de caterings y eventos-HOTR0040, de Elsa Rubio Duce, cambia por completo el ámbito operativo hacia el tratamiento de datos.",
+      "texto": "SSC_A_3104_02. Realización de operaciones de limpieza de mobiliario y de objetos y Data mining son materiales de formación técnica orientados a aplicar procedimientos. El primero enseña a reconocer materiales y superficies para seleccionar métodos de limpieza; el segundo explica cómo elegir técnicas de análisis de datos. Ambos relacionan la identificación de un problema con un procedimiento de trabajo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411354653",
-        "isbn-9791388586057"
+        "isbn-9791370273897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0841c609f45b19e4",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "049475abc58174e6",
+  "origen": "copilot-web"
 }

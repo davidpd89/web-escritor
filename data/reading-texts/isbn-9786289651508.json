@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "92 páginas de poesía selecta de Hernán Urbina Joiro publica Ediciones Voces del Mar. Amazon la ubica en Poesía Del Caribe y América Latina, sin acotar un periodo de años.",
+      "texto": "Selección personal para lectores que quieran entrar en Hernán Urbina Joiro sin leer ciento ochenta piezas. Reúne cincuenta y dos poemas desde 1974 en 92 páginas, tras más de cincuenta años de actividad. Veinticinco van en versión original completa.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
         "autores",
-        "editorial",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Veintisiete poemas aparecen en fragmentos no incluidos en grabaciones publicadas desde 1983. La selección procede del catálogo recogido en 2020 en Canciones para el camino, poesía escogida 1974-2019. El criterio declarado es reunir versos más personales.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canciones tempranas: Poesía 1974-1982 (Poemarios de Hernán Urbina Joiro) se ciñe a esos años iniciales. Poesía selecta reúne una selección de 92 páginas sin rango cronológico en su nombre.",
+      "texto": "Poesía escogida 1974-2019 reúne ciento ochenta y cuatro poemas de siete poemarios. Canciones tempranas se limita a 1974-1982 y a un niño de nueve años registrando su pueblo. Aquí cincuenta y dos piezas mezclan originales y fragmentos no grabados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786289666700",
         "isbn-9786289802719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61e0298b3ee6bee0",
+  "encargo": 2,
+  "fuente_hash": "03282364fbee8a90",
   "origen": "meta-web"
 }

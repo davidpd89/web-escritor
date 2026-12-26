@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El procés, de Gabriel Albendea, es una tragicomedia teatral que satiriza el intento de independencia de Cataluña. La obra utiliza personajes con nombres deformados, como Pokimón, Porras y Ronqueras, para representar a figuras relacionadas con aquellos acontecimientos. Su contenido político y su tratamiento sarcástico corresponden a una lectura adulta.",
+      "texto": "Lo disfrutarán lectores de sátira política en verso sobre frustrado intento independentista catalán y Desconexión. Gabriel Albendea camufla personajes reales como Pokimón, Porras, Ronqueras, Kull y Kurull en 104 páginas. Música acompaña casi todos los actos hasta Coro de los esclavos de Verdi.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El procés se publica en tapa blanda bajo el sello de Eride Ediciones. El texto teatral de Gabriel Albendea tiene 104 páginas en castellano y corresponde al ISBN 9791388302381. La edición está fechada el 10 de noviembre de 2026 y contiene una tragicomedia escrita en verso.",
+      "modulo": "encaje_documentado",
+      "texto": "Tragicomedia sarcástica juega a quién es quién con protagonistas de intentona golpista camuflados. Verso hilarante se vuelve poético junto a música y final apoteósico verdiano. Diversión y reflexión se dirigen contra censura encubierta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así que pasen cinco años aplaza amor y vida entre sueños, máscaras y muertos de Lorca. Seis personajes en busca de autor cambió teatro del siglo XX según su presentación. El procés, en cambio, satiriza Desconexión catalana en verso musical.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410909571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d32d312bedbed03",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "12afb012eb327aba",
+  "origen": "meta-web"
 }

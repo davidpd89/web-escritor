@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía interesados en una antología de poetas de una revista, como anuncia el título. No encaja con quien busca una novela o un solo autor, porque figura como obra de Varios autores.",
+      "texto": "Lectores de poesía actual pueden conocer a nueve poetas reunidos en Logroño en torno al fanzine Lares. La mayoría nació en el siglo XXI, en España, Rumanía, Polonia o Rusia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Los Aciertos, ligera para leer poesía en sesiones sueltas y volver a un poema concreto. Sus 176 páginas se manejan bien en casa, en transporte o en una lectura compartida, sin el peso de una cubierta rígida. No consta en pantalla, así que marcar páginas y anotar se hace en el ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "Realismo sucio y barroco contorsionista conviven con endecasílabos, versículos, poema en prosa y soneto. Cada autor seleccionó sus propios poemas, entre voces que se camuflan, se disfrazan o se confiesan.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Archipiélago 1927 mira hacia atrás, a las vanguardias poéticas de 1920-1936 y la generación del 27. Lugar reúne en cambio a poetas vivos y jóvenes vinculados a Lares, con estéticas muy dispares entre sí.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437650685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbba3c119372f60a",
+  "encargo": 2,
+  "fuente_hash": "207c265ccb93d35e",
   "origen": "meta-web"
 }

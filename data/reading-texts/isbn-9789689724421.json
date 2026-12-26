@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Ingeniería Militar en la Historia de México, de José Pérez Naranjo, se centra en el recorrido histórico de la ingeniería militar en México. Sus 150 páginas permiten seguir el tema en un volumen breve editado por Editorial Transdigital.",
+      "texto": "La historia técnica de México interesa a estudiantes, ingenieros y aficionados al estudio de las infraestructuras. Con una edad recomendada de 5 a 17 años, el volumen ofrece un recorrido accesible que relaciona los conocimientos de ingeniería con la transformación del territorio mexicano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Transdigital ofrece La Ingeniería Militar en la Historia de México en tapa blanda, con 150 páginas, y en formato Kindle. La edición impresa con ISBN 9789689724421 fija la paginación de referencia, mientras que Kindle aporta la alternativa digital del mismo título.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las construcciones hidráulicas de Mesoamérica y las infraestructuras tecnológicas del siglo XXI delimitan el recorrido histórico. Sus ocho capítulos examinan la aportación de la ingeniería durante etapas como la Nueva España, el Porfiriato y la Revolución, atendiendo a las necesidades de defensa y desarrollo material.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve Relato de la Historia de México ofrece un contexto general para comprender las transformaciones nacionales que estudia José Pérez Naranjo. Ambas lecturas recorren diferentes etapas históricas del país, aunque La Ingeniería Militar en la Historia de México las interpreta a través de las obras públicas, las comunicaciones y los conocimientos técnicos.",
+      "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076392867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a43a3a85e0dd49d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "47656a4ae3062be6",
+  "origen": "chatgpt-web"
 }

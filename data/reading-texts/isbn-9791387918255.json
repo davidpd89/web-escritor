@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen Star Wars y disfrutan de los cómics de aventuras y ciencia ficción en tomos extensos. Sus 880 páginas piden una lectura por entregas, así que no encaja con quien busca una historia corta o una primera aproximación breve a la saga.",
+      "texto": "Para fans de Star Wars que quieren leer los cómics Marvel desde 1977 en un solo ómnibus. Sus 880 páginas van de Una Nueva Esperanza a El Imperio Contraataca. Luke Skywalker, Leia, Han Solo y Chewbacca ocupan también el hueco entre películas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 880 páginas se conservan mejor para la relectura y para tener el tomo en la estantería. En Kindle se lleva entero en el móvil y permite leerlo por partes sin cargar con el volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Cápsula editorial con adaptación fílmica y aventuras intermedias de Rebeldes, piratas y cazarrecompensas. Crimson Jack, Beilert Valance y un Jabba el Hut con una sola t muestran una galaxia aún en formación. La sobrecubierta desplegable revela el póster original.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo con Star Wars Thrawn nº 01 (manga): 1 (Manga Shonen), de Varios autores, aunque este se centra en el origen de un militar temido de la galaxia. Frente a ese enfoque en un solo personaje, Star Wars Clásicos Marvel USA nº 01 (Star Wars: Cómics Tomo Marvel) reúne material clásico de Varios autores en un tomo de 880 páginas.",
+      "texto": "Star Wars: Las crónicas Jedi nº 01 retrocede cinco mil años antes de Luke Skywalker, con una República en flor. Clásicos Marvel USA nº 01 se pega a las dos primeras películas y a sus protagonistas. Origen legendario frente a arranque histórico del cómic.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388103216",
+        "isbn-9791388545917",
         "isbn-9791388102349",
-        "isbn-9791388103506",
-        "isbn-9791388545917"
+        "isbn-9791388103506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc2fb049fd926d42",
+  "encargo": 2,
+  "fuente_hash": "d1c4687bee1d1730",
   "origen": "meta-web"
 }

@@ -4,22 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antaeus busca venganza contra la familia de Cassie y la lleva a una remota villa griega en 160 páginas de Louise Fuller. Empresa en disputa, resentimiento y atracción sostienen este romance de Harlequin Ibérica.",
+      "texto": "Cassie y Antaeus ofrecen una historia para aficionados a los romances de rivalidad empresarial y atracción conflictiva. La disputa por una compañía introduce intereses económicos en la relación sentimental. Con 160 páginas, desarrolla este enfrentamiento dentro de una novela breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una villa griega apartada concentra el enfrentamiento entre dos personas unidas por una deuda familiar que ninguna contrajo directamente. La convivencia modifica la percepción que tienen el uno del otro y convierte el propósito inicial de venganza en un dilema entre resentimiento y deseo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre el deseo y la culpa: 3256 (Bianca), de Lorraine Hall, comparte colección Bianca y deseo prohibido con un jefe. Mi venganza eres tú: 3261 (Bianca) cambia ese vínculo por Antaeus, Cassie y una villa griega.",
+      "texto": "Entre el deseo y la culpa presenta una atracción condicionada por la jerarquía profesional, un conflicto cercano al de Mi venganza eres tú. La diferencia está en el origen del impedimento sentimental: el primero nace del vínculo laboral con un superior y el segundo de una represalia que amenaza una empresa.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370174583"
@@ -28,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e156e1608b19a08b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1d4dcae2cacdb28c",
+  "origen": "chatgpt-web"
 }

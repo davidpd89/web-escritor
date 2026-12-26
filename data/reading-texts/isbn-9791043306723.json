@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue Wistoria. Wand & Sword, 9 (Shônen - Wistoria) y quiere continuar la serie de Omori Fujino en orden. No encaja con quien busque empezar desde cero, porque el título lo identifica como el n.º 9.",
+      "texto": "La novena entrega de Wistoria interesa a lectores desde los 12 años que siguen el objetivo de Will Serfort de llegar a Alfaria. Tras superar las pruebas de la Academia de Magia, consigue entrar en la Torre. Su falta de poderes mágicos y su dominio de la espada condicionan los obstáculos que deberá afrontar antes del reencuentro.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato que protege bien sus 192 páginas en la estantería y en la relectura. Quien prefiera leer en el móvil o escuchar la historia tendrá que esperar a otra edición, porque no hay Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El acceso de Will a la Torre continúa una aventura fantástica recomendada desde los 12 años. La descripción anuncia obstáculos peligrosos después de las pruebas de la Academia de Magia, sin detallar escenas de violencia explícita. El conflicto combina enfrentamientos y el deseo de reunirse con Alfaria, una amiga de la infancia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Will Serfort supera las pruebas finales de la Academia de Magia y obtiene acceso a la Torre. Su propósito es encontrarse con Alfaria, pero el recorrido presenta nuevas dificultades. La historia combina la desventaja de un aspirante sin poderes mágicos con su habilidad para combatir mediante la espada y su motivación personal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Pack Wistoria: volumen 1 y 2 (Shônen - Wistoria), también de Omori Fujino, este volumen continúa la historia en un punto avanzado en lugar de presentar a los personajes. Frente a Wistoria. Wand and Sword, 12 (Shônen - Wistoria), del mismo autor, queda antes en la serie y sirve para seguir el hilo sin saltos.",
+      "texto": "Wistoria. Wand & Sword, 10 continúa después del acceso de Will a la Torre y presenta sus conflictos con magos privilegiados. El noveno tomo se concentra en superar los obstáculos que lo separan de Alfaria. Pack Wistoria: volumen 1 y 2 reúne el comienzo de la historia, cuando se establece la particularidad de un aspirante a mago sin poderes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791043306914",
-        "isbn-9791043309632"
+        "isbn-9791043309854",
+        "isbn-9791043306914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9cdb5ccc001fd92",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "683d800266fd3e36",
+  "origen": "copilot-web"
 }

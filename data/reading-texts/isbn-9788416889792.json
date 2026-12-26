@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y novela gráfica que buscan aventuras y fantasía. Quien busque una novela sin dibujos o una lectura para adultos encontrará aquí otro formato.",
+      "texto": "Punto de entrada para lectores juveniles que quieren empezar Dragon Ball desde el principio y a color. Goku vive solo en el bosque tras morir su abuelo hasta que Bulma lo convence de buscar las siete esferas que conceden un deseo.",
       "evidencias": [
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Planeta Cómic de Dragon Ball Color Origen y Red Ribbon nº 01/08 (Manga Shonen) - Español, de Akira Toriyama. Sus 248 páginas forman un tomo grueso pero flexible, más fácil de llevar que una tapa dura y cómodo para leer en casa o en trayectos. A cambio, las esquinas y el lomo se resienten más si se va a releer o a completar la serie en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Origen clásico de aventura: un chico de fuerza prodigiosa, una buscadora decidida y un objeto mágico dividido en siete piezas. El tono es de descubrimiento y viaje, antes de que la serie crezca en combates.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Dragon Ball Color Origen nº 2/8 (Manga Shonen) por compartir autor, Akira Toriyama, y serie. Se diferencia porque el título lo identifica como el n.º 01/08 frente al n.º 2/8 del otro volumen.",
+      "texto": "Dragon Ball Color Origen nº 2/8 sigue la misma búsqueda con Oolong y un pueblo atemorizado por conejos, así que es la continuación natural. Dragon Ball Super nº 01, en cambio, recoge el regreso posterior de la serie, pensado para quien ya conoce a Goku.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416889884"
+        "isbn-9788416889884",
+        "isbn-9788491460008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea5bac2277764417",
+  "encargo": 2,
+  "fuente_hash": "cb11c84f2b4df456",
   "origen": "meta-web"
 }

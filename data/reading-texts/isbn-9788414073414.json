@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guido van Genechten firma Navidad musical (Álbumes ilustrados), un título de 12 páginas pensado para primeros lectores. Editorial Luis Vives lo publica en castellano con fecha del 2026-10-15.",
+      "texto": "Desde los 2 años, está destinado a niños que comienzan a reconocer canciones y disfrutan de las experiencias sonoras. Los villancicos proporcionan una ocasión para familiarizarse con las melodías navideñas y participar en momentos musicales compartidos con la familia.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura concentra la oferta de Navidad musical (Álbumes ilustrados) en el catálogo de Editorial Luis Vives, con edición Tapa dura · Editorial Luis Vives (edelvives) e ISBN 9788414073414. Con 12 páginas en castellano y lanzamiento el 2026-10-15, no ofrece variante en tapa blanda ni electrónica.",
+      "modulo": "como_se_utiliza",
+      "texto": "La experiencia combina la observación de las páginas con la escucha de melodías navideñas incorporadas al libro. Un adulto puede acompañar cada audición cantando, repitiendo fragmentos musicales o animando al pequeño a reconocer las canciones que ya ha escuchado anteriormente.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "edicion",
-        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 12 páginas y unas dimensiones cuadradas de 15,2 centímetros por lado, presenta una extensión breve para los primeros acercamientos musicales. La tapa dura y la incorporación de sonidos permiten plantear sesiones de exploración acompañada desde los 2 años.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Para Jay... ¡todos los días son Navidad! (Álbumes ilustrados), de Dawn McNiff: Para Jay... comparte el motivo navideño y la serie, pero con otra autoría y desarrollo. Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava: Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall’Ava. pertenece a la misma línea de álbumes ilustrados, aunque gira en torno a la búsqueda en el bosque.",
+      "texto": "Un león dentro ofrece otra aproximación infantil a la expresión mediante el sonido, representada por el deseo del pequeño Ratón de hacerse oír. Navidad musical convierte la experiencia auditiva en el centro de la actividad mediante canciones vinculadas a las fiestas navideñas.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788414073568",
-        "isbn-9788414065990"
+        "isbn-9788414066829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34ed1a9654307ec7",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7cde74a5a9034a61",
+  "origen": "chatgpt-web"
 }

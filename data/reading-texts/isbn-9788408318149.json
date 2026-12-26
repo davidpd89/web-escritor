@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que empieza a identificar situaciones de acoso y necesita un texto corto de Geronimo Stilton. No encaja con quien busca una aventura larga de la serie, porque son 64 páginas en tapa dura centradas en autoayuda e infantil.",
+      "texto": "Se recomienda a niños desde 6 años para hablar de acoso escolar con adultos o en clase. Compañera nueva y tímida sufre burlas de dos alumnos, mientras Benjamín, Trappy y resto preguntan cuándo broma pasa a bullying. Historia sencilla ayuda a pensar qué hacer ante acosadores.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa dura de Destino Infantil & Juvenil, con 64 páginas que resisten el uso en biblioteca y mochila. La tapa dura facilita la lectura compartida y la consulta repetida, sin versión Kindle para llevar en móvil.",
+      "modulo": "edad_y_formato",
+      "texto": "64 páginas en tapa dura o Kindle hacen lectura breve y manejable desde 6 años, también para leer acompañado. Traducción de Miguel García presenta caso escolar cercano: bromas aparentemente inofensivas, compañera tímida y preguntas de clase sobre límites y respuesta ante acoso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El concurso de cupcakes: 106 (Geronimo Stilton), de Geronimo Stilton, que es una aventura numerada de la serie, El pequeño libro contra el bullying (Geronimo Stilton) se centra en autoayuda y situación escolar. Se diferencia de El gran libro del Reino de la Fantasía, de Geronimo Stilton, que vuelve al mundo fantástico, mientras aquí el foco es la convivencia real.",
+      "texto": "Los chistes más morrocotudos 4. ¡Especial animales! reúne nueva entrega de chistes. El pequeño libro contra el bullying cambia carcajada por compañera tímida y preguntas sobre acoso escolar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408321286",
-        "isbn-9788408132004"
+        "isbn-9788408167310",
+        "isbn-9788408262633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a8fb4e84b2c5d70",
+  "encargo": 2,
+  "fuente_hash": "58ffca9c314e54bf",
   "origen": "meta-web"
 }

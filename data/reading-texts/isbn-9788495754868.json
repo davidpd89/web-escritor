@@ -3,31 +3,38 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grupo Gourmets publica este título únicamente en tapa blanda, con 1280 páginas en castellano. Al no figurar tapa dura, Kindle ni audiolibro entre sus opciones, la decisión se limita a aceptar el volumen impreso completo.",
+      "modulo": "para_quien",
+      "texto": "Interesa a aficionados y profesionales del vino español que consultan bodegas y denominaciones de origen. La 42.ª edición suma 1280 páginas con cata a ciegas, mapas, tiendas especializadas y Pasaporte Gourmets.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Guía vinos gourmets 2027 comparte el enfoque de catálogo vinícola con Los supervinos 2019: La guía de vinos del supermercado, de Joan C. Martin, aunque se centra en el repertorio de Grupo Gourmets en lugar de acotar botellas de supermercado. Frente a Bocabulario (Ensayo), de Pau Arenós, cambia el tono de repertorio técnico de 2026-11-11 por una aproximación ensayística al vocabulario.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Valoraciones de profesionales, zonas vinícolas y novedades del sector se ordenan desde catas a ciegas. Ventajas enoturísticas y descuentos con Pasaporte Gourmets completan una panorámica actualizada de bodegas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los supervinos 2019 se limita a vinos de supermercado con lenguaje fácil y descubrimiento de referencias para aficionados. Esta guía de 2027 amplía a bodegas, denominaciones de origen, mapas, tiendas y cata a ciegas en 1280 páginas. Las Calles de Madrid abandona el vino por la historia de calles madrileñas.",
+      "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788417302214",
-        "isbn-9788408317128"
+        "isbn-9788498736281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0644420b03ab6bf2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a05f6bc34495739a",
+  "origen": "meta-web"
 }

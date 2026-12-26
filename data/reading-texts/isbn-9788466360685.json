@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La inmigración y las relaciones familiares sitúan Hija de la fortuna (Best Seller | Ficción), de Isabel Allende, entre las novelas para adultos interesados en historias de desplazamiento y vínculos familiares. Amazon la clasifica dentro de la narrativa literaria sobre inmigración y sagas familiares, mientras que Penguin Bolsillo también la incluye en novela histórica.",
+      "texto": "La fiebre del oro de California interesará a lectores de novela histórica centrada en la emancipación femenina. Eliza Sommers permite conocer ese periodo desde la perspectiva de una joven emigrante que cuestiona las expectativas sociales de su educación en Valparaíso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El desplazamiento hacia California convierte una búsqueda sentimental en un proceso de aprendizaje personal. La convivencia con inmigrantes y buscadores de oro, junto con la amistad del médico Tao Chi'en, introduce el encuentro entre culturas en la construcción de la identidad de Eliza.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Largo pétalo de mar (Best Seller | Ficción) comparte con Hija de la fortuna (Best Seller | Ficción) la autoría de Isabel Allende y su vinculación con la novela histórica. Hija de la fortuna aparece clasificada también entre las sagas familiares y las historias de inmigración, mientras que Largo pétalo de mar figura en el catálogo como otra novela histórica de la autora.",
+      "texto": "La casa de los espíritus y Mi nombre es Emilia del Valle pertenecen al mismo ciclo familiar de Isabel Allende. Hija de la fortuna aporta a ese recorrido la experiencia migratoria de 1849 y la transformación de una joven que comienza a tomar sus propias decisiones.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466359627"
+        "isbn-9788466393706",
+        "isbn-9788466367912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eab412afaafd7530",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0810b7168c8e1402",
+  "origen": "chatgpt-web"
 }

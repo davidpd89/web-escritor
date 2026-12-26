@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para lectores adultos interesados en el ensayo, la historia clásica y la reflexión personal sobre el suicidio a través de la tragedia griega. Quien busque ficción de entretenimiento o una lectura ligera encontrará un tono muy distinto en sus 288 páginas.",
+      "texto": "Desde los 15 años, Desafiar a las furias interesa a quienes estudian la tragedia griega y sus vínculos con el sufrimiento humano. Edith Hall relaciona su historia familiar con las obras de Sófocles, Esquilo y Eurípides. La reflexión incluye experiencias de ideación suicida, duelo y culpa, por lo que trata cuestiones psicológicas especialmente delicadas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El suicidio y sus consecuencias entre generaciones constituyen el centro de Desafiar a las furias. Edith Hall interpreta su experiencia familiar mediante las tragedias antiguas y la noción griega de una desgracia transmitida entre descendientes. Edipo Rey sirve para examinar el dolor de los supervivientes, mientras la autora plantea la posibilidad de romper esa herencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Shackleton Books se comercializa únicamente en tapa blanda y suma 288 páginas. Es una opción cómoda para subrayar pasajes, tomar notas durante la lectura y transportarla con facilidad.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte tono reflexivo con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, y con Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector. Desafiar a las furias: Lo que la tragedia griega me enseñó sobre el suicidio, de Edith Hall, se distingue por centrarse específicamente en la tragedia griega y su relación con el suicidio.",
+      "texto": "Los confidentes y Desafiar a las furias comparten el interés por interpretar experiencias humanas a través de la literatura. El primero recupera figuras vinculadas a Antonio Machado y Pilar de Valderrama, mientras Edith Hall recurre a los dramaturgos griegos para comprender el suicidio familiar. En Desafiar a las furias, el análisis literario nace de una experiencia autobiográfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387964719",
-        "isbn-9788410415836"
+        "isbn-9788437650708"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be1baf26585f32b6",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1d7268972cb0ee54",
+  "origen": "copilot-web"
 }

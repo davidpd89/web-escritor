@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos que buscan el romance de Emily Brontë en la edición de Libsa. Sus 400 páginas en tapa dura corresponden a una novela clásica completa. Quien busque romance contemporáneo o una historia breve encontrará aquí otra propuesta.",
+      "texto": "Lectores de clásicos del Romanticismo inglés centrados en amor y venganza encuentran aquí a Emily Brontë. La relación turbulenta choca con la rigidez victoriana y se prolonga más allá de la muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 400 páginas aguantan bien la relectura y quedan bien en la estantería. Es la única presentación disponible para este título en el catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se sostiene en una pasión cercenada por las normas sociales de su época. El deseo no se resuelve en vida, y esa persistencia tras la muerte marca el tono gótico del conflicto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cumbres borrascosas (CLASICOS), de Emily Brontë, esta edición pertenece a Clásicos Universales y cambia la presentación. El texto es el mismo clásico, así que la diferencia está en la edición, no en la historia.",
+      "texto": "Cuentos góticos reúne relatos breves de autores como Mary Shelley y Edgar Allan Poe, con Emily Brontë entre ellos. Frente a esa variedad, Cumbres borrascosas concentra todo en una sola relación y su venganza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399060812",
-        "isbn-9791370311360",
-        "isbn-9788414065976",
-        "isbn-9788491057819",
-        "isbn-9788491056645"
+        "isbn-9788491055280",
+        "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5e95f86bb1dc5b0",
+  "encargo": 2,
+  "fuente_hash": "582e3da1df5b4b24",
   "origen": "meta-web"
 }

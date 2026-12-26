@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos breves de 48 páginas situados en la ficción literaria y la fantasía infantil acercan Vaiana 2. Pequeños tesoros Disney a quienes buscan una lectura corta vinculada a Disney. La edición de Libros Disney, fechada en 2026-10-07, mantiene una extensión reducida frente a otras propuestas del catálogo.",
+      "texto": "Niños desde los 5 años seguidores de Vaiana tienen aquí su misión en Pequeños tesoros Disney. Una antigua maldición amenaza Motunui y navega con Maui y su tripulación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, 48 páginas en tapa dura resumen Vaiana 2 en formato vistoso para coleccionar. Vaiana crecida sueña con explorar islas, pero la maldición sobre Motunui la empuja a navegar con Maui.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de El Rey León. Pequeños tesoros Disney, que comparte la misma línea de Disney, Vaiana 2. Pequeños tesoros Disney se apoya en el universo de Vaiana 2. Con Pesadilla antes de Navidad. La sombra sobre la reina de Halloween coincide en el entorno fantástico de Disney, pero adopta un formato breve de 48 páginas.",
+      "texto": "Enredados. Voy a leer: Un cuento para leer solo encierra a Rapunzel en una torre para primeros lectores. Vaiana 2 es Pequeños tesoros para coleccionar, con maldición sobre Motunui y Maui a bordo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901868",
-        "isbn-9791387901905"
+        "isbn-9791387901790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a410a03aea4d536",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "47da6d21ff714a24",
+  "origen": "meta-web"
 }

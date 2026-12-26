@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de cartón interactivo sobre dinosaurios para manos pequeñas. Quien espera un relato largo o lectura autónoma no lo encontrará aquí, porque consta de 10 páginas.",
+      "texto": "La competición de rugidos está pensada para pequeños aficionados a los dinosaurios y los libros sonoros. Las ilustraciones y los versos acompañan una sucesión de desafíos entre animales que intentan demostrar cuál de ellos puede hacerse oír más.",
       "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza tocando y escuchando, ya que el título lo identifica como libro con sonidos y un pop-up. El formato de libro de cartón permite abrir solapas y activar el pop-up con cada lectura.",
+      "texto": "Los versos pueden leerse en voz alta mientras el niño escucha los sonidos de cada dinosaurio e intenta identificar al más ruidoso. La última parte incorpora un desplegable que permite resolver visualmente la pregunta planteada durante el juego.",
       "evidencias": [
-        "titulo",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura y libro de cartón aguanta el uso repetido de los más pequeños y conserva el mecanismo del pop-up. Con 10 páginas se maneja en una sola sentada y pesa poco para llevar en la mochila.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Así suena mi casa (Escucho, toco y descubro), de Sam Taplin, comparte autor, Sam Taplin, y el componente sonoro, pero este se centra en dinosaurios que rugen. Frente a No hagas cosquillas al pato (Toco y escucho), de Sam Taplin, mantiene el tocar y escuchar, con un pop-up añadido que aquel no anuncia.",
+      "texto": "No hagas cosquillas al pato utiliza también las vocalizaciones de animales como elemento de participación infantil. ¿Qué dinosaurio ruge más fuerte? añade una competición entre sus protagonistas, una narración en verso y una resolución mediante un desplegable.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781806072699",
         "isbn-9781806070176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b403958129f9b20",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2577c85034d23cd9",
+  "origen": "chatgpt-web"
 }

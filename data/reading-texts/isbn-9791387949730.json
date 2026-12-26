@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 80 páginas y el título lo identifica como el n.º 1, sirve para quien empieza a leer historias de fantasía con Isadora Moon. Quien busque una novela larga o una lectura para adultos encontrará una extensión muy breve.",
+      "texto": "Recomendado desde los 7 años, este primer título interesa a quienes comienzan a leer aventuras protagonizadas por Isadora. La protagonista organiza una noche de actividades vampíricas con su prima Amma, cuyos planes diferentes introducen un conflicto de convivencia dentro de la familia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 80 páginas en tapa blanda pesan poco para llevar en la mochila y leer en papel. En Kindle se lee en pantalla y se guarda junto a otros títulos sin ocupar sitio en casa.",
+      "modulo": "edad_y_formato",
+      "texto": "La fiesta nocturna de Isadora y Amma ocupa 80 páginas organizadas en capítulos cortos, con letra de gran tamaño y frases accesibles. Los dibujos en color acompañan toda la historia, basada en los episodios de la serie televisiva de Clan TV.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harriet Muncaster firma también Empieza a leer con Isadora Moon 2 - ¡Vuela, Isadora, vuela! (Harriet Muncaster), continuación numerada de esta misma línea breve. Frente a ese segundo volumen, este abre la serie con la no fiesta de pijamas.",
+      "texto": "Empieza a leer con Isadora Moon 2 - ¡Vuela, Isadora, vuela! continúa la colección destinada a lectores principiantes. La no fiesta de pijamas sitúa la fantasía en una celebración familiar y utiliza la doble ascendencia mágica de Isadora para plantear diferencias entre sus preferencias y las de su prima.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788410190375"
@@ -36,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8e6c7fd8381e355",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "571418f115bd6601",
+  "origen": "chatgpt-web"
 }

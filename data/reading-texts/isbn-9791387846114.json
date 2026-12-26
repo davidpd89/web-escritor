@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Aleph (Hispánica) pertenece a la narrativa breve de Jorge Luis Borges y se clasifica dentro de la literatura mundial. Sus 192 páginas reúnen una lectura de relatos literarios para público adulto, en una edición de Alfaguara que permite centrarse en este libro concreto del autor.",
+      "texto": "Interesa a lectores de cuento fantástico que buscan el Borges del infinito en 192 páginas. El Aleph, publicado en 1945, da nombre en 1949 a un libro aparecido cinco años después de Ficciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El inmortal prueba qué haría la inmortalidad con los hombres y Los teólogos sueña la identidad personal. Emma Zunz e Historia del guerrero y de la cautiva quedan fuera del género fantástico dominante.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos (edición especial en tapa dura) incluye El Aleph entre los cuentos de Jorge Luis Borges y reúne además el conjunto de su narrativa breve. El Aleph (Hispánica), por su parte, presenta una colección individual de 192 páginas. La comparación permite distinguir entre leer este título por separado y acceder a una recopilación de toda su producción cuentística.",
+      "texto": "El informe Brodie gira en torno a destinos repetidos y enfrentamientos, incluso entre dos cuchillos. El Aleph se abre más a inmortalidad, tiempo e infinito, con Deutsches Requiem mirando el destino alemán.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392297"
+        "isbn-9791387846152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2180db276ff4ed6d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5131ff79fa52e490",
+  "origen": "meta-web"
 }

@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una espía en la casa del amor une espionaje y amor en el título de Anaïs Nin, acompañado por la referencia Híbrida. La editorial la incluye en romance y Bamba Editorial fija la fecha en el 2026-10-14. Son 192 páginas.",
+      "texto": "Una espía en la casa del amor interesa a lectores de narrativa psicológica sobre deseo, fidelidad e identidad femenina. Anaïs Nin sigue a Sabina, una mujer casada que mantiene relaciones con otros amantes mientras busca distintas versiones de sí misma. La novela utiliza esos encuentros para examinar la tensión entre pertenencia afectiva y libertad personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Una espía en la casa del amor (Híbrida), de Anaïs Nin, se registra en tapa blanda con Bamba Editorial. El ejemplar en castellano tiene 192 páginas, fecha editorial del 2026-10-14 e ISBN 9788412595734. No constan Kindle ni audiolibro para esta presentación.",
+      "modulo": "encaje_documentado",
+      "texto": "La vida sentimental de Sabina se construye alrededor de una contradicción entre estabilidad y transformación. Su matrimonio con Alan convive con encuentros que le permiten experimentar identidades diferentes. Una espía en la casa del amor desarrolla ese conflicto mediante una protagonista que observa sus propias decisiones como si investigara una existencia ajena.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crisis y Una espía en la casa del amor exploran la identidad femenina mediante conflictos relacionados con el deseo y las normas personales. Karin Boye presenta una transformación vinculada a la pérdida de la fe y la aceptación sexual. Anaïs Nin sitúa esa búsqueda en las relaciones de Sabina con su marido y otros amantes, con mayor atención a la libertad afectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387799281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b39ecd11168c5b23",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e52a8eb889695f56",
+  "origen": "copilot-web"
 }

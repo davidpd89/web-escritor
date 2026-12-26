@@ -4,49 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los diarios de la boticaria (la novela original) 1 encaja con lectores juveniles interesados en misterios palaciegos, medicina e intrigas cortesanas. Se aleja de las aventuras centradas en enfrentamientos físicos, pues el conflicto depende de la capacidad de Maomao para ocultar sus conocimientos médicos y desenvolverse entre las rivalidades de palacio.",
+      "texto": "La primera novela de Maomao ofrece a lectores juveniles una intriga palaciega protagonizada por una joven con conocimientos médicos. Tras ser secuestrada y vendida como sirvienta, debe ocultar su inteligencia para protegerse. Su nombramiento como catadora de alimentos la sitúa cerca de los secretos y conflictos de la corte imperial.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los diarios de la boticaria (la novela original) 1 tiene una orientación juvenil y contiene situaciones de peligro relacionadas con el secuestro y la venta de una joven como sirvienta. También aparecen conflictos de poder en palacio y riesgos asociados a su trabajo como catadora de alimentos, aspectos relevantes para lectores sensibles a la coerción y la pérdida de libertad.",
+      "texto": "Para público juvenil, el inicio de Los diarios de la boticaria incluye un secuestro y la venta de Maomao como criada. También aparecen relaciones de poder desiguales y peligros asociados a las intrigas del palacio. Son elementos delicados por la falta de libertad de la protagonista y su necesidad de disimular lo que sabe para sobrevivir.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina misterio juvenil e intriga cortesana con una protagonista que utiliza sus conocimientos médicos para desenvolverse en un entorno peligroso. Maomao pasa de vivir junto a su padre boticario a servir en el palacio imperial, donde Jinshi advierte sus capacidades y la acerca a los conflictos internos de la corte.",
+      "texto": "El palacio imperial se convierte en un entorno de vigilancia para Maomao, acostumbrada a trabajar con su padre boticario. Jinshi sospecha de sus capacidades y provoca un cambio en sus obligaciones. La tensión surge del contraste entre su deseo de pasar inadvertida y una curiosidad que puede involucrarla en los asuntos más peligrosos de la corte.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los diarios de la boticaria (la novela original) 1 tiene una edición en tapa blanda con solapas de 312 páginas, publicada en castellano por Distrito Manga. El formato físico permite conservar el volumen junto a las demás entregas y leerlo sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de la boticaria (la novela original) 2 continúa con Maomao y Jinshi, personajes presentes en Los diarios de la boticaria (la novela original) 1. El primer volumen explica cómo Maomao llega al palacio y empieza a trabajar allí; el segundo aborda su regreso al servicio de Jinshi y una serie de incidentes que podrían estar relacionados.",
+      "texto": "Los diarios de la boticaria 2 continúa la historia iniciada con el secuestro de Maomao y su entrada en el servicio imperial. El primer volumen establece sus conocimientos médicos y la relación con Jinshi; el segundo desarrolla investigaciones concretas sobre incidentes sospechosos. Ambos mantienen el misterio ligado a las jerarquías del palacio.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -57,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5629dcb5e3dc2fba",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5e1eb557aaa16f77",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 608 páginas, Games: Tu próxima adicción (Sin límites) pide una lectura larga de romance de Anna Maria Volkova. La colección Sin límites lo coloca junto a otros títulos románticos de Alfaguara.",
+      "texto": "Recomendado para lectoras de dark romance erótico con deseos prohibidos entre placer y dolor. Lili Marwan, 22 años, conoce a Aleksandr Petrov, CEO seductor veinte años mayor, en 608 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "categorias",
-        "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica Games: Tu próxima adicción (Sin límites) en tapa blanda. El tomo alcanza 608 páginas y no aparece en Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Games: Una Historia de Amor / Games: A Love Story, de Anna Maria Volkova, comparte Games y autora con este volumen. Tu próxima adicción se diferencia por la colección Sin límites y por un subtítulo que no anuncia directamente una historia de amor.",
+      "modulo": "encaje_documentado",
+      "texto": "Relación apasionada y peligrosa desborda reglas entre secretos, juegos de poder y emociones incontrolables. Máster y pérdida familiar dejan a Lili decidiendo si amor que consume merece riesgo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Games: Una Historia de Amor / Games: A Love Story presenta a Lili Marwan entre máster, pérdida familiar y Aleksandr Petrov. The wrong quarterback: Ella es su mayor obsesión mezcla dark romance y sports romance, mientras aquí placer, dolor y juegos de poder se sitúan junto a un CEO de Wall Street.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073873536"
+        "isbn-9786073873536",
+        "isbn-9788408330837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "617e52bf0b6ca02a",
+  "encargo": 2,
+  "fuente_hash": "6d9d781699789d9f",
   "origen": "meta-web"
 }

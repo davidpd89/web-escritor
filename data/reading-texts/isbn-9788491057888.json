@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sir Arthur Conan Doyle firma Estudio en escarlata: Ediciones icónicas, misterio de 168 páginas para quien quiere una lectura breve. Quien busque un pack extenso de Sherlock Holmes encontrará aquí un solo título.",
+      "texto": "Interesa a lectores que buscan el arranque de Holmes y Watson en las calles de Londres, en solo 168 páginas. Crimen, pistas falsas y venganza presentan al detective antes de la larga serie de aventuras que vendría después en Arthur Conan Doyle.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos conmemora la publicación de noviembre de 1887 en Beeton's Christmas Annual. Recupera ilustraciones de D.H. Friston y traducción de Esther Tusquets Guillén y Néstor Busquets Tusquets.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Sherlock Holmes (edición especial conmemorativa) (Ediciones Conmemorativas) comparte autor y personaje en el título. Estudio en escarlata: Ediciones icónicas se presenta como edición icónica y en libro de bolsillo.",
+      "texto": "Estuche Sherlock Holmes reúne el canon completo en Penguin Clásicos Policíacos, pensado para tenerlo todo junto. Estudio en escarlata aísla la primera novela, conmemora su salida en noviembre de 1887 y recupera las ilustraciones originales de D.H. Friston.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057765",
-        "isbn-9788491055143"
+        "isbn-9788491055143",
+        "isbn-9788491058878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b10b29846d446973",
+  "encargo": 2,
+  "fuente_hash": "c5fe311f76e0eb18",
   "origen": "meta-web"
 }

@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan manga clásico y conocen a Osamu Tezuka. No encaja con quien evita el dibujo o prefiere relatos cortos, porque Astro Boy nº 04/07: 4 consta de 752 páginas y la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Para coleccionistas de Tezuka que buscan el cuarto tomo recopilatorio de Astro Boy en tapa dura. Son 752 páginas de aventuras del robot que popularizó el manga y la animación japonesa en occidente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 752 páginas en edición de Editorial Planeta. Ese volumen tan extenso necesita lomo sólido para abrirse bien y para que las páginas no se doblen con el uso.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como recopilatorio histórico de aventuras que influenciaron el manga en la segunda mitad del siglo XX. Su interés está en acumular episodios del poderoso robot, no en un único caso cerrado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bomba! Tezuka (Manga: Biblioteca Tezuka), de Osamu Tezuka, ambos son de Osamu Tezuka y pertenecen a Biblioteca Tezuka, pero Bomba! explora un drama contemporáneo y Astro Boy nº 04/07: 4 continúa la saga de ciencia ficción del robot. Comparado con Oda a Kirihito nº 01: 1 (Manga: Biblioteca Tezuka), de Osamu Tezuka, comparten autor y colección, aunque Oda a Kirihito es un manga médico independiente.",
+      "texto": "Oda a Kirihito nº 01 es seinen médico sobre una rara afección investigada por un doctor. Bomba! Tezuka se presenta como exploración de la mente humana, frente a este cuarto tomo de aventuras recopiladas de Astro Boy.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388102424",
-        "isbn-9791387920494"
+        "isbn-9791387920494",
+        "isbn-9791388102424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84189abf6e94ab12",
+  "encargo": 2,
+  "fuente_hash": "5307b8b9936647e5",
   "origen": "meta-web"
 }

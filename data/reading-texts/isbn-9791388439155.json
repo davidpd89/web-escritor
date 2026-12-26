@@ -4,30 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miles de datos y cifras explicados con imágenes definen esta Enciclopedia infográfica Britannica de Andrew Pettie y Conrad Quilty-Harper. Quien busca consulta visual infantil, no una historia seguida, tiene aquí 336 páginas de infografías.",
+      "texto": "La Enciclopedia infográfica Britannica interesa a niños que aprenden mejor mediante imágenes, mapas y comparaciones visuales. Sus 336 páginas reúnen conocimientos sobre astronomía, animales, anatomía, ciencia e historia. Las infografías permiten consultar asuntos independientes y relacionar datos sin seguir una lectura narrativa continua.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa dura componen la edición de Editorial Base. La Enciclopedia infográfica Britannica no aparece en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Enciclopedia del océano, de Camilla de la Bédoyère, comparte el formato enciclopédico ilustrado. Pettie y Quilty-Harper abarcan datos de todo tipo con infografías; de la Bédoyère acota el tema al océano.",
+      "texto": "Enciclopedia del océano y Enciclopedia infográfica Britannica comparten el formato de consulta destinado a explicar conocimientos mediante recursos visuales. La primera concentra su contenido en los mares, mientras Britannica abarca también el espacio, la Tierra, el cuerpo humano y la historia. Su organización mediante mapas y gráficos facilita comparar datos de materias diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410553903"
@@ -36,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1ab59df84ea229d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f697aeff920f5b73",
+  "origen": "copilot-web"
 }

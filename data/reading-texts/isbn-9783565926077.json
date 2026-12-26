@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucas y Tíscar encabezan esta novela de Bernd Koldewey en Epubli, clasificada en fantasía, aventuras y novela juvenil. Sus 143 páginas la dejan en una lectura juvenil corta, con leyendas viejas nombradas ya en el título completo.",
+      "texto": "Desde 12 años, lectores de aventura juvenil en Andalucía seguirán a Lucas en Tíscar. Al barrer el patio, su escoba tropieza con una piedra gris, lisa y fría, marcada con tres líneas y una gota.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un cosquilleo antes del primer gallo anticipa el hallazgo de la piedra con signo grabado. Las viejas leyendas de Tíscar convierten un patio cotidiano en puerta de misterio para Lucas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todos los hombres del rey, de Laura Gallego, aparece junto a El prodigio de Tíscar: Lucas y las huellas de las viejas leyendas sin compartir a Bernd Koldewey ni a Lucas. Los engranes de electricidad, de A. C. Montemayor, cambia Tíscar y las leyendas por electricidad en el título.",
+      "texto": "Los engranes de electricidad sigue a Vance, que quiere empezar de cero lejos de Konstellatio pese a su ansiedad social. Lucas permanece en su entorno andaluz y el enigma nace de una piedra en el patio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789709621808",
-        "isbn-9788419975157"
+        "isbn-9789709621808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9182fb531ca30517",
+  "encargo": 2,
+  "fuente_hash": "3d0b4bde20572e38",
   "origen": "meta-web"
 }

@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Beltrán publica Lluvia escrita dentro de Prúa de Poesía, con el 6 en el título. Quien lee poesía en colección tiene aquí un volumen de 166 páginas, más extenso que un cuaderno breve.",
+      "texto": "Quien busca poesía de lo cotidiano y del amor tiene a Fernando Beltrán entre charcos, paraguas y trenes. Antonio Martínez Asensio lo presenta como poeta de la lluvia, la esperanza y la celebración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "166 páginas en tapa blanda ofrece Editorial Difácil para Lluvia escrita: 6 (Prúa de Poesía), de Fernando Beltrán, en castellano. El 6 y Prúa de Poesía sitúan el volumen dentro de su colección poética. Fecha editorial 2026-10-22 e ISBN 9788410363311 corresponden a esa edición impresa.",
+      "modulo": "encaje_documentado",
+      "texto": "Grifos, aceras, ciudades de paso y la gabardina de su padre construyen un territorio de memoria. Juegos de palabras y emoción conviven con fiebre, intemperie y el lado claroscuro de los pasos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ungido con cerezas, de Josela Maturana, evoca ritos, tiempo, amor y dolor con la memoria. Lluvia escrita ancla esos temas en objetos diarios y en un paisaje lluvioso que vuelve una y otra vez.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387811778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21f2b7efca05238a",
+  "encargo": 2,
+  "fuente_hash": "f808cece2b4ac8d0",
   "origen": "meta-web"
 }

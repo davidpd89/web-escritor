@@ -4,42 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen a Geronimo Stilton y buscan historia de Navidad con concurso entre familiares. ¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton), de Geronimo Stilton, tiene 128 páginas en tapa blanda; no encaja con quien evite el humor infantil.",
+      "texto": "Entrega 107 de la colección, dirigida a chavales habituados a los líos rápidos de Geronimo Stilton en clave festiva. Enfrenta al abuelo y a Trampita por el premio de Pico Apestoso.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de 128 páginas aguanta el trasiego de la saga 107; en Kindle, ¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton) se lleva en el móvil para leer en trayectos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El concurso de cupcakes: 106 (Geronimo Stilton), de Geronimo Stilton, comparte protagonista y numeración cercana dentro de la colección, pero ¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton) sitúa la trama en Navidad con 128 páginas. Con Los chistes más morrocotudos: 1 (Geronimo Stilton), de Geronimo Stilton, coincide en humor, pero el primero es historia navideña y el segundo recopilación de chistes.",
+      "texto": "Con El concurso de cupcakes repite personajes de la serie, pero sitúa el duelo en la decoración navideña de las casas. Frente a Los chistes más morrocotudos 2, organiza el material en torno a un encargo y un premio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408321286",
+        "isbn-9788467043532",
         "isbn-9788408262633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a501079ba9223e42",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e16cd2a9b6d0e478",
+  "origen": "gemini-web"
 }

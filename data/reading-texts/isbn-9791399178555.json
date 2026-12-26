@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en las relaciones familiares, la música y las promesas que condicionan una vida. Se aleja de las preferencias de quienes buscan aventuras fantásticas o investigaciones criminales.",
+      "texto": "A partir de 16 años, encaja con quienes buscan un relato breve sobre herencias afectivas y el oficio musical. Carmen Galvañ Bernabé sigue en 82 páginas a Álvaro, un mánager marcado por las orquestas de los años sesenta y setenta.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada desde los 16 años por su tono adulto y el desgaste emocional del protagonista. El contraste entre el recuerdo de las verbenas rurales y la industria actual gira en torno al duelo y la pérdida sin recurrir a escenas explícitas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Bajo la estela de un legado propone una lectura sobre la memoria familiar y las contradicciones de la fama. La historia contrapone la tradición de las orquestas populares con las exigencias del espectáculo contemporáneo, a través de un compromiso adquirido en el pasado.",
+      "texto": "Propone un viaje íntimo desencadenado por nueve palabras y una deuda familiar pendiente. La fricción nace de sostener esa promesa frente a un entorno de espectáculo acelerado que deja poco margen a la memoria.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 82 páginas y resulta manejable para llevar fuera de casa. Su extensión permite organizar la lectura en pocas sesiones sin necesidad de transportar un volumen pesado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El lienzo de las musas: Relatos premiados comparte la autoría de Carmen Galvañ Bernabé y el interés por la relación entre el arte y la experiencia humana. Mientras aquel título reúne relatos, Bajo la estela de un legado concentra su atención en una herencia familiar vinculada a la música.",
+      "texto": "Se emparenta con Desierto sonoro en el desplazamiento como vía de indagación moral, pero cambia la frontera migratoria por la crónica familiar. Con El lienzo de las musas comparte voz y autoría, aunque aquí manda un único hilo narrativo en vez del mosaico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399178548"
+        "isbn-9791399178548",
+        "isbn-9791388111099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1d820c735490faf",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1fbf8e4e8ed38e22",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Bevilacqua y Chamorro y busca un caso de crimen y misterio de Lorenzo Silva. No encaja con quien quiere empezar por una novela independiente sin personajes recurrentes.",
+      "texto": "La entrega catorce de Bevilacqua y Chamorro interesa a seguidores de la serie que buscan un caso ligado a la pandemia. Los dos agentes investigan simultáneamente dos muertes mientras afrontan una crisis social excepcional. La historia concede especial importancia a cómo esa experiencia modifica su relación profesional y personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 416 páginas resultan manejables para leer en casa o en trayectos. En Kindle, Las fuerzas contrarias se lleva entero en el móvil; en audiolibro permite seguir la investigación sin tener el libro delante.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos investigaciones por muerte coinciden con las circunstancias extraordinarias de la pandemia y ponen a prueba a Bevilacqua y Chamorro. Los casos sirven para examinar tensiones sociales que preceden a la crisis sanitaria y continúan más allá de ella. El relato combina procedimientos policiales con una revisión íntima del vínculo entre ambos protagonistas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con La niebla y la doncella: Serie Bevilacqua y Chamorro. Edición limitada a precio especial (Colección Especial), de Lorenzo Silva, los mismos investigadores y el crimen como eje. Se diferencia porque el título lo identifica como el n.º 14, así que su caso llega después de otras entregas de la serie.",
+      "texto": "La niebla y la doncella y Las fuerzas contrarias muestran cómo los casos criminales afectan también a los investigadores. La primera recupera un asesinato antiguo con un sospechoso absuelto; la entrega catorce plantea dos muertes durante la pandemia. Esta última incorpora la crisis colectiva y un cambio importante en la relación entre Bevilacqua y Chamorro.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788423369997"
@@ -34,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0ee2f04571dd980",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c0e70ee6b2b018e9",
+  "origen": "copilot-web"
 }

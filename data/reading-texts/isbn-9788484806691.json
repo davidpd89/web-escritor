@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pintura europea es el eje de Las escalas de la pintura europea, firmado por Alexander Nagel. La ficha lo sitúa en ensayo, arte y diseño e historia, con interés para lectores habituados a la reflexión crítica sobre el medio pictórico.",
+      "texto": "Lectores de historia del arte siguen a Alexander Nagel sobre escala en pintura europea entre siglos XIV y XVI. Profesor en Institute of Fine Arts, revisa obras relevantes y surgimiento de escala natural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Escala más allá de tamaño físico condiciona percepción del espectador y acompaña pintura hasta lenguaje visual dominante de Europa. Obras de tradición occidental explican escala natural y su influencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Volumen de 200 páginas en tapa blanda y castellano, Las escalas de la pintura europea aparece editado por Museo del Prado con fecha 2026-10-21. El catálogo asocia este ejemplar al ISBN 9788484806691 y a las áreas de Ensayo y Arte y diseño. Queda fuera de la ficha cualquier alternativa en tapa dura, audiolibro o lectura electrónica.",
+      "modulo": "lecturas_afines",
+      "texto": "Rondas del Prado, de Antonio Muñoz Molina, se acerca a obra material y valores narrativos y simbólicos. El código del color va a pigmentos como verde de Scheele; Nagel se centra en escala XIV a XVI.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236334",
+        "isbn-9788419008060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ddb37e4e63ebd73",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3cde263fb76962bf",
+  "origen": "meta-web"
 }

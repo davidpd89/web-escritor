@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ruleta suiza encaja con lectores de narrativa contemporánea en castellano que prefieren obras de extensión contenida. Sus 140 páginas responden a un interés distinto del de quienes buscan lecturas narrativas de gran extensión.",
+      "texto": "Las cartas de una acusada a su juez interesarán a lectores de ficción epistolar con protagonistas moralmente ambiguos. La bailarina reconstruye su trayectoria personal y empresarial ante la incertidumbre de desconocer cuál de sus actos ha motivado el procedimiento penal.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 140 páginas en tapa blanda permiten llevar el libro durante desplazamientos cotidianos sin recurrir a un volumen extenso. Es una edición física que también permite realizar anotaciones directamente sobre el papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La ausencia de información concreta sobre la acusación convierte la correspondencia judicial en una reconstrucción autobiográfica. Las cartas recorren la adolescencia de la protagonista y su actividad empresarial, revelando una existencia condicionada por la ambición, el deseo y la búsqueda del riesgo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Markos Pe (FONDO) y Secuestrados (Máscaras) permiten ampliar la lectura de la producción literaria de Alba Ramírez Guijarro. Frente a estos títulos de la misma autora, La ruleta suiza ofrece otra obra de narrativa contemporánea con una extensión de 140 páginas.",
+      "texto": "Markos Pe comparte el interés por construir la identidad de una figura vinculada a las artes mediante un procedimiento narrativo singular. Allí un actor se revela a través de los personajes que interpreta, mientras La ruleta suiza utiliza las cartas de una bailarina para reconstruir su propia trayectoria.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417898694",
-        "isbn-9788494546242"
+        "isbn-9788417898694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48a188286d90403d",
+  "encargo": 2,
+  "fuente_hash": "5c522ed9a3d25c2c",
   "origen": "chatgpt-web"
 }

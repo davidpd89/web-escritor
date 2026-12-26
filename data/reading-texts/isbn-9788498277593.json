@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Compilación poética de Rosa Lentini que reúne obra escrita entre 1994 y 2026 bajo el título La hermosa nada. Poesía reunida (1994-2026). Conviene a quien busca el recorrido cronológico completo de una autora en castellano más que un poemario aislado. Editorial Dilema la publicó el 2026-11-20 en un tomo de 644 páginas.",
+      "texto": "La trayectoria poética de Rosa Lentini interesa a lectores de poesía contemporánea sobre memoria y conflictos generacionales. La hermosa nada reúne su producción entre 1994 y 2026, con especial atención a la trilogía Hablando de objetos rotos. La combinación de imágenes realistas y simbólicas permite examinar heridas personales y tensiones culturales heredadas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Únicamente en tapa blanda figura esta edición de Editorial Dilema, con 644 páginas en castellano. No constan variantes en tapa dura, formato digital Kindle ni audiolibro para La hermosa nada. Poesía reunida (1994-2026).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 17 años, sus 644 páginas ofrecen un recorrido extenso por una escritura que alterna referencias culturales y expresión simbólica. Los poemas tratan heridas emocionales, silencios familiares y experiencias de desvalorización generacional. La lectura requiere familiaridad con una poesía que no siempre desarrolla sus conflictos de forma explícita.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La memoria de una generación ocupa el centro de una poesía que cuestiona los silencios impuestos por sus mayores. Rosa Lentini relaciona experiencias familiares con una genealogía cultural desarrollada durante el siglo XX. La alternancia entre escenas reconocibles y construcciones abstractas permite abordar el daño emocional sin limitarlo a una confesión autobiográfica directa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A los astros y a la luna comparte el formato de poesía reunida y permite seguir una trayectoria de escritura a lo largo de varias décadas. La hermosa nada concentra esa perspectiva en la memoria familiar y las tensiones entre generaciones. Ahora que te has ido también trabaja la recuperación poética de una vida, aunque adopta la forma de homenaje a José Manuel de Lara.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388381485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0df5d030953bba77",
-  "origen": "gemini-web"
+  "fuente_hash": "edb38d1b0ecc4a88",
+  "origen": "copilot-web"
 }

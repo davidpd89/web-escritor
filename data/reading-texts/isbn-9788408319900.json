@@ -4,50 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que siguen a Máximo Huerta y buscan una novela de extensión media. No encaja con quien busca manual práctico de crianza, aunque la editorial la ubique también en familia y crianza.",
+      "texto": "Los afectos contradictorios dentro de una familia interesarán a lectores de narrativa íntima con componentes autobiográficos. Máximo Huerta vuelve sobre su infancia para examinar las consecuencias de aquello que permaneció sin decirse entre padres, hijos y abuelos.",
       "evidencias": [
         "autores",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La presencia de una perrita como confidente introduce un vínculo afectivo desde el que observar las relaciones humanas. La reconstrucción del entorno doméstico permite acercarse también al retrato social de una época mediante recuerdos y experiencias familiares.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es el libro de bolsillo de Booket dentro de Colección Especial como Edición limitada a precio especial. Son 384 páginas en tapa blanda, en castellano, con encuadernación de bolsillo que la distingue de la tapa dura.",
+      "texto": "El relato de despedida de Máximo Huerta cuenta con una edición limitada dentro de Colección Especial. Su presentación en formato de bolsillo, publicada el 6 de mayo de 2026, reúne la reconstrucción de su universo familiar en un volumen de 384 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible aquí es Tapa blanda, con 384 páginas en libro de bolsillo. Ese formato pesa menos que la tapa dura y cabe en bolso para leer fuera de casa, sin renunciar al texto íntegro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Mamá está dormida (Autores Españoles e Iberoamericanos), de Máximo Huerta, comparte autor y línea de narrativa contemporánea en español. Con Una maleta, dos libros y un corazón (Literatura ilustrada), del mismo autor, la diferencia está en el enfoque: este título es novela en libro de bolsillo, el otro es una celebración ilustrada de libros y viajes.",
+      "texto": "Mamá está dormida comparte con Adiós, pequeño la exploración de los vínculos familiares y aquello que permanece oculto entre generaciones. La primera parte de una revelación materna inesperada, mientras que la segunda vuelve sobre los recuerdos de infancia y los afectos contradictorios.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408314134",
-        "isbn-9791388220364"
+        "isbn-9788408314134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96acdb5b50a93b73",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3e21aa314d1396d5",
+  "origen": "chatgpt-web"
 }

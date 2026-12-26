@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Misterio y thriller en clave Cozy Mystery Juvenil y sigue a Alan Bradley. El título lo identifica como el n.º 6, así que quien empieza saga puede preferir entregas anteriores; no encaja con quien quiere novela sin misterio, porque es un caso de la serie.",
+      "texto": "Entre los 10 y los 14 años, los seguidores de Flavia de Luce tienen una sexta investigación centrada en su familia. La combinación de humor británico, deducciones detectivescas y revelaciones sobre el pasado interesa a quienes disfrutan reconstruyendo enigmas a partir de pistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura. Con 352 páginas en tapa dura de Editorial Alma, aguanta el trasiego juvenil y queda bien como regalo de colección; al ser de 352 páginas se lee en varios ratos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensada para lectores de 10 a 14 años, la novela incorpora situaciones relacionadas con el duelo y la pérdida de una madre. También presenta una muerte por atropello ferroviario y secretos familiares que pueden resultar delicados para quienes atraviesan experiencias de pérdida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El funeral de Harriet coincide con la muerte de un desconocido en una estación ferroviaria. Una película antigua proporciona a Flavia nuevas razones para investigar la historia de su familia, dentro de un misterio que combina conspiraciones y descubrimientos personales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Asesinato en el huerto de pepinos (Cozy Mystery Juvenil): Misterios de Flavia de Luce / Mysteries of Flavia de Luce Volume 1 comparte autor y serie, pero aquel es el inicio y este, El misterio del sandwich de faisán (Cozy Mystery Juvenil): 6, va más avanzado. Frente a Secretos entre huesos (Cozy Mystery Juvenil): 5, ambos de Alan Bradley, cambia el caso y el título lo identifica como entrega posterior.",
+      "texto": "Secretos entre huesos presenta a Flavia de Luce como una investigadora cuya curiosidad está vinculada a la química. El misterio del sandwich de faisán mantiene esa protagonista detectivesca, pero desplaza el centro de la investigación hacia la identidad de su madre y los secretos familiares.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419599537",
         "isbn-9791387752194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56dfa9eb6626f3a6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b9046da173c1d476",
+  "origen": "chatgpt-web"
 }

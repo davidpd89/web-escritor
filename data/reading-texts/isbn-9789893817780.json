@@ -1,39 +1,40 @@
 {
   "id": "isbn-9789893817780",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la filosofía escrita en forma de artículos. Este planteamiento responde a quien busca textos de reflexión diferenciados, más que a quien prefiere una narración de ficción con personajes y una trama continuada.",
+      "texto": "Artículos filosóficos 2025 interesa a lectores de filosofía política que buscan examinar los efectos sociales de la digitalización. Juan F. Cordero revisa cuestiones de libertad, democracia y organización colectiva junto a ideas de Platón, Descartes y Spinoza. Su análisis cuestiona especialmente la permanencia de sistemas representativos anteriores a la transformación tecnológica.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 278 páginas y permite trabajar los artículos mediante anotaciones manuscritas. Kindle facilita alternar la lectura de los textos con otras actividades y localizar términos concretos mediante la búsqueda electrónica.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La distancia entre innovación tecnológica y evolución política constituye una de las principales preocupaciones de Artículos filosóficos 2025. Juan F. Cordero examina la subjetividad contemporánea y distingue entre pobres internos y externos en la economía digital. También recupera el idiotismo filosófico como respuesta crítica a la comunicación permanente.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la reflexión filosófica con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera. Artículos filosóficos 2025 se distingue por reunir textos en forma de artículos vinculados a un año concreto, mientras que Alfabeto natural plantea su reflexión en torno a la naturaleza.",
+      "texto": "Cómo funciona la propaganda y Artículos filosóficos 2025 examinan contradicciones entre los principios políticos y el funcionamiento real de las sociedades. Jason Stanley analiza cómo pueden coexistir ideales de igualdad con injusticias estructurales. Juan F. Cordero dirige su crítica hacia una democracia que conserva mecanismos antiguos mientras la economía y las relaciones sociales se digitalizan.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399263213"
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3925920406c692b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "476dae350a84f469",
+  "origen": "copilot-web"
 }

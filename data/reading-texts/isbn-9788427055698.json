@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hooky sirve de referencia en Marionetta (Tomo 1): Por la autora de Hooky (MatchStories), de Míriam Bonastre Tur. Es el Tomo 1 y se sitúa en fantasía juvenil dentro del cómic y la novela gráfica.",
+      "texto": "A partir de 14 años, este primer tomo interesará a aficionados al cómic fantástico con ambientes inquietantes y dilemas morales. Reúne veinticuatro episodios de Marionetta, cuya historia combina la amistad, los secretos de un circo ambulante y las consecuencias de un pacto sobrenatural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa blanda forman Marionetta (Tomo 1): Por la autora de Hooky (MatchStories). Ediciones Martínez Roca no añade Kindle ni tapa dura entre los formatos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación para mayores de 14 años acompaña una historia que incluye accidentes trágicos, desapariciones y amenazas de muerte. El conflicto moral de tener que matar a otra persona para cumplir un pacto introduce situaciones potencialmente delicadas para lectores sensibles a la violencia.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La visita de Julia Lazarrett a un circo ambulante termina con un accidente que transforma sus expectativas de futuro. Una criatura le permite sobrevivir a cambio de permanecer vinculada al circo, donde deberá afrontar las exigencias de un acuerdo que pone a prueba sus principios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Angel Sanctuary núm. 02 de 10: 2 llega a una entrega intermedia de Kaori Yuki, mientras Marionetta (Tomo 1): Por la autora de Hooky (MatchStories) empieza en el Tomo 1. Míriam Bonastre Tur se presenta además por Hooky, un dato que no aparece en aquel título afín.",
+      "texto": "El juego de la muerte 01 comparte con Marionetta su procedencia del formato webtoon y su publicación por entregas. Marionetta reúne sus primeros veinticuatro episodios en una historia de magia y conflictos morales ambientada en un circo ambulante, con un adelanto del segundo tomo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387885687"
+        "isbn-9788467979756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9bddf203829ae92",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "32a77fedee1ca763",
+  "origen": "chatgpt-web"
 }

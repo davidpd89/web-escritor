@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ocho grados y los nadadores de invierno dan título y asunto al libro de Jordi Ballart Macabich. Clasificado en ensayo y ocio y aficiones, dedica 224 páginas a esos nadadores y a la temperatura que anuncia el título.",
+      "texto": "Nadadores y curiosos del agua fría seguirán a Jordi Ballart Macabich en su baño más frío: ocho grados. Testimonios y costas distintas muestran una subcultura lejos de competición y espectáculo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa blanda suma Ocho grados: Los nadadores de invierno, de Jordi Ballart Macabich, en Barlin Libros. Se trata de una edición en castellano, entre ensayo y ocio y aficiones, fechada el 9 de septiembre de 2026. Ese impreso en tapa blanda es el único formato, con ISBN 9791387687212.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Rituales compartidos, sociabilidad del frío y exposición a viento y sal frente a vida filtrada. Relato personal, ensayo y crónica de viajes se inscriben en tradición anglosajona de agua fría y escritura.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de caminar propone recuperar relación con tiempo, paisaje y uno mismo a pie, con consejos para partir. Ocho grados entra en mares de invierno a ocho grados, con rituales, testimonios y comunidades informales del frío.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419794949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "957d15e404d65c34",
+  "encargo": 2,
+  "fuente_hash": "3fea82d932d1bdad",
   "origen": "meta-web"
 }

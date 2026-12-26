@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wilhelm Busch cuenta siete travesuras de Max y Moritz en 26 páginas. Library Of Alexandria lo incluye en clásicos, infantil y poesía, con lecciones morales en siete bromas alemanas.",
+      "texto": "Lectores de 8 a 12 años y familias que conversen sobre humor oscuro clásico. Wilhelm Busch encadena siete travesuras contra sastre, maestro y panadero en verso cómico desde 1865. La crueldad, el castigo y un desenlace sombrío forman parte del relato.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Veintiséis páginas en tapa blanda o Kindle, indicadas de 8 a 12 años. Amazon lo clasifica de 6 a 8 en humor y ficción, pero la severidad de consecuencias pide mediación adulta. Es poema breve en secuencias, antecedente de historietas.",
+      "evidencias": [
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "José aprende sobre el acoso escolar: Una historia sobre defenderse (Lecciones de Vida), de Rosa Orozco, también une historia infantil y lección. Max y Moritz reparte en cambio siete travesuras y siete bromas entre dos protagonistas.",
+      "texto": "Bluey. Un cuento - La noche antes de Navidad versiona un clásico navideño con Bluey y Bingo. Curiosidad por las Abejas Melíferas explica cómo ayudan a crecer plantas. Aquí dos muchachos arruinan rutinas del pueblo y reciben un castigo implacable.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781969899386"
+        "isbn-9788448874858",
+        "isbn-9798896857174"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6efd4a580c8be5c",
+  "encargo": 2,
+  "fuente_hash": "ce926bc293af390d",
   "origen": "meta-web"
 }

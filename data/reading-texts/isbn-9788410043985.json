@@ -4,41 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de público infantil y juvenil que busquen una novela gráfica de Mary Shelley con terror y ciencia ficción. Quien prefiera prosa extensa o evite criaturas de aspecto aterrador encontrará menos afinidad con Frankenstein (Novela gráfica): 1 (Obras maestras en novela gráfica).",
+      "texto": "Frankenstein acerca a lectores infantiles una historia de ciencia y monstruos mediante el formato de novela gráfica. El doctor crea un ser de aspecto amenazador, pero la narración plantea que su apariencia puede ocultar una personalidad sensible. El contraste entre el miedo que provoca y su posible ternura introduce preguntas sobre los prejuicios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 160 páginas publicadas en castellano por Editorial Base. Ese formato resiste bien el paso por estantería y el regalo, aunque no ofrece edición digital para leer en el móvil ni audio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Frankenstein, de Mary Shelley, esta entrega comparte el universo del mito y se presenta en novela gráfica con 160 páginas. Con Black Paradox (Novela gráfica), de Junji Ito, coincide en el formato gráfico y en el terror, aunque parte de otra propuesta de Mary Shelley.",
+      "texto": "Frankenstein o el moderno Prometeo y Frankenstein comparten la historia creada por Mary Shelley sobre un científico y su criatura. Esta versión utiliza el formato de novela gráfica y presenta el experimento mediante una narración accesible al público infantil. El conflicto conserva la tensión entre la apariencia monstruosa del ser creado y su dimensión emocional.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370310486",
-        "isbn-9791388100161"
+        "isbn-9788491056355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e2d6e275e027584",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "911361d5536ee2fe",
+  "origen": "copilot-web"
 }

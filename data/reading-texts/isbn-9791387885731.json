@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que ya siguen la serie y quieren continuar la historia de El león de marzo núm. 18, de Chica Umino. No encaja con quien empiece desde cero, porque el título lo identifica como el n.º 18.",
+      "texto": "Lectores de El león de marzo llegan al núm. 18, con Rei por fin frente a Shimada, maestro y discípulo. Chica Umino lo ata a aspirantes al torneo Shishiô y reencuentro con Hinata en Mikazukidô.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "14 años es la edad indicada para presión de gran partida entre maestro y discípulo. Shimada acumula problemas tras mañana tranquila y puede no llegar puntual, mientras Rei estudia absorto.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 176 páginas y seguir la colección sin cargar peso. Quien prefiera tapa dura, Kindle o audiolibro no tiene aquí otra opción de formato.",
+      "modulo": "encaje_documentado",
+      "texto": "Torneo que determina aspirantes al Shishiô pone a Rei contra Shimada tras estudiar absorto. Hinata vende tentempiés en puestecito del Mikazukidô y Shimada llega con problemas acumulados a la cita.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El león de marzo núm. 03: 3, de Chica Umino, este volumen continúa la misma serie muchos números después, por lo que conviene leerlos en orden. Frente a El León de marzo Núm. 07: 7, de Chica Umino, la diferencia es el punto de la historia: el séptimo número recoge un momento anterior y este la continúa.",
+      "texto": "El león de marzo núm. 04 de 19 muestra a Shimada agotado contra Sôya en torneo Shishiô. El León de marzo Núm. 06 va al acoso a Hina; este 18 concentra duelo maestro discípulo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387885359",
-        "isbn-9791370520496"
+        "isbn-9791387885472",
+        "isbn-9791370520083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4705f873bd0b6f8d",
+  "encargo": 2,
+  "fuente_hash": "c1caa427a64d1cc2",
   "origen": "meta-web"
 }

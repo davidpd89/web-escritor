@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alianza Editorial publica esta Odisea (13/20) de Homero en 520 páginas el 2 de julio de 2026. Amazon la sitúa en Literatura antigua y medieval y en Poesía antigua, clásica y medieval.",
+      "texto": "Quien lee la Odisea en prosa tiene aquí la versión de Carlos García Gual en tapa dura de 520 páginas. Sirenas, monstruos, islas donde el tiempo se detiene y dioses caprichosos acompañan a Odiseo mientras hogar y familia esperan en Ítaca.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "genero_amazon"
+        "traduccion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso tras Troya funciona como aventura de dioses caprichosos y tentaciones que quiebran la voluntad. También es relato de fragilidad: hogar, reino y familia tiran desde lejos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ODISEA Liberada (edición portátil) ofrece Odisea en formato portátil frente a la referencia 13/20 de Alianza Editorial. Estuche Ilíada & Odisea. Edición limitada con cantos decorados añade Ilíada y cantos decorados a la lectura de Homero.",
+      "texto": "Pack Homero reúne Odisea e Ilíada en bolsillo conmemorativo para leer ambos poemas épicos seguidos y comparar guerra y regreso. Esta Odisea de Alianza, en tapa dura y prosa de Carlos García Gual, se concentra en tentaciones, fragilidad y anhelo de volver.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial",
         "editorial"
       ],
       "enlaces": [
-        "isbn-9788410323995",
-        "isbn-9788408322610"
+        "isbn-9788491058144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "096d060f0c4ef1b9",
+  "encargo": 2,
+  "fuente_hash": "0e563d102c3f1cbb",
   "origen": "meta-web"
 }

@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana, Yustina, la madre herida y la mujer del abrigo amarillo son proyecciones de una misma narradora en Hermanas. Anna Dee sitúa esa disociación en una institución mental.",
+      "texto": "A partir de 16 años, convoca a lectores de narrativa psicológica breve que toleren el desdoblamiento de voces y el encierro clínico. Anna Dee condensa en 62 páginas un relato de giro interno. Su brevedad favorece una lectura intensa.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 16 años, gira en torno a una narradora internada en una institución mental cuyas figuras funcionan como proyecciones disociadas. Aborda el duelo por la muerte infantil de una hermana, el quiebre corporal y la sensación de vacío en 62 páginas en tapa blanda. Conviene evitarla si buscas consuelo narrativo o un drama familiar sin quiebres psiquiátricos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pérdida de una hermana en la infancia, traición del propio cuerpo y vacío de los brazos se procesan mediante literatura e invención. La revelación psicológica reorganiza a Ana y Yustina como identidades disociadas.",
+      "texto": "Figuras como Ana, Yustina o la mujer del abrigo amarillo revelan ser proyecciones de una misma mente que intenta sobrevivir al vacío. El conflicto reside en la revelación formal más que en la acción externa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "62 páginas en tapa blanda componen Hermanas, de Anna Dee, en Editorial Cuadranta. La edición en castellano está fechada el 2026-11-03 y no figura Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Con El emperador de Portugalia comparte el peso del duelo sobre la percepción, pero aquí la trama se concentra en una clínica y en la disociación narrativa. Frente a Atando huevos cambia el escenario: este libro abandona el viaje por el mapa mental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387514549",
+        "isbn-9788417951801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "417b398a64d29404",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a26730abf3bacf2f",
+  "origen": "gemini-web"
 }

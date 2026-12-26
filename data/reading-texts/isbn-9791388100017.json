@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hayao Miyazaki firma Nausicaa nº 06: 6 (Manga Seinen), entrega de 158 páginas publicada por Planeta Cómic el 2026-07-08. En Amazon figura bajo manga seinen y el catálogo editorial la asocia también a cómic y novela gráfica y novela juvenil. Solo figura en Tapa blanda, sin edición digital en el catálogo.",
+      "texto": "Para lectores de Nausicaa situados en el sexto tomo de siete, a un paso del final. Nausicaä ha descubierto el origen del Mar de la Putrefacción y la verdad del bosque, y debe decidir cómo guiar a los supervivientes hacia otra convivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada de 12 años se apoya en un mundo al borde del colapso y en el despertar del Dios Guerrero. Esa irrupción altera el equilibrio frágil y abre una etapa de destrucción e incertidumbre, más oscura que una aventura ecológica luminosa.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Conocer el origen del Mar de la Putrefacción cambia la misión de Nausicaä: ya no se trata solo de resistir, sino de guiar a los pocos supervivientes a convivir de otro modo con la naturaleza. El Dios Guerrero despierto pone esa decisión bajo amenaza inmediata.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nausicaa nº 07: 7 (Manga Seinen), de Hayao Miyazaki enlaza directamente con Nausicaa nº 06: 6 (Manga Seinen) por autor y numeración, en una entrega posterior a estas 158 páginas. Saga Integral nº 01: 1 (Ciencia ficción), de Brian K. Vaughan, Fiona Staples comparte el registro de ciencia ficción gráfica, aunque cambia de equipo creativo y planteamiento. La cercanía inmediata recae en los tomos de Hayao Miyazaki.",
+      "texto": "Nausicaa, en su tomo 7, cierra con el Valle del Viento y sus 500 habitantes junto al Mar Tóxico. Este sexto prepara ese desenlace desde la decisión de Nausicaä tras descubrir la verdad del bosque y con el Dios Guerrero alterando el equilibrio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9791388102264",
-        "isbn-9788413411446"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a837d846263960c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "39b27841c2480930",
+  "origen": "meta-web"
 }

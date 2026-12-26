@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lily Bart busca asegurarse un porvenir en la sociedad neoyorquina acomodada de principios del siglo XX, según Edith Wharton. Sin recursos propios, queda atada a casarse bien y a cuidar las apariencias, en 336 páginas de la Colección Novelas Eternas.",
+      "texto": "Seguidores del retrato psicológico de época hallan aquí una edición en tapa dura de 336 páginas. Lily Bart mide cada gesto en la élite de comienzos del siglo XX para sostener su posición sin fortuna propia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lily Bart intenta sostener su lugar en la élite neoyorquina de principios del siglo XX sin independencia económica. La fricción aparece entre el deseo propio, las matrimonios de conveniencia y el peso de las apariencias. En 336 páginas, la trama mide el coste real de desafiar las convenciones cuando prestigio y riqueza deciden el margen de maniobra.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La edad de la inocencia, también de Edith Wharton, comparte autora con La casa de la alegría. Aquí el centro es Lily Bart y su falta de independencia económica frente a las normas de la alta sociedad neoyorquina.",
+      "texto": "Respecto a Estío, de Edith Wharton, traslada el conflicto femenino desde un pueblo aislado hacia el escrutinio de los salones. Con La edad de la inocencia, de Edith Wharton, mantiene el tablero social pero acentúa la vulnerabilidad material.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370092306",
         "isbn-9788411075824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "069bcec6919d5526",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "943ca5ead6400124",
+  "origen": "gemini-web"
 }

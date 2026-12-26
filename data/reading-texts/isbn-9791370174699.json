@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Articulando escenario histórico y drama contemporáneo, Los cerezos de Central Park: 342 (HQN) conecta con lectores de historias corales y vínculos familiares. Mayte Esteban extiende la trama a lo largo de 464 páginas en Harlequin Ibérica.",
+      "texto": "Para lectoras de romance histórico, Mayte Esteban lleva a Elisabeth Davenport a Nueva York tras Gran Guerra y gripe española. Ha perdido a su hijo y Almond Hill, casa familiar, corre peligro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 464 páginas en Harlequin Ibérica, Los cerezos de Central Park: 342 (HQN) figura únicamente en tapa blanda. El ejemplar en castellano lleva el ISBN 9791370174699 y fecha del 2026-09-23.",
+      "modulo": "encaje_documentado",
+      "texto": "Su hermano John Lowell ayuda a decidir futuro mientras Ian Brennan, fotógrafo del New York Times, persigue crimen ante un speakeasy. Mundos opuestos se cruzan en Manhattan de los años veinte.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El legado de la villa de las telas, de Anne Jacobs, sigue poderosa familia en tercera entrega. Los cerezos de Central Park regresa al universo de La colina del almendro, frente a La Casa Neville y su desenlace de traición.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466351386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fb2e9fb9724778f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e443dd76f4dafe84",
+  "origen": "meta-web"
 }

@@ -4,54 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los clásicos literarios de temática amorosa y en las ediciones especiales. Se aleja de lo que busca quien prefiere una novela romántica de publicación reciente o un ejemplar de bolsillo.",
+      "texto": "Quien busca cantos pintados en un clásico gótico tiene a Catherine y Heathcliff en Penguin Clásicos. La novela de 1847 narra cómo el niño abandonado llevado a la casa solariega altera a la familia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Heathcliff irrumpe como personaje turbador y cambia la vida de la familia para siempre. Catherine y él forman un amor imposible que desafía el mito popular sobre la novela de 1847.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición reside en la decoración de los cantos de las páginas y su encuadernación en tapa dura. Penguin Clásicos publica el texto de Emily Brontë en castellano, con una extensión de 416 páginas.",
+      "texto": "Cantos pintados y traducción revisada marcan esta salida en tapa dura de Penguin Clásicos. Son 416 páginas de la primera y única obra de Emily Brontë, publicada en 1847.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 416 páginas en un volumen con cantos pintados. Su encuadernación y acabado decorativo responden a un uso orientado al regalo, la conservación en biblioteca y las sucesivas relecturas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres borrascosas (CLASICOS) y Cumbres borrascosas (Clásicos románticos) comparten obra y autoría con esta edición. La diferencia identificable está en la presentación del ejemplar, que aquí incorpora cantos pintados y encuadernación rígida.",
+      "texto": "La noche me envuelve con su oscuridad presenta poemas bilingües ilustrados de Emily Brontë. Estuche Hermanas Brontë añade Jane Eyre de Charlotte Brontë, frente al volumen único con cantos pintados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399060812",
-        "isbn-9791370311360",
-        "isbn-9788491056645",
-        "isbn-9788466391139",
-        "isbn-9788491055280"
+        "isbn-9788491058403",
+        "isbn-9791387922412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "978f9190901f0e4b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "57792eed9978187e",
+  "origen": "meta-web"
 }

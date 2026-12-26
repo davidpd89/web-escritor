@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Bastien Vives y quiere La blusa (Comics y novelas graficas) como cómic y novela gráfica de 210 páginas enmarcado en narrativa contemporánea. Quien evite ese cruce temático o no quiera tapa dura de Diabolo Ediciones tendrá menos interés.",
+      "texto": "Un cambio de ropa que altera la vida de una universitaria interesará a lectores de narrativa gráfica introspectiva. La experiencia de Séverine parte de una situación doméstica corriente y adquiere una dimensión personal y sensual cuando comienza a utilizar una blusa prestada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa dura entre los formatos disponibles, con 210 páginas en castellano de Diabolo Ediciones. El formato rígido aguanta mejor el uso continuado y luce en regalo sin necesidad de otro soporte.",
+      "modulo": "encaje_documentado",
+      "texto": "La rutina de Séverine transcurre entre sus estudios, sus relaciones personales y su trabajo como canguro. Una prenda que recibe después de un pequeño accidente doméstico actúa como desencadenante de una transformación que desplaza el interés narrativo hacia su mundo interior.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría con Amistad estrecha (Sin coleccion), del mismo Bastien Vives publicado por Diabolo Ediciones. Ambos comparten público de cómic y novela gráfica de corte contemporáneo y tono observacional. La blusa (Comics y novelas graficas) desarrolla una historia más extensa de 210 páginas con foco en relaciones personales, frente al planteamiento más corto del otro.",
+      "texto": "Catorce de Julio también sitúa un encuentro inesperado en el origen de un conflicto personal. Allí la pérdida de un familiar durante un atentado conduce a una relación de protección, mientras La blusa parte de un incidente cotidiano y desarrolla sus consecuencias desde la intimidad y la sensualidad.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "editorial",
         "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788493793364"
+        "isbn-9788418320057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b8e98aa308e41fd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "98ba2a8eb394ef1d",
+  "origen": "chatgpt-web"
 }

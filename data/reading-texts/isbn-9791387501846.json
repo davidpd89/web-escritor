@@ -1,33 +1,31 @@
 {
   "id": "isbn-9791387501846",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños y con familias que buscan un cuento navideño corto, porque Quiero ser papá Noel, de José Carlos Román, tiene 40 páginas. No encaja con quien busque una novela juvenil extensa o una lectura para adultos.",
+      "texto": "De 4 a 7 años, Osito permite conocer el trabajo de Papá Noel mediante una conversación familiar con humor. Mientras prepara dulces de Nochebuena con mamá Osa, descubre que repartir regalos exige meses de organización. La historia utiliza su idea equivocada sobre esa profesión para explicar tareas, esfuerzo y responsabilidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, que aguanta mejor el uso repetido y la lectura compartida de un libro infantil de 40 páginas. Esa encuadernación también lo hace más adecuado como regalo que una edición de bolsillo.",
+      "modulo": "edad_y_formato",
+      "texto": "Osito y mamá Osa protagonizan un cuento navideño recomendado de 4 a 7 años. Sus 40 páginas ilustradas por Natalí Barbani desarrollan una conversación durante los preparativos de Nochebuena. La extensión y el diálogo permiten compartir la lectura y comentar las tareas que Papá Noel realiza antes de repartir los regalos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Piel de cocodrilo (INFANTIL) comparte con Quiero ser papá Noel la autoría de José Carlos Román y el destino infantil de ambos libros. Ambos se dirigen a lectores infantiles, aunque el primero parte de una leyenda africana sobre cocodrilos. Quiero ser papá Noel se centra en su propio protagonista y en su propio tema, sin repetir esa historia.",
+      "texto": "Piel de cocodrilo también presenta un animal protagonista y construye el relato alrededor de una explicación. Quiero ser papá Noel utiliza esa estructura para mostrar las obligaciones de un personaje navideño, mientras el otro cuento recurre a una leyenda africana para explicar las escamas del cocodrilo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387884307"
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e77e9f3c318e6453",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "337c72363d6d9f7f",
+  "origen": "copilot-web"
 }

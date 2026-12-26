@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados a la literatura de Jane Austen y a la gastronomía encuentran aquí una conexión entre ambos intereses. Autumn Rosewood toma como referencia culinaria las obras de la novelista.",
+      "texto": "Recetario temático de 136 páginas para aficionados a Jane Austen que disfrutan horneando inspirados en Orgullo y prejuicio, Emma o Mansfield Park. Autumn Rosewood cruza gastronomía y ambientación de época. Sirve para sobremesas de lectura.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El contenido reúne preparaciones culinarias vinculadas a Orgullo Y Prejuicio. La selección de recetas amplía sus referencias a otras obras de Jane Austen, estableciendo una conexión entre gastronomía y literatura.",
+      "texto": "Agrupa preparaciones asociadas a cenas, meriendas y bailes de la Regencia, como panquecitos de manzana con canela o galletas de mantequilla con lavanda. Disponible en tapa blanda y Kindle para consulta en mesa.",
       "evidencias": [
-        "titulo"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El recetario de inspiración literaria de Autumn Rosewood ofrece dos presentaciones: tapa blanda y Kindle. La versión impresa reúne las preparaciones inspiradas en Jane Austen en 136 páginas, mientras que Kindle proporciona la alternativa electrónica. La extensión indicada corresponde al volumen físico publicado en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "Se aparta de Cocina asiática y Lugma al anclar el menú en un imaginario novelesco británico antes que en una geografía culinaria real. Frente a Cocina en casa como Dani, prioriza el guiño literario sobre el repertorio diario.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387520991",
+        "isbn-9788467079609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e7d2792446187f6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1598b9a2099dbeb2",
+  "origen": "gemini-web"
 }

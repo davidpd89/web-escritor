@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adultos interesados en relatos corales de ocupación y supervivencia tienen en Plaza Brugmann, 33 una ficción centrada en la convivencia bajo vigilancia. Alice Austen construye el conflicto a partir de la desaparición de la familia Raphaël y la llegada de un funcionario nazi al edificio.",
+      "texto": "Para adultos de novela histórica coral centrada en un edificio, no en batallas. Charlotte Sauvin conoce el 4L de Plaza Brugmann, a Dirk y su saxofón y a Julian Raphaël hasta que su familia desaparece.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra ofrece Plaza Brugmann, 33 en tapa blanda con solapas y en Kindle, con 384 páginas registradas en la edición impresa. El ISBN 9791387640439 corresponde a esta publicación en castellano del 15 de octubre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Bruselas ocupada entra por la escalera de mármol: colección de arte desvanecida, funcionario nazi instalado y vecinos entre someterse o arriesgarlo todo. La confianza entre puertas se vuelve cuestión de vida o muerte.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benbécula sitúa un crimen en las Tierras Altas el 9 de julio de 1857, en clave de investigación. Plaza Brugmann, 33 reparte el peligro entre vecinos de Bruselas ocupada y una colección de arte desaparecida.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388412165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0cbae06e1546bda",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6b76d0ba00a0926b",
+  "origen": "meta-web"
 }

@@ -4,17 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que pisan, huelen y tocan plantas sin fijarse en ellas miran aquí la flora del entorno con otros ojos. El álbum, de 52 páginas, pregunta si las plantas se mueven, se comunican o son sensibles a la luz.",
+      "texto": "A partir de 8 años, acerca la botánica cotidiana a lectores curiosos mediante láminas y explicación accesible. Nuri Torrelles, traducida por Laura Vaqué Sugrañes e ilustrada por Clara Corman, firma 52 páginas. Sirve para observar plantas habituales.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
+        "traduccion",
+        "otros_papeles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 52 páginas en tapa dura de 14,5 por 20 centímetros y 630 gramos encajan con la franja desde 8 años como consulta breve. El peso relativo responde a un encuadernado compacto y denso. La edición privilegia la ilustración vegetal.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Flores guía por maravillas botánicas como el edelweiss y los nenúfares; Tan cerca y tan desconocidas se queda en las plantas cercanas que pasan desapercibidas. Atlas de la noche mira constelaciones, no el mundo vegetal cotidiano.",
+      "texto": "Comparte con Flores: y otras maravillas botánicas el interés por la flora próxima, aunque aquí adopta el pulso de álbum traducido con preguntas sobre movimiento y luz. Frente a Atlas de la noche, cambia el cielo estrellado por el suelo vegetal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e990b270d66cde26",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a2edf5c193569eab",
+  "origen": "gemini-web"
 }

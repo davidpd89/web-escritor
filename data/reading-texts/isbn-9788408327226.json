@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan libros ilustrados sobre calma y presencia ahora, en formato breve de 96 páginas, como propone El Pequeño Gurú: Aprende a estar en calma, aquí y ahora (Libros ilustrados). No encaja con quien espera una novela larga o un ensayo para adultos, porque la editorial lo sitúa en infantil.",
+      "texto": "Desde los 6 años, El Pequeño Gurú ayuda a niños que están aprendiendo a reconocer sus emociones y practicar la calma. Francesc Miralles, Héctor García y Marta Moreno presentan cuentos y actividades inspirados en enseñanzas de la India. La respiración, la atención al presente y la moderación se trabajan mediante ejercicios adaptados al público infantil.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Los cuentos de El Pequeño Gurú introducen ideas que después pueden explorarse mediante juegos y ejercicios. Las actividades trabajan la respiración, la atención y la relación entre las acciones y sus consecuencias. La combinación de relatos y pequeñas lecciones permite alternar lectura y práctica para desarrollar hábitos de calma.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 96 páginas de El Pequeño Gurú: Aprende a estar en calma, aquí y ahora (Libros ilustrados) resisten el uso repetido y funcionan como regalo visible. En Kindle, ese mismo contenido de 96 páginas se lleva en el móvil para leer en ratos cortos.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 6 años, El Pequeño Gurú ofrece una introducción ilustrada a la calma y la atención consciente. Sus 96 páginas combinan cuentos, juegos y ejercicios sobre respiración, confianza y moderación. Está disponible en tapa dura y Kindle, con actividades que relacionan las enseñanzas de la India con situaciones cotidianas de los niños.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Cuentos para quererte mejor: Ilustraciones de Raquel Díaz Reguera (Libros ilustrados), El Pequeño Gurú: Aprende a estar en calma, aquí y ahora (Libros ilustrados) comparte la línea de libros ilustrados de autoayuda infantil y la autoría de Francesc Miralles, pero pone el foco en calma aquí y ahora. Frente a El superpoder de ser tú: 6 cuentos para cultivar la autoestima (Universo de emociones), coincide en público infantil y en trabajo emocional, y se diferencia en estructura, 96 páginas centradas en un solo aprendizaje.",
+      "texto": "El superpoder de ser tú y El Pequeño Gurú trabajan el bienestar emocional infantil mediante cuentos. El primero reúne seis relatos para desarrollar la autoestima; el segundo incorpora juegos y ejercicios inspirados en la sabiduría de la India. La atención a la respiración y al momento presente distingue la propuesta de El Pequeño Gurú.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408194637",
         "isbn-9788408291442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32dbb2e6598f9d89",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa235086d99121e9",
+  "origen": "copilot-web"
 }

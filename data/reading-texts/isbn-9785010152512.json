@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "628 páginas de S. Shtemenko en Editorial Progreso lo sitúan en historia, con la indicación Libro primero. Quien busca un volumen histórico extenso en castellano encuentra esa extensión y esa división en libros.",
+      "texto": "La planificación militar soviética interesa a lectores de historia bélica que buscan testimonios desde el Estado Mayor. S. Shtemenko explica cómo se elaboraban las directivas y los informes destinados a Stalin desde mayo de 1943. Sus memorias recorren operaciones en Crimea, el Cáucaso, Manchuria y la campaña Bagratión.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El Estado Mayor General soviético durante la guerra recupera las memorias publicadas en Moscú en 1985 con traducción de Rodríguez. Dmitry Chasovennikov añade una introducción crítica que sitúa el testimonio de Shtemenko en su contexto histórico. El volumen incorpora setenta y nueve fotografías y diez mapas relacionados con las operaciones descritas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los informes nocturnos a Stalin y la preparación de directivas muestran el funcionamiento interno del mando soviético. S. Shtemenko reconstruye la planificación de operaciones como Bagratión y las campañas del Cáucaso y Manchuria. Su posición en la Dirección de Operaciones permite examinar la guerra desde las decisiones estratégicas y su coordinación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Armada soviética en la guerra 1941-1945: Con una introducción crítica, de N. Kuznetsov, aparece entre sus afines. Ese título delimita 1941-1945, mientras El Estado Mayor General soviético durante la guerra: Libro primero. Con una introducción crítica se presenta como Libro primero y alcanza 628 páginas.",
+      "texto": "La Armada soviética en la guerra 1941-1945 comparte con El Estado Mayor General soviético durante la guerra el testimonio de responsables militares soviéticos. Kuznetsov relata operaciones navales, mientras Shtemenko explica la planificación desde el mando central. La Gran Guerra Patria de la Unión Soviética ofrece una reconstrucción colectiva del conflicto elaborada por historiadores militares.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9785010152307"
@@ -28,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd5d945a4562ffdc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "785828b577f572c9",
+  "origen": "copilot-web"
 }

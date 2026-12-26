@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras fantásticas que disfrutan de la combinación de ciencia ficción y humor en novelas extensas. El título lo identifica como el n.º 5 de Carl el Mazmorrero y sus 744 páginas lo alejan de la búsqueda de una lectura breve o de una introducción a la serie.",
+      "texto": "Quinto volumen de Carl el Mazmorrero, de siete, para seguidores del concurso galáctico de supervivencia. Carl y la Princesa Dónut, la gata de su exnovia, entran en el sexto piso, el Coto de Caza, con dinosaurios y selva.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 744 páginas en castellano para quienes prefieren conservar la colección en papel. Kindle permite llevar la novela completa en un dispositivo electrónico sin cargar con el volumen físico, una diferencia relevante por su extensión y para quienes leen durante sus desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Turistas del exterior entran por fin en la mazmorra para cazar mazmorreros, entre ellos Vrah, veterana en busca de su mayor trofeo. La celebración llamada La Mascarada del Carnicero añade una princesa caída que busca venganza.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El portal de los dioses ferales (Carl el Mazmorrero 4) y El ojo de la novia frenopática (Carl el Mazmorrero 6) comparten autor y serie con esta novela de Matt Dinniman. La numeración de sus títulos sitúa ambos libros a cada lado de esta entrega, una distinción importante para quienes desean seguir la secuencia de lectura.",
+      "texto": "El portal de los dioses ferales precede a esta entrega con cuatro castillos en el quinto piso. El ojo de la novia frenopática sigue después con captura de monstruos; aquí el peligro viene de cazadores humanos como Vrah.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410466470",
-        "isbn-9788419260734",
-        "isbn-9788410466364"
+        "isbn-9788410466364",
+        "isbn-9788410466470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "015064b6a3baba00",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e9e946156526ed0c",
+  "origen": "meta-web"
 }

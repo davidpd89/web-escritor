@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde primaria que buscan humor y ciencia ficción en formato manga corto. Doraemon nº 07/15: 7 (Manga Kodomo), de Fujiko F. Fujio, no encaja con quien quiera novela sin dibujos o historias sin inventos y situaciones cotidianas transformadas.",
+      "texto": "Interesa a lectores desde 9 años que siguen a Doraemon y Nobita en el séptimo volumen de Fujiko F. Fujio. Recopila los volúmenes 19, 20 y 21 del manga original en 568 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda en este catálogo, con 568 páginas que recopilan varios volúmenes originales. Ese grosor funciona bien en papel para lectura por episodios y para compartir entre hermanos.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad indicada es 9 años para un tomo grueso de 568 páginas en tapa blanda. Los inventos del bolsillo mágico convierten el día a día de Nobita en aventuras y sorpresas seguidas.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Doraemon 05/15 (Manga Kodomo), de Fujiko F. Fujio, este Doraemon nº 07/15: 7 (Manga Kodomo) sigue la misma serie del gato robot con inventos del bolsillo mágico. Con Doraemon nº 08/15: 8 (Manga Kodomo), de Fujiko F. Fujio, comparte autoría y recopilación de volúmenes originales, pero cambia las aventuras concretas incluidas.",
+      "texto": "Doraemon nº 08/15 continúa con Shizuka, Suneo y Gigante en nuevas aventuras junto al gato robot. Gato espacial, 2. El despertar de la siensia cambia el bolsillo mágico por una nave con forma de gato y un nabo temporal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919764",
-        "isbn-9791387919498",
-        "isbn-9791388102103",
-        "isbn-9791388103957"
+        "isbn-9791388103957",
+        "isbn-9791388034305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdd12cb9319a7d50",
+  "encargo": 2,
+  "fuente_hash": "89d289387bbce89e",
   "origen": "meta-web"
 }

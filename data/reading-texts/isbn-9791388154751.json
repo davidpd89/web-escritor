@@ -4,39 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santiago Lorenzo titula Contenta una novela clasificada como narrativa contemporánea. Blackie Books la publica en castellano, en tapa dura y con 240 páginas, fechada el 2026-10-07. Quien siga a Santiago Lorenzo la distingue por ese título de una sola palabra frente a Los asquerosos y Los millones.",
+      "texto": "Para quien disfruta humor excéntrico sobre gente feliz al margen del triunfo. Cecilia debe rellenar cuarenta y cinco minutos de vídeo turístico en un pueblo donde no hay nada que sacar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "240 páginas en tapa dura componen Contenta, de Santiago Lorenzo, en la edición de Blackie Books. Lleva el ISBN 9791388154751, está en castellano y su fecha editorial es 2026-10-07. Kindle y audiolibro quedan fuera de los formatos disponibles citados.",
+      "modulo": "encaje_documentado",
+      "texto": "Encargo imposible de promoción municipal frente a vida amorosa que sí funciona con Josito. El contraste entre pueblo feo y felicidad sin ambición sostiene la rareza de Santiago Lorenzo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "isbn13",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los asquerosos lleva la firma de Santiago Lorenzo, como Contenta. El título Los millones, también de Santiago Lorenzo, permite comparar tres novelas del mismo autor con títulos de una o dos palabras.",
+      "texto": "Los millones enfrenta a un ganador sin DNI con noventa días para cobrar la Primitiva. Los asquerosos huye a la España vacía tras una agresión policial; Contenta se queda en un municipio infilmable y un novio que encaja.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388154744",
@@ -46,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bcf0127c40100cd",
+  "encargo": 2,
+  "fuente_hash": "cac78dacaa1be65e",
   "origen": "meta-web"
 }

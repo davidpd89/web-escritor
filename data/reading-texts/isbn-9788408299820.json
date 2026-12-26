@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer teatro de William Shakespeare en una pieza concreta, Coriolano (Clásica). Quien busque una colección amplia encontrará aquí un volumen de 208 páginas centrado en esa obra.",
+      "texto": "Coriolano interesa a lectores de tragedia política que valoren los conflictos de carácter por encima de los discursos ideológicos. Shakespeare presenta una obra dominada por la acción y la lucha por sobrevivir. Sus personajes afrontan dilemas materiales y políticos mediante un lenguaje austero, lleno de contradicciones y enfrentamientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Coriolano (Clásica), de William Shakespeare, se ofrece en tapa blanda de Austral Editorial, con 208 páginas. Es un volumen manejable para llevar a clase, subrayar parlamentos y leer la pieza completa en papel. No hay Kindle entre los formatos disponibles, así que quien lo necesite en pantalla tendrá que optar por otra edición.",
+      "modulo": "encaje_documentado",
+      "texto": "La tragedia de Coriolano sitúa el conflicto político en las decisiones y contradicciones de sus personajes. Su desarrollo concede especial importancia a la acción, las necesidades materiales y la supervivencia. El lenguaje de Shakespeare utiliza oposiciones y paradojas para mostrar tensiones humanas que admiten interpretaciones políticas diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Ángel-Luis Pujante distingue esta edición de Coriolano por su atención al estilo sobrio y a las contradicciones del lenguaje dramático. El propio Pujante firma una introducción dedicada a explicar las particularidades de la tragedia. Ambos elementos ofrecen herramientas para comprender su dimensión política y sus dificultades interpretativas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección de William Shakespeare, de William Shakespeare, comparte autoría. Coriolano (Clásica) se diferencia por limitarse a una obra, mientras que el otro título se presenta como colección.",
+      "texto": "Medida por medida y Coriolano pertenecen al teatro de Shakespeare más abierto a interpretaciones contradictorias. Medida por medida combina seriedad y comicidad para examinar la sexualidad y los juicios morales; Coriolano desarrolla una tragedia política centrada en la acción y la supervivencia. La diferencia principal está entre el conflicto ético de la tragicomedia y la dureza material de la tragedia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789361909184"
+        "isbn-9788467073867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "039b331e66e6ff10",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20c7413858e2d8d4",
+  "origen": "copilot-web"
 }

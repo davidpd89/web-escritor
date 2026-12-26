@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hitorijime My Hero 12, de Memeco Arii, es un manga romántico cuyo título lo identifica como el n.º 12. Su combinación de romance y cómic lo sitúa entre las lecturas centradas en relaciones sentimentales desarrolladas mediante narrativa gráfica.",
+      "texto": "El duodécimo Hitorijime My Hero interesa a lectores adultos de manga romántico sobre vínculos de protección y dependencia. Memeco Arii presenta la relación entre Masahiro, un joven vinculado a bandas, y Kosuke, el profesor que lo protege. La diferencia de autoridad entre ambos condiciona su cercanía.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Masahiro encuentra apoyo en Kosuke después de sufrir problemas con bandas y establecer una amistad con Kensuke, su hermano. Cuando Kosuke pasa a ser su profesor de matemáticas, la relación adquiere una dimensión escolar además de personal. La historia combina necesidad de protección, confianza y desigualdad de posiciones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hitorijime My Hero 12 se presenta en tapa blanda, con 200 páginas en castellano. Editorial Ivrea publica esta edición de Memeco Arii con el ISBN 9791388450907, correspondiente al 22 de septiembre de 2026.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Mis 100 novias que me quieren mogollon mogollon 16, de Rikito Nakamura y Yukiko Nozawa, comparte con Hitorijime My Hero 12 el romance desarrollado en formato manga. La primera parte de la situación de Rentaro Aijo, rechazado por las 100 chicas a las que se declaró; la obra de Memeco Arii se identifica como el volumen 12 de otra serie romántica.",
+      "texto": "Las disertaciones de Noumi también desarrolla un romance entre hombres en un entorno académico, pero sitúa el vínculo en estudios de filosofía. Hitorijime My Hero combina la relación afectiva con problemas de bandas y la autoridad de un profesor. Cherry Blossoms After Winter comparte el romance entre chicos, aunque parte de otra situación personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388487880"
+        "isbn-9791387919771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9516aed79dbf5f6",
+  "encargo": 2,
+  "fuente_hash": "11bc6f58dd446202",
   "origen": "copilot-web"
 }

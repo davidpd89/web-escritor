@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ramón firma Después del corazón, un libro de poesía incluido por la editorial en novela juvenil y poesía. Su extensión breve marca una lectura poética juvenil, no una novela desarrollada.",
+      "texto": "A partir de los 16 años, Después del corazón interesa a lectores de poesía sobre el duelo y la identidad. Ramón organiza el recorrido emocional en tres actos: El Eco, El Vacío y La Reconstrucción. Las imágenes de flores, raíces y espejos acompañan una voz poética que atraviesa la pérdida y busca una nueva forma de reconocerse.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, la lectura plantea experiencias de pérdida, heridas emocionales y desorientación personal. El vacío y la desaparición de antiguas versiones de uno mismo aparecen como motivos recurrentes. Su tratamiento es simbólico y poético, mediante imágenes de máscaras, agua y recuerdos, con una progresión que termina abriendo espacio a la recuperación.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ramón publica Después del corazón con Editorial Cuadranta solo en tapa blanda. Son 60 páginas en castellano de poesía incluida también en novela juvenil. No hay Kindle ni audiolibro para este libro breve.",
+      "modulo": "encaje_documentado",
+      "texto": "El Eco, El Vacío y La Reconstrucción marcan tres momentos de un proceso de transformación interior. La voz poética recupera recuerdos, se enfrenta a una identidad fragmentada y explora la posibilidad de recomponerse. Las flores y los espejos funcionan como símbolos de permanencia y cambio, de modo que la estructura ofrece un recorrido emocional más que una historia de acontecimientos externos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde la grieta comparte el terreno poético breve que sugiere su título, mientras Después del corazón pone el corazón en el centro desde la portada. Con todo tu corazón: Una oda al amor: 334 (ITES) también nombra el corazón, pero lo plantea como oda al amor.",
+      "texto": "Duelo de raíces comparte con Después del corazón el tratamiento poético del dolor y la memoria, pero incorpora una dimensión femenina y cósmica. A la sombra de los muchachos en flor plantea la pérdida desde la experiencia de abandonar una isla. Ramón sitúa el conflicto en la transformación de la identidad y organiza el proceso mediante tres actos que avanzan hacia la reconstrucción.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387951665",
-        "isbn-9791388202872"
+        "isbn-9791388356391",
+        "isbn-9780998843704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d288debe8d8acdc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3f53c7f3a6a89774",
+  "origen": "copilot-web"
 }

@@ -4,34 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tras El mundo amarillo, Albert Espinosa pasa de presentar a esas personas situadas entre amor y amistad a explicar cómo localizarlas y permitir que aparezcan. También aborda qué hacer ante su pérdida, en el número 2 de 3 de la serie.",
+      "texto": "Interesa a quien leyó El mundo amarillo y quiere pasar de descubrir a los amarillos a buscarlos y dejarse encontrar. Es la segunda de tres de Albert Espinosa, con la pérdida de esas personas entre amor y amistad en el centro.",
       "evidencias": [
-        "sinopsis_editorial",
         "saga_amazon",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo la ofrece en tapa dura como edición limitada dentro de Libros firmados. Se distingue de la continuación ordinaria por esa presentación, manteniendo el paso desde El mundo amarillo.",
+      "evidencias": [
+        "edicion",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo amarillo presenta primero a esas personas que iluminan con una conversación; este volumen pasa a cómo buscarlas. Estaba preparado para todo menos para ti (Best Seller | Ficción) es otro título de Albert Espinosa, fuera de esa secuencia numerada.",
+      "texto": "El mundo amarillo presenta a los amarillos que dan sentido a la vida, antes de aprender a buscarlos. Los secretos que jamás te contaron comparte universo de Albert Espinosa y búsqueda de felicidad diaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "saga_amazon"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788425371844",
         "isbn-9788466357821",
-        "isbn-9788483469071",
-        "isbn-9788466362214"
+        "isbn-9788483469071"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: «2027-03-11» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "22b0caef4013e1d8",
+  "encargo": 2,
+  "fuente_hash": "0932226a024c61f6",
   "origen": "meta-web"
 }

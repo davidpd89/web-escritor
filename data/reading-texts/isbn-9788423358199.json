@@ -4,40 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid (Imago Mundi) de Andrés Trapiello encaja con quien sigue Biografías y memorias e Historia centrada en Madrid con 560 páginas. No encaja con quien busca poesía o guía de viajes corta.",
+      "texto": "Interesa a lectores de Andrés Trapiello que buscan historia de Madrid contada en clave personal y literaria. Relato recorre ciudad desde sus inicios hasta hoy en 560 páginas en tapa dura.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Madrid (Imago Mundi) de Andrés Trapiello está en Tapa dura con 560 páginas de Ediciones Destino. La tapa dura protege el lomo en relecturas y queda bien como regalo de historia de la ciudad.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madrid (Imago Mundi) de Andrés Trapiello dialoga con Madrid 1945: La noche de los Cuatro Caminos (Imago Mundi). Si el segundo se centra en un episodio concreto, este abre el foco a la ciudad entera.",
+      "texto": "Fractal abre puerta a Salón de pasos perdidos, veinticuatro tomos de diarios y novela. Madrid se concentra en una ciudad y su historia completa desde inicios hasta hoy.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423361885"
+        "isbn-9788411487603"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
-  "fuente_hash": "a42262cb7b796366",
+  "encargo": 2,
+  "fuente_hash": "7206253c1b89e67e",
   "origen": "meta-web"
 }

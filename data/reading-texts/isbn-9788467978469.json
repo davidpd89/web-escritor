@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic de Tsutomu Takahashi y busca continuar Guitar shop rosie 02: 2, cuyo título lo identifica como el n.º 2. Quien prefiera una historia cerrada en un solo volumen o narrativa sin viñetas encontrará aquí una entrega de 224 páginas.",
+      "texto": "Costumbrismo musical para lectores de Tsutomu Takahashi que quieran su vena melómana y sus días en una banda de rock. Angus y Malcolm regentan una tienda de reparación de guitarras, ganan poco dinero y son fans incondicionales de AC/DC.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para leer sus 224 páginas y llevarlo fuera de casa. Es la opción indicada si se busca el ejemplar físico de Norma Editorial en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Hikako, joven empleada llena de energía, se suma a los dos hermanos en la Guitar Shop Rosie. El tomo descubre instrumentos nuevos y clientes con personalidad y problemas propios, en episodios breves de tienda y reparación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Detonation Island 06: 6 y con Jumbo Max 04: 4 porque los tres llevan la firma de Tsutomu Takahashi. La diferencia inmediata está en la serie y en el número que marca cada título, así que Guitar shop rosie 02: 2 es la elección para seguir esta en concreto.",
+      "texto": "Detonation Island 06 encierra a Takashi entre pandillas en un centro de menores. Jumbo Max 04 urde venganza alrededor de una pastilla; Guitar shop rosie baja el pulso a clientes y guitarras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467970548",
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f595e711e06b1394",
+  "encargo": 2,
+  "fuente_hash": "73ca7d1bb81b42e0",
   "origen": "meta-web"
 }

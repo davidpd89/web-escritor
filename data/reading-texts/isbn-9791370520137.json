@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que disfrutan del misterio narrado mediante viñetas y prefieren tomos de extensión considerable. Sus 600 páginas lo alejan de quienes buscan una historieta breve o prefieren el suspense desarrollado exclusivamente mediante prosa.",
+      "texto": "Lectores adultos de thriller psicológico siguen a Takeda, viudo con cáncer terminal, buscando al culpable de Sawako. Nobuyuki Fukumoto y Kaiji Kawaguchi firman 600 páginas de duelo y obsesión.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "16 años marca la recomendación para asesinato de una hija desaparecida hace catorce años y cáncer terminal. Takeda decide acabar con todo la noche en que la policía encuentra el cuerpo de Sawako.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 600 páginas de narrativa gráfica en castellano, por lo que constituye un volumen de considerable extensión. El formato impreso permite seguir la distribución de las viñetas y retroceder para revisar detalles visuales relacionados con el misterio.",
+      "modulo": "encaje_documentado",
+      "texto": "Takeda perdió a su mujer, tiene cáncer terminal y decide acabar con todo cuando la policía halla el cuerpo de Sawako, desaparecida hace catorce años. Queda menos de un año para que el asesinato prescriba a los quince según ley japonesa, y su último gesto se vuelve cacería obsesiva por el culpable.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Confesión comparte con este volumen la autoría de Nobuyuki Fukumoto, lo que permite explorar su trabajo en distintas obras. En Confesión figura también Kaiji Kawaguchi como autor, mientras que Mientras siga vivo Núm. 01: 1 presenta únicamente a Nobuyuki Fukumoto y el título lo identifica como el n.º 1.",
+      "texto": "Confesión, de Nobuyuki Fukumoto y Kaiji Kawaguchi, parte de accidente de alpinismo y pecado confesado a Ishikura. Noise altera un pueblo de arroz e higos; aquí el plazo legal aprieta la búsqueda.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9c641f93987aa55",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e5a57dfdebd97605",
+  "origen": "meta-web"
 }

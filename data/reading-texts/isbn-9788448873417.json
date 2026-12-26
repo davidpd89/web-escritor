@@ -4,49 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro infantil para lectores que disfrutan de Peppa Pig y de las historias relacionadas con sus juegos y actividades. Sus 48 páginas reúnen situaciones en el parque, la playa y el bosque; no responde a la búsqueda de una novela juvenil con una trama extensa.",
+      "texto": "De 0 a 3 años, los niños que empiezan a manipular libros pueden conocer cuatro historias de Peppa Pig y su familia. La pequeña biblioteca incluye a Evie y sitúa cada cuento en un espacio diferente: parque, playa, bosque o casita de juegos. Las situaciones cotidianas permiten reconocer actividades familiares mediante relatos breves.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de cartón para compartir historias y reconocer situaciones de juego cotidiano. El título reúne cuatro propuestas relacionadas con el parque, los castillos de arena, la casita de juegos y los paseos por el bosque, distribuidas en 48 páginas.",
+      "texto": "Los cuatro libros de cartón pueden leerse por separado y manipularse durante la lectura compartida. Cada uno presenta una situación familiar en un lugar distinto, lo que permite nombrar espacios y actividades mientras el niño observa las ilustraciones. El tamaño reducido de la biblioteca facilita que los pequeños elijan y hojeen uno de los cuentos.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con páginas de cartón y una extensión de 48 páginas. Este formato permite manipular el libro durante la lectura compartida y conservarlo en una estantería infantil; también puede entregarse como regalo físico.",
+      "modulo": "edad_y_formato",
+      "texto": "La biblioteca está dirigida a niños de 0 a 3 años y reúne cuatro libros de cartón con 48 páginas en total. Su presentación compacta facilita el manejo por manos pequeñas. Los relatos sobre Peppa, Evie y el resto de la familia se distribuyen entre escenarios cotidianos, con una extensión adecuada para lecturas breves acompañadas.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Peppa Pig. Un cuento - Navidad en familia comparte personajes y autoría con el libro juguete de Hasbro dedicado a las actividades cotidianas. Ambos pertenecen a la narrativa infantil, aunque el cuento navideño se centra en una celebración familiar y el libro de cartón reúne distintas situaciones de juego.",
+      "texto": "Peppa Pig. Libro juguete - ¿Dónde está Peppa? propone localizar personajes y objetos durante una visita turística de la familia Pig a España. Un día con Peppa reúne cuatro cuentos de cartón ambientados en el parque, la playa, el bosque y la casita de juegos. Ambos presentan actividades familiares, pero uno utiliza la búsqueda visual y el otro ofrece relatos breves independientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788448874865"
+        "isbn-9788448872915",
+        "isbn-9788448873219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b41606fc7c7a7af",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "a709cc4c98cc2f85",
+  "origen": "copilot-web"
 }

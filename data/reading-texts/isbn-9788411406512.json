@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eerie nº 20/27 (Terror) reúne 280 páginas dentro del cómic de terror y figura firmado por Varios autores. Su público natural son lectores de narrativa gráfica interesados en esa temática, no quienes buscan historias alejadas del terror. El título lo identifica como el n.º 20 de 27, un dato relevante para quien organiza sus lecturas por volúmenes.",
+      "texto": "Lectores exigentes de cómics de terror recuperan las revistas Eerie núms. 95 a 99 en tapa dura. Criaturas tiburón bípedas, asesinos tatuados y árboles genealógicos malditos llenan el volumen 20.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 280 páginas, Eerie nº 20/27 (Terror) permite escoger entre tapa dura y Kindle. La tapa dura de Planeta Cómic responde a la lectura y conservación de un ejemplar físico, mientras que Kindle evita transportar el volumen impreso. La elección depende de si se prefiere mantener una colección material o leer en pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La indicación de 14 años convive con asesinos, desastres en viajes en el tiempo y justicia sobrenatural. Son historias cortas de terror clásico, con lo extraño y lo hórrido como materia central.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Torre regresa en aventuras continuadas de Bill DuBay y Luis Bermejo entre relatos cortos atemporales. Ángeles caídos entrelaza justicia sobrenatural en una gran ciudad dentro del tomo recopilatorio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 23/29 (Terror) es una referencia cercana a Eerie nº 20/27 (Terror): ambos pertenecen al terror gráfico y están atribuidos a Varios autores. Sus títulos identifican colecciones distintas y posiciones diferentes dentro de ellas. La comparación interesa a quienes buscan publicaciones del mismo género sin confundir los volúmenes de cada serie.",
+      "texto": "Creepy nº 12/29 (Terror) mezcla terror, suspense, ciencia ficción y humor de creadores legendarios. Eerie 20 recopila los números 95 a 99, con Torre y Ángeles caídos como hilos continuados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406253"
+        "isbn-9788411406147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c60dd343f3f4c4a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3488eb93354c09a2",
+  "origen": "meta-web"
 }

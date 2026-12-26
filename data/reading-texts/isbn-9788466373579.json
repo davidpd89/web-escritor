@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores que buscan una pieza breve de Virginia Woolf dentro de los clásicos y la narrativa contemporánea. Quienes esperen un tratado técnico o un manual de ocio y tiempo libre no encontrarán ese enfoque.",
+      "texto": "La perspectiva de un perro sobre la sociedad victoriana atraerá a quienes disfrutan de narradores y protagonistas poco convencionales. Flush interpreta las emociones humanas desde su relación afectiva con la poeta Elizabeth Barrett Browning.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo, con 168 páginas, cabe en cualquier mochila para leer en desplazamientos cortos. El formato Kindle permite llevar la obra en el móvil o lector electrónico sin sumar peso.",
+      "modulo": "encaje_documentado",
+      "texto": "Los celos de un cocker spaniel ante el noviazgo de su dueña con Robert Browning introducen el conflicto sentimental de la novela. Virginia Woolf combina el humor con la reconstrucción biográfica basada en la correspondencia de la poeta.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Laura Fernández firma el prólogo que acompaña a esta biografía novelada. Su incorporación ofrece una lectura introductoria adicional antes de entrar en la peculiar reconstrucción que Virginia Woolf realizó de la existencia del perro.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al faro comparte con Flush el interés por las relaciones afectivas dentro del entorno doméstico. La primera novela parte de una familia reunida junto al mar, mientras Flush observa las emociones de sus compañeros humanos desde una sensibilidad animal.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781836472568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f962a958374cb330",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3ac2a799754d0138",
+  "origen": "chatgpt-web"
 }

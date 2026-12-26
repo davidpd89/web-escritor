@@ -1,36 +1,31 @@
 {
   "id": "isbn-9791399255546",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cultura y educación que busquen un ensayo breve de Emilio Carrillo y Lola Rumi. No encaja con quien busque una novela o un manual con actividades, porque Cultura y Educación se presenta como ensayo.",
+      "texto": "La crisis de la educación contemporánea se examina en este cuaderno desde una perspectiva cultural y espiritual. Interesa a docentes y lectores preocupados por la sobreprotección infantil, los cambios tecnológicos y el sentido de enseñar. Emilio Carrillo y Lola Rumi defienden una formación orientada al discernimiento y al desarrollo de las capacidades personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cultura y Educación, de Emilio Carrillo y Lola Rumi, se publicó en tapa blanda en Editorial Ecosofía con 90 páginas, así que la edición física es fina, fácil de llevar y de anotar en clase o en casa. En Kindle, esas mismas 90 páginas se leen en el móvil sin cargar con el libro y se busca un pasaje con rapidez. Quien prefiera papel elige la tapa blanda; quien lea sobre todo en el móvil tiene la versión Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cultura y Educación vincula el deterioro de la enseñanza con una pérdida de atención a las dimensiones humanas y espirituales. Emilio Carrillo y Lola Rumi examinan la influencia de la inteligencia artificial y las prácticas de crianza sobreprotectora. Su propuesta sitúa la consciencia, el criterio propio y el cultivo de talentos en el centro de la actividad educativa.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Cómo no Sabéis Interpretar los Signos de los Tiempos?: Proyecto de Investigación: Consciencia y Sociedad Distópica comparte autor con Cultura y Educación, Emilio Carrillo, y una mirada reflexiva sobre la sociedad. El primero plantea un proyecto de investigación, mientras el segundo se centra en cultura y educación en un texto más breve.",
+      "texto": "¿Cómo no Sabéis Interpretar los Signos de los Tiempos? también parte de una reflexión sobre las transformaciones sociales contemporáneas y la consciencia. Cultura y Educación delimita ese análisis al ámbito formativo y cultural. El vigésimo Cuaderno de la Academia se ocupa especialmente de la sobreprotección, la enseñanza y la influencia de la inteligencia artificial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399255515"
@@ -39,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60fb62b91a5c1731",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8db5c021714d880b",
+  "origen": "copilot-web"
 }

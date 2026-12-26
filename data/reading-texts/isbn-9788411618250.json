@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nana nº 01/07: 1 (Manga Shojo), de Ai Yazawa, encaja con quien busca manga romántico y juvenil para empezar una serie larga en 552 páginas. Quien prefiere un tomo autoconclusivo puede encontrarlo demasiado extenso como primera toma de contacto.",
+      "texto": "El primer tomo de la recopilación de Nana en siete volúmenes permite iniciarse en el manga sentimental de Ai Yazawa. Su planteamiento interesa a lectores que disfrutan de historias protagonizadas por mujeres que buscan definir su futuro mediante decisiones propias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 552 páginas se leen bien en papel y se guardan como primer volumen de la colección. En Kindle se lleva entero en el móvil y evita cargar un tomo grueso.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos jóvenes llamadas Nana protagonizan sendas historias sentimentales que sirven de punto de partida a la serie. La premisa concede importancia a la capacidad de decidir sobre la propia vida y vincula los conflictos amorosos con la búsqueda de la felicidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 02/07: 2 (Manga Shojo), también de Ai Yazawa, continúa la misma historia que Nana nº 01/07: 1 (Manga Shojo). La comparación sirve para decidir si se sigue la serie en orden, no para elegir entre historias distintas.",
+      "texto": "Nana nº 02/07 desarrolla los conflictos sentimentales planteados al comienzo de la serie mediante el descubrimiento de una relación secreta. El primer tomo presenta a las dos protagonistas y establece la búsqueda de la felicidad y la autonomía personal como ejes narrativos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788411619011"
@@ -35,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9e020af875be55d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "964a7cbdb43adb28",
+  "origen": "chatgpt-web"
 }

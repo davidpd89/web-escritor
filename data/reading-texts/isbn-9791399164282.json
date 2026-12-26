@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enrique Trogal ordena una Bibliografía sentimental (des)ordenada, identificada en el título como 35 de Adivinos. Es un libro de poesía de 130 páginas en castellano. El juego entre bibliografía, sentimiento y desorden define su planteamiento ya desde la cubierta.",
+      "texto": "La recuperación de un poemario publicado en 1991 interesa a lectores adultos de poesía autobiográfica y reflexiva. Enrique Trogal reúne el texto original con poemas posteriores que prolongan sus preocupaciones. La memoria, los cambios emocionales y las dudas sobre la creación literaria articulan esta nueva versión.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mahalta Ediciones publica Bibliografía sentimental (des)ordenada: 35 (Adivinos) solo en tapa blanda. La edición en castellano suma 130 páginas, lleva el ISBN 9791399164282 y está fechada el 2026-11-03. Kindle, audiolibro y tapa dura no aparecen entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El libro recupera una obra anterior que su autor considera incompleta en su primera publicación. Los poemas añadidos establecen una continuidad entre aquella escritura y sus reflexiones actuales. La ironía, el desconsuelo y las referencias literarias se combinan con paisajes que expresan estados emocionales y preguntas sobre la creación.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inventario del tránsito, de Jorge Enrique González Pacheco, comparte con Bibliografía sentimental (des)ordenada la idea de reunir y ordenar materiales, tránsito frente a bibliografía. A la deriva (Eria), de Bartolomé Ferrando, sugiere en cambio un desplazamiento sin rumbo fijo desde el título.",
+      "texto": "Los ojos tras la máscara comparte la poesía meditativa y el examen de la identidad, pero organiza su reflexión alrededor de la distancia entre apariencia y autenticidad. Poesía escogida 1974-2019 también reúne textos de distintas etapas creativas. Bibliografía sentimental incorpora poemas nuevos a una obra publicada originalmente en 1991.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399297522",
-        "isbn-9791387753757"
+        "isbn-9791388054471",
+        "isbn-9786289666700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d260de23cdabfc69",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72a743c3423b8dc3",
+  "origen": "copilot-web"
 }

@@ -1,44 +1,35 @@
 {
   "id": "isbn-9788426407184",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne Carson ordena La belleza del marido como un ensayo narrativo en 29 tangos, en edición bilingüe inglés-español. Lumen lo publica en Poesía con 224 páginas, para leerlo en ambas lenguas.",
+      "texto": "Recomiendo estos tangos a lectoras de poesía narrativa sobre matrimonios que se desmoronan. Anne Carson cuenta una historia íntima en 29 piezas, alrededor de la idea de Keats sobre belleza y verdad.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Escenas, diálogos y reflexiones alternan como un baile que hay que seguir hasta el final. El amor se mira con brutalidad y humor oscuro, sin convertir el matrimonio en anécdota cerrada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Bilingüe inglés-español distingue esta edición de Lumen de La belleza del marido, de Anne Carson. Se publicó el 28 de marzo de 2019 dentro de Poesía, con 224 páginas y estructura en 29 tangos.",
+      "texto": "Inglés y español conviven en edición bilingüe de Lumen, primer libro de Carson publicado en España. Tener el original junto a la traducción permite cotejar escenas y diálogos en ambas lenguas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La belleza del marido en edición bilingüe inglés-español ocupa 224 páginas en tapa blanda de Lumen. No aparece versión en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Norma Jeane Baker de Troya (2 edición) (TEATRO), de Anne Carson, lleva a la misma autora al teatro. La belleza del marido (edición bilingüe inglés-español): un ensayo narrativo en 29 tangos (Poesía) se organiza en 29 tangos bilingües.",
+      "texto": "Norma Jeane Baker de Troya lleva a Carson al teatro y la parodia ética y estética. Devociones reúne poesía de Mary Oliver en edición bilingüe, antología amplia frente a un solo matrimonio en tangos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387604622"
@@ -47,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e89810f9dae9cad9",
+  "encargo": 2,
+  "fuente_hash": "73811e02dd6435b1",
   "origen": "meta-web"
 }

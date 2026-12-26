@@ -1,47 +1,40 @@
 {
   "id": "isbn-9791399274523",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La combinación de fantasía y misterio define el tipo de lectura al que se vincula Bestias extrañas, de Yan Ge. Su clasificación temática reúne elementos fantásticos y de intriga, por lo que se sitúa entre las obras narrativas para adultos interesados en esa combinación de géneros.",
+      "texto": "Las criaturas de Yong An interesan a lectores de fantasía que explora la convivencia entre humanos y seres extraordinarios. Yan Ge presenta especies sometidas a reglas particulares: unas mueren al reír, otras proporcionan fortuna y algunas poseen ascendencia divina. La ciudad reúne distintas formas de existencia bajo una misma realidad cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En Yong An, la convivencia entre humanos y criaturas extraordinarias introduce una realidad donde cada especie posee características propias. Las Bestias Desolación no sobreviven a la risa, mientras las Bestias Felicidad están relacionadas con la buena fortuna. La existencia de seres de procedencia divina completa una ambientación fantástica construida sobre distintas formas de vida.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bestias extrañas tiene 192 páginas y se presenta en tapa blanda. Shiro Libros publica esta edición de Yan Ge en castellano, con fecha del 11 de noviembre de 2026 y el ISBN 9791399274523.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El detective que tenía mariposas en el estómago (Midian), de Alfredo Álamo Marzo, permite comparar el componente de misterio con el de Bestias extrañas, de Yan Ge. El primer título sitúa la figura de un detective en el centro de su planteamiento, mientras Bestias extrañas combina la fantasía con el misterio y utiliza las bestias como referencia central de su título.",
+      "texto": "El círculo escarlata comparte con Bestias extrañas su presencia en un catálogo de ficción relacionada con el misterio, aunque las propuestas parten de elementos distintos. Yan Ge sitúa su historia en Yong An, donde conviven humanos y criaturas sometidas a reglas sobrenaturales. El interés de Bestias extrañas reside en las particularidades de esas especies y sus relaciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494756542"
+        "isbn-9788468372198",
+        "isbn-9788468348964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4da705e8664425d5",
+  "encargo": 2,
+  "fuente_hash": "513829d23f655485",
   "origen": "copilot-web"
 }

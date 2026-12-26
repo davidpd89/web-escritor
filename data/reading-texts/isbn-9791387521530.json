@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Walter Benjamin se lee aquí dentro de un proyecto de 11 volúmenes en español. Interesa a quien siga su pensamiento en una traducción unificada de términos y conceptos fundamentales.",
+      "texto": "A partir de 18 años, para lectores que trabajan el corpus de Walter Benjamin con criterio filológico. Volume de 728 páginas en tapa blanda que busca unificar conceptos dentro de un proyecto de once tomos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Abada traslada al español, por primera vez en su edición más completa, el proyecto alemán de Suhrkamp Verlag, Gesammelte Schriften. El plan suma 11 volúmenes, con uniformidad en la traducción y unificación de términos y conceptos de Walter Benjamin.",
+      "texto": "Traducción de Manuel Cuesta basada en la edición alemana de Suhrkamp Verlag, concebida para superar entregas parciales en castellano. Forma parte de un conjunto de once volúmenes con terminología homogénea bajo el sello de Abada Editores.",
       "evidencias": [
+        "traduccion",
         "editorial",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Traducir por primera vez al español la edición más completa ordena el propósito del volumen. Frente a versiones parciales y fragmentarias, se busca presentar el pensamiento de Benjamin de manera íntegra y compleja.",
+      "texto": "Presenta el pensamiento benjaminiano como sistema articulado y no como piezas sueltas sujetas a modas editoriales. Se apoya en la edición alemana de Suhrkamp Verlag, vinculada a Hermann Schweppenhäuser, Theodor W. Adorno y Gershom Scholem.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obra de arte en la época de su reproducibilidad técnica (LECTURAS DE FILOSOFÍA) concentra la atención en una obra concreta de Walter Benjamin. Obra completa, en cambio, pertenece al proyecto de 11 volúmenes basado en Gesammelte Schriften.",
+      "texto": "A diferencia de La obra de arte en la época de su reproducibilidad técnica, centrada en un texto aislado, este tomo integra el ensayo en una arquitectura mayor. Frente a Cicerón. Obras retóricas menores, responde a un proyecto sistemático de once volúmenes de filosofía moderna.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387521448"
+        "isbn-9791387521448",
+        "isbn-9788491597704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80cfbc2233c23a60",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a58d7b99e57e167c",
+  "origen": "gemini-web"
 }

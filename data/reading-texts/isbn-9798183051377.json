@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias y aulas que buscan lectura en verso para niños de 4 a 8 años con Fábulas Y Versos: Doña Iguana y Don Conejo, La Mariposa Monarca, La Libélula, el Mono y el Leopardo de Mari Lauret Fuerte. No encaja con quien busca novela juvenil o poesía para adultos, porque son tres historias cortas de animales parlantes sobre empatía y medioambiente.",
+      "texto": "Niños de 4 a 8 años que escuchan rimas en voz alta tienen tres cuentos en verso. Doña Iguana, Don Conejo, la Mariposa Monarca, la Libélula, el Mono y el Leopardo enseñan empatía y medioambiente.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 58 páginas de American Book Studios, sirve para leer en voz alta y compartir ilustraciones en familia o en el aula. En Kindle, también, se lleva en el móvil y permite ampliar el verso para primeros lectores.",
+      "modulo": "edad_y_formato",
+      "texto": "58 páginas en tapa blanda y Kindle reúnen animales parlantes y aventuras rimadas para compartir en aula o familia. El tramo de 4 a 8 años acompaña primeros pasos en lectura, poesía y música.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cántame Una Historia reúne cuentos latinos en verso de varios autores para público infantil y juvenil. Fábulas y Versos concentra tres cuentos de Mari Lauret Fuerte sobre empatía, entorno y alimentación saludable.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798890981011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b6be63ae5c10258",
+  "encargo": 2,
+  "fuente_hash": "17ef1e3a210a1d4c",
   "origen": "meta-web"
 }

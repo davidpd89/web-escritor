@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza con Mi primer cómic y busca misterio y aventuras con humor en formato viñeta; la editorial lo incluye en aventuras, misterio, infantil. No encaja con quien evita el cómic o prefiere thriller sin componente humorístico.",
+      "texto": "Desde los 7 años, los niños aficionados a los detectives animales pueden comenzar la serie Pandilla Paloma. Andrew McDonald y Ben Wood presentan tres casos protagonizados por Rock, Rizos, Piruetas, Mensa y GranPapada. Las desapariciones de migas y murciélagos combinan investigación con humor absurdo.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El misterio de las migas de pan abre una serie de cuatro libros y reúne tres investigaciones en 208 páginas. Está recomendado desde los 7 años y pertenece a una colección de primeros cómics. Los casos independientes permiten alternar la lectura de las aventuras de las cinco palomas detectives.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas de Pandilla Paloma 1 - El misterio de las migas de pan (Mi primer cómic) se manejan bien en mochila y lectura compartida. En Kindle se lleva entero en el móvil para trayectos cortos y relecturas rápidas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y colección con Pandilla Paloma 2 - El misterio del avestruz fugado (Mi primer cómic) y con Pandilla Paloma 3 - El misterio del ladrón de nidos (Mi primer cómic), de Andrew McDonald, Ben Wood. Todos son misterio en cómic, pero este primer título presenta a la pandilla, mientras los otros continúan con casos distintos dentro de la misma serie.",
+      "texto": "Pandilla Paloma 2 - El misterio del avestruz fugado continúa las investigaciones del mismo grupo, pero incorpora un avestruz escapado y un inventor sospechoso. El misterio de las migas de pan introduce a los protagonistas mediante desapariciones en el parque y problemas con murciélagos. Ambos reúnen tres casos de humor detectivesco.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788448871796",
-        "isbn-9788448873547",
-        "isbn-9788448859732"
+        "isbn-9788448871796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de414e7524081e33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8d553304684cfd21",
+  "origen": "copilot-web"
 }

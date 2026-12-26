@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo queda en casa: Cuentos escogidos (Narrativa) encaja con quien quiere los relatos de Alejandra Pizarnik reunidos en 1072 páginas. Pide lector de narrativa contemporánea y relatos, no de novela histórica breve o de manual práctico.",
+      "texto": "Los veinticuatro cuentos escogidos por Alice Munro ofrecen un recorrido por su narrativa ambientada en localidades canadienses. Interesan a lectores de relatos sobre relaciones personales y conflictos que permanecen ocultos bajo las rutinas domésticas. La extensión del volumen permite conocer distintas etapas de su carrera literaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Todo queda en casa: Cuentos escogidos (Narrativa) aparece en tapa blanda con 1072 páginas. Ese volumen funciona mejor en mesa de lectura que en bolsillo y requiere marcapáginas sólido para una lectura larga.",
+      "modulo": "encaje_documentado",
+      "texto": "Las comunidades canadienses de Alice Munro sirven de escenario a historias donde los gestos cotidianos esconden tensiones emocionales. La autora examina las contradicciones humanas mediante conflictos domésticos y relaciones personales. La selección de veinticuatro cuentos permite seguir la evolución de ese enfoque a lo largo de su producción.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alice Munro realizó personalmente la selección de veinticuatro relatos que recorren su carrera. El volumen incorpora como prólogo una entrevista en la que la escritora habla de su obra, utilizada como discurso de agradecimiento por el Premio Nobel de Literatura. La recopilación supera las mil páginas y reúne textos de diferentes etapas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una traición mística: Antología de relatos (Narrativa), de Alejandra Pizarnik, comparte autora y familia de relatos con Todo queda en casa: Cuentos escogidos (Narrativa). Todo queda en casa propone cuentos escogidos de la autora y Una traición mística plantea antología de relatos con otro recorte dentro del catálogo.",
+      "texto": "Una traición mística también reúne relatos breves, pero la prosa de Pizarnik experimenta con el lenguaje poético, la ironía y los límites de la narración. Todo queda en casa se centra en los vínculos personales y los secretos cotidianos de las comunidades canadienses que retrata Alice Munro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426431059"
@@ -37,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9c6af62d8d72bd0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ad0087f9c24b2488",
+  "origen": "copilot-web"
 }

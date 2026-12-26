@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen historias de amistad, música K-pop y ensayos para debutar. Tami Tamako afronta el Festival de Invierno en Seúl y ciertos sentimientos por Jun, por lo que no encaja con quien busca una historia sin componente musical o romántico.",
+      "texto": "Interesa a lectoras desde 9 años que acompañaron a Tami Tamako y quieren su debut profesional. Es la segunda parte, con aventura navideña en Seúl y Festival de Invierno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas se leen como un libro físico fácil de llevar y de prestar. En Kindle, la misma historia se lleva en el móvil o en un lector electrónico y no ocupa espacio en la mochila.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 9 años como edad recomendada, sus 192 páginas en tapa blanda o Kindle dan novela infantil seguida de ensayos y nervios. Seúl nevado, luces de Navidad y sentimientos por Jun sostienen un solo arco.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Tami Tamako 1 - Atrévete a brillar: Una historia de K-POP, de Tami Tamako, porque comparte protagonista y mundo K-pop. El título lo identifica como el n.º 2, así que se diferencia del anterior por continuar la trayectoria de Tami tras cumplir su sueño.",
+      "texto": "Tami Tamako 1 - Atrévete a brillar cuenta el viaje para alcanzar el sueño de bailarina profesional. Lista para triunfar parte con el sueño cumplido y el debut ante millones de personas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387809584"
@@ -35,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2198e9a45671d493",
+  "encargo": 2,
+  "fuente_hash": "c83b49d59e1bb3f0",
   "origen": "meta-web"
 }

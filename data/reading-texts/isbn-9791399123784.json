@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mantra, de Lui Mort, pertenece al ámbito del arte y el diseño. Su clasificación editorial también lo vincula con el cómic y la novela gráfica, por lo que reúne dos referencias para lectores interesados en la creación visual.",
+      "texto": "Lectores desde 12 años que buscan libro ilustrado contemplativo tienen 160 páginas en tapa dura de Lui Mort. Dibujo y belleza actúan como mantra frente a adversidad, tristeza o miedo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Silencio, melodía interior, respiración y luz tenue en oscuridad cotidiana sostienen regreso al corazón. No pretende enseñar camino, sino sostener aquello que todavía permanece vivo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mantra se publica en tapa dura, con una extensión de 160 páginas. La Granja Editorial firma esta edición en castellano, fechada el 17 de septiembre de 2026 e identificada con el ISBN 9791399123784.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Isla, de Mariana Ruiz Johnson y Lui Mort, comparte con Mantra la participación de Lui Mort en una obra del catálogo. La diferencia identificable está en la autoría: Mantra aparece firmado únicamente por Lui Mort, mientras que Isla reúne a Mariana Ruiz Johnson y Lui Mort; ambos títulos permiten explorar trabajos con distinta composición autoral.",
+      "texto": "Isla es cómic mudo de Mariana Ruiz Johnson y Lui Mort, con narración visual secuencial. Mantra usa ilustración como respiración y consuelo, sin historia de personajes que seguir.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399026566"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e342e3ecacd4dd9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "34f381f303973fed",
+  "origen": "meta-web"
 }

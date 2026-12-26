@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes aficionados al fútbol que disfrutan consultando récords y datos de tiempo libre. Quien no siga este deporte o prefiera una narración continua encontrará menos aliciente en un libro de consulta.",
+      "texto": "Interesa a niños de 9 a 12 años futboleros que comparan jugadores, torneos y estadísticas. Selecciona 100 récords del fútbol masculino y femenino, incluidos hitos ligados a videojuegos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Planeta Junior en castellano. Sus 192 páginas se prestan a la consulta por partes: buscar un récord, comparar marcas de fútbol o repasar un apartado concreto sin leerlo de principio a fin. El formato en papel facilita dejarlo a mano en casa, pasar las páginas y volver a un dato concreto cuando se quiera comprobar.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los palmareses, curiosidades y partidos épicos se consultan por temas sin seguir un orden único. Sirve para comprobar quién destaca, qué cracks vienen y qué momentos cambiaron este deporte.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 9 a 12 años se sostiene por entradas breves sobre jugadores, cracks que vienen, palmareses y partidos épicos, sin exigir leer las 192 páginas seguidas. La tapa blanda y el tamaño de 19.05 × 26.42 cm favorecen abrirlo por una estadística o una curiosidad y comentarla.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guinness World Records 2027. Fútbol pertenece a la misma serie y al mismo tema, aunque corresponde a otra edición anual. Guinness World Records 2025. Gamer's Edition también recoge récords, pero cambia el fútbol por los videojuegos.",
+      "texto": "Guinness World Records 2027. Fútbol renueva la selección futbolera con contenidos completamente nuevos. Guinness World Records 2027 abre el abanico a naturaleza, ciencia y entretenimiento fuera del campo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408324379",
-        "isbn-9788408291350",
         "isbn-9788408324362",
         "isbn-9788408324409"
       ]
@@ -43,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54497d496009a522",
+  "encargo": 2,
+  "fuente_hash": "bea9615d0f5ca2fc",
   "origen": "meta-web"
 }

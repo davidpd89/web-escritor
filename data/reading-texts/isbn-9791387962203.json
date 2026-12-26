@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Honey lemon soda 1 (Shôjo), de Mayu Murata, encaja con lectores juveniles que disfrutan del romance en formato cómic. No encaja con quien busque una novela sin viñetas, porque la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Para lectoras de shôjo desde los 12 años que empiezan Honey lemon soda por el primer tomo. Uka, llamada piedra en secundaria, ya no recordaba cómo reír o llorar. Conoce a Miura, de pelo amarillo limón, y entra en su instituto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La marca editorial es 12 años, en juvenil desde esa edad. Lo delicado es el apodo piedra y una chica que ha dejado de reír o llorar. El romance nace de un encuentro casual y una decisión escolar.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Honey lemon soda 1 (Shôjo), de Mayu Murata, solo está en tapa blanda. Sus 360 páginas hacen que sea un tomo grueso para llevar en la mochila, pero el papel mantiene el dibujo a tamaño de página y la lectura de las viñetas. Quien prefiera leer en el móvil no tiene aquí opción Kindle, así que la elección es el ejemplar en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Primer amor y recuperación emocional se cruzan en el cambio de instituto. Miura no la rescata con un gesto enorme: su presencia la mueve a elegir dónde estudiar. El flechazo se cuenta desde la parálisis de Uka.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Honey lemon soda 2 (Shôjo), de Mayu Murata, es la continuación directa y comparte autora, formato y público juvenil. El tomo 1 sirve para entrar en la historia, mientras el 2 exige haber empezado por el primero.",
+      "texto": "Honey lemon soda 2 (Shôjo) introduce a la exnovia de Miura y las dudas de Uka al compararse con ella. Este primer tomo se queda en apodo piedra, pelo amarillo limón y entrada al mismo instituto. Uno presenta el flechazo; el otro, la primera inseguridad.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cad68792fb4d843d",
+  "encargo": 2,
+  "fuente_hash": "420dbb2b9b6279f8",
   "origen": "meta-web"
 }

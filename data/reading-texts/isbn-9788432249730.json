@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Rosa Montero que quieren reunir Lágrimas en la lluvia, El peso del corazón, Los tiempos del odio y Animales difíciles en un solo estuche. No encaja con quien busque una novela suelta y breve, porque el conjunto suma 1648 páginas.",
+      "texto": "Completistas de Bruna Husky tienen estuche de 1648 páginas con cuatro novelas de detective replicante. Madrid de 2109, muertes que enloquecen y archivo histórico manipulado abren serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, en libro de bolsillo, con 1648 páginas en castellano. Es la opción para tener las cuatro novelas en papel en un mismo estuche y leerlas en orden sin buscar cada título por separado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Animales difíciles: La Humanidad está en juego: 4 (Novela), de Rosa Montero, porque esa novela forma parte del estuche. Frente a El corazón del Tártaro (Hispánica), también de Rosa Montero, la diferencia es que aquí se reúnen cuatro títulos de Bruna Husky en lugar de una sola novela.",
+      "modulo": "encaje_documentado",
+      "texto": "Casos de corrupción, secta antitecnología, inspector desaparecido y superinteligencia se suceden en Tierra inestable. Bruna, agresiva y necesitada de cariño, pasa de tecnohumana de combate a androide de cálculo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales difíciles: La Humanidad está en juego: 4 cierra serie con atentado en Eternal en 2111. Estuche Bruna Husky permite seguir evolución completa desde locura colectiva de replicantes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432249280",
-        "isbn-9791387975531"
+        "isbn-9788432249280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64fddd315363874c",
+  "encargo": 2,
+  "fuente_hash": "6c6a68fb01935a66",
   "origen": "meta-web"
 }

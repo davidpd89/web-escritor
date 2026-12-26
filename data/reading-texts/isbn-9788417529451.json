@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para público infantil dentro de Cuentos, fábulas y mitos, El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete atrae a quienes buscan una propuesta de Disney con elementos físicos añadidos. Sus 12 páginas en libro de cartón priorizan la inmediatez sobre el desarrollo narrativo extenso.",
+      "texto": "Primeros lectores que conocen a Simba, Timón y Pumba leen poco texto a todo color. El cachorro de Mufasa y Sarabi nace en las Tierras del Reino y crecerá hasta convertirse en rey.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "A diferencia de Del revés 2. Voy a leer: Un cuento para leer solo, de Disney, El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete suma figuritas y tapete a la lectura en cartón. Con Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa comparte el cruce entre libro y piezas de Disney, pero cambia el sistema de sujeción por un tapete.",
+      "modulo": "como_se_utiliza",
+      "texto": "Tras leer el cuento de 12 páginas, las figuritas se mueven sobre el tapete gigante. Así se imagina cómo sigue la aventura de Simba en la sabana, jugando con los personajes fuera del texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788499518992",
-        "isbn-9791387901479"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Las figuritas y el tapete incluidos en El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete permiten recrear escenas del relato sobre una superficie de juego. A diferencia de Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa, incorpora un tapete desplegable junto al libro de 12 páginas.",
+      "modulo": "lecturas_afines",
+      "texto": "Frozen. Voy a leer: Un cuento para leer solo se lee sin piezas, con Anna y Elsa en textos cortos. Libroaventuras añade figuritas y tapete para continuar la historia de Simba jugando.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387901462"
       ]
     }
   ],
-  "descartados": [
-    "como_se_utiliza: empieza con una fórmula gastada («La edición de»): abre con el dato propio de este libro",
-    "faltan módulos: como_se_utiliza"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "7be29704796de842",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5e8140230dd858e0",
+  "origen": "meta-web"
 }

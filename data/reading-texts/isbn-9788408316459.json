@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Academia Bloodwing empieza con este número 1 de 3 de Briar Boleyn. Amazon lo clasifica en fantasía y ciencia ficción, misterio y thriller y romántica juvenil, además de paranormal.",
+      "texto": "Sangre de dragón abre la trilogía Academia Bloodwing y combina rivalidad romántica con supervivencia entre vampiros. Interesa a lectores de romantasy oscuro que disfrutan de protagonistas enfrentadas a jerarquías violentas. Medra debe sobrevivir entre altasangres mientras investiga su vínculo con los dragones y afronta un compromiso impuesto con Blake Drakharrow.",
       "evidencias": [
         "saga_amazon",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados continúa tras este inicio de Briar Boleyn. Sangre de dragón abre Academia Bloodwing como número 1 de 3, con 704 páginas. Ambas comparten cantos tintados y clasificación de fantasía, romance y novela juvenil.",
+      "modulo": "encaje_documentado",
+      "texto": "Bloodwing funciona como una academia gobernada por vampiros donde las clases pueden convertirse en enfrentamientos mortales. Medra pertenece al grupo subordinado de los sangrepútridas, pero su condición de última jinete de dragón altera las relaciones de poder. La narración combina el misterio de su origen con la tensión romántica de un compromiso ritual.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "saga_amazon",
-        "numero_paginas",
         "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788408327271"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos tintados, las guardas metalizadas y el mapa desplegable distinguen esta edición limitada de Sangre de dragón. Se presenta en tapa dura y conserva la primera entrega de Academia Bloodwing, una trilogía. El mapa permite consultar la ambientación mientras avanza la historia de Medra dentro de la academia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "saga_amazon"
       ]
     }
   ],
   "descartados": [
-    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: esta_edicion"
+    "lecturas_afines: no nombra ningún título de afines_catalogo",
+    "faltan módulos: lecturas_afines"
   ],
   "version": 3,
-  "fuente_hash": "31be6cb2c24f816f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "93cd1142a4e7d6d8",
+  "origen": "copilot-web"
 }

@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que disfrutan de los cuentos tradicionales y pueden seguir una historia mediante imágenes, texto o narración sonora. La persecución en el bosque y la manzana envenenada introducen situaciones de peligro que pueden inquietar a quienes prefieren relatos tranquilos.",
+      "texto": "De 3 a 8 años, los niños pueden seguir Blancanieves leyendo las ilustraciones o escuchando la narración integrada. Francesca Rossi recupera el espejo de la reina, la casa de los siete enanitos y la manzana envenenada. El bosque oscuro y la amenaza contra la protagonista introducen momentos de tensión dentro del cuento tradicional.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 24 páginas ilustradas e incorpora un botón que activa la narración del cuento. El formato permite alternar la lectura compartida con la escucha autónoma mientras el niño observa las ilustraciones, además de ofrecer resistencia frente al uso repetido.",
+      "modulo": "edad_y_formato",
+      "texto": "Blancanieves está recomendado para niños de 3 a 8 años y reúne el cuento en 24 páginas ilustradas. El botón de audio permite escuchar la narración sin depender exclusivamente de la lectura del texto. El formato de tapa dura combina ambas posibilidades, mientras que las escenas del bosque y la manzana envenenada aportan tensión al relato.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuentacuentos: Caperucita roja: Cuentos para leer y escuchar (ÁLBUMES ILUSTRADOS) comparte autora, formato ilustrado y sistema de narración sonora. Ambos recuperan cuentos tradicionales ambientados en el bosque, pero presentan amenazas distintas: una reina que recurre a la magia y un lobo que acecha a la protagonista.",
+      "texto": "El cuentacuentos: Caperucita roja comparte la narración sonora y el escenario del bosque, pero desarrolla el peligro mediante el encuentro con un lobo. Blancanieves introduce una reina, un espejo mágico y una manzana envenenada. Blancanieves y los siete enanitos presenta el mismo cuento tradicional con solapas, en lugar del botón de audio de esta versión.",
       "evidencias": [
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491459569"
+        "isbn-9788491459569",
+        "isbn-9788410697201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0812279c6f54d6f0",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "027d8b2ac7a3d307",
+  "origen": "copilot-web"
 }

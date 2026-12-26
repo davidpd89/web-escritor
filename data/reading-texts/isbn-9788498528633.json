@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788498528633",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro breve en castellano, ya que El salto, de Rui Díaz, consta de 113 páginas en tapa blanda y la editorial lo incluye en arte y diseño. No encaja con quien quiere novela extensa o ensayo.",
+      "texto": "Pieza breve de comedia negra pensada para lectores de teatro que disfrutan del ridículo incómodo y la sospecha vecinal. Juan afronta un cumpleaños ignorado y una caída infantil que lo pone bajo escrutinio.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 113 páginas de El salto se leen en una sesión y caben en cualquier bolso para llevar a ensayo. Al ser el único formato disponible, es la opción para subrayar acotaciones y prestar.",
+      "modulo": "encaje_documentado",
+      "texto": "El desánimo doméstico choca con un accidente en las escaleras que convierte a un hombre abatido en sospechoso. La tensión nace de defender una coartada mínima mientras la ironía pesa más que los hechos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editora Regional de Extremadura publica en tapa blanda esta edición bilingüe de 113 páginas. Refuerza el cruce escénico entre compañías del ámbito ibérico señaladas en la nota editorial.",
+      "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pero no se lo digas concentra el enredo en visitas tras una ruptura, mientras aquí una acusación doméstica fractura el grupo. Con Turismo rural comparte el humor incómodo, pero cambia la escapada campestre por un drama de escalera.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388581106",
+        "isbn-9788416503711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de2b15003c1442a3",
-  "origen": "meta-web"
+  "fuente_hash": "738982f4dd6c69a4",
+  "origen": "gemini-web"
 }

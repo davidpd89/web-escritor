@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miramientos (Hispánica) interesa al público que lee a Javier Marías por su escritura ensayística y memorialística. Alfaguara vincula también este volumen con la narrativa contemporánea.",
+      "texto": "Interesa a lectores de retrato literario breve sobre escritores en español. Javier Marías comenta a Valle-Inclán, Borges, Aleixandre, Benet, Bioy Casares, García Lorca y Victoria Ocampo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara en tapa blanda recoge comentarios nacidos para Cuadernos Cervantes tras apéndice Artistas perfectos de Vidas escritas. Se añaden otros retratos y Autorretrato farsante del propio Marías en 128 páginas.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Fotografías de autores en español corrigen exclusión de treinta y siete extranjeros muertos en Vidas escritas. Neruda, Cernuda, Quiroga, Mendoza y Martínez Sarrión entran con miramiento irónico.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mano de sombra (Hispánica) y Aquí me paro (Hispánica) son otros títulos de Javier Marías publicados bajo Hispánica. Miramientos (Hispánica) presenta un perfil literario que combina la adscripción al ensayo, las memorias y la narrativa contemporánea en 128 páginas.",
+      "texto": "Así que pasen treinta años junta columnas finales de El País Semanal sobre actualidad y aficiones. Miramientos se detiene en rostros de escritores y en cómo mirarlos sin solemnidad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387975449",
-        "isbn-9788410496361"
+        "isbn-9791387846039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a82fed1bf8d18120",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f4c0964ba030ef39",
+  "origen": "meta-web"
 }

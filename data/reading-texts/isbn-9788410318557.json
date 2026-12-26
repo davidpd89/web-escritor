@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bebés y primeros lectores de 0 a 3 años tienen en ¡Ya es Navidad! (Pop-up de cuento) un libro de manipulación centrado en escenas festivas. Su texto rimado y la repetición acompañan la lectura compartida en familia alrededor del árbol y Papá Noel. El encuadre de Amazon como ciencia y naturaleza no refleja el contenido navideño descrito.",
+      "texto": "Interesa a niños de 0 a 3 años que manipulan figuras navideñas en pop-up. Cada página despliega un elemento tridimensional mientras se decora el árbol y se espera a Papá Noel.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cada página despliega elementos pop-up tridimensionales pensados para que manos pequeñas abran y exploren figuras navideñas. La lectura en voz alta aprovecha las rimas para introducir vocabulario básico vinculado a decorar el árbol o esperar a Papá Noel. Pertenece a la colección Pop-up de cuento, junto a títulos como Los tres cerditos o Los Reyes Magos.",
+      "texto": "Se lee el texto rimado y se tocan los componentes pop-up de cada página. Ilustraciones a todo color acompañan poner adornos en el árbol, aguardar a Papá Noel y descubrir regalos.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Ocho páginas en tapa dura definen el formato compacto de esta edición de Penguin Kids, fechada el 2026-11-05. La ficha asigna una edad recomendada de 0 a 3 años, aunque el texto promocional cita de 0 a 4 años para regalo. El diseño prioriza piezas desplegables en un volumen breve en castellano.",
+      "texto": "De 0 a 3 años se recomienda este álbum pop-up de 8 páginas en tapa dura. El formato para pequeñas manitas y la repetición rimada ayudan a aprender palabras nuevas.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
         "edad_recomendada",
-        "formato_edicion",
-        "idioma",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi primer busca y encuentra. La magia de la Navidad (Varios) también es navideño, con búsqueda de elementos. Busca y encuentra: Monstruos esconde fantasmas, brujas y duendes en diez escenas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408314936",
+        "isbn-9788410333963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "329dd1e508d2f405",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

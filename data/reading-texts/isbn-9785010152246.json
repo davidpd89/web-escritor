@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cherniajovski ocupa el centro de este relato sobre el estratega firmado por A. Sharípov, con 556 páginas en Editorial Progreso. La editorial lo incluye en biografías y memorias y añade una introducción crítica a la edición en castellano. Es una lectura biográfica extensa sobre una sola figura militar, Cherniajovski, presentada expresamente en su condición de estratega.",
+      "texto": "Los lectores de biografías militares pueden conocer aquí la trayectoria del comandante soviético Iván Danílovich Cherniajovski. La reconstrucción de su carrera permite estudiar el ascenso profesional de un voluntario del Ejército Rojo hasta alcanzar responsabilidades de mando durante la Gran Guerra Patria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El prefacio del mariscal V. Chuikov aporta al volumen la perspectiva de otra figura militar soviética. La publicación incorpora fotografías, conserva la traducción de Joaquín Rodríguez del texto publicado en 1978 y añade una contextualización crítica de Dmitry Chasovennikov.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las campañas de Vorónezh y el Dniéper forman parte del recorrido histórico reconstruido por Akram Sharípov. El enfoque biográfico vincula la evolución profesional de Cherniajovski con los acontecimientos militares que marcaron su trayectoria hasta su muerte en Prusia Oriental.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Destacados jefes militares en la Gran Guerra Patria de 1941-1945: Con una introducción crítica reúne a varios jefes, mientras este relato se concentra en Cherniajovski. El joven Marx: Con una introducción crítica cambia el estratega por Marx en su juventud.",
+      "texto": "Destacados jefes militares en la Gran Guerra Patria de 1941-1945 amplía el estudio de los mandos soviéticos mediante figuras como Zhúkov y Kóniev. Cherniajovski concentra la atención en una trayectoria individual, desde sus orígenes familiares hasta su participación en las grandes campañas del conflicto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9785010152451",
-        "isbn-9785010151942"
+        "isbn-9785010152451"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caad574158a43e76",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aedfeba4fc4a661e",
+  "origen": "chatgpt-web"
 }

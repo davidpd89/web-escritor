@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nordeste amargo, de Eduardo Noriega Seijas, es una novela larga de Editorial Adarve, con 544 páginas en castellano. El nordeste del título marca el territorio y el adjetivo amargo marca el tono de la intriga. Quien busque una lectura corta tiene aquí un volumen extenso.",
+      "texto": "Interesa a aficionados a suspense largo, de 544 páginas, con cocineros asesinados en Santander. Crítico gastronómico Viriato Malpaso queda cerca de barrotes por enemistad con primera víctima.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un muerto por semana e inspectora Elle Vásquez en primer caso de relumbrón ordenan investigación. Camarera Paige, huyendo de vida escabrosa, entra en vida ordenada trastocada de Malpaso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "544 páginas suma Nordeste amargo en tapa blanda, con Kindle también registrado. Editorial Adarve firma la edición impresa en castellano, con fecha editorial 2026-11-01. No consta tapa dura ni audiolibro para la novela de Eduardo Noriega Seijas.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El inspector Amundsen en Lillehammer nombra a un inspector y a Lillehammer en el título. Nordeste amargo no nombra inspector en portada y sitúa la referencia en el nordeste.",
+      "texto": "Cadena de Favores abre con dos asesinatos simultáneos y portavoz musulmán muerto en Santiago de Compostela. Crimen en directo sitúa misterio en reality show de Fjällbacka, sin fogones santanderinos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388411724"
+        "isbn-9791387601713",
+        "isbn-9788408323624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "890083e91779c5df",
+  "encargo": 2,
+  "fuente_hash": "8cfa088743f683d3",
   "origen": "meta-web"
 }

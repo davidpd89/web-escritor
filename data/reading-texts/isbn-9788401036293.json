@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 3 de la serie Inspectora Julia Arrondo. Su público son los aficionados al misterio que disfrutan siguiendo a un personaje policial a lo largo de varias novelas.",
+      "texto": "Seguidores de la inspectora Julia Arrondo llegan a su tercer caso, de Laura Azcona. Cuatro jóvenes que practican úrbex hallan un cadáver en un antiguo internado de élite en Álava y, tres meses después, otro cuerpo cerca de Pamplona.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tercera entrega de la serie Inspectora Julia Arrondo cuenta con dos formatos: tapa blanda y Kindle. La versión impresa de Plaza & Janés tiene 464 páginas y está escrita en castellano. Su extensión corresponde a una novela de recorrido largo, publicada dentro de la colección Éxitos.",
+      "modulo": "encaje_documentado",
+      "texto": "El euskal noir se apoya en recintos en ruinas de Navarra y Álava, con secretos enterrados. El segundo cadáver, un empresario en una mansión olvidada a las afueras de Pamplona, complica cada pista del equipo de Arrondo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajamar, de Ibon Martín, comparte el interés por la narrativa vinculada a autores de series policiales. Mientras Laura Azcona continúa la serie Inspectora Julia Arrondo, Bajamar se presenta como una novela posterior a la serie de la inspectora Cestero.",
+      "texto": "Estrellas de sangre ambienta su novela negra en Asturias, con el paisaje como guardián de secretos. El pacto de las sombras usa internados y mansiones abandonadas entre Álava y Pamplona, con la inspectora Arrondo ya en su tercer caso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788401031380"
+        "isbn-9791399195675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c8e79adc6731aa1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0aa0308e5bb91ba1",
+  "origen": "meta-web"
 }

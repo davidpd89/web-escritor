@@ -1,34 +1,37 @@
 {
   "id": "isbn-9789893816615",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Huliet Moreno Huízar reúne en La tela, un fluir un libro de poesía de 102 páginas publicado por Ibera. La tela del título funciona como imagen central del conjunto, sin subtítulo que desplace ese foco. Es una lectura poética breve, de una sola autora.",
+      "texto": "Lectores de poesía dispuestos a intervenir en el orden del libro encontrarán aquí versos que se eligen y poemas que pueden reordenarse u omitirse. Huliet Moreno Huízar hace depender cada leída del día, el mes o la fase de la luna, con neologismos y estados cambiantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un agujero negro y un átomo conviven con la tela de una falda y una voz maternal distante. La participación activa, incluso omitiendo poemas, hace el texto completo e inacabado a la vez.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi espina dorsal es un sauce comparte con La tela, un fluir el título construido con una imagen corporal o material. Aquí la imagen es la tela y la autora es Huliet Moreno Huízar, en un libro de 102 páginas.",
+      "texto": "Gitánjali reúne 103 poemas de Rabindranath Tagore donde naturaleza, infancia, deseo y muerte se vuelven conversación con Dios. La tela, un fluir no fija ese recorrido: cruza agujero negro y átomo, memoria íntima, violencia transfóbica en redes y una falda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399269185"
+        "isbn-9788427152090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b867df33fa9d0b2e",
+  "encargo": 2,
+  "fuente_hash": "5516bcedb0ad44d9",
   "origen": "meta-web"
 }

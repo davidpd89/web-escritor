@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en novelas contemporáneas que incorporan cuestiones históricas y políticas. Sus 736 páginas requieren mayor dedicación que una lectura breve y responden a intereses distintos de quienes buscan ficción centrada exclusivamente en el entretenimiento.",
+      "texto": "Patria interesa a lectores de dramas familiares sobre las consecuencias del terrorismo de ETA en el País Vasco. El regreso de Bittori al pueblo donde asesinaron a su marido reabre la ruptura con Miren, antigua amiga y madre de un terrorista encarcelado. La novela examina cómo la violencia política transforma las relaciones entre vecinos y generaciones.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El abandono de las armas por ETA permite a Bittori plantearse volver a su antigua casa, aunque el asesinato del Txato sigue dividiendo al pueblo. Su relación con Miren concentra las tensiones entre memoria, responsabilidad y lealtad familiar. La investigación personal sobre la identidad del asesino convive con el conflicto moral del perdón.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La presentación del 10 aniversario se distingue por los cantos tintados y la encuadernación en tapa dura. Tusquets Editores publica esta versión en castellano con una extensión de 736 páginas, dentro de la colección Andanzas.",
+      "texto": "Patria conmemora diez años desde su publicación con una edición especial en tapa dura y cantos tintados. Fernando Aramburu incorpora un texto nuevo a la novela sobre Bittori, Miren y las consecuencias del terrorismo de ETA. El volumen reúne 736 páginas y añade ese material del autor a la presentación conmemorativa.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "idioma",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una estructura rígida a un volumen de 736 páginas, especialmente útil para conservarlo y releerlo. Los cantos tintados añaden un acabado decorativo a esta presentación de aniversario, cuyo grosor favorece la lectura en casa frente al transporte cotidiano.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El niño (Andanzas) comparte autor con esta novela y también aborda circunstancias vinculadas al pasado reciente. La diferencia de enfoque reside en que El niño (Andanzas) parte de un accidente real y sus consecuencias familiares, mientras que esta obra incorpora cuestiones relacionadas con el poder y la política.",
+      "texto": "El niño y Patria exploran cómo una muerte altera la vida de una familia y su entorno en el País Vasco. El primero parte de un accidente real ocurrido en los años ochenta; Patria sitúa la pérdida en el terrorismo de ETA y sus consecuencias sociales. La segunda amplía el conflicto a dos familias enfrentadas por la violencia política.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411074445"
+        "isbn-9788411077477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdc46e7be5900955",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fac8cd3e57ee93b7",
+  "origen": "copilot-web"
 }

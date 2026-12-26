@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guillermo Corral y Laura Pérez firman El iglú como cómic y novela gráfica. El iglú del título funciona como imagen central anunciada para quien busca narrativa gráfica contemporánea.",
+      "texto": "Lectores de novela gráfica introspectiva tienen 264 páginas sobre volver al lugar de la infancia en crisis vital. Óscar regresa a una ciudad suiza de los años setenta y la encuentra gris, sin nevadas por cambio climático.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Regreso y duelo por un paisaje perdido durante tres largos días bajo influjo de la montaña. Imaginación y ensueño aparecen como vía para recuperar mirada maravillada, igual que nieve recién caída transforma la realidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra ofrece El iglú en tapa dura, con 264 páginas, y también en Kindle. La elección queda entre el volumen impreso de tapa dura y la edición Kindle.",
+      "modulo": "lecturas_afines",
+      "texto": "El sinsentido sigue a Francis Barbot, anciano en casita aislada a las afueras de una ciudad pequeña. El iglú pone a Óscar de paso, como fantasma entre recuerdos, en ciudad que ya no reconoce.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdb60a2aac7aea9b",
+  "encargo": 2,
+  "fuente_hash": "eecad70db4a0ed52",
   "origen": "meta-web"
 }

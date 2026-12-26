@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para un bebé, Édouard Manceau plantea cómo cultivar un beso para mamá en solo 10 páginas de Editorial Kókinos. Las ilustraciones de colores contrastados acompañan una lectura sencilla y cercana. El cartón con esquinas redondeadas está pensado para manipularlo durante ese juego.",
+      "texto": "Se recomienda a bebés de 1 a 3 años para una lectura cercana con un adulto. La historia breve gira en torno a cultivar un beso para mamá, con ilustraciones de colores contrastados.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Kókinos lo publica en castellano como libro de cartón, con esquinas redondeadas y formato manejable. Consta de 10 páginas ilustradas con colores contrastados. Su publicación editorial es el 17 de febrero de 2027.",
+      "texto": "Cartón con esquinas redondeadas define esta edición manejable de Édouard Manceau, traducida por Esther Rubio Muñoz. Sus 10 páginas y los colores contrastados buscan una manipulación sencilla por manos muy pequeñas.",
       "evidencias": [
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee jugando con el bebé mientras avanza, página a página, cómo cultivar un beso para mamá. El adulto nombra las ilustraciones de colores contrastados y el bebé toca el cartón de esquinas redondeadas. Son solo 10 páginas de Editorial Kókinos, en un formato manejable para repetir la lectura. Édouard Manceau firma esa historia breve y cercana en castellano.",
+      "texto": "Jugar con el bebé mientras se lee es el uso propuesto, siguiendo cómo se cultiva ese beso para mamá. La lectura sencilla y cercana se apoya en imágenes contrastadas que se miran página a página.",
       "evidencias": [
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre 1 y 3 años encaja un cartonado de solo 10 páginas, pensado para sesiones muy cortas. Las esquinas redondeadas y el formato manejable pesan más que la extensión del relato.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "autores",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Libro sonoro (Hervé Tullet), donde Hervé Tullet dibuja sonidos creados con su voz, aquí el juego gira en torno a conseguir un beso para mamá. Buenas noches, osito se centra en que Osito tiene que dormir.",
+      "texto": "Libro sonoro, de Hervé Tullet, también invita a jugar, pero con sonidos creados con su voz y dibujados a mano. Aquí no hay botones: el juego es verbal y afectivo, en torno a un beso para mamá.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387686529",
-        "isbn-9791370344306"
+        "isbn-9791387686529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d67dbd73e2e4e77",
+  "encargo": 2,
+  "fuente_hash": "2cf86b9176968b99",
   "origen": "meta-web"
 }

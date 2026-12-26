@@ -1,45 +1,39 @@
 {
   "id": "isbn-9788411078450",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía breve, en formato de 104 páginas, como La sedimentación (Marginales) de Rosa Berbel. No encaja con quien busca narrativa histórica o novela, porque la obra está catalogada en poesía y se publica en tapa blanda.",
+      "texto": "La sedimentación interesa a lectores de poesía que buscan relaciones entre memoria, materia y experiencia emocional. Rosa Berbel utiliza imágenes geológicas para representar la acumulación de recuerdos y pérdidas. Los poemas forman una secuencia discontinua, sostenida por recurrencias y asociaciones más que por una progresión narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 104 páginas de La sedimentación (Marginales) permiten llevar el libro en el bolso y anotar al margen. Al estar solo en ese formato, no hay alternativa en tapa dura o Kindle dentro de lo disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Los estratos de la tierra funcionan como imagen de los cambios que producen el afecto, el deseo y la ausencia. Rosa Berbel organiza los poemas mediante capas temporales que se superponen y recuperan motivos anteriores. El resultado es una lectura de asociaciones musicales y visuales, donde importa tanto lo que permanece como aquello que desaparece.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (B)andadas, La sedimentación (Marginales) comparte la adscripción a poesía y la extensión contenida, pero se distingue por autoría de Rosa Berbel y por sello de Tusquets Editores. Frente a 100 poemas para matar el tiempo, coincide en género poético y formato breve de tapa blanda, y se diferencia en propuesta unitaria de 104 páginas.",
+      "texto": "Agonía Desmedida comparte con La sedimentación la exploración del amor, la ausencia y las marcas que dejan las experiencias íntimas. Masako Satake Torena aborda esas emociones desde su dificultad para expresarlas; Rosa Berbel recurre a imágenes de erosión y acumulación temporal. El tiempo está cambiando amplía la perspectiva hacia las formas de la poesía española reciente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9788419132659",
+        "isbn-9789945964004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf91695231961a7a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0822b4564bb61a62",
+  "origen": "copilot-web"
 }

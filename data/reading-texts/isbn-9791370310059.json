@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "328 páginas de misterio con Arthur Conan Doyle y un sabueso en el título sitúan El sabueso de los Baskerville (Clásicos de la literatura) en el terreno clásico. Quien busque un caso de otra época y una novela completa, no relatos sueltos, tiene aquí esa extensión. Quien prefiera historias contemporáneas o muy breves notará la distancia.",
+      "texto": "Para lectores de Holmes que prefieren novela con maldición familiar y páramo. Sir Charles Baskerville aparece muerto en Dartmoor y un antepasado murió bajo un enorme sabueso infernal.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura, Kindle y audiolibro cubren tres usos: conservar el ejemplar, leer en pantalla o escuchar las 328 páginas. La tapa dura es la opción más clara para regalar.",
+      "modulo": "encaje_documentado",
+      "texto": "Investigación afectada por la leyenda: cada pista se lee entre crimen y superstición heredada. El sendero de los páramos y las garras del sabueso ponen atmósfera gótica al método detectivesco.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escándalo en Bohemia arranca con un conde enmascarado en el 221b de Baker Street y un reino en juego. El signo de los cuatro es otra novela de Holmes; Baskerville apuesta por maldición, páramo y sabueso.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370310066",
+        "isbn-9788497944113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9a0c7140e6fd603",
+  "encargo": 2,
+  "fuente_hash": "762dc4d3ba76956a",
   "origen": "meta-web"
 }

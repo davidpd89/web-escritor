@@ -1,48 +1,48 @@
 {
   "id": "isbn-9791388290640",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque poesía en castellano de Manuel Bellido encaja con Navigatio Vitae, un volumen en tapa blanda de 110 páginas de Platero CoolBooks. No encaja con quien busque narrativa o ensayo, porque la editorial lo incluye solo en poesía.",
+      "texto": "Navigatio Vitae interesa a lectores desde los 16 años que disfrutan de poesía filosófica y referencias mitológicas. Manuel Bellido organiza cuatro travesías simbólicas donde el mar representa las etapas de la existencia. Ulises, Simbad y Gilgamesh acompañan reflexiones sobre el amor, la memoria y la búsqueda de sentido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Navigatio Vitae de Manuel Bellido reúne sus 110 páginas en un formato ligero de Platero CoolBooks, fácil de llevar y de subrayar. Es la única opción recogida, por lo que no hay alternativa en Kindle o tapa dura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores desde los 16 años encontrarán una obra de poesía y prosa lírica sobre experiencias vitales complejas. La pérdida, la muerte y las crisis personales aparecen mediante imágenes de naufragios y travesías marítimas. El tratamiento es simbólico y reflexivo, con referencias a la mitología y la espiritualidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las cuatro travesías de Navigatio Vitae utilizan el mar para representar cambios, pérdidas y aprendizajes personales. Manuel Bellido combina referencias a Ulises, Simbad y Gilgamesh con preguntas filosóficas sobre la existencia. La alternancia de poesía y prosa lírica construye un recorrido introspectivo más próximo a la meditación que al relato de aventuras.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, comparte autor pero Navigatio Vitae es poesía de 110 páginas y no conversación ensayística. Frente a Personal, de Manuel Bellido, la coincidencia es de autoría y sello en castellano, y la diferencia es de género, al ser este un poemario en tapa blanda.",
+      "texto": "Personal y Navigatio Vitae comparten la reflexión de Manuel Bellido sobre los encuentros y experiencias que transforman la identidad. Personal reconstruye recuerdos de viajes y amistades mediante relatos autobiográficos; Navigatio Vitae utiliza cuatro recorridos marítimos simbólicos y referencias mitológicas. El primero parte de lugares vividos y el segundo de imágenes poéticas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419132697",
         "isbn-9791388290626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afe545dfb727172b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "249ec86f8ab6c53c",
+  "origen": "copilot-web"
 }

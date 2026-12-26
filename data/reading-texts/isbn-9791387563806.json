@@ -4,23 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nórdica Libros edita en 104 páginas Film hablado dentro de Minilecturas. Irène Némirovsky queda clasificada en clásicos y narrativa contemporánea.",
+      "texto": "Interesa a lectores de Némirovsky inédita en novela breve: Anne, dieciséis años en París de entreguerras, transita de adolescencia a mundo adulto en 104 páginas. Traducción de Daniel Soriano Rebollo y colaboración de Pilar Fraile acompañan edición.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
-        "autores",
+        "traduccion",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Soledad de Anne avanza hacia ruptura definitiva y decadencia de dos protagonistas. Narrador cinematográfico, concebido cuando nació cine hablado, da forma a paso a adultez en París entreguerras.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "David Golder: 14 (Clásicos) comparte autora y se presenta como clásico. Film hablado (Minilecturas) se distingue por sus 104 páginas en Nórdica Libros.",
+      "texto": "David Golder levanta fortuna desde miseria en Rusia hasta altas finanzas europeas. Film hablado se queda con Anne adolescente en París, ruptura, decadencia y narrador como cámara de cine hablado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387624613"
@@ -29,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29efa6bb2d7e8c02",
+  "encargo": 2,
+  "fuente_hash": "ede5a56650a9879a",
   "origen": "meta-web"
 }

@@ -4,47 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flores malditas 2. Flor del infierno se identifica en su título como el n.º 2 de Flores malditas. La historia de Nerea Llanes continúa con Ethel Ashbourne atrapada en el círculo de la Soberbia tras liberar su magia de sangre, por lo que su punto de partida presupone acontecimientos anteriores que condicionan la situación de la protagonista.",
+      "texto": "Segundo y último volumen de Flores malditas para quien ya sigue a Ethel Ashbourne. A partir de 16 años, su magia de sangre la deja atrapada en el círculo de la Soberbia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación editorial de Flores malditas 2. Flor del infierno comienza a los 16 años. La historia presenta a Ethel Ashbourne encerrada en el círculo de la Soberbia después de utilizar magia de sangre, con Altairon controlando el juego en el que ha quedado atrapada.",
-      "evidencias": [
-        "titulo",
+        "saga_amazon",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La magia de sangre de Ethel Ashbourne desencadena su encierro en el círculo de la Soberbia, bajo la influencia de Altairon. Flores malditas 2. Flor del infierno combina fantasía y romantasy juvenil, aunque el conflicto descrito se centra en las consecuencias del poder de la protagonista y su situación dentro del infierno.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 16 años, pese a venderse entre juvenil desde 12 años. Infierno, magia de sangre y el juego de Altairon marcan el contenido más delicado de este cierre.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Crossbooks publica Flores malditas 2. Flor del infierno en tapa dura con sobrecubierta y 464 páginas. También aparecen Kindle y audiolibro entre los formatos disponibles; la edición impresa identificada corresponde a la versión en castellano publicada el 11 de noviembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos meses bastan para que Ethel comprenda que el infierno existe y que es pieza de Altairon. El conflicto ya no es despertar poder, sino salir del círculo de la Soberbia donde quedó atrapada.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aurora comparte autora, Nerea Llanes, como segundo volumen de La Academia en edición limitada. Flor del infierno cierra Flores malditas con Ethel, magia de sangre y Altairon moviendo las piezas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788408325635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b68750974c1e20d1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "202aea01f8cf61be",
+  "origen": "meta-web"
 }

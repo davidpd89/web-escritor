@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Fantasía que buscan una novela de 324 páginas de Rod Saturnine centrada en un paraíso con dragones, como anuncia Paraíso Dragontino. No encaja con quien busca ensayo o memoria real, porque se incluye en fantasía y se presenta como ficción.",
+      "texto": "Interesa a lectores de fantasía paranormal y urbana con dragones y seres legendarios. Basilio Luna investiga una esfera precolombina desaparecida mientras Abigail oculta una criatura sagrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cruza herencia del Brujo de las Costas rechazada por su nieto, maldiciones del Guardián del Monte y esfera precolombina robada del Museo Nacional. Abigail oculta criatura sagrada en finca de su abuelo mientras duendes, fantasmas y clan de ríos montañosos acercan peligro a Costa Rica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, con 324 páginas. La edición de Editorial Ascendente en tapa dura protege mejor las 324 páginas y funciona para regalo y estantería; al ser tapa dura, aguanta relecturas de fantasía.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Con La oscuridad sobre mí (Ethisiel), de Rod Saturnine, comparte autoría y género Fantasía; Paraíso Dragontino plantea paraíso y La oscuridad sobre mí (Ethisiel) apunta a oscuridad desde el propio título. Con Los mundos elusivos, de Rod Saturnine, también de Rod Saturnine, la coincidencia es de autor y fantasía, pero uno se centra en dragones y el otro en mundos, según los títulos.",
+      "texto": "La oscuridad sobre mí (Ethisiel) pertenece a la saga previa citada para situar al autor, sin esfera de museo ni dragones por devolver. Los mundos elusivos comparte ese universo anterior frente a esta novela nueva.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789930965450",
@@ -40,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7199596432a17a1",
+  "encargo": 2,
+  "fuente_hash": "f5331aaeb6db3a99",
   "origen": "meta-web"
 }

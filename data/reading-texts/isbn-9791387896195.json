@@ -1,46 +1,38 @@
 {
   "id": "isbn-9791387896195",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las nubes se dirige a lectores interesados en el teatro y el humor como formas literarias. La obra de Aristófanes reúne ambas vertientes en una edición de 176 páginas. Encaja menos con quienes buscan una novela narrativa convencional o una lectura centrada en la acción y las aventuras.",
+      "texto": "Lectores de comedia antigua encuentran a Estrepsíades endeudado buscando argumentos para esquivar acreedores. Aristófanes pone a Sócrates enseñando en una escuela de sofistas en Atenas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las nubes se presenta en tapa blanda, con 176 páginas en castellano. La edición de Gredos permite leer la obra en papel y volver a sus pasajes durante el estudio o la lectura personal. Su extensión resulta manejable para transportarla y consultarla sin recurrir a un volumen de gran tamaño.",
+      "modulo": "encaje_documentado",
+      "texto": "Aprender retórica vacía para no pagar a los acreedores convierte la escuela de Sócrates en blanco de la sátira. Aristófanes ataca la educación y la oratoria tramposa de los sofistas caricaturizando a un personaje popular en Atenas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las nubes puede compararse con El sueño de una noche de verano: Edición con prólogo y notas por su pertenencia al teatro y su relación con el humor. Aristófanes y William Shakespeare representan autorías distintas dentro de la literatura dramática. Otra referencia es El manual de la buena esposa: 142 (VdB Teatro S.XXI), que comparte el formato teatral, aunque reúne una autoría colectiva.",
+      "texto": "El manual de la buena esposa recorre a la mujer española desde 1934 hasta 1977 en comedia contemporánea. Las nubes usa la Atenas clásica y a los sofistas para reírse de una educación que enseña a engañar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387644901",
-        "isbn-9788410908109"
+        "isbn-9791387644901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffd479c3ecf8b515",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "847dea43015e1bd8",
+  "origen": "meta-web"
 }

@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela juvenil, aventuras, ensayo y fantasía son las etiquetas editoriales de De este beso no beberás, de Andrea Serra. Quien busque una historia juvenil larga tiene 464 páginas en castellano. Libellum Editorial la publica el 15 de octubre de 2026.",
+      "texto": "A partir de 15 años, para lectores de fantasía urbana con asesina vampira y detective en Seúl de 2075. Verena Redthorne, la Rosa Roja, fue creada por su padre mafioso y protege a su hermana pequeña.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libellum Editorial ofrece De este beso no beberás en tapa blanda con 464 páginas. Kindle es la otra opción registrada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 15 años, con modificación genética como arma, mafia, experimentos que vuelven monstruos a personas y sed insaciable. Verena mata y a la vez es víctima de su padre; Ryuh Seok investiga esa red.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alianza forzada entre cazador y asesina contra la organización que fabricó a Verena y amenaza a su hermana. El peligro interior, la sed que reclama control, compite con desmantelar la red de experimentos en Seúl.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tierras de LAC 1. El Pájaro de Fuego (SERIE ROJA (+14)) marca serie y edad en el propio título, datos que De este beso no beberás no muestra así. Ambos se presentan para público juvenil, pero el de Andrea Serra suma 464 páginas.",
+      "texto": "Aunque se acabe el mundo parte de una cúpula sobre la Tierra que deja de hacer humano a un tercio de la humanidad. Aquí la pérdida de humanidad es íntima: la sed dentro de Verena frente a Ryuh Seok y su padre.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491225904"
+        "isbn-9788427255968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79e831d922c3615d",
+  "encargo": 2,
+  "fuente_hash": "08c2bbcb9915a87f",
   "origen": "meta-web"
 }

@@ -1,40 +1,37 @@
 {
   "id": "isbn-9791399083552",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jordi Domínguez firma No es solo un juego para Panenka, editorial vinculada en el título a una lectura que va más allá del juego. La obra se presenta sin número de páginas en los datos de edición y con ese planteamiento como reclamo principal.",
+      "texto": "Quien lee fútbol europeo más allá de estrellas y clubes poderosos tiene aquí el recorrido de Jordi Domínguez. Cincuenta y cinco federaciones sirven para cruzar tradiciones, culturas, memorias y pueblos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Panenka publica No es solo un juego en tapa blanda y también en Kindle. La elección se limita a esas dos opciones disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El balón funciona como tablero para contar Europa en pasado y presente sin repetir episodios habituales. Curiosidades y mitos de cada rincón pesan tanto como los grandes escenarios continentales.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Balón de Estado: Geopolítica, propaganda y diplomacia deportiva en la historia de los Mundiales, de Paula Lopez, delimita su tema en los Mundiales y la diplomacia deportiva. No es solo un juego, de Jordi Domínguez, anuncia un planteamiento más abierto desde su título.",
+      "texto": "Historia del Real Betis Balompié profundiza en la idiosincrasia de un solo club sevillano. No es solo un juego abre el mapa a todas las federaciones y a sus memorias enfrentadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370674731"
+        "isbn-9788419188878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bd9bd4163994d76",
+  "encargo": 2,
+  "fuente_hash": "d451fec51b7549f0",
   "origen": "meta-web"
 }

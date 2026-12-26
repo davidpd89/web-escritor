@@ -4,36 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El próximo Renacimiento: La IA y la expansión del potencial humano (TÍTULOS ESPECIALES) examina cómo la inteligencia artificial puede modificar ámbitos como el empleo, la enseñanza, la investigación y la creación artística. Zack Kass dirige su análisis a quienes buscan comprender esas transformaciones desde una perspectiva social y económica, apoyada en su trayectoria profesional en OpenAI.",
+      "texto": "Quienes analizan el impacto económico y social de la automatización hallan en estas 256 páginas un ensayo de Zack Kass. El texto parte de su trayectoria en inteligencia artificial, incluida su etapa en OpenAI, para discutir qué ocurre si el cómputo se abarata al extremo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Zack Kass plantea qué ocurre cuando la inteligencia se convierte en un recurso abundante y de coste casi nulo. Su enfoque combina una visión optimista del potencial humano con la necesidad de utilizar responsablemente la IA. El argumento se apoya en dieciséis años de experiencia en este campo y contempla consecuencias tanto positivas como negativas.",
+      "texto": "La hipótesis de una inteligencia casi gratuita desplaza la discusión desde el hardware hacia la educación, la ciencia y el arte. Plantea dilemas de gobernanza y criterio humano ante una capacidad cognitiva abundante.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Anaya Multimedia publica El próximo Renacimiento: La IA y la expansión del potencial humano (TÍTULOS ESPECIALES) en tapa blanda de 256 páginas. Kindle figura como segunda opción de formato. La edición en castellano tiene fecha de publicación del 25 de febrero de 2027.",
+      "modulo": "lecturas_afines",
+      "texto": "El alfabeto infinito examina las leyes del conocimiento con un tono más teórico, mientras este libro se enfoca en la transición práctica. Economía humanista revisa los marcos productivos desde una crítica de modelos heredados.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388092701",
+        "isbn-9788492388561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "344d280394bd4d3c",
-  "origen": "copilot-web"
+  "fuente_hash": "01659983780f12c5",
+  "origen": "gemini-web",
+  "encargo": 2
 }

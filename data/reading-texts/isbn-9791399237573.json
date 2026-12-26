@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Teatro y Arte y diseño y busca La soledad de los cuerpos celestes, de Ferran Joanmiquel Pla. No encaja con quien espera novela o ensayo extenso, porque la obra se presenta en 112 páginas como texto teatral.",
+      "texto": "Lectores de teatro íntimo sobre duelo familiar entran en una casa tras la muerte de una madre adusta y poco afectuosa. Ferran Joanmiquel Pla reúne a tres hermanas bajo cielo estrellado de verano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Entre gin-tonic y gin-tonic rinden cuentas y descubren cuánto cargaron solas con un pasado abrumador. La ausencia materna, como agujero negro, obliga a apoyarse para un futuro incierto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, en la edición Tapa blanda de Arola Editors. Con 112 páginas, se lee en una tarde y se lleva en mano para ensayo o estudio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga, que firma una obra coral sobre un hecho histórico, La soledad de los cuerpos celestes mantiene autoría individual de Ferran Joanmiquel Pla. Frente a 25 de noviembre o el comportamiento de las Mariposas, de Jimena Coppolino, también de teatro, difiere en tema y enfoque dentro del mismo género.",
+      "texto": "25 de noviembre o el comportamiento de las Mariposas sigue a Patria, Minerva y María Teresa Mirabal contra la dictadura de Trujillo. La soledad de los cuerpos celestes pone a tres hermanas frente a su madre muerta, no frente a un dictador.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410060739",
         "isbn-9791388282782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b07425f64125f1f9",
+  "encargo": 2,
+  "fuente_hash": "78a7076162160fb4",
   "origen": "meta-web"
 }

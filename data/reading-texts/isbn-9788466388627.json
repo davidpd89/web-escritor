@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soldados de Salamina (Best Seller | Ficción), de Javier Cercas, pertenece a la narrativa histórica de temática militar. Amazon lo sitúa tanto en novela histórica militar como en acción y aventura bélica, mientras que Penguin Bolsillo lo presenta también dentro de la narrativa contemporánea. Su público es adulto y su marco de lectura combina ficción e historia.",
+      "texto": "La investigación sobre un fusilamiento de 1939 interesa a lectores de novelas que mezclan memoria histórica y búsqueda documental. Javier Cercas reconstruye la huida de Rafael Sánchez Mazas y el gesto de un soldado republicano que decide no matarlo. La narración alterna el episodio bélico con una indagación realizada décadas después.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rafael Sánchez Mazas escapa de una ejecución cerca de la frontera francesa durante los últimos meses de la Guerra Civil. Un soldado republicano lo encuentra, pero le permite continuar con vida. Sesenta años después, un escritor intenta reconstruir lo sucedido y comprender aquella decisión, convirtiendo la investigación histórica en una reflexión moral.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Javier Cercas ha revisado íntegramente Soldados de Salamina para esta nueva publicación e incorpora un epílogo escrito por él mismo. La revisión afecta al texto de la novela y añade una reflexión posterior del autor. El volumen recupera así la investigación sobre Sánchez Mazas con una intervención editorial explícita de su creador.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El impostor (Best Seller | Ficción) comparte con Soldados de Salamina (Best Seller | Ficción) la autoría de Javier Cercas y el interés por la historia dentro de la narrativa. La diferencia para el lector está en el enfoque: Soldados de Salamina (Best Seller | Ficción) se vincula expresamente con los conflictos militares, mientras que El impostor (Best Seller | Ficción) se presenta como una novela de alcance temático más general.",
+      "texto": "El impostor también utiliza la investigación narrativa para examinar la relación entre hechos históricos y relatos personales, aunque su protagonista es Enric Marco. El periódico de la democracia reconstruye varias décadas de historia española desde una perspectiva personal. Soldados de Salamina concentra esa búsqueda en un episodio de la Guerra Civil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466388603"
+        "isbn-9788466388603",
+        "isbn-9788439747161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c08f1943d0c27616",
+  "encargo": 2,
+  "fuente_hash": "f28f4e4c952fff2b",
   "origen": "copilot-web"
 }

@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores adultos de romance que quieren Orgullo y prejuicio, de Jane Austen, en 352 páginas. No encaja igual con quien busque un estuche con varias obras.",
+      "texto": "La historia de los Bennet interesa a lectores de romance clásico con crítica de la posición social y los prejuicios. La llegada del señor Darcy altera las expectativas matrimoniales de una familia con cinco hijas. Los malentendidos y las diferencias de carácter permiten examinar cómo el orgullo puede impedir reconocer los sentimientos propios y ajenos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura se conserva y se regala mejor; en Kindle se llevan las 352 páginas en el móvil. La elección depende de si prima la estantería o la lectura en desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Orgullo y prejuicio utiliza la llegada de un pretendiente adinerado para mostrar cómo las expectativas familiares se mezclan con las diferencias de clase. Los Bennet afrontan situaciones de escándalo y malentendidos que ponen a prueba sus juicios sobre los demás. La novela combina el conflicto sentimental con una crítica de la hipocresía social.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Orgullo y prejuicio se publica en Biblioteca Jane Austen con motivo del 250 aniversario del nacimiento de la autora. La edición especial de tapa dura incluye cantos decorados y reúne 352 páginas. Forma parte de una colección que también presenta Sentido y sensibilidad y Emma con el mismo carácter conmemorativo.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se pone junto a Emma, de Jane Austen, por compartir autora. Orgullo y prejuicio (Biblioteca Jane Austen) se diferencia por ofrecerse en tapa dura y Kindle con 352 páginas.",
+      "texto": "Sentido y sensibilidad comparte con Orgullo y prejuicio el examen de las limitaciones sociales que afectan al matrimonio. Sentido y sensibilidad contrapone razón y emoción mediante dos hermanas; Orgullo y prejuicio desarrolla los errores de juicio de los Bennet y la influencia de la posición económica. Estuche Jane Austen reúne ambas novelas con Emma en una edición conmemorativa.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9788491057345"
+        "isbn-9788408305200",
+        "isbn-9788408304852",
+        "isbn-9788491058304"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "675146a9a91534a7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "43e87c6aed903953",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su temática encaja con lectores interesados en la espeleología, las aguas subterráneas y el entorno natural de la provincia de Teruel. Su delimitación geográfica responde a una búsqueda más específica que la de quienes desean una introducción general a las ciencias naturales.",
+      "texto": "Interesa a aficionados a la historia local, el patrimonio rural y las obras hidráulicas de la provincia de Teruel. El Centro de Estudios Espeleológicos Turolenses (CEET) documenta conducciones subterráneas vinculadas a fuentes, lavaderos y abrevaderos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 200 páginas se presentan en una edición en tapa dura y en castellano. La rigidez de la cubierta favorece su conservación en una biblioteca dedicada al medio natural y protege el volumen durante las consultas repetidas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen rescata infraestructuras anónimas —desde legados romanos y musulmanes hasta fuentes renacentistas— combinando memoria vecinal y registro técnico. Su enfoque prioriza el reconocimiento del esfuerzo colectivo por el agua potable frente al relato cronológico general.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ascenso y la caída de la nación petrolera Venezuela analiza recursos y política nacional a gran escala, sin el anclaje comarcal ni el trabajo de campo subterráneo de Teruel. Gestión de Residuos que Contienen Material Radiactivo de Origen Natural Procedentes de la Producción de Uranio y de Otras Actividades adopta un registro normativo internacional, alejado de la crónica hidráulica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783032288875",
+        "isbn-9789203254250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad54f218c9ef5583",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0621a92d1eccdeb9",
+  "origen": "gemini-web"
 }

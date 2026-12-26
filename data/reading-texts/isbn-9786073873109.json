@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la obra de Jordi Soler y busca un texto breve de 176 páginas enmarcado en ensayo y relatos. No encaja con quien espere una novela larga o una guía práctica paso a paso.",
+      "texto": "Las armas de la ilusión reúne crónicas autobiográficas de Jordi Soler sobre encuentros políticos y culturales entre 1995 y 2014. Interesa a lectores de memorias con humor y episodios poco convencionales. El autor recuerda su relación con el zapatismo, una entrevista a Fernando Vallejo y experiencias diplomáticas vinculadas a Dublín.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuenta con tapa blanda y Kindle. La tapa blanda, con 176 páginas, se lee en pocas sentadas y se presta bien; en Kindle se lleva entero en el móvil para subrayar y retomar fragmentos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las experiencias de Jordi Soler en la radio, la literatura y la diplomacia articulan una memoria personal atravesada por situaciones insólitas. El autor relata contactos con el EZLN, un encuentro televisado con Fernando Vallejo y una estancia relacionada con Oscar Wilde. Su enfoque combina testimonio autobiográfico, observación cultural y humor narrativo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosas que pasan y Las armas de la ilusión convierten recuerdos personales en relatos autobiográficos. Juan José Isac parte de las experiencias familiares que quiso conservar tras la muerte de su madre; Jordi Soler recupera encuentros políticos, literarios y profesionales. Ambos utilizan episodios vividos, pero Las armas de la ilusión incorpora situaciones públicas y un humor más cercano a la crónica cultural.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388066597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c5fb0a1f1b22ef3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "feed3b2d3d8eec05",
+  "origen": "copilot-web"
 }

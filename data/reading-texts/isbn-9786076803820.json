@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología del recuerdo en su versión prosa reúne 141 páginas de Fernando Cepeda Juárez, con clasificación editorial en ensayo, relatos y poesía. Cepeda Juárez, Fernando lo publicó el 1 de diciembre de 2026 en castellano, de modo que la elección frente a la otra Antología del recuerdo pasa por esa versión en prosa.",
+      "texto": "Versión en prosa para lectores que vuelven a textos de juventud desde la madurez. Fernando Cepeda Juárez revisita amor, deseo, ausencia, culpa, pérdida y paso del tiempo sin corregir lo vivido. El diálogo enfrenta a quien creyó tener el camino delante con quien pregunta qué permanece verdadero.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Algunas imágenes de antiguos versos sobrevivieron, otras cambiaron de significado con los años. El diálogo es entre quien creyó tener el camino delante y quien pregunta qué sigue verdadero.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología del recuerdo: Rima y prosa, de Fernando Cepeda Juárez, es el espejo más cercano por título. Aquella combina rima y prosa; esta se presenta solo como versión prosa del recuerdo.",
+      "texto": "Antología del recuerdo: Rima y prosa plantea un recuerdo con dos voces, entre verso y prosa. Aún hay tiempo sigue huellas de amor, pérdida y errores en personajes que avanzan entre encuentros y silencios. Aquí el gesto es distinto: deconstruir antiguos versos, conservar unas imágenes y cambiar el sentido de otras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786076805534"
+        "isbn-9786076805534",
+        "isbn-9786076804155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a644b2877989ad79",
+  "encargo": 2,
+  "fuente_hash": "376624d7cf6a6338",
   "origen": "meta-web"
 }

@@ -1,46 +1,38 @@
 {
   "id": "isbn-9789893816530",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una flor que canta da imagen y título al poemario de Carla Parcero Almeida, clasificado en Poesía. Con 104 páginas, El canto de la flor se sitúa en una extensión media para leer versos sin llegar a un volumen extenso.",
+      "texto": "El canto de la flor interesa a lectores de poesía intimista sobre la formación de los sentimientos durante la adolescencia. Carla Parcero Almeida recoge la evolución de su manera de entender la vida a medida que madura. El amor ocupa el centro de esa transformación y aparece como principio desde el que interpreta sus experiencias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "104 páginas en tapa dura componen la única edición de Ibera de El canto de la flor. No aparece tapa blanda, Kindle ni audiolibro, de modo que la poesía de Carla Parcero Almeida se ofrece en ese volumen rígido en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La evolución emocional durante la adolescencia organiza los poemas de El canto de la flor. La autora relaciona el crecimiento personal con cambios en su comprensión del mundo y de sus propios afectos. El conjunto presenta el amor como una convicción que se desarrolla con la experiencia, más allá de un sentimiento asociado a una relación concreta.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "categorias",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canto de silencio (Poesía), de Paz Martín-Pozuelo, opone silencio al canto de la flor de Carla Parcero Almeida. Canto a mi tierra, de Juan Pérez García, dirige el canto a la tierra de su título.",
+      "texto": "Amor y filosofía y El canto de la flor comparten la poesía como medio para relacionar sentimientos y reflexión personal. Gerardo Mora Pérez reúne composiciones escritas a lo largo de varios años para provocar una respuesta emocional. Carla Parcero Almeida centra su poemario en la adolescencia y en cómo el amor va configurando su manera de comprender la vida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388532344",
-        "isbn-9791387838461"
+        "isbn-9781387112449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7dc90cac19ffd7b1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d0f616b443eb8af8",
+  "origen": "copilot-web"
 }

@@ -1,46 +1,45 @@
 {
   "id": "isbn-9791388042911",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Surtido 1+1 se dirige a lectores de narrativa contemporánea que buscan una publicación breve en castellano. Sus 111 páginas permiten distinguirlo de obras de mayor extensión, aunque su descripción editorial no desarrolla argumentos ni personajes. No es una elección orientada específicamente a quienes buscan fantasía, terror o novela histórica.",
+      "texto": "Surtido para lectores de librería que quieren dos éxitos del catálogo Duomo por precio único. Se eligen 2 libros de una selección por 9,90 € hasta agotar existencias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Surtido 1+1 se presenta en tapa blanda, con 111 páginas y edición de Duomo Ediciones. Es una opción física de extensión reducida, manejable para llevar en el bolso o consultar durante desplazamientos. El formato permite conservar el ejemplar en papel sin el volumen de una edición extensa.",
+      "modulo": "encaje_documentado",
+      "texto": "No es una novela concreta: es colección promocional de grandes éxitos en edición limitada. La decisión está en qué dos títulos escoger en la librería más cercana antes de que se agoten.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Nueva edición limitada en tapa blanda con precio único de 9,90 € para dos libros. Su valor depende de los títulos disponibles del catálogo en cada librería, no de prólogo o traducción.",
+      "evidencias": [
+        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Surtido 1+1 puede compararse con 1+1 Clásicos POP, también firmado por Varios autores y vinculado por su denominación a la misma fórmula editorial. La diferencia está en que Surtido 1+1 figura como narrativa contemporánea, mientras que el otro título hace referencia expresa a los clásicos. Ambos permiten explorar publicaciones de autoría colectiva.",
+      "texto": "1+1 Clásicos POP aplica la misma fórmula a obras de grandes escritores mundiales. Episodios nacionales I: La corte de Carlos IV es título concreto de serie; Surtido 1+1 deja elegir dos éxitos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9791387788476",
+        "isbn-9788411264358"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "644d581cf48d6352",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1f90cf5e2600a83c",
+  "origen": "meta-web"
 }

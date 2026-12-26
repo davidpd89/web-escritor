@@ -4,32 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel essentials 51: el guantelete del infinito está dirigido a lectores de cómic interesados en El guantelete del infinito dentro de la colección Marvel essentials. El título identifica el volumen como el n.º 51, con Jim Starlin, George Perez y Ron Lim entre sus autores. Su pertenencia a Marvel essentials permite reconocer esta presentación editorial de la obra.",
+      "texto": "El Guantelete del Infinito interesa a lectores de cómic de superhéroes con conflictos de alcance cósmico. Thanos obtiene el control del tiempo, el espacio y otros aspectos fundamentales de la realidad. Adam Warlock reúne a los héroes terrestres para intentar detener una amenaza que afecta a todo el universo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Marvel essentials 51: el guantelete del infinito reúne 264 páginas en tapa blanda, con presentación bunko de Panini Marvel. El volumen está editado en castellano y lleva fecha editorial de 2027-01-28. Esta edición corresponde al ISBN 9791370584290.",
+      "modulo": "encaje_documentado",
+      "texto": "El guantelete del infinito desarrolla una confrontación entre un ser omnipotente y una alianza de superhéroes. La devoción de Thanos por la muerte impulsa su utilización de las gemas para alterar la realidad. Adam Warlock encabeza una resistencia que debe enfrentarse a un adversario capaz de controlar incluso la mente y el alma.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La participación de George Perez relaciona Marvel essentials 51: el guantelete del infinito con Biblioteca los nuevos titanes 01. Ambos títulos son recopilaciones de cómic en las que interviene ese autor, pero el primero pertenece a Marvel essentials y el segundo incluye DC Comics Presents 26 y The New Teen Titans 1-8. La diferencia está en los personajes y las colecciones editoriales.",
+      "texto": "Biblioteca los nuevos titanes también reúne historias de un equipo de superhéroes enfrentado a amenazas extraordinarias. El guantelete del infinito amplía la escala del conflicto hasta el universo entero. La omnipotencia de Thanos obliga a Adam Warlock y a los héroes de la Tierra a colaborar contra un enemigo que controla la realidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370582036"
@@ -38,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "664d9adf179b26b6",
+  "encargo": 2,
+  "fuente_hash": "020e3081d986b656",
   "origen": "copilot-web"
 }

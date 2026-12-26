@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estudio clásico de Gustave Le Bon sobre el comportamiento colectivo llega aquí acompañado de prólogo y notas. Interesa a quienes buscan el texto de referencia de psicología de las masas con aparato complementario.",
+      "texto": "Interesa a quien estudia persuasión y opinión pública desde un clásico citado por Sigmund Freud. Gustave Le Bon examina qué cambia en el individuo dentro de una multitud: sugestión, contagio emocional, poder de líderes y creencias compartidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Prólogo y notas distinguen esta propuesta de Editorial Letra Minúscula frente a una reimpresión desnuda del tratado. El título recoge expresamente ese apoyo editorial junto al texto de Gustave Le Bon.",
+      "texto": "Traducción nueva de Adrián Solís Berlanga, cuidada y accesible, distingue esta entrega de 228 páginas. Incluye 120 notas y prólogo con claves principales, en tapa dura y tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Encuadernada en tapa blanda y con 228 páginas en castellano, esta entrega figura como única opción en el catálogo. Editorial Letra Minúscula respalda la tirada fechada el 15 de noviembre de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Ciento treinta años después, comportamiento colectivo sigue leído para entender persuasión actual. Enfoque parte del individuo absorbido por multitud, no de instituciones ni de campañas concretas.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicología para la vida diaria y el autoconocimiento aplica personalidad, manipulación y autoconfianza al día a día personal. Pequeño libro de Criminología introduce teorías y causas de conducta criminal, lejos de sugestión de masas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9783697103278",
+        "isbn-9791388177057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76b04696c1e26922",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "888238753553d92e",
+  "origen": "meta-web"
 }

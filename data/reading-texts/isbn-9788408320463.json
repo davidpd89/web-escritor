@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de Stefan Zweig reúne relatos en 144 páginas publicadas por Austral Editorial. La inclusión en clásicos, narrativa contemporánea y relatos lo sitúa como recopilación, no como una única historia extensa.",
+      "texto": "Los cuatro cuentos reunidos interesan a lectores de Stefan Zweig que buscan historias breves sobre memoria, amor y pérdidas históricas. Sueños olvidados recupera un romance juvenil desde la nostalgia, mientras Carta de una desconocida utiliza una confesión escrita. Los dos relatos restantes examinan consecuencias de la Primera Guerra Mundial y el valor de los libros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuentos de Stefan Zweig reúne narraciones de distintas etapas de su carrera, desde su primera publicación hasta textos anteriores al exilio americano. El conjunto alterna reencuentros sentimentales y confesiones íntimas con historias marcadas por la Primera Guerra Mundial. La colección permite observar cómo el autor traslada conflictos personales e históricos a formatos breves.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos: 337 (Voces / Literatura) añade completos y la referencia Voces / Literatura frente a Cuentos de Stefan Zweig. Veinticuatro horas en la vida de una mujer: 6 se concentra en una mujer y en veinticuatro horas, no en una recopilación de cuentos.",
+      "texto": "Cuentos completos amplía el recorrido por la narrativa breve de Stefan Zweig, mientras Cuentos de Stefan Zweig selecciona cuatro piezas concretas. Los ojos del hermano eterno. Amok reúne relatos relacionados con las experiencias del autor en la India en 1910. Esta selección combina historias sentimentales con otras sobre las consecuencias de la Primera Guerra Mundial y la memoria cultural.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788483933251",
-        "isbn-9788495359391"
+        "isbn-9788411485890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8b145bda122ef21",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "36c42b7be06b6e1c",
+  "origen": "copilot-web"
 }

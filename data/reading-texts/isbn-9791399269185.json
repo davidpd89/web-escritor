@@ -1,43 +1,39 @@
 {
   "id": "isbn-9791399269185",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemario de Arantza Moreno titulado Mi espina dorsal es un sauce. Encaja con lectores de Poesía que buscan un libro corto de 70 páginas; no encaja con quien necesita una novela larga o un manual.",
+      "texto": "Lectores de poesía sobre Alzheimer siguen a Arantza Moreno ante el olvido instalado en ojos de su madre. En 70 páginas busca amparo en memoria de infancia que sabe perdido.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 70 páginas pesa poco y cabe en cualquier bolsa, edición de Bajamar Editores publicada el 2026-10-01.",
+      "modulo": "encaje_documentado",
+      "texto": "La distancia entre madre e hija crece hasta convertirla en extraña, con permiso solo a veces para acariciar manos y cabello anciano. La belleza funciona como supervivencia y aceptación del abandono.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede poner al lado de ELIPSIS: Escribimos desde un rincón que no nombramos: 4 (off), donde participa Arantza Moreno, y de La voz alzada: Palabras por Palestina: 5 (Off), también con Arantza Moreno entre los autores. Mi espina dorsal es un sauce es de autoría individual de Arantza Moreno frente a esas obras colectivas.",
+      "texto": "ELIPSIS reúne poemas de taller UPL 2023/24 con Arantza Moreno entre muchos autores. Lluvia metonimia también es colectivo; Mi espina dorsal es un sauce concentra una sola relación materna.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399022209",
-        "isbn-9791399022223"
+        "isbn-9788412480726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b16dd6137cb14739",
+  "encargo": 2,
+  "fuente_hash": "7d666c98a3cb9913",
   "origen": "meta-web"
 }

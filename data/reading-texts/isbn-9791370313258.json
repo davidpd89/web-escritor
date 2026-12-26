@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere un clásico de Charles Dickens en 184 páginas, con la Navidad en el título y en la edición en tapa dura de RBA Libros. Esa extensión lo hace asumible en pocas sesiones y adecuado para releer en fechas navideñas o para un primer contacto con el autor. No encaja con quien busque una novela larga de Charles Dickens ni una lectura ajena al ambiente que anuncia el título.",
+      "texto": "Los encuentros de Scrooge con los fantasmas navideños ofrecen una lectura sobre la culpa, el cambio personal y la generosidad. Interesa a lectores adultos que buscan un clásico breve con humor, emoción y elementos sobrenaturales. La historia utiliza las distintas Navidades del protagonista para mostrar las consecuencias de sus decisiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege bien un volumen de 184 páginas de RBA Libros y lo hace adecuado para regalo, relectura y guardado en estantería. La cubierta rígida mantiene la forma del libro aunque se abra muchas veces en sesiones cortas. Para llevar en el bolsillo o en un bolso pequeño resulta menos flexible y más pesada que una edición blanda.",
+      "modulo": "encaje_documentado",
+      "texto": "El pasado, el presente y el futuro de Ebenezer Scrooge se convierten en tres perspectivas sobre una misma existencia. Charles Dickens utiliza las apariciones fantasmales para confrontar la avaricia del protagonista con otras formas de relacionarse. La Navidad funciona como marco de una historia sobre la responsabilidad individual y la posibilidad de cambiar.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos tintados distinguen esta publicación de RBA Libros, preparada como edición especial navideña. Incorpora la traducción de Julia Pérez Martín y presenta el relato de Charles Dickens en un volumen de tapa dura. Su principal particularidad respecto a otras versiones disponibles es el tratamiento estético del libro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuento de Navidad, de Charles Dickens, por autor y tema navideño del título. Se diferencia de Casa desolada (NARRATIVA) porque esta edición se presenta como Canción de Navidad (Clásicos de la literatura).",
+      "texto": "Cuentos de Navidad comparte el marco festivo, mientras que David Copperfield amplía el recorrido por la narrativa de Charles Dickens hacia una novela de carácter autobiográfico. Los Ladrones de Londres mantiene el interés por los conflictos morales, pero desplaza la atención hacia el crimen y la pobreza en el Londres victoriano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416995905",
-        "isbn-9791387722623",
-        "isbn-9791370192709",
-        "isbn-9791399221107"
+        "isbn-9788491058250",
+        "isbn-9791370090814",
+        "isbn-9789358487381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dce52f9729b861dd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c8a5eaea34b35b8a",
+  "origen": "copilot-web"
 }

@@ -1,36 +1,37 @@
 {
   "id": "isbn-9788491999287",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "256 páginas de Mary Beard en Editorial Crítica se incluyen en historia, con Kindle además de tapa blanda. Quien siga a la autora tras Mujeres y poder y Emperador de Roma tiene aquí otro volumen fechado el 2026-09-30.",
+      "texto": "Mary Beard mirando imágenes compartidas interesa a lectores de historia cultural que comparan civilizaciones por cómo ven el mundo. Va de estatuas gigantescas de faraones a guerreros de terracota de China y a representar lo divino.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "afines_catalogo",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El arte del cuerpo y las imágenes religiosas forman una doble exploración sobre diversidad y percepciones colectivas. El enfoque pregunta qué problemas han tenido religiones antiguas y modernas para mostrar lo divino sin reducirlo a una imagen.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mujeres y poder: Un manifiesto trata la misoginia y la voz pública en edición de décimo aniversario con nuevo prólogo. Emperador de Roma: Edición limitada a precio especial (Colección Especial) continúa SPQR con emperadores romanos, mientras este libro se queda en 256 páginas de historia.",
+      "texto": "El arte clásico se concentra en Grecia y Roma, esculturas pintadas y edificios con frescos y mosaicos. Mujeres y poder mira relación entre mujeres y poder con ironía, en edición de décimo aniversario con nuevo prólogo.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491999645",
-        "isbn-9788408328360"
+        "isbn-9788410943742",
+        "isbn-9788491999645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bd69a6a83d7b86e",
+  "encargo": 2,
+  "fuente_hash": "e1f080dd344c5edf",
   "origen": "meta-web"
 }

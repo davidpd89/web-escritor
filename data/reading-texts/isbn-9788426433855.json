@@ -4,35 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thomas Schlesser presenta El gato del jardinero (Narrativa) como narrativa contemporánea en castellano, con 400 páginas. El gato y el jardinero del título dan el motivo concreto frente a una novela sin personaje animal anunciado.",
+      "texto": "Quien viene de Los ojos de Mona hallará otra novela filosófica, de 400 páginas, ahora sobre poesía. Louis, jardinero hipersensible en Provenza devastada por tormenta, enmudece ante enfermedad de su gato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lumen edita El gato del jardinero (Narrativa), de Thomas Schlesser, en tapa blanda y en castellano. Son 400 páginas, con fecha editorial 2026-09-10. No constan Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Trato entre vecinos: cuidar olivos y adelfas a cambio de iniciación poética con Thalie, profesora jubilada. Safo, Pessoa, Lorca, Pavese, Rimbaud y Neruda nombran dolor, belleza, miedo y deseo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los ojos de Mona: Una novela en 52 obras maestras (Narrativa), de Thomas Schlesser, anuncia su estructura en el subtítulo. El gato del jardinero (Narrativa) se presenta sin esa referencia a obras maestras.",
+      "texto": "Los ojos de Mona: Una novela en 52 obras maestras recorre museos parisinos con nieta y abuelo. El gato del jardinero se queda en casa, jardín maltrecho y versos compartidos en tardes de conversación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426426970"
@@ -41,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95964c782d00200c",
+  "encargo": 2,
+  "fuente_hash": "936445c6b1e01dd1",
   "origen": "meta-web"
 }

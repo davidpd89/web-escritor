@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guillaume de Saint-Thierry aborda el sacramento del altar dentro de Biblioteca Medieval, en el número que marca el título. Es lectura de religión y espiritualidad ligada a la Edad Media, con 160 páginas.",
+      "texto": "Para estudiosos de teología medieval y controversias eucarísticas, no para una primera lectura devocional. Guillermo de Saint-Thierry responde hacia 1127 a dudas de Ruperto de Deutz sobre presencia real y transmutación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Ciudad Nueva ofrece tapa blanda y 160 páginas para El sacramento del altar: 3 (Biblioteca Medieval). No aparece otro formato entre los disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Luis Javier García-Lomas Gago traduce desde la edición crítica de Ceglar y Verdeyen e incluye la carta a Ruperto de Deutz. Una extensa introducción sitúa el tratado tras la crisis berengariana y antes de la Escolástica.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Presencia real de Cristo, sustancia y accidentes, y manducación corporal frente a espiritual se examinan desde la tradición patrística. El enfoque es de tratado polémico: responder a Ruperto, no exponer la liturgia en general.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuerpo y la sangre del Señor: 2 (Biblioteca medieval) comparte colección y temática sacramental con el texto de Guillaume de Saint-Thierry. Aquel lleva el 2 en el título y este el 3, con autoría distinta en cada caso.",
+      "texto": "El cuerpo y la sangre del Señor lleva a Pascasio Radberto, monje de Corbie del siglo IX, en la misma Biblioteca medieval. Este tratado es posterior, de hacia 1127, y discute con Ruperto de Deutz sustancia, accidentes y manducación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788497156783"
@@ -37,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed306e3bccd3a0cf",
+  "encargo": 2,
+  "fuente_hash": "2a36c9431b7cd7cf",
   "origen": "meta-web"
 }

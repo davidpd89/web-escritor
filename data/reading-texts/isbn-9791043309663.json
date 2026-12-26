@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años según la ruta juvenil, este manga sigue al club de radioaficionados ante una lectura teatral. Shinobu protagoniza la escena del beso y las chicas dudan entre amistad y sentimientos por Yamabuki.",
+      "texto": "Noveno volumen para lectores desde 12 años que ya siguen a Shinobu, Yamabuki y el club de radioaficionados. Una lectura teatral acerca la escena del beso y aviva los sentimientos de la protagonista.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, lo sensible es el dilema entre amistad y sentimientos por Yamabuki en plena comedia romántica juvenil. El beso pertenece a la lectura teatral del club de radioaficionados y al papel protagonista de Shinobu, no a una escena fuera del escenario.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "192 páginas de Masakuni Igarashi en Pika Ediciones continúan la serie en su entrega 9. El conflicto no es el club en sí, sino quién responde a Yamabuki cuando el teatro fuerza un beso.",
+      "texto": "El club de radioaficionados se entusiasma con una lectura teatral y Shinobu asume el papel protagonista justo cuando se acerca la escena del beso. Sus sentimientos crecen y las demás chicas deben responder si pesa más su amistad o lo que sienten por Yamabuki.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sintonía del corazón a medianoche, 8 precede directamente a esta escena del beso con Shinobu. Rompiendo el hielo 13, de Kocha Agasawa, ya parte de Koyuki y Minato saliendo juntos, otro punto de la relación.",
+      "texto": "Sintonía del corazón a medianoche, 8 presenta a cuatro chicas que quieren triunfar con su voz y a un chico tras una locutora misteriosa. Este noveno volumen desplaza el foco a la lectura teatral y al beso.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791043309656",
-        "isbn-9788467980455"
+        "isbn-9791043309656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be48ff266aadfb5a",
+  "encargo": 2,
+  "fuente_hash": "0dd9d13f7fd4825b",
   "origen": "meta-web"
 }

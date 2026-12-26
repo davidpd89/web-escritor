@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroshi Rio centra este relato breve en Rio, el gato rescatado, con un desarrollo corto de 32 páginas pensado para primeros lectores o lectura compartida. La obra aparece en castellano el 18 de octubre de 2026 bajo Archi Hills Editorial, con un eje narrativo directo alrededor del rescate animal.",
+      "texto": "De 3 a 8 años, niños de familias que adoptan un animal siguen la ronda diaria de Rio, gato rescatado. Mamá llena el plato, la abuela cepilla, el hermano mayor juega y Papá ofrece su barriga calentita.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Publicado por Archi Hills Editorial en tapa blanda, el ejemplar reúne 32 páginas en español sin alternativas digitales o en cartoné dentro del catálogo. Quien busque esta edición encontrará un volumen ligero y de lectura rápida, idéntico en encuadernación a su ficha base.",
+      "modulo": "esta_edicion",
+      "texto": "Fotos de verdad de Rio y un epílogo para los adultos distinguen este cuento de una historia inventada de gatos. Lo cuenta el propio Rio, con palabras sencillas e ilustraciones estilo acuarela a todo color.",
       "evidencias": [
-        "editorial",
-        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Para leer en voz alta desde los 3 años y solos hasta los 8 aproximadamente, en 32 páginas a todo color. Pasan los años, el hermano mayor se va a otra casa y Rio mantiene su ronda.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Anatol Lapifia Vol.1 ¡Allá Vamos!, de Anne Didier, Olivier Muller, que se apoya en una serie de aventuras numeradas, aquí el foco está en un rescate felino unitario. También se aparta de Aventuras de Blef. Un paquete misterioso: 2, de Eva Clemente, por centrarse en la historia de Rio, el gato rescatado en lugar de un enigma de entregas.",
+      "texto": "Lolo habla y practica lleva a Lolo de vacaciones a la montaña con su familia en su volumen 3. Aquí todo está bien se queda en casa, en la paciencia de un gato real en Japón que aprende a confiar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412257168",
-        "isbn-9788412359787"
+        "isbn-9788419794802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0ca8d7a324b76c1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a0e58497cf2b948e",
+  "origen": "meta-web"
 }

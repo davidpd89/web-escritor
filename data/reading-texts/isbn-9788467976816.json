@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic de misterio y thriller que siguen Jumbo Max 04: 4, de Tsutomu Takahashi. El título lo identifica como el n.º 4, así que quien prefiera historias cerradas o empezar desde el primer tomo tendrá que valorar ese orden de lectura.",
+      "texto": "Cuarta entrega para quien sigue a Tateo, fascinado por una pastilla para la impotencia y traicionado por sus compañeros. Se arrima a Suekane, su excliente, y jura venganza contra quienes lo dejaron tirado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Norma Editorial, con 204 páginas. Es un formato práctico para leer y almacenar junto al resto de tomos sin el volumen de una edición mayor.",
+      "modulo": "encaje_documentado",
+      "texto": "Entrega a la hija de Sumaoka una muestra de la nueva Jumbo Max, más eficaz que la anterior. Quiere volver con Sumaoka y Kanoko Hôjô, pero con intención oculta de meterse al enemigo en el bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Jumbo Max 07: 7, de Tsutomu Takahashi, por ser de la misma serie y del mismo autor, aunque aquel título marca una entrega posterior. También comparte autoría con Neun 04: 4, de Tsutomu Takahashi, pero cambia el título de la serie que se sigue.",
+      "texto": "Jumbo Max 07 ya tiene a Kanoko fabricando por su cuenta y a Osaragi tras Tateo. Detonation Island 06 es bandas y encierro en los 80; este thriller es de laboratorio, traición y producto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467976847",
-        "isbn-9788467941814"
+        "isbn-9788467970548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a84931b1f34dfd1",
+  "encargo": 2,
+  "fuente_hash": "423c023c96315700",
   "origen": "meta-web"
 }

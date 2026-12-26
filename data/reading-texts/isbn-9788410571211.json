@@ -1,41 +1,37 @@
 {
   "id": "isbn-9788410571211",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Super Mario: Mario en el siglo XXI: IX (Videojuegos legendarios) interesa a lectores que buscan conocer la trayectoria de Mario durante el siglo XXI. El título delimita el periodo tratado y lo identifica como el n.º IX de Videojuegos legendarios. RBA Coleccionables España firma este volumen dedicado a Super Mario.",
+      "texto": "La evolución de Super Mario durante el siglo XXI interesa a quienes estudian el diseño de videojuegos de plataformas. El recorrido muestra cómo Nintendo recuperó elementos clásicos mientras experimentaba con la gravedad, las pantallas táctiles y nuevas posibilidades de participación del jugador.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Super Mario: Mario en el siglo XXI: IX (Videojuegos legendarios) se presenta en tapa dura y tiene 152 páginas. RBA Coleccionables publica el volumen en castellano, con fecha editorial de 2026-06-30. La encuadernación corresponde a la entrega identificada como IX de Videojuegos legendarios.",
+      "modulo": "contenido_y_uso",
+      "texto": "Los cambios entre escenarios bidimensionales y tridimensionales permiten comprender distintas etapas del diseño de la franquicia. El volumen también examina las herramientas creativas que dieron a los aficionados la posibilidad de construir sus propios escenarios de juego.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Super Mario 64. El amanecer de la era 3D: XVII (Videojuegos legendarios) comparte con Super Mario: Mario en el siglo XXI: IX (Videojuegos legendarios) el interés por Mario. La diferencia está en el enfoque: el primero destaca Super Mario 64 y el comienzo de la era 3D, mientras que el segundo sitúa a Mario en el siglo XXI. Ambos pertenecen a Videojuegos legendarios.",
+      "texto": "Super Mario 64. El amanecer de la era 3D y Super Mario. Todo empezó con Mario complementan el recorrido histórico por la franquicia. Este volumen se concentra en su reinvención durante el siglo XXI, especialmente en la convivencia de diferentes dimensiones y formas de interacción.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410571303"
+        "isbn-9788410571303",
+        "isbn-9788411498791"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "082bc430e7655e63",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "29ce42af9194942c",
+  "origen": "chatgpt-web"
 }

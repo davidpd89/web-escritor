@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de misterio y tensión como La línea huérfana (THRILLER Y MISTERIO) de Pablo C. Reyna, con 320 páginas para lectura continuada. No encaja con quien busca ensayo histórico o manual de formación, porque el foco está en intriga y no en protocolo.",
+      "texto": "Una investigación criminal dentro de una editorial familiar sostiene este thriller para lectores de misterios contemporáneos. Leonor López, antigua periodista de investigación, intenta comenzar otra etapa como correctora. La muerte de un compañero y una prueba desatendida la obligan a reconsiderar su decisión de mantenerse alejada de los casos conflictivos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de 320 páginas de Stefano Books sirve para lectura larga y regalo; el Kindle permite avanzar en movilidad sin cargar el volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "La línea huérfana plantea un misterio laboral que recupera el pasado profesional de su protagonista. La policía atribuye a un robo violento la muerte del anterior responsable de ventas de Tres Cruces, pero su madre cuestiona la investigación. Una pista dirige las sospechas hacia la plantilla y coloca a Leonor ante el conflicto de investigar aquello que había decidido abandonar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con La ciudad infinita en autoría de Pablo C. Reyna y en tono de thriller, aunque cambian trama y escenario. Frente a Una oferta muy golosa: 1 (Desembrujos 24h), comparte también firma de Pablo C. Reyna, pero aquel pertenece a Desembrujos 24h y este a THRILLER Y MISTERIO, con distinta ambientación.",
+      "texto": "Cuenta atrás para salvarte y La línea huérfana utilizan secretos ocultos como punto de partida para una lectura de intriga. El primero propone un misterio romántico ambientado en un pueblo y presentado con páginas selladas. El segundo sitúa las sospechas en una editorial y sigue a una antigua periodista que investiga una muerte considerada inicialmente consecuencia de un robo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491226390",
-        "isbn-9788426149749"
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cae56f8d19b18111",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f6b9cbb59f5ac912",
+  "origen": "copilot-web"
 }

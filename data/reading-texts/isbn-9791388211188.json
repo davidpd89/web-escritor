@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras que siguen a Albert Sánchez Piñol y buscan Después del naufragio, 304 páginas en castellano de Navona Editorial publicada el 17 de noviembre de 2026. No encaja con quien evita relatos de naufragio y supervivencia o prefiere ensayo.",
+      "texto": "Para lectores de aventuras clásicas que conocen Moby Dick y quieren su continuación. Ismael, rescatado tras hundirse el Pequod, embarca en el Lònia, nave de rumbo errático y capitanía temeraria.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda son 304 páginas de Navona Editorial para lectura en papel y anotación; en Kindle el mismo texto en castellano ocupa menos y se lleva entero en el móvil. El primero sirve para conservar y prestar, el segundo para avanzar en trayectos.",
+      "modulo": "encaje_documentado",
+      "texto": "Ahab persuadía a hombres sensatos; a bordo del Lònia manda una Idea que desborda a la autoridad. La ballena blanca vuelve como fuerza terrible y la aventura se lee también como fábula política.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La piel fría (Hispánica), de Albert Sánchez Piñol: La piel fría (Hispánica), de Albert Sánchez Piñol, comparte autor, Albert Sánchez Piñol, y tono de Aventuras con aislamiento. Frente a Victus (edición en castellano) (edición actualizada): Barcelona 1714 (Narrativa), de Albert Sánchez Piñol: Victus (edición en castellano) (edición actualizada): Barcelona 1714 (Narrativa), de Albert Sánchez Piñol, coincide en autoría y se diferencia en escenario histórico y extensión narrativa.",
+      "texto": "La piel fría es otra novela de Albert Sánchez Piñol de aislamiento y criaturas marinas. Después del naufragio parte explícitamente de Ismael y el Pequod, con traducción de Amalia Medina Martín.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788420412139",
-        "isbn-9788419245021"
+        "isbn-9788420412139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1e74c78902f97bf",
+  "encargo": 2,
+  "fuente_hash": "4d259cc39422f56f",
   "origen": "meta-web"
 }

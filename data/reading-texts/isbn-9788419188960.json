@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en publicaciones de carácter histórico vinculadas al ocio y la memoria. Su planteamiento se aleja de las novelas de ficción y de los manuales destinados al aprendizaje de habilidades prácticas.",
+      "texto": "La Virgen de la Esperanza Macarena es el centro de un estudio dirigido a lectores interesados en la imaginería religiosa sevillana y su dimensión cultural. José de León, historiador del Arte y restaurador, reúne materiales relacionados con la imagen, su hermandad y el barrio. El interés se extiende de la escultura a la devoción colectiva.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El Paseo Editorial tiene 192 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y disponer de un ejemplar físico para consultas posteriores.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La devoción a la Esperanza Macarena se estudia desde la historia del arte, la imaginería religiosa y su relación con el barrio. José de León parte de los reportajes que realizó en colaboración con la televisión de la hermandad y amplía el análisis mediante fotografías y referencias documentales. El resultado relaciona las características de la imagen con su significado histórico y colectivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benditos colores. La historia de la camiseta del Sevilla Fútbol Club también estudia una identidad colectiva a través de sus símbolos, aunque utiliza equipaciones deportivas históricas. This is Macarena examina esa relación entre imagen y pertenencia desde la devoción religiosa, con fotografías y documentación sobre la Virgen de la Esperanza Macarena, su hermandad y su entorno cultural.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388439308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1615aa270bf10080",
-  "origen": "chatgpt-web"
+  "fuente_hash": "659e09bf92cf1aa3",
+  "origen": "copilot-web",
+  "encargo": 2
 }

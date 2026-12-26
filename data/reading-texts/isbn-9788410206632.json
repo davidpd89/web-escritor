@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca una presentación ilustrada de Poeta en Nueva York tiene en este volumen una forma de acercarse a la poesía de Federico García Lorca. Editorial Alma publica el título dentro de su colección Clásicos ilustrados, en un volumen de 176 páginas.",
+      "texto": "Quienes disfrutan de la poesía de vanguardia pueden acercarse a Lorca a través de su experiencia neoyorquina de 1929. El poemario nace durante una estancia de nueve meses en la que el escritor encuentra nuevas posibilidades creativas mientras atraviesa una etapa de dificultades personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una ruptura sentimental, las decepciones con sus amistades y el peso de la fama preceden al viaje del poeta. El contacto con la modernidad de Nueva York proporciona el contexto de una escritura vinculada al descubrimiento personal y a la búsqueda de nuevas formas de expresión lírica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poeta en Nueva York: con prólogo y propuesta pedagógica (Clásicos de guardia) contiene el mismo poemario, pero incorpora materiales destinados al estudio de la obra. Manos de primavera: Antología poética (No ficción ilustrados) comparte el planteamiento ilustrado, aunque presenta una selección antológica en lugar de centrarse en Poeta en Nueva York.",
+      "texto": "Poeta en Nueva York: con prólogo y propuesta pedagógica ofrece el mismo poemario acompañado de recursos orientados a su estudio. La publicación de Clásicos ilustrados propone una presentación diferente de los versos surgidos durante la estancia neoyorquina del escritor.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788417671419",
-        "isbn-9798163300136"
+        "isbn-9798163300136",
+        "isbn-9791370094171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "585b351ec08dcef0",
+  "encargo": 2,
+  "fuente_hash": "accf86a87c2d13dc",
   "origen": "chatgpt-web"
 }

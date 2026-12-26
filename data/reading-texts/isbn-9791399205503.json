@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Libros!, de Murray McCain, centra su propuesta en los libros como asunto propio dentro del arte, el diseño y el tiempo libre. Es una publicación de Libros del Zorro Rojo de 56 páginas, con una extensión concreta para quien busca una obra sobre esta temática.",
+      "texto": "Interesa a amantes del libro-objeto que se lee y se mira, en solo 56 páginas. Murray McCain pone texto breve y certero y John Alcorn tipografías originales para celebrar partes físicas, palabras y mundos encerrados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Libros! cuenta con una edición en tapa blanda de 56 páginas, publicada en castellano por Libros del Zorro Rojo. Esa es la presentación física recogida para el título, con una extensión delimitada y encuadernación flexible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Qué es un libro se responde con despliegue visual: por lo menos diez mil cosas. Art nouveau, gráfica pop e ilustración victoriana se mezclan en tipografías de John Alcorn, con traducción de María Serrano y tinta luminosa recuperada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escribir, de Murray McCain, permite contrastar dos asuntos próximos: el libro como objeto cultural y la actividad de escribir. ¡Libros! identifica el primero como tema central, mientras que Escribir pone el acento en el segundo. ¡Libros! & Escribir, también de Murray McCain, reúne ambos conceptos en su título.",
+      "texto": "Escribir, de Murray McCain, pregunta qué es escribir y deja la marca como centro. ¡Libros! pregunta qué es un libro desde 1963, clásico del libro-objeto traducido por María Serrano, para mirar sus partes y mundos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9791399205510",
-        "isbn-9791399130096"
+        "isbn-9791399205510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "641ca62f16091dd5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1883aa94908a15e3",
+  "origen": "meta-web"
 }

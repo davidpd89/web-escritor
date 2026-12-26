@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado al público infantil interesado en consultar récords mundiales, especialmente los relacionados con América Latina. Su planteamiento de obra de referencia encaja menos con quienes buscan una historia de ficción con personajes y una trama continuada.",
+      "texto": "De 9 a 12 años, este anuario reúne récords de ciencia, naturaleza, deportes e historia con sección latinoamericana. Ranas, esmeraldas, Yoda, Hulk y Elphaba de Wicked ponen el verde como protagonista.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 256 páginas en castellano y ofrece un volumen físico para consultar los récords. La encuadernación rígida resulta práctica para mantenerlo en una estantería, compartirlo o regalarlo como libro de consulta.",
+      "modulo": "edad_y_formato",
+      "texto": "256 páginas en tapa dura recogen maravillas naturales, hazañas deportivas y curiosidades de entretenimiento para 9 a 12 años. Incluye apartado de poseedores de récords mundiales menores de 16 años.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guinness World Records 2027 comparte autoría y año con esta edición, cuya diferencia identificable es la referencia expresa a los récords de América Latina. Guinness World Records 2027. Fútbol se centra en marcas y contenidos del fútbol masculino y femenino, mientras que este volumen plantea un alcance temático más amplio con atención regional.",
+      "texto": "Guinness World Records 2026. Fútbol se limita al fútbol; Guinness World Records 2027 añade récords latinoamericanos y menores de 16 años. Guinness World Records 2025. Gamer's Edition apunta a videojuegos, no a ranas ni esmeraldas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408324362",
-        "isbn-9788408324379"
+        "isbn-9788408291350",
+        "isbn-9788408307075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25182a4dfe8ad175",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a8498a3c49ac7b73",
+  "origen": "meta-web"
 }

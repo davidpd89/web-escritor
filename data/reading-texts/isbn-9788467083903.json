@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El retrato de Dorian Gray corresponde a lectores adultos interesados en ficción clásica con elementos de terror y fantasía. Oscar Wilde sitúa un retrato y a Dorian Gray como referencias centrales de una obra clasificada dentro de ambos géneros. Su planteamiento combina la figura humana y el objeto artístico anunciado en el título.",
+      "texto": "Para lectores de clásicos sobre belleza, alma vendida y debate entre ética y estética, en traducción de Mauro Armiño. Oscar Wilde rodea a Dorian de perversión, arte, crimen y un misterio que la razón no explica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El retrato de Dorian Gray tiene 288 páginas en tapa blanda. Austral Editorial publicó esta edición de Oscar Wilde en castellano en octubre de 2026, con ISBN 9788467083903. El volumen presenta la obra en esa encuadernación.",
+      "modulo": "encaje_documentado",
+      "texto": "Crimen y fatalidad romántica rodean a un héroe acusado de satánico y corruptor. Bien y mal, alma y cuerpo, arte y vida se enfrentan bajo perfección venenosa reivindicada por Wilde.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El crítico como artista / La decadencia de la mentira comparte con El retrato de Dorian Gray el interés por el arte dentro de la obra de Oscar Wilde. El primero reúne dos textos ensayísticos cuyos títulos relacionan al crítico con el artista y mencionan la mentira, mientras que El retrato de Dorian Gray presenta una narración vinculada al terror y la fantasía. La diferencia principal está en el ensayo frente a la ficción.",
+      "texto": "De profundis medita amor, sufrimiento, belleza y perdón desde encierro epistolar. Cuentos completos y novelas mezcla fábulas y relatos fantásticos; El retrato de Dorian Gray concentra el pacto en una novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467076097"
+        "isbn-9791387624019",
+        "isbn-9788408310501",
+        "isbn-9788408309543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1df17198dddaf76d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5bcc96ab3f3d6d74",
+  "origen": "meta-web"
 }

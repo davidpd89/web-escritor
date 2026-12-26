@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oli ejerce de Guardián de la Bondad en un álbum infantil de solo 38 páginas de Paula Parker. Miriam Laundry Publishing lo clasifica también en religión y espiritualidad, dato útil si se busca bondad con marco espiritual y no solo un cuento de valores.",
+      "texto": "Entre los 4 y los 8 años, este cuento de Paula Parker permite hablar de las burlas que reciben quienes parecen diferentes. El gato Oli desea compartir el río con otros animales, pero estos se fijan en sus rasgos de Catamus. Su experiencia plantea la importancia de reconocer la personalidad y la amabilidad por encima de las apariencias.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 38 páginas, Oli, el Guardián de la Bondad ofrece una historia breve para lectores de 4 a 8 años. Las ilustraciones de Amy Zhing acompañan un conflicto sobre rechazo y pertenencia, traducido por Renee Ingham. La lectura compartida permite comentar las burlas de los otros animales y la manera en que afectan al protagonista.",
+      "evidencias": [
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Círculo de la Bondad: Una Historia de los Guardianes de la Bondad comparte autora, Paula Parker, y guardianes. Oli, el Guardián de la Bondad se centra en Oli, mientras el otro nombra a un círculo.",
+      "texto": "El Círculo de la Bondad comparte con Oli, el Guardián de la Bondad el interés por cómo se sienten los animales cuando los demás no los reconocen. Leroy quiere que escuchen sus palabras durante el regreso a la escuela; Oli necesita que sus compañeros valoren su carácter. Las dos historias pertenecen a Los Guardianes de la Bondad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9781779448316"
@@ -28,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "839f8701de06a2fb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "451b3baaebc7dbec",
+  "origen": "copilot-web"
 }

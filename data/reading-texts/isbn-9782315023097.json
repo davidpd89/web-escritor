@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de la guerra rusa: Cómo Occidente llevó a Ucrania al fracaso, de Jacques Baud, encaja con quien busca un ensayo de poder y política sobre la guerra y las decisiones de Occidente. Quien prefiera una novela o una lectura alejada de la política internacional encontrará aquí otro tipo de libro.",
+      "texto": "Lectores que quieren entender cómo Rusia dirige la guerra en Ucrania y qué errores cometió cada bando tienen aquí documentos contrastados. Jacques Baud usa fuentes estadounidenses, occidentales y rusas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El arte de la guerra rusa: Cómo Occidente llevó a Ucrania al fracaso, de Jacques Baud, ofrece sus 368 páginas en un ejemplar manejable para una lectura con calma. El formato ligero facilita llevarlo fuera de casa y retomar la lectura en trayectos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Comprender la lógica rusa y el empeño occidental en debilitar a Rusia estructura el argumento. La imagen ofrecida por Occidente se presenta como factor del fracaso ucraniano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paz en Ucrania, de Jacques Baud, comparte autor y el tema de Ucrania, con otra pregunta central y otra extensión. Operación Z, de Jacques Baud, mantiene la misma autoría y el mismo terreno, con otro enfoque y otro recorrido.",
+      "texto": "Paz en Ucrania mira negociaciones desde 2014 y un posible tratado futuro. El arte de la guerra rusa se detiene antes en operaciones, errores de ambos bandos y documentos oficiales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9782315028528",
-        "isbn-9782315013135"
+        "isbn-9782315028528"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "c1a4b7e86d29e483",
+  "encargo": 2,
+  "fuente_hash": "ab34cd6858fada4d",
   "origen": "meta-web"
 }

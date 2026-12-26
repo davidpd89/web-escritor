@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El TOMO I reduce a 200 páginas un conjunto original de 500, dividido en dos para jóvenes y lectores que prefieren volúmenes menores. Incluye a José Antonio Domínguez, Froylán Turcios, Paca Navas de Miralda, Alfonso Guillén Zelaya, Clementina Suárez, Medardo Mejía, Victoria Bertrand y Juanita Zelaya, los ocho poetas de Olancho.",
+      "texto": "Puerta de entrada a la lírica de Olancho para lectores jóvenes que buscan una muestra acotada antes de abordar obras extensas. Oscar Flores López presenta 200 páginas como primera mitad del proyecto.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Guillén Zelaya se presenta desde el humanismo y Medardo Mejía desde la conciencia histórica y el compromiso social. Esa variedad convive con el modernismo de Froylán Turcios, el periodismo de Paca Navas de Miralda y la emancipación femenina de Clementina Suárez.",
+      "texto": "Desglosa en dos partes un compendio inicial de 500 páginas con figuras como Froylán Turcios, Clementina Suárez y Medardo Mejía. Propone un recorrido panorámico por sensibilidades del territorio.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos y poemas para un año cualquiera: 32 (Maquinista) mezcla cuentos y poemas de Jordi Sierra i Fabra y Antonio García Teijeiro. Este TOMO I reúne solo versos de ocho poetas de Olancho.",
+      "texto": "A diferencia de Cuentos y poemas para un año cualquiera, concebido como miscelánea escolar por fechas, aquí manda la geografía poética de Olancho. Con Algodón, misterios y cosas de comer cambia el pulso narrativo infantil por el poema antológico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdb4963b79b8f28a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1c4f4be83fbfc6e8",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una aventura en bici de Isadora Moon en 128 páginas apunta a lectores infantiles de fantasía que ya leen capítulos. Quien prefiera álbumes muy cortos o historias sin elemento fantástico quedará fuera.",
+      "texto": "Entre los 6 y los 9 años, interesa a pequeños lectores que disfrutan descubriendo habilidades nuevas junto a personajes mágicos. Isadora afronta el reto de aprender a montar en bicicleta con la ayuda de sus padres y de Zoe, su mejor amiga.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda de Alfaguara Infantil dan un volumen manejable para leer en casa o llevar fuera. No hay Kindle ni audiolibro entre los formatos disponibles, así que la lectura es en papel.",
+      "modulo": "edad_y_formato",
+      "texto": "El aprendizaje de Isadora se cuenta mediante capítulos breves, expresiones sencillas y dibujos en rosa y negro. Las 128 páginas están concebidas para niños que empiezan a leer de manera independiente, especialmente desde los 7 años.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Empieza a leer con Isadora Moon 1 - La no fiesta de pijamas (Harriet Muncaster) comparte autora y personaje, pero pertenece a la línea para empezar a leer. Este título, en cambio, se centra en la aventura en bici y suma más páginas.",
+      "texto": "Isadora Moon y la magia de los deseos / Isadora Moon Makes a Wish: 14 presenta a la misma protagonista de ascendencia mágica mixta. La aventura en bicicleta explora una dificultad cotidiana y plantea hasta qué punto recurrir a los poderes mágicos puede ayudar durante el aprendizaje.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387949730"
+        "isbn-9786073870771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47927ce2996d7c86",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3acefade49fe2c6d",
+  "origen": "chatgpt-web"
 }

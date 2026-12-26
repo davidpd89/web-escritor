@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Balzac ocupa las 512 páginas que Stefan Zweig le dedica en Penguin Bolsillo. Es una lectura larga centrada en un solo nombre, frente a los títulos breves de ficción del mismo autor.",
+      "texto": "La biografía de Honoré de Balzac escrita por Stefan Zweig interesa a lectores de historia literaria y vidas de escritores. El retrato relaciona una infancia difícil, las deudas y la búsqueda de reconocimiento con su dedicación obsesiva a la escritura. La narración presenta al novelista como un creador cuya producción estuvo ligada a sus conflictos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La ambición de Honoré de Balzac se examina mediante sus dificultades económicas, relaciones sentimentales y necesidad de prestigio. Stefan Zweig vincula esos episodios con una actividad literaria extraordinariamente intensa. El enfoque biográfico privilegia las contradicciones personales del escritor y la manera en que su experiencia alimentó una producción novelística extensa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres maestros: Balzac, Dickens, Dostoievski: 101 incluye a Balzac junto a Dickens y Dostoievski, mientras aquí Balzac va solo en el título. El mundo de ayer (Contemporánea | Narrativa) cambia el retrato ajeno por el mundo de ayer de Stefan Zweig.",
+      "texto": "Joseph Fouché comparte con Balzac el retrato de una personalidad histórica mediante sus ambiciones y contradicciones. Joseph Fouché sigue la carrera política de un ministro experto en intrigas; Balzac se concentra en un novelista dominado por las deudas y la necesidad de escribir. Tres poetas de sus vidas amplía el interés por las relaciones entre existencia personal y creación literaria.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466378970",
-        "isbn-9788495359490",
-        "isbn-9788496136847"
+        "isbn-9788410909465",
+        "isbn-9788466379007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d881a3a22962f9e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3ba0dc3af79fec08",
+  "origen": "copilot-web"
 }

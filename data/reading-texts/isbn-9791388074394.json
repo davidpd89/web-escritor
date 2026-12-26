@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo las lunas de mongo sitúa Retroverso. Bajo las lunas de mongo (Flash gordon), de Alberto Moreno, entre aventuras y ciencia ficción. Quien espere una novela sin viñetas debe tener en cuenta su inclusión en cómic y novela gráfica; quien siga a Flash gordon tiene la referencia en el título.",
+      "texto": "Seguidores de Flash Gordon encontrarán a George Flash Gordon varado en Mongo con Hans Zarkov y Dale Arden. La novela homenajea a Alex Raymond con monstruos, espadas y fusiles de rayos en 456 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una cuarentena de la Confederación Galáctica sobre Beta Comae Berenices abre la inspección de Mongo. Buscar al grupo expedicionario de cartografiado deriva en accidente, guerra, romance, drama y traición bajo sus lunas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Retroverso. Bajo las lunas de mongo (Flash gordon), de Alberto Moreno, llega a 456 páginas en tapa blanda de Plan B Publicaciones. Es un tomo grueso de aventuras y ciencia ficción para leer en casa con calma; no figura Kindle, así que no hay lectura en pantalla entre los formatos recogidos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cuarteto inacabado comparte autor, Alberto Moreno, con Retroverso. Bajo las lunas de mongo (Flash gordon). La diferencia visible está en el título: uno remite a Flash gordon y a mongo, el otro a un cuarteto inacabado.",
+      "texto": "Flash Gordon. ¡Fuga del Planeta Muerte! parte de que Flash Gordon destruyó Mongo para salvar la Tierra. Cuarteto inacabado cambia Mongo por conservatorios, escenarios y un violinista que reconstruye a Salvador Puga.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388290732"
+        "isbn-9791388290732",
+        "isbn-9791388003868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7c0b838d0bc16c4",
+  "encargo": 2,
+  "fuente_hash": "8a6b1e4a03269f18",
   "origen": "meta-web"
 }

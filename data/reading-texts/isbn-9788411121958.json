@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars. The High Republic: El filo del equilibrio nº 01 (manga): 1 (Star Wars: Manga) se identifica en el título como n.º 01. Planeta Cómic lo incluye en cómic y novela gráfica y ciencia ficción.",
+      "texto": "Primer manga de The High Republic interesa a lectores juveniles de Star Wars que quieren etapa con jedi en celebración y amenaza. Feria de la República en Valo anuncia Grandes Obras de Lina Soh tras Gran Desastre del hiperespacio. Drengir voraces y piratas Nihil oscurecen paz, unidad y esperanza en 144 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Planetas que caen, vida consumida por drengir y plan secreto de Marchion Ro contrastan con feria fronteriza. Avar Kriss dirige batalla mientras Arkoff, maestro wookiee, y Lily Tora-Asi se presentan como jedi destacados. Protectores de luz y vida no están preparados para oscuridad que aguarda.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas suma el volumen en Tapa blanda de Planeta Cómic, fechado el 2022-11-30. No consta Kindle ni Tapa dura entre sus formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars Darth Vader nº 08: 8 (Star Wars: Cómics Tomo Marvel), de Greg Pak y Varios autores, lleva Cómics Tomo Marvel en el título. El volumen de The High Republic, en cambio, se identifica como manga y como n.º 01.",
+      "texto": "Star Wars. Rebels nº 02 (manga): 2 (Star Wars: Manga) sigue a Ezra de Lothal en el Espíritu contra el Imperio. El filo del equilibrio nº 01 celebra Feria en Valo y enfrenta drengir y Nihil con jedi en activo. Una historia suma tripulación rebelde; la otra defiende República en fiesta.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411613095"
+        "isbn-9788411403955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3125517eaec5d726",
+  "encargo": 2,
+  "fuente_hash": "369dcce4217839ef",
   "origen": "meta-web"
 }

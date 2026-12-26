@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Lector omnisciente nº 06: 6 (Manhwa), de Sleepy-C, que siguen la serie de Cómic y novela gráfica con Fantasía y Aventuras. Quien no siga manhwa o busque una historia autoconclusiva en 288 páginas tendrá menos encaje.",
+      "texto": "El sexto tomo de Lector omnisciente enfrenta a Dokja con otros lectores que conocen la historia de TWSA. Recomendado desde los 12 años, interesa a seguidores de fantasía de supervivencia donde anticipar los acontecimientos supone una ventaja. La aparición de los desvinculados amenaza esa superioridad y añade un adversario oculto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Lector omnisciente nº 06: 6 (Manhwa) ofrece 288 páginas en edición de Planeta Cómic, manejable para lectura continuada. Es el único formato disponible entre los listados, pensado para llevar y para completar la colección.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años son la edad recomendada para esta entrega de Lector omnisciente. Dokja debe afrontar nuevos rivales en un mundo descrito como cruel, donde las reglas pueden cambiar y una figura desconocida manipula los acontecimientos. La tensión procede de las amenazas y de la pérdida de seguridad del protagonista.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dokja ha conseguido adelantarse a los peligros gracias a su conocimiento exclusivo de TWSA. La aparición de los desvinculados rompe esa ventaja al introducir personas que también conocen la historia. Además, alguien actúa desde las sombras con información semejante a la suya, convirtiendo la supervivencia en una disputa por anticipar las decisiones ajenas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Continúa la misma obra que Lector omnisciente nº 05: 5 (Manhwa), de Sleepy-C, manteniendo autoría y formato manhwa. Frente a Lector omnisciente 04 (Webtoon accion), también de Sleepy-C, este volumen avanza la numeración de la serie con 288 páginas en tapa blanda.",
+      "texto": "Lector omnisciente nº 05 desarrolla una batalla naval vinculada al rescate de Jung-hyuk y al trauma de Lee Ji-hye. El sexto tomo cambia el conflicto hacia la aparición de lectores rivales que conocen TWSA. Lector Omnisciente nº 07 continúa la escalada con una guerra por el Trono Absoluto que amenaza con provocar una catástrofe.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387919580",
-        "isbn-9791388100024"
+        "isbn-9791388100024",
+        "isbn-9791388103650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6a79e88767694bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5b331beefbb6d4c5",
+  "origen": "copilot-web"
 }

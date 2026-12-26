@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Samara protagoniza Ya estoy aquí: La historia de Samara, de José Gardener, clasificada en ciencia ficción. Quien sigue relatos centrados en un personaje concreto tiene en Samara el eje anunciado desde el título.",
+      "texto": "Ya estoy aquí combina suspense tecnológico y humor para lectores interesados en la manipulación de la información. José, un ingeniero jubilado, inicia una amistad tras entrar accidentalmente en un chat de escritores. Su investigación conecta los bulos que afectan a su familia con problemas relacionados con el agua en el valle del Ebro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "221 páginas en castellano tiene Ya estoy aquí: La historia de Samara en tapa blanda, con Jose Alfonso Garre Contreras como editorial y fecha del 2026-11-18. Kindle es la otra opción registrada para la historia de Samara de José Gardener, sin audiolibro entre los formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Una felicitación enviada al chat equivocado inicia una relación que lleva a José a investigar cómo circula la desinformación. La búsqueda lo conduce a una localidad del Ebro donde los agricultores afrontan la disminución del caudal mientras funcionan grandes instalaciones cercanas. Una voz situada en 2030 introduce otra perspectiva sobre quién controla los mensajes y sus consecuencias.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Me duele España: (y no quedan aspirinas) y Ya estoy aquí comparten la figura de un ingeniero jubilado que investiga problemas de su entorno. En el primero, don José interpreta la situación española mediante la imagen de una colmena enferma y sospecha de un Consorcio. En el segundo, una amistad nacida por error en un chat conduce a una investigación sobre bulos, control informativo y conflictos por el agua en el valle del Ebro.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409959181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bdedd194ecab23e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3cbf4ceb4d85f75d",
+  "origen": "copilot-web"
 }

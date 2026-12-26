@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el lenguaje, la traducción y las curiosidades lingüísticas. Su orientación ensayística y recreativa responde a intereses distintos de los de quienes buscan un manual profesional para aprender a traducir.",
+      "texto": "Las palabras que carecen de equivalente directo en castellano son el centro de este libro ilustrado de Ella Frances Sanders. Interesa a lectores curiosos por las lenguas y las formas de expresar experiencias cotidianas. Cada término aparece acompañado de una explicación, una imagen y un comentario sobre los matices que aporta su cultura de origen.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 108 páginas en castellano, pese a conservar el título en inglés. Su extensión permite llevar el ejemplar consigo y alternar la lectura continuada con consultas puntuales.",
+      "modulo": "esta_edicion",
+      "texto": "Lost in translation se presenta ahora en una edición de tapa blanda con solapas. Conserva las ilustraciones a tinta de Ella Frances Sanders y los textos manuscritos trasladados al castellano, con traducción acreditada a Sally Avigdor. Sus 108 páginas organizan las palabras y sus explicaciones en dobles páginas ilustradas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial",
+        "edicion",
+        "traduccion",
+        "otros_papeles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ella Frances Sanders utiliza términos de distintas lenguas para examinar experiencias que el castellano necesita explicar con varias palabras. Entre ellas aparecen la emoción del enamoramiento, los libros pendientes de leer y los gestos de afecto. El enfoque combina curiosidad lingüística, ilustración y observaciones personales sobre el significado cultural de cada expresión.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lost in translation AGAIN comparte autoría con este libro y constituye otra opción para explorar la temática de la traducción. Estuche Lost in translation, también de Ella Frances Sanders, se distingue por su presentación en estuche frente a la edición individual en tapa blanda.",
+      "texto": "Lost in translation AGAIN continúa la exploración lingüística, pero sustituye las palabras aisladas por dichos, proverbios y expresiones habituales. Estuche Lost in translation reúne ambos enfoques en una misma caja. Lost in translation se concentra en términos individuales que permiten nombrar emociones, costumbres y experiencias difíciles de expresar literalmente en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399153378",
@@ -38,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b1f7ca5106f1184",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ba9ff9cf24961116",
+  "origen": "copilot-web"
 }

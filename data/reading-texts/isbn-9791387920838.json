@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes aficionados al manga de fantasía, los enfrentamientos entre personajes y las aventuras protagonizadas por compañeros de combate. Su condición de entrega numerada lo aleja de quienes buscan una historia independiente o una novela escrita en prosa.",
+      "texto": "Desde los 8 años, el volumen 11 de Dragon Quest interesa a lectores que siguen las batallas de Dai y Popp. La aventura desarrolla una incursión en territorio enemigo que desemboca en una trampa preparada por Killvearn. El rescate de Popp y la aparición de un nuevo participante mantienen el conflicto dentro de la guerra contra las fuerzas del mal.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 8 años, Dragon Quest presenta combates donde los protagonistas afrontan amenazas mortales. Popp cae en una emboscada de Killvearn y queda al borde de la muerte antes de recibir ayuda de Dai. La tensión procede del peligro físico, la posibilidad de perder compañeros y los enfrentamientos contra enemigos poderosos.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una aventura fantástica en formato manga, centrada en el combate y la cooperación frente al peligro. El título lo identifica como el n.º 11 de una serie de 25 entregas, con un conflicto que forma parte de una guerra más amplia.",
+      "texto": "Popp decide seguir a Mystvearn y Killvearn sin compañía y termina atrapado en la Tierra de Muerte. Dai consigue intervenir antes de que su compañero muera, pero el enfrentamiento posterior alcanza una situación de equilibrio. La llegada de otra figura altera la batalla y conecta el destino de ambos con el desarrollo de la guerra.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 256 páginas y permite incorporar este tomo a una colección física de la serie. Kindle facilita llevarlo en un dispositivo electrónico, aunque una pantalla amplia favorece la lectura de las viñetas y los detalles gráficos.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest: The Adventure of Dai nº 12/25 pertenece a la misma serie de Koji Inada y comparte su conflicto fantástico. Mientras este tomo gira alrededor de una trampa y el rescate de un compañero, el siguiente presenta los preparativos de una ofensiva conjunta de varios reinos.",
+      "texto": "Dragon Quest: The Adventure OF Dai continúa la misma guerra fantástica, aunque su volumen anterior se centra en una batalla que amenaza a todos los reinos. Dragon Quest: The Hero Avan and the Dark Lord of Hellfire también presenta a un héroe enfrentado a un poder desconocido. El volumen 11 de Dai desarrolla una trampa mortal y el rescate de Popp en territorio enemigo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387780906",
+        "isbn-9791387919993",
         "isbn-9791387920852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de01d7e3d60199f9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fd3a0a5c6cc586f5",
+  "origen": "copilot-web"
 }

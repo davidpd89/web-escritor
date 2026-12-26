@@ -1,44 +1,36 @@
 {
   "id": "isbn-9789873626340",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "DARK ROMANCE figura en el título de Persuasiva y poética (DARK ROMANCE), de Pamela Stupia, publicado por Sombras. Son 360 páginas en castellano de romance adulto con ese calificativo oscuro, no una historia juvenil ligera. El propio título avisa del tono antes de abrirlo.",
+      "texto": "Interesa a lectoras de romance oscuro con periodista investigadora enfrentada a empresario mafioso. Petra Hall publica artículo sobre corrupción de Vittorio Martinelli y pierde empleo en Manhattan News.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sombras lo edita en tapa blanda con 360 páginas, y también consta en Kindle. Persuasiva y poética (DARK ROMANCE) se elige entre ese impreso en castellano, con fecha editorial 2026-11-01, y la edición Kindle. No consta tapa dura ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Despido sin explicación de Manhattan News revela influencia mafiosa de Vittorio Martinelli que va a por Petra Hall. Ambición periodística convierte a considerada mediocre en pesadilla para empresario poderoso investigado por corrupción.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) suma fantasía y misterio sobrenatural y es el n.º 1 de Saga en las sombras. Persuasiva y poética (DARK ROMANCE) se anuncia como dark romance sin esa marca de saga.",
+      "texto": "Cozy love y crímenes navideños mezcla romance, misterio y asesinato antes de Navidad. Crossed continúa fenómeno Nunca Jamás como quinto volumen, sin redacción ni empresario corrupto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409912780"
+        "isbn-9788410116214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9507700754a3d6d4",
+  "encargo": 2,
+  "fuente_hash": "898a8610127c1998",
   "origen": "meta-web"
 }

@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otoños dorados, escrito por Carlos Pardos, se ajusta a quien prefiere piezas breves con sensibilidad visual y literaria. Pregunta Ediciones lo edita en 176 páginas desde el 2026-10-20.",
+      "texto": "Lectores de memorias de artista siguen a Carlos Pardos de joven diletante soñador a triste pintor y amante insatisfecho. Textos en arrebatos e imágenes pictóricas mezclan ilusión y realidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Otoños dorados se comercializa únicamente en Tapa blanda, bajo el ISBN 9791388386053, según la ficha de Pregunta Ediciones. El volumen reúne 176 páginas en castellano con fecha de publicación 2026-10-20, de modo que no hay alternativa en cubierta rígida ni en edición electrónica.",
+      "modulo": "encaje_documentado",
+      "texto": "Infancia, creatividad y emoción pura aparecen en aventuras urbanas y rurales de semiinconsciencia. Ternura, locura, luz y delirio sostienen una búsqueda de sentido, belleza y libertad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "isbn13",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dos besitos: Relatos para reír por no quemar (Divulgación), de Lucas Pulido, Adrián Melero, coincide con Otoños dorados en el cultivo de la prosa breve, aunque con un registro humorístico marcado. Por su parte, Cuentos de hadas para adultos: 1 (Narrativa), de Jean Qui Rit, desplaza el relato hacia la reelaboración fantástica.",
+      "texto": "Cuentos de Chéjov reúne obras maestras narrativas de Antón Chéjov. Dos besitos retrata sociedad actual con sátira de Lucas Pulido y Adrián Melero, frente a peripecias pictóricas y vitales de Pardos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411367561",
+        "isbn-9789361904899",
         "isbn-9788403525672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c0002d59c7427c1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "fd7b32a39080d232",
+  "origen": "meta-web"
 }

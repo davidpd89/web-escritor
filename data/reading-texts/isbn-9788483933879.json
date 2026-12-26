@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren relatos breves y la prosa de Virginia Woolf en dosis cortas. No encaja con quien busque una novela larga, porque Violet: Tres historias: 340 (Voces/ Literatura) reúne tres historias en 96 páginas.",
+      "texto": "Las narraciones juveniles de Woolf interesarán a lectores adultos que deseen conocer sus primeros pasos literarios. Los tres textos, escritos en 1907, tienen como figura común a Violet Dickinson, una amistad de juventud que permite acercarse a la dimensión personal de su escritura temprana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege sus 96 páginas y lo hace cómodo de guardar y de regalar. Su brevedad permite leerlo en pocas sesiones sin necesidad de otro soporte.",
+      "modulo": "encaje_documentado",
+      "texto": "El vínculo con Violet Dickinson proporciona unidad temática a tres narraciones pertenecientes a los comienzos de la trayectoria de Virginia Woolf. El conjunto permite aproximarse a una etapa creativa anterior a la publicación de su primera novela, marcada aquí por una relación de amistad.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Patricia Díaz Pereda se ocupa de la traducción y del prólogo, mientras que Andrea Reyes aporta ilustraciones originales en color impresas sobre papel estucado. La presentación en tapa dura recupera características estéticas de las publicaciones británicas de comienzos del siglo XX.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La casa encantada y otros cuentos (Contemporánea | Narrativa), de Virginia Woolf, comparte autora y forma breve, aunque Violet: Tres historias: 340 (Voces/ Literatura) se concentra en tres historias. Frente a La marca en la pared (Otras Latitudes), de Virginia Woolf, también de la misma autora, ofrece un conjunto más amplio en lugar de una sola pieza.",
+      "texto": "La casa encantada y otros cuentos reúne una selección de narrativa breve concebida durante la última etapa vital de Woolf. Violet: Tres historias ofrece un acercamiento más acotado a sus comienzos literarios, mediante textos juveniles que comparten una misma figura de inspiración personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466373562",
-        "isbn-9791387922764"
+        "isbn-9788466373562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d099acf7123df623",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2aa74ccf07421c09",
+  "origen": "chatgpt-web"
 }

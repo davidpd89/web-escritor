@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El secreto de Xein (Guardianes de la Ciudadela 2) (edición escolar) de Laura Gallego está dirigido a lectores de fantasía juvenil que siguen la saga en clase. Quien no haya leído la primera entrega puede perderse referencias continuas.",
+      "texto": "Desde 12 años, para aulas o lectores que buscan la edición escolar del segundo Guardianes. Axlin trabaja en la biblioteca mientras Xein guarda secretos de la Guardia.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda de Montena, libro de bolsillo de 480 páginas en castellano publicado el 2022-09-08. Ese volumen ligero de El secreto de Xein (Guardianes de la Ciudadela 2) (edición escolar) ocupa poco en la mochila, permite subrayar la segunda entrega sin cargar estuche y aguanta el uso diario en aula.",
+      "modulo": "encaje_documentado",
+      "texto": "El centro es la distancia entre Axlin y Xein: ella recopila datos para su bestiario e investiga monstruos dentro de la Ciudadela, él calla por lealtad a la Guardia. Dex y las familias aristocráticas de la ciudad vieja añaden un conflicto social a ese silencio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía Guardianes de la Ciudadela (edición estuche con: El bestiario de Axlin | El secreto de Xein | La misión de Rox) (Montena) incluye este mismo título dentro del conjunto completo. En cambio, El bestiario de Axlin (Guardianes de la Ciudadela 1) (Best Seller | Ficción) es la entrega anterior y sirve para empezar la historia.",
+      "texto": "La misión de Rox (Guardianes de la Ciudadela 3) es la última entrega de la trilogía, con los destinos de los protagonistas entrelazados. Esta edición escolar se queda en el segundo volumen, entre la biblioteca de Axlin y los secretos de Xein.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387871611",
-        "isbn-9788418798108",
-        "isbn-9791387871598",
-        "isbn-9791387871604"
+        "isbn-9791387871611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bbb6ea989eafb9c",
+  "encargo": 2,
+  "fuente_hash": "73cb53824a8c1f29",
   "origen": "meta-web"
 }

@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que disfrutan de las investigaciones criminales y las historias sobre la alteración del pasado. Al tratarse del desenlace de la serie, resulta menos adecuado para quienes buscan una historia independiente o prefieren evitar la violencia.",
+      "texto": "El quinto volumen de El barco de teseo cierra la historia de crímenes y alteraciones del pasado de Toshiya Higashimoto. Interesa a quienes han seguido el conflicto de la familia Sano y quieren conocer sus consecuencias. Un incendio en la vivienda de Tanaka y la aparición de un hombre armado elevan el peligro antes del desenlace.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 388 páginas en castellano. El formato permite conservar el desenlace de la serie junto a las entregas anteriores y facilita su manejo durante sesiones prolongadas de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "La visita de Mikio Kata precede al incendio de la casa de Tanaka, mientras un desconocido que afirma ser su tío amenaza a la familia Sano con un puñal oculto. Estos sucesos se integran en una disputa por modificar acontecimientos anteriores. El cierre de la serie concentra la tensión en las consecuencias de intervenir en el pasado y en la resolución de los crímenes.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El barco de teseo 02 y El barco de teseo 05 desarrollan un suspense criminal basado en los intentos de modificar acontecimientos anteriores. En el segundo volumen, Shin trata de impedir una matanza escolar y averiguar quién cometió el crimen que perjudicó a su familia. En el quinto, el incendio de la casa de Tanaka y la aparición de un desconocido armado intensifican el conflicto antes del desenlace.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467979503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba28634aeb1ee621",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "838d8cbdb8715c79",
+  "origen": "copilot-web"
 }

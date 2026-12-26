@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La acción bélica y la novela histórica definen Línea de fuego (edición 90º aniversario Guerra Civil) (Hispánica), de Arturo Pérez-Reverte, centrada en el marco de la Guerra Civil. Sus 96 páginas en tapa blanda encajan con quien prefiere una lectura breve frente a novelas extensas del mismo autor. La mención al 90º aniversario marca un interés concreto por la efeméride dentro del catálogo de Alfaguara.",
+      "texto": "La batalla del Ebro de 1938 se reconstruye desde la experiencia de quienes combatieron en ambos bandos. Línea de fuego interesa a lectores adultos de novela bélica centrada en soldados y civiles alejados de los grandes protagonistas históricos. Arturo Pérez-Reverte combina personajes ficticios con acontecimientos documentados de la Guerra Civil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La XI Brigada Mixta republicana cruza el río durante la noche del 24 al 25 de julio de 1938 para establecer una posición en Castellets del Segre. Las fuerzas defensoras incluyen infantería, tropas marroquíes y legionarios. La narración sigue a personas de ambos ejércitos y examina cómo afrontan el miedo, la violencia y las obligaciones impuestas por la guerra.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Respecto a Misión en París (Las aventuras del capitán Alatriste 8), de Arturo Pérez-Reverte, este volumen abandona la serie del capitán Alatriste y reduce la extensión a 96 páginas. Frente a El capitán Blood (Zenda-Edhasa), de Rafael Sabatini, Arturo Pérez-Reverte, prescinde de la aventura corsaria clásica para centrarse en la Guerra Civil y la edición de tapa blanda.",
+      "modulo": "esta_edicion",
+      "texto": "El 90.º aniversario del inicio de la Guerra Civil motiva esta edición especial de Línea de fuego. Incorpora material sobre la acogida crítica y la repercusión de la novela, con aportaciones nuevas de Arturo Pérez-Reverte y el historiador Enrique Moradiellos. También incluye una conversación con Sergio Vila-Sanjuán y contextualiza una obra distinguida en 2020 con el Premio de la Crítica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "formato_edicion",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corsarios de Levante también presenta combates y peligros desde la perspectiva de quienes participan directamente en ellos, pero traslada la acción a las campañas marítimas del capitán Alatriste. Línea de fuego se sitúa en la batalla del Ebro y combina experiencias de combatientes republicanos y sublevados. Su conflicto se centra en la supervivencia durante una ofensiva concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788420479446",
-        "isbn-9788435055703"
+        "isbn-9788466329194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdb4f29408ccbc9c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "25b9ffbe3bb28fc0",
+  "origen": "copilot-web"
 }

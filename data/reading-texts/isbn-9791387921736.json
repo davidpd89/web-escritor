@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yusuke Osawa firma este manga de Star Wars, identificado en el título como n? 04. Tiene 232 páginas y está clasificado como juvenil, aventuras y ciencia ficción.",
+      "texto": "Es el tomo 04 y último de la adaptación al manga de The Mandalorian, así que conviene haber leído los anteriores. Mando y el niño vuelven a Nevarro con Greef Karga para enfrentarse al cliente y a sus soldados imperiales.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo publica en tapa blanda con 232 páginas. Es el único formato disponible para Star Wars. The mandalorian n? 04 (Manga) (Star Wars: Manga).",
+      "modulo": "encaje_documentado",
+      "texto": "El Imperio persigue a Mando y al niño mientras una traición complica el asalto a una nave de prisioneros. El regreso a Nevarro con Greef Karga busca zanjar cuentas con el cliente y sus soldados.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. The Mandalorian nº 03 (manga): 3 (Star Wars: Manga), de Yusuke Osawa, es el volumen anterior por numeración en el título. Kaiju 8 Side B nº 01: 1 (Manga Shonen), de Naoya Matsumoto, cambia el universo de Star Wars por el de Kaiju 8.",
+      "texto": "Star Wars. The Mandalorian nº 03 es el paso previo de esta misma adaptación y conviene leerlo antes. Star Wars Thrawn nº 01 cambia de protagonista para contar el origen de un militar temido.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387921712",
-        "isbn-9791387919016"
+        "isbn-9791388103216",
+        "isbn-9791388545917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44783b827fe484fd",
+  "encargo": 2,
+  "fuente_hash": "fd8b92c937407a67",
   "origen": "meta-web"
 }

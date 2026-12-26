@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado a partir de 5 años, Disney. ¿Dónde está? Especial Navidad busca ejercitar la atención, la concentración y la percepción visual con personajes de Disney y Pixar. En sus 48 páginas presenta retos de búsqueda visual en bosques encantados, castillos, salones de fiesta y calles nevadas.",
+      "texto": "Niños desde los 5 años aficionados a buscar tienen aquí personajes Disney y Pixar en Navidad. Recorren bosques encantados, castillos, salones de fiesta y calles cubiertas de nieve.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cada lámina invita a localizar objetos festivos y personajes escondidos en distintos escenarios navideños de Disney. Al final del volumen de 48 páginas se incluyen las soluciones junto con nuevos personajes para seguir buscando.",
+      "texto": "En cada escenario se buscan objetos festivos y personajes escondidos entre hogares acogedores y castillos. Al final están las soluciones y más personajes para seguir buscando.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 5 años, 48 páginas en tapa dura dan escenas amplias para atención, concentración, percepción visual y agilidad mental. Encaja en sesiones cortas por escenario, con soluciones finales si un objeto navideño se resiste.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la mecánica de búsqueda visual con Ice Age. ¿Dónde está Scrat? y con Toy Story. ¿Dónde están los juguetes? (¿Dónde está?). La diferencia está en la ambientación navideña y en que reúne escenarios variados de múltiples franquicias de Disney y Pixar en lugar de centrarse en un único universo.",
+      "texto": "Toy Story. ¿Dónde están los juguetes? (¿Dónde está?) busca a Woody, Buzz y los juguetes. Disney. ¿Dónde está? Especial Navidad amplía a Disney y Pixar entre castillos, salones y calles nevadas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387902353",
         "isbn-9791387901578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d522cfab6c0327a8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7609a729d7b162d5",
+  "origen": "meta-web"
 }

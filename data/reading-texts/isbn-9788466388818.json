@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tiggy protagoniza la entrega de Las Siete Hermanas escrita por Lucinda Riley en 624 páginas. La editorial la sitúa en narrativa contemporánea, familia y crianza y novela histórica.",
+      "texto": "La quinta entrega de Las Siete Hermanas se recomienda a lectores de sagas familiares interesados en la cultura gitana. La investigación de Tiggy D'Aplièse enlaza sus raíces españolas con la trayectoria de una bailaora de flamenco y las renuncias asociadas a la vocación artística.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La estancia de Tiggy en una finca escocesa desencadena el descubrimiento de una capacidad heredada de sus antepasados. Su historia se entrelaza con la de Lucía Amaya-Albaycín, cuya carrera artística y experiencia del exilio plantean una elección entre las aspiraciones profesionales y los afectos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo la fecha el 2026-05-06, con 624 páginas en castellano e ISBN 9788466388818. Lucinda Riley centra esta entrega de Las Siete Hermanas en Tiggy, frente a Star o CeCe en títulos afines, y la editorial la adscribe a narrativa contemporánea, familia y crianza y novela histórica.",
+      "texto": "La historia de Tiggy ocupa 624 páginas en esta edición limitada de verano de Penguin Bolsillo. El formato permite incorporar a una colección de bolsillo la quinta novela de la saga, centrada en los orígenes españoles de su protagonista.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "isbn13",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hermana perla (edición limitada) (Las Siete Hermanas): La historia de CeCe (Campaña | Ahora por menos) cambia a Tiggy por CeCe dentro de Las Siete Hermanas. La última canción de amor (Best Seller | Ficción) se aparta con una estrella del rock desaparecida y un misterio de dos décadas.",
+      "texto": "La hermana perla y La hermana sombra desarrollan otras historias individuales dentro del marco mitológico y astrológico de Las Siete Hermanas. La hermana luna aporta a ese conjunto una búsqueda de raíces vinculada al flamenco, la herencia gitana y las consecuencias de la Guerra Civil.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466381178",
-        "isbn-9788466387828",
-        "isbn-9788466391191"
+        "isbn-9788466381147",
+        "isbn-9788466396486",
+        "isbn-9788466387828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "410a8322683ef4be",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "75739dc81e1611ac",
+  "origen": "chatgpt-web"
 }

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wind Breaker 15 es el volumen identificado con el número 15 de la serie de Satoru Nii. Se sitúa en el manga shōnen de acción y aventura para público juvenil desde los 12 años. Su continuidad con Wind Breaker 16, donde la banda se enfrenta a antiguos alumnos del Fûrin, lo sitúa dentro de una historia desarrollada en entregas.",
+      "texto": "Wind Breaker 15 sitúa a Sakura y Sugishita en una batalla decisiva para defender el Fûrin. La lectura está recomendada desde los 14 años y continúa directamente los conflictos de la serie. Interesa a quienes siguen la evolución de Sakura y las consecuencias de la aparición de Endô y Takiishi.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de Wind Breaker 15 comienza en los 14 años. El volumen presenta enfrentamientos físicos entre bandas, amenazas contra el barrio y una batalla en la que los protagonistas pueden perder el control de su territorio. La violencia y la tensión sostenida forman parte central del relato y pueden inquietar a lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sakura combate junto a Sugishita contra la Noroshi y alcanza una nueva madurez durante el enfrentamiento. La llegada de Endô y Takiishi complica la defensa del parque forestal y amenaza la seguridad del barrio. La acción alterna el progreso personal del protagonista con una situación colectiva cada vez más difícil de controlar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wind Breaker 16 (Shônen) es la comparación más directa por su continuidad dentro de la serie de Satoru Nii. Mientras Wind Breaker 15 corresponde al volumen anterior, el 16 presenta una batalla contra antiguos alumnos del Fûrin que pone en juego la continuidad de la banda. Ambos pertenecen a la misma serie de manga de acción y aventura.",
+      "texto": "Wind Breaker 16 continúa el conflicto iniciado aquí y añade la intervención de antiguos enemigos que ayudan al Fûrin. El tomo 15 se concentra en la resistencia de Sakura y Sugishita y en la irrupción de adversarios más peligrosos. Naruto Jump Remix también presenta una comunidad amenazada, aunque desarrolla su defensa mediante combates ninja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387962043",
@@ -29,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75af8fde0faab75d",
+  "encargo": 2,
+  "fuente_hash": "c74bd35b700d9c4f",
   "origen": "copilot-web"
 }

@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un club de lectura es el escenario que nombra Muerte en el club de lectura (THRILLER), de Ana González Duque. La muerte en ese entorno marca el conflicto de misterio desde el título.",
+      "texto": "Interesa a lectores de cozy mystery con librería, club de lectura y pueblo pequeño. Ana González Duque sitúa a Elena en Montealto, cerca de Valladolid, con escritor Horacio León y gato negro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Muerte en el club de lectura (THRILLER), de Ana González Duque, se publica en Newton Compton Editores con 320 páginas. Tapa blanda y castellano, con fecha de 2026-09-14, resumen la edición; no compite con una tapa dura ni con Kindle o audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Jack Roswell, periodista estadounidense de La Hacienda de los Vientos, aparece muerto en el despacho. Un aparente ataque de asma se revela asesinato entre rumores, rencores y fachadas perfectas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen en la pensión de las flores (THRILLER), de R. L. Killmore, también sitúa un crimen en un espacio cerrado y nombrado. Ana González Duque lo sitúa en un club de lectura, frente a la pensión de las flores del otro título.",
+      "texto": "Misterio al pie de la letra pone a Nora Pennington en librería de Miracle Springs, Carolina del Norte, con biblioterapia. Muerte en el club de lectura traslada librería y sospechosos a Montealto vallisoletano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387788698"
+        "isbn-9791387752002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "362233804ab40fb2",
+  "encargo": 2,
+  "fuente_hash": "7596ae924a926011",
   "origen": "meta-web"
 }

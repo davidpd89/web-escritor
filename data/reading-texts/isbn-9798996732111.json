@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los secretos y los misterios relacionados con la luna. Sus 139 páginas permiten plantear una lectura repartida en varias sesiones, frente a quienes buscan cuentos ilustrados de extensión muy reducida.",
+      "texto": "De 12 a 17 años, Amelia y su canal de YouTube hablan a lectoras con grandes sueños. Vive en Santo Domingo, aprende 32 secretos de empoderamiento de su madre emprendedora y tropieza con las matemáticas como obstáculo.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 12 años de Amelia coinciden con el inicio del tramo de 12 a 17 años indicado para la lectura. Sus 139 páginas y la muñeca Sofía como voz interior sostienen una historia breve sobre perseverancia, amor propio y disciplina.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 139 páginas que puede utilizarse tanto para la lectura autónoma como para compartirla en familia. Kindle permite ajustar el tamaño de la letra y continuar la lectura desde dispositivos compatibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Método Magda: Secretos para Escalar tu Marca comparte autoría con este libro, pues ambos están escritos por Magda Sotolongo. La diferencia está en su orientación: uno aborda el crecimiento de una marca, mientras que Amelia: 32 Secretos Revelados y el Misterio de la Luna pertenece al ámbito de la lectura infantil.",
+      "texto": "Método Magda, también de Magda Sotolongo, se dirige a emprendedores que quieren escalar su marca. Amelia traslada ese impulso a una niña de Santo Domingo que quiere inspirar a otras niñas pese a las matemáticas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9798996732104"
@@ -37,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f78befbdac9d397f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5911d87c3bcdb0fc",
+  "origen": "meta-web"
 }

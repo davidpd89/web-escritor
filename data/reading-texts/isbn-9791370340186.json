@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que disfrutan mirando cómo funciona una máquina por dentro y señalando cada pieza. Con sus 12 páginas, queda corto para quien ya lee solo y busca una historia larga.",
+      "texto": "Peques desde 4 años curiosos por máquinas grandes del campo abren la cosechadora por dentro en cartón troquelado. Son 12 páginas de Eva María Gey para mirar capa a capa.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato resistente para manos pequeñas y para abrirlo muchas veces. Sus 12 páginas lo hacen manejable para leerlo en el regazo y guardarlo en la estantería infantil.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada página troquelada funciona como una ventana al interior: se levanta, se mira dentro y se regresa para comparar con el exterior. El adulto puede señalar partes y preguntar qué aparecerá en la capa siguiente. El recorrido completo dura lo que tardan sus 12 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "12 páginas cuadradas de 19,5 × 19,5 centímetros, 256 gramos y tapa dura encajan desde 4 años como álbum manipulable. El cartón troquelado aguanta aperturas repetidas mejor que un álbum de papel fino. Sirve para ratos cortos de descubrimiento, no para lectura continuada.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección con Susaeta - Un camión de bomberos por dentro (Cómo es por dentro), de Eva María Gey, que cambia la cosechadora por otro vehículo para explorar por dentro. Frente a Susaeta - Un tractor por dentro (Cómo es por dentro), de Eva María Gey, mantiene la misma idea de mostrar el interior, pero con una máquina del campo distinta.",
+      "texto": "Susaeta - Un tractor por dentro (Cómo es por dentro) muestra el interior del tractor con el mismo troquelado. Una cosechadora por dentro cambia a la máquina de cosechar, menos cotidiana para niños de ciudad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370340162",
         "isbn-9791370340155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd2b985bc1162193",
+  "encargo": 2,
+  "fuente_hash": "ef2fe67681079b36",
   "origen": "meta-web"
 }

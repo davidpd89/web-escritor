@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo y Valentina protagonizan un cuento infantil para niños que empiezan a explorar valores personales mediante historias fantásticas. Su aventura consiste en seguir un arcoíris cuyos colores representan distintas cualidades humanas. El relato ocupa 32 páginas y utiliza ese recorrido mágico para explicar que el valor de cada persona reside en sus propias cualidades.",
+      "texto": "Niños de 4 a 6 años siguen a Pablo y Valentina tras un arcoíris mágico. Cada color esconde un valor y juntos forman algo especial que luego recuerdan.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pablo y Valentina viajan en 32 páginas en tapa dura para 4 a 6 años. El tesoro final no está en el cielo, sino en cualidades que cada persona lleva dentro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Azuri (Meves) y Pablo y Valentina: la aventura del arcoíris comparten una mirada infantil sobre la identidad y las cualidades personales. En Azuri (Meves), un cuervo se siente diferente de su familia y de los demás, lo que le provoca tristeza. Pablo y Valentina, en cambio, aprenden mediante los colores de un arcoíris mágico que las cualidades de cada persona constituyen su verdadero tesoro.",
+      "texto": "Azuri presenta a un cuervo que no se siente identificado con su familia y se entristece. Las aventuras de la ratita Candelita celebran Navidad en Villaflor, sin colores que escondan valores.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388310287"
+        "isbn-9791399282450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "690dbae5efdffe42",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4ff8847e141e1ff0",
+  "origen": "meta-web"
 }

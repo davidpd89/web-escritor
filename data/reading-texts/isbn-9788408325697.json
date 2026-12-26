@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con seguidores del misterio y el thriller en castellano que busquen una novela de Kim Jiyun en Booket. No encaja con quien priorice ensayo o divulgación, dado su planteamiento de 320 páginas.",
+      "texto": "Vecinos solitarios de Seúl y un diario olvidado atraen a lectores de ficción para sentirse bien. En Yeonnam-dong, la lavandería huele a café y ropa recién lavada y acoge confesiones, miedos y sueños anónimos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda, en una edición de libro de bolsillo de Booket con 320 páginas. Su tamaño compacto favorece el trayecto diario y la lectura ligera, sin opciones de tapa dura, Kindle o audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Desconocidos que solo se cruzaban empiezan a entrelazar historias mediante las páginas del diario. Un relato más oscuro obliga a los habituales a desentrañar el misterio y proteger su comunidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y planteamiento con El misterio de las recetas de la señora Jeong: El bestseller coreano que ha cautivado a lectores de todo el mundo, de Kim Jiyun: El misterio de las recetas de la señora Jeong: El bestseller coreano que ha cautivado a lectores de todo el mundo, de Kim Jiyun. Se diferencian en el eje de cada historia: la lavandería de Yeonnam-dong frente a las recetas de la señora Jeong.",
+      "texto": "El misterio de las recetas de la señora Jeong consuela con dosirak y mensajes bajo el arroz en Seúl. Esta edición Booket, con traducción de Álvaro Trigo Maldonado, pone el consuelo en un diario compartido en una lavandería.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "editorial",
+        "traduccion"
       ],
       "enlaces": [
         "isbn-9788408325512",
@@ -40,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cfd2254a7d7c788",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9e2b989564dd8a5f",
+  "origen": "meta-web"
 }

@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Manuel Caballero Bonald es el poeta leído por Antonio Lafarque García en Soy mi libertad y mis palabras: Lecturas de poemas de José Manuel Caballero Bonald (FUERA DE COLECCIÓN). Quien estudie su poesía encontrará aquí lecturas dedicadas a sus poemas.",
+      "texto": "Lectores de José Manuel Caballero Bonald que quieran recorrerlo poema a poema tienen cincuenta colaboradores en su centenario. Poetas, narradores, críticos y editores comentan piezas desde Las adivinaciones a Desaprendizajes.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Antonio Lafarque García dirige un volumen de 347 páginas nacido del centenario del 11 de noviembre de 1926 en el barrio jerezano de San Miguel. Cincuenta colaboradores guiñan al grupo poético del 50.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Antonio Lafarque García lee poemas de José Manuel Caballero Bonald, no poemas propios. Libertad y palabras dan título a Soy mi libertad y mis palabras: Lecturas de poemas de José Manuel Caballero Bonald (FUERA DE COLECCIÓN). Esa indicación FUERA DE COLECCIÓN forma parte de la identificación editorial del volumen.",
+      "texto": "Cada colaborador elige un poema y lo comenta desde su perspectiva, como antología polifónica de sesenta y tres años. Independencia y respeto por el lenguaje, resumidos en Diario reencuentro, condensan la biografía poética.",
       "evidencias": [
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Universidad de Almería suma 347 páginas en castellano a las lecturas de Antonio Lafarque García, fechadas el 2026-10-29. Consta únicamente en tapa blanda. Kindle y audiolibro no aparecen entre los formatos.",
+      "modulo": "lecturas_afines",
+      "texto": "Se canta lo que se pierde comenta cincuenta poemas españoles del Arcipreste de Hita a Antonio Carvajal. Aquí cincuenta voces comentan a un solo autor, Caballero Bonald, de Las adivinaciones a Desaprendizajes.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419969347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "711a84d76db36cf7",
+  "encargo": 2,
+  "fuente_hash": "2706605e7f39dd9d",
   "origen": "meta-web"
 }

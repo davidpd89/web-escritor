@@ -4,21 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julia, vampiros, zombis y criaturas imposibles forman la familia de Julia y Los Mortimort - Caja con los libros 1 y 2. Raquel Díaz Reguera combina humor, monstruos, magia y aventuras en este conjunto de Montena.",
+      "texto": "Los dos primeros libros de Julia y Los Mortimort presentan a una niña que se siente diferente dentro de su familia de monstruos. Interesan a lectores desde los 7 años que quieran comenzar la serie por sus primeras aventuras. Los vampiros, zombis y brujas forman parte de un entorno familiar donde la normalidad resulta excepcional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El estuche está recomendado desde los 7 años y contiene dos libros ilustrados a todo color. Reúne Una niña POCO muerta y Brujas en la fiesta de pijamas, las primeras entregas de la serie. El conjunto permite conocer a Julia y su familia antes de continuar con los volúmenes posteriores.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Julia y Los Mortimort 8 - La profecía del Dragón azul es una entrega numerada posterior frente a esta caja con los libros 1 y 2. Ambas comparten a Julia y a Raquel Díaz Reguera, pero aquí se entra por el principio de la serie.",
+      "texto": "Julia y Los Mortimort - Especial Halloween comparte la familia sobrenatural y el humor de la serie, pero desarrolla una fiesta con normas y misterios propios. El estuche comienza por las primeras aventuras de Julia. Julia y Los Mortimort 8 continúa el universo familiar mediante una historia posterior relacionada con una profecía y un dragón.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -29,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0040f888c3fe2723",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9c3c57280410e2ad",
+  "origen": "copilot-web"
 }

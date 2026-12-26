@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos títulos reunidos, Los ojos del hermano eterno y Amok, forman este volumen de Stefan Zweig en Biblioteca Zweig. Sus 152 páginas y su inclusión en clásicos y narrativa contemporánea lo sitúan como lectura breve de dos piezas.",
+      "texto": "Los relatos de Stefan Zweig reunidos en este volumen interesan a lectores de narrativa breve centrada en conflictos psicológicos. Los ojos del hermano eterno explora la compasión y el conocimiento personal en la India antigua, mientras Amok examina la obsesión de un médico alemán en Indonesia. Ambos utilizan escenarios asiáticos para desarrollar experiencias individuales de consecuencias profundas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La India antigua y la Indonesia de su época proporcionan a Zweig dos escenarios poco habituales en su narrativa. El primer relato se aproxima al conocimiento personal mediante una experiencia de compasión y referencias al pensamiento oriental. El segundo desarrolla una fijación sentimental que transforma la existencia aislada de un médico europeo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos completos: 337 (Voces / Literatura), este libro limita la selección a Los ojos del hermano eterno y Amok. Los ojos del hermano eterno (Clásicos ilustrados) comparte una de esas piezas, pero su título no incluye Amok.",
+      "modulo": "esta_edicion",
+      "texto": "Los ojos del hermano eterno. Amok reúne ambas narraciones en un solo volumen de Alianza Editorial, dentro de la Biblioteca Zweig. La traducción al castellano corresponde a Eduardo Gil Bera. La publicación permite leer conjuntamente dos historias vinculadas por su ambientación asiática, aunque construidas alrededor de conflictos psicológicos diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos amplía la lectura de la narrativa breve de Zweig mediante una recopilación más extensa. Cuentos de Stefan Zweig ofrece cuatro piezas del autor, mientras que Los ojos del hermano eterno. Amok concentra la atención en dos relatos de ambientación asiática. Esa selección permite comparar una historia de compasión con otra dominada por la obsesión.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788483933251",
-        "isbn-9788419599988"
+        "isbn-9788408320463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "060ed40b7a2efac0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89ca7ac231b09a5f",
+  "origen": "copilot-web"
 }

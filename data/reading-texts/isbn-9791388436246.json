@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón de melón forma parte de La mirada de Daniel. Laura Madrigal Cánovas firma un libro infantil de 36 páginas publicado por Babidi-bú.",
+      "texto": "De 4 a 7 años, Corazón de melón ayuda a comprender por qué cuesta decir que no cuando se teme perder el cariño ajeno. Interesa a niños que empiezan a reconocer situaciones injustas y necesitan expresar sus límites. Antón cuenta a su madre lo que le preocupa y aprende a responder con mayor seguridad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú publica Corazón de melón: 0 (La mirada de Daniel) en Tapa dura. 36 páginas forman la única edición recogida en castellano.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Corazón de melón está recomendado de 4 a 7 años y tiene 36 páginas. El relato presenta el malestar de Antón cuando acepta situaciones que le perjudican por miedo al rechazo. Su conversación con la madre introduce maneras de afrontar la frustración y ganar confianza, con ilustraciones de Luciana Ferreiro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cuéntalo: 0 (La mirada de Daniel) comparte colección con Corazón de melón: 0 (La mirada de Daniel). Laura Madrigal Cánovas titula Corazón de melón y Sara Vallejo Pascual titula Cuéntalo.",
+      "texto": "¡He dicho que no! y Corazón de melón tratan la capacidad infantil para expresar la propia voluntad. Perla aparece como una niña que utiliza su voz con seguridad, mientras Antón teme desagradar y necesita aprender a poner límites. El segundo se centra en la inseguridad y el apoyo materno para afrontar situaciones injustas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388436482"
+        "isbn-9791388050503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8f520d45079d8c6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "452ec6b7e8698d7d",
+  "origen": "copilot-web"
 }

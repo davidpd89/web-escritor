@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lejos del corazón combina novela histórica y aventuras en la clasificación de Distrito 93. David Arboledas lo extiende hasta 430 páginas, una novela larga para quien busca ficción histórica con componente de aventuras.",
+      "texto": "La búsqueda de una hermana desaparecida tras el ataque a la Misión de San Sabá atraerá a lectores de aventuras históricas. Las trayectorias separadas de Fernando y María combinan la supervivencia en territorios fronterizos con las dificultades de escapar de un destino impuesto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Distrito 93 lo fecha el 1 de noviembre de 2026 y solo lo da en tapa blanda en castellano. Las 430 páginas de David Arboledas no tienen edición Kindle ni audiolibro entre las opciones disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El juramento de Fernando de Guzmán impulsa una búsqueda por desiertos, ciudades y territorios atravesados por conflictos de lealtad. Paralelamente, María afronta sus propios peligros en Nueva Orleans, de modo que la posibilidad del reencuentro sostiene la tensión entre ambas historias.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La embajada a samarcanda comparte el desplazamiento por territorios históricos como motor narrativo. Allí el viaje responde a una misión diplomática iniciada en 1403, mientras Lejos del corazón convierte la búsqueda de una hermana desaparecida en el motivo de una peligrosa travesía.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370201210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "150afc106cc72190",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d7a5b8b6e886627a",
+  "origen": "chatgpt-web"
 }

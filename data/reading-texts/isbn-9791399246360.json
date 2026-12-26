@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Borja Quiroga recorre un hospital imaginario en ¿Por qué no tenemos la mejor sanidad del mundo? para examinar consultas, salas de espera y decisiones de gestión. El texto aborda listas de espera, envejecimiento poblacional, inmigración y precio de los medicamentos desde la práctica médica. Resulta afín a quienes buscan un análisis crítico sobre el funcionamiento sanitario.",
+      "texto": "¿Por qué no tenemos la mejor sanidad del mundo? interesa a lectores preocupados por las listas de espera y las diferencias sanitarias entre comunidades autónomas. Borja Quiroga utiliza un hospital imaginario para explicar decisiones administrativas y problemas asistenciales. El análisis incorpora envejecimiento, inmigración y nuevas tecnologías.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Rosamerón edita ¿Por qué no tenemos la mejor sanidad del mundo? en tapa blanda de 213 páginas y en edición Kindle. La tirada impresa fijada para el 27 de enero de 2027 concentra las 213 páginas en rústica. La variante Kindle entrega la obra en soporte electrónico sin volumen físico.",
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial, administración de justicia, crisis energética global y derechos fundamentales comparte con el libro de Borja Quiroga el examen de problemas públicos desde varias disciplinas. Quiroga concreta ese análisis en hospitales, listas de espera y costes farmacéuticos. Derecho, legislación y libertad también estudia la organización institucional, pero desde la teoría jurídica.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788472099937",
+        "isbn-9791388409608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "541be18128eca69c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0598ed3fb050a674",
+  "origen": "copilot-web"
 }

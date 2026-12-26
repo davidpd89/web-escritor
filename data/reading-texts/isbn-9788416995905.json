@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico extenso de Charles Dickens, con 760 páginas en tapa blanda. No encaja con quien quiere lectura breve o contemporánea ligera, por la extensión y la clasificación en clásicos y narrativa contemporánea.",
+      "texto": "El pleito del Tribunal de la Cancillería interesa a lectores adultos de novelas extensas con crítica institucional. Esther Summerson, Ada Clare y Richard Carstone quedan vinculados a un proceso judicial que afecta a distintas generaciones. La narración combina intriga, humor y tragedia dentro de una sociedad fuertemente jerarquizada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 760 páginas. Ese volumen en tapa blanda resulta más ligero de sostener que la tapa dura durante una lectura larga.",
+      "modulo": "encaje_documentado",
+      "texto": "Un litigio interminable organiza las relaciones entre numerosos personajes del Londres descrito por Charles Dickens. La lentitud judicial provoca pérdidas económicas, deterioro personal y consecuencias que alcanzan a varias generaciones. Las distintas historias se entrecruzan mediante episodios cómicos, conflictos sentimentales y una intriga de carácter policial.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Canción de Navidad (Clásicos de la literatura), también de Charles Dickens, comparte autoría y clasificación en clásicos. Se diferencia en que Casa desolada (NARRATIVA) tiene 760 páginas frente a una novela navideña mucho más breve.",
+      "texto": "Los Ladrones de Londres comparte la ambientación victoriana y la atención a las desigualdades sociales, pero centra el conflicto en la delincuencia urbana. Canción de Navidad también cuestiona la indiferencia ante el sufrimiento ajeno, aunque mediante una transformación individual. Casa desolada desarrolla una crítica colectiva a través de un proceso judicial prolongado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370313258",
-        "isbn-9788408292074",
-        "isbn-9791388398025"
+        "isbn-9789358487381",
+        "isbn-9791370313258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c784866861ed089c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7f07a4eb0c9236c9",
+  "origen": "copilot-web"
 }

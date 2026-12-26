@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thomas Winther centra este ensayo en el abuso sexual infantil, la violencia y la vulnerabilidad, un enfoque dirigido a lectores interesados en el análisis académico y social del problema. La obra reúne 355 páginas publicadas en castellano por Ediciones Díaz de Santos.",
+      "texto": "El abuso sexual y la violencia contra menores se explican desde sus consecuencias y las posibilidades de prevención. Interesa a familias, docentes y profesionales de salud, servicios sociales y protección infantil. Thomas Winther busca facilitar la comprensión de estas experiencias para reconocer situaciones de riesgo y actuar con mayor conocimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge este título de Thomas Winther únicamente en tapa blanda, con 355 páginas bajo el sello de Ediciones Díaz de Santos. Su edición corresponde al ISBN 9788490526101 y salió en español.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las experiencias de abuso y violencia durante la infancia se examinan por sus efectos sobre el desarrollo, la confianza y las relaciones posteriores. El enfoque combina comprensión del daño y necesidad de protección. La obra dirige sus explicaciones tanto a personas del entorno familiar como a profesionales que intervienen con niños y adolescentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desenterrar las palabras también estudia las consecuencias duraderas de la violencia, pero se centra en la memoria y el trauma transmitido entre generaciones. Abuso sexual infantil, violencia y vulnerabilidad aborda específicamente la protección de menores y la prevención. Dependencia Sana trata los vínculos personales desde el equilibrio entre conexión y autonomía.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073950350",
+        "isbn-9791387991159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "777bf475a1f0a2e0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d650065978e570b6",
+  "origen": "copilot-web"
 }

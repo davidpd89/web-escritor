@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fang Si-Chi y su primer amor centran la novela de Lin Yi-Han, marcada como Made in Taiwan. Quien busca narrativa contemporánea con una protagonista nombrada y ese origen editorial tiene aquí ambos datos en portada.",
+      "texto": "El paraíso del primer amor de Fang Si-Chi interesa a lectores adultos de narrativa sobre abuso de poder y violencia contra menores. Lin Yi-Han sitúa la historia en Taiwán, donde una estudiante de trece años recibe clases de un profesor de literatura. La relación entre ambos permite examinar cómo el lenguaje y la autoridad pueden utilizarse para manipular a una adolescente.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lin Yi-Han llega en castellano con El paraíso del primer amor de Fang Si-Chi (Made in Taiwan) en tapa blanda de Itineraria Editorial, con 284 páginas y fecha editorial 2026-10-19. No figura en Kindle ni en audiolibro entre los formatos disponibles, así que la novela de Fang Si-Chi se lee en ese único impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "La confianza de Fang Si-Chi en la literatura facilita el acercamiento de Lee Guo-Hua, un profesor que conoce el poder persuasivo de las palabras. La novela presenta ese vínculo desde la vulnerabilidad de una estudiante de trece años. Su amistad con Liu Yi-Ting introduce otra relación basada en la lectura, dentro de una historia semiautobiográfica sobre la manipulación.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aby y El paraíso del primer amor de Fang Si-Chi utilizan elementos biográficos para construir narraciones sobre figuras vinculadas al mundo intelectual. Marie de Quatrebarbes parte de la trayectoria de Aby Warburg. Lin Yi-Han desarrolla una historia semiautobiográfica donde la literatura interviene en una relación de poder entre un profesor y una adolescente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410171732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83bf286b040c51e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "75d53c5de311a971",
+  "origen": "copilot-web"
 }

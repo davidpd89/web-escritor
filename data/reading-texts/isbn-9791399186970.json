@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luciano Castañón sitúa Los días como pájaros en un cruce entre narrativa contemporánea y ocio y tiempo libre. La obra, editada por Impronta el 19 de octubre de 2026, alcanza las 324 páginas en castellano.",
+      "texto": "Interesa a lectores de autoficción de aprendizaje que acompañan a Ladis de infancia a juventud futbolística. Luciano Castañón lo hace alter ego humilde entre familia, calle, playa y diferencias sociales.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la edición de Impronta para Los días como pájaros, sin alternativa digital ni de cubierta rígida en el catálogo. Su paginación se sitúa en 324 páginas bajo el ISBN 9791399186970.",
+      "modulo": "encaje_documentado",
+      "texto": "Ojos de chiquillo en Ojos de chiquillo, primera parte, miran familia, amigos, calle y playa junto a diferencias sociales, trabajo, miedo, guerra y muerte. Ladis entiende a medias y esa distancia con lo que entiende el lector crea emoción y verdad. Gijón no se nombra, pero barrios populares y playa lo hacen reconocible desde abajo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El imposible retorno mezcla humor, nostalgia y fantasmas en Japón de infancia de Amélie Nothomb. Crónicas del gato viajero recupera clásico de gatos de Hiro Arikawa, frente a Ladis creciendo hacia fútbol profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426430601",
+        "isbn-9788433952271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6960ccf3bffc779",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a58e73b75bced3ab",
+  "origen": "meta-web"
 }

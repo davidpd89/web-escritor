@@ -4,21 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "428 páginas reúnen cuentos persas, indios, turcos y chinos en la edición ilustrada de Legare Street Press. La editorial lo incluye en narrativa contemporánea y relatos, y Amazon lo sitúa en Novela.",
+      "texto": "Persia, India, Turquía y China aportan los cuentos de esta colección para lectores de relatos orientales. Fábulas moralizantes conviven con historias de amor y aventuras fantásticas en una selección amplia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada historia cambia de país y de registro, de la leyenda a la fábula con enseñanza. Esa variedad cultural de Asia sostiene una lectura por piezas, sin una trama única que las una.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las mil y una noches (Panorama) gira en torno a la joven que narra cada noche al sultán Shahriar y deja el desenlace en suspenso. Aquí el conjunto se anuncia como cuentos persas, indios, turcos y chinos, en una edición ilustrada de 428 páginas.",
+      "texto": "Las mil y una noches se ordena por la joven que narra cada noche al sultán Shahriar dejando el desenlace en suspenso. Los Mil y un Dias reúne en cambio cuentos persas, indios, turcos y chinos sin ese marco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752842"
@@ -27,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e83b4ac03f76cd5",
+  "encargo": 2,
+  "fuente_hash": "eb26c97a63a02de8",
   "origen": "meta-web"
 }

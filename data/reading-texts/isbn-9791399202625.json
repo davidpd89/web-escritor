@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caparazón, una sola palabra, titula la obra de Perrine Tripier clasificada en narrativa contemporánea. Sigilo Editorial fija la fecha editorial en el 2026-10-14. Sus 208 páginas sitúan la lectura en una extensión media.",
+      "texto": "Caparazón interesa a lectores de ficción política sobre la manipulación del pasado y los conflictos éticos de la investigación. Martabée, una historiadora al servicio de un Imperio, debe estudiar los vestigios de los morgondos. Sus descubrimientos cuestionan la versión histórica que el Emperador pretende utilizar para legitimar su poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Caparazón, de Perrine Tripier, se ofrece con Sigilo Editorial en tapa blanda y también en Kindle. La presentación impresa suma 208 páginas en castellano y la fecha editorial es el 2026-10-14. El ISBN 9791399202625 no incluye audiolibro entre sus formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "La excavación de un asentamiento atribuido a los morgondos enfrenta a Martabée con dos obligaciones incompatibles. El encargo imperial busca reforzar una identidad nacional, pero los indicios arqueológicos apuntan hacia conclusiones incómodas. Caparazón convierte la investigación histórica en un conflicto entre ambición profesional, obediencia política e integridad intelectual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amores de Tedio, de Gustavo Gómez Vélez, nombra amores y tedio, mientras Caparazón se reduce a una sola palabra. Basta con vivir (Áncora & Delfín), de Carmen Amoraga, lleva además la referencia Áncora & Delfín en el título.",
+      "texto": "Madonna no nació en Wisconsin y Caparazón presentan protagonistas femeninas que deben reconsiderar su relación con el pasado. La novela de Natalia Moreno utiliza los recuerdos personales para comprender el presente. Perrine Tripier traslada esa revisión a una investigación arqueológica donde la memoria colectiva está condicionada por los intereses del Emperador.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9780557460700",
-        "isbn-9788423352876"
+        "isbn-9791388019524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fa18dd2d587bb2a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7bd6671ff3a003b1",
+  "origen": "copilot-web"
 }

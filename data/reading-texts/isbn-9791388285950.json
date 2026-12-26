@@ -4,24 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vera entra cada mañana en viviendas ajenas con cubo azul y libreta negra para anotar ausencias. Carmen Cortada hace hablar a objetos detenidos, como un reloj parado a las cinco y cuarenta y dos.",
+      "texto": "A partir de 16 años, novela de 216 páginas para lectores de retratos íntimos donde el espacio doméstico revela ausencias. Vera anota en una libreta negra lo que callan las casas que limpia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 16 años marca la edad recomendada para una historia de muerte, dolor y duelo observada en rutinas domésticas. Dos cafés preparados cuando solo queda una persona resumen el tipo de ausencia que Vera registra.",
+      "texto": "Marcada desde 16 años, gira en torno a pérdidas, luto y silencios familiares sin recurrir a la intriga violenta. El tono contenido puede resultar pesado para quien busca tramas de acción.",
       "evidencias": [
         "edad_recomendada",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Casas ordenadas por fuera y secretos anotados por dentro estructuran la novela de Vera. Ella ayuda a otros a encontrarse mientras evita su propio secreto, que queda fuera de la libreta negra.",
+      "texto": "Sustituye el giro externo por la lectura de rastros cotidianos —un reloj parado, dos cafés— en hogares ajenos. El conflicto reside en que Vera atiende el dolor ajeno mientras aplaza el suyo.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -29,19 +29,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "CASA VALER: Una familia, una decepción, una verdad encubierta concentra el secreto en una familia y una casa, mientras Vera recorre casas ajenas cada mañana. La hija de él trata rivalidades y madrastras contemporáneas, no el duelo leído en objetos como el reloj detenido.",
+      "texto": "Coincide con CASA VALER en el peso de lo que una vivienda conserva en silencio, pero cambia la saga familiar por la mirada de una trabajadora externa. Frente a Contenta, abandona el humor municipal por la melancolía.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399046236",
-        "isbn-9788439746270"
+        "isbn-9791388154751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3454cf8cfbd7487",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9646ac8604cd07de",
+  "origen": "gemini-web"
 }

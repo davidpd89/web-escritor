@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valentina Marquez examina el impacto educativo y cultural de los sistemas automatizados en un ensayo de 124 páginas. La IA no sabe decir \"No se\". Pedagogias del Umbral en tiempos de algoritmos resulta adecuado para docentes y lectores atentos a la mediación algorítmica. El tono privilegia el análisis crítico del umbral pedagógico antes que el recetario técnico.",
+      "texto": "Resulta pertinente para docentes y lectores interesados en los cambios educativos derivados de la inteligencia artificial. Valentina Márquez examina el contraste entre la seguridad aparente de las respuestas automatizadas y la importancia de equivocarse, formular preguntas y reconocer los límites del propio conocimiento.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Homo Sapiens Argentina edita este volumen solo en tapa blanda, con fecha de publicación 2026-11-11. Consta de 124 páginas en castellano. No se ofrecen alternativas en tapa dura, Kindle ni audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La dificultad de los sistemas de inteligencia artificial para reconocer genuinamente su desconocimiento sostiene la argumentación pedagógica. Márquez reivindica la incertidumbre como parte del aprendizaje y examina las consecuencias de delegar decisiones y respuestas en herramientas tecnológicas dentro del ámbito educativo.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conversaciones filosóficas con ChatGPT plantea la posibilidad de utilizar el diálogo con una máquina para mejorar el pensamiento. La IA no sabe decir no sé comparte esa preocupación por el conocimiento humano, pero concentra su reflexión en el valor pedagógico de la duda frente a las respuestas algorítmicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409962433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28ffed71681e7b84",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "88990836469cff07",
+  "origen": "chatgpt-web"
 }

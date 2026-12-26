@@ -1,34 +1,28 @@
 {
   "id": "isbn-9791387787936",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sangre y traición (Phoebe), de Holly Renee, encaja con quien busca romance con elementos de fantasía en una lectura de 268 páginas; no encaja con quien quiere solo fantasía sin romance o solo romance contemporáneo. La editorial la incluye en romance y también en fantasía.",
+      "texto": "Para lectoras de romantasy de 268 páginas con príncipe oscuro, trato y piel maldita por estrellas. Unión funciona como venganza y sacrificio para salvar pueblo de él y vida de protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos príncipes, uno de sangre y otro de poder, enmarcan desconfianza, deseo y mentiras imperdonables. Ella es clave para salvar reino; él, atormentado por maldición, puede protegerlo y destruirla.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Sangre y traición (Phoebe) ofrece 268 páginas fáciles de subrayar y llevar, pensadas para lectura en papel. En Kindle, el mismo texto se lleva entero en el móvil y permite ajustar tamaño de letra y búsquedas internas.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El destino del reino: 3 (Phoebe), de Holly Renee, Sangre y traición (Phoebe) comparte autora y pertenencia a Phoebe; el título lo identifica como entrega distinta dentro de la marca. Comparado con Cowboy Casual: 1 (Phoebe), de Holly Renee, mantiene a Holly Renee y el sello Phoebe, con otro número y planteamiento dentro del catálogo.",
+      "texto": "El destino del reino encierra protagonista en palacio paterno, con magia robada y tierra marchita. Cowboy Casual cambia maldición real por regreso a granja de fresas y amor pasado tras diez años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387787561",
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f60b69b2cea9bef",
+  "encargo": 2,
+  "fuente_hash": "c24caf561ba5b4c9",
   "origen": "meta-web"
 }

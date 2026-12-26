@@ -1,48 +1,39 @@
 {
   "id": "isbn-9791387675226",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónica urbana centrada en Nápoles (CIUDADES), adecuada para quien busca una mirada literaria sobre una ciudad concreta más que un repertorio de rutas. Hippolyte Taine firma este volumen publicado en castellano el 2026-09-21.",
+      "texto": "La descripción literaria de Nápoles interesa a lectores que prefieren conocer una ciudad mediante la mirada de un viajero. Hippolyte Taine retrata calles estrechas, balcones deteriorados y mercados llenos de actividad. La atención recae en el movimiento urbano y las costumbres de sus habitantes, no en itinerarios turísticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Noventa y seis páginas en tapa blanda reúnen la edición Tapa blanda · Casimiro Libros de Nápoles (CIUDADES), sin alternativa digital ni audiolibro en el catálogo. Firmada por Hippolyte Taine en castellano, la obra tiene fecha de publicación 2026-09-21 bajo el ISBN 9791387675226. Con esa extensión breve y una única encuadernación, la ficha de Casimiro Libros concentra la decisión en el ejemplar impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida callejera napolitana aparece como una sucesión de intercambios comerciales, conversaciones y gestos. Taine observa la arquitectura popular y caracteriza a sus habitantes mediante su comportamiento público. El enfoque es descriptivo y subjetivo, con especial atención al bullicio y la intensidad de la ciudad mediterránea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Nápoles, Pompeya y la Costa Amalfitana 3 (Guías de País Lonely Planet), de Cristian Bonetto, Brendan Sainsbury, el texto de Hippolyte Taine se concentra en una única urbe sin abrir el mapa a enclaves vecinos. Frente a Caracas: Recuerdos de ciudad (CIUDADES Y HOMBRES), de Juan Carlos Méndez Guédez, mantiene el retrato de ciudad como eje, con otro observador y otra geografía.",
+      "texto": "Albania también invita a descubrir un destino mediterráneo mediante sus rasgos locales, pero está orientada al viajero que busca lugares auténticos. Nápoles ofrece una impresión literaria de calles y habitantes. Panamá 3 aporta rutas, mapas y recomendaciones prácticas, frente a la observación urbana y subjetiva de Taine.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399268928",
-        "isbn-9788408201458"
+        "isbn-9788408281313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1ede657f075b77d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f6d73eae2ff14c5c",
+  "origen": "copilot-web"
 }

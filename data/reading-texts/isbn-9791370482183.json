@@ -4,26 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Detective Conan | Mundo Manganime que siguen la colección de RBA Coleccionables y quieren un volumen de referencia sobre la serie. No encaja con quien espera una historia completa de Detective Conan en formato manga, porque es un libro de la línea Mundo Manganime.",
+      "texto": "Los aficionados a las historias detectivescas de Gosho Aoyama encontrarán un análisis de sus principales recursos narrativos. El recorrido por las investigaciones de Shinichi Kudo, bajo la identidad de Conan Edogawa, permite conocer la construcción de los casos y su relación con conflictos de mayor alcance.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Detective Conan | Mundo Manganime presenta 144 páginas con encuadernación resistente para conservar en estantería y consultar de forma repetida. Al estar solo en Tapa dura, es el formato que aguanta mejor el uso como obra de referencia visual.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La observación de indicios y el razonamiento deductivo sirven para estudiar la construcción del misterio en la serie. El análisis examina también la perseverancia del protagonista ante las organizaciones clandestinas y la búsqueda de justicia que conecta sus investigaciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jujutsu Kaisen | Colección Manganime comparte la atención a series japonesas donde los protagonistas afrontan situaciones peligrosas. El estudio de Detective Conan examina cómo la inteligencia y la interpretación de las pistas permiten resolver conflictos, frente al componente de acción y oscuridad del otro volumen.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370482213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fba4c8928b8b6e10",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "26e64dd49e466a13",
+  "origen": "chatgpt-web"
 }

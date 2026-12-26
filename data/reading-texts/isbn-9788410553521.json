@@ -4,51 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Alicia en el país de las maravillas, de Joe Todd-Stanton, con 152 páginas en castellano que la editorial incluye en infantil y sitúa en Fantasía. No encaja con quien evita relatos de fantasía en tapa dura o prefiere libros de muy pocas páginas.",
+      "texto": "De 6 a 9 años, constituye un acercamiento al clásico de Lewis Carroll para lectores interesados en los mundos imaginarios. Las ilustraciones de Joe Todd-Stanton proporcionan una interpretación visual de la obra que puede acompañar el descubrimiento infantil de este título literario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alicia en el país de las maravillas, de Joe Todd-Stanton, está solo en Tapa dura de Ediciones SM, con 152 páginas en castellano y publicación del 2026-10-15. Con esa extensión la lectura se reparte en varias sesiones y el cartón rígido aguanta mejor la relectura y el uso en mesa. Como único formato disponible, funciona como edición de regalo y de biblioteca dentro de Fantasía.",
+      "modulo": "esta_edicion",
+      "texto": "La aportación específica de esta edición es el trabajo gráfico de Joe Todd-Stanton, creador de La saga de los Brownstone. Su interpretación ilustrada del texto clásico se presenta en un volumen de tapa dura que concede espacio a la dimensión visual de la obra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 152 páginas permiten distribuir la lectura del clásico en varias sesiones dentro de la franja recomendada de 6 a 9 años. El formato ilustrado, de 22,5 por 26,5 centímetros y encuadernación rígida, también admite una lectura compartida que combine texto e imágenes.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "formato_edicion",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El robot perdido: Un álbum ilustrado sobre la identidad, la autoestima y el valor de lo diferente: 14 (Àlbums Locomotora), también de Joe Todd-Stanton, centrado en identidad y diferencia. Alicia en el país de las maravillas, de 152 páginas en tapa dura, mantiene línea de álbum ilustrado pero dentro de Fantasía y con extensión mayor.",
+      "texto": "Blancanieves y los siete enanitos comparte con Alicia en el país de las maravillas la recuperación visual de relatos clásicos para niños. El primero incorpora solapas y una cubierta acolchada, mientras esta edición de Alicia ofrece un volumen ilustrado de 152 páginas destinado a lectores de 6 a 9 años.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9791387883157"
+        "isbn-9788410697201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4384b807fcd37e37",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0ffe08830ed4193c",
+  "origen": "chatgpt-web"
 }

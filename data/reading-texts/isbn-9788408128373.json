@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños que empiezan a familiarizarse con los libros y disfrutan del personaje de Osito Tito tienen aquí una lectura breve vinculada al juego. El volumen de Benji Davies reúne 10 páginas de cartón en castellano, adecuadas para las primeras experiencias de manipulación y lectura acompañada.",
+      "texto": "Para niños y niñas desde 1 año que empiezan a disfrutar de las salidas al parque y los juegos compartidos. Las aventuras de Osito Tito y sus amigos reproducen experiencias infantiles reconocibles, como jugar con una pelota, utilizar el balancín o tomar un helado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Las páginas de cartón de Osito Tito. ¡Vamos a jugar! permiten que el niño manipule el volumen durante una lectura acompañada. El adulto puede leer el texto en castellano mientras el pequeño pasa las páginas.",
+      "modulo": "esta_edicion",
+      "texto": "Los juegos al aire libre protagonizan las ilustraciones de Benji Davies en este volumen interactivo. Sus diez páginas de cartón incorporan elementos que pueden desplazarse, levantarse o girarse para acompañar las actividades de los personajes durante su jornada en el parque.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura puede organizarse alrededor de cada actividad del parque, dejando que el pequeño explore los mecanismos antes de continuar. Las escenas permiten nombrar los juegos, reconocer acciones como chutar una pelota y conversar sobre las actividades que realiza habitualmente con sus amigos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Osito Tito. Bomberos al rescate y Osito Tito. ¡Vamos al zoo! presentan al mismo personaje en títulos dedicados a los bomberos y al zoológico, respectivamente. Osito Tito. ¡Vamos a jugar! anuncia una temática centrada en el juego.",
+      "texto": "Osito Tito. ¡Vamos al zoo! y Osito Tito. Safari de dinosaurios ofrecen otras salidas recreativas protagonizadas por el mismo personaje, centradas en el descubrimiento de animales. Osito Tito. ¡Vamos a jugar! acerca la aventura a experiencias cotidianas de amistad y entretenimiento infantil en el parque.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408158080",
-        "isbn-9788408128342"
+        "isbn-9788408147794",
+        "isbn-9788408158080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fec723fc9952327f",
+  "encargo": 2,
+  "fuente_hash": "fa112aad6f83fe19",
   "origen": "chatgpt-web"
 }

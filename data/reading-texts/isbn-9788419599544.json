@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores juveniles de misterio que ya siguen a Flavia de Luce o quieren entrar en sus casos. Con 400 páginas, no es la opción para quien busque una lectura corta o ajena a las aventuras de investigación.",
+      "texto": "La segunda aventura detectivesca de Flavia de Luce atraerá a lectores juveniles interesados en crímenes conectados con acontecimientos pasados. Los experimentos químicos y las disputas entre hermanas acompañan una investigación que exige reconstruir la relación entre dos fallecimientos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de un espectáculo ambulante altera la vida de Bishop’s Lacey cuando su titiritero aparece muerto. Las pesquisas de Flavia revelan conexiones con otro fallecimiento anterior y convierten los secretos del pasado en elementos decisivos para resolver el caso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, adecuada para una novela de 400 páginas que se va a conservar junto a otros volúmenes. El título lo identifica como el n.º 2, así que la cubierta rígida ayuda a mantener la serie ordenada en la estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Luces, cámara y un crimen (Cozy Mystery Juvenil): 4, de Alan Bradley, por autoría y tipo de misterio juvenil. Este título lleva el 2 y aquel el 4, por lo que ocupan lugares distintos dentro de la secuencia.",
+      "texto": "El enigma de la bola de cristal presenta otra investigación de Flavia relacionada con una persona llegada a su entorno. Allí el misterio comienza con la agresión a una adivina; en La muerte cuelga de un hilo, el fallecimiento de un titiritero conduce hacia un crimen anterior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410206724"
+        "isbn-9788410206687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2fa9baf1fb6c82d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1143cb3dd447c4ce",
+  "origen": "chatgpt-web"
 }

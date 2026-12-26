@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Cambio: Libro I: Amor (Egia) combina romance y ciencia ficción, con el amor como elemento destacado en el título. K. Betancourt presenta una obra extensa vinculada a Egia; la denominación Libro I identifica este volumen como el inicio numerado de una propuesta narrativa.",
+      "texto": "El Cambio inicia la serie Egia con una distopía romántica para lectores adultos interesados en sociedades de control. Sandra Olivar vive bajo un sistema que restringe los recuerdos y regula el amor. La búsqueda de libertad personal y su vínculo con Sebastián sostienen una novela extensa de 689 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Cambio: Libro I: Amor (Egia) se ofrece en tapa blanda y Kindle. La edición impresa de Cristina Morales Sánchez reúne 689 páginas en castellano y lleva el ISBN 9788409949236; Kindle permite adquirir el mismo título en formato digital.",
+      "modulo": "encaje_documentado",
+      "texto": "El Nuevo Mundo presenta una sociedad aparentemente utópica donde una minoría vive sometida a restricciones. Sandra Olivar intenta recuperar su autonomía en un sistema que prohíbe recordar y convierte las relaciones afectivas en procedimientos regulados. La aparición de nuevos Vakandis introduce otra dimensión del control social.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Irreal comparte con El Cambio el conflicto entre libertad individual y condicionamientos impuestos por un sistema. En Irreal, las decisiones personales dependen de la genética; El Cambio utiliza la prohibición de recordar y la regulación del amor para construir su distopía. La relación entre Sandra y Sebastián añade una dimensión romántica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789945313277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ad0cc51effad11c",
+  "fuente_hash": "885e4a818a342833",
   "origen": "copilot-web"
 }

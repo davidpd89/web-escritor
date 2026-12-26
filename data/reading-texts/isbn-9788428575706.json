@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buscar La Santa Biblia en letra grande y tela lleva a esta edición de Editorial San Pablo. Figura en Religión y espiritualidad y la firman Varios autores. Su publicación editorial es 2026-09-02.",
+      "texto": "Lectores de la Biblia que necesitan letra grande encuentran una edición en tela con letras doradas en cubierta. Incluye introducción general, presentaciones de bloques y libros e índice de los Evangelios.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "2016 páginas en tapa dura componen esta Biblia en letra grande. Editorial San Pablo indica tela en el título y publicación editorial 2026-09-02. No figuran otros formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Quince especialistas tradujeron directamente de los textos originales, con revisión conforme al Concilio Vaticano II. Profesores de Comillas y Salamanca y expertos de la Escuela Bíblica de Madrid firman esa actualización.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Introducciones a cada libro y cuatro láminas artísticas acompañan la lectura espiritual y la contemplación. El índice de Evangelios con referencias orienta la consulta dentro de un volumen de 2016 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La biblia. Escrutad las Escrituras (Al cromo) también remite a la biblia, pero su título destaca Escrutad las Escrituras y Al cromo. El Corán es otro texto religioso, distinto de La Santa Biblia en letra grande.",
+      "texto": "Evangelio 2027. Letra pequeña es un evangelio de bolsillo para llevar encima. Esta Santa Biblia apuesta por lo contrario: letra grande, tela, 2016 páginas y aparato introductorio para leer en casa.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788422023951",
-        "isbn-9788491050728"
+        "isbn-9788419640871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45766fdcaec982e0",
+  "encargo": 2,
+  "fuente_hash": "bc95d4082f7852c6",
   "origen": "meta-web"
 }

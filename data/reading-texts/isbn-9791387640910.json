@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Situado en el verano de 1933 en Sanary-sur-Mer, el relato de Florian Illies responde a quien busca una crónica coral del exilio intelectual alemán. Sigue a Thomas Mann, a su hermano Heinrich y a sus hijos a partir de diarios, cartas y documentos.",
+      "texto": "Interesa a lectores de historia literaria que siguen a Thomas Mann y su familia al exiliarse en 1933. Florian Illies los sitúa en Sanary-sur-Mer con la dictadura nazi avanzando en Alemania.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La narración examina el desarraigo y las reacciones dispares ante el ascenso nazi, desde la esperanza de Thomas Mann de volver a Múnich hasta las gestiones de Erika, Klaus, Golo y Elisabeth. Se apoya en fuentes documentales y coincide con el 150 aniversario del nacimiento del escritor.",
+      "texto": "Diarios, cartas y documentos reconstruyen a Erika, Klaus, Golo y Elisabeth entre bienes clandestinos, revista emigrante y ahorros. Thomas confía en volver a Múnich; Heinrich ve que no hay vuelta atrás.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra publica esta obra en tapa blanda con 320 páginas y fecha prevista del 11 de marzo de 2027. No figura en tapa dura ni en otras presentaciones dentro de los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Los Últimos Titanes: Churchill y de Gaulle ofrece biografía paralela de dos figuras europeas del siglo XX. Carlomagno: El padre de Europa retrocede al rey franco convertido en emperador de Occidente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388075643",
+        "isbn-9786076393314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49d4608476a9d182",
-  "origen": "gemini-web"
+  "fuente_hash": "ce010215cdafacae",
+  "origen": "meta-web",
+  "encargo": 2
 }

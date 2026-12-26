@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tragedia y familia son los temas con los que se clasifica La casa de Bernarda Alba, de Federico García Lorca, en 152 páginas. Estuvo en el nº 1 en Antologías de teatro el 2026-12-23, en la edición de Penguin Bolsillo.",
+      "texto": "El encierro doméstico y la autoridad familiar hacen de esta tragedia una lectura para interesados en los conflictos sociales del teatro realista. La imposición del luto a las hijas de Bernarda Alba desencadena una convivencia marcada por los celos, las aspiraciones frustradas y la represión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
-        "mas_vendidos_amazon",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La tensión dramática surge de la oposición entre los deseos individuales y las restricciones que dominan la vida familiar. El volumen incorpora también Los sueños de mi prima Aurelia, una comedia inconclusa de inspiración autobiográfica que permite apreciar el registro humorístico del dramaturgo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) añade Doña Rosita la soltera a la misma obra. Bodas de sangre (Contemporánea | Narrativa) es otra pieza teatral de Federico García Lorca, sin Bernarda Alba en el volumen.",
+      "texto": "Bodas de sangre comparte la exploración trágica de las pasiones humanas, desarrollada mediante recursos procedentes del mito y la combinación de prosa y verso. La casa de Bernarda Alba adopta una perspectiva realista y concentra la tensión en la convivencia de unas mujeres sometidas a una autoridad doméstica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788497933353",
         "isbn-9788466337878",
+        "isbn-9791370093549",
         "isbn-9788437605609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce46f7308de91791",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "658ed078f3e5f6f9",
+  "origen": "chatgpt-web"
 }

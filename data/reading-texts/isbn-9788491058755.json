@@ -3,31 +3,47 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Mauro Armiño firma una nueva traducción acompañada de notas, elaborada a partir de ediciones italianas recientes. Penguin Clásicos publica este trabajo en su colección Ediciones Conmemorativas, en un volumen de tapa dura de 208 páginas.",
+      "modulo": "para_quien",
+      "texto": "Florencia renacentista y experiencia de gobierno sostienen el tratado de Nicolás Maquiavelo sobre conseguir y conservar poder. Lectores de teoría política encuentran ejemplos históricos y un realismo alejado de moralistas y utópicos.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Mauro Armiño firma traducción y notas en Penguin Clásicos, a partir de ediciones italianas recientes. La edición conmemorativa presenta esa nueva traducción anotada del tratado de Nicolás Maquiavelo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Eficacia como criterio para valorar acciones políticas: ahí se aparta Maquiavelo de corrientes moralistas de su época. Estrategias y ambiciones se examinan con ejemplos históricos de gobernantes que obtienen y conservan poder.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Príncipe: Introducción de Manuel Arias Maldonado ofrece otra edición del mismo tratado sobre el poder político, identificada por su texto introductorio. La versión conmemorativa de Penguin Clásicos se distingue por el trabajo de traducción y anotación de Mauro Armiño.",
+      "texto": "El arte de la guerra trata de estrategas e historia militar moderna en Nicolás Maquiavelo. El Príncipe, en cambio, se concentra en ambiciones políticas y en cómo los gobernantes consiguen y conservan el poder.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388115486",
-        "isbn-9788491055891"
+        "isbn-9788491055891",
+        "isbn-9791370093730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4813cca8c4b2f20",
-  "origen": "chatgpt-web"
+  "fuente_hash": "92775c89149f37a4",
+  "origen": "meta-web"
 }

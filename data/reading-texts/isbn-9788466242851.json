@@ -4,44 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer Don Quijote de la Mancha: 1 (Cómic Clásico), de Miguel de Cervantes, en 95 páginas dentro de cómic y novela gráfica. No encaja con quien busca solo texto sin viñetas ni con quien evita los clásicos en formato cómic.",
+      "texto": "Desde 12 años, para lectores juveniles que conocen a don Quijote en cómic de 95 páginas. Voraz lector de libros de caballería, decide convertirse en caballero como los que luchaban contra gigantes y liberaban princesas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura en la edición de Libsa, con 95 páginas. La tapa dura protege las viñetas en manos pequeñas y funciona bien como primer contacto con el clásico en la estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Don Quijote de la Mancha (cómic) (Austral Cómic), de Miguel de Cervantes, comparte autor y etiqueta de cómic y novela gráfica, aunque cambia de colección. Respecto a Don Quijote de la Mancha (Clásicos ilustrados), de Miguel de Cervantes, ambos parten del mismo clásico, pero esta edición se presenta como Cómic Clásico en tapa dura de Libsa.",
+      "texto": "Los trabajos de Persiles y Sigismunda ofrece novela cervantina completa avalada por la Real Academia Española. Este cómic resume el arranque quijotesco en la Mancha, mientras la edición con cantos tintados presenta el texto íntegro de lujo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408270881",
-        "isbn-9791387752385",
-        "isbn-9788468025384"
+        "isbn-9788467082852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92c2cc3713ae5c30",
+  "encargo": 2,
+  "fuente_hash": "f90c74f066d441c3",
   "origen": "meta-web"
 }

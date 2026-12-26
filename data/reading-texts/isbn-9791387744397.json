@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan cómic y novela gráfica de aventuras y fantasía con 104 páginas. No encaja con quien quiere ensayo o novela solo textual, porque Animal Jack 1. El corazón del bosque está incluido por Kómikids en cómic.",
+      "texto": "La primera entrega de Animal Jack introduce a un niño que puede convertirse en cualquier animal y debe investigar varias desapariciones. Está recomendada desde los 6 años para lectores de cómic infantil con misterio y elementos fantásticos. El protagonista descubre que su capacidad, problemática en casa y en clase, puede ayudarlo a resolver el caso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 104 páginas de Animal Jack 1. El corazón del bosque se manejan bien para lectura en mesa y préstamo entre hermanos. Es el formato disponible en esta edición de Kómikids.",
+      "modulo": "edad_y_formato",
+      "texto": "El corazón del bosque tiene 104 páginas de historieta y una edad recomendada desde los 6 años. Las ilustraciones de Miss Prickly acompañan una investigación sobre niños desaparecidos y las transformaciones animales de Jack. Juan Carlos Chandro firma la traducción de esta primera entrega, que combina situaciones escolares con un conflicto de misterio.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animal Jack 2 la montaña mágica comparte autor y serie con Animal Jack 1. El corazón del bosque, ambos de Kid Toussaint. El primero continúa la historia en otro escenario, la montaña mágica, mientras este abre la serie con el corazón del bosque.",
+      "texto": "Animal Jack 2 la montaña mágica continúa las transformaciones del protagonista, pero cambia la investigación de desapariciones por una búsqueda de tesoro. También introduce la enfermedad de Jack y el desempleo de su madre. Animal Jack 1. El corazón del bosque establece el poder del personaje y lo enfrenta a un misterio que afecta a otros niños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387744410"
@@ -37,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "769c207b11da93c4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9633470a894dc7d1",
+  "origen": "copilot-web"
 }

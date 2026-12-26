@@ -4,34 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Invisible, de Eloy Moreno, se sitúa en narrativa juvenil con 304 páginas. Nube de Tinta lo publica en castellano para lectores juveniles.",
+      "texto": "Invisible interesa a lectores juveniles que buscan una historia sobre la necesidad de ser reconocido y el deseo de pasar inadvertido. Un niño relata su dificultad para controlar una capacidad que lo hace desaparecer precisamente cuando necesita que lo vean. La perspectiva infantil convierte esa contradicción en el centro emocional de la novela.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "304 páginas en tapa blanda forman Invisible en Nube de Tinta. Es en castellano y no hay otro formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "La invisibilidad funciona como una capacidad contradictoria que escapa al control del protagonista. Cuando quiere ocultarse, los demás pueden verlo; cuando necesita atención, desaparece. El relato utiliza esa paradoja para explorar la relación entre la percepción ajena y las necesidades emocionales de un niño, desde su propia voz narrativa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Redes (Invisible 2) (edición especial) se presenta como Invisible 2, así que continúa el título de Invisible. Invisible es el volumen que da nombre a esa continuación de Eloy Moreno.",
+      "texto": "Invisible y Redes comparten la perspectiva juvenil sobre el reconocimiento social y la dificultad de sentirse suficiente. Invisible presenta a un niño cuya desaparición física refleja el conflicto entre ocultarse y ser visto. Redes sitúa la inseguridad en una adolescente que compara su vida con las imágenes de influencers y cuestiona su propia felicidad.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419514486"
@@ -40,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2f94152c0ba4ea5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "24634553b6dad917",
+  "origen": "copilot-web"
 }

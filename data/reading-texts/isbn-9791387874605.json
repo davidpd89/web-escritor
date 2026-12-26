@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje de margarita, de Rosa Romero, se adscribe a narrativa contemporánea en el sello Marge Books. Con 232 páginas en castellano, responde a quienes buscan una extensión media dentro de esta línea editorial. La publicación fechada el 2026-11-05 reúne este título en el catálogo de la editorial.",
+      "texto": "Personas que atraviesan cáncer de mama o acompañan ese proceso leen a Rosa Romero como Margarita. Profesora y buena alumna, escribe durante una parada larga e inesperada hasta volver terapéutica la escritura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 232 páginas es la única opción recogida para El viaje de margarita. La edición corresponde a Marge Books en castellano, registrada el 2026-11-05. No convive con edición en tapa dura ni con formatos digitales.",
+      "modulo": "encaje_documentado",
+      "texto": "Pétalos que pueden leerse en el orden deseado componen su evolución tras el diagnóstico en escenario benigno. Hijos que pedían un libro y amistades que animaron a publicar enmarcan ayudar a otras personas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloom: volver a florecer (NARRATIVA GENERAL), de Robbie Couch, se sitúa en un registro narrativo amplio similar al de El viaje de margarita, aunque con otra firma editorial. Con Consumida, de Alison Bechdel, la comparación se limita al catálogo afín sin compartir autoría ni estructura declarada.",
+      "texto": "La ladrona de palabras presenta a una joven valiente que se negó a callar. El viaje de margarita convierte no callar en escritura terapéutica sobre cáncer de mama, jubilación aplazada y bien común.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387595579",
-        "isbn-9788419940865"
+        "isbn-9791387574314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b79307b2b6ac7927",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "42885f51d5f7f201",
+  "origen": "meta-web"
 }

@@ -4,40 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bloc de Crucigramas 20, de Varios autores, apunta a quien busca crucigramas en bloc identificados por el 20 del título. Megastar Editorial lo incluye en tiempo libre, sin la palabra Desafío que llevan otros blocs cercanos.",
+      "texto": "El lector recomendado hace crucigramas y quiere bloc amplio de Megastar. Son 192 páginas en tapa blanda para amantes de las palabras y la lógica, dentro de la colección de pasatiempos de Megastar Libros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa blanda componen la edición en castellano de Megastar Editorial. Bloc de Crucigramas 20 no consta en tapa dura ni en digital.",
-      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de Crucigramas 12 (\"Desafío\") comparte crucigramas en bloc con Bloc de Crucigramas 20, pero cambia el 20 por el 12 y añade Desafío al título. Bloc de Sudokus 24 se aparta más: mantiene el formato bloc y cambia los crucigramas por sudokus.",
+      "texto": "Bloc de Sudokus 12 cambia palabras por sudokus en la línea Desafío de Megastar. Bloc de Crucigramas 20 se queda en definiciones y vocabulario, con 192 páginas para resolver a lápiz.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789493361850",
-        "isbn-9789493482111"
+        "isbn-9789493482067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f92bc5e874c49377",
+  "encargo": 2,
+  "fuente_hash": "41b70287b039e3d4",
   "origen": "meta-web"
 }

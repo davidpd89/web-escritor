@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 8 de la obra de Kousuke Hamada, orientado a lectores que ya siguen RE cervin, vol. 8. Sirve como enlace directo hacia el noveno volumen dentro del catálogo de Milky Way Ediciones.",
+      "texto": "Quienes sigan RE cervin en su volumen 8 verán Sflandel convertida en baño de sangre. En el castillo, ministro del Interior y rey Mantov se baten a muerte mientras aflora el turbio pasado de Fagris.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Milky Way Ediciones publica RE cervin, vol. 8 en tapa blanda con 192 páginas en castellano. Su fecha de publicación figura como 2026-07-29 y constituye el único formato disponible en la ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "Guerra en la llanura y duelo mortal en palacio avanzan en paralelo hacia el destino de la nación. La relación mancillada entre rey y reina añade intriga cortesana a las consecuencias devastadoras del choque.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "RE cervin, vol. 9 continúa la misma numeración y autoría de Kousuke Hamada que RE cervin, vol. 8. Albus cambia el mundo vol. 1, por su parte, ofrece un punto de partida distinto con Akihisa Maki y Miki Yatsubo.",
+      "texto": "RE cervin, vol. 9 cierra la batalla de Sflandel y parte hacia el fuerte de los avataris. El volumen 8 se queda en pleno baño de sangre, con Mantov y su ministro en duelo y Fagris revelando pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388495151"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fe7b67e83b9e501",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b9bdec5f4bbc4421",
+  "origen": "meta-web"
 }

@@ -1,32 +1,37 @@
 {
   "id": "isbn-9791388581021",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dramaturgia de Ramón Paso que llega a los lectores en una pieza breve de 104 páginas, editada por Uvedebe. El título Matadero 36-39 sitúa la obra en un marco numérico preciso desde su portada.",
+      "texto": "Lectores de teatro sobre la España de julio de 1936 dispuestos a mirar la retaguardia tienen aquí tres escenas breves. Ramón Paso sitúa la violencia en sótanos, laboratorios clandestinos y pasos fronterizos, lejos de los frentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Uvedebe edita Matadero 36-39 únicamente en Tapa blanda, con 104 páginas y la referencia Tapa blanda · Uvedebe. No se ofrecen alternativas digitales ni en tapa dura en este catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "Detenidos que esperan un destino conocido, prisioneros sometidos a experimentos de eugenesia y tres milicianas en fuga articulan la obra. El conflicto no es el frente, sino la compasión y el abuso donde no hay testigos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teatro, de Albert Camus, reúne cuatro piezas suyas y comparte la cita inicial sobre España y una generación derrotada teniendo razón. Así que pasen cinco años, de Federico García Lorca, trabaja el amor aplazado, los sueños y las máscaras, lejos de detenidos, experimentos de eugenesia y milicianas en fuga.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410909571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e2ce9b6994b9878",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0e2720cef0fe65eb",
+  "origen": "meta-web"
 }

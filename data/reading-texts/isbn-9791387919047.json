@@ -3,44 +3,30 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Joji Morikawa firma este Manga Shonen cuyo título lo identifica como el n.º 15 de Hajime no Ippo. Quien sigue la serie en orden encuentra aquí el volumen anterior al n.º 16, dentro de una lectura juvenil en cómic.",
+      "modulo": "encaje_documentado",
+      "texto": "Ippo y Sendô vuelven a enfrentarse después de su duelo en la final del Torneo de Jóvenes Promesas. Han transcurrido un año y nueve meses desde aquel combate. La nueva pelea tiene como objetivo el campeonato de Japón, y la tensión previa se manifiesta incluso en la forma en que ambos evitan mirarse antes de comenzar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Joji Morikawa llega al n.º 15 de Hajime no Ippo en un volumen Manga Shonen de 360 páginas en tapa blanda. Planeta Cómic lo publica en castellano el 1 de abril de 2026, antes del n.º 16 de la misma serie. No existe versión en Kindle ni en audiolibro para esta entrega.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hajime no Ippo nº 16 (Manga Shonen) continúa directamente la numeración de Joji Morikawa tras este n.º 15. Hajime no Ippo nº 18 (Manga Shonen) sitúa a Sanada frente al campeón y a Ippo, un conflicto posterior dentro de la misma serie.",
+      "texto": "Hajime no Ippo nº 16 continúa la trayectoria de Ippo después de su combate con Sendô y presenta una nueva disputa por un campeonato. El volumen 15 se concentra en la rivalidad que precede a esa victoria. Hajime no Ippo nº 17 desarrolla las consecuencias personales de otro enfrentamiento, centrado en Kimura y su posible retirada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387920142",
-        "isbn-9791388102196"
+        "isbn-9791387920142"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: título: «por el título» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "fc6415b7caeffc20",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "11698090c6cc79d4",
+  "origen": "copilot-web"
 }

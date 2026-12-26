@@ -1,43 +1,39 @@
 {
   "id": "isbn-9791388125614",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alicante es el territorio de las curiosidades reunidas por Pascual Rosser Limiñana en este volumen marcado con el número 1. El interés está en lo local y concreto de esa ciudad, desarrollado en 250 páginas.",
+      "texto": "Vecinos de Alicante y lectores aficionados a la historia local encontrarán episodios vinculados a la vida de la ciudad. Los capítulos recorren asuntos relacionados con sus calles, playas, alojamientos y transportes, recuperando acontecimientos protagonizados también por ciudadanos anónimos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Curiosidades en Alicante: 1 llega en tapa blanda de Editorial ECU, con 250 páginas de Pascual Rosser Limiñana. El número 1 y el anclaje en Alicante distinguen este tomo de Historia, para el que no consta otra presentación.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pascual Rosser Limiñana reconstruye aspectos de la memoria alicantina mediante acontecimientos particulares y las personas relacionadas con ellos. El enfoque incorpora recuerdos autobiográficos y familiares cuando ayudan a contextualizar una curiosidad, combinando la experiencia individual con la historia colectiva.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados) amplía el campo a la historia general, frente al anclaje en Alicante de Pascual Rosser Limiñana. También cambia la escala: un repertorio numerado de curiosidades históricas frente a un volumen local.",
+      "texto": "Historia y territorio comparte el interés por comprender el pasado a partir de un espacio geográfico delimitado. Su contenido reúne investigaciones sobre la Asturias medieval, mientras Curiosidades en Alicante organiza la memoria de la capital alicantina mediante anécdotas, acontecimientos y recuerdos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408324775"
+        "isbn-9791388179594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c3f9e2d72558e43",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "81c8baef73d12a16",
+  "origen": "chatgpt-web"
 }

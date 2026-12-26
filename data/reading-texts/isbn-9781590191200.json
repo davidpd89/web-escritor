@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Goodall cuenta su vida con los chimpancés en un libro infantil de 130 páginas. Quien busque naturalistas y animales en primera persona, y no un cuento inventado, tiene su historia en Brick Tower Press.",
+      "texto": "De 8 a 12 años, acerca a Jane Goodall a lectores que se interesan por animales salvajes. Cuenta su infancia en Inglaterra, el viaje a Kenia y la observación de chimpancés en Gombe, junto al lago Tanganica.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las fotografías acompañan unas memorias revisadas que llegan hasta la defensa actual de los chimpancés. Incluye también Roots & Shoots, el programa de Jane Goodall dirigido a jóvenes de distintos países.",
+      "evidencias": [
         "sinopsis_editorial",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 130 páginas y edad de 8 a 12 años, pide ya lectura sostenida, no solo álbum ilustrado. David Greybeard usando herramientas y Flo con su familia dan episodios concretos para seguir esa extensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Nuestro hijo: Un cuento fulani de comunidad y pertenencia, de Pawa Seyni, comparte lectura infantil sobre vínculos. Mi vida con los chimpancés se diferencia porque Jane Goodall narra su propia vida con chimpancés.",
+      "texto": "Capibara ofrece datos sobre un animal concreto, en clave de curiosidades para lectores jóvenes. El Gran Libro de la Física Cuántica para Niños cambia la naturaleza por átomos y luz, mientras aquí manda una vida real entre chimpancés en Gombe.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781996972038"
+        "isbn-9781647905286",
+        "isbn-9785450024493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af9cb1a7ed7a7d7a",
+  "encargo": 2,
+  "fuente_hash": "28ab3844080b1fce",
   "origen": "meta-web"
 }

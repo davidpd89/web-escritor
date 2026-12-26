@@ -4,21 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi isla y Toda la verdad de mis mentiras aparecen reunidos bajo el rótulo Un verano con Elísabet Benavent. Penguin Bolsillo lo sitúa en romance y lo presenta en libro de bolsillo en castellano.",
+      "texto": "Dos novelas reunidas en un pack ofrecen lecturas estivales para aficionados al romance contemporáneo. Mi isla sigue a Maggie, que intenta dejar atrás una experiencia dolorosa hasta conocer a Alejandro. Toda la verdad de mis mentiras presenta unas vacaciones entre amigos complicadas por secretos que ponen en peligro sus relaciones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mi isla desarrolla el conflicto entre la tranquilidad que Maggie ha construido y la posibilidad de volver a enamorarse. Toda la verdad de mis mentiras enfrenta a cuatro amigos con aquello que se ocultan durante una despedida de soltera. El conjunto contrapone una transformación sentimental individual con una crisis de confianza colectiva.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Toda la verdad de mis mentiras (edición especial serie Netflix) (Best Seller | Ficción) comparte una de las dos obras nombradas en el título de este volumen. Frente a ese título único, Un verano con Elísabet Benavent. Mi isla · Toda la verdad de mis mentiras: Dos maneras de vivirlo (Best Seller | Ficción) suma también Mi isla.",
+      "texto": "Toda la verdad de mis mentiras permite leer por separado la historia del viaje entre amigos incluida en este pack. Un verano con Elísabet Benavent añade Mi isla, donde una mujer que ha renunciado al amor conoce a alguien que altera su vida. El conjunto ofrece dos conflictos sentimentales distintos: recuperar la confianza amorosa y afrontar secretos compartidos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466395014"
@@ -27,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b1d4d2b46c7ad0e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b114e2251a6619f3",
+  "origen": "copilot-web"
 }

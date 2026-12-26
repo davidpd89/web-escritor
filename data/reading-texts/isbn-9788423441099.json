@@ -1,34 +1,38 @@
 {
   "id": "isbn-9788423441099",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El inversor inteligente, de Benjamin Graham, pertenece al ámbito de la economía y se centra en la figura del inversor. Su título relaciona la actividad inversora con la inteligencia aplicada a las decisiones económicas. Deusto publica esta obra dentro de su catálogo de economía y empresa.",
+      "texto": "Interesa a inversores de largo plazo, no a especuladores de tendencias del mercado. Benjamin Graham, desde 1949, enseña en 688 páginas a evitar errores, comprar acciones con plan racional y proteger capital.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El inversor inteligente reúne 688 páginas en tapa dura. Deusto publica esta edición de Benjamin Graham en castellano, con fecha editorial de 2026-09-30. El volumen está identificado mediante el ISBN 9788423441099.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Invertir en valor pone disciplina e investigación antes que maximizar beneficios, con minimización de pérdidas como eje. Jason Zweig comenta y actualiza ejemplos de Graham con situaciones financieras de últimos años.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Invertir en fondos y ETF desde cero busca que el dinero trabaje paso a paso hacia libertad financiera. Lo que Darwin me enseñó sobre inversión aplica evolución a decisiones, sin filosofía de Graham desde 1949.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9783697102813",
+        "isbn-9791387936464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f4c4623880b1370",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "33cd02e2fd4230fe",
+  "origen": "meta-web"
 }

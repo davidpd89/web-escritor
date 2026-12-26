@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jessica M Felleman sitúa el romance juvenil en El Último Beso del Verano / Last Kiss of Summer, con título también en inglés. La novela tiene 352 páginas y se clasifica como romance y novela juvenil.",
+      "texto": "A partir de 14 años, gustará a quienes disfrutan de los romances entre amigos de infancia con heridas sentimentales pendientes. La relación entre Sera Watkins y Luke Tisdale tiene una particularidad: ambos están unidos por una intervención cardíaca que marcó sus vidas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Molino publica El Último Beso del Verano / Last Kiss of Summer en castellano solo en tapa blanda. Son 352 páginas, con ISBN 9786073874984 y fecha 2026-11-03. Quien busque tapa dura, Kindle o audiolibro no encontrará esas opciones entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El empeoramiento de la salud de Sera introduce una preocupación médica importante en una novela recomendada a partir de 14 años. Los antecedentes de trasplante cardíaco y la incertidumbre sobre su futuro pueden resultar delicados para adolescentes familiarizados con enfermedades graves.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las vacaciones familiares en Cape Cod delimitan el tiempo del que disponen los protagonistas para recuperar su confianza. La atracción entre ambos convive con el resentimiento por una ocasión anterior en la que ninguno supo acompañar al otro.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La oferta final comparte el interés por la resolución de una historia sentimental. Aquella novela cierra la trilogía Dreamland, mientras El Último Beso del Verano concentra su conflicto romántico en un reencuentro estival condicionado por la salud de su protagonista.",
+      "evidencias": [
         "titulo",
-        "idioma",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc9451d60bf51843",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "84755c2206d7cbcd",
+  "origen": "chatgpt-web"
 }

@@ -4,40 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de aventuras y fantasía; el título lo identifica como el n.º 3 y anuncia una momia muy viva. No encaja con quien busque una historia realista sin elementos fantásticos, en 96 páginas.",
+      "texto": "Para fans infantiles de Ladybug que leen aventuras breves con ilustraciones. Marinette pierde un libro de historia con su nombre y teme que Alya descubra su identidad. El tercer volumen mezcla museo, momias y secreto personal en 96 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, de Hachette, sus 96 páginas aguantan mejor la relectura infantil, el préstamo entre hermanos y el uso como regalo que se guarda en la estantería. En Kindle, la misma aventura de fantasía se lleva en el móvil o la tableta, ocupa menos en la mochila y sirve para leer fuera de casa sin cargar el tomo. Si el niño todavía manipula mucho el libro, la tapa dura da más margen; si prima viajar ligero, el Kindle resuelve mejor.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Regreso a la Grecia de los mitos (Aventuras con enigmas) por la aventura infantil con enigmas. Se diferencia de Ulises (Novelas ficción), un título de ficción sin el marco infantil de esta momia.",
+      "texto": "Regreso a la Grecia de los mitos transporta a Juan y Jara a buscar los ojos de Antenea entre monstruos. Esta momia está muy viva se queda en París, con Jalil convertido en El Faraón y Nefertiti como amenaza ritual. Viaje mítico frente a misión urbana con identidad secreta.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836069522",
-        "isbn-9791370314170"
+        "isbn-9781836069522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bd6f71caf85f714",
+  "encargo": 2,
+  "fuente_hash": "e1a7f5a77df2a015",
   "origen": "meta-web"
 }

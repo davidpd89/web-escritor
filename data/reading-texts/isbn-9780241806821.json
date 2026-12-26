@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sus 400 páginas en tapa blanda orientan esta obra hacia quien prepara un itinerario amplio por Portugal con apoyo fotográfico. Quien busque una síntesis rápida de un único núcleo urbano encontrará menos espacio dedicado a la escala de país.",
+      "texto": "Lisboa y Oporto abren una guía para lectores que recorren Portugal entero. Arte, playa y gastronomía conviven con mapas, rutas e itinerarios. Son 400 páginas en tapa blanda.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "genero_amazon",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición completamente actualizada, con diseño actual y contenido inspiracional nuevo. Fotografías en prácticamente todas las páginas e ilustraciones en 3D muestran barrios e interiores. DK la publica en tapa blanda.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lugares seleccionados, experiencias, alojamiento y comida se ordenan para planificar y desplazarse. Consejos de seguridad y rutas detalladas acompañan la selección. El enfoque visual guía la lectura con fotografías e ilustraciones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "China (Guías Visuales): Inspírate, planifica, descubre, explora (Guías de viaje), de DK mantiene la misma estructura de inspiración y planificación de la serie. Portugal (Guías Visuales): Inspírate, planifica, descubre, explora (Guías de viaje), de DK concentra la cobertura en un territorio europeo de 400 páginas, frente a la escala continental o distinta de otras guías del catálogo.",
+      "texto": "Edimburgo concentra una ciudad en listados Top 10 de bolsillo. Portugal despliega país, ciudades y playa en 400 páginas visuales. China mantiene escala país con Gran Muralla y Zhangjiajie.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241820001"
+        "isbn-9780241837412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "209376df50734a16",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "784c77c84a2fc8d6",
+  "origen": "meta-web"
 }

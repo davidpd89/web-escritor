@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por el significado artístico del duende dentro del flamenco y la cultura popular define al lector de Juego y teoría del duende (Flamenco y cultura popular). Federico García Lorca figura aquí como autor de ensayo, dentro de una publicación de Athenaica Ediciones.",
+      "texto": "Los estudiosos del duende lorquiano disponen de una edición crítica que permite examinar la elaboración de la conferencia. El volumen reproduce tres documentos fundamentales, entre ellos el manuscrito de la charla y una versión mecanografiada con anotaciones autógrafas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La reconstrucción textual de la conferencia permite estudiar la formación y transmisión del concepto de duende. El trabajo de José Javier León recupera antecedentes musicales y literarios, además de examinar la intervención de Juan Guerrero Ruiz en la preparación del texto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cancionero popular: Obra musical (Biblioteca Lorca) comparte el interés por las manifestaciones artísticas de tradición popular, pero desde la creación musical. Conferencias-garcia Lorca (Sin coleccion) amplía la aproximación al pensamiento del autor mediante el formato de conferencia, mientras Juego y teoría del duende (Flamenco y cultura popular) identifica un asunto concreto de reflexión estética.",
+      "texto": "Cancionero popular: Obra musical permite acercarse a la relación entre sensibilidad artística, música y tradición andaluza. Juego y teoría del duende complementa ese interés mediante el estudio filológico de una conferencia y de los antecedentes culturales de su concepto central.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387766283",
-        "isbn-9788484443520"
+        "isbn-9791387766283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7cee223f739340a",
+  "encargo": 2,
+  "fuente_hash": "9755e4071bd75969",
   "origen": "chatgpt-web"
 }

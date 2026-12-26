@@ -1,31 +1,38 @@
 {
   "id": "isbn-9791388449161",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca la voz de Paco Bombién en formato breve. Aire claro no encaja con quien espera novela o ensayo, porque es un libro de 104 páginas incluido por Avant Editorial en poesía.",
+      "texto": "Poemario de 104 páginas, adecuado para quien lee versos breves sobre encuentros fugaces, ausencias y refugio. El aire actúa como hilo que conecta gestos mínimos con la condición de paso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Aire claro tiene 104 páginas que se abren bien para lectura en voz baja y anotación. Solo consta Tapa blanda entre los formatos disponibles, práctico para llevar y releer.",
+      "modulo": "encaje_documentado",
+      "texto": "El libro propone un recorrido íntimo donde lo ordinario gana densidad emocional sin caer en grandes relatos. Su tensión reside en sostener lo que permanece frente a lo que se marcha.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a Afuera de mi adentro por el repliegue hacia la intimidad, pero aquí la imagen del aire abre más espacio al vínculo externo. Frente a Rizoma, atenúa el desarraigo brusco en favor de una calma de regreso.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399291742",
+        "isbn-9798982531001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3774d39fa3a1da1d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72532316867a018c",
+  "origen": "gemini-web"
 }

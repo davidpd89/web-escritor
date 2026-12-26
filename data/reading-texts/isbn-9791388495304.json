@@ -4,19 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroto se marca encontrar antes de fin de año una ocupación que de verdad quiera, pero llega noviembre sin pasos dados. Natsumi, absorbida por entregar su manga, termina llamándole la atención en este décimo tomo de Keigo Shinzo.",
+      "texto": "Décima entrega de costumbrismo invernal protagonizada por Hiroto y su prima Natsumi. Entre plazos de manga, dudas afectivas y planes de estudios, el tomo pide lectura pausada. Encaja con quien busca retratos de convivencia sin giros bruscos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El relato reúne en una casa unifamiliar a Hiroto y a su prima Natsumi durante un invierno de decisiones pendientes. El conflicto contrapone la falta de resoluciones de él con la entrega de manga de ella y las dudas de Yomogi y Yamada. Suma 176 páginas en tapa blanda.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Holiday junction comparte autor, Keigo Shinzo, pero reparte sus páginas entre varias parejas y situaciones independientes. Hirayasumi, vol.10 mantiene el foco en Hiroto, Natsumi, Yomogi, Ishikawa y Yamada durante el mismo invierno.",
+      "texto": "Frente a Holiday junction, mantiene un techo común en vez de dispersar el encuentro en citas puntuales. Con Sukima comparte el peso de las transiciones vitales, aunque aquí el eje es el desgaste cotidiano más que una mudanza.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388495465"
@@ -25,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "480742d934c2f548",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70db62e8d3a595ba",
+  "origen": "gemini-web"
 }

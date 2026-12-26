@@ -1,37 +1,40 @@
 {
   "id": "isbn-9791399233032",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Cánovas Martínez titula Cementerio de Gaucín un libro incluido en poesía, con Gaucín como lugar concreto del título. Quien busque poesía anclada a un cementerio y a ese topónimo tiene 122 páginas en castellano de Aesc Editores, con fecha 2026-10-25.",
+      "texto": "La poesía del silencio de Jesús Cánovas Martínez interesa a lectores de escritura simbólica y exploración del lenguaje. Cementerio de Gaucín encadena poemas construidos con imágenes y metáforas, utilizando el heptasílabo como forma métrica. Los versos se ocupan de la dificultad de expresar experiencias y significados que las palabras solo pueden sugerir.",
       "evidencias": [
-        "autores",
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aesc Editores publica en castellano las 122 páginas en tapa blanda de Cementerio de Gaucín, con fecha 2026-10-25. Jesús Cánovas Martínez queda en ese único volumen de poesía impreso, ISBN 9791399233032, sin Kindle ni tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Una secuencia de poemas enlazados mediante imágenes simbólicas construye la lectura de Cementerio de Gaucín. El heptasílabo aporta una cadencia reconocible a una escritura que busca sugerir aquello que las palabras no pueden definir directamente. La propuesta continúa la exploración del silencio que Jesús Cánovas había desarrollado en Convocada soledad.",
       "evidencias": [
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "fecha_publicacion",
-        "autores",
-        "isbn13",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Raíces de niebla también utiliza la poesía para explorar experiencias interiores y recuerdos, con atención a la memoria, la fe y la nostalgia. Cementerio de Gaucín se concentra en el silencio y los límites del lenguaje mediante imágenes simbólicas y versos heptasílabos. Ambos trabajan significados difíciles de expresar directamente, aunque desde enfoques temáticos y formales distintos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789893811160"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb458283e80223f9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "04adbba41ab247a3",
+  "origen": "copilot-web"
 }

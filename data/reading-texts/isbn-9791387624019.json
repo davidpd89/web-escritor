@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Oscar Wilde que quieren tener cuentos y novelas reunidos y leerlos por partes según el tiempo disponible. Sus 616 páginas lo convierten en un volumen de fondo, no en una lectura rápida para terminar en un fin de semana. Quien busque una sola novela breve encontrará aquí una recopilación amplia, útil para alternar piezas cortas y textos más largos.",
+      "texto": "Recorrido narrativo de Wilde en 616 páginas para quien no quiere elegir entre cuentos y novela. El príncipe feliz, El ruiseñor y la rosa y El fantasma de Canterville conviven con Dorian Gray.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en Punto de Vista Editores, pese a reunir 616 páginas de cuentos y novelas. Conviene leerlo apoyado en una mesa o en el regazo, porque el grosor castiga el lomo si se fuerza la apertura o se lleva suelto en una mochila. A cambio, la cubierta flexible reduce peso frente a una tapa dura y permite dejarlo en casa como volumen de consulta por piezas.",
+      "modulo": "encaje_documentado",
+      "texto": "Fábulas delicadas, humor fantástico y narración oscura de El retrato del señor W. H. preguntan por belleza, deseo y moral. La variedad de tonos muestra inteligencia crítica sobre sociedad y arte.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Traducción de María Cóndor y prólogo de Luis Antonio de Villena en tapa blanda de 616 páginas. Reúne El príncipe feliz, El ruiseñor y la rosa y El fantasma de Canterville junto a El retrato de Dorian Gray y El retrato del señor W. H. Sirve para recorrer la narrativa de Wilde sin comprar cuentos y novela por separado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El retrato de Dorian Gray, este volumen reúne cuentos y novelas de Oscar Wilde en lugar de centrarse en un título. Cuentos completos comparte autor y parte del planteamiento, pero su título no anuncia novelas.",
+      "texto": "El retrato de Dorian Gray Vintage aísla al aristócrata y su cuadro en edición de lujo. Cuentos completos se limita a narrativa breve exquisita; Cuentos completos y novelas añade la novela y W. H.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083903",
+        "isbn-9791387788414",
         "isbn-9788408309543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e88f89f78a0abf0",
+  "encargo": 2,
+  "fuente_hash": "d2a55480c4631367",
   "origen": "meta-web"
 }

@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga de ciencia ficción interesados en los enfrentamientos físicos, las técnicas de combate y la evolución de los personajes. Su contenido violento se aleja de las preferencias de quienes buscan historietas infantiles o aventuras sin enfrentamientos intensos.",
+      "texto": "El décimo volumen de Gunnm Alita Mars Chronicle interesa a quienes siguen los orígenes de Gally. La evolución de Yôko y Erika adquiere especial importancia en esta entrega, que profundiza en la relación de ambas con el Panzer Kunst y desarrolla la ambición de Austad.",
       "evidencias": [
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los 12 años, este manga contiene enfrentamientos de carácter violento. La intensidad del combate entre Keun y Gyapollo puede resultar inquietante para lectores sensibles a las escenas de lucha y a la amenaza física que pesa sobre los personajes.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ciencia ficción en formato manga que combina acción y desarrollo de personajes. Los enfrentamientos entre distintas técnicas de combate comparten protagonismo con el pasado de Yôko y Erika, cuyas trayectorias personales adquieren importancia dentro del conflicto.",
+      "texto": "La rivalidad entre Panzer Kunst y Mecanismo articula el conflicto de acción de esta entrega. El enfrentamiento entre ambas fuerzas comparte espacio con el intento de Erika de romper con su pasado, lo que añade una dimensión personal a las disputas marciales.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 170 páginas de manga en castellano. La encuadernación flexible facilita su transporte y la sobrecubierta proporciona una protección adicional al volumen, especialmente cuando se conserva junto al resto de la colección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gunnm Alita Mars Chronicle nº 09/11: 9 (Manga Seinen) comparte serie y autoría con Gunnm Alita Mars Chronicle nº 10/11. Ambos pertenecen al manga de Yukito Kishiro, aunque sus títulos identifican entregas diferentes de la misma colección.",
+      "texto": "Gunnm Alita Mars Chronicle nº 09/11: 9 (Manga Seinen) pertenece a la misma secuencia narrativa y precede a esta entrega. El décimo volumen concede especial protagonismo al duelo entre Keun y Gyapollo y a los indicios sobre la futura identidad de Gally.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791388100543"
@@ -45,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c00a6151d104e77c",
+  "encargo": 2,
+  "fuente_hash": "be777179397000cc",
   "origen": "chatgpt-web"
 }

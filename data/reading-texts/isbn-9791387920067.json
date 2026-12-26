@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manga de aventuras con trasfondo histórico define el público de Héroe Fugitivo nº 15 (Manga Shonen), de Yusei Matsui. Sus 200 páginas corresponden a una entrega de una serie juvenil; el título la identifica como el n.º 15, por lo que encaja menos con quien quiera empezar una historia desde su primera entrega o prefiera novelas en prosa.",
+      "texto": "El asedio al templo Sugimoto ocupa el volumen 15 de Héroe Fugitivo. Interesa a lectores desde los 14 años que siguen las campañas militares de Tokiyuki y las decisiones tácticas de sus aliados. La resistencia de los generales de Ashikaga convierte el enfrentamiento en una sucesión de ofensivas, contraataques y duelos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Héroe Fugitivo nº 15 (Manga Shonen) tiene 200 páginas y está disponible en tapa blanda y Kindle. La edición física de Planeta Cómic permite incorporarlo a una colección de tomos, mientras que Kindle facilita llevar esta entrega en formato digital y leerla sin transportar el volumen impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las batallas del templo Sugimoto incluyen ataques militares, enfrentamientos armados y un duelo con espada entre Tokiyuki e Ienaga. La lectura está recomendada desde los 14 años. La violencia bélica ocupa el centro del relato y los personajes afrontan situaciones de peligro durante el asedio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Momonoi y Nagao frenan la ofensiva inicial de Tokiyuki, mientras Ienaga utiliza sus conocimientos tácticos para complicar el avance enemigo. La intervención de un apoyo inesperado modifica la situación del ejército de Akiie. El enfrentamiento termina desplazándose hacia un desafío personal en el que Tokiyuki empuña Onimaru.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Héroe Fugitivo nº 17 es la comparación más directa para Héroe Fugitivo nº 15 (Manga Shonen): ambos pertenecen a la serie de Yusei Matsui y comparten su orientación hacia la aventura histórica. El título identifica las entregas como los números 17 y 15, respectivamente; la ficha del primero menciona un enfrentamiento militar que no permite atribuir los mismos acontecimientos al segundo.",
+      "texto": "Héroe Fugitivo nº 17 también presenta al ejército de Akiie en dificultades, pero introduce a Yoritou Toki como adversario capaz de neutralizar las tácticas de huida de Tokiyuki. Héroe Fugitivo nº 16 continúa la escalada bélica mediante traiciones y emboscadas. El volumen 15 concentra su conflicto en el asedio al templo Sugimoto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388103599"
@@ -38,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d238e24d4b47e4f",
+  "encargo": 2,
+  "fuente_hash": "110548579eac2ffc",
   "origen": "copilot-web"
 }

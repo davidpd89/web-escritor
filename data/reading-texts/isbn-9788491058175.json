@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una novela extensa de la literatura universal tienen en El idiota: Ediciones icónicas una lectura de 792 páginas. Pertenece a la producción novelística clásica de Fiódor M. Dostoievski y forma parte del catálogo de Penguin Clásicos en castellano.",
+      "texto": "El regreso del príncipe Mishkin a Rusia introduce una novela sobre inocencia enfrentada a intereses económicos y manipulación. Interesa a lectores de ficción psicológica extensa con conflictos morales y sentimentales. Su relación con Rogozhin y Nastasia Filíppovna permite examinar cómo la compasión queda sometida a rivalidades y obsesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El doble presenta otra vertiente de la narrativa de Fiódor M. Dostoievski, construida alrededor del enfrentamiento de un hombre con su propio doble. El Estuche Dostoievski (contiene: Crimen y castigo | Memorias del subsuelo | El idiota): Ediciones icónicas permite acceder a El idiota junto a otras novelas del mismo autor, en lugar de adquirirla por separado.",
+      "modulo": "encaje_documentado",
+      "texto": "Mishkin abandona un sanatorio suizo y regresa a Rusia para recibir una herencia. Allí encuentra una sociedad donde el dinero y las apariencias condicionan las relaciones personales. Su encuentro con Rogozhin lo introduce en un conflicto sentimental alrededor de Nastasia Filíppovna, mientras su actitud compasiva es puesta a prueba por la manipulación y los intereses económicos.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos publica El idiota dentro de sus Ediciones icónicas, con traducción de José Laín Entralgo y Augusto Vidal. El volumen contiene 792 páginas y se presenta en formato de bolsillo. Esta versión permite identificar una traducción concreta de la novela, distinta de otras disponibles en castellano.",
+      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen y castigo también examina conflictos morales y psicológicos, pero sitúa la culpa en el centro de la narración. El idiota contrapone la inocencia de Mishkin con una sociedad dominada por intereses económicos. El jugador aborda otra forma de dependencia y pérdida de control, relacionada con la ruleta y sus consecuencias personales.",
+      "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058182",
         "isbn-9788491057314",
-        "isbn-9788491058571"
+        "isbn-9788491057048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45a4246e0509d24b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ed643a193dae8136",
+  "origen": "copilot-web"
 }

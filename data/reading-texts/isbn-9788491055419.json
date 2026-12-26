@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hombre invisible, de H.G. Wells, encaja con lectores de ciencia ficción que buscan una novela cerrada de 224 páginas, leíble en pocas sesiones. No encaja con quien evita lo fantástico o prefiere narrativa realista sin elemento científico. Su extensión lo hace más accesible que una novela extensa del género.",
+      "texto": "Un científico incapaz de revertir su invisibilidad protagoniza esta fantasía de 1897 de H. G. Wells. Interesa a quien busca el origen de un personaje popular y una crítica a la ambición y la ciencia mal usada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se transporta como libro de bolsillo con sus 224 páginas. En Kindle se lleva en el móvil y se retoma en cualquier trayecto.",
+      "modulo": "encaje_documentado",
+      "texto": "Hacerse invisible deja de ser un logro cuando el investigador no puede deshacer el experimento. El sufrimiento lo empuja a sembrar el mal y a no detenerse ni ante el asesinato.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Lourdes López Ropero aporta una introducción erudita a esta entrega de Penguin Clásicos. La traducción canónica es la de Julio Gómez de la Serna, en un volumen de 224 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La isla del doctor Moreau, de H.G. Wells, por compartir autoría y ciencia ficción. Se diferencia de La máquina del tiempo: Ediciones icónicas en el asunto que anuncia el título, centrado aquí en la invisibilidad.",
+      "texto": "La guerra de los mundos amplía el peligro a una invasión extraterrestre, frente al daño causado aquí por un solo hombre oculto. Grandes novelas reúne ambas historias con el viaje en el tiempo y la manipulación genética en un mismo volumen.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408289197",
-        "isbn-9788491052395"
+        "isbn-9791370310257",
+        "isbn-9788491056522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0815817033398d9",
+  "encargo": 2,
+  "fuente_hash": "80d43a0334460264",
   "origen": "meta-web"
 }

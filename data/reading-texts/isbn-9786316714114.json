@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ensayo de Adolf Portmann se dirige a lectores interesados en la reflexión filosófica y el concepto de autopresentación. Su extensión de 72 páginas permite abordar una lectura breve de carácter conceptual, alejada de la narrativa de entretenimiento.",
+      "texto": "Interesa a lectores de filosofía y zoología atentos a Adolf Portmann y a la etología contemporánea. En 72 páginas, plumajes, crestas, cornamentas y pelajes a rayas dejan de ser un simple atuendo del organismo.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 72 páginas, una extensión manejable para alternar la lectura con la toma de apuntes. El formato facilita su transporte y la consulta de pasajes concretos durante sesiones de estudio.",
+      "modulo": "esta_edicion",
+      "texto": "Bertrand Prévost describe a Portmann en el prólogo como un sabio-artista. El volumen breve, en tapa blanda, presenta esa chispa que conecta zoología del siglo XX y etología contemporánea.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las apariencias animales adquieren estatus propio: alas coloridas y motivos diversos ya no valen solo por conservación o adaptación. De ahí surge una biología de las imágenes y una filosofía de la expresividad de las formas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ensayo de Adolf Portmann comparte con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, su orientación hacia la reflexión filosófica. El primero plantea la autopresentación como concepto central, mientras que el segundo presenta la naturaleza como referencia temática desde su título.",
+      "texto": "La elegancia animal pregunta por qué apreciamos la belleza exterior de los animales, muy cerca del plumaje iridiscente de Portmann. Crítica de la vida cotidiana amplía el foco a la sociedad contemporánea en tres volúmenes, lejos de las formas animales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399263213"
+        "isbn-9786316714107",
+        "isbn-9791387872809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32b67aa2f1b5032b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6fd5c7db2d0db71a",
+  "origen": "meta-web"
 }

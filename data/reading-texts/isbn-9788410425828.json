@@ -4,53 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance juvenil interesados en las novelas de Elle Kennedy y en la serie Off Campus. El título lo identifica como la tercera entrega de Kiss Me, por lo que también permite reconocer su posición dentro de la colección. No responde a la búsqueda de una novela ajena al romance.",
+      "texto": "La tercera novela de Kiss Me atraerá a lectores de romance universitario con protagonistas que mantienen expectativas sentimentales distintas. Allie afronta una ruptura y la proximidad de su graduación cuando su encuentro con Dean introduce nuevas complicaciones en sus planes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 16 años. La trama concede importancia a los encuentros sexuales, las relaciones ocasionales y la insistencia de Dean en continuar un vínculo que Allie pretende limitar a la amistad, aspectos que conviene considerar al elegir la lectura.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un encuentro inicialmente planteado como algo puntual enfrenta a los protagonistas con deseos diferentes respecto al compromiso. La seguridad habitual de Dean se tambalea cuando un acontecimiento imprevisto le obliga a reconsiderar qué espera de su relación con Allie.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Wonderbooks se distingue por su encuadernación en tapa dura y sus cantos pintados. Publicada el 19 de octubre de 2026, reúne 408 páginas en castellano. El título también señala su vinculación con la serie Off Campus de Prime Video, aunque el volumen corresponde a la obra escrita por Elle Kennedy.",
+      "texto": "Lluvia Rojo firma la traducción española de esta edición especial publicada por Wonderbooks. La historia de Allie y Dean se presenta en un volumen de 408 páginas, con encuadernación en tapa dura y cantos pintados como elementos distintivos.",
       "evidencias": [
+        "traduccion",
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura, con 408 páginas y cantos pintados. Esta presentación permite conservar el volumen como parte de una colección física y utilizarlo como regalo. El acabado de los cantos constituye una diferencia material respecto a una encuadernación corriente.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) comparte autora, universo editorial y acabado físico, pero se presenta como una historia de la siguiente generación. Una chica en Londres: Por la autora de la serie «Kiss Me (Off Campus)» (Ficción crossover) también es de Elle Kennedy, aunque su título no la identifica como una entrega numerada de Kiss Me.",
+      "texto": "El efecto Graham también relaciona las decisiones sentimentales con las aspiraciones personales de sus protagonistas, aunque concede protagonismo a la carrera deportiva de Gigi. Inmune a ti sitúa esa tensión en la incertidumbre posterior a la universidad y en las expectativas de una relación inicialmente ocasional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388404214",
-        "isbn-9788427248236"
+        "isbn-9788410425033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cc3df9273c325b3",
+  "encargo": 2,
+  "fuente_hash": "6a88f6cea6c9acb3",
   "origen": "chatgpt-web"
 }

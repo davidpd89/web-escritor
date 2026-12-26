@@ -4,21 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ganso y Nube protagonizan La Semilla Misteriosa en 39 páginas infantiles de Candace Carrothers y Dainty Books. La semilla misteriosa da el hilo breve para primeros lectores de la serie.",
+      "texto": "De 2 a 6 años, va dirigido a pequeños que se impacientan ante turnos o esperas y a adultos que leen en voz alta. En Ganso y Nube, segundo volumen de la serie, la espera se acompaña con charcos y juegos.",
       "evidencias": [
         "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Presenta en castellano la segunda entrega de la serie, en rústica de Dainty Books con ilustraciones en tonos pastel de Adrienne Brown. El cierre conecta con el resto del ciclo protagonizado por Ganso y Nube.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Encaja en rutinas nocturnas o asambleas de aula para comentar qué cuesta aguardar y qué cambia al final. Las escenas de jardín permiten enlazar la lectura con observación de brotes.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Abarca de 2 a 6 años en 39 páginas cuadradas de 21.59 × 21.59 cm y 132 g, publicadas el 7 de diciembre de 2026. Su ligereza facilita pasarlo en regazo sin cansar.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ganso y Nube: Probemos Algo Nuevo, de Candace Carrothers y Dainty Books, comparte protagonistas infantiles. Aquel propone probar algo nuevo; este se centra en la semilla misteriosa.",
+      "texto": "Comparte tono y pareja protagonista con Ganso y Nube: Probemos Algo Nuevo, pero cambia el reto de estrenar actividades por el aprendizaje de aguardar. Con Ganso y Nube coincide en la estética pastel, aunque aquí el eje es el cultivo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781738633548",
@@ -28,6 +56,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f3f88e0b4762275",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9147bd29bf3ac599",
+  "origen": "gemini-web"
 }

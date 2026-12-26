@@ -4,19 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crucigramas, y no sudokus, definen Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores. Megastar Editorial lo incluye en tiempo libre; el 12 y Desafío del título lo separan de otros blocs de la misma editorial.",
+      "texto": "El lector recomendado busca crucigramas en versión Desafío de Megastar. Son 192 páginas en tapa blanda para amantes de las palabras y los números, dentro de los blocs desafío de Megastar Libros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Megastar Editorial publica 192 páginas en tapa blanda y en castellano. Bloc de Crucigramas 12 (\"Desafío\") consta únicamente en esa edición.",
-      "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
         "titulo"
@@ -24,19 +14,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de Crucigramas 20 comparte crucigramas en bloc, pero su título lleva 20 frente al 12 de este volumen. Bloc de Sudokus 12 (\"Desafío\") conserva 12 y Desafío cambiando a sudokus.",
+      "texto": "Bloc de Crucigramas 20 es el crucigrama general de Megastar, sin marca Desafío en su presentación. El 12 se anuncia como desafío y suma palabras y números en sus 192 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789493361928",
-        "isbn-9789493482067"
+        "isbn-9789493361928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "841dff0a1bb40fde",
+  "encargo": 2,
+  "fuente_hash": "ca0564271707ca55",
   "origen": "meta-web"
 }

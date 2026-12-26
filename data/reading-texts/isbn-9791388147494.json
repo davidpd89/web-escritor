@@ -4,53 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores adultos que prefieren la ciencia ficción con un componente de aventuras. Sus 544 páginas plantean una lectura extensa dentro del género, distinta de las novelas realistas o de los relatos breves.",
+      "texto": "Una misión espacial para evitar la extinción humana interesa a lectores de ciencia ficción con problemas científicos y misterio. Ryland Grace despierta sin memoria en una nave donde sus compañeros han muerto. La recuperación gradual de sus recuerdos permite reconstruir el objetivo del viaje mientras busca una solución a la amenaza que afecta a la Tierra.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ryland Grace despierta de un coma inducido sin recordar su identidad ni la finalidad de su misión. La nave se encuentra a una distancia enorme de la Tierra y sus otros tripulantes han fallecido. La narración combina la recuperación de la memoria con la investigación de una amenaza de extinción, convirtiendo cada descubrimiento en una pieza del problema científico.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de Proyecto Hail Mary se identifica en el título como edición limitada de Black Friday y edición película. Penguin Bolsillo la publica en castellano, con 544 páginas y encuadernación de tapa blanda en formato de bolsillo.",
+      "texto": "Penguin Bolsillo publica Proyecto Hail Mary en una edición limitada de bolsillo identificada como edición película y vinculada a la campaña Black Friday. La traducción española corresponde a Javier Guerrero Gimeno y el volumen tiene 544 páginas. La denominación editorial distingue esta presentación, aunque los datos disponibles no especifican materiales complementarios ni modificaciones del texto.",
       "evidencias": [
         "titulo",
+        "edicion",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 544 páginas de Proyecto Hail Mary en un volumen de bolsillo, mientras que el audiolibro ofrece la alternativa de escuchar la historia. La primera opción sirve para consultar y releer pasajes sobre papel; la segunda permite seguir la narración sin sostener el libro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte con Proyecto Hail Mary la autoría de Andy Weir y su vinculación con la ciencia ficción. Proyecto Hail Mary (edición deluxe) (Nova) es una alternativa de la misma obra, diferenciada por su edición deluxe frente al bolsillo limitado de Black Friday.",
+      "texto": "El marciano también desarrolla la supervivencia de un astronauta aislado mediante conocimientos científicos, pero su conflicto comienza tras una evacuación que lo deja incomunicado. Proyecto Hail Mary añade una pérdida de memoria y una misión destinada a evitar la extinción humana. Artemisa cambia la supervivencia individual por una conspiración vinculada al contrabando y al control de una ciudad lunar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388147272",
-        "isbn-9788410466876"
+        "isbn-9791388147470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a295b2490bd63d3b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f55259ac059ae647",
+  "origen": "copilot-web"
 }

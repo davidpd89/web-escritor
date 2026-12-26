@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manga Josei en el título y 152 páginas de Planeta Cómic sitúan Belles Ruelles para lectoras y lectores de manga. El título lo identifica como el n.º 02, así que quien empiece de cero puede preferir buscar el inicio.",
+      "texto": "Lectores de manga josei e ilustración pasean por Euphemia en este segundo volumen de Belles Ruelles. Cada artista diseña una tienda o edificio del casco antiguo, de la calle del gato de plata a la de las gaviotas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Belles Ruelles nº 02: 2 (Manga Josei) se ofrece en tapa blanda de Planeta Cómic, con 152 páginas en castellano para leer como tomo de manga en papel. Esa extensión permite terminarlo en una o dos sesiones y colocarlo junto a otros volúmenes numerados sin ocupar como un tomo grueso. Al ser el único formato disponible, encaja con quien colecciona manga físico y no con quien busca leerlo en el móvil o en una tableta.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es de 14 años, aunque el contenido se centra en tiendas, recuerdos y vida de habitantes a lo largo del tiempo. No hay conflicto violento descrito: el paseo por callejones marca un tono contemplativo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada edificio funciona como parada de un recorrido por una ciudad ficticia que se nutre de historias. Cómics e ilustraciones de varios artistas representan establecimientos con visiones distintas, sin una trama única que lo ate todo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo dibujar manga nº 02 enseña a crear personajes propios con una guía práctica. Belles Ruelles no instruye: muestra tiendas y callejones de Euphemia dibujados por artistas de manga e ilustradores.",
+      "evidencias": [
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4df9d9488ede00ac",
+  "encargo": 2,
+  "fuente_hash": "562bfccd95c21897",
   "origen": "meta-web"
 }

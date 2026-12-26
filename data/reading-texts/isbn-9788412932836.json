@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca Lorca presenta Sonetos del amor oscuro como volumen independiente de Federico García Lorca, con 52 páginas. Resulta adecuado para quien quiere ese conjunto concreto sin añadir otro título ni acudir a una obra completa.",
+      "texto": "Once sonetos escritos entre 1935 y 1936 constituyen el núcleo de esta lectura para aficionados a la poesía amorosa. La incorporación de dibujos del propio escritor amplía el interés del volumen para quienes desean explorar distintas manifestaciones de su creatividad durante su trayectoria artística.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso a las estructuras métricas tradicionales durante los años treinta enmarca la composición de estos poemas amorosos. El conjunto pertenece a un proyecto lírico interrumpido por la muerte del escritor y refleja su interés por las posibilidades expresivas de la estrofa clásica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Seis poemas galegos (Biblioteca Lorca) comparte colección, pero anuncia seis poemas y otro título, frente a los sonetos que dan nombre a este libro. Sonetos del amor oscuro - Diván del Tamarit: 75 (Los versos de Cordelia) amplía la propuesta al sumar Diván del Tamarit, algo que esta edición de Biblioteca Lorca no hace.",
+      "texto": "Lorca, puño y letra: Antología poética con dibujos y páginas manuscritas del autor comparte la combinación de escritura lírica y creación gráfica. Sonetos del amor oscuro concentra esa relación artística en un ciclo amoroso de once composiciones, acompañado por una selección de dibujos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412932812",
-        "isbn-9788419124234"
+        "isbn-9798147437902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ad011f2730da815",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6421f9878d189ce",
+  "origen": "chatgpt-web"
 }

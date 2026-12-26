@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue manga shonen de aventuras y colecciona tomos en castellano; Heroe Fugitivo n? 16 (Manga Shonen), de Yusei Matsui, son 200 páginas en tapa blanda de Planeta Cómic. No encaja con quien busca novela sin dibujo o una entrega inicial.",
+      "texto": "El volumen 16 de Héroe Fugitivo interesa a lectores que siguen campañas militares con traiciones y enfrentamientos estratégicos. Tokiyuki recupera Kamakura antes de emprender la marcha hacia Kyoto, pero surge una crisis entre sus tropas. La emboscada contra el ejército de Akiie en Aonogahara introduce nuevos adversarios y amenaza la cohesión del grupo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 200 páginas en la edición de Planeta Cómic. Ese formato sirve para guardar la serie en orden y leer en papel, sin versión Kindle ni audiolibro recogidos aquí.",
+      "modulo": "encaje_documentado",
+      "texto": "La recuperación de Kamakura permite a Tokiyuki preparar su avance hacia Kyoto, aunque una disputa interna amenaza con dividir sus fuerzas. Mientras tanto, el ejército de Akiie cae en una emboscada de los aliados de Ashikaga en Aonogahara. El volumen combina conflictos de lealtad con enfrentamientos contra Sadamune, Nagao y Yoritou Toki.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Es continuación de Héroe Fugitivo nº 15 (Manga Shonen), de Yusei Matsui y antecede a Héroe Fugitivo nº 17, de Yusei Matsui, con el mismo autor y edición en tapa blanda de Planeta Cómic. El título lo identifica como el n.º 16, por lo que comparte personajes y arco narrativo con los dos anteriores y requiere haber leído los tomos previos.",
+      "texto": "Héroe Fugitivo nº 15 presenta el enfrentamiento anterior de Tokiyuki con Ienaga durante un asedio militar. Héroe Fugitivo nº 17 continúa las dificultades del ejército de Akiie frente a Yoritou Toki. El volumen 16 conecta ambos episodios mediante la recuperación de Kamakura, las tensiones internas y una emboscada en Aonogahara.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387920067",
@@ -40,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adc213114870fc5e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1b39220af0b81b95",
+  "origen": "copilot-web"
 }

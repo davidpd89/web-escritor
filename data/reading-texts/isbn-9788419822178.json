@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ali Hazelwood firma esta novela romántica contemporánea de 440 páginas publicada por Contraluz. Su clasificación erótica sitúa La hipótesis del amor en lectura adulta, dentro del romance actual.",
+      "texto": "Olive Smith finge una relación con Adam Carlsen para convencer a su amiga Ahn de que ha superado a su exnovio. Interesa a lectores adultos de comedia romántica con protagonistas científicos, situaciones embarazosas y sentimientos que contradicen los planes iniciales. La convivencia académica complica una mentira que debía ser sencilla.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un beso improvisado lleva a Olive a mantener un noviazgo ficticio con un profesor conocido por su carácter difícil. Adam acepta colaborar, pero un congreso científico problemático y su apoyo a la doctoranda alteran el equilibrio del acuerdo. El conflicto enfrenta la necesidad de sostener la apariencia con una atracción cada vez menos fingida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La química del amor y La teoría del amor comparten autora y planteamiento romántico con títulos científicos. Novia (Romantasy) se separa de La hipótesis del amor al anunciarse como romantasy, no como contemporánea.",
+      "texto": "Jaque mate al amor también transforma una relación inicialmente conflictiva en romance, pero utiliza la competición ajedrecística y las necesidades económicas de su protagonista. La hipótesis del amor desarrolla el vínculo mediante un noviazgo fingido dentro de la universidad. El problema de los dos cuerpos continúa la historia de esta última novela.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419822185",
-        "isbn-9788419822192",
-        "isbn-9791387739058"
+        "isbn-9788418945182",
+        "isbn-9791388337147",
+        "isbn-9791387739225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6047deb47fad21ab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f2a49c863372696f",
+  "origen": "copilot-web"
 }

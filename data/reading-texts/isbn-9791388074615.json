@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista novela gráfica 2 encaja con lectores interesados en publicaciones de cómic y novela gráfica firmadas por Varios autores. Su condición de revista la diferencia de una novela convencional en prosa, por lo que no responde a quien busca exclusivamente narrativa escrita sin componente gráfico.",
+      "texto": "Para lectores de historieta que quieren probar autores y estilos sin comprometerse con una serie larga. La revista reúne relatos dibujados del panorama nacional e internacional, variados en tono y estilo. Son 256 páginas de géneros y sensibilidades distintas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 256 páginas de Revista novela gráfica 2 están disponibles en tapa blanda, dentro de la edición publicada por Novela Gráfica. Este formato físico permite recorrer sus páginas y volver a ellas sin depender de un dispositivo electrónico, una diferencia práctica para quien consulta publicaciones gráficas.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como caleidoscopio: cada relato cambia de género, aventura y sensación. La selección de primera línea muestra por qué la historieta vive uno de sus mejores momentos. Se lee por piezas sueltas, no como una sola historia continua.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As Old as Time nº 01: 1 (Disney Manga) y Revista novela gráfica 2 pertenecen al ámbito de la narrativa gráfica y comparten la firma de Varios autores. El primero se identifica expresamente como manga vinculado a Disney, mientras que el segundo se presenta como revista de novela gráfica, sin esa identificación temática.",
+      "texto": "Manga issho n? 07 es antología de manga europea con talento internacional en más de 300 páginas. Revista novela gráfica 2 mezcla panorama nacional e internacional en relatos de tonos variados. Cambia la tradición gráfica de partida y el tipo de autoría.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387920753"
+        "isbn-9791388100796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "722fb27197b63696",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "320b98737792af27",
+  "origen": "meta-web"
 }

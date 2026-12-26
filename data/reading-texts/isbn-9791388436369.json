@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Paz protagoniza Las aventuras de Pablo Paz dentro de GINKGO. Ana Francisco firma una narrativa juvenil de 182 páginas.",
+      "texto": "De 10 a 16 años, Las aventuras de Pablo Paz ofrece una historia de crecimiento personal marcada por la amistad y la familia. Ana Francisco sigue al protagonista desde su nacimiento hasta los veinte años. Las travesuras, las actividades escolares y los viajes por Tenerife y La Palma muestran distintas etapas de su formación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú publica Las aventuras de Pablo Paz (GINKGO) en Tapa blanda. 182 páginas componen la única edición recogida.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja recomendada de Las aventuras de Pablo Paz comprende de los 10 a los 16 años. El relato aborda experiencias familiares, amistades y actividades deportivas, musicales y escolares mediante humor y ternura. Su recorrido hasta la edad adulta se centra en el aprendizaje personal y en los vínculos afectivos, sin describir conflictos especialmente duros.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El crecimiento de Pablo Paz se presenta mediante episodios familiares, travesuras con amigos y experiencias escolares. Tenerife y La Palma proporcionan los principales escenarios, ampliados por visitas a otras islas y ciudades europeas. La narración utiliza situaciones cotidianas para mostrar cómo se construyen las relaciones personales desde la infancia hasta la juventud.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gasolina en las venas (Alandar) comparte impulso juvenil con Las aventuras de Pablo Paz (GINKGO). Ana Francisco centra el título en Pablo Paz y Arturo Padilla y Jordi Sierra i Fabra firman Gasolina en las venas.",
+      "texto": "Good Rebels y Las aventuras de Pablo Paz presentan jóvenes cuyas experiencias deportivas y familiares influyen en su desarrollo. Good Rebels sigue a Rona, una estudiante con aspiraciones en el skateboarding; Pablo Paz combina actividades escolares, musicales y deportivas con viajes por Tenerife y La Palma. La segunda concede mayor importancia a la evolución personal a lo largo de distintas edades.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414073452"
+        "isbn-9786073876773"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05675cc042aebbfc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a0c567a10eadd497",
+  "origen": "copilot-web"
 }

@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a quienes estudian o trabajan en Administración y Dirección de Empresas y necesitan álgebra lineal y sistemas dinámicos. La obra de Alberto Augusto Álvarez López reúne esos contenidos en un volumen de 504 páginas publicado por Editorial Sanz y Torres.",
+      "texto": "Estudiantes a distancia del Grado en ADE —en especial de Matemáticas para la Empresa II en la UNED— tienen aquí un manual de 504 páginas. Alberto Augusto Álvarez López ordena herramientas de cálculo matricial y dinámica para el segundo cuatrimestre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 504 páginas en castellano y ISBN 9788410409750, la única opción registrada es la tapa blanda de Editorial Sanz y Torres, S.l. Su fecha de publicación editorial es el 23 de noviembre de 2026 y no incorpora tapa dura, Kindle ni audiolibro. Quien busque una edición de consulta matemática de gran volumen deberá contar con este único soporte físico.",
+      "modulo": "esta_edicion",
+      "texto": "Editorial Sanz y Torres edita este manual de 504 páginas en tapa blanda con 1410 g de peso. Articula cinco capítulos en catorce lecciones y un apéndice introductorio sobre números complejos para el Grado en ADE.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Cubre matrices, determinantes, autovectores, formas cuadráticas, ecuaciones en diferencias finitas y diferenciales, con apoyo previo de bachillerato y cálculo inicial. Sirve para consolidar temario universitario en régimen autónomo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual práctico para la implantación de VERI *FACTU y los SIF atiende a cumplimiento fiscal y normativo, sin formalización algebraica ni dinámica. IA para CEOs sin tiempo ofrece síntesis directiva, mientras este texto exige base matemática previa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388422171",
+        "isbn-9788410315594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9765da47215373a4",
+  "fuente_hash": "b35b11ce824ea623",
   "origen": "gemini-web"
 }

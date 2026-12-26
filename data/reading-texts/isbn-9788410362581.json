@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Vamos, dinopoderes! presenta a Spidey y su superequipo en un cuento infantil de aventuras. La referencia a los dinopoderes distingue esta misión dentro de la serie de Marvel.",
+      "texto": "Atrae a niños desde los 3 años que mezclan superhéroes y dinosaurios. Spidey, Spin y Fantasma visitan la casa del árbol Dinotelaraña de Reptil antes de transformarse.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Disney ofrece ¡Vamos, dinopoderes!: Cuento en tapa dura y en Kindle. El impreso en castellano tiene 24 páginas protagonizadas por Spidey y su superequipo, así que la decisión es entre ese cuento físico breve y su versión digital.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 3 años, 24 páginas en tapa dura o Kindle cuentan una sola amenaza en el bosque. El Duende Verde llega en robot contra quienes disfrutan la naturaleza, sin alargar el cuento.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. La hora del Doctor Doom: Cuento (Marvel. Los Vengadores) plantea otra misión infantil con superhéroes de Marvel. Frente a los dinopoderes de Spidey, aquel título centra el conflicto en Doctor Doom.",
+      "texto": "Spidey y su superequipo. Misión con Fantasma: Cuento parte de bolas de minigolf desaparecidas y añade cuestionario. Spidey y su superequipo. Misión contra Rhino: Cuento vuelve a Nueva York; este se va al bosque.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362666"
+        "isbn-9788410362475",
+        "isbn-9788410362499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe8e7439567934fb",
+  "encargo": 2,
+  "fuente_hash": "d6a2a0eb4b83d7e0",
   "origen": "meta-web"
 }

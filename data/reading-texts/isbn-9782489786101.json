@@ -1,35 +1,34 @@
 {
   "id": "isbn-9782489786101",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vuelta al mundo de los estadios ocupa el número 10 de Enganchados al fútbol en 94 páginas. Nexus Édition lo incluye en tiempo libre y arte y diseño, con los estadios como centro declarado.",
+      "texto": "De 9 a 99 años, para quienes curiosean recintos deportivos y récords de asistencia. Décima entrega de Nexus Édition, con 35 fichas de Wembley a La Bombonera y siete páginas finales de pasatiempos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enganchados al fútbol: El palmarés del fútbol: 11 reúne grandes ganadores desde el primer Mundial de 1930. Enganchados al fútbol: La vuelta al mundo de los estadios: 10 cambia los campeones por los estadios del mundo.",
+      "texto": "A diferencia de Enganchados al fútbol: El palmarés del fútbol, centrada en campeones históricos, este volumen recorre cubiertas, aforos y apodos de sedes. Comparte el formato ágil con Enganchados al fútbol: Sénior, pero cambia los entresijos del negocio por la geografía de las gradas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9782489786095",
         "isbn-9782489786088",
         "isbn-9782489786118",
-        "isbn-9782489786033",
-        "isbn-9782489786040"
+        "isbn-9782489786019",
+        "isbn-9782489786064",
+        "isbn-9782489786095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2db754c69157e7bb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9e7e76cbe8b18ec6",
+  "origen": "gemini-web"
 }

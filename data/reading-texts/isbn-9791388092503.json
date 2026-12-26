@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee historia y ensayo y quiere un volumen breve de Svetlana Alexievich como Una solitaria voz humana (Láurea). No encaja con quien busca novela de ficción o manual técnico, porque la editorial la incluye en historia y ensayo.",
+      "texto": "Lectores de Svetlana Alexievich que quieren una entrada breve tienen 192 páginas con dos fragmentos representativos. Proceden de La guerra no tiene rostro de mujer y de Voces de Chernóbil, construidos con testimonios orales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Una solitaria voz humana (Láurea) está en Tapa dura, con 192 páginas, formato que protege mejor el ejemplar de Debate para relectura y regalo. Kindle ofrece el mismo texto de 192 páginas en el móvil con tipografía ajustable. Ambos están entre los formatos disponibles de la ficha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Personas anónimas cuentan acontecimientos concretos y, a la vez, dejan ver algo inmutable del ser humano. El enfoque desplaza la historia hacia lo íntimo, donde el dolor solo se comprende desde la experiencia vivida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Voces de Chernóbil: Crónica del futuro (Historia), de Svetlana Alexievich, Una solitaria voz humana (Láurea) coincide en autoría, Svetlana Alexievich, y en el tema de testimonios ligados a la historia reciente, aunque este libro tiene 192 páginas en tapa dura. Con Voces de Chernóbil (edición especial): Crónica del futuro (Best Seller | Ediciones Conmemorativas), de Svetlana Alexievich comparte autora y tono de crónica y se diferencia en extensión y presentación.",
+      "texto": "Voces de Chernóbil desarrolla por extenso a supervivientes silenciados por su gobierno tras el desastre. Crónicas argelinas reúne artículos de Albert Camus sobre Argelia; aquí dos fragmentos corales resumen el método de Alexievich.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466387590",
-        "isbn-9791388387937"
+        "isbn-9788466355575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0109d3cd1d8976b4",
+  "encargo": 2,
+  "fuente_hash": "714b4c6dac12c4a0",
   "origen": "meta-web"
 }

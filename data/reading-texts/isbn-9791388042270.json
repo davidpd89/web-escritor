@@ -4,53 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro maldito se dirige a lectores juveniles que buscan suspense, secuestros y amenazas ligadas a una repetición temporal. La desaparición de un adolescente, el peligro de muerte y las ilustraciones inquietantes pueden resultar intensos para lectores sensibles; no es una aventura de tono ligero.",
+      "texto": "Conviene a lectores jóvenes de thriller por entregas que aceptan leer un capítulo al día. Nael queda atrapado en día repetido tras hallar cuaderno de Leo, secuestrado un año antes.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El 1 de diciembre, cuaderno de Leo secuestrado un año antes vincula a Nael con día que se repite sin salida. Cada repetición sirve para descubrir quién es Leo, salvar su vida o morir, con advertencia de no seguir hasta mañana.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Duomo Ediciones publica El libro maldito, de Franck Thilliez, en tapa blanda y castellano, con 388 páginas. Su rasgo distintivo son los 24 capítulos sellados que el lector debe abrir durante una cuenta atrás, acompañados por ilustraciones de Thomas Gilbert que forman parte de la presentación del suspense.",
+      "texto": "Veinticuatro capítulos sellados obligan a abrir uno al día en cuenta atrás, en tapa blanda de 388 páginas. Ilustraciones de Thomas Gilbert y traducción de Paula Parra Cotelo refuerzan ese juego físico de espera y amenaza.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "edicion",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para El libro maldito y contiene 388 páginas con 24 capítulos sellados para abrir de manera sucesiva. La manipulación de esos cierres forma parte de la experiencia física del libro, que también incorpora ilustraciones de Thomas Gilbert vinculadas a la atmósfera de la historia.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El manuscrito (Thriller) el maestro del thriller europeo comparte con El libro maldito la autoría de Franck Thilliez y su vinculación con el thriller. La diferencia documentada está en la propuesta de El libro maldito: una historia juvenil de repetición temporal, organizada en 24 capítulos sellados y acompañada de ilustraciones.",
+      "texto": "25 días hasta Navidad también usa adviento como thriller por días, sin cuaderno hallado el 1 de diciembre ni día que se repite. El manuscrito (Thriller) el maestro del thriller europeo se desplaza a público adulto, lejos de 24 capítulos sellados juveniles.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788427055063",
         "isbn-9791387788162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd93d3507c12af67",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0191dbfa6d7076cd",
+  "origen": "meta-web"
 }

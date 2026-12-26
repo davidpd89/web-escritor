@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Gallardo firma esta obra de narrativa contemporánea con la etiqueta Matchstories en el título y 272 páginas publicadas por Ediciones Martínez Roca. Su publicación el 2026-10-07 la sitúa dentro del catálogo actual en castellano.",
+      "texto": "Lo que no era ruido interesa a lectores de novelas familiares centradas en el duelo, la culpa y las relaciones rotas. Amalia regresa a Alicante después de conocer el accidente que ha dejado en coma a su hermana Laura. El viaje la enfrenta a la muerte de su madre y a una traición sentimental que lleva cinco años intentando dejar atrás.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo reúne dos opciones para este título de Javier Gallardo: Tapa blanda, con 272 páginas en Ediciones Martínez Roca, y Kindle. La elección entre ambas queda acotada a la edición impresa de 272 páginas o al archivo digital.",
+      "modulo": "encaje_documentado",
+      "texto": "El coma de Laura obliga a Amalia a regresar a la ciudad donde sufrió dos pérdidas decisivas. La muerte de su madre y la ruptura con su hermana condicionan una historia sobre el resentimiento y la identidad personal. La novela utiliza una crisis familiar presente para revisar decisiones antiguas y plantear la dificultad de perdonar.",
       "evidencias": [
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tesoro oculto y Lo que no era ruido presentan personajes cuya estabilidad se rompe tras una pérdida afectiva. Louise debe afrontar la muerte del gato con el que convivió diecisiete años, mientras Amalia regresa a Alicante por el accidente de su hermana. La novela de Javier Gallardo añade una traición familiar y un duelo materno todavía sin resolver.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387605728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fb337389de221c1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "fc29bd029839664d",
+  "origen": "copilot-web"
 }

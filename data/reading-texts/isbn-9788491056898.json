@@ -4,45 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cartas estoicas de Lúcio Aneu Séneca ocupan 328 páginas en Penguin Clásicos. La lectura conviene a quien busca filosofía en forma epistolar, no un ensayo breve sobre un solo tema.",
+      "texto": "Interesa a lectores que quieren una selección amplia de cartas a Lucilio sin ir a la edición íntegra. Son 328 páginas de meditaciones sobre tiempo, naturaleza del mundo y adversidad, escritas en crisis política y personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Clásicos presenta Cartas de un estoico, de Lúcio Aneu Séneca, como libro de bolsillo de 328 páginas. Kindle figura como alternativa digital a esa tapa blanda en castellano. La edición se publicó el 13 de febrero de 2025.",
+      "modulo": "esta_edicion",
+      "texto": "Libro de bolsillo de Penguin Clásicos con selección e introducción de Rafael Narbona. Su criterio se centra en los aspectos más perdurables del filósofo, así que la edición orienta la lectura antes de entrar en las cartas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Paso del tiempo, naturaleza del mundo y consejos para una vida serena se alternan en forma epistolar. La adversidad no se trata como tema abstracto: aparece ligada al momento de crisis en que Séneca escribe a Lucilio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sobre la felicidad: Ediciones icónicas comparte autor, Lúcio Aneu Séneca, pero concentra su título en la felicidad. Cartas de un estoico adopta en cambio la forma de cartas y alcanza 328 páginas.",
+      "texto": "Sobre la felicidad reúne tratados y cartas sobre placer, virtud e ideal del sabio. Cartas de un estoico se queda en la correspondencia seleccionada por Rafael Narbona, con más peso del tiempo y la adversidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057444",
-        "isbn-9788410121478"
+        "isbn-9788491057444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1a6ac91987cd71a",
+  "encargo": 2,
+  "fuente_hash": "7508c44f0eaab086",
   "origen": "meta-web"
 }

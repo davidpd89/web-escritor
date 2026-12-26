@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "112 páginas reúnen Veinticuatro horas en la vida de una mujer (Pocket), de Stefan Zweig, en Editorial Alma. La editorial lo incluye en clásicos y narrativa contemporánea, con publicación fechada el 2026-06-10.",
+      "texto": "La confesión de una dama británica interesa a lectores de novelas psicológicas sobre deseo, culpa y decisiones impulsivas. Durante una estancia en la Costa Azul, un escándalo sentimental la lleva a recordar un encuentro que alteró sus convicciones. Stefan Zweig concentra el conflicto en veinticuatro horas de pasión y compasión hacia un joven desesperado.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una mujer casada abandona inesperadamente a su marido y provoca un debate moral entre los huéspedes de un alojamiento de la Costa Azul. Otra mujer responde contando un episodio íntimo de su juventud relacionado con un hombre dominado por la adicción. La narración contrapone el juicio social a la experiencia personal y examina los límites de la compasión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amok (Clásicos) y Carta de una desconocida (Clásicos) son alternativas de Stefan Zweig dentro de Clásicos. Esta opción se diferencia por presentarse como Pocket en Editorial Alma y por sus 112 páginas.",
+      "texto": "24 horas en la vida de una mujer presenta la misma historia de Stefan Zweig en otra edición, con el escándalo sentimental de una huésped como punto de partida. Veinticuatro horas en la vida de una mujer conserva el conflicto entre pasión y juicio moral, centrado en una confesión retrospectiva. Esta versión incorpora traducción de Claudia Toda Castán e ilustraciones de Carmen Segovia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9791387833510",
-        "isbn-9791387833503",
-        "isbn-9788495359476"
+        "isbn-9788410155954",
+        "isbn-9788495359391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6be42ff441cf1e28",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6ce355ba8469bd9",
+  "origen": "copilot-web"
 }

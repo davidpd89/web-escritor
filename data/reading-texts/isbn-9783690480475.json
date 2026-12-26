@@ -1,30 +1,36 @@
 {
   "id": "isbn-9783690480475",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Damián Ledesma reúne 600 datos curiosos e historias reales pensados como regalo para un hombre que lo tiene todo. Su planteamiento de libro para el baño marca lecturas breves y sueltas.",
+      "texto": "Para regalar a un hombre adulto que lee a ratos cortos y disfruta contando datos después. Trae 600 entradas numeradas, cada una pensada para una sentada y cerrada con un remate seco.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "214 páginas en tapa blanda contienen los 600 datos curiosos anunciados por Damián Ledesma. Lucid Page Media publica esa edición en castellano el 18 de noviembre de 2026, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Emús combatidos en 1932, la guerra del Cerdo de 1859 y Thomas Crapper sirven como ejemplos del tono. Guerra, crímenes, dinero, animales, deporte y espacio se suceden con fechas y nombres comprobables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quiz de Navidad para resolver mientras haces caca comparte el baño como lugar de lectura y el humor adulto. Este libro cambia las preguntas por 600 historias reales breves, sin acertijos ni páginas de test.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388015748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eebfc2351be40c8f",
+  "encargo": 2,
+  "fuente_hash": "241a3b8535ee7901",
   "origen": "meta-web"
 }

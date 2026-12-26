@@ -4,40 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pequeño narval (Acaríciame y verás...) pone a un narval pequeño como protagonista en 12 páginas de cartón. La colección añade el tacto al reconocimiento de ese animal marino concreto. Resulta específico frente a un libro general del mar: aquí el centro es el narval y la caricia en la página.",
+      "texto": "La separación entre un pequeño narval y su padre ofrece a los niños una historia sobre seguridad y miedo. Interesa a lectores infantiles que comienzan a reconocer situaciones de pérdida de contacto con sus familiares. El entorno marino permite abordar esa experiencia mediante personajes animales y una situación cotidiana de exploración.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Acariciar las páginas mientras se sigue al pequeño narval es el gesto que anuncia Acaríciame y verás.... Las 12 páginas alternan mirar al narval y tocar la superficie que lo acompaña. En la repetición, se puede pedir que se acaricie la página donde aparece el narval antes de nombrarlo.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "12 páginas de cartón en tapa dura forman El pequeño narval (Acaríciame y verás...), de Susaeta Ediciones, con fecha del 2026-04-14. La edición en castellano es la única disponible y conserva el tacto como parte del libro. Sin tapa blanda ni digital, la caricia sobre las páginas del narval define el formato.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Mi amiga, la sirena (Acaríciame y verás...) comparte colección táctil, con una sirena frente al narval. ¡Cuidado con el dinosaurio! (Acaríciame y verás...) cambia el animal marino por un dinosaurio.",
+      "modulo": "como_se_utiliza",
+      "texto": "El paseo del narval con su padre permite comentar cómo se siente el pequeño cuando se aleja sin darse cuenta. Durante la lectura pueden señalarse los momentos de alegría y el cambio que provoca el susto. Las 12 páginas permiten seguir el episodio completo y conversar sobre la importancia de permanecer cerca de los adultos responsables.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi amiga, la sirena comparte la ambientación submarina y una situación inesperada que altera los juegos de sus personajes. ¡Cuidado con el dinosaurio! también introduce un susto, pero mediante un velocirraptor hambriento. El pequeño narval sitúa la tensión en la separación entre una cría y su padre.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370343033",
@@ -47,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a81569abdf32d7f2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d8422cb8ab9e2dfd",
+  "origen": "copilot-web"
 }

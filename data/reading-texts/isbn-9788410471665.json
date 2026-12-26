@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica de superhéroes que siguen a Robert Kirkman, Ryan Ottley y Cory Walker. No encaja con quien busca manual, poesía o novela sin viñetas, porque es un tomo de 672 páginas en tapa dura de Planeta Cómic.",
+      "texto": "Interesa a fans de Invencible desde 14 años que siguen recopilatorios de Robert Kirkman en orden. Cuarto tomo reúne Guerra Viltrumita en máximo apogeo, con Mark Grayson y aliados contra raza Viltrumita.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 672 páginas mantienen el bloque firme y soportan el peso para lectura en mesa. En Kindle, Invencible nº 04/06: 4 (Superhéroes) se lleva entero en el móvil y permite avanzar por capítulos sin cargar el tomo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 14 años por batalla catastrófica donde ningún planeta, héroe o especie está a salvo en 672 páginas. Aliados se vuelven enemigos y futuro de Mark Grayson cambia para siempre.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Recopila Invincible #71-96 y añade más de 50 páginas de bocetos, diseños y páginas originales comentadas. Guerra Viltrumita altera destino del universo y sirve de base a serie de animación de Prime Video.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Transformers (Edición Z deluxe) Libro 02, coincide en la participación de Ryan Ottley y en el formato de superhéroes, pero Invencible nº 04/06: 4 (Superhéroes) sigue la saga de Robert Kirkman. Frente a Void Rivals Vol 5 - Universo Transformers, del mismo Robert Kirkman, comparte autor y universo de ciencia ficción, aunque con reparto y serie distintos.",
+      "texto": "Transformers vol. 5 abre capítulo de guerra entre Autobots y Decepticons en Tierra dentro de Universo Energon. Invencible nº 04/06 escala conflicto a raza Viltrumita y destino de Mark Grayson.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387953997",
-        "isbn-9791388484056"
+        "isbn-9791387953850",
+        "isbn-9791387921774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3aaf69d41f421856",
+  "encargo": 2,
+  "fuente_hash": "61cc72424d2951f2",
   "origen": "meta-web"
 }

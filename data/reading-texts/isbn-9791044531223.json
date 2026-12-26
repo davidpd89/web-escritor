@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de corta edad y adultos que leen en voz alta antes de acostarse tienen en La niña de las estrellas: Canción de cuna y cuentos para dormir una propuesta de Alfonso Francés Villarroya. El título reúne canción de cuna y relatos breves pensados para la hora del sueño dentro del ámbito infantil.",
+      "texto": "Para niños y niñas de 3 a 7 años a quienes se les lee antes de dormir. Reúne cuentos breves nacidos de preguntas infantiles, con la luna de día, las Hormigas NONONO y una nana de cierre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y 34 páginas configuran la edición en castellano de La niña de las estrellas: Canción de cuna y cuentos para dormir publicada por Alfonso Francés. La ficha registra esta única encuadernación con fecha del 22 de noviembre de 2026.",
+      "modulo": "edad_y_formato",
+      "texto": "34 páginas en tapa dura bastan para relatos repetitivos y participativos. La franja de 3 a 7 años encaja con lectura familiar en voz alta y con música suave para la nana final.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "idioma",
+        "edad_recomendada",
         "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los cuentos de Mamiluna acompañan hacia autoestima, autenticidad y empatía en álbum ilustrado. Este volumen pone el acento en dormir, en la empatía ante la soledad y en inclusión e igualdad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388537691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cad7757d10fffa2",
-  "origen": "gemini-web"
+  "fuente_hash": "3d9cf87394d7eb4d",
+  "origen": "meta-web"
 }

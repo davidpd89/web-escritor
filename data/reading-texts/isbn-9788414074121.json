@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Desordenasaurio (Álbumes ilustrados), de Rachel Bright, encaja con lectores infantiles que disfrutan de los álbumes ilustrados con un protagonista animal. Con 32 páginas, se lee en poco tiempo y admite la lectura acompañada. No encaja con quien busca una historia larga para leer en solitario.",
+      "texto": "Con 3 años, un niño que desparrama juguetes se verá en el Desordenasaurio de la casa del árbol. Perder su osito entre montones convierte el desorden en un problema concreto y comprensible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien un álbum ilustrado de 32 páginas y que aguanta la relectura. La encuadernación rígida también lo hace cómodo para regalar. Quien busca llevarlo en el móvil o escucharlo no tiene aquí esa opción.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 3 años marcan la entrada a este álbum de 32 páginas ilustrado por Chris Chatterton. La historia de pintura salpicada y un osito extraviado se sigue en una sentada breve, con traducción de Raúl Vacas Polo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El koala que pudo (Álbumes ilustrados), de Rachel Bright, comparte autora y formato de álbum ilustrado, pero cambia el protagonista y el conflicto. Frente a Un león dentro (Álbumes ilustrados), de Rachel Bright, ocurre lo mismo: la misma autora y el mismo tipo de álbum, con otro animal como protagonista.",
+      "texto": "El koala que pudo pone a Kevin ante el miedo a bajar de su árbol; el Desordenasaurio, en cambio, se angustia dentro de su casa del árbol. Uno afronta el suelo, el otro aprende a ordenar lo que acumula.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414066836",
-        "isbn-9788414066829"
+        "isbn-9788414066836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a22ffe7604b2e8",
+  "encargo": 2,
+  "fuente_hash": "0442bba502d260a4",
   "origen": "meta-web"
 }

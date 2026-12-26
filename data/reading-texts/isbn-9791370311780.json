@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El paraíso de los solteros y el Tártaro de las doncellas (Clásicos de la literatura), de Herman Melville, reúne relatos en 112 páginas. Encaja con quien lee piezas breves de autores clásicos y prefiere terminar un texto en una sentada. Quien busque una novela larga, actual y con una sola trama continuada no encontrará ese recorrido.",
+      "texto": "El contraste entre un club masculino londinense y una fábrica de trabajadoras interesa a lectores de crítica social en forma de relato. Herman Melville organiza dos escenarios opuestos para examinar las diferencias de clase y género. La estructura permite comparar el ocio privilegiado de unos personajes con las condiciones laborales de otros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa dura de RBA Libros forman un volumen corto, firme para regalar y fácil de guardar junto a otros clásicos. Al ser el único formato disponible, la lectura queda en papel y no en móvil. Para llevarlo encima pesa más que un bolsillo fino, aunque su extensión sea breve.",
+      "modulo": "encaje_documentado",
+      "texto": "La primera parte presenta un espacio de comodidad reservado a hombres, mientras la segunda muestra la rutina opresiva de jóvenes empleadas en una fábrica. Melville utiliza esa oposición para revelar desigualdades que afectan tanto al trabajo como a la posición social. La lectura conjunta convierte ambos relatos en una crítica de los privilegios.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El otro Melville (Colección Clásicos de la Naturaleza) comparte autor, Herman Melville, y condición de clásico. La diferencia visible está en la colección que nombra cada título y en los temas que anuncian.",
+      "texto": "El otro Melville reúne distintos cuentos del autor y permite ampliar la lectura de su narrativa breve, mientras El paraíso de los solteros y el Tártaro de las doncellas concentra su crítica en dos escenarios contrapuestos. Los nuevos Bartleby también examina formas de resistencia y malestar social, pero parte de la figura de Bartleby.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399115901"
+        "isbn-9791399115901",
+        "isbn-9791399075762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c21107a4a2597d2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8efb79135f05ce33",
+  "origen": "copilot-web"
 }

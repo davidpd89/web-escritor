@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro II y 258 páginas sitúan a Luis Alberto Sanchez Serrano en una segunda entrega sobre santidad bajo fuego. El crisol de la mente y la soberanía moral marcan a quién busca ese planteamiento espiritual continuado.",
+      "texto": "Creyentes que continúan Santidad bajo fuego hallarán el Libro II, centrado en batallas cotidianas de la fe. Historias de hombres y mujeres reales sustituyen a modelos inaccesibles de santidad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Libro II forma parte del título de Luis Alberto Sanchez Serrano, publicado por Curator. Biografías y memorias y religión y espiritualidad son las dos adscripciones editoriales de sus 258 páginas.",
+      "texto": "Fatiga, incomprensión y certezas que tambalean ponen la fe como resistencia viva. El examen de cargas, afán de control y autosuficiencia se contrapone a la Gracia como refugio que transforma la prueba.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Místicos y santos del islam recoge vidas sufíes, con una esclava de Basora entregada a Dios. Benedicto XVI. El Papa de la razón reconstruye un pontificado, mientras este volumen acompaña la lucha interior del lector cristiano.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428576116",
+        "isbn-9788413055602"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: subtítulo: «subtítulo» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "6ac7150c45940652",
+  "encargo": 2,
+  "fuente_hash": "80b0884afd3b270f",
   "origen": "meta-web"
 }

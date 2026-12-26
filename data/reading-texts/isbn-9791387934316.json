@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Debra N. Mancoff firma un volumen de arte cuyo título, Los grandes artistas roban, plantea la apropiación entre creadores como eje. Con 224 páginas, se presenta como libro de arte y diseño, no como biografía de un solo artista.",
+      "texto": "Quien mira obras de Vincent van Gogh o Marcel Duchamp preguntándose de dónde salen encuentra rastreadas sus influencias. Debra N. Mancoff parte de una frase atribuida a Pablo Picasso sobre robar en la creación.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El robo creativo se examina frente a la copia y a la transmisión entre generaciones de artistas. Los impresionistas y temas de hace miles de años sirven para mostrar raíces pasadas en obras innovadoras.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa dura de Cinco Tintas componen Los grandes artistas roban (ARTE), de Debra N. Mancoff. Frente a una edición en tapa blanda o digital, aquí la compra se limita a ese volumen rígido de arte y diseño.",
+      "modulo": "lecturas_afines",
+      "texto": "Breve historia del arte, de Susie Hodge, recorre movimientos occidentales desde la prehistoria hasta hoy. Cómo vivir una vida con arte, de Katy Hessel, propone 366 inspiraciones para el día a día frente a este análisis de influencias.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416965021",
+        "isbn-9791388324239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff893a0717e6f13a",
-  "origen": "meta-web"
+  "fuente_hash": "c13a90e5bafc76fa",
+  "origen": "meta-web",
+  "encargo": 2
 }

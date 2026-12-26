@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Montes firma De puño, letra y corazón con 136 páginas en castellano que la editorial asocia a novela juvenil. Conviene a quienes buscan un poemario breve con ese marco editorial.",
+      "texto": "A partir de 16 años, lectores de poesía amorosa breve tienen 136 páginas de Ana Montes. El recorrido pasa del hogar compartido al deseo y cierra en Habito, con la reconstrucción tras la pérdida.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero CoolBooks publica De puño, letra y corazón en Tapa blanda, con 136 páginas y fecha del 2026-10-01. Al no figurar otros formatos en la ficha, la elección se reduce a ese ejemplar en Tapa blanda.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación es a partir de 16 años por el deseo, la pérdida y la ausencia que recorren los poemas. Anhelo, memoria, miedo y esperanza aparecen con voz cercana y emocional, sin trama que los suavice.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El amor se ordena como hogar compartido, cuerpo que arde y vuelta hacia uno mismo tras perder. La idea final desplaza el hogar de una persona a la propia voz descubierta al aprenderse a habitar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con Con todo tu corazón: Una oda al amor: 334 (ITES), de Ana Fernández Marín, De puño, letra y corazón comparte el eje afectivo, pero mantiene una extensión de 136 páginas bajo Platero CoolBooks. Frente a Después del corazón, de Ramón, la cercanía temática convive con una ejecución distinta en verso.",
+      "texto": "La calma del volcán también es poemario de deseo, ausencia y huella de lo que no pudo ser. El nombre de una isla viaja hacia un sueño insular; Ana Montes ordena el amor en tres movimientos.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387951665",
-        "isbn-9791388391095"
+        "isbn-9786287832510",
+        "isbn-9788480174831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbd15b9263d2193b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "666fff0801165964",
+  "origen": "meta-web"
 }

@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía contada mediante viñetas y del manga publicado por entregas. Responde menos a los intereses de quienes prefieren novelas en prosa o historias de carácter realista.",
+      "texto": "Lectores del primer As Old as Time cierran la adaptación manga de La Bella y la Bestia. Bella descubre que su madre maldijo a la Bestia y ambos unen fuerzas ante el misterio familiar.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 212 páginas y permite seguir la narración gráfica en papel. Es una edición manejable para transportar durante los desplazamientos o incorporar a una colección de manga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es de 8 años para un misterio oscuro sobre familias y una maldición. Hay quienes impiden encontrar respuestas, pero el conflicto se plantea como aventura de cuento reinventado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El giro de Un giro inesperado convierte a la madre de Bella en la hechicera de la maldición. Este tomo 2 concluye ese primer volumen con más descubrimientos en el camino.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte colección y autoría con As Old as Time nº 02: 2 (Disney Manga). La diferencia entre ambos volúmenes está en su numeración, que permite distinguir el comienzo de la colección de la entrega posterior.",
+      "texto": "As Old as Time nº 01: 1 (Disney Manga) plantea qué habría pasado si la madre de Bella maldijo a la Bestia. Este segundo tomo resuelve ese misterio familiar y cierra la adaptación.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "929c79ec69179729",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f0b9a12447bea199",
+  "origen": "meta-web"
 }

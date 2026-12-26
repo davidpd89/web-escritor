@@ -4,54 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores a partir de 4 años que escuchan el cuento de Juan, la habichuela y el gigante. No encaja con quien busca una novela larga, porque tiene 32 páginas y es un álbum ilustrado.",
+      "texto": "A partir de 4 años, Juan y la habichuela mágica ofrece a los pequeños lectores una versión humorística del cuento tradicional. Roald Dahl transforma el intercambio de una vaca por una semilla en una aventura con una planta gigantesca y un ogro hambriento. La narración en verso incorpora un desenlace que altera las expectativas del relato conocido.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Juan y la habichuela mágica está recomendado a partir de 4 años, edad de lectura compartida y álbum ilustrado. Tiene 32 páginas en tapa dura de Alfaguara, extensión breve para contarlo de una sentada y volver a mirarlo. No es un libro de capítulos para lectores que ya leen solos novelas largas.",
+      "texto": "Desde los 4 años, las 32 páginas de Juan y la habichuela mágica permiten compartir una historia breve con ilustraciones. Roald Dahl recupera el cuento tradicional mediante versos humorísticos y un desenlace inesperado. La planta gigantesca, el tesoro y el gigante hambriento aportan elementos visuales que acompañan la narración y facilitan seguirla durante una lectura en voz alta.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Juan y la habichuela mágica, de Roald Dahl, consta en tapa dura y Kindle en Alfaguara, con 32 páginas y edad recomendada a partir de 4 años. La tapa dura se sostiene como álbum ilustrado para mirar en compañía, señalar dibujos y releer en casa. El Kindle permite llevarlo en el móvil en viajes o esperas, aunque se pierde el manejo compartido del álbum en papel.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La terrible señorita Trunchbull y otros relatos de maldades y villanos, de Roald Dahl, por compartir autor. Se diferencia porque este título se centra en Juan y la habichuela mágica y aquel anuncia relatos de villanos.",
+      "texto": "La terrible señorita Trunchbull y otros relatos de maldades y villanos comparte con Juan y la habichuela mágica el humor asociado a personajes amenazantes. El álbum de Roald Dahl recupera un cuento tradicional y modifica su desenlace mediante una narración en verso. ¿Dónde está Matilda? también utiliza personajes del universo de Dahl, pero propone búsquedas visuales en lugar de seguir una historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791388277719",
         "isbn-9791388277771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "143f1ae7eaeaf82a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "85070bd29dca7c74",
+  "origen": "copilot-web"
 }

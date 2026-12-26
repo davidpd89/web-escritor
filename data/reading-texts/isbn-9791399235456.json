@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan historias breves y sienten curiosidad por los libros y las bibliotecas. Sus 50 páginas se ajustan a quienes prefieren lecturas de corta extensión frente a novelas infantiles más largas.",
+      "texto": "De 5 a 10 años, sirve a peques que combinan lectura inicial con enigmas verbales y razonamiento. Clara Belvane gira el cuaderno en torno a la hoja azul hallada por Olmo y la búsqueda de una biblioteca extraviada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 50 páginas en castellano, una extensión manejable para las manos de un lector infantil. La cubierta flexible y el reducido número de páginas facilitan su transporte entre casa y el colegio, así como su uso durante sesiones de lectura compartida.",
+      "modulo": "como_se_utiliza",
+      "texto": "Articula 44 retos de letras, sílabas, rimas, laberintos y cálculo básico con soluciones al cierre. Permite lectura guiada en voz alta por un adulto para quienes aún no leen con soltura.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 50 páginas en rústica —21.59 × 0.3 × 27.94 cm y 181 g—, encaja en la franja de 5 a 10 años como cuaderno de trabajo. Editorial Dcerca publica esta entrega de La aldea de pradoverde con ejercicios propios.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "idioma",
+        "edad_recomendada",
+        "saga_amazon",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y personaje titular con La aldea de pradoverde: Mr Peppers y el puente de la amistad, también de Clara Belvane. Los títulos distinguen sus respectivos motivos narrativos: una biblioteca perdida en este libro y un puente asociado a la amistad en el otro.",
+      "texto": "La aldea de pradoverde: Mr Peppers y el puente de la amistad conserva universo y mecánica de cuaderno, pero centra el reto en reparar un paso vecinal. Aquí el recorrido prioriza palabras y pistas para recuperar libros.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "142ea7f7a6ed825e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f74319bc106d4fa",
+  "origen": "gemini-web"
 }

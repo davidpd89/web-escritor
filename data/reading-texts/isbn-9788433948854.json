@@ -1,50 +1,39 @@
 {
   "id": "isbn-9788433948854",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca muere es el título de poesía de Miriam Reyes, con 72 páginas en castellano. La Bella Varsovia lo publica y lo clasifica en poesía. Su brevedad lo deja como un volumen poético corto, centrado en ese enunciado del título.",
+      "texto": "Para lectores de poesía actual que aceptan un poema río que se retuerce en meandros. Miriam Reyes acude a María Moliner para llamar a las cosas por su significado, en un libro de 72 páginas sobre no poder plantar raíces.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nunca muere, de Miriam Reyes, tiene edición impresa en tapa blanda y versión Kindle. La impresa de La Bella Varsovia suma 72 páginas en castellano, con ISBN 9788433948854 y fecha 2026-09-09. Es un volumen breve de poesía en ambos casos; no hay audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa es no poder plantar raíces y tener que seguir juntas por territorios liminares. El conflicto se mueve entre consciente e inconsciente, con defensa, disociación y silenciamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amarilis, de Natalia Litvinova, y Amarilla, de Marta Sanz, son títulos poéticos breves en su enunciado, como Nunca muere. El libro de Miriam Reyes se distingue por poner la negación de la muerte en el título.",
+      "texto": "Grietas de cristal entrelaza poesía y breves narraciones para entrar en territorios íntimos. La lógica del aire parte de reconocer las propias heridas para aprender a volar, un gesto más declarativo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433946782",
-        "isbn-9788433947727"
+        "isbn-9791399099140",
+        "isbn-9788410212800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93904bf5d52c810e",
+  "encargo": 2,
+  "fuente_hash": "976e9778b9a12ece",
   "origen": "meta-web"
 }

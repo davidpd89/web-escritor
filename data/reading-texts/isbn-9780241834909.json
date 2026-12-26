@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pestañas, lengüetas y texturas convierten este título de DK en un primer acercamiento manipulativo a los dinosaurios, pensado para primeros lectores y acompañamiento en voz alta. Su clasificación en Infantil y juvenil > Edad sin indicar > Animales y mascotas apunta a un uso lúdico sin tramos de edad cerrados.",
+      "texto": "De 0 a 3 años, para pequeños amantes de dinosaurios que tocan y tiran de mecanismos. DK llena 24 páginas de pestañas, lengüetas, texturas y textos rimados. Cada página trae elemento interactivo distinto para explorar.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cartón y 24 páginas sostienen la manipulación directa de los mecanismos integrados en cada escena. Funciona levantando solapas y palpando relieves como actividad breve antes que como lectura extensa.",
+      "texto": "Mirar, tirar, levantar, deslizar, buscar y tocar ordenan el juego página a página. Textos rimados invitan a participar mientras manos prueban pestañas y lengüetas. La sorpresa mecánica sostiene curiosidad y aprendizaje temprano.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Bichos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos), de DK replica exactamente la mecánica táctil y el formato de cartón, pero cambia el repertorio zoológico hacia los insectos. Sin coincidir en el soporte físico, El libro de los juegos: 1.000 ideas para divertirse sin pantallas. Con tableros de juego incluidos (Hobbies), de DK propone dinámicas y tableros para grupos en vez de un libro-objeto de 24 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "El tramo de 0 a 3 años encaja con libro de cartón y tapa dura breve. Veinticuatro páginas concentran mecanismos sin exigir atención larga seguida. Ilustraciones llamativas y rimas ayudan a volver a cada sorpresa.",
       "evidencias": [
-        "afines_catalogo",
-        "genero_amazon",
-        "autores",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bichos: El libro usa misma colección de pestañas y texturas para amantes de naturaleza. ¡Pop-Up sorpresa! - Ice Age La edad de hielo esconde sorpresa en cada solapa prehistórica. Dinos se queda en dinosaurios y mecanismos para tocar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241834916",
-        "isbn-9780241818985"
+        "isbn-9780241859049",
+        "isbn-9780241856987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da8fa7e0fa296f75",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "fd763d90ffde7438",
+  "origen": "meta-web"
 }

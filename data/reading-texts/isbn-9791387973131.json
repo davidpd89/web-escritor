@@ -4,45 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva Mayro firma Cicatrices, incluida en romance, narrativa contemporánea y novela juvenil por Montena. Quien busca romance juvenil de Eva Mayro tiene 448 páginas en castellano, una extensión amplia para ese cruce. La fecha de publicación es 2026-10-01.",
+      "texto": "16 años, para lectoras de romance con espías donde la protagonista miente por oficio. Brooke Crowley sirve cafés en Ashmoor mientras trabaja como agente entrenada para el SEDS.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena ofrece Cicatrices, de Eva Mayro, en tapa blanda con 448 páginas y también en Kindle. La edición impresa en castellano lleva fecha 2026-10-01 y se identifica con el ISBN 9791387973131. No figura audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "16 años y contenido de violencia, deseo y amenaza de desaparición marcan su lectura. El Káiser quiere doblegar y quebrar a Brooke, y fallar se plantea como matar o morir.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Travis Holmgren, jefe de grupo, y Nickolas, amigo de infancia, tiran de Brooke en direcciones distintas cuando su tapadera se rompe. Debe elegir entre proteger a quienes ama o cumplir el deber jurado.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Primera edición limitada con cantos pintados, 448 páginas en tapa blanda, Kindle y audiolibro. Es un lanzamiento de Montena orientado a quien colecciona romance juvenil con objeto cuidado.",
+      "evidencias": [
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marfil (Enfrentados 1), de Mercedes Ron, se identifica con Enfrentados 1 entre paréntesis. Cicatrices, de Eva Mayro, se presenta con un título de una sola palabra y sin número de serie en el título.",
+      "texto": "Rojo sangre cierra la serie Mindf*ck en su quinta entrega, así que llega con recorrido previo. Escapar contigo es segunda parte de Sparrow Falls con misterio y romance; Cicatrices arranca con tapadera rota.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388222078"
+        "isbn-9791387810580",
+        "isbn-9788408322955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f39d11e0678d2e6",
+  "encargo": 2,
+  "fuente_hash": "f579565f2a84df3c",
   "origen": "meta-web"
 }

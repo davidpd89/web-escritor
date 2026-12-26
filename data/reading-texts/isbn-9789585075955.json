@@ -1,29 +1,30 @@
 {
   "id": "isbn-9789585075955",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edward Jhohan Marin Garcia, Néstor Fabio Montoya y José Neftalí Torres Marín aplican Python a la ciencia y la ingeniería. Quien estudia o trabaja con simulaciones y proyectos encuentra ese uso anunciado desde el título.",
+      "texto": "Aprender a utilizar Python en problemas científicos y de ingeniería es el objetivo de este manual universitario. Se dirige a estudiantes, investigadores y profesionales que necesitan realizar cálculos, construir simulaciones o representar fenómenos físicos. Sus 374 páginas combinan explicaciones del lenguaje con aplicaciones matemáticas y proyectos orientados a resolver problemas concretos.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "374 páginas en tapa blanda desarrollan la teoría, las simulaciones y los proyectos de Python para ciencia e ingeniería. Programa Editorial Universidad del Valle publica esa edición en castellano el 23 de noviembre de 2026, sin Kindle entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial con Python también enseña programación mediante aplicaciones prácticas, pero se especializa en aprendizaje automático y redes de aprendizaje profundo. Python aplicado a la ciencia y la ingeniería utiliza el lenguaje para modelizar fenómenos físicos, realizar simulaciones y procesar datos. Su orientación resulta más transversal para disciplinas científicas y técnicas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426742803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cb602e7897b2757",
-  "origen": "meta-web"
+  "fuente_hash": "b569eee21f6b5d94",
+  "origen": "copilot-web"
 }

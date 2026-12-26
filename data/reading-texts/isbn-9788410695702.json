@@ -1,42 +1,49 @@
 {
   "id": "isbn-9788410695702",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en el bosque y en las propuestas de lectura que incorporan la escucha, tal como indica su título. Sus 10 páginas permiten plantear sesiones breves de lectura compartida, frente a las narraciones infantiles de mayor extensión.",
+      "texto": "Bebés y pequeños desde 2 años tirarán lengüetas para escuchar al búho, el zorro y el ciervo del bosque. El cartón ilustrado con sonidos y 10 páginas aguanta manipulación repetida.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Tirar de cada lengüeta activa el sonido del animal del bosque que espera en la página. Búho, zorro y ciervo se reconocen por imagen y oído, sin necesidad de seguir un cuento.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 10 páginas en castellano. La rigidez de la cubierta proporciona protección durante la manipulación frecuente del libro y su reducida extensión permite completar la lectura en una sesión breve.",
+      "modulo": "edad_y_formato",
+      "texto": "Veinte por veinte centímetros, cartón y 10 páginas encajan desde 2 años en manos que tiran y sueltan. El tamaño grande deja ver bien búho, zorro y ciervo mientras suena cada lengüeta.",
       "evidencias": [
-        "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Atlas de animales con solapas (Atlas con solapas) y Atlas del mundo (Atlas con sonidos), ambos de Equipo Todolibro. El primero se centra en los animales mediante solapas y el segundo aborda el mundo mediante sonidos, mientras que El bosque (Tira y escucha) delimita su temática al entorno forestal y vincula la manipulación con la escucha desde su título.",
+      "texto": "La granja hace tirar lengüetas para escuchar vaca, cerdo y oveja en cartón con sonidos. El bosque cambia corral por búho, zorro y ciervo, animales menos cotidianos para desde 2 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788410693111",
-        "isbn-9788410696402"
+        "isbn-9788410695696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00f42e31eef1e657",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b2edc6744f1c1910",
+  "origen": "meta-web"
 }

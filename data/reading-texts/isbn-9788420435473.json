@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte sitúa Sidi (Hispánica) en la novela histórica y las aventuras, con una extensión de 376 páginas publicada por Alfaguara el 18 de septiembre de 2019. Encaja con quien busca una lectura de ficción histórica extensa en tapa dura dentro de esta línea editorial, más que con quien prefiere formatos digitales o un relato breve.",
+      "texto": "Sidi ofrece una novela histórica centrada en la supervivencia de guerreros que combaten por dinero y lealtad. Arturo Pérez-Reverte retrata a un jefe sin patria ni rey, acompañado por hombres acostumbrados a la violencia de frontera. La narración concede importancia a la disciplina, el compañerismo y las decisiones morales de quienes viven de las armas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un grupo de jinetes profesionales afronta la guerra como medio de subsistencia, sin grandes aspiraciones de gloria. La dureza del combate convive con vínculos de fidelidad y gestos de compasión entre hombres habituados al peligro. El relato construye una figura legendaria a partir de necesidades materiales, decisiones prácticas y relaciones entre combatientes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte, esta edición de Alfaguara se presenta en tapa dura y suma 376 páginas en el catálogo. Con Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte comparte el sello de novela histórica y aventuras, aunque Sidi (Hispánica) mantiene una única edición impresa en tapa dura.",
+      "texto": "El capitán Blood comparte con Sidi el protagonismo de un hombre que reúne compañeros leales y afronta situaciones de violencia. En la primera novela, un médico acusado de traición termina esclavizado y organiza su huida. Sidi presenta a guerreros de frontera que combaten para subsistir, con especial atención a la disciplina, la fidelidad y las decisiones que impone una existencia marcada por la guerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466329194",
-        "isbn-9788490626603"
+        "isbn-9788435055703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3e8eaef29d165c4",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "14c4349324823995",
+  "origen": "copilot-web"
 }

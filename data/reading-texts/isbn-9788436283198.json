@@ -1,44 +1,37 @@
 {
   "id": "isbn-9788436283198",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes cursan estudios avanzados de morfología cuentan con Manual de morfología general (MÁSTER), un volumen de 203 páginas editado por Uned. Paolo Roseano estructura esta obra como material de formación centrada en la morfología general.",
+      "texto": "Manual de morfología general enseña los procesos de formación y modificación de palabras desde la lingüística comparada. Está pensado para estudiantes de filología y lingüística que necesiten una base teórica. Paolo Roseano examina flexión, derivación, composición y cambio morfológico sin limitarse a una lengua concreta.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tirada disponible de Manual de morfología general (MÁSTER) se limita a Tapa blanda en castellano, con 203 páginas bajo el sello Uned. No cuenta con edición Kindle ni con formato de audiolibro en la ficha.",
+      "modulo": "contenido_y_uso",
+      "texto": "Los capítulos del Manual de morfología general desarrollan los conceptos fundamentales de la estructura de las palabras. Incluyen flexión, derivación, composición y transformación histórica de las formas morfológicas. El enfoque comparativo permite estudiar estos mecanismos en distintas lenguas y comprender su función dentro del lenguaje humano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Anatomía humana I: Morfología general y Miembros superior e inferior, de Cristina Verástegui Escolano, José Fernández Vivero, la obra de Paolo Roseano deja fuera la anatomía corporal para centrarse en la morfología general. Tampoco coincide con Anónimos y lingüística forense: Manual esencial para la identificación de la autoría, de Mireia Hernández Esteban, ya que no orienta el temario hacia la identificación forense de autoría.",
+      "texto": "Anónimos y lingüística forense y Manual de morfología general estudian el lenguaje mediante el análisis de sus características. El primero utiliza las huellas lingüísticas para investigar la autoría de textos anónimos; el segundo explica los procesos de formación de palabras. Ambos requieren atención a la estructura lingüística, aunque responden a objetivos diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388377143",
         "isbn-9791388084164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f764f45a3f2aab4f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "29fe07e29334993a",
+  "origen": "copilot-web"
 }

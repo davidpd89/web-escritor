@@ -4,27 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ahora me toca a mí pone el turno propio en primer plano ya desde el título de Aureliana Carrera González. Son 236 páginas en castellano, con fecha editorial 2026-11-22. Quien se reconozca en esa frase, la de pasar a ocuparse de una misma o de uno mismo, encuentra aquí una lectura de extensión media.",
+      "texto": "Un diagnóstico de cáncer marca el testimonio de Aureliana Carrera González tras cuidar a otros. Se dirige a quien busca esperanza y autoconocimiento, sin esperar un manual médico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aureliana Carrera González lo ofrece en tapa blanda y Kindle, con 236 páginas impresas. No figura audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "El ciclo del agua usa ahogarse y renacer como imagen de transformación personal. Ahora me toca a mí entrelaza familia y recuerdos con Tarot, Lenormand, numerología y astrología.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413738611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7d6adf6a09eacb8",
+  "fuente_hash": "31eb08a784beac5c",
   "origen": "meta-web"
 }

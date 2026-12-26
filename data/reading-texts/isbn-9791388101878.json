@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para seguidores de Cómic y novela gráfica y Ciencia ficción que leen a Akira Toriyama y quieren el arco de androides. No es punto de entrada si no se conoce la serie, porque Dragon Ball Z Anime Androides nº 02: 2 (Manga Shonen) indica continuación.",
+      "texto": "Para lectores de Dragon Ball Z Anime Androides en el segundo tomo de tres. Goku sufre una enfermedad cardíaca viral luchando contra A-19 y abandona el campo de batalla, así que Vegeta aparece, se transforma en supersaiyano y toma el mando.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 176 páginas en la edición de Planeta Cómic. Ese tamaño se lee en una sentada y se guarda fácil con el resto de tomos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada de 9 años incluye a Vegeta destrozando a A-19 tras transformarse en supersaiyano. La enfermedad cardíaca viral de Goku lo retira del combate y añade preocupación, además de la violencia propia de las peleas contra androides.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Goku cae por la enfermedad, Vegeta derrota a A-19 y A-20 comprende el peligro. Su huida al laboratorio para activar a A-17 y A-18 convierte un duelo ganado en una amenaza mayor, justo el giro que deja el tomo abierto hacia el tercero.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Z Anime Androides nº 03: 3 (Manga Shonen) continúa directamente la trama de androides imparables del tomo 02. Dragon Ball Color Origen nº 2/8 (Manga Shonen) pertenece al mismo autor, Akira Toriyama, pero revisita el origen en color, no el arco de Z.",
+      "texto": "Dragon Ball Super arranca tras la batalla contra Bû y mira al sexto universo. Aquí el peligro es terrenal y mecánico: androides, laboratorio y un Goku fuera de combate.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103636",
-        "isbn-9788416889884"
+        "isbn-9788413410135",
+        "isbn-9788491460008",
+        "isbn-9788413410159",
+        "isbn-9788413415802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f07829beed4756f0",
+  "encargo": 2,
+  "fuente_hash": "a52a28dc9e720cda",
   "origen": "meta-web"
 }

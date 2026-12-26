@@ -1,45 +1,39 @@
 {
   "id": "isbn-9791388581007",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo quisiera ser poeta, de Noelia Pérez, se clasifica en teatro y también en arte y diseño. El deseo expresado en primera persona en el título marca el conflicto de partida de la pieza. Sus 136 páginas lo sitúan como volumen teatral breve de Uvedebe.",
+      "texto": "Las vidas de Sor Marcela de San Félix e Isabel de Saavedra inspiran esta obra teatral de Noelia Pérez. Interesa a lectores de teatro histórico centrado en figuras femeninas vinculadas al Siglo de Oro. La pieza fue estrenada en Alcalá de Henares en 2026 y distribuye diversos personajes entre tres intérpretes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Uvedebe edita Yo quisiera ser poeta en tapa blanda, con 136 páginas en castellano. Es el único formato recogido para la obra de Noelia Pérez.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El mosso, de Luis Miguel González Cruz, comparte editorial teatral y título breve centrado en una figura. Yo quisiera ser poeta, de Noelia Pérez, formula en cambio un deseo en primera persona.",
+      "modulo": "encaje_documentado",
+      "texto": "Yo quisiera ser poeta construye su propuesta escénica a partir de las trayectorias de Sor Marcela de San Félix e Isabel de Saavedra. El reparto incluye personajes como Lope de Vega, una tornera y un confesor, interpretados mediante desdoblamientos actorales. La estructura permite abordar esas vidas históricas desde distintas voces y posiciones dentro de la representación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de Bernarda Alba también presenta personajes femeninos dentro de un entorno condicionado por normas sociales, aunque desarrolla un drama rural de ficción. Yo quisiera ser poeta parte de figuras históricas relacionadas con el Siglo de Oro. Su representación utiliza tres actrices para interpretar varios personajes y reconstruir diferentes perspectivas sobre esas vidas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387644918"
+        "isbn-9788469833704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa3b078565cab877",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b09591d45245d87d",
+  "origen": "copilot-web"
 }

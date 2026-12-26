@@ -4,47 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recetas de memoria canaria se dirige a lectores adultos interesados en cocina canaria. La memoria, unida a las recetas, marca el planteamiento del título.",
+      "texto": "Cocineros interesados en la cocina canaria más allá de papas arrugadas, mojo y gofio encuentran cincuenta recetas históricas adaptadas. Proceden del cuaderno manuscrito de Josefa Martínez Feo, de Lanzarote, 1886-1962, bisabuela de la autora.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Recetas canarias ocupan 176 páginas fechadas el 2026-10-01 en Ediciones Remotas. Memoria canaria da título y criterio de selección a Recetas de memoria canaria.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de 176 páginas ofrece Ediciones Remotas para Recetas de memoria canaria. Solo consta ese impreso en castellano, sin Kindle registrado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Las Cazuelas hispalenses: Las Cazuelas hispalenses Recetas, ritos y geografías (Gastronomía y Salud), de Juan Antonio Molina, se centra en cazuelas hispalenses con ritos y geografías. Recetas de memoria canaria se centra en recetas vinculadas a la memoria canaria.",
+      "modulo": "contenido_y_uso",
+      "texto": "Alma Perdomo y el cocinero Rayco Arbelo Rodríguez seleccionaron y adaptaron esas recetas a ingredientes y técnicas del presente. Sirven para ejecutarlas en casa y rememorar sabores de otro tiempo, reunidas en un volumen de 176 páginas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cocina de maría pilar reúne recetas tradicionales caseras ligadas al regreso a casa, sin archivo familiar canario. Cocina japonesa familiar trae 60 recetas de Saori Ichihara; aquí mandan cincuenta manjares de una bisabuela lanzaroteña.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410286634"
+        "isbn-9791388183027",
+        "isbn-9788419483911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf9cb16a31d9938d",
+  "encargo": 2,
+  "fuente_hash": "311fe7685b9e35e7",
   "origen": "meta-web"
 }

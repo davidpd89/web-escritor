@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de filosofía interesados en cursos, conferencias y trabajos de Michel Foucault sobre Nietzsche. Quien busque una introducción breve encontrará un volumen de 432 páginas.",
+      "texto": "Nietzsche reúne cursos, conferencias y escritos de Michel Foucault para estudiar la influencia del filósofo alemán en su pensamiento. Interesa a lectores de filosofía contemporánea que quieran conocer sus primeras confrontaciones intelectuales. Los materiales muestran cómo Foucault abordó a un autor marginado por buena parte de la universidad francesa de posguerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en Siglo XXI de España Editores, con 432 páginas de cursos, conferencias y trabajos de Michel Foucault en torno a Nietzsche. Conviene leerlo apoyado, con marcadores para separar cada curso o conferencia y subrayar sin forzar el lomo. Llevarlo a clase es posible por la cubierta flexible, pero su grosor pide mochila y cuidado frente a un volumen breve de filosofía.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El rechazo académico a Nietzsche durante la posguerra sirve para examinar la formación intelectual de Michel Foucault. Los textos muestran su interés por un pensador asociado entonces al irracionalismo y al imperialismo alemán. El enfoque documental permite seguir una discusión filosófica que contribuyó a las posteriores rupturas intelectuales de Foucault.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Michel Foucault, con El orden del discurso (Contemporánea). Este volumen reúne cursos, conferencias y trabajos en torno a Nietzsche, un foco distinto del discurso que anuncia el otro título.",
+      "texto": "El orden del discurso presenta las investigaciones maduras de Michel Foucault sobre saber, poder y acceso a la palabra, mientras Nietzsche reúne materiales relacionados con su formación filosófica. Ambos permiten estudiar la evolución de sus ideas, pero el segundo se concentra en la influencia de un pensador que la universidad francesa de posguerra había relegado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788490665947"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6602c1861386e191",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a59a978e9c7831c1",
+  "origen": "copilot-web"
 }

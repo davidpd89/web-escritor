@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silencio, adicciones y la esquina articulan la historia de Humberto Sprovieri Humby en 88 páginas. Biblioteca Nacional Ministerio de Educación y Cultura de Uruguay lo incluye en relatos.",
+      "texto": "Lectores de narrativa breve social y grupos que buscan disparadores de charla sobre adicciones y silencio. Humberto Sprovieri Humby entrelaza en 88 páginas a vecinos de Montevideo tras la muerte de Mateo. Encaja con quien prefiere estampas corales sin desenlaces cerrados.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Recoge el pulso de una obra teatral en estampas corales alrededor de una esquina y un foco ámbar. Cada tramo remata con una pregunta de reflexión y pautas finales para comentar el texto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Miserias de entrecasa: Noventa cuentos sobre lo que somos capaces de hacer y de callar amplía a noventa piezas el mundo de Humberto Sprovieri Humby. Círculos de Sombra y Luz se queda en 88 páginas centradas en silencio y adicciones.",
+      "texto": "Con Miserias de entrecasa comparte la mirada seca sobre lo que se calla en casa, pero aquí todas las piezas convergen en un mismo duelo barrial. Frente a Dichos y hechos, prescinde del refranero ilustrado para centrarse en adicciones y silencio.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789915453507"
+        "isbn-9789915453507",
+        "isbn-9789915452906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a08ddf3f2bfbb25",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3d569c583fb6f487",
+  "origen": "gemini-web"
 }

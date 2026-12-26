@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que están adquiriendo autonomía lectora y disfrutan de las aventuras humorísticas. La ambientación en un campamento ofrece una situación cercana a sus intereses, frente a las historias destinadas a adolescentes o las narraciones de temática adulta.",
+      "texto": "Recomendado para niños y niñas de 6 a 8 años que buscan primeras lecturas realistas, distintas a la fantasía. Rita pasa primera noche de campamento con clase nueva, lejos de padres y de Yoga, nerviosa por dormir y por llevar peluche, mientras Camila se preocupa porque en el bosque no hay baños.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 128 páginas en papel, compartir el ejemplar en familia y conservarlo junto a otras entregas. Kindle ofrece una alternativa para quienes realizan sus primeras lecturas en una tableta o lector electrónico y prefieren ajustar el tamaño de la letra.",
+      "modulo": "edad_y_formato",
+      "texto": "De 6 a 8 años encaja con edad recomendada a partir de 7 años, texto sencillo y fácil de leer y 128 páginas con ilustraciones a todo color en cada página de NaomiKado. En tapa blanda o Kindle, es entrega 3 de 6 de Rita Bumbum, traducida por Cristina Riera Carro.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "otros_papeles",
+        "formatos_disponibles",
+        "saga_amazon",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rita Bumbum 4 - ¡Rita Bumbum cumple años! cambia campamento nocturno por cumpleaños de Rita. Ni Lo Sueñes, Goa sube a quinta entrega juvenil de Goa, para lectores mayores que primeras lecturas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387994402",
+        "isbn-9786073877992"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87221baa3d57048b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d8ac79c544ce87ba",
+  "origen": "meta-web"
 }

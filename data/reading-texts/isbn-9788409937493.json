@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cocoliso protagoniza el cuento que abre Los Sueños de Cocoliso, pues el título lo identifica como el n.º 1 de esa serie. José Gil Die firma 40 páginas clasificadas como infantil, una extensión corta para una primera entrega. Quien quiera seguir la serie empieza aquí, antes que por volúmenes posteriores de Cocoliso.",
+      "texto": "Primer título de Los sueños de Cocoliso, pensado para niños de 4 a 7 años. Un chapuzón en un bosque que parece un sueño abre la amistad con Juanete y Roberto, dos castores juguetones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "José Gil Die edita su propio cuento de Cocoliso en tapa dura, con solo 40 páginas en castellano. Esa cubierta rígida es la única presentación registrada del n.º 1 de Los Sueños de Cocoliso. Tapa blanda, Kindle y audiolibro no figuran como alternativas.",
+      "modulo": "edad_y_formato",
+      "texto": "De 4 a 7 años, su formato breve de 40 páginas encaja en primeras lecturas compartidas en voz alta. El paseo por el río y el tronco resbaladizo no plantea sobresaltos y sostiene la atención sin cansar.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Luciérnaga y la Mariquita comparte el arranque primaveral y la escala diminuta de sus personajes. Aquí el giro llega con un chapuzón y dos castores, mientras el otro título parte de un canto junto al manzano.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409940158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd3eca750394e309",
-  "origen": "meta-web"
+  "fuente_hash": "b062b2fb504b7230",
+  "origen": "gemini-web"
 }

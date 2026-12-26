@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que disfruta del misterio y las aventuras en 128 páginas, con Enrique Carlos Martín como autor. El título lo identifica como el n.º 1 y el objeto es el cromo de oro, un buen punto de entrada. No encaja con quien busque una novela larga para adultos.",
+      "texto": "De 7 a 9 años, para niños que empiezan Los Cazatesoros por su primera entrega. Chicha y Tifón viven en Isla Ballena con su abuela, la capitana Barbayaya, y Remo, y buscan el Cromo de Oro.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Montena de Cazatesoros 1 - El cromo de oro permite leer en papel las 128 páginas de Enrique Carlos Martín, prestarlo entre compañeros y seguir el misterio y las aventuras sin pantalla. Kindle sirve para llevarlo en una tableta o en el móvil de un adulto cuando se viaja y no se quiere cargar el ejemplar. Para público infantil que lee en casa o en clase, el papel facilita compartirlo; para desplazamientos, el digital evita el volumen.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los capítulos están desordenados y hay que ordenarlos con el mapa para avanzar. El libro incluye pasatiempos, retos y un glosario, con otros buscadores tras el mismo tesoro pirata.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 128 páginas ilustradas encajan en la franja de 7 a 9 años como aventura interactiva por pasos. Hay edición en tapa blanda y Kindle, con juegos y desafíos repartidos en cada avance de la búsqueda.",
+      "evidencias": [
         "numero_paginas",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Cazatesoros 2 - El patinete alado, de Enrique Carlos Martín, y a Cazatesoros 3 - El pastel infinito, de Enrique Carlos Martín, como continuación de la serie. Aquí el objeto buscado es el cromo de oro.",
+      "texto": "Cazatesoros 3 - El pastel infinito lleva la misma mecánica del mapa a un dulce que nunca se acaba. Aquí el botín es el Cromo de Oro y el arranque de la serie, frente a Cazadores de Monedas y su misión secreta de los pequeños sabios.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387809133",
-        "isbn-9791387724375"
+        "isbn-9791387724375",
+        "isbn-9786280285559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04bf3cc5977c6c5c",
+  "encargo": 2,
+  "fuente_hash": "57ff89f309d38cd9",
   "origen": "meta-web"
 }

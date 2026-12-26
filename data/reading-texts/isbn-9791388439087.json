@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que siguen cómics en tapa dura y quieren continuar con Emma y Capuchina 5. Un verano demasiado corto, de Jérôme Hamon. Quien busque una novela larga en prosa no encontrará aquí ese formato, porque la obra tiene 48 páginas y pertenece al cómic.",
+      "texto": "El quinto tomo de Emma y Capuchina interesa a lectores que siguen las experiencias familiares y el baile de las dos hermanas. Las vacaciones en Carnac, Bretaña, alteran sus expectativas por el mal tiempo y la escasa afinidad con otros niños. La historia utiliza esos contratiempos para desarrollar la complicidad entre ambas, con ilustraciones de Lena Sayaphoum.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, así que la elección es esa edición de Editorial Base. Sus 48 páginas la hacen manejable para leer en casa y para regalar, y la cubierta rígida protege mejor un cómic que se relee.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las vacaciones de Emma y Capuchina se siguen mediante una historia gráfica de 48 páginas, con ilustraciones de Lena Sayaphoum. Es la quinta entrega de una serie de seis, por lo que continúa las experiencias de las hermanas. El episodio puede leerse atendiendo al conflicto concreto del viaje a Carnac, donde el baile sigue presente pese a las dificultades.",
       "evidencias": [
-        "formatos_disponibles",
+        "saga_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma y Capuchina 6. Una vuelta llena de sorpresas, también de Jérôme Hamon, continúa la misma serie y los mismos personajes después del verano. Golondrinas de verano (Cómic infantil juvenil), de Sara Aguilar Perea, comparte el formato de cómic infantil juvenil, pero cambia de autora y de historia.",
+      "texto": "Emma y Capuchina 6 y Emma y Capuchina 5 continúan las experiencias de las mismas hermanas en momentos consecutivos del calendario. El quinto volumen transcurre durante unas vacaciones frustrantes en Bretaña, mientras el sexto comienza cuando termina el verano. La relación entre ambos permite seguir el paso de las vacaciones al regreso a la rutina.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791388439285",
-        "isbn-9788411611404"
+        "isbn-9791388439285"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b20c63e585d96380",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b01ce8a2c3f0ad54",
+  "origen": "copilot-web"
 }

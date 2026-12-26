@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alicia Azcona Ayuso pone en el título a un perro y el sonido Honk en ¡El Perro no le Hace Honk!. Es un libro infantil en castellano de 38 páginas, publicado por Erandique Graficos. Su brevedad y ese juego sonoro del título marcan la propuesta para primeros lectores.",
+      "texto": "De 0 a 12 años, ¡El Perro no le Hace Honk! interesa a niños que disfrutan de historias humorísticas sobre mascotas especiales. Manuel consigue que su abuela acepte tener una cachorra llamada Manchitas. La perrita posee una capacidad insólita que primero provoca dificultades y después resulta útil para su dueño.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Erandique Graficos edita ¡El Perro no le Hace Honk! únicamente en tapa blanda. Son 38 páginas en castellano para el cuento infantil de Alicia Azcona Ayuso. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación de ¡El Perro no le Hace Honk! abarca de 0 a 12 años y corresponde a un cuento de 38 páginas. La historia gira alrededor de Manuel y una cachorra con un poder inesperado. El formato de 20,32 × 25,4 cm acompaña una narración breve de humor animal, con una premisa sencilla para compartir con los más pequeños.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "categorias",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colegio de poderes secretos 1 y ¡El Perro no le Hace Honk! comparten la presencia de elementos extraordinarios relacionados con animales. El primero sitúa su propuesta en un colegio de mascotas mágicas. Alicia Azcona Ayuso desarrolla una historia doméstica donde Manchitas, una cachorra recién llegada, posee una capacidad que sorprende a Manuel y termina ayudándolo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419366009"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82bb86a6fb0c2fed",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e5740019854685a6",
+  "origen": "copilot-web"
 }

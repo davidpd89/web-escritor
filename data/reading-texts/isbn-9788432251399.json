@@ -4,47 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco sospechosos alrededor de un crimen en un sanatorio olvidado marcan el arranque de la Serie Comisario Reykdal. El título lo identifica como el n.º 1, así que permite entrar en la serie de Ragnar Jónasson desde su inicio.",
+      "texto": "Primera entrega de la Serie Comisario Reykdal, indicada para lectores que desean comenzar una nueva serie policial. Su premisa reúne cinco posibles responsables de un crimen y un antiguo sanatorio, dos elementos adecuados para quienes disfrutan formulando hipótesis sobre la identidad del culpable.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Novela negra islandesa construida sobre un espacio cerrado y un grupo reducido de sospechosos. Ese planteamiento concentra la investigación en quién pudo cometer el crimen dentro del sanatorio.",
+      "texto": "Un sanatorio relegado al olvido proporciona el escenario de una investigación por un crimen violento. La existencia de cinco sospechosos delimita las posibilidades de la pesquisa y orienta la lectura hacia la identificación del responsable entre un grupo reducido de personas.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Seix Barral lo publica en rústica con solapas con 336 páginas. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La tormenta (Serie Inspectora Hulda, 3): La hora de la verdad (Crimen y misterio), también de Ragnar Jónasson, este volumen abre otra serie en lugar de cerrar una trilogía. El enigmático míster Quin, de Agatha Christie, se diferencia porque reúne doce relatos frente a una sola investigación.",
+      "texto": "El enigmático míster Quin propone resolver misterios mediante doce relatos vinculados por un personaje recurrente. Los crímenes del sanatorio concentra la atención en una única investigación con cinco sospechosos y constituye el comienzo de una nueva serie policial.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788432249624",
         "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b23140adfc49fd2a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "68cf8bca6f311ddf",
+  "origen": "chatgpt-web"
 }

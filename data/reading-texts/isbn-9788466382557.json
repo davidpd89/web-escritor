@@ -4,20 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía completa, Cuentos completos e Inquisiciones son los tres títulos que contiene Estuche Jorge Luis Borges esencial (contiene: Poesía completa | Cuentos completos | Inquisiciones) (Contemporánea | Narrativa). La selección reúne poesía, narrativa y ensayo de Jorge Luis Borges, por lo que responde a un interés por distintas vertientes de su escritura.",
+      "texto": "Interesa a lectores que quieren entrar en Borges por poesía, cuento y prosa temprana a la vez. El estuche junta Poesía completa, Cuentos completos e Inquisiciones, su primer libro en prosa de 1925.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tiempo, memoria, laberintos, espejos, amor y eternidad pasan del poema íntimo al relato fantástico. Quevedo, Unamuno y la tradición idealista muestran en Inquisiciones las raíces de su formación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El estuche de Jorge Luis Borges comparte con Cuentos completos (edición especial en tapa dura) el interés por reunir sus relatos. La diferencia está en el alcance: Cuentos completos se concentra en toda su narrativa breve, mientras que Estuche Jorge Luis Borges esencial (contiene: Poesía completa | Cuentos completos | Inquisiciones) (Contemporánea | Narrativa) incorpora también poesía y ensayo.",
+      "texto": "Cuentos completos reúne solo todos los cuentos, con tigres, gauchos y máscaras. Estuche Jorge Luis Borges esencial añade poemas modernistas y metafísicos y ensayos tempranos sobre metáforas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -28,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d426a52b16666fc4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0bedbb0b1dd0cd31",
+  "origen": "meta-web"
 }

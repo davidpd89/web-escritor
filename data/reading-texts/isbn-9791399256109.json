@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que disfrutan de la combinación de ciencia ficción y aventuras en obras extensas. Sus 542 páginas encajan menos con quienes buscan relatos independientes de lectura breve o prefieren historias ajenas a la ficción especulativa.",
+      "texto": "Kláiner, el Hereje, abre El hueco al final del mundo en Volkenskap. Conviene a quien empieza la saga de Rodolfo Martínez por su primera entrega, con monstruos hambrientos y un vuelco político en la ciudad.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los verjóngers se aceptan como precio de la prosperidad de Volkenskap y Kláiner se niega a ese trato. La lectura concentra el foco en la mayor ciudad de Duniya antes de abrirse a volúmenes posteriores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 542 páginas y ofrece una encuadernación rígida para conservar el volumen y releerlo. La tapa blanda proporciona una alternativa de cubierta flexible para quienes prefieren transportar el libro durante sus desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Deberes cortesanos (El hueco al final del mundo) comparte autor y denominación de colección con El cazador es la presa (El hueco al final del mundo). Los títulos sugieren intereses distintos: las obligaciones cortesanas frente a la inversión de los papeles entre perseguidor y perseguido.",
+      "texto": "La incierta forma del futuro lleva a Kláiner a existir en varios tiempos y a Ibyra en coma, ya al final de la historia. Crónicas de Duniya se aparta de la caza para contar orígenes y apéndices del mundo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399256123"
+        "isbn-9791399256116",
+        "isbn-9791399256130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb7000e1f3473ce8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e4391d63b3d444dd",
+  "origen": "meta-web"
 }

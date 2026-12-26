@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El banquete: Ediciones icónicas, de Platón, encaja con lectores adultos interesados en la filosofía y en las cuestiones relacionadas con el pensamiento y el poder. Sus 88 páginas permiten abordar un texto filosófico de extensión breve. No responde a la búsqueda de una novela de ficción ni de un manual práctico.",
+      "texto": "Quien quiera Platón en formato corto, 88 páginas, sobre amor y deseo tiene esta opción de Penguin Clásicos. Sócrates y sus amigos hablan también de verdad, ilusión, trascendencia y buen gobierno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 88 páginas de El banquete: Ediciones icónicas pueden leerse en tapa blanda o en Kindle. La edición de bolsillo de Penguin Clásicos permite llevar el volumen físico sin ocupar demasiado espacio, mientras que Kindle facilita la lectura digital desde el móvil o un lector electrónico. Ambas opciones corresponden a una obra breve de filosofía.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Amor y deseo se cruzan con poder y sociedad en los discursos del banquete. El volumen incluye además el mito de la caverna, otro texto que marcó la filosofía occidental.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sobre el amor (Los secretos de Diotima) es una referencia cercana a El banquete: Ediciones icónicas por su autoría compartida, Platón, y su relación temática con el amor. La República, también de Platón, permite ampliar la lectura hacia cuestiones de justicia y pensamiento político, mientras que esta edición de 88 páginas ofrece una aproximación más breve.",
+      "texto": "Sobre el amor se centra en el banquete y en Diotima como voz principal del elogio. Esta edición suma el mito de la caverna y presenta el diálogo en solo 88 páginas, con deseo y gobernante entre sus temas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788491056966",
         "isbn-9791387789602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0490787d8f057e8a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "eac33184b366a4e2",
+  "origen": "meta-web"
 }

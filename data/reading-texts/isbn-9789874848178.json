@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personas ajenas al conocimiento del espiritismo son las destinatarias declaradas de este Resumen de la ley de los fenómenos espíritas. Allan Kardec lo plantea como primera iniciación en solo 24 páginas.",
+      "texto": "Quien empieza con Allan Kardec sin nociones previas tiene una iniciación breve publicada en París en 1864. Resume relaciones entre mundo visible e invisible y sirve como preámbulo en grupos de estudio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Gustavo Norberto Martínez traduce directamente el texto francés de 1864 para la Confederación Espiritista Argentina. Es su edición oficial en español y cuida la terminología kardeciana en solo 24 páginas.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La ley de los fenómenos espíritas se resume aquí con un enfoque introductorio de Allan Kardec en 24 páginas. El planteamiento parte de personas ajenas al conocimiento del espiritismo, como primera iniciación. La editorial lo incluye en filosofía, religión y espiritualidad y ensayo.",
+      "texto": "Alma, periespíritu y mediumnidad explican el intercambio entre encarnados y desencarnados. Kardec sitúa los fenómenos en leyes naturales, no en lo sobrenatural, y los vincula con sufrimiento y destino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Si se compara con Estudio sobre la poesía mediúmnica: Instrucción sobre la poesía de los espíritus y el sonambulismo espontáneo, este resumen es introductorio y general. El otro se concentra en un fenómeno concreto, la poesía mediúmnica.",
+      "texto": "Estudio sobre la poesía mediúmnica entra en un caso concreto: poemas dictados y sonambulismo espontáneo. Compilación de oraciones espíritas ofrece oraciones de 1866, frente a este resumen de principios para principiantes.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786316827173",
         "isbn-9789874668196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1810e8ede17322b9",
+  "encargo": 2,
+  "fuente_hash": "43d5d2be61a41d8c",
   "origen": "meta-web"
 }

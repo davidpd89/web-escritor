@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte concentra en 416 páginas una novela histórica de vertiente militar que la ficha enlaza con las aventuras y la narrativa contemporánea. Encaja con quienes buscan episodios de combate y reconstrucción de época en formato de bolsillo.",
+      "texto": "Una operación naval clandestina en el Egeo durante 1937 sostiene esta novela de aventuras históricas y tensión sentimental. Interesa a lectores adultos de ficción marítima vinculada a la Guerra Civil española. Miguel Jordán Kyriazis recibe el encargo de atacar los suministros soviéticos destinados a la República y establece una relación conflictiva con los habitantes de su base.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Miguel Jordán Kyriazis utiliza una isla del Egeo como base para interceptar barcos que transportan ayuda militar hacia España. Allí conoce al barón Katelios y a su esposa, una mujer que busca escapar de su situación. La misión clandestina y el triángulo sentimental se desarrollan simultáneamente, de modo que los riesgos políticos se mezclan con los deseos personales.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el pulso naval y de época con Cabo Trafalgar (Best Seller | Ficción), también de Arturo Pérez-Reverte, dentro de la línea de bolsillo. A diferencia de El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción), esta obra figura como entrega independiente de 416 páginas bajo Novela > Histórica > Militar.",
+      "texto": "Corsarios de Levante también desarrolla operaciones marítimas con abordajes y enfrentamientos, pero pertenece a las aventuras históricas del capitán Alatriste. La isla de la mujer dormida sitúa su acción en el Egeo durante la Guerra Civil española. El espionaje naval y una relación sentimental triangular condicionan las decisiones de su protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788490626603",
-        "isbn-9788466329149"
+        "isbn-9788466329149",
+        "isbn-9788466329194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ece59cb0cbe87242",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d05181b970ab1214",
+  "origen": "copilot-web"
 }

@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne Frank aparece como autora de Diarios de la casa de atrás / Cuentos: Cuentos / Stories (Contemporánea | Narrativa). Quien busca reunir diarios y cuentos en un mismo volumen encuentra esa combinación ya anunciada en el título.",
+      "texto": "Lectores que quieren diarios y ficción juntos tienen aquí 624 páginas con los dos cuadernos íntegros de Anne. Se reproducen tal como los dejó, sin intervenciones editoriales, cortes ni añadidos, acompañados por cuentos de entonces.",
       "evidencias": [
-        "autores",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "624 páginas hacen de este libro de bolsillo de Penguin Bolsillo la opción más extensa entre los datos de Anne Frank citados aquí. Diarios de la casa de atrás / Cuentos: Cuentos / Stories (Contemporánea | Narrativa) salió el 2025-03-19 en tapa blanda, sin otro formato disponible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Observaciones de una niña de trece años oculta de la Gestapo conviven con obras de ficción escritas en su corta vida. Sentimientos de la autora y acompañantes se leen sin mediación editorial sobre barbarie nazi.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "autores",
-        "titulo",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa) se presenta como edición escolar, frente a este volumen que suma Cuentos / Stories. El diario de Anne Frank (novela gráfica) (Best Seller | Ficción) cambia el diario a novela gráfica, mientras aquí se mantienen diarios y cuentos en texto.",
+      "texto": "Diario de Anne Frank en edición escolar incluye material didáctico de Camila Paz, pensado para aula y lectura guiada. El diario de Anne Frank en novela gráfica adapta el relato a imágenes, sin cuadernos íntegros ni cuentos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466378567",
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e8b6b858b0bcc65",
+  "encargo": 2,
+  "fuente_hash": "859862eaf2cb543d",
   "origen": "meta-web"
 }

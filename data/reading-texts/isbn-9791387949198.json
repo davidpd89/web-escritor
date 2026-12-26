@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue trilogías de fantasía con romance y ya conoce el primer volumen. No encaja con quien evita segundas partes largas, porque Duskbound (Trilogía Esprithean 2) (Sin límites) es el n.º 2 de la Trilogía Esprithean y suma 672 páginas.",
+      "texto": "Segundo volumen de la Trilogía Esprithean, a partir de 16 años, para quienes vienen de Riftborne. Fia Riftborne es capturada por quienes juró combatir y descubre verdades sobre los Aossí, los Sídhe y ella misma.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, que soporta mejor las 672 páginas de Duskbound (Trilogía Esprithean 2) (Sin límites) y su uso continuado. La edición de Alfaguara en tapa dura abulta en mochila, aunque protege cantos y lomo en estantería.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años encaja por captura, posible traición a la Guardia y a sus amigos, y un poder ligado a la supervivencia de la isla. El romance con Laryk, comandante de oscuridad parecida a la suya, añade tensión.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Responder a la llamada del Vacío puede salvar la isla y, a la vez, apartar a Fia de todos los que dejó atrás. Elegir bando se vuelve así una decisión íntima y política, con Laryk en el centro del riesgo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Riftborne (Trilogía Esprithean 1) (Sin límites), de Parker Lennox, Bree Grenwich, Duskbound continúa la misma serie y autoría de Parker Lennox, Bree Grenwich. Frente a The Ascended (Serie Aesymarean 1) (Sin límites), comparte fantasía y romance pero cambia de saga y punto de entrada.",
+      "texto": "Riftborne plantea el ultimátum inicial de Fia: Guardia de Sídhe o ejecución. The Ascended cambia de heroína y pone a Thais ante pruebas para matar a Olinthar; Duskbound profundiza en cautiverio y lealtades.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc8952bb688a0d15",
+  "encargo": 2,
+  "fuente_hash": "96084466a7134c5f",
   "origen": "meta-web"
 }

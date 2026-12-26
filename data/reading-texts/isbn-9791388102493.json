@@ -4,23 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una década de publicación en Weekly Shōnen Jump nutre las ilustraciones en color reunidas por Kohei Horikoshi. Quien sigue My Hero Academia y busca su primer libro de arte tiene aquí esa recopilación.",
+      "texto": "A partir de 9 años, para coleccionistas de My Hero Academia que quieren ver su arte reunido. Es el primer libro de arte de la serie, en tapa dura y con 256 páginas.",
       "evidencias": [
+        "edad_recomendada",
+        "titulo",
         "sinopsis_editorial",
-        "autores"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad marcada es a partir de 9 años. El contenido señalado son ilustraciones a color de héroes, sin una trama nueva que seguir en este volumen.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ilustraciones de los volúmenes, de eventos y de promociones diversas se reúnen de forma exhaustiva en 256 páginas. No es un tomo narrativo, sino el arte que dio vida a los héroes en un solo volumen.",
+      "texto": "Funciona como archivo visual para hojear y comparar etapas del dibujo durante diez años en Weekly Shōnen Jump. Reúne piezas de los volúmenes de la serie y de promociones diversas, así que su uso es de consulta y colección, no de lectura seguida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Shonen Starter Set My Hero Academia nº 1+2+3 reúne los tres primeros tomos para leer la serie desde el principio. Ultra Artworks, en cambio, junta ilustraciones a color de diez años en Weekly Shōnen Jump, volúmenes y eventos.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411610308",
+        "isbn-9791388100284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "baed5cd3c6aaadf6",
+  "encargo": 2,
+  "fuente_hash": "d3e47239de5badc5",
   "origen": "meta-web"
 }

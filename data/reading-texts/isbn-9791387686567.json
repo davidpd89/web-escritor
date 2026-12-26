@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a pequeños lectores que empiezan a familiarizarse con los elementos de la naturaleza mediante libros breves. Sus 16 páginas y su edición en cartón encajan mejor con las primeras experiencias lectoras que con la búsqueda de explicaciones científicas extensas.",
+      "texto": "Interesa a familias con niños de 1 a 3 años que miran álbumes rimados sobre la naturaleza. El fuego aparece iluminando la noche, calentando hogares y reuniendo a las personas en ilustraciones delicadas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El cartón y las 16 páginas forman parte de una serie de cuatro elementos junto a agua, aire y tierra. Patricia Strauch y Mauro Zoladz firman un álbum breve pensado para contemplar la luz en la oscuridad.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se presta a la lectura compartida con un adulto y a la exploración autónoma de sus páginas de cartón. El tema del fuego permite acompañar la lectura con preguntas sencillas sobre la luz y su presencia en el entorno cotidiano.",
+      "texto": "La rima musical se presta a leer en voz alta señalando cómo el fuego acompaña y transforma el entorno. Cada imagen invita a detenerse en su energía y su misterio sin una trama que seguir.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura, realizada en cartón, facilita la manipulación durante las primeras etapas lectoras. Sus 16 páginas permiten completar la lectura en sesiones breves y volver al libro con frecuencia.",
+      "modulo": "edad_y_formato",
+      "texto": "De 1 a 3 años funciona como álbum de cartón para hojear sin miedo a romperlo, con solo 16 páginas y rima musical. El cuadrado de 16 × 16 cm y las ilustraciones delicadas dejan cada escena del fuego, la noche y el hogar como una imagen para señalar y nombrar.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "edicion",
         "numero_paginas",
-        "categorias"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agua que baña (Elementos de la Naturaleza) comparte autoría y enfoque temático con este libro. Ambos acercan los elementos naturales al público infantil, aunque uno se centra en el agua y el otro en el fuego.",
+      "texto": "Agua que baña, de Patricia Strauch y Mauro Zoladz, pertenece a la misma serie de cuatro elementos y comparte el tono contemplativo. La diferencia está en la sensación: allí manda el agua que baña, aquí el fuego que ilumina la oscuridad, calienta hogares y reúne a las personas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387686550"
@@ -47,6 +51,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc72ba99c1f8b26d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0c94ceb64788870f",
+  "origen": "meta-web"
 }

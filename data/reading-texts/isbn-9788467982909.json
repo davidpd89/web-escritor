@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La serpiente en el jardín: ED Grey y la última batalla por Inglaterra, de Mike Mignola, encaja con quien sigue cómic y novela gráfica con terror y fantasía. Quien no lea en viñetas o busque novela extensa en prosa puede no encajar con su planteamiento.",
+      "texto": "Última batalla para lectores de Mike Mignola y de Ed Grey, cazador de brujas. Alice, reina del último reino de la Tierra, lo llama contra Morgana Le Fay y su campeón. Ben Stenbeck dibuja 104 páginas más allá del fin del mundo.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Defender a Alice e Inglaterra exige que Grey se transforme en el defensor destinado. Morgana Le Fay guarda planes propios para su campeón en el enfrentamiento final. Continúa la saga de Koschei el Inmortal y Koschei en el Infierno.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 104 páginas, un formato habitual para Norma Editorial en cómic y novela gráfica. Ese tamaño facilita la lectura visual en una sentada y el guardado en estantería de álbum.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Aidp integral vol.6 (Nuevo p.V.P) y con La sombra de la grulla dorada, ambos de Mike Mignola y colaboradores vinculados a la AIDP. Frente a ellos, La serpiente en el jardín: ED Grey y la última batalla por Inglaterra concentra la historia en 104 páginas y en un caso centrado en ED Grey.",
+      "texto": "La sombra de la grulla dorada sigue un caso de la AIDP en los años sesenta con Sue Xiang. Jugando a bolos con cadaveres reúne relatos de folclore popular de Mignola. Este tomo cierra una línea épica con reina, bruja y campeón.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467964448",
         "isbn-9788467982671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5719e54fcb7d5bba",
+  "encargo": 2,
+  "fuente_hash": "8f62588b2fee7bbd",
   "origen": "meta-web"
 }

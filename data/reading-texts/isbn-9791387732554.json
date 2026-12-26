@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Concursal es el eje de Memento Concursal 2026 (MANUALES), obra de Lefebvre publicada el 28 de noviembre de 2025. Su volumen de 1100 páginas responde a consultas jurídicas especializadas sobre procedimientos de insolvencia.",
+      "texto": "Interesa a asesores jurídicos que consultan concursos de acreedores y procedimientos preconcursales. Cubre empresa, proveedores y trabajadores, con planes de reestructuración y segunda oportunidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción recogida para Memento Concursal 2026 (MANUALES), con 1100 páginas en castellano. Esta edición de Lefebvre no ofrece alternativas en tapa dura, Kindle ni audiolibro.",
+      "modulo": "contenido_y_uso",
+      "texto": "Solicitud, administración, efectos sobre contratos y fases común, de convenio y liquidación se analizan en orden. Los números marginales conectan con Formularios Concursales para una consulta ágil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memento Procesal Civil 2026 ordena procesos judiciales civiles con la misma sistemática Lefebvre. Memento Concursal 2026 se especializa en deudor, liquidación, autónomos y microempresas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387732592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "037dc600c5ddc0eb",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2c4481fddd3edeb4",
+  "origen": "meta-web"
 }

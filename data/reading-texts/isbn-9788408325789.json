@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Javier Sierra y busca Misterio y thriller con trasfondo de Arte y diseño, en una lectura de 488 páginas. No encaja con quien quiere ensayo breve o una historia ajena a la narrativa contemporánea que propone El plan maestro (Biblioteca Javier Sierra).",
+      "texto": "La continuación del universo de El maestro del Prado interesa a lectores de misterios artísticos y sociedades secretas. Javier Sierra recupera el encuentro ocurrido en el Museo del Prado en 1990 y amplía la investigación hacia unos instructores que habrían influido en la civilización. Puede leerse como una nueva historia dentro de ese mismo universo.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una comunidad secreta protege obras artísticas que supuestamente permiten comunicar mundos diferentes. La búsqueda de Javier Sierra parte del personaje que conoció en el Museo del Prado y conduce a una teoría sobre antiguos maestros relacionados con la agricultura, la astronomía y las matemáticas. La novela utiliza el arte como vínculo entre mitología e historia humana.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, como Libro de bolsillo de Booket. Con sus 488 páginas resulta manejable para llevar y guardar, sin la rigidez de la tapa dura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El fuego invisible (Biblioteca Javier Sierra), comparte autor y el cruce de misterio con arte, pero es otro título de la Biblioteca Javier Sierra. Frente a El ángel perdido (Biblioteca Javier Sierra), mantiene la marca de Javier Sierra y el enfoque de intriga, con distinta trama dentro del mismo sello.",
+      "texto": "El maestro del Prado presenta el encuentro inicial con los secretos de las pinturas, mientras El plan maestro extiende ese misterio hacia el origen de conocimientos humanos. El estuche El maestro del Prado + El plan maestro reúne ambas obras y permite seguir la relación entre ellas sin adquirirlas por separado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408293880",
-        "isbn-9788408325833"
+        "isbn-9788408316749",
+        "isbn-9788408326120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b630941fc77a0f7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3cc29e181712e47e",
+  "origen": "copilot-web"
 }

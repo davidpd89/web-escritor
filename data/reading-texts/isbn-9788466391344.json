@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela de misterio y disponen de tiempo para una lectura de cierta extensión. Sus 416 páginas se ajustan menos a quienes prefieren relatos breves o buscan una historia centrada exclusivamente en las relaciones sentimentales.",
+      "texto": "Un misterio de veinte años reaparece en un pueblo de La Mancha y ofrece una lectura para aficionados al suspense rural. Iván Baeza enfrenta a un escritor necesitado de éxito con el pasado doloroso de su esposa. Una nueva muerte convierte la visita familiar en una oportunidad de investigación cargada de riesgos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Enrique Solaz viaja al pueblo natal de Constanza para documentar su próximo thriller. Allí descubre que la desaparición de la hermana de su mujer y dos amigas continúa sin resolverse. Cuando aparece otra víctima, su interés por encontrar una historia comercial entra en conflicto con los secretos y heridas de la comunidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo en tapa blanda permite llevar las 416 páginas de la novela en un volumen pensado para el transporte. La edición en castellano de Penguin Bolsillo resulta funcional para alternar la lectura en casa con los desplazamientos cotidianos.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Lo que la tierra calla (Best Seller | Ficción) y El silencio de los elegidos (SUMA) pertenecen a la narrativa de misterio de Iván Baeza. El primero se presenta en una edición de bolsillo de 416 páginas, mientras que el segundo desarrolla un misterio criminal relacionado con el mundo del canto lírico.",
+      "texto": "El silencio de los elegidos también plantea la posibilidad de que un asesino se oculte dentro de un grupo definido, pero sitúa la sospecha entre cantantes de lírica. Lo que la tierra calla traslada el misterio a una comunidad rural marcada por desapariciones antiguas. Ambos utilizan un entorno cerrado para sostener la incertidumbre sobre los responsables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387512811"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a07ea3300b30d7b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "a416124a6c8e4287",
+  "origen": "copilot-web"
 }

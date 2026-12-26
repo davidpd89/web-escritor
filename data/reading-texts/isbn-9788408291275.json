@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alice Kellen publica Quedará el amor como romance de 400 páginas en Editorial Planeta. Su título pone la permanencia del amor como centro, en una novela independiente.",
+      "texto": "El romance de Jane Bellamy y Cedric Stone se reconstruye desde dos momentos separados por la guerra. Interesa a lectores de historias sentimentales que alternan el enamoramiento juvenil con la recuperación de recuerdos. Un anillo encontrado años después en un hospital permite indagar en lo ocurrido tras aquel verano de 1939 en Cornualles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "400 páginas en tapa blanda o Kindle son las opciones de Quedará el amor. Editorial Planeta no lista audiolibro ni tapa dura para esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Jane y Cedric se conocen durante unas vacaciones estivales en Cornualles, poco antes de que la guerra altere su relación. Tiempo después, Margot Abbot encuentra un anillo perteneciente a Cedric mientras este permanece ingresado en un hospital de Edimburgo. El objeto conecta ambos periodos y abre una investigación sobre el destino de aquel amor.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mapa de los anhelos también relaciona el amor con la esperanza, pero Quedará el amor incorpora una separación provocada por la guerra y una reconstrucción posterior del pasado. Estuche deja que ocurra comparte el interés por los sentimientos que sobreviven a circunstancias difíciles, aunque desarrolla una relación marcada por el duelo familiar y la convivencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408268154",
+        "isbn-9788408231196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f952b9ff842c61b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b997c18450c9802",
+  "origen": "copilot-web"
 }

@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gran zootel, de Pedro Mañas, Susanna Isern, Begoña Oro, Diego Arboleda, encaja con niños que disfrutan de los relatos con humor y de los animales. Sus 160 páginas permiten leer un relato cada vez sin necesidad de seguir un argumento largo. No encaja con quien busque una única novela con un solo protagonista.",
+      "texto": "De 6 a 9 años, primeros lectores autónomos entran en un hotel disparatado con cuatro historias independientes. Susanna Isern, Pedro Mañas, Diego Arboleda y Begoña Oro se reúnen ilustrados por Laura Brenlla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato resistente para un libro infantil de 160 páginas. Aguanta bien la relectura y el préstamo entre hermanos o compañeros. También se sostiene como regalo para un lector infantil que ya lee relatos.",
+      "modulo": "esta_edicion",
+      "texto": "Cofre en tapa dura de Triqueta Verde con cuatro libros ilustrados que pueden leerse en cualquier orden. Maletas intercambiadas y estrellas Miauchelín marcan el enredo incluido en la reserva.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "160 páginas para 6 a 9 años, repartidas en historias cortas para compartir en familia. Kiwis que discuten qué es ser kiwi y un conejito sin habitación propia bajan la exigencia lectora.",
+      "evidencias": [
         "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Enciclopedia de Medicina fantástica (Trampantojo), de Pedro Mañas, Gran zootel reúne a cuatro autores en relatos infantiles. El primero se presenta como una enciclopedia de medicina fantástica de un solo autor. Quien busque un libro de consulta juguetona puede preferir el primero; quien busque relatos cortos con varias voces, el segundo.",
+      "texto": "Brigada Felina 1 es primer cómic para primeros lectores de Susanna Isern en isla Brumosa. Gran zootel ofrece cuatro historias ilustradas en prosa, con huéspedes y empleados de hotel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418702938"
+        "isbn-9788448873226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "192377ff40d2d525",
+  "encargo": 2,
+  "fuente_hash": "12dee673bc637a39",
   "origen": "meta-web"
 }

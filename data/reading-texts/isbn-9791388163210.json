@@ -4,27 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque romance de ambientación victoriana con tono de diario encuentra en Los diarios de Emma M. Lion 4: Una señorita muy poco victoriana una cuarta entrega breve de 264 páginas. No encaja con lectores que prefieran historias independientes o tramas alejadas de la época victoriana.",
+      "texto": "Para quien sigue a Emma en la cuarta entrega y quiere más peso de ruina, duelo y libertad. En septiembre de 1883, Archibald vuelve a convertir Lapis Lazuli House en trinchera y el señor Penury ayuda con las cuentas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 264 páginas publicadas por Suma de Letras, el ejemplar en tapa blanda sirve para llevar en el bolso o prestar en mano. El formato Kindle permite leer toda la entrega en el móvil o en un lector digital sin sumar peso.",
+      "modulo": "encaje_documentado",
+      "texto": "El diario combina favor peligroso, correspondencia secreta de Niall Pierce y presencia del duque de Islington y del Joven Hawkes. El conflicto económico se cruza con el duelo por un amor perdido.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría, ambientación y estructura de diarios con Los diarios de Emma M. Lion 3: Una señorita muy poco victoriana, de Beth Brower, aunque corresponde a una entrega anterior de la serie. Frente a Los diarios de Emma M. Lion 5, de Beth Brower: Noviembre de 1883, este volumen ocupa un tramo previo del recorrido de Emma M. Lion.",
+      "texto": "Los diarios de Emma M. Lion 3 era competición por pistas durante julio y entradas para teatro clandestino. Los diarios de Emma M. Lion 5 avanza a noviembre de 1883, después de este septiembre de trinchera doméstica en Lapis Lazuli House.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d969e7c04dbfbb3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "49af3dc1b0f00b66",
+  "origen": "meta-web"
 }

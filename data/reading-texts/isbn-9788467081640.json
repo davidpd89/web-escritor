@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una pregunta sobre la memoria abre Hola, ¿te acuerdas de mí?, romance de Megan Maxwell de 456 páginas. Amazon lo sitúa en romántica histórica, mientras la editorial lo agrupa con narrativa contemporánea y romance.",
+      "texto": "Interesa a lectoras de romance con dos historias paralelas en épocas y ciudades distintas. Alana, periodista escéptica en amor, conoce en Nueva York a Joel Parker, capitán de Marines.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alana huye al saber que Joel es militar americano, como fue su padre. Esa reacción abre una parte dolorosa del pasado que su madre nunca pudo olvidar.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Biblioteca Megan Maxwell acoge esta edición especial de Editorial Espasa, fechada el 2026-04-15. El volumen en tapa dura contiene 456 páginas de narrativa contemporánea y romance.",
+      "texto": "Edición de lujo en tapa dura de Editorial Espasa, con 456 páginas, dentro de Biblioteca Megan Maxwell. También consta en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
         "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Melocotón loco. Edición especial. (Biblioteca Megan Maxwell) coincide en colección, editorial y fecha con Hola, ¿te acuerdas de mí?. Aquí el gancho es reencontrar a alguien del pasado según la pregunta del título; en Melocotón loco manda un apodo frutal y tono de enredo.",
+      "texto": "Las ranas también se enamoran se presenta como romance internacional en edición especial. Hola, ¿te acuerdas de mí? duplica época y ciudad, con periodista, capitán de Marines y pasado militar familiar.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467081664"
+        "isbn-9788467081657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc3dc37b1b3eec79",
+  "encargo": 2,
+  "fuente_hash": "610ebbe274acd865",
   "origen": "meta-web"
 }

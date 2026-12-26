@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca filosofía de Aristóteles sobre el alma, en 272 páginas editadas por Gredos. Queda fuera para quien quiera narrativa o un texto político como eje principal, porque el título marca otro asunto.",
+      "texto": "Para lectores interesados en filosofía de la mente antigua y en Aristóteles tardío. En 272 páginas y tres libros, la pregunta no es si el alma existe, sino a qué género pertenece y qué es.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Gredos, las 272 páginas quedan en papel para consulta, subrayado y relectura en casa. En Kindle se lee en pantalla sin cargar el volumen y en audiolibro se escucha en desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura Gredos con traducción precisa y actualizada de Tomás Calvo, revisada por él para esta edición. Incluye introducción general a Aristóteles y otra específica; procede de BCG número 14.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Teoría nueva del alma alejada de especulaciones anteriores, aunque con ambigüedades internas reconocidas. Prolonga y concreta teorías de libros centrales de la Metafísica en clave de definición y género.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Metafísica porque ambos son de Aristóteles y se mueven en filosofía. Se diferencia por el asunto del título, centrado en el alma, y por esta edición de 272 páginas en tapa dura.",
+      "texto": "Retórica (Colección Eterna - Aniversario 15 Años) estructura persuasión y argumentación frente a Platón. Acerca del alma: 027 define qué es el alma y a qué género pertenece en tres libros tardíos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387896652",
-        "isbn-9791387896294"
+        "isbn-9791387692537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4326ea28c631c146",
+  "encargo": 2,
+  "fuente_hash": "4ffd9d2c7cc14293",
   "origen": "meta-web"
 }

@@ -1,47 +1,37 @@
 {
   "id": "isbn-9786078738656",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El banquete, de Platón, está pensado para lectores adultos que buscan una obra filosófica en castellano y prefieren una extensión contenida. Sus 100 páginas permiten concentrar la lectura en un solo volumen. Quien busque una novela de aventuras o una narración contemporánea encontrará aquí un tipo de texto diferente.",
+      "texto": "Quien busque una edición breve de Platón, de 100 páginas, sobre qué es el amor puede empezar por este banquete. Agatón celebra su victoria en Leneas en 416 a. C. y cada invitado defiende su idea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El banquete tiene 100 páginas y está disponible en tapa blanda y Kindle. La edición física de Editorial Atrament permite leer y consultar el texto en papel; Kindle ofrece la alternativa digital para llevarlo en un dispositivo compatible. La elección depende de si se prefiere conservar un ejemplar impreso o prescindir del volumen físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pausanias distingue amar el cuerpo y amar el alma, origen del llamado amor platónico. Aristófanes imagina seres con dos rostros y ocho extremidades, partidos por Zeus y condenados a buscar su otra mitad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sobre el amor (Los secretos de Diotima) comparte autor con El banquete y ofrece otra referencia vinculada al pensamiento sobre el amor. La República, también de Platón, desplaza el interés hacia la justicia y la organización política. El banquete, en esta edición de 100 páginas, permite elegir una lectura filosófica más acotada por extensión.",
+      "texto": "Sobre el amor presenta el mismo banquete, pero subraya a Diotima y su elogio transmitido por Sócrates. Esta edición de El banquete destaca en cambio a Pausanias y al mito de Aristófanes sobre la mitad perdida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491056966",
         "isbn-9791387789602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b9e9869c06dc4e7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3e86c9367c4a92a9",
+  "origen": "meta-web"
 }

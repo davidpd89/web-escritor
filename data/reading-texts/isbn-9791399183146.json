@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791399183146",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde el agua trabaja pone el agua en acción desde el título de David Silva Rojas. Editorial Almadía clasifica la obra en narrativa contemporánea y fija su fecha editorial en el 2026-10-14. El texto registrado está en castellano.",
+      "texto": "Lectores de realismo social seguirán a joven peruana en hacienda vinícola de Ica. Agotamiento, vigilancia, precariedad y amistad migrante conviven con desapariciones y rumores inquietantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Donde el agua trabaja, de David Silva Rojas, consta con Editorial Almadía en tapa blanda y en Kindle. La fecha editorial registrada es el 2026-10-14 y el idioma es castellano, con ISBN 9791399183146. Audiolibro no figura, de modo que la elección queda entre el ejemplar impreso y Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Novela de explotación laboral con tensión creciente en campamento de trabajadoras. Ayuda económica familiar choca con riqueza ajena, miedo y resistencia de quienes viven al margen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Di su nombre, de Francisco Goldman, concentra su título en decir un nombre, frente al agua de Donde el agua trabaja. El animal sobre la piedra, de Daniela Tarazona y Guillermo Quijas-Corzo López, sitúa un animal sobre una piedra como imagen titular.",
+      "texto": "Agua pesada deja a Ida sola tras muerte de marido en comunidad rural, entre duelo y recuerdos. Donde el agua trabaja pone precariedad vinícola, vigilancia y desapariciones en campamento.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399109771",
-        "isbn-9791399183115"
+        "isbn-9791399192155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc99f7c76502d452",
+  "encargo": 2,
+  "fuente_hash": "8a2273817d4934db",
   "origen": "meta-web"
 }

@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños que empiezan a familiarizarse con la poesía encuentran aquí una selección infantil de Federico García Lorca. Sus 32 páginas permiten un primer acercamiento a los versos del autor mediante un volumen breve.",
+      "texto": "Pensada para los más pequeños, esta antología facilita un primer encuentro con los versos de García Lorca. Los animales, los cambios estacionales y la luna proporcionan referencias reconocibles para compartir la lectura en familia y despertar el interés infantil por el lenguaje poético.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Elena Hormiga firma las ilustraciones de esta nueva edición de la antología conmemorativa dedicada al poeta. Su trabajo visual acompaña una selección centrada en elementos naturales, presentada en un volumen de 32 páginas y disponible en tapa dura.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer libro de poemas (LITERATURA INFANTIL - Sopa de Libros) comparte la finalidad de acercar la poesía al público infantil, pero reúne también textos de Juan Ramón Jiménez y Rafael Alberti. Poemas para niños chicos (Miau) concentra la lectura en Federico García Lorca.",
+      "texto": "Mi primer libro de poemas comparte el propósito de introducir la poesía durante la infancia mediante composiciones de Lorca, Juan Ramón Jiménez y Rafael Alberti. Poemas para niños chicos reúne exclusivamente versos lorquianos seleccionados por su relación con el mundo natural.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788420777634",
-        "isbn-9788420689616"
+        "isbn-9788420777634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "234f710d2f34739d",
+  "encargo": 2,
+  "fuente_hash": "e3f5d5f4ae0cc5bc",
   "origen": "chatgpt-web"
 }

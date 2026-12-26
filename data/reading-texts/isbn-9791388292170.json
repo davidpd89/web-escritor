@@ -1,41 +1,39 @@
 {
   "id": "isbn-9791388292170",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Robert García pone a Sathor, ser extraterrestre, y a Samala, su joven discípula, a conversar durante 314 páginas. Atlántida, antiguas civilizaciones y otras humanidades del cosmos marcan el recorrido.",
+      "texto": "Quienes prefieren relatos dialogados sobre orígenes y cosmogonías tienen aquí un volumen de 314 páginas en tapa blanda. Sathor, un ser extraterrestre avanzado, guía a su joven discípula Samala por la historia terrestre, la Atlántida y otras humanidades del cosmos. Sirve como lectura pausada centrada en la transmisión de ideas más que en la intriga.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Articula una transmisión de saberes entre maestro y discípula sobre el pasado de nuestro planeta. La tensión descansa en contrastar mitos antiguos con hipótesis de otras humanidades.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Orígenes del planeta, antiguas civilizaciones y presencia de otras humanidades se exponen mediante conversaciones y enseñanzas de Sathor a Samala. Editorial la Cueva del Topo lo incluye en ciencia ficción, filosofía y narrativa contemporánea.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "genero_amazon"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios (El velo de Isis), de Archibald Henry Sayce, comparte civilizaciones antiguas y lo divino. Crónicas de Gaia lo traslada a Sathor, Samala y la Atlántida.",
+      "texto": "Frente a Entre ríos, de Emilio Carlos Fiances Bootello, abandona el drama conyugal contemporáneo por una lección cósmica. Con El método koru, de Montserrat Escoda, cambia el relato vital por un marco especulativo sobre orígenes.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413055572"
+        "isbn-9791388634109",
+        "isbn-9788409953240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a8a0be9a25d3194",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "814393a79c001735",
+  "origen": "gemini-web"
 }

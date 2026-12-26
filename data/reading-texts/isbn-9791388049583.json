@@ -4,53 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores del fútbol español con interés documental encuentran en 95 Temporadas del Real Betis Balompié en la Liga - Edición limitada color, de Carlos Bellver Barrios, un balance de 742 páginas. La extensión y el foco en el club sevillano exigen paciencia de archivo.",
+      "texto": "Quien busca la historia bética en Liga unida a la evolución de Sevilla encontrará 95 temporadas en 742 páginas. El título de 1935, las finales europeas y los años en divisiones inferiores articulan ese recorrido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La tirada de Samarcanda se presenta como Edición limitada color con 742 páginas y fecha de publicación del 2026-09-22. Su registro como tapa blanda en castellano la distingue de compendios deportivos más breves.",
+      "texto": "La edición limitada color distingue esta versión del mismo repaso de 95 temporadas publicado por Samarcanda. Mantiene las 742 páginas y el entrelazado entre club verdiblanco y ciudad desde principios del siglo XX.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Samarcanda concentra 742 páginas bajo la mención Tapa blanda · Samarcanda. La opción Kindle ofrece el mismo título sin el volumen físico de la tirada en papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Presidentes, entrenadores, futbolistas leyenda y una afición intergeneracional aparecen como testigos de una identidad compartida. El sufrimiento en años difíciles explica el lema manque pierda dentro de una historia también urbanística de Sevilla.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Una vida con el Betis (SIN COLECCION), de Carlos Bellver Barrios comparte autor y club, pero amplía el marco hacia una trayectoria vital más allá del recuento liguero. Respecto a Historia del Real Betis Balompié: Los orígenes del fútbol sevillano, de Alberto del Campo Tejedor, se desplaza desde el origen fundacional hacia la serie de 95 temporadas en Liga.",
+      "texto": "Una vida con el Betis reduce el foco a siete décadas contadas desde la experiencia del autor. Benditos colores mira al Sevilla Fútbol Club a través de camisetas originales, mientras aquí el eje son las temporadas del Betis en Liga.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418720512",
-        "isbn-9788419188878"
+        "isbn-9788418720512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c2b12ae110bc8ec",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b4a7c72374140756",
+  "origen": "meta-web"
 }

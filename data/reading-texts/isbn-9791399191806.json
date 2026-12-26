@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucas protagoniza unas Navidades junto a Susana, su hermana, y Leo. En casa de Clotilde y Tomás aparecen un reloj de cuco vinculado al colegio Campo Verde, un «Arreglador» y el gato Trigles.",
+      "texto": "A partir de 9 años, acompaña a lectores infantiles que busquen una aventura breve de vacaciones con enigma escolar. Joaquin Marza Mercé sitúa en 62 páginas a Lucas, Susana y Leo en casa de sus abuelos tras la pista de un reloj de cuco. Su extensión se adapta a lectores intermedios.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "62 páginas en tapa blanda componen Lucas y el reloj de cuco (Infantil). Erizo Blanco registra esa única vía en castellano, sin Kindle. El ISBN es 9791399191806 y la fecha editorial, 2026-11-23.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 62 páginas y 70 gramos en tapa blanda, mide 14 por 21 centímetros y resulta ligero para llevar de viaje. La recomendación desde los 9 años encaja con un misterio de acertijos e ilustraciones de Ana Margú.",
       "evidencias": [
         "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Las Ratitas 15. La Magia de la Navidad comparte el marco festivo, pero aquí el eje es el enigma del reloj y el gato Trigles. Frente a El hilo de los sueños cambia el tono: allí predomina la fantasía onírica y aquí la pesquisa de vacaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073949521",
+        "isbn-9788409946877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a1f1cabc0cd64f4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "49f103fb5456e96e",
+  "origen": "gemini-web"
 }

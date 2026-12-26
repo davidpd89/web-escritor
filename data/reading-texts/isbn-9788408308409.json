@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea con un componente de misterio. El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo, de Kim Jiyun, tiene 320 páginas y no encaja con quien busca una novela policial o una lectura infantil.",
+      "texto": "Para lectores que buscan un refugio vecinal en Seúl, entre cafés vanguardistas y tiendas exclusivas de Yeonnam-dong. En la lavandería un cuaderno olvidado se llena de confesiones, miedos y sueños anónimos de los vecinos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda y en Kindle. La tapa blanda sirve para prestarlo o regalarlo; Kindle evita cargar sus 320 páginas en desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Luces cálidas, libros y aroma a café crean un refugio a cualquier hora en medio del bullicio. Cuando el diario revela un relato oscuro, los habituales deben proteger la armonía construida juntos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El misterio de las recetas de la señora Jeong: El bestseller coreano que ha cautivado a lectores de todo el mundo, de Kim Jiyun, por compartir autoría y planteamiento de misterio coreano. La diferencia está en el escenario que anuncia cada título: una lavandería frente a unas recetas.",
+      "texto": "La panadería de medianoche. Las vacaciones enciende el horno cuando la ciudad apaga sus luces. Aquí el refugio nocturno y diurno es una lavandería con cuaderno anónimo, frente a los dosirak con notas de la señora Jeong.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325512",
-        "isbn-9786073948166"
+        "isbn-9788419235428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae7bff1f619abc84",
+  "encargo": 2,
+  "fuente_hash": "6d777fcbbb59cc2d",
   "origen": "meta-web"
 }

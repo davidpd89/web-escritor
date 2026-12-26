@@ -1,34 +1,36 @@
 {
   "id": "isbn-9787729646856",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El 4%, de Roger Sangenis Bermejo, pertenece al ámbito de la divulgación científica. Su título utiliza un porcentaje concreto como elemento central, mientras su clasificación editorial lo sitúa dentro de la ciencia. Se trata de una publicación destinada a lectores interesados en contenidos científicos.",
+      "texto": "La evolución del conocimiento del universo interesa a lectores curiosos por la astronomía que buscan explicaciones sin ecuaciones. Los cuadernos de viaje permiten seguir las aportaciones de figuras como Copérnico, Einstein y Vera Rubin desde una perspectiva histórica y humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El 4% tiene 260 páginas y se presenta en tapa blanda. Punto Rojo Libros S.l. publica la edición en castellano, con fecha del 19 de noviembre de 2026. El volumen reúne bajo ese título el contenido científico atribuido a Roger Sangenis Bermejo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La expansión del universo y la curvatura del espacio y del tiempo forman parte de un recorrido por los cambios en nuestra comprensión del cosmos. El enfoque concede importancia a los errores, las observaciones inesperadas y la capacidad de reconocer los límites del conocimiento científico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta el final del tiempo comparte la reflexión sobre el conocimiento del cosmos y el lugar que ocupa la humanidad en él. El 4% organiza esa aproximación mediante episodios históricos de descubrimiento científico, mientras el volumen de Brian Greene relaciona materia, mente y búsqueda de significado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408333135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91c927c36b11da2c",
-  "origen": "copilot-web"
+  "fuente_hash": "ca4ccca62bb2a71d",
+  "origen": "chatgpt-web"
 }

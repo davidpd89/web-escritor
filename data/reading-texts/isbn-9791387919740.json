@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en el manga de aventuras y fantasía. El título lo identifica como el n.º 03/22, una circunstancia que conviene considerar si se busca una obra independiente en lugar de una colección numerada.",
+      "texto": "El tercer volumen de Yu-Gi-Oh! interesa a quienes disfrutan de los enigmas antiguos y los juegos con poderes ocultos. La resolución del Rompecabezas Milenario establece una conexión entre los desafíos intelectuales de Yugi y la aparición de un misterioso compañero.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 328 páginas y permite incorporar el volumen a una colección física de manga. La edición Kindle reduce el espacio necesario para guardar la colección y facilita su lectura en dispositivos electrónicos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los 12 años, incluye situaciones de acoso escolar hacia Yugi. Las burlas de sus compañeros y la aparición de desafíos vinculados a fuerzas sobrenaturales aportan elementos de tensión que pueden afectar a lectores sensibles a la intimidación.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Juego de las Tinieblas introduce una dimensión moral en los enfrentamientos de este manga. Las partidas dejan de funcionar como simples pasatiempos y adquieren un significado relacionado con la lucha contra el mal y las consecuencias de participar en ellas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yu-Gi-Oh! nº 04/22 y Yu-Gi-Oh! nº 05/22: 5 (Manga Shonen) pertenecen a la misma colección numerada de Kazuki Takahashi. Sus títulos identifican entregas posteriores a este volumen, por lo que la diferencia principal entre las tres obras es su posición dentro de la numeración.",
+      "texto": "La activación de poderes misteriosos conecta esta entrega con Dragon Quest: The Hero Avan and the Dark Lord of Hellfire. El conflicto de Yugi nace de la resolución de un antiguo rompecabezas, mientras la aventura de Dragon Quest presenta una fuerza desconocida que amenaza a su héroe en circunstancias desfavorables.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101311",
-        "isbn-9791388103995"
+        "isbn-9791387919993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69c90a88869d3d36",
+  "encargo": 2,
+  "fuente_hash": "35c7efdb046c6094",
   "origen": "chatgpt-web"
 }

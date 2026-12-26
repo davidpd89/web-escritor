@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John William Polidori y Théophile Gautier firman El vampiro, una lectura breve de terror para quien busca relatos clásicos en 122 páginas. El título centra la amenaza en la figura del vampiro, sin extensión de novela larga.",
+      "texto": "Dos relatos góticos del siglo XIX interesan a lectores que quieran conocer los antecedentes del vampiro literario moderno. John William Polidori y Théophile Gautier presentan historias donde la atracción amorosa se relaciona con la muerte y lo sobrenatural. El volumen reúne El vampiro y La muerta enamorada, con traducción y materiales de apoyo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Letra Minúscula ofrece El vampiro en tapa blanda y en Kindle. El impreso suma 122 páginas; la opción Kindle mantiene el mismo título de John William Polidori y Théophile Gautier sin encuadernación.",
+      "modulo": "encaje_documentado",
+      "texto": "El vampirismo aparece asociado a la seducción, el misterio y las relaciones amorosas prohibidas en dos narraciones del siglo XIX. El vampiro, de John William Polidori, y La muerta enamorada, de Théophile Gautier, ofrecen aproximaciones distintas a una misma figura sobrenatural. La reunión permite comparar cómo ambos autores relacionan deseo y muerte dentro de la tradición gótica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Ismael Quiroga Bardají reúne El vampiro y La muerta enamorada en castellano. Esta publicación incorpora un prólogo introductorio y notas explicativas que ayudan a situar los relatos en su contexto literario. Los materiales acompañan dos textos del siglo XIX y permiten reconocer elementos que contribuyeron a configurar la figura moderna del vampiro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de terror, de Edgar Allan Poe, comparte con El vampiro el relato breve de terror. Frente a ese volumen de Poe, este reúne a John William Polidori y Théophile Gautier en torno a un mismo título vampírico.",
+      "texto": "La muerta Enamorada permite leer por separado el relato de Théophile Gautier que también aparece en este volumen. El vampiro lo acompaña con la narración de John William Polidori, de modo que amplía la comparación entre distintas representaciones del vampirismo. Ambas lecturas comparten la relación entre atracción, muerte y elementos sobrenaturales, aunque el volumen conjunto incorpora notas y prólogo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467083927"
+        "isbn-9788496374300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bde359f6e2bc4cf7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d1b3919a02440517",
+  "origen": "copilot-web"
 }

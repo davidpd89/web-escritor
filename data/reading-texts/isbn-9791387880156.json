@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fábrica del odio: Discursos de odio y vulnerabilidad global reúne el análisis de Asunción Bernárdez Rodal en las áreas de ensayo y política y actualidad. Sus 326 páginas en castellano, fechadas el 2026-10-19, apuntan a quien busca estudio temático extenso.",
+      "texto": "Quienes estudian la comunicación pública y los mecanismos sociales de exclusión encontrarán un análisis centrado en el odio. El ensayo relaciona ejemplos históricos, políticos y mediáticos con la construcción de identidades colectivas, la normalización del rechazo y las posibilidades de recuperar la convivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Plaza y Valdés Editores ofrece La fábrica del odio: Discursos de odio y vulnerabilidad global en tapa blanda con 326 páginas y ISBN 9791387880156. No figura otra edición alternativa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El odio se estudia como un fenómeno cultural que condiciona las relaciones sociales y puede legitimar distintas formas de violencia. El análisis examina la circulación de imágenes y discursos, e incorpora la vulnerabilidad compartida, el cuidado y la responsabilidad de los medios como posibles respuestas a la polarización.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La era del hundimiento comparte con La fábrica del odio el análisis de una sociedad sometida a crisis simultáneas y procesos de polarización. El primero amplía la perspectiva hacia el deterioro ambiental, energético y social, mientras el segundo estudia cómo los discursos de rechazo contribuyen a configurar la convivencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399240122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f80a19f1d8d185a2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "cb6e3a0ddf6a2559",
+  "origen": "chatgpt-web"
 }

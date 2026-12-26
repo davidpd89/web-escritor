@@ -4,50 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de romance juvenil que buscan una novela extensa y vinculada a una serie. Sus 544 páginas encajan menos con quienes prefieren historias sentimentales breves o quieren comenzar una colección por su primera entrega.",
+      "texto": "El segundo Liberty Haven cierra la bilogía de Casey Adams y Oliver Grayson, recomendada desde los 14 años. Interesa a quienes ya conocen las normas que Casey se impuso y quieren saber cómo termina su relación con Oliver. El regreso de ambos al internado enfrenta los propósitos de él con la necesidad de ella de protegerse tras una decepción sentimental.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada para esta segunda entrega de Liberty Haven. La historia trata el dolor de una ruptura, las dificultades para recuperar la confianza y el conflicto entre los sentimientos y las decisiones personales. Casey regresa emocionalmente herida, mientras Oliver intenta reparar lo sucedido entre ambos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los siete propósitos de Oliver Grayson desarrolla un romance de reconciliación construido sobre dos listas de reglas personales. Oliver vuelve decidido a actuar de otra manera, mientras Casey intenta recuperar el control de su vida. La tensión nace de la distancia entre lo que ambos se han propuesto y lo que todavía sienten.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen esta presentación de la novela de Alina Not. Crossbooks publica el volumen en castellano, con 544 páginas y encuadernación flexible; el título lo identifica como el n.º 2 de Liberty Haven.",
+      "texto": "Los siete propósitos de Oliver Grayson se presenta en una edición con los cantos tintados. Esta característica afecta al acabado exterior del volumen, no al desarrollo de la historia. Publicada por Crossbooks el 2 de septiembre de 2026, corresponde al cierre de Liberty Haven y permite completar la bilogía con una presentación especial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda combina una extensión de 544 páginas con el acabado decorativo de los cantos tintados. Su encuadernación flexible facilita el manejo de un volumen extenso, mientras que el tratamiento de los bordes aporta un elemento visual para regalarlo o conservarlo en una colección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edicion",
+        "fecha_publicacion",
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bad Ash 1. Saltan chispas (Ficción) y Bad Ash 2. Sin miedo (Novela) comparten autora con este volumen de Liberty Haven. La diferencia práctica está en la colección elegida: el primer título permite comenzar otra serie de Alina Not, mientras que el segundo y esta novela ocupan posiciones posteriores en sus respectivas series según su numeración.",
+      "texto": "Los diez mandamientos de Casey Adams cuenta el comienzo de la relación en Liberty Haven, mientras Los siete propósitos de Oliver Grayson recoge sus consecuencias. El primero sitúa a Casey ante las reglas heredadas de su amiga y el ambiente del internado británico; el segundo desplaza el conflicto hacia Oliver y la posibilidad de reparar una relación dañada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408243274",
-        "isbn-9788408268383"
+        "isbn-9788408314776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f561e8b964a536e2",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cce5ce4a91f173f4",
+  "origen": "copilot-web"
 }

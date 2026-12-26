@@ -1,46 +1,42 @@
 {
   "id": "isbn-9791387722616",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Paje?, de Amparo Quiles, es una publicación infantil cuyo título plantea una pregunta sobre la figura del paje. La obra pertenece al ámbito de la literatura para niños y concentra su identificación temática en esa interrogación. Su extensión es de 32 páginas.",
+      "texto": "De 9 a 11 años, resulta adecuado para niños que empiezan a hacerse preguntas sobre la tradición de los Reyes Magos. Las inquietudes de Sofía ante los rumores escolares permiten tratar las dudas infantiles y la participación de los niños en las celebraciones familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Paje? se publica en tapa dura, con una extensión de 32 páginas. Imaginaria Books edita este título de Amparo Quiles en castellano, con fecha del 19 de noviembre de 2026. La encuadernación rígida corresponde a la edición infantil identificada en el catálogo.",
+      "modulo": "edad_y_formato",
+      "texto": "La historia navideña de Sofía ocupa 32 páginas y cuenta con ilustraciones de Chiara Boffi. Su extensión y presentación en tapa dura permiten una lectura autónoma dentro de la franja recomendada de 9 a 11 años, también adecuada para compartir en familia.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El soldadito de Plomo y ¿Paje? comparten una referencia a figuras identificadas por su función o condición dentro del título. Ros Cifuentes presenta a un soldadito como personaje central, mientras Amparo Quiles formula una pregunta alrededor de un paje. La diferencia visible está en que uno nombra directamente a su figura y el otro convierte esa identificación en una interrogación.",
+      "texto": "El encargo más difícil de los Reyes Magos comparte el protagonismo de esta tradición navideña dentro del cuento infantil ilustrado. Mientras aquel presenta un encargo complicado, ¿Paje? sitúa el conflicto en las dudas que experimenta una niña después de escuchar ciertos rumores en el colegio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387722548"
+        "isbn-9788414054765",
+        "isbn-9788410694422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a96f000152de8e3",
-  "origen": "copilot-web"
+  "fuente_hash": "e64ec7e37f150087",
+  "origen": "chatgpt-web"
 }

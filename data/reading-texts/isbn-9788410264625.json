@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con humor y formato de novela gráfica, Bardín el superrealista: ED. 30o aniversario (Novela grafica) encaja con quienes siguen la trayectoria de MAX y buscan una edición conmemorativa. Quienes prefieran narrativa tradicional en prosa o tramas realistas convencionales encontrarán una propuesta distinta.",
+      "texto": "Seguidores de Max y de Bardín celebran 30 años con reedición ampliada del Premio Nacional de Cómic 2007. Suma 80 páginas de historietas inéditas, remakes, colaboraciones y tomas alternativas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De los formatos disponibles, solo figura tapa dura para esta edición de 168 páginas publicada por Ediciones la Cúpula. Es la opción indicada para conservar en estantería o regalar una edición de aniversario, sin alternativa en tapa blanda, Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Hechos, dichos, ocurrencias y andanzas vuelven con material extra para propios y extraños. El conjunto busca asombrar y confundir además de reeditar la obra conocida en 168 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Peter Pank: Edición Integral. (VIBORA COMIX), de MAX: Peter Pank: Edición Integral., comparte autoría y enfoque de novela gráfica, aunque se trata de una edición de 30.º aniversario distinta. Con La biblioteca de Turpín, de MAX: La biblioteca de Turpín, de MAX. coincide en el mismo creador, mientras que aquí el reclamo principal es la efeméride editorial.",
+      "texto": "Peter Pank: Edición Integral recopila Peter Pank, Likantropunk y Pankdinista! del underground ochentero. Bardín el superrealista amplía en cambio un solo libro premiado con inéditos y rarezas por su aniversario.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788410264809",
-        "isbn-9788410264021"
+        "isbn-9788410264809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9625cbc469585309",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "885e54fb43f9ed34",
+  "origen": "meta-web"
 }

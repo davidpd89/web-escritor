@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia y la política del Perú desde una perspectiva periodística. Se aleja de lo que busca quien prefiere la producción novelística de Mario Vargas Llosa o una introducción histórica breve.",
+      "texto": "El pensamiento de Mario Vargas Llosa sobre su país interesa a lectores de periodismo y estudios sobre la sociedad peruana. La recopilación permite acercarse a su faceta como articulista y conocer sus posiciones sobre asuntos culturales, acontecimientos históricos y cuestiones políticas del Perú.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El segundo volumen de la obra periodística de Mario Vargas Llosa agrupa sus escritos dedicados al Perú en 832 páginas. Publicado el 27 de junio de 2024, incorpora un prólogo de Carlos Granés que contextualiza la relación intelectual del escritor con su país.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El Perú constituye el eje geográfico de una obra que combina periodismo, historia y reflexión política. Su planteamiento permite acercarse a estas cuestiones mediante los escritos de Mario Vargas Llosa, en lugar de seguir una exposición exclusivamente histórica.",
+      "texto": "La vinculación personal del escritor con el Perú proporciona el hilo conductor de los artículos seleccionados. El enfoque periodístico reúne distintas dimensiones de la realidad nacional, relacionando las manifestaciones culturales con las circunstancias históricas, sociales y políticas del país.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 832 páginas en castellano. Su extensión permite distribuir la lectura en sesiones independientes y utilizar el ejemplar físico para subrayar pasajes o incorporar anotaciones.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y orientación periodística con El reverso de la utopía: América Latina y Oriente Medio (Obra periodística Vargas Llosa III): Obra periodísitica III (Hispánica). Mientras aquel amplía su ámbito geográfico a América Latina y Oriente Medio, este volumen concentra su atención en el Perú.",
+      "texto": "El reverso de la utopía continúa la recopilación periodística con reflexiones sobre los problemas de los proyectos políticos transformadores. El país de las mil caras mantiene un ámbito geográfico centrado en el Perú, donde los asuntos políticos conviven con observaciones sobre la cultura, la sociedad y la historia nacional.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -46,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ece944041019bde1",
+  "encargo": 2,
+  "fuente_hash": "4b9d06b73f1add83",
   "origen": "chatgpt-web"
 }

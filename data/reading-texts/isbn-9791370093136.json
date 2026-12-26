@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cultura, socialismo y revolución (Urgentes), de Rosa Luxemburg, reúne pensamiento político y memoria en 248 páginas. Su eje combina análisis de poder con perspectiva histórica y biográfica dentro del catálogo de Alianza Editorial. Encaja con lectores interesados en teoría crítica y debates sobre el movimiento obrero.",
+      "texto": "Estudiosos de Rosa Luxemburg menos conocida encuentran aquí su reflexión sobre arte, literatura y cultura. Andrea Pérez Fernández reúne escritos de historia cultural y ensayos sobre Tolstói, Mickiewicz o Korolenko.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Doscientas cuarenta y ocho páginas presenta la edición en tapa dura de Alianza Editorial, publicada el 2026-10-01. Solo consta Tapa dura entre los formatos disponibles para el ISBN 9791370093136. El sello integra el volumen en su línea Tapa dura · Alianza Editorial.",
+      "modulo": "esta_edicion",
+      "texto": "Alianza Editorial lo presenta en tapa dura dentro de Urgentes, con traducción de Andrea Pérez Fernández y epílogo de Nuria Sánchez Madrid. La antología ordena esa faceta cultural como clásico para leer sin prisa, en 248 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "isbn13",
-        "edicion"
+        "edicion",
+        "titulo",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La emancipación se piensa también como herencia crítica de lo creado por la humanidad, con sus contradicciones. La cultura no aparece como adorno, sino como dimensión central de la revolución socialista y del cuidado de la vida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la ballena reúne artículos de George Orwell de 1936 a 1946 sobre política y literatura, en clave de crítica cultural. Zona a defender comparte compromiso con el mundo heredado, pero no antologa a una pensadora clásica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420439310",
+        "isbn-9788434440494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb8e36ec49512403",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ab91be170845e521",
+  "origen": "meta-web"
 }

@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie de David Valcárcel Crespo y quiere un cuento de otoño breve, de 28 páginas, en castellano. El título lo identifica como el n.º 8 y la editorial lo incluye en infantil, no en novela larga para lectores que buscan tramas extensas.",
+      "texto": "Recomendable de los 2 a los 4 años para niños que empiezan a descubrir animales silvestres durante sus paseos. El encuentro con Tizo permite explicar por qué un erizo necesita permanecer en su hábitat y cómo se prepara para afrontar los meses fríos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 28 páginas de Rosa, el erizo Tizo y el gato Rosalino: Un cuento de otoño de Rosa y Rosalino: 8 (Rosa y el gato Rosalino) se pasan con facilidad en lectura compartida y se guardan en cualquier estante. Es el formato que recogen los formatos disponibles para la edición de Valcar Ediciones.",
+      "modulo": "como_se_utiliza",
+      "texto": "Imitar el crujido de las hojas y localizar las mariquitas escondidas convierte las ilustraciones en un pequeño juego. El adulto puede aprovechar las escenas del jardín para explicar qué alimentos consume un erizo y por qué conviene ofrecerle agua en lugar de leche.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El castañar, las hojas caídas y la aparición de la escarcha proporcionan referencias visuales para reconocer el otoño. Las 28 páginas ilustradas y la cubierta de tapa blanda permiten compartir este recorrido estacional con pequeños que todavía necesitan ayuda para leer.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rosa, la mariposa Mimosa y el gato Rosalino acerca igualmente a los pequeños a los animales mediante los cambios de estación, aunque desde un escenario primaveral. La aventura de Tizo se centra en la preparación para el invierno y en ayudar a la fauna silvestre sin domesticarla.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399307467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd8d4ba76c3ce4c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "acc7c2d31c31eaba",
+  "origen": "chatgpt-web"
 }

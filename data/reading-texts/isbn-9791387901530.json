@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las piezas breves de Disney. Princesas. Cuentos de 3 minutos para ir a dormir encajan con rutinas nocturnas en familia donde importa ajustar el tiempo de lectura. Publicado por Libros Disney en tapa dura con 48 páginas, reúne historias cortas vinculadas al universo de las princesas.",
+      "texto": "Peques desde los 3 años escuchan cuentos de Ariel, Rapunzel, Mulán y Bella antes de dormir. Cada historia dura 3 minutos, pensada para arropar y cerrar el día o para otro momento breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El recopilatorio suma 48 páginas en tapa dura y se indica desde los 3 años. Cuentos de 3 minutos permiten elegir una princesa por noche sin alargar la rutina de ir a la cama.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la función de cierre de jornada con 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), aunque aquí no se apoya en guías ni pautas del método BabyREM. A diferencia de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, centra el reparto en las princesas.",
+      "texto": "Mickey Mouse. Cuentos de 5 minutos. Navidad reúne cuentos navideños de Mickey y sus amigos. Aquí las protagonistas son princesas como Ariel o Bella y cada cuento baja a 3 minutos para dormir.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487803",
-        "isbn-9791387901516"
+        "isbn-9791387902261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b382ba34c993d63",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2f944d790c3052a7",
+  "origen": "meta-web"
 }

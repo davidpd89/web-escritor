@@ -1,37 +1,46 @@
 {
   "id": "isbn-9791387526955",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Princesas. Superstickers, de Disney, reúne 56 páginas en tapa blanda dentro de la clasificación Infantil y juvenil > Edad sin indicar. Libros Disney lo editó el 17 de junio de 2026 centrado en el catálogo de Princesas.",
+      "texto": "Niñas y niños desde los 3 años que siguen a Ariel y Vaiana encuentran pegatinas gigantes y brillantes de las princesas. El libro mezcla pasatiempos, juegos y páginas para colorear en sus mundos Disney.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se pega, se colorea y se resuelven pasatiempos sin seguir un orden de lectura. Las pegatinas gigantes y brillantes son el centro de la actividad, con juegos repartidos entre Ariel, Vaiana y las demás princesas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 56 páginas de actividades se indican desde los 3 años, con pegatinas grandes fáciles de manipular. Colorear y jugar ocupan el tiempo en sesiones cortas, sin exigir lectura autónoma de textos largos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte formato de pegatinas y sello de Libros Disney con Stitch. Superstickers, aunque cambia el elenco principal hacia Princesas. También se acerca a Disney. Princesas. Cuentos de 3 minutos para ir a dormir por el universo, pero sin el formato de lectura breve nocturna.",
+      "texto": "Stitch. Superstickers repite pegatinas gigantes y brillantes con actividades para colorear. Cambia el reparto: Stitch y Lilo frente a Ariel, Vaiana y el resto de princesas Disney en sus propios mundos.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387526948",
-        "isbn-9791387901530"
+        "isbn-9791387526948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f66bafbe5a78609",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "122ee96241af8aae",
+  "origen": "meta-web"
 }

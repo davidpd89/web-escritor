@@ -4,39 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bloc de Sudokus 12 (\"Desafío\"), de Varios autores, es para quien quiere sudokus reunidos en bloc y no crucigramas ni sopas. Megastar Editorial lo incluye en tiempo libre y el título lo distingue con el 12 y la palabra Desafío.",
+      "texto": "El lector recomendado hace sudokus en versión Desafío de Megastar. Son 192 páginas en tapa blanda para amantes de las palabras y la lógica, dentro de la colección de pasatiempos de Megastar Libros.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa blanda forman la edición de Megastar Editorial en castellano. Bloc de Sudokus 12 (\"Desafío\") no consta en otro formato.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de Sudokus 24 comparte sudokus en bloc con Bloc de Sudokus 12 (\"Desafío\"), pero su título cambia el 12 por el 24 y no lleva Desafío. Bloc de Crucigramas 12 (\"Desafío\") conserva número y Desafío, aunque sustituye los sudokus por crucigramas.",
+      "texto": "Bloc de Sudokus 24 amplía sudokus de Megastar a un bloc más grueso que este de 192 páginas. El 12 Desafío se queda en formato menor, marcado como desafío en su propia línea.",
       "evidencias": [
         "afines_catalogo",
+        "numero_paginas",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9789493361850",
         "isbn-9789493482111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60c4bb0917a7566f",
+  "encargo": 2,
+  "fuente_hash": "6196f1b8224bcdb2",
   "origen": "meta-web"
 }

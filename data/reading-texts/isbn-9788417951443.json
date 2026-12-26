@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Editorial Alfabeto publica La verdad nunca es vana: Aforismos en 112 páginas de Stefan Zweig. La editorial lo incluye en ensayo y filosofía, aunque Amazon lo coloca en ficción literaria y literatura mundial.",
+      "texto": "Recomendado para lectores de aforismos breves de Stefan Zweig sobre paz, cultura e incomprensión. Su mirada antibelicista nace de exilio, persecución, censura y diáspora por oponerse al nazismo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Amor por libros y autores se mezcla con cerrazón de ideologías de Europa y contradicciones actuales. Zweig leyó historia, poesía, teatro, relatos y novelas, y condensa esa cultura en 112 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Montaigne: 160 y Nietzsche (Clásicos) ponen el foco en Montaigne y en Nietzsche como figuras centrales de Stefan Zweig. Freud: Esbozo del alma: 14 (seriecero) hace algo parecido con Freud. La verdad nunca es vana: Aforismos cambia ese retrato de una figura por aforismos reunidos en 112 páginas, entre ensayo y filosofía.",
+      "texto": "Encuentros con libros comparte lector empedernido, con reseñas en prensa y prólogos a otros autores. Nietzsche retrata soledad al hablar, luchar y sufrir, frente a aforismos sobre paz y cultura.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788496834293",
         "isbn-9791388182563",
-        "isbn-9791399083750"
+        "isbn-9788417346652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9b5eaafc107d4a8",
+  "encargo": 2,
+  "fuente_hash": "1d873a056daccdb6",
   "origen": "meta-web"
 }

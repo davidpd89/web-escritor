@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que disfruta de Academia Unicornio en fantasía y aventuras y prefiere cuentos breves de 32 páginas. No encaja con quien busca novela extensa o historias sin entorno escolar mágico.",
+      "texto": "Quien lee desde los 6 años cuentos de unicornios tiene aquí a Isabel y Río en Isla Unicornio. Flores estelares, baile de máscaras y hadas del sotobosque ponen a prueba su vínculo mágico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Academia Unicornio. Bajo la luna de las hadas: Cuento circula en Tapa dura con 32 páginas y también en Kindle, ambas de Planeta Junior. La tapa dura aguanta mejor la relectura y el regalo, en Kindle se lleva entero en el móvil.",
+      "modulo": "edad_y_formato",
+      "texto": "Son 32 páginas en tapa dura o Kindle, formato de cuento para fans de la serie de Netflix. La luna de las hadas concentra una aventura completa sin pasar a narrativa larga.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Academia Unicornio. El Lago Destellos: Narrativa 2, de Academia Unicornio, comparte autoría y línea de fantasía y aventuras, pero aquel es Narrativa 2 y este es cuento. Frente a Academia Unicornio. La venganza de Morticela: Narrativa 3, de Academia Unicornio, mantiene el mismo universo, aunque ese es Narrativa 3 y este es cuento breve de Academia Unicornio.",
+      "texto": "Academia Unicornio. Sophia encuentra su unicornio también es cuento breve donde Sophia y Estrella descubren su vínculo frente a Morticela. Bajo la luna de las hadas cambia protagonistas a Isabel y Río, con flores estelares, baile de máscaras y magia de hadas del sotobosque.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408314684",
-        "isbn-9788408323846"
+        "isbn-9788408314660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6cc598ae79c37ad",
+  "encargo": 2,
+  "fuente_hash": "0b3293c191de9463",
   "origen": "meta-web"
 }

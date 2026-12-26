@@ -3,28 +3,52 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "Amazon lo coloca en Fantasía y ciencia ficción y también en Romántica dentro de Juvenil (desde 12 años). La editorial lo incluye en juvenil y lo presenta por fin en español.",
+      "modulo": "para_quien",
+      "texto": "Lectoras que empiezan Zodiac Academy desde su primer tomo, de tres. Darcy y Tory Vega llegan desde una vida mortal sin dinero ni familia, y esta entrega abre en español la saga de Caroline Peckham y Susanne Valenti.",
       "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Darcy y Tory Vega, gemelas sin dinero ni familia en el mundo mortal, abren una lectura seriada de fantasía y romance juvenil. El 25 de diciembre de 2026 figuraba como nº 1 en Novelas contemporáneas de ciencia ficción y terror para jóvenes.",
+      "evidencias": [
+        "sinopsis_editorial",
         "genero_amazon",
-        "sinopsis_editorial"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Con sobrecubierta en tapa dura, esta edición especial presenta El despertar como inicio de Zodiac Academy. Crossbooks lo publica por fin en español, con 480 páginas y también en tapa blanda, Kindle y audiolibro.",
+      "evidencias": [
+        "edicion",
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Zodiac Academy 2. Despiadados. Edición especial: Edición con cantos tintados (Ficción) es la segunda entrega tras El despertar de Darcy y Tory Vega. Zodiac Academy 3. El Ajuste. Edición especial: Edición con cantos tintados (Ficción) continúa después como tercera entrega.",
+      "texto": "Zodiac Academy 2. Despiadados / Zodiac Academy 2. Ruthless Fae continúa la saga con un romance más oscuro y mayor intriga mágica. El despertar sitúa antes a Darcy y Tory Vega, marcadas por sobrevivir en el mundo mortal sin dinero ni familia.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408327967",
-        "isbn-9788408332336"
+        "isbn-9786073947657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d33554252fabe18",
+  "encargo": 2,
+  "fuente_hash": "95efeb83d8f8c59c",
   "origen": "meta-web"
 }

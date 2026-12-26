@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el misterio y la tensión de las apuestas en formato cómic. Quien no conozca la serie puede perderse, porque el título lo identifica como el n.º 20 y retoma tramas anteriores.",
+      "texto": "El volumen 20 de Kakegurui continúa las luchas internas de la Academia Hyakkaou para lectores desde los 16 años. El nuevo Consejo de Estudiantes y la AMPA han dejado de actuar de manera coordinada, mientras Yumeko participa en otra partida. La historia desarrolla alianzas inestables y enfrentamientos que afectan a Mary.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para leer sus 194 páginas y continuar la colección. Resulta práctico para quien colecciona Kakegurui: Jugadores dementes núm. 20 junto a los tomos anteriores.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años y la trama presenta una escalada de enfrentamientos entre grupos de la Academia Hyakkaou. Las apuestas adquieren consecuencias cada vez más graves y los participantes utilizan estrategias de presión y traición. El contenido descrito se centra en la tensión psicológica y las amenazas derivadas de la competición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ruptura de la disciplina interna del Consejo de Estudiantes y la AMPA convierte la Academia Hyakkaou en un escenario de maniobras individuales. Yumeko entra en una nueva competición mientras Mary atrae la atención de un integrante de la asociación. El conflicto depende de alianzas cambiantes y de apuestas que alteran las relaciones de poder.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kakegurui Twin 08: 8 (Kakegurui Twin: Jugadores dementes), de Homura Kawamoto, comparte autor y mundo de apuestas, pero sigue una línea paralela con otros protagonistas. Kakegurui: Jugadores dementes núm. 20, de Homura Kawamoto, continúa la serie principal en su número 20.",
+      "texto": "Kakegurui: Jugadores dementes núm. 16 concentra la disputa en Kirari, Ririka y Mary durante las elecciones estudiantiles. Kakegurui: Jugadores dementes núm. 08 presenta el inicio de ese proceso y sus reglas. El volumen 20 desarrolla una etapa de enfrentamiento abierto entre el Consejo y la AMPA, con decisiones individuales que rompen las alianzas anteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387885397",
-        "isbn-9791387885939",
-        "isbn-9791370520069",
-        "isbn-9791370520212"
+        "isbn-9791387885380",
+        "isbn-9791387885847",
+        "isbn-9791387885458",
+        "isbn-9791387885700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5c06e7f6167ea76",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7c176d7978522822",
+  "origen": "copilot-web"
 }

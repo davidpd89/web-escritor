@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caligrafía secreta: 351 (Gran Angular), de César Mallorquí, se orienta a lectores de narrativa juvenil interesados en una obra cuyo título destaca la escritura secreta. Pertenece a Gran Angular y se presenta como narrativa contemporánea, con la caligrafía como referencia temática explícita.",
+      "texto": "Diego Atienza busca con su maestro un manuscrito en 1789, mientras el pueblo francés se levanta. Lectores juveniles de misterio histórico encontrarán miedo, locura y una caligrafía secreta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La caligrafía secreta: 351 (Gran Angular) cuenta con 240 páginas en tapa blanda. Ediciones SM publicó esta edición en castellano en 2018, dentro de Gran Angular y con el número 351 incorporado al título. Es el formato recogido para esta obra de César Mallorquí.",
+      "modulo": "encaje_documentado",
+      "texto": "En 1789, Diego Atienza y su maestro buscan un manuscrito tras la desaparición de un viejo amigo, mientras el pueblo francés se levanta. La caligrafía oculta un secreto terrible y el miedo, la locura, el suicidio y la muerte rodean una búsqueda que perturbará sus vidas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La catedral lleva a Telmo Yáñez a Gran Bretaña para participar en una edificación colosal con misterios terribles. Diego Atienza se mueve en 1789 tras un manuscrito cuya visión perturba a quien lo contempla.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467593532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e25f909b59b0127a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "86be0388ed044d9e",
+  "origen": "meta-web"
 }

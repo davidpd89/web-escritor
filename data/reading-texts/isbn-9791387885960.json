@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hyuganatsu continúa Los diarios de la boticaria con el volumen que el título identifica como el n.º 16. Devir lo incluye en cómic y novela gráfica, aventuras y fantasía. Su publicación editorial figura el 2026-09-30 en castellano.",
+      "texto": "Para seguidores ya avanzados: es el volumen 16 y exige conocer a Shenmei, Lakan, Jinshi y Shishou. Maomao queda retenida como boticaria en una fortaleza mientras se prepara un ataque del ejército.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los diarios de la boticaria núm. 16 figura solo en tapa blanda entre los formatos disponibles de Devir. Son 168 páginas en castellano de Hyuganatsu. El ISBN registrado es 9791387885960, con fecha 2026-09-30.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 13 años, pero este volumen 16 sube la tensión respecto a un caso de palacio. Hay una fortaleza, un posible ataque del ejército contra Shishou y niños como Kyôu dentro del recinto fortificado.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "isbn13",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encaje es de encierro y estrategia: Shenmei retiene a Maomao como boticaria tras descubrirla en un almacén del pueblo del zorro. Mientras tanto, Lakan aconseja a Jinshi movilizar al ejército, así que la lectura alterna cautiverio y decisión militar.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de la boticaria núm. 15, de Hyuganatsu, queda inmediatamente antes en la numeración. Los diarios de la boticaria núm. 16 avanza un paso dentro de la misma serie y con el mismo autor. Esa cercanía numérica marca el orden entre ambas entregas.",
+      "texto": "Si se viene de Los diarios de la boticaria núm. 15, el festival y el eunuco desaparecido dejan paso a una batalla en la fortaleza. Los diarios de la boticaria Núm. 17 continúa con Loulan y el motivo del traslado.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387885823",
+        "isbn-9791370520380",
         "isbn-9791388450778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5a3ec98f7a75a5a",
+  "encargo": 2,
+  "fuente_hash": "8a49cdc2a171bc61",
   "origen": "meta-web"
 }

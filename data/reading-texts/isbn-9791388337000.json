@@ -1,30 +1,39 @@
 {
   "id": "isbn-9791388337000",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guillermo Fesser firma A 55 millas por hora, una propuesta de 480 páginas orientada a quienes disfrutan de los libros de viajes. Quien busque una lectura ligera o de pocas páginas encontrará un recorrido más largo de lo habitual.",
+      "texto": "Viajeros de carretera por Estados Unidos acompañan a Guillermo Fesser a 55 millas por hora por rutas comarcales. Su tesis es que sin contribución hispana el país no habría alcanzado la independencia.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Menphis como fuerte de San Fernando de las Barrancas, Juan Rodríguez en Manhattan en 1613 y pesos de plata en Boston componen la huella hispana. El enfoque mezcla reportaje, erudición y humor en poblaciones remotas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa dura de Contraluz protege mejor sus 480 páginas en biblioteca o como regalo, mientras que Kindle permite llevar el texto completo en dispositivos compatibles. Ambos formatos figuran disponibles para esta obra de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "En el país de los huemules viaja por la Patagonia desde Santiago de Chile hasta Ushuaia, entre araucarias y campos de hielo. Los navegantes recorre el imperio perdido de Portugal; Fesser se queda en carreteras estadounidenses.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788416443260",
+        "isbn-9788411077927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a9d10025b845da3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b8117ff7b3f1a251",
+  "origen": "meta-web"
 }

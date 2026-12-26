@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El adversario (Panorama de narrativas), de Emmanuel Carrère, se sitúa entre el misterio y el thriller, con una vinculación editorial a la narrativa contemporánea y el ensayo. Su clasificación corresponde a lectores adultos interesados en obras de intriga que también incorporan una dimensión reflexiva.",
+      "texto": "Lectores de novela de hechos reales encuentran el caso de Jean-Claude Romand contado por Emmanuel Carrère. El 9 de enero de 1993 mató a su mujer, sus hijos y sus padres tras mentir desde los dieciocho años fingiendo ser médico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El adversario (Panorama de narrativas) se ofrece en tapa blanda, Kindle y audiolibro. La edición impresa de Editorial Anagrama consta de 176 páginas en castellano y lleva el ISBN 9788433950482; Kindle proporciona una versión electrónica y el audiolibro una narración sonora.",
+      "modulo": "encaje_documentado",
+      "texto": "Carrère asistió a su proceso y reconstruye día tras día una vida de soledad, impostura y ausencia. Las horas en parkings de autopistas o en los bosques del Jura sustituyen al trabajo que Romand decía tener.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las pruebas de mi inocencia (Panorama de narrativas) comparte con El adversario (Panorama de narrativas) su pertenencia a la colección Panorama de narrativas y su vinculación temática con cuestiones de responsabilidad e inocencia. Jonathan Coe sitúa la inocencia en el centro de su título, mientras Emmanuel Carrère presenta una obra clasificada como misterio y thriller, con una dimensión ensayística.",
+      "texto": "Koljós también mezcla historia real y mirada íntima, pero sobre la familia de Carrère y su madre Hélène. El adversario se concentra en Romand y su impostura, comparado con A sangre fría de Truman Capote.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433949295"
+        "isbn-9788433949097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c0450da3b05816d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3170d6b8b4f7b9a6",
+  "origen": "meta-web"
 }

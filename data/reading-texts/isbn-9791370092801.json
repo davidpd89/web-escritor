@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 200 páginas en castellano, Demian: Historia de la juventud de Emil Sinclair (Urgentes) lleva la firma de Hermann Hesse dentro de la narrativa contemporánea. Su publicación en Alianza Editorial data del 17 de septiembre de 2026.",
+      "texto": "El crecimiento de Emil Sinclair interesa a lectores de novelas de formación con preguntas filosóficas. Hermann Hesse presenta a un niño que distingue entre un mundo familiar seguro y otro asociado al miedo y la transgresión. Su encuentro con Max Demian cuestiona esa división y lo impulsa a buscar una identidad propia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato disponible para Demian: Historia de la juventud de Emil Sinclair (Urgentes) en este catálogo. Esta edición de Alianza Editorial reúne 200 páginas bajo la etiqueta Tapa dura · Alianza Editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "Emil Sinclair intenta mantenerse dentro de las normas familiares mientras siente curiosidad por aquello que considera prohibido. Max Demian introduce preguntas que desestabilizan su interpretación del bien y del mal. La novela sigue ese proceso de transformación y plantea el coste de abandonar las certezas recibidas para construir una visión personal.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Siddhartha también presenta una búsqueda de identidad y conocimiento espiritual, pero sigue a un hombre que intenta alcanzar la verdad mediante la renuncia. Demian aborda ese conflicto desde la adolescencia y la ruptura con las normas familiares. Ambas novelas relacionan el crecimiento personal con el cuestionamiento de las creencias heredadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466382595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8e3b4d7255d85fc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8bb49cd66d21ea17",
+  "origen": "copilot-web"
 }

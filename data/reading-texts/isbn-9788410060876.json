@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sigo estando aquí / Fake lleva el número 289 y la marca Teatro junto al nombre de Claudine Galea. Sus 166 páginas corresponden a un texto dramático, no a una novela con ese título doble. Fake, tras la barra, forma parte del título completo.",
+      "texto": "Lectores de teatro contemporáneo de autoras vivas tienen aquí dos textos de Claudine Galea en Contemporáneos RESAD. Sigo estando aquí y Fake son muy diferentes, pero ambos nacen de repente, sobreviven por defecto y se fortalecen desde la falta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Claudine Galea suma 166 páginas en tapa blanda en Ediciones Antígona. Sigo estando aquí / Fake: 289 (Teatro) se presenta con ese número y esa marca en el título. No hay Kindle ni tapa dura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Una mujer habita una historia que ya no siente suya porque no tuvo tiempo de construir la propia y se refugia en silencio en otra temporalidad. En Fake, una amistad, un amor, ambas cosas o ninguna se arman desde la fisura, la carencia y lo que podría llegar a ser.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El aguante: 270 (Teatro) comparte numeración teatral y brevedad de título con Sigo estando aquí / Fake: 289 (Teatro). La diferencia visible está en el título doble de Claudine Galea, con Fake tras la barra. Aquel se anuncia con una sola palabra, El aguante, y el número 270.",
+      "texto": "Teatro sin fin reúne las obras teatrales de Alejandro Jodorowsky en un solo volumen. Este libro limita el foco a dos piezas de Galea sobre carencia, deseo y basculación hacia la locura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410060616"
+        "isbn-9788499080789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfe4da074c37c763",
+  "encargo": 2,
+  "fuente_hash": "538351852adaa76a",
   "origen": "meta-web"
 }

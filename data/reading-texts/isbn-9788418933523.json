@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela de ajedrez (Clásicos ilustrados), de Stefan Zweig, se publica en Editorial Alma con 96 páginas, entre clásicos y narrativa contemporánea. Consta solo en tapa dura y su publicación editorial es del 15 de febrero de 2023. Carta de una desconocida (Clásicos ilustrados) y Los ojos del hermano eterno (Clásicos ilustrados) ofrecen el mismo marco de colección.",
+      "texto": "Una partida de ajedrez durante un viaje marítimo sirve para examinar la violencia psicológica del nazismo. Interesa a lectores de novelas breves donde un enfrentamiento intelectual revela conflictos históricos y personales. Stefan Zweig sitúa la acción entre Nueva York y Buenos Aires, con un campeón mundial y un pasajero desconocido.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El campeón mundial de ajedrez viaja hacia Buenos Aires cuando varios pasajeros deciden enfrentarse a él. La intervención de un desconocido modifica la partida y desplaza el interés hacia su pasado. Zweig utiliza el juego como estructura narrativa para desarrollar una crítica del horror nazi y examinar las consecuencias psicológicas de la violencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mendel, el de los libros (Clásicos ilustrados) mantiene la misma colección de Editorial Alma. Una historia crepuscular: 69 se presenta con numeración 69, sin la referencia a Clásicos ilustrados.",
+      "texto": "Novela de ajedrez: 10 presenta otra edición del mismo relato sobre una partida durante un viaje marítimo. Carta de una desconocida también utiliza una revelación progresiva para reconstruir una experiencia personal, pero mediante una confesión escrita. Novela de ajedrez concentra esa revelación en el encuentro entre un campeón mundial y un pasajero misterioso.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418933547",
-        "isbn-9788416011681"
+        "isbn-9788495359452",
+        "isbn-9788418933554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be9c8b94842c6252",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "da917bc0815f0d2f",
+  "origen": "copilot-web"
 }

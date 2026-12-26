@@ -4,16 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien quiera empezar Club Cookies desde el principio encuentra aquí a Zélie, Clara y Anaëlle y la llegada de Félix, el vecino nuevo. El encargo de preparar 500 cookies para un proyecto solidario y la desaparición de las galletas mueven la historia en 128 páginas.",
+      "texto": "Lectores desde los 8 años que buscan amistad y cocina empiezan aquí Club Cookies con Zélie, Clara y Anaëlle. Deben preparar 500 cookies para un proyecto solidario, las galletas desaparecen y Félix, el vecino nuevo, entra en sospecha.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Amigas para siempre tiene 128 páginas, edad recomendada a partir de los 8 años y abre Club Cookies, serie de dos volúmenes. Ese tamaño permite presentar la guarida del club, la llegada de Félix y el misterio de las 500 cookies desaparecidas.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Club Cookies 2. Una fiesta muy dulce continúa con Zélie ante la llegada de un bebé a su familia. Este primer volumen, en cambio, plantea la formación del club, la irrupción de Félix y el misterio de las 500 cookies desaparecidas.",
+      "texto": "Club Cookies 2. Una fiesta muy dulce continúa con el bebé que llega a la familia de Zélie y un baby shower sorpresa. Este primer tomo se centra antes en fundar el club de Zélie, Clara y Anaëlle y en averiguar quién se llevó las galletas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca5f413ea740bfbb",
+  "encargo": 2,
+  "fuente_hash": "2542b7d36672f500",
   "origen": "meta-web"
 }

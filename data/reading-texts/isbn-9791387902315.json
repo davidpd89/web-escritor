@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado a partir de 3 años y ubicado en la franja de 3 a 5 años, acerca a los personajes de Ice Age a primeros lectores mediante poco texto e ilustraciones a todo color. Combina el cuento breve con el juego simbólico en un formato resistente de cartón.",
+      "texto": "Peques desde los 3 años, en fase de primeros lectores, encuentran historias de Ice Age con poco texto. Las ilustraciones a todo color y las figuritas convierten la lectura en juego posterior.",
       "evidencias": [
-        "genero_amazon",
-        "edicion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Primero se leen las historias en sus 12 páginas de cartón y, al terminar, los niños utilizan las figuritas de los personajes y el tapete gigante incluidos para inventar cómo continúa la aventura. Está concebido para alternar la lectura compartida con el juego libre e imaginativo.",
+      "texto": "Tras leer cada historia se despliega el tapete gigante y salen las figuritas. Moviendo a los personajes de Ice Age, el niño inventa cómo sigue la aventura más allá de las páginas.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tres años y 12 páginas en tapa dura dejan la parte leída muy breve. El peso recae en el tapete gigante y las figuritas, pensados para manos pequeñas y juego en el suelo.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte formato de cuento con figuritas y tapete con El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete, diferenciándose únicamente por estar ambientado en Ice Age. En cambio, Aprendo a leer con cómics Disney - Ice Age: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney) prescinde de los juguetes y se enfoca en el cómic en mayúsculas para leer.",
+      "texto": "El Rey León. Libroaventuras repite cuento, figuritas y tapete con otros personajes. Aprendo a leer con cómics Disney - Ice Age se queda en cómic con mayúsculas, sin tapete para seguir jugando.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55ee633a530872ad",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6651cf0b0b3f6d85",
+  "origen": "meta-web"
 }

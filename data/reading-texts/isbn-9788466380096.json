@@ -4,61 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de Quererte, con Zac Anderson y Grace Harris en un viaje de California a Nueva York. Adultos es la edad recomendada para esta comedia romántica de Violeta Reed.",
+      "texto": "Segunda entrega de Quererte, indicada para lectores adultos de comedia romántica con viaje en coche en 464 páginas. Violeta Reed empareja a Grace Harris y Zac Anderson entre California y Nueva York.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "edad_recomendada",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ruta 66 y 3.000 millas estructuran el trato entre Zac Anderson, médico que se muda a Manhattan, y Grace Harris, editora jefa. Él no cree en finales felices; ella vive por los sí, quiero.",
+      "texto": "Un apuro laboral lleva a Grace a aceptar un traslado de 3.000 millas junto a un médico reacio al compromiso. El conflicto nace de la incompatibilidad cotidiana bajo convivencia forzada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Verano identifica esta edición limitada de Quizá sí quiero (Quererte 2), publicada por Penguin Bolsillo en bolsillo flexibook. Violeta Reed firma 464 páginas en castellano, con fecha editorial 2026-06-04 e ISBN 9788466380096.",
+      "texto": "Edición limitada de verano en bolsillo flexibook de Penguin Bolsillo, concebida para lectura portátil de 464 páginas. Encaja con el tono de ruta frente a tomos rígidos de sobremesa.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "autores",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "464 páginas de Violeta Reed existen en tapa blanda, Kindle y audiolibro. Penguin Bolsillo vincula el bolsillo flexibook a la edición limitada · Verano; Kindle y audiolibro quedan fuera de esa presentación.",
-      "evidencias": [
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yo también no es te quiero (Quererte 1) (edición especial limitada) (Ficción), de Violeta Reed, abre la serie Quererte antes de Zac Anderson y Grace Harris. Quizá sí quiero (edición limitada · Verano) (Quererte 2) continúa con el viaje por la Ruta 66.",
+      "texto": "Sigue a Yo también no es te quiero en el universo de la serie, pero sustituye la corrección de novelas por el trayecto de la Ruta 66. Frente a Los finales perfectos no existen, apuesta por el choque inicial antes que por el divorcio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425361401"
+        "isbn-9788425361401",
+        "isbn-9788425371745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13acb350736e5093",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e3577f586a2105c1",
+  "origen": "gemini-web"
 }

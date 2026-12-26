@@ -4,55 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los clásicos de temática romántica y en la narrativa de Emily Brontë. Sus 416 páginas ofrecen una lectura de mayor extensión que la buscada por quienes prefieren relatos románticos breves.",
+      "texto": "Lectores que llegan por la película encuentran la única novela de Emily Brontë, de 1847, en bolsillo. Catherine, hija del propietario, convive con Heathcliff, niño abandonado de habla ininteligible llevado a la casa solariega.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La irrupción de Heathcliff cambia para siempre la vida familiar en Cumbres Borrascosas. Su historia con Catherine se presenta contra el mito popular, como amor subversivo y estremecedor.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición especial es su vinculación con la película y su presentación en formato de bolsillo. Penguin Bolsillo publica la novela de Emily Brontë en castellano, con 416 páginas y encuadernación en tapa blanda, una presentación pensada para facilitar el transporte del ejemplar.",
+      "texto": "Penguin Bolsillo presenta una edición especial película con traducción revisada. El formato de libro de bolsillo y esa revisión distinguen este volumen de 416 páginas de otras salidas del clásico.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "idioma",
-        "numero_paginas",
+        "sinopsis_editorial",
         "edicion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo permite transportar las 416 páginas de la novela en un volumen de tapa blanda. Kindle facilita la lectura durante desplazamientos, con la posibilidad de ajustar el tamaño de letra y continuar la historia desde un dispositivo compatible.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres borrascosas (Clásicos románticos) y Cumbres borrascosas (Penguin Clásicos) presentan la misma obra de Emily Brontë bajo distintas denominaciones editoriales. La elección entre estas alternativas responde a las preferencias de edición y presentación del lector, en lugar de a una diferencia de argumento.",
+      "texto": "La noche me envuelve con su oscuridad cambia la novela por poemas bilingües ilustrados por Elena Ferrándiz. Estuche Hermanas Brontë suma Jane Eyre a Cumbres borrascosas, frente a este bolsillo centrado en Catherine y Heathcliff.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399060812",
-        "isbn-9791370311360",
-        "isbn-9788491057819",
-        "isbn-9788491056645",
-        "isbn-9788491055280"
+        "isbn-9788491058403",
+        "isbn-9788466246217",
+        "isbn-9791387922412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a81d6c96f8e1433",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "dcae9476f50c6874",
+  "origen": "meta-web"
 }

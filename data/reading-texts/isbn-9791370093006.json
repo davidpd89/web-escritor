@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi caballo, de Genki Kawamura, es narrativa contemporánea de 144 páginas en castellano. Alianza Editorial lo publica con ese título breve centrado en un caballo. La extensión corta lo distingue de novelas contemporáneas más largas.",
+      "texto": "La obsesión de una administrativa por un caballo retirado interesa a lectores de novela psicológica sobre deseos llevados al extremo. Genki Kawamura construye una historia basada en hechos reales donde Yuko Setoguchi encuentra en Strada una conexión emocional que transforma su vida. El relato avanza hacia el fraude económico y cuestiona los límites entre libertad y transgresión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alianza Editorial ofrece Mi caballo en tapa blanda, con 144 páginas y fecha 2026-09-10. Es el único formato disponible para el libro de Genki Kawamura. No hay Kindle ni audiolibro en la lista de formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Yuko Setoguchi descubre en Strada, un caballo de carreras retirado, una relación que considera más profunda que sus vínculos humanos. Para ayudarlo a recuperar su antigua posición, comienza a apropiarse de dinero del astillero donde trabaja. La cantidad supera los cien millones de yenes y convierte su necesidad de conexión en un conflicto entre deseo personal, delito y consecuencias económicas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque caminen por el valle de la muerte también transforma acontecimientos reales en ficción, pero reconstruye un episodio militar de la guerra de Irak. Contigo en mí parte de una vida matrimonial cotidiana alterada por una historia de carácter místico. Mi caballo utiliza un encuentro con un animal para desarrollar una obsesión que desemboca en falsificaciones y un desfalco millonario.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788439732150",
+        "isbn-9791388519024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4cde62a460b27ea",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cb3aa5a812ea9ad9",
+  "origen": "copilot-web"
 }

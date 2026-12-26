@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shel Silverstein mezcla poesía y humor para público infantil en Donde termina el camino / Where the Sidewalk Ends: Poems & Drawings. El subtítulo anuncia poemas y dibujos, no una historia continuada.",
+      "texto": "De 9 a 12 años, Donde termina el camino interesa a lectores de poesía con humor absurdo y dibujos. Shel Silverstein imagina niños convertidos en televisores, zapatos voladores y cocodrilos que visitan al dentista. Los poemas combinan escenas imposibles con situaciones cotidianas transformadas por la imaginación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vintage Espanol edita Donde termina el camino / Where the Sidewalk Ends: Poems & Drawings en tapa dura. Tiene 178 páginas y es el único formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "Donde termina el camino reúne poemas y dibujos de Shel Silverstein en 178 páginas, para edades de 9 a 12 años. La colección presenta piezas independientes protagonizadas por personajes y objetos disparatados. El formato permite alternar la lectura de los versos con la observación de sus ilustraciones.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poema al pedo y Donde termina el camino utilizan el humor para alterar la mirada sobre situaciones cotidianas. El poema de Quevedo recurre a la ironía y cuenta con ilustraciones de Miguel Ángel Díez; Shel Silverstein reúne múltiples poemas y dibujos sobre acontecimientos imposibles. La segunda colección amplía el juego humorístico mediante personajes fantásticos y escenas absurdas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418488764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77401b3c9ecf2037",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6a0960484863d6ca",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños familiarizados con Peppa Pig y familias que buscan cuentos breves relacionados con las vacaciones. Sus 24 páginas se prestan a la lectura compartida, frente a las narraciones infantiles de mayor extensión.",
+      "texto": "Desde los 4 años, los lectores de cuentos familiares pueden acompañar a Peppa durante sus vacaciones de verano. La historia utiliza juegos de piscina, un flamenco hinchable y la posibilidad de conocer nuevos amigos. El vocabulario sencillo y las ilustraciones permiten seguir una experiencia cercana a las actividades infantiles de las vacaciones.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura facilita la manipulación del cuento durante las lecturas compartidas y protege sus 24 páginas del uso frecuente. Kindle permite llevarlo en un dispositivo electrónico durante las vacaciones sin ocupar espacio en el equipaje.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 24 páginas están recomendadas desde los 4 años y presentan una historia breve sobre las vacaciones estivales. El cuento combina frases sencillas con ilustraciones que acompañan los juegos de Peppa en la piscina. Su formato permite una lectura seguida y facilita que los niños reconozcan actividades familiares propias del verano.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Peppa Pig. Un cuento - Navidad en familia comparte protagonista y autoría con el cuento de las vacaciones, aunque su temática gira en torno a las celebraciones navideñas. Ambos títulos de Hasbro abordan momentos familiares asociados a distintas épocas del año.",
+      "texto": "Peppa Pig. Un cuento - Navidad en familia también presenta una celebración compartida por la familia Pig, pero sitúa la historia en las fiestas navideñas. Las vacaciones de Peppa transcurre durante el verano y se centra en la piscina, los juegos y los posibles nuevos amigos. Ambos utilizan experiencias familiares reconocibles, aunque corresponden a momentos distintos del año.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788448874865"
@@ -35,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaba4c473109585c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "9366e10063f8e3a3",
+  "origen": "copilot-web"
 }

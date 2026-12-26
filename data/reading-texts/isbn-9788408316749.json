@@ -4,50 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que también disfrutan de la narrativa con componentes históricos. Su planteamiento se ajusta menos a quienes buscan exclusivamente un manual académico de historia o una obra de consulta artística.",
+      "texto": "El encuentro de Javier Sierra con un desconocido en el Museo del Prado interesa a lectores de intrigas sobre arte y religión. La novela recorre pinturas de Rafael, Tiziano, el Bosco y otros artistas para interpretar posibles mensajes ocultos. La disputa por quién debe custodiar esos conocimientos convierte la contemplación artística en un misterio.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En 1990, un personaje misterioso propone a Javier Sierra interpretar pinturas del Museo del Prado mediante claves alejadas de la lectura convencional. Las explicaciones conectan obras artísticas con profecías, herejías y experiencias místicas. La narración plantea una disputa sobre el conocimiento que puede conservarse y quién tiene derecho a protegerlo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, en castellano y con encuadernación en tapa dura. Consta de 336 páginas y corresponde a la publicación del 25 de marzo de 2026.",
+      "texto": "El maestro del Prado se presenta en una edición limitada de Booket con encuadernación de tapa dura. Conserva la historia del encuentro de 1990 en el museo y la investigación de los mensajes atribuidos a sus pinturas. La publicación pertenece a la Colección Especial y reúne el relato en un volumen de 336 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
         "edicion",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las 336 páginas de la novela en una biblioteca personal. Es un formato adecuado para el regalo y las sucesivas relecturas, especialmente cuando interesa conservar esta edición limitada.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El plan maestro (Biblioteca Javier Sierra) permite continuar con la producción narrativa del mismo escritor mediante otro título independiente. Estuche El maestro del Prado + El plan maestro (Biblioteca Javier Sierra) reúne ambas obras, frente a esta edición limitada que presenta únicamente la primera.",
+      "texto": "El plan maestro retoma el universo de El maestro del Prado y desplaza la investigación hacia antiguos instructores relacionados con el origen de la civilización. El ángel perdido comparte la mezcla de historia y mitología, pero desarrolla una persecución vinculada a un secuestro y a objetos de supuesto poder sobrenatural.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408325789",
-        "isbn-9788408326120"
+        "isbn-9788408325833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b79b7688ab77525c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d9068cde61fd48f2",
+  "origen": "copilot-web"
 }

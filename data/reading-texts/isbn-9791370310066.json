@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un escándalo en Bohemia da título a estas 240 páginas de Arthur Conan Doyle entre misterio y relatos. Quien prefiera una novela larga y única puede optar por otro título del autor.",
+      "texto": "Para quien quiere Holmes en formato de caso con realeza encubierta. Un caballero enmascarado dice ser el conde Von Kramm en Baker Street, pero esconde a una figura europea importante.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con tapa dura, Kindle y audiolibro, las 240 páginas se pueden guardar en estantería, llevar en el móvil o escuchar. Cada formato responde a un momento distinto de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "El futuro de todo un reino depende de desenmascarar una identidad falsa tras el antifaz. La tensión es política y personal a la vez, sin páramos ni maldiciones: un visitante, un secreto, una amenaza.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El sabueso de los Baskerville (Clásicos de la literatura), de Arthur Conan Doyle, comparte autor y colección con Escándalo en Bohemia (Clásicos de la literatura). Cambia el caso anunciado en el título.",
+      "texto": "Las aventuras de Sherlock Holmes escenifica doce casos misteriosos en pocas páginas cada uno. Las memorias de Sherlock Holmes suma a Moriarty; Escándalo en Bohemia concentra el riesgo en un solo visitante real.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370310059"
+        "isbn-9791399119756",
+        "isbn-9788491056850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1a1c4c3686f4beb",
+  "encargo": 2,
+  "fuente_hash": "741664a34046aae3",
   "origen": "meta-web"
 }

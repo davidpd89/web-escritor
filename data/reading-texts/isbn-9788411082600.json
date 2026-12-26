@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788411082600",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TDAH 2.0: Ciencia de vanguardia y estrategias esenciales para prosperar con déficit de atención desde la infancia hasta la edad adulta. (Psicoemoción) se dirige a adultos interesados en comprender el TDAH en distintas etapas de la vida. Edward M. Hallowell y John J. Ratey combinan investigación científica y estrategias cotidianas para abordar tanto las dificultades como las capacidades asociadas a este funcionamiento atencional.",
+      "texto": "Infancia y edad adulta con TDAH son el arco de Edward M. Hallowell y John J. Ratey, ambos con rasgo de atención variable. Su plan busca minimizar inconvenientes y aprovechar beneficios a cualquier edad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "TDAH 2.0: Ciencia de vanguardia y estrategias esenciales para prosperar con déficit de atención desde la infancia hasta la edad adulta. (Psicoemoción) tiene 224 páginas en tapa blanda, con edición de Gaia Ediciones. El volumen está publicado en castellano y fechado el 2027-01-28. Su ISBN es 9788411082600.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Red neuronal por defecto, cerebelo y conexión positiva como otra vitamina C ordenan las estrategias. También examina medicación, efectos secundarios y beneficios para decidir con información química completa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerebro y pantallas estudia cómo las pantallas impactan en infancia y adolescencia según María Couso. TDAH 2.0 se centra en atención variable, entorno en casa o trabajo y opciones farmacológicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423371310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6804a0034125f7b9",
-  "origen": "copilot-web"
+  "fuente_hash": "b175cd9cb7c21904",
+  "origen": "meta-web"
 }

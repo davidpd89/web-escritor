@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Ángel Castillo Vicente titula su libro Oficio de poeta, con el oficio como eje visible. Quien busca poesía de José Ángel Castillo Vicente tiene aquí ese volumen de La Rosa de Papel.",
+      "texto": "Oficio de poeta interesa a lectores de poesía introspectiva sobre las diferencias entre las aspiraciones y la experiencia vivida. José Ángel Castillo Vicente explora emociones compartidas por una generación y reivindica la libertad de creación. El poemario incorpora un prólogo que destaca la tensión entre deseo y realidad y las heridas personales que persisten.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "134 páginas en tapa blanda componen Oficio de poeta, de José Ángel Castillo Vicente, en La Rosa de Papel. La edición en castellano lleva fecha 2026-10-01 y no suma Kindle ni audiolibro a los formatos disponibles. Se reconoce por el ISBN 9788418611339.",
+      "modulo": "encaje_documentado",
+      "texto": "La distancia entre lo que una persona puede vivir y aquello que desea constituye el conflicto emocional del poemario. José Ángel Castillo Vicente relaciona esa tensión con heridas persistentes y la necesidad de expresarse libremente. La poesía aparece como una búsqueda de verdad personal que conecta experiencias individuales con sentimientos generacionales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Oficio de poeta incluye un prólogo que interpreta los conflictos centrales de la escritura de José Ángel Castillo Vicente. El texto introductorio destaca la libertad creativa y la oposición entre vida posible y vida deseada. La edición reúne ese acompañamiento crítico con un poemario de 134 páginas centrado en emociones personales y generacionales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Almendro Amargo, de Ángel Guinda, pone un árbol y un sabor en el título, mientras Bitácora de un instante, de Miguel Ángel Guinea Cabrera, sugiere un registro de un momento. Oficio de poeta, de José Ángel Castillo Vicente, se aparta de ambas imágenes al nombrar directamente el oficio de poeta. Los tres títulos se presentan sin subtítulo que acote un tema.",
+      "texto": "Caída de Ballena y Oficio de poeta comparten una poesía centrada en las emociones y las contradicciones de la experiencia humana. Carmen Aliaga propone una reflexión sobre la vida y los sentimientos; José Ángel Castillo Vicente se concentra en la distancia entre aspiraciones y realidad. La libertad de creación y las heridas personales adquieren especial importancia en el segundo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791399002584",
-        "isbn-9791387650452"
+        "isbn-9791399086171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "379bd4418c070a6b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "687f41a257227c58",
+  "origen": "copilot-web"
 }

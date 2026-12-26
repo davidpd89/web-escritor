@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elaine Vilar Madruga firma Las tarántulas: 41 (Letra Bastarda), un libro de poesía de 56 páginas publicado por Letraversal. Su extensión breve permite leerlo en pocas sesiones y volver a poemas concretos sin enfrentarse a un volumen extenso. Quien busque narrativa, una historia continuada o una lectura infantil encontrará aquí otro tipo de libro.",
+      "texto": "Lectores de poesía breve e intensa tienen 56 páginas de Elaine Vilar Madruga desde la pata de la tarántula. Naturaleza generadora y destructora se canta inquebrantable y quebrada.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Letraversal lo ofrece únicamente en tapa blanda, con 56 páginas en castellano. Ese formato ligero se presta a llevarlo encima, subrayarlo y releer poemas sueltos sin cargar un libro voluminoso. Quien prefiera leer en el móvil o escuchar un audiolibro no tiene esas opciones entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo que desaparece y se crea deja desastres en los costados del mundo, irreverente y reverencial. Baile silencioso hacia muerte segura marca un canto desolado con cuchillo entre dientes.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Cielo de la Selva convierte maternidad en tributo caníbal para una selva hambrienta. El rayo que no cesa reúne amor, tierra y vuelo poético de Miguel Hernández, frente a tarántula que baila hacia la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798890988652",
+        "isbn-9788467082104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dfd9cab5ec2223a",
+  "encargo": 2,
+  "fuente_hash": "f2f80bb121ccbd19",
   "origen": "meta-web"
 }

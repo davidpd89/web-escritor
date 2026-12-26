@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Ilustre Casa De Sousa centra esta descripción genealógica e histórica de Anónimo, clasificada en Historia. Sus 554 páginas piden una consulta pausada de linajes y antecedentes familiares, no una lectura breve sobre un episodio concreto.",
+      "texto": "La casa de Sousa, entre Portugal y España, interesa a lectores de genealogía nobiliaria. Orígenes y hazañas se siguen junto a lazos familiares y políticos que unían a casas reales europeas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Alta nobleza de la Edad Media y el Renacimiento se presenta a través de una sola casa ilustre. El enfoque genealógico convierte parentescos y alianzas en la vía para entender su peso histórico.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cronicon Mayoricense: Noticias Y Relaciones Históricas De Mallorca Desde 1229 Á 1800 ......, también de Anónimo, aquí el eje es una casa ilustre y su genealogía. Aquel otro título ordena noticias de Mallorca entre 1229 y 1800, mientras este sigue la trayectoria de la Casa De Sousa.",
+      "texto": "Cronicon Mayoricense recorre Mallorca desde su conquista en el siglo XIII hasta el siglo XIX. Esta obra sigue en cambio a la casa de Sousa y sus vínculos entre Portugal, España y otras casas reales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021181862"
@@ -28,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7af2e8d4f1059e9",
+  "encargo": 2,
+  "fuente_hash": "72035098c650f70b",
   "origen": "meta-web"
 }

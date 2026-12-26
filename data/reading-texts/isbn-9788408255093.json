@@ -4,39 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Booket incluye Estudio en escarlata (Biblioteca Sherlock Holmes) en Biblioteca Sherlock Holmes. Arthur Conan Doyle firma esta entrega de 192 páginas para quien sigue esa colección.",
+      "texto": "Interesa a lectores que quieren ver a Holmes y Watson recién instalados en el 221 B de Baker Street. Watson descubre las excentricidades de Holmes mientras el cadáver de Enoch Drebber y un segundo asesinato desorientan a Scotland Yard en 192 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas forman el libro de bolsillo de Booket. Consta además en Kindle y audiolibro, sin tapa dura citada.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Estudio en escarlata y otras historias (Sherlock Holmes, el canon) añade otras historias a ese título inicial. Las aventuras de Sherlock Holmes (Clásicos ilustrados) se presenta como volumen ilustrado, distinto del libro de bolsillo de Booket.",
+      "texto": "El perro de los Baskerville ofrece una aventura posterior y muy popular, ya con la pareja consolidada. Estudio en escarlata vuelve a los inicios en Baker Street y obliga a remontarse a asesinatos de treinta años atrás en la ciudad mormona de Salt Lake City.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415618829",
-        "isbn-9791399159660"
+        "isbn-9788491055389"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08d235abac243012",
+  "encargo": 2,
+  "fuente_hash": "21473a6163721e5c",
   "origen": "meta-web"
 }

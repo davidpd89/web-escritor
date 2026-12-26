@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orden geométrico es la advertencia principal para quien abre la Ética de Spinoza Baruch. Alianza Editorial la coloca en El libro de bolsillo - Filosofía, con 464 páginas. Requiere seguir una demostración ordenada, no una lectura de aforismos sueltos.",
+      "texto": "Lectores de filosofía moderna dispuestos a definiciones, axiomas y proposiciones tienen Ética en 464 páginas en tapa dura. Spinoza recorre naturaleza de Dios, mente, emociones y camino hacia libertad humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa dura de 464 páginas incluye introducción y traducción de Vidal Peña, guía en castellano para entrar en Spinoza. Presentación invita a releer, discutir y contradecir Ética, frente a contemplarla como monumento desde lejos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Demostrada según el orden geométrico describe cómo se construye la Ética de Spinoza Baruch. El libro de bolsillo - Filosofía enmarca esa demostración en Alianza Editorial. Sus 464 páginas muestran que el método geométrico se desarrolla con amplitud.",
+      "texto": "Naturaleza de Dios, origen de mente, mecánica de emociones y camino hacia libertad humana se demuestran con definiciones, axiomas y proposiciones. Bien y mal quedan como distinciones humanas sin correlato en Naturaleza, y salvación se busca en comprensión lúcida de mundo propio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alianza Editorial combina tapa dura y 464 páginas en castellano, con fecha 2026-09-24. El libro de bolsillo - Filosofía nombra la colección, aunque la encuadernación recogida es tapa dura. Esa contradicción aparente ayuda a distinguir esta Ética de Spinoza Baruch.",
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía del Budismo Zen compara filosofía implícita zen con filósofos occidentales destacados. El ocaso de la edad moderna ofrece ensayo de Romano Guardini, sin demostraciones geométricas spinozianas.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788470577208",
+        "isbn-9788425433801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acab5fcbd9afc423",
+  "encargo": 2,
+  "fuente_hash": "a567f1211437fd4d",
   "origen": "meta-web"
 }

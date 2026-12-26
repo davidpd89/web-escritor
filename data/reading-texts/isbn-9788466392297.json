@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La narrativa breve de Jorge Luis Borges combina enigmas intelectuales con motivos recurrentes como los espejos, los laberintos y las bibliotecas. Cuentos completos (edición especial en tapa dura) reúne piezas como Funes el memorioso, El Sur y Ulrica. Está destinado a lectores adultos interesados en explorar distintas historias del autor dentro de una misma recopilación.",
+      "texto": "Interesa a lectores adultos que quieren todos los cuentos de Jorge Luis Borges en un solo volumen. Espejos, laberintos, tigres, bibliotecas, gauchos y máscaras conviven con Funes el memorioso y El Aleph.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "edad_recomendada"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica Cuentos completos (edición especial en tapa dura) el 15 de octubre de 2026, con 560 páginas. Esta edición en castellano reúne toda la narrativa breve de Jorge Luis Borges, incluidos Funes el memorioso, El Sur y El Aleph, en lugar de limitarse a una colección concreta de sus cuentos.",
+      "modulo": "encaje_documentado",
+      "texto": "Un sendero que se bifurca abre el mapa; luego Pierre Menard reescribe el Quijote y El Sur cierra otro destino. Entre tigres, espejos y bibliotecas, cada cuento cambia las reglas del anterior.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición especial en tapa dura de Penguin Bolsillo, con 560 páginas para reunir la cuentística completa. No es una selección: Ulrica también entra junto a las obras maestras más citadas.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ficciones (Hispánica), Cuentos completos (edición especial en tapa dura) amplía el recorrido a toda la narrativa breve de Jorge Luis Borges. También se relaciona con El Aleph (Hispánica), cuyo título coincide con uno de los cuentos incluidos en este volumen. La diferencia práctica es el alcance: una recopilación completa frente a libros individuales.",
+      "texto": "Estuche Jorge Luis Borges esencial suma Poesía completa e Inquisiciones a Cuentos completos. Cuentos completos se queda solo con la narrativa breve, de El Aleph a Pierre Menard, autor del Quijote.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387846107",
+        "isbn-9788466382557",
         "isbn-9791387846114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc2c5fcd895abaee",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "12c3491783829080",
+  "origen": "meta-web"
 }

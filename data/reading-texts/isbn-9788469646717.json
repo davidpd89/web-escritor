@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, Homero, el búho librero (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Cubilete) presenta a un búho vinculado a los libros. Nathalie Lescaille firma este álbum infantil de la línea Cubilete. Su título identifica expresamente la edad de referencia y el personaje protagonista.",
+      "texto": "A partir de 3 años, resulta apropiado para pequeños que empiezan a familiarizarse con los cuentos y las librerías. Homero acerca la literatura a los habitantes del bosque mediante recomendaciones adaptadas a sus necesidades, dentro de una historia sobre la generosidad y la amistad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Bruño publica Homero, el búho librero (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Cubilete) en tapa dura, con 32 páginas en castellano. La edición está fechada el 2026-09-24. El volumen pertenece a la línea Cubilete indicada en su título.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 5 minilibros incorporados al álbum permiten explorar las mismas lecturas que Homero recomienda a sus amigos. Las ilustraciones de Émilie Michaud, el lenguaje accesible y las 32 páginas favorecen una lectura acompañada que combina el cuento principal con pequeñas historias independientes.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escape Game. Una aventura entre mitos griegos (No ficción), también de Nathalie Lescaille, ofrece una experiencia distinta a Homero, el búho librero (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Cubilete). El primero plantea decisiones y desafíos inspirados en mitos griegos, mientras que Homero se presenta como un álbum infantil protagonizado por un búho librero. La diferencia principal está entre la lectura de un álbum y la participación en una aventura con elecciones.",
+      "texto": "Escape Game. Una aventura entre mitos griegos comparte una manera participativa de acercar las historias al público infantil. Allí la participación consiste en resolver desafíos relacionados con la mitología; Homero, el búho librero invita a explorar distintos géneros mediante los minilibros incluidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388493133"
@@ -39,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4e8bbf3edced18b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e8faeeb0979cbf34",
+  "origen": "chatgpt-web"
 }

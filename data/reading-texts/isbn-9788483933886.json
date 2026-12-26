@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos: 395 (Voces / Literatura) encaja con lectores adultos que quieren reunir cuentos de Hermanos Grimm en un solo volumen. Sus 1152 páginas lo alejan de quien busca una selección breve para niños pequeños.",
+      "texto": "Lectores de cuentos tradicionales tienen 1152 páginas íntegras de Jacob y Wilhelm Grimm. Blancanieves, Cenicienta, Hänsel y Gretel conviven con relatos casi olvidados, religiosos y humorísticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, una opción resistente para un volumen de 1152 páginas que se consulta muchas veces. Ese formato ayuda a conservarlo en estantería y a regalarlo como edición completa.",
+      "modulo": "encaje_documentado",
+      "texto": "Escuchar, reunir, comparar y reescribir narraciones populares fue el trabajo de los Grimm, no inventarlas. Animales parlantes, soldados licenciados, diablos burlados y campesinos astutos amplían el mapa conocido.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Recupera la última edición de 1857, textos previos no incluidos y relatos dispersos nunca reunidos en un volumen. Alberto Gordo traduce del alemán y Andrés Seoane anota los cuentos en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona directamente con Blancanieves y otros cuentos, también de Hermanos Grimm. La diferencia está en el alcance: Cuentos completos: 395 (Voces / Literatura) anuncia una recopilación completa y suma 1152 páginas.",
+      "texto": "Blancanieves y otros cuentos reúne Blancanieves con once relatos más en selección breve. Cuentos completos de Charles Perrault ofrece otro acervo occidental; este volumen busca la totalidad Grimm.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408299837"
+        "isbn-9788408299837",
+        "isbn-9788466392297",
+        "isbn-9788491043799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a49bf05fac5c815",
+  "encargo": 2,
+  "fuente_hash": "913b74388f7a057f",
   "origen": "meta-web"
 }

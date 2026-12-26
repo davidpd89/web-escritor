@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico García Lorca aparece aquí en Sonetos del amor oscuro (Facsímiles), con Alvarellos Editora como editorial de esta entrega de 24 páginas. Quien busca esa obra concreta en poesía, sin pasar a una antología, encuentra el título separado del resto de su producción.",
+      "texto": "Los coleccionistas de poesía y aficionados a la historia editorial tienen aquí una reproducción de la publicación clandestina de 1983. El facsímil recupera las características materiales de aquella primera edición de los sonetos, incluida su peculiar encuadernación mediante un cordel de dos colores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La recuperación de aquella edición pirata permite acercarse a los sonetos desde la historia de su publicación. La tipografía Bodoni, el papel verjurado y la cartulina roja forman parte de una propuesta que concede especial importancia al libro como objeto bibliográfico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Sonetos del amor oscuro - Diván del Tamarit: 75 (Los versos de Cordelia), también de Federico García Lorca, este volumen mantiene Sonetos del amor oscuro (Facsímiles) como único título anunciado. Antología poética (Contemporánea) amplía el marco a una selección, mientras aquí la referencia queda limitada a esos sonetos.",
+      "texto": "La bola negra y Sonetos del amor oscuro (Anotado) comparte el interés por recuperar documentos vinculados a la creación lorquiana mediante reproducciones de manuscritos. Este facsímil centra su atención en otro momento de la historia de los poemas: su circulación clandestina en 1983.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419124234",
-        "isbn-9788408216605"
+        "isbn-9798151792707",
+        "isbn-9798147279410",
+        "isbn-9788419124234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "554de110d0d894ee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "59d8bc07bc6ed1bd",
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de terror que buscan una novela extensa de Stephen King encontrarán aquí una obra de 608 páginas. Penguin Bolsillo la publica en castellano dentro de su catálogo de ficción de terror.",
+      "texto": "Conviene a lectores de terror de pueblo adormilado, en novela de 608 páginas con casa de los Marsten. Ben Mears, escritor consagrado, vuelve veinte años después de apuesta infantil que aún puebla pesadillas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Perro muerto en verja, niños desaparecidos y animales desangrados rompen apariencia adormilada. Presencia de Ellos convierte regreso de escritor en exorcismo de fantasmas personales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Todo pasa en Derry (contiene: It | Un saco de huesos | El cazador de sueños | Insomnia | 22/11/63) (Best Seller | Ficción) reúne varias obras de Stephen King en una misma presentación. El misterio de Salem's Lot (Best Seller | Ficción) permite centrarse en una única novela de terror del escritor.",
+      "texto": "Estuche Todo pasa en Derry (contiene: It | Un saco de huesos | El cazador de sueños | Insomnia | 22/11/63) (Best Seller | Ficción) multiplica pueblo maldito en cinco novelas. Pesadillas y alucinaciones II (Best Seller | Ficción) fragmenta horror en relatos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466390163"
+        "isbn-9788466390163",
+        "isbn-9788466382243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e965aae9c42049f5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e359ab38e4c234c7",
+  "origen": "meta-web"
 }

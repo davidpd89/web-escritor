@@ -1,47 +1,47 @@
 {
   "id": "isbn-9788490023037",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Alejandro Del Rosario firma Estrecho dentro de Poesía, sin número de volumen ni indicación de serie en el título. La ficha lo sitúa en castellano bajo el sello Hiperión, frente a propuestas afines como Esmaltes y camafeos, de Théophile Gautier o En ruta sin cobertura, de María del Rosario Martín Muñoz. Resulta adecuado para quien busca un poemario breve y autónomo en el catálogo.",
+      "texto": "Conviene a lectores de poesía breve que sugiere más que afirma. Manuel Alejandro del Rosario obtuvo con Estrecho el Premio Internacional de Poesía Antonio Machado en Baeza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "editorial",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sesenta y ocho páginas integran Estrecho en Tapa blanda, la única modalidad recogida. Hiperión edita este volumen fechado el 2026-11-05.",
+      "modulo": "encaje_documentado",
+      "texto": "Imágenes bellas y exactas combinan sencillez con profundidad, según el jurado citado. El compromiso con la realidad contemporánea opera a nivel individual y colectivo en una estructura muy cuidada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Hiperión con 68 páginas, tras Raíces atlánticas y La constitución del mar premiados. El autor, de Las Palmas de Gran Canaria, compagina traducción técnica y enseñanza del inglés.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esmaltes y camafeos, de Théophile Gautier: Esmaltes y camafeos, de Theophile Gautier contrasta con Estrecho por su extensión mucho mayor frente a las 68 páginas de Manuel Alejandro Del Rosario. En ruta sin cobertura, de María del Rosario Martín Muñoz mantiene el vínculo de lectura poética con un título de planteamiento distinto.",
+      "texto": "Amanecer en Bilbao sigue a una mujer con cesta y pañuelo seguida por calles del Ensanche entre neblina. Estrecho se presenta en cambio como poemario premiado de imágenes exactas y compromiso contemporáneo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388226267",
-        "isbn-9788490022979"
+        "isbn-9791387806583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c1d315aecd8578f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b4d9e2632f804cb3",
+  "origen": "meta-web"
 }

@@ -4,28 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el misterio desarrollado mediante el lenguaje del cómic. Por su extensión de 208 páginas, se ajusta menos a quienes buscan una lectura muy larga o prefieren la narrativa escrita sin ilustraciones.",
+      "texto": "Séptimo tomo para lectores del thriller de Tsutomu Takahashi que siguen la fabricación de la Jumbo Max. Kanoko produce por su cuenta y recluta a un antiguo compañero de laboratorio universitario.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 208 páginas en tapa blanda permiten leer el volumen tanto en casa como durante los desplazamientos. La edición física facilita también su incorporación a una colección de entregas de la misma obra.",
+      "modulo": "encaje_documentado",
+      "texto": "Kanoko fabrica la Jumbo Max por su cuenta con un viejo compañero de laboratorio, mientras Tateo retoma también la fabricación. Osaragi sigue su pista hasta el negocio de coches de Suekane, llega cuando ya se han ido y obtiene una pista nueva.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jumbo Max 04: 4 comparte título principal y autoría con esta entrega de Tsutomu Takahashi. La diferencia entre ambos volúmenes reside en su numeración, por lo que corresponden a distintos puntos de lectura de la misma obra.",
+      "texto": "Jumbo Max 04 muestra a Tateo traicionado, jurando venganza y acercándose a la hija de Sumaoka. Neun 04 pacta matar a Hitler y a Sechs; el crimen aquí es farmacéutico y contemporáneo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467976816"
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a946ff4c126a90fb",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "94232a60e89fa15b",
+  "origen": "meta-web"
 }

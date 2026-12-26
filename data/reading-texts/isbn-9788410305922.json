@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga interesados en la narrativa contemporánea y las ediciones kanzenban. El título lo identifica como el n.º 17, de modo que está menos orientado a quienes buscan comenzar una colección desde su primer volumen.",
+      "texto": "Para seguidores de BECK que llegan al volumen 17 de 17 y quieren el cierre con Koyuki y sus amigos. Graban un álbum en Nueva York y debutan como one by one antes del festival Grateful Sound.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición kanzenban en tapa blanda contiene 424 páginas y permite disfrutar del manga en su soporte impreso. Es un volumen que puede incorporarse a una colección física y conservarse junto a las demás entregas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 16 años, pese a figurar también en juvenil desde 12 años en otra clasificación. El contenido señalado es éxito discográfico, festival y música que llega a oyentes de todo el mundo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un final de camino largo: álbum en Nueva York, discográfica importante y triunfo en Grateful Sound. La lectura pide conocer el esfuerzo previo de Koyuki y sus amigos para que el debut pese.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Siete Shakespeares núm. 01: 1 y Siete Shakespeares Núm. 02: 2, también de Harold Sakuishi. Frente al componente poético y teatral descrito en la segunda de estas obras, BECK (edición kanzenban) 17 (Shônen) se sitúa en el ámbito de la narrativa contemporánea juvenil.",
+      "texto": "Siete Shakespeares núm. 01 abre una bilogía sobre los años perdidos de Shakespeare, lejos de discográficas y festivales. Hirayasumi, vol.10 se centra en un hombre de unos treinta años y su prima estudiante de Bellas Artes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370520014",
-        "isbn-9791370520410"
+        "isbn-9791388495304"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2962febb7d63dc0c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "88fc375e354896a6",
+  "origen": "meta-web"
 }

@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa contemporánea que incorpora el arte como elemento central de la obra. Su planteamiento novelístico resulta menos adecuado para quienes buscan un manual de historia del arte o un catálogo exclusivamente artístico.",
+      "texto": "Lectores de novela filosófica y arte tienen 512 páginas en bolsillo con 52 obras maestras. Mona, de diez años, visita cada miércoles un museo con su abuelo antes de quedarse ciega.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
         "titulo",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 512 páginas en un formato pensado para facilitar el transporte. Kindle permite ajustar el tamaño de letra y llevar la novela en un dispositivo electrónico, mientras que el audiolibro ofrece una alternativa para escucharla durante los desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuenta atrás de cincuenta y dos semanas convierte Louvre, Orsay y Beaubourg en escuela de vida. Botticelli, Vermeer, Goya, Frida Kahlo y Basquiat enseñan generosidad, duda, melancolía, autonomía e indignación.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los ojos de Mona: Una novela en 52 obras maestras (Narrativa) corresponde a otra edición de la misma novela de Thomas Schlesser, frente a esta presentación de bolsillo. El gato del jardinero (Narrativa) permite continuar con el mismo autor mediante una obra distinta, sin repetir la lectura.",
+      "texto": "El gato del jardinero cambia museos por poesía y amistad entre jardinero y profesora jubilada. Los ojos de Mona ordena aprendizaje por obras visuales semanales y amenaza de ceguera infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426426970",
         "isbn-9788426433855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c067815ddc15f87",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ad8101842485dd4b",
+  "origen": "meta-web"
 }

@@ -4,39 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía contemporánea interesados en la experimentación formal, la creación artística y las relaciones entre tecnología y experiencia humana. Se aleja de las preferencias de quienes buscan una narración lineal con protagonistas definidos o un poemario dedicado exclusivamente a los sentimientos amorosos.",
+      "texto": "Se recomienda a lectores de poesía norteamericana del siglo XXI que aceptan versos, prosas y mensajes de voz mezclados. Ben Lerner escribió Las luces durante quince años entre espacio, tecnología y vida íntima.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las luces combina composiciones en verso y prosa con materiales procedentes de canciones y comunicaciones cotidianas. Su escritura alterna la intimidad con reflexiones de alcance social y natural, utilizando la luz y la oscuridad como imágenes recurrentes para abordar la creación artística y las relaciones humanas.",
+      "texto": "Canciones antiguas, interferencias y silencios forman una constelación que mira fuera y dentro. Apagones, crepúsculo e imágenes del espacio prolongan la luz frente a crisis interconectadas y aceleradas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne en 168 páginas una propuesta poética que admite lecturas discontinuas y sucesivas relecturas. El soporte impreso permite detenerse en la disposición de los versos, señalar pasajes y volver a las imágenes recurrentes sin necesidad de seguir una trama narrativa continua.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El odio a la poesía: 90 (Héroes Modernos), de Ben Lerner, comparte con Las luces la autoría y el interés por la propia creación poética. La particularidad de Las luces reside en abordar esa cuestión mediante composiciones en verso y prosa que incorporan también reflexiones sobre la tecnología, la naturaleza y la comunicación humana.",
+      "texto": "El odio a la poesía ensaya sobre el género con Ben Lerner, en clave de reflexión. Las luces practica esa poética en poemas y prosas sobre creación artística, planeta y conexiones fugaces.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788494644238"
@@ -45,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a53cbee4fe897c5a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "9c7d08c5836d1085",
+  "origen": "meta-web"
 }

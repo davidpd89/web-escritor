@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doce relatos navideños de cinco minutos con Mickey Mouse y sus amigos sitúan Mickey Mouse. Cuentos de 5 minutos. Navidad entre las lecturas infantiles orientadas a la rutina nocturna. Sus 192 páginas en Libros Disney ofrecen episodios breves y cerrados para quienes buscan acompañar el cierre del día.",
+      "texto": "Niños desde los 3 años para cuento antes de dormir tienen aquí doce historias de Mickey en Navidad. Practican deportes de invierno y ayudan a Papá Noel en relatos de cinco minutos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, 192 páginas en tapa dura reúnen doce cuentos breves para arropar. Cada uno dura cinco minutos, útil también en otros momentos del día.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Disney. Princesas. Cuentos de 3 minutos para ir a dormir, de Disney, Mickey Mouse. Cuentos de 5 minutos. Navidad ancla sus doce historias en preparativos navideños y Papá Noel. Respecto a 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, amplía el volumen hasta 192 páginas con un reparto centrado en Mickey.",
+      "texto": "Disney. Princesas. Cuentos de 3 minutos para ir a dormir acompaña a Ariel, Rapunzel, Mulán y Bella. Mickey Mouse. Cuentos de 5 minutos. Navidad alarga a cinco minutos y prepara la llegada navideña.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901530",
-        "isbn-9791387901516"
+        "isbn-9791387901530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b53395a5e124b477",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "fd67a1514a267850",
+  "origen": "meta-web"
 }

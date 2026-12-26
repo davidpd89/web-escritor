@@ -1,44 +1,37 @@
 {
   "id": "isbn-9791399212938",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien disfruta la Historia a través de embarcaciones y quiere una lectura larga de fondo. Barcos con historia, de Eduardo Caamaño, con 536 páginas, encaja con lectores de no ficción histórica y no con quien busque novela de aventuras marítimas con trama inventada.",
+      "texto": "Más de un centenar de embarcaciones históricas ocupan a lectores de historia marítima. Eduardo Caamaño propone recorrerlas en 536 páginas como una travesía por barcos que dejaron huella en su tiempo, sin centrarse en una sola guerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Barcos con historia está solo en Tapa blanda, con 536 páginas en castellano de Publicaciones Arenas. El volumen extenso pide lectura en mesa, con marcapáginas, y la tapa blanda lo mantiene más ligero que una dura para 536 páginas. No figura edición en Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La travesía se organiza barco a barco, con más de cien embarcaciones como hilo conductor. El enfoque es panorámico y divulgativo, apoyado en la huella que cada nave dejó, frente a estudios centrados en un territorio o un episodio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La tregua de navidad de 1914, del mismo Eduardo Caamaño, mantiene editorial y género Historia pero cambia barcos por 1914. Frente a La huella nazi en Galicia, también de Eduardo Caamaño, comparte enfoque documental, con ámbito naval en uno y gallego en el otro.",
+      "texto": "La tregua de navidad de 1914, de Eduardo Caamaño, reconstruye un episodio concreto de la Primera Guerra Mundial. Barcos con historia cambia el frente terrestre por un recorrido amplio por embarcaciones de distintas épocas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399212990",
         "isbn-9791399212983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dbd186b93f64288",
+  "encargo": 2,
+  "fuente_hash": "254d13738eedee74",
   "origen": "meta-web"
 }

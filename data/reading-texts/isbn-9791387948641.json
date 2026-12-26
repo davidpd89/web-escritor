@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores bilingües en español e inglés que empiezan con la obra de Núria Cussó. No es la opción indicada para quienes buscan una novela extensa o un desarrollo argumental complejo, ya que se trata de una lectura breve de 24 páginas.",
+      "texto": "De 5 a 7 años, acompaña a lectores principiantes que trabajan español e inglés mediante una fábula de burla y superación. Núria Cussó sitúa este volumen en el cierre de una progresión de nueve entregas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero y manejable para llevar en mochila o bolso. Sus 24 páginas facilitan la lectura compartida en casa o en el aula sin el peso de una encuadernación rígida.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 24 páginas en rústica se adaptan a niños de 5 a 7 años con mayor autonomía lectora dentro del programa. Editorial el Pirata edita este ejemplar en tapa blanda con un cierre de ciclo pensado para consolidar vocabulario.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeño, Un Granito de Arena Travieso / Libro ... 3 (Bilingual Early Readers (Spanish-English) responde a la misma mecánica bilingüe pero en un peldaño previo del recorrido. El Tesoro del Pirata / Libro Bilingüe Español-Inglés Para ... 6 mantiene el formato de iniciación dual con otra historia corta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948580",
+        "isbn-9791387948610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eae33b883658215e",
+  "fuente_hash": "1f17b6e1653bc4b3",
   "origen": "gemini-web"
 }

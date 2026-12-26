@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El país de las chuches da escenario y título al libro de Cinthya González Redondo. Fílide Ediciones lo incluye en aventuras e infantil, según su presentación editorial. Sus 52 páginas marcan un relato breve para primeros lectores de narrativa.",
+      "texto": "Peques de 3 a 7 años conocen a Mario, diagnosticado de diabetes, y a la perrita Galletita. Cinthya González Redondo cuenta cómo cumpleaños y celebraciones pierden ilusión sin chuches.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "52 páginas en tapa dura sostienen un cuento ilustrado por Demetrio Villena Oliva para primeros años. El país mágico de las Chuches convierte una limitación diaria en aventura compartida con Galletita.",
+      "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "52 páginas en tapa dura componen El país de las chuches. Fílide Ediciones limita los formatos disponibles a esa tapa dura en castellano. Cinthya González Redondo firma la edición fechada el 2026-10-22.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 1 - Una herencia peligrosa también propone aventura infantil seriada. Juan Gómez-Jurado y Bárbara Montes parten de una herencia peligrosa; Cinthya González Redondo nombra un país de chuches sin número de serie en el título.",
+      "texto": "Las Ratitas 15. La magia de la Navidad gira en torno a una sorpresa navideña de jóvenes influencers. El país de las chuches usa la fantasía para hablar de diabetes, dulces prohibidos y una perrita traviesa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417921378"
+        "isbn-9788408310860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43d7b8f97fe224ed",
+  "encargo": 2,
+  "fuente_hash": "cf78dd6700983027",
   "origen": "meta-web"
 }

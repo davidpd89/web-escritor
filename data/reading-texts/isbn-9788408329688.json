@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conspiración en Londres reúne novela histórica y misterio y thriller bajo la firma de Felipe Pigna y el sello Editorial Planeta. La ficha la sitúa en publicación desde el 2026-10-21, orientada a quienes buscan intriga ambientada en el pasado.",
+      "texto": "La misión diplomática de Manuel Belgrano para encontrar un monarca borbón para el Río de la Plata sostiene esta novela histórica de Felipe Pigna. Interesa a lectores de intrigas políticas basadas en personajes reales. El relato combina los desplazamientos por Río de Janeiro y Londres con conspiraciones, rivalidades y posibilidades históricas imaginadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta ofrece Conspiración en Londres en tapa blanda con 344 páginas y en formato Kindle en castellano. La edición en rústica marca el recorrido de 344 páginas, en tanto que Kindle replica el texto en soporte digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Manuel Belgrano acepta una misión europea después de las derrotas de Vilcapugio y Ayohuma, cuando su posición política se encuentra debilitada. El viaje junto a Bernardino Rivadavia lo enfrenta a negociaciones y maniobras de personajes como Lord Strangford. Felipe Pigna parte del llamado asunto de Italia y desarrolla una ficción de espionaje alrededor de acontecimientos históricos.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El espía también combina acontecimientos históricos con una intriga de espionaje, aunque sitúa su acción en Almería en 1952. 76 comparte con Conspiración en Londres el interés de Felipe Pigna por la historia argentina, pero es una investigación documental sobre la dictadura. Esta novela utiliza hechos y personajes históricos como base para una trama política imaginada.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408329695",
+        "isbn-9788408318675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aca8cdd0e9812030",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2641698c960ac819",
+  "origen": "copilot-web"
 }

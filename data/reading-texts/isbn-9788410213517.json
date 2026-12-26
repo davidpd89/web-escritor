@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica con humor que quieren empezar por el volumen que el título identifica como el n.º 01. Quien busque prosa sin viñetas encontrará otro tipo de lectura.",
+      "texto": "El tomo inicial encaja con jóvenes aficionados a las historias sobre música, amistad y dificultades para relacionarse. La protagonista aprende a tocar la guitarra con la esperanza de integrarse en una banda, pese a una timidez que complica incluso la posibilidad de hacer amistades.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, con 120 páginas para leer y coleccionar junto a los demás volúmenes. En papel se aprecia la página completa del cómic sin depender de ampliar viñetas en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "El encuentro con Ijichi Nijika, una baterista que necesita incorporar otra guitarrista a su grupo, abre una posibilidad inesperada para Goto Hitori. La estructura en tiras acompaña los primeros pasos de una estudiante cuya ambición musical exige afrontar sus dificultades sociales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bocchi The Rock 02, de Aki Hamazi, porque ambos pertenecen a la misma serie de cómic con humor y comparten autoría. La diferencia práctica es el orden: este es el volumen que el título identifica como el n.º 01, con 120 páginas en Editorial Ivrea, y aquel continúa después. Quien empiece la colección tiene aquí el primer número citado.",
+      "texto": "Bocchi The Rock 02 continúa la serie iniciada en este volumen, cuya premisa relaciona el aprendizaje musical con la superación del aislamiento. Bcchi The Rock! Las Borracheras de Kikuri Hiroi 01 presenta una transformación personal semejante, pero vinculada a la práctica del bajo en lugar de la guitarra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410258907"
+        "isbn-9788410258907",
+        "isbn-9791388355004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b4878205f50acce",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "13ae8c6371f9f953",
+  "origen": "chatgpt-web"
 }

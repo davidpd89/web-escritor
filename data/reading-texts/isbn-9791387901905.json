@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un formato reducido de 48 páginas en tapa dura define El Rey León. Pequeños tesoros Disney, editado por Libros Disney para lectura infantil de ficción literaria y desarrollo personal. Encaja con quien busca una pieza corta de aventuras y fantasía vinculada a esta franquicia. Quien espere actividades guiadas o ejercicios escolares no los encontrará en este planteamiento.",
+      "texto": "Niños desde los 5 años que coleccionan Pequeños tesoros Disney tienen aquí a Simba. Destinado a ser rey, se aleja de casa, hace amigos y debe asumir su lugar en la sabana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, 48 páginas en tapa dura presentan la película en formato atractivo y vistoso para coleccionar. Simba pasa de exilio y nuevos amigos a asumir su lugar, también disponible en Kindle.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Vaiana 2. Pequeños tesoros Disney comparte el sello de Libros Disney y la misma línea de formato compacto, pero cambia el mundo narrativo de referencia. Respecto a Toy Story 5 (Disney-Pixar. La historia completa): Con actividades educativas en el interior (Aprendo con Disney), prescinde del componente explícito de actividades educativas para centrarse en la entrega breve.",
+      "texto": "Vaiana 2. Pequeños tesoros Disney sigue a Vaiana explorando nuevas islas dentro de la misma colección. El Rey León cambia océano por sabana y a Vaiana por Simba reclamado por su pasado.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901929",
-        "isbn-9788419487711"
+        "isbn-9791387901929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2961cd5157668df9",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4646b1fddc2dcc91",
+  "origen": "meta-web"
 }

@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Argel da nombre a La dama roja de Argel, la novela de Fran Cortina publicada por Editorial Letra Minúscula. Sus 206 páginas sitúan la lectura en una extensión breve dentro de la narrativa histórica y de misterio.",
+      "texto": "Lectores de intriga histórica y diplomática tienen un caso ambientado en Argel en 2030. El hallazgo del cónsul Adrián Monforte con una daga otomana desencadena el choque entre autoridades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9788410909113 es el ISBN de la versión blanda en castellano de La dama roja de Argel. Editorial Letra Minúscula la fecha el 2026-11-24 y le asigna 206 páginas. Kindle, audiolibro y tapa dura quedan fuera de los formatos registrados para Fran Cortina.",
+      "modulo": "encaje_documentado",
+      "texto": "Construida como una partida de ajedrez con cronología medida al minuto, la intriga enlaza el Consulado de Argel, la Casbah y Cartagena. Eleuterio Galgo, marino y ajedrecista, cruza expedientes consulares, silencios diplomáticos, un pacto de 1577 y la travesía en el velero Barbarroja.",
       "evidencias": [
-        "isbn13",
-        "formatos_disponibles",
-        "idioma",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hombre que fue casi nadie sitúa su enigma en la Barcelona de los años cincuenta, lejos del Consulado de Argel y la ruta corsaria. Comparten el pulso de época, pero esta novela cruza burocracia actual y legado de 1577.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387928599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2603541a3afa3add",
-  "origen": "meta-web"
+  "fuente_hash": "06e140205144bd9a",
+  "origen": "gemini-web"
 }

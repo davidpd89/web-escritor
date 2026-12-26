@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Insectos y crónicas naturalistas articulan El drama de los insectos. Crónicas de los bichos de seis patas, de Jose Carlos Otero. Su extensión de 396 páginas resulta adecuada para quien quiere profundizar en entomología con tono de crónica.",
+      "texto": "Lectores de biología y biodiversidad entran en crónicas de bichos de seis patas en 396 páginas. Jose Carlos Otero atribuye a acciones humanas pérdida de hábitats, contaminación y especies exóticas invasoras.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de Tundra, con 396 páginas sobre la vida de los insectos y la pérdida de biodiversidad. Jose Carlos Otero expone en estas páginas la pérdida de hábitats, la sobreexplotación, la contaminación y las especies exóticas invasoras.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rabia, fracaso y exterminio marcan una supervivencia frágil frente a fuerzas mayores. Sobreexplotación y transformación irreversible del planeta exigen revisar la relación con la Tierra y demás formas de vida.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tundra publica El drama de los insectos. Crónicas de los bichos de seis patas exclusivamente en tapa blanda, sin edición digital ni sonora en el catálogo. Consta de 396 páginas en castellano, fechadas el 2026-10-22.",
+      "modulo": "lecturas_afines",
+      "texto": "La decadencia y ruina del Imperio humano, de Henry Gee, pregunta si nuestra especie será la próxima en desaparecer. Este libro mira a los insectos y a los cuatro jinetes de la pérdida de biodiversidad.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788492917402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79e859c40d83c15f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d8e9aaa85be7dc09",
+  "origen": "meta-web"
 }

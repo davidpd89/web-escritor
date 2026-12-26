@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes de ingeniería, posgrado y profesionales de logística con optimización lineal programan metaheurísticas en Python. Fernando Sandoya parte de rutas de reparto, producción, horarios y ubicación de centros.",
+      "texto": "Dirigido a estudiantes de ingeniería, posgrado y técnicos de logística con base en optimización lineal que necesiten resolver rutas o horarios. Fernando Sandoya despliega 354 páginas entre teoría, pruebas y código en Python.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "GRASP, búsqueda tabú, recocido simulado, ALNS y algoritmos genéticos se presentan con idea, seudocódigo, ejemplo manual y código. Hay 48 algoritmos, 175 ejercicios e instancias TSPLIB, CVRPLIB y Taillard.",
+      "texto": "Aborda búsqueda tabú, recocido simulado, colonias de hormigas e hiperheurísticas mediante intuición, seudocódigo, resolución manual y scripts. Incorpora validación estadística con instancias como TSPLIB y CVRPLIB.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos del aprendizaje automático: Una introducción matemática a la teoría estadística del aprendizaje pregunta cómo predecir desde ejemplos finitos. Metaheurísticas busca soluciones buenas para ruteo, asignación y empaquetamiento con Python reproducible.",
+      "texto": "Frente a Fundamentos del aprendizaje automático, más volcado en inferencia estadística, este libro se centra en búsqueda combinatoria y reparto. Con IA en sanidad comparte aplicación computacional, pero su núcleo es la ingeniería operativa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783565944484"
+        "isbn-9783565944484",
+        "isbn-9791388573286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e3a071d9d98edd9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1c5f097884441256",
+  "origen": "gemini-web"
 }

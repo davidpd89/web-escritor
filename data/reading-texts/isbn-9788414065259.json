@@ -1,48 +1,49 @@
 {
   "id": "isbn-9788414065259",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mujercitas - Partes I y II (Álbumes ilustrados), de Louisa May Alcott, reúne las dos partes de un clásico en una edición de literatura infantil y juvenil. La extensión de 609 páginas supone una lectura prolongada, vinculada a la colección Álbumes ilustrados. El título identifica expresamente la inclusión de ambas partes.",
+      "texto": "Lectores a partir de 10 años que quieren Mujercitas completo e ilustrado tienen aquí las partes I y II en estuche. Meg, Jo, Beth y Amy pasan de la adolescencia a la vida adulta durante la guerra de Secesión estadounidense.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Luis Vives publica esta versión de Mujercitas en tapa dura, con 609 páginas en castellano. La edición está fechada el 2026-07-21 y corresponde al ISBN 9788414065259. La encuadernación es la característica física que identifica este formato.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 10 años, con 609 páginas entre los dos volúmenes ilustrados por Antonio Lorente. El fondo de guerra y las dificultades de cuatro hermanas buscando su lugar piden lectura pausada en lectores jóvenes.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Personalidades e intereses diversos chocan con crecer en familia mientras la guerra marca el contexto de 1868. La lámina ilustrada de regalo y el estuche hacen de esta edición un objeto de colección además de lectura.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mujercitas. Edición limitada con cantos decorados (EDICIÓN CON CANTOS TINTADOS) comparte la obra de Louisa May Alcott con Mujercitas - Partes I y II (Álbumes ilustrados), pero destaca por sus cantos decorados. Aquellas mujercitas | Louisa May Alcott | Colección Novelas Eternas continúa la historia de las hermanas March y aborda su paso a la vida adulta. La edición de Editorial Luis Vives se distingue por reunir las partes I y II.",
+      "texto": "Aquellas mujercitas continúa a las hermanas March ya en vida adulta, con sueños, amor y caminos separados. Tras la mascara o el poder de una mujer cambia a domestic noir victoriano con institutriz, sin familia March.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408315155",
-        "isbn-9788413293622"
+        "isbn-9791370311377",
+        "isbn-9788494687556",
+        "isbn-9788497944618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03c868349cfd38d8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5c971122c3b203a8",
+  "origen": "meta-web"
 }

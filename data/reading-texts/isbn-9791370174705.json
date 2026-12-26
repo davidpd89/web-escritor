@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brenda Novak plantea en Nos vemos en Italia: Un conmovedor Healing Fiction de la autora bestseller del New York Times que te dejará el corazón calentito.: 343 (HQN) una lectura centrada en la narrativa contemporánea con guiños a la vida familiar. El título incluye la etiqueta 343 (HQN), propia de la línea editorial de Harlequin Ibérica.",
+      "texto": "Para lectoras de ficción para sentirse bien, Brenda Novak sigue a Charlotte tras éxito de su primera novela. Divorcio difícil y presión por entregar manuscrito coinciden con carta sobre hermana en Italia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Harlequin Ibérica publica este título en castellano con 336 páginas y encuadernación en tapa blanda. La ficha fechada el 23 de septiembre de 2026 recoge únicamente esta edición física.",
+      "modulo": "encaje_documentado",
+      "texto": "Vuela a Costa Amalfitana con Sloane y Julian para descubrir verdad familiar bajo sol mediterráneo. Secretos y paisajes convierten colapso personal en empezar de nuevo, con traducción de Amparo Sánchez Hoyos.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hermanas y rivales, de Susan Mallery, convierte pasado en rivalidad entre hermanas. Nos vemos en Italia descubre hermana pequeña desconocida en Costa Amalfitana, frente a Confesiones de Colleen Hoover entre verdad y mentiras.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370174682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e73bd750006fa9d8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "df9c67e5acc26755",
+  "origen": "meta-web"
 }

@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Louis-Ferdinand Céline reúne La voluntad del rey Krogold seguido de La leyenda del rey René (Panorama de narrativas). Son dos textos con reyes en el título dentro de Panorama de narrativas.",
+      "texto": "La vertiente medieval de Louis-Ferdinand Céline interesa a lectores de literatura europea y epopeyas legendarias. Su recreación de los conflictos caballerescos entre Bretaña y Escandinavia combina la grandilocuencia propia de la ópera con episodios de humor grotesco.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "312 páginas suma el volumen impreso en tapa blanda de Editorial Anagrama con La voluntad del rey Krogold y La leyenda del rey René. También consta Kindle, de modo que los dos textos de Louis-Ferdinand Céline pueden leerse en papel o en pantalla. La fecha editorial es 2026-09-16.",
+      "modulo": "encaje_documentado",
+      "texto": "Gwendor el Magnífico conversa con la Muerte tras resultar herido en combate, una escena que establece el carácter fantástico del relato. Las rivalidades alrededor de Wanda y las traiciones entre personajes convierten el honor y el deseo en motores de una tragedia de dimensiones épicas.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los manuscritos recuperados en 2021 permiten reunir la versión de 1933 y la escrita entre 1939 y 1940. El prefacio de Véronique Chovin, el apéndice de Alban Cerisier y los anexos facilitan el estudio de ambas redacciones. La traducción es de Rubén Martín Giráldez.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Muerte a crédito (Edhasa Literaria) tiene a Ferdinand Bardamu como alter ego de Céline. La voluntad del rey Krogold seguido de La leyenda del rey René (Panorama de narrativas) se organiza en torno a Krogold y René.",
+      "texto": "Muerte a crédito mantiene una relación textual directa con La voluntad del rey Krogold, pues incorpora fragmentos de esta leyenda. La novela protagonizada por Ferdinand Bardamu sitúa la escritura de Céline en un entorno de pobreza y práctica médica, distinto del universo caballeresco de Krogold.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28ab048c2f441d32",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "67bc104038c6fa57",
+  "origen": "chatgpt-web"
 }

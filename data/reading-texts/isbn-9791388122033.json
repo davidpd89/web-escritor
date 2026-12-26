@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791388122033",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Ruiz titula Letras su libro de poesía en Talón de Aquiles. Quien lee poemarios breves y sigue a autoras contemporáneas en castellano encuentra aquí una colección de 132 páginas.",
+      "texto": "Lectores de poemario íntimo y descarnado entrarán en una identidad vivida como espejismo doloroso. María Ruiz escribe frustración por no ser quien quieren, autocondena y deseo de desaparecer en 132 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Letras, de María Ruiz, se edita en Talón de Aquiles en tapa blanda con 132 páginas. Es el único formato disponible para este libro de Poesía, sin Kindle entre las opciones. Los poemas de María Ruiz se leen, por tanto, en ese volumen impreso en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Respirar duele, el espejo no devuelve aprecio y una relación deja tierra negra y podrida. Arrugas de una sonrisa frente a templo destrozado sostienen una prosa intensa que duele y consuela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tiempo que nos une, de María Ruiz, comparte autora con Letras y permite contrastar su poesía con otro libro suyo. Meandros, de Aída Sánchez-Gadeo, ofrece en cambio otra voz poética distinta.",
+      "texto": "Pensamientos estériles, de Luna Miguel, pregunta qué hace un poema con deseo, sangre, miedo y cuerpo que cambia. Letras se concentra en espejo, autocondena y cicatriz de una relación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399202182",
-        "isbn-9791387807474"
+        "isbn-9788433951403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91ade03b83cfa2f7",
+  "encargo": 2,
+  "fuente_hash": "00972834eab852c5",
   "origen": "meta-web"
 }

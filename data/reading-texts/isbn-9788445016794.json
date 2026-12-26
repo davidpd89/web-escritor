@@ -4,53 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tolkien reúne aquí relatos de fantasía dentro de Biblioteca Tolkien, en un volumen de 538 páginas. Esa extensión pide una lectura seguida de ese mundo, más que una historia breve de aventuras.",
+      "texto": "Apto para lectores de Tolkien que buscan el texto precursor de El Señor de los Anillos en edición ilustrada por el autor. Fëanor crea los Silmarils y Morgoth los roba para su corona de hierro.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rebelión contra los dioses, exilio de Valinor y guerra desesperada contra el gran Enemigo forman el antiguo drama recordado después. Elrond y Galadriel participaron en aquellos acontecimientos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Minotauro publica El Silmarillion. Edición ilustrada por el autor (cantos tintados) (Biblioteca J. R. R. Tolkien) el 2025-11-12. Los cantos tintados y las ilustraciones del autor distinguen este volumen en castellano.",
+      "texto": "Ilustraciones del propio Tolkien, cinta marcapáginas, taco decorado con runas y dos mapas distinguen la edición de lujo. Son 538 páginas en tapa dura con cantos tintados.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Minotauro concentra esta versión ilustrada por el autor, con cantos tintados, en un impreso rígido de 538 páginas. El ISBN 9788445016794 identifica esa presentación en castellano dentro de Biblioteca Tolkien, fechada el 2025-11-12.",
-      "evidencias": [
-        "editorial",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) comparte colección y autor, pero su título anuncia cartas de Papá Noel frente a los relatos de fantasía de este volumen.",
+      "texto": "El hobbit. Edición ilustrada por el autor (cantos tintados) se presenta como edición única de Tolkien, en cuento más breve de entrada. El Silmarillion remonta a Luz de los Dos Árboles, Angband y guerra contra Morgoth.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445008911"
+        "isbn-9788445017210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64e7ea8519b07517",
+  "encargo": 2,
+  "fuente_hash": "788c574d38f4e355",
   "origen": "meta-web"
 }

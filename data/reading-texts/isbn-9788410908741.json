@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroshi Kamiya firma Pupilas dilatadas en Roppongi como una obra de narrativa contemporánea publicada en castellano el 2026-11-18. Con 272 páginas en Editorial Letra Minúscula, encaja con quienes buscan ficción actual situada en un entorno urbano reconocible.",
+      "texto": "Crónica en primera persona de 272 páginas, dirigida a lectores de autoficción cruda y relatos de desarraigo urbano. Sigue a un joven brasileño de ascendencia japonesa que pasa de la fábrica a la noche de Roppongi junto a Taira Kobayashi y Diego Higa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Editorial Letra Minúscula reúne 272 páginas bajo el sello Tapa blanda · Editorial Letra Minúscula. El formato digital Kindle ofrece la misma obra de Hiroshi Kamiya sin encuadernación física.",
+      "modulo": "encaje_documentado",
+      "texto": "En la noche de Roppongi, el exceso de discotecas y sustancias convive con redadas policiales y nuevas leyes contra la mafia. El conflicto enfrenta esa deriva sin filtro a la deportación y al cierre definitivo de locales como Velfare.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Dos desechos de mujer en la crudeza del trabajo migrante, pero aquí la deriva se mide en madrugada y club en vez de servicio doméstico. Frente a La educación de Harriet Hatfield, sustituye el duelo sereno por una cuenta atrás acelerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388211126",
+        "isbn-9788410435438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53b38d64f1338458",
+  "encargo": 2,
+  "fuente_hash": "cb024740086f873b",
   "origen": "gemini-web"
 }

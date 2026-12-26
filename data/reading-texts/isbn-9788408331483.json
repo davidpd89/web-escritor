@@ -4,47 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en los enigmas científicos y simbólicos encuentran una investigación centrada en Robert Langdon. El misterio vincula las investigaciones sobre la conciencia humana con antiguas creencias y leyendas de Praga.",
+      "texto": "Robert Langdon protagoniza el sexto libro de su serie, un thriller para lectores adultos interesados en enigmas históricos y científicos. Dan Brown sitúa la acción en Praga, donde el profesor asiste a una conferencia de Katherine Solomon sobre la conciencia humana. Un asesinato y la desaparición de la científica convierten su estancia en una investigación contrarreloj.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "saga_amazon",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina el thriller de persecución con la resolución de códigos y símbolos. La desaparición de Katherine Solomon y de su manuscrito desencadena una búsqueda contrarreloj en la que interviene una organización vinculada a un proyecto secreto.",
+      "texto": "La desaparición de Katherine Solomon y de su manuscrito desencadena una búsqueda por Praga en la que Robert Langdon debe interpretar símbolos y códigos. Una organización poderosa lo persigue mientras investiga un proyecto relacionado con la mente humana. El misterio combina investigación científica, antiguas leyendas y una amenaza directa contra la persona que intenta encontrar.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta tirada limitada a precio especial dentro de Colección Especial, con fecha editorial del 27 de enero de 2027. El volumen reúne 832 páginas en castellano y presenta una encuadernación en tapa dura.",
+      "texto": "El último secreto aparece en una edición limitada de tapa dura publicada por Booket dentro de la Colección Especial. Sus 832 páginas contienen la sexta entrega de Robert Langdon, ambientada en Praga. Esta presentación se distingue de las versiones Kindle y audiolibro por su encuadernación y su pertenencia a una colección editorial específica.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) comparte el planteamiento de un thriller cuyas incógnitas remiten al pasado. En la novela de Eva García Sáenz de Urturi resultan determinantes los restos arqueológicos, mientras que Dan Brown relaciona las claves del misterio con la investigación de la mente humana.",
+      "texto": "El código Da Vinci. Edición especial con cantos decorados y El último secreto pertenecen a la serie de investigaciones de Robert Langdon creada por Dan Brown. El último secreto es la sexta entrega y sitúa al profesor en Praga, donde debe encontrar a Katherine Solomon y recuperar un manuscrito sobre la conciencia humana. Ambas obras cuentan con ediciones especiales de presentación diferenciada.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
+        "autores",
+        "saga_amazon",
         "sinopsis_editorial",
-        "autores"
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788408331650"
+        "isbn-9788408307938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e15af3bb3f404e28",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2167599d0b8cd8f6",
+  "origen": "copilot-web"
 }

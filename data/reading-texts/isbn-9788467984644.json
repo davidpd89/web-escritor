@@ -4,37 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a los gustos de lectores juveniles interesados en investigaciones detectivescas con poderes extraordinarios y rivalidades entre organizaciones. No responde al planteamiento de una novela policiaca realista, puesto que las habilidades especiales forman parte del conflicto.",
+      "texto": "Cuarto tomo de Bungou stray dogs, pensado para quien sigue los encargos de Atsushi tras el choque con Port Mafia. El volumen abre con la irrupción de Fitzgerald, presidente de Guild, exigiendo una entrega a Fukuzawa. Un integrante imprevisible de esa red norteamericana aprieta el cerco sobre el equipo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura gráfica que combina encargos detectivescos, fantasía y disputas entre grupos organizados. La aparición de Guild amplía el conflicto de la agencia e introduce nuevos adversarios cuyas capacidades extraordinarias condicionan las actuaciones de los investigadores.",
+      "texto": "Con 212 páginas en tapa blanda, este episodio desplaza el foco desde la tregua local hacia un choque transfronterizo. Cuando el conflicto con Port Mafia parecía ceder, la agencia asume sus primeros encargos formales bajo presión. La amenaza recae sobre Atsushi y quienes lo acompañan.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Este volumen de 212 páginas se comercializa en tapa blanda y en castellano. La encuadernación flexible permite transportarlo durante los desplazamientos y conservarlo junto a otras entregas físicas de la colección.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bungou stray dogs 02 (Nuevo pvp): 2 y Bungou stray dogs 11 (Nuevo pvp) comparten autores y entorno detectivesco con esta entrega. La primera aborda las consecuencias personales de un enfrentamiento, mientras que la segunda introduce un encargo misterioso; este volumen incorpora una organización extranjera al conflicto de la agencia.",
+      "texto": "Frente a Bungou stray dogs 02, aquí la trama pasa de la huida tras la enfermería a un asalto directo contra la sede. Con Bungou stray dogs 11 comparte la lógica de encargos que alteran el equilibrio interno, aunque aquel gira en torno a Kyôka.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467984620",
@@ -44,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a24d9f1bf594f75a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c05349dd42b04f1c",
+  "origen": "gemini-web"
 }

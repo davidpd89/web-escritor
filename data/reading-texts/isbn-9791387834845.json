@@ -1,49 +1,41 @@
 {
   "id": "isbn-9791387834845",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran viaje, de Chris Saunders, está destinado al público infantil. Su título presenta un viaje como asunto central y Nubeocho lo publica dentro de su catálogo para niños. La obra se presenta en castellano y pertenece al ámbito de la literatura infantil.",
+      "texto": "Se lo recomendaría a niños desde 3 años que disfrutan animales que se suman a camino. Topo sale de madriguera acogedora y se le unen Ratona, Zorro, Tejón, Liebre, Petirrojo y Caracol.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El gran viaje cuenta con 40 páginas y encuadernación en tapa dura. Nubeocho publica esta edición infantil en castellano de Chris Saunders, identificada mediante el ISBN 9791387834845. El volumen corresponde a la publicación fechada el 2026-10-05.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 3 años, tapa dura grande de 40 páginas ilustrada por Chris Saunders. Primer libro de colección junto a Tres Deseos, para lectura compartida mirando travesía y amistad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cata la suricata. Un viaje misterioso. Vol.2: UN VIAJE MISTERIOSO (Álbumes ilustrados), de Mireia Aleu, comparte con El gran viaje el motivo narrativo del desplazamiento. Mireia Aleu añade expresamente un componente misterioso y una protagonista identificada como Cata la suricata; Chris Saunders utiliza un título centrado en la dimensión del viaje. La comparación diferencia una aventura con personaje y misterio anunciados de otra identificada por el recorrido.",
+      "texto": "El robot perdido trata identidad y sentirse roto; Topo trata compartir viaje y vivir presente. Azuri sigue cuervo triste que no encaja en familia, frente a grupo que crece caminando.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484707028"
+        "isbn-9791387883157"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdcd452595f3c676",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "824810cae21cdf6a",
+  "origen": "meta-web"
 }

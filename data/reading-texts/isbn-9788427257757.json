@@ -4,56 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Divergente 1 - Divergente (edición especial con cantos pintados) (Veronica Roth) se dirige al público juvenil que busca ciencia ficción. Sus 512 páginas plantean una lectura extensa, por lo que encaja menos con quienes prefieren libros breves o buscan narrativa realista sin elementos de ciencia ficción.",
+      "texto": "Primer libro de la trilogía para lectores de 14 a 17 años que entran por primera vez en el Chicago de las cinco facciones. Beatrice debe decidir entre quedarse en Abnegación o ser quien realmente es.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Verdad, Abnegación, Osadía, Cordialidad y Erudición ordenan una sociedad donde ser diferente vuelve peligroso a Tris. La franja indicada es de 14 a 17 años para sus 512 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Divergente 1 - Divergente (edición especial con cantos pintados) (Veronica Roth) se distingue por sus cantos pintados y su encuadernación en tapa dura. Molino la publica en castellano el 2026-09-03, con 512 páginas. El título la identifica como el n.º 1 de Divergente.",
+      "modulo": "encaje_documentado",
+      "texto": "Una elección familiar se convierte en secreto que Tris no debe revelar nunca. El conflicto nace de encajar en una facción cuando lo que la hace distinta la expone.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de Divergente 1 - Divergente (edición especial con cantos pintados) (Veronica Roth). Sus 512 páginas se presentan en una edición de Molino con cantos pintados, un acabado que cobra especial importancia si se busca un ejemplar físico para conservar o regalar. Es una elección centrada en el libro impreso, no en la lectura digital ni en la escucha.",
+      "modulo": "esta_edicion",
+      "texto": "Edición de lujo limitada en tapa dura, con sobrecubierta laminada, guardas de diseño único, cubierta metalizada y cantos tintados. Incluye fragmento exclusivo de La sexta facción y traducción de Pilar Ramírez Tello.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "edicion",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Divergente 1 - Divergente (edición especial con cantos pintados) (Veronica Roth) comparte autoría con Divergente 3 - Leal (Best Seller | Ficción), también de Veronica Roth. Los títulos identifican entregas distintas de Divergente: el n.º 1 frente al n.º 3. Como alternativa, Divergente (estuche con: Divergente | Insurgente | Leal | Cuatro) (Best Seller | Ficción) reúne cuatro títulos en un estuche, mientras que esta edición se centra en un único volumen con cantos pintados.",
+      "texto": "La sexta facción 1 plantea qué pasaría si Tris hubiera elegido otra facción, como saga nueva. Divergente 1 - Divergente en esta edición especial ofrece en cambio el arranque original con fragmento de esa continuación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788427257672",
         "isbn-9791388147999",
-        "isbn-9791388147951",
         "isbn-9791388147920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfddf867a0152a37",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "11a5affbff279eb1",
+  "origen": "meta-web"
 }

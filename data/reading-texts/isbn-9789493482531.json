@@ -1,34 +1,34 @@
 {
   "id": "isbn-9789493482531",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cozy Autumn propone una actividad breve de 84 páginas vinculada al imaginario otoñal. Isabelle Nicolle firma esta obra catalogada en Ocio y aficiones y con presencia en el tramo infantil según la editorial. Su extensión reducida encaja con sesiones cortas de entretenimiento.",
+      "texto": "De 7 a 9 años, Cozy Autumn ofrece una actividad de coloreado centrada en escenas cotidianas del otoño. Isabelle Nicolle reúne motivos como hojas caídas, setas, mantas, bebidas calientes y momentos de lectura. El contenido se orienta a niños que disfrutan completando ilustraciones y dedicando tiempo a actividades creativas individuales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Megastar Editorial edita Cozy Autumn en Tapa blanda con 84 páginas, sin otras variantes. El registro corresponde al 2026-10-22 en castellano bajo Tapa blanda · Megastar Editorial.",
+      "modulo": "lecturas_afines",
+      "texto": "Cozy Moments también propone colorear escenas relacionadas con la tranquilidad y los pequeños placeres cotidianos. Japón Kawaii utiliza una estética amable semejante, pero sitúa sus motivos en ambientes inspirados en Japón. Cozy Autumn concentra todas sus ilustraciones en objetos, paisajes y actividades asociados al otoño, como las setas y los paseos entre hojas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "edicion"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789493482524",
+        "isbn-9791388389184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be086a24b827aa8a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "02a8a103c8d7b5fd",
+  "origen": "copilot-web"
 }

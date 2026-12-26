@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sueño de una noche de verano se edita en 112 páginas, en castellano, con William Shakespeare como autor. Austral Editorial fecha esta presentación el 2026-01-21, un volumen breve para quien busca esa obra teatral suelta.",
+      "texto": "Los enredos de El sueño de una noche de verano interesan a lectores de comedia teatral con fantasía y romances cruzados. La acción transcurre cerca de Atenas, durante los preparativos de la boda de Teseo e Hipólita. Una representación organizada para la ceremonia y las travesuras de un duende multiplican los equívocos entre los personajes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa blanda forman El sueño de una noche de verano en Austral Editorial. La edición en castellano está fechada el 2026-01-21 y no consta Kindle ni tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "El sueño de una noche de verano combina los preparativos de una boda con una representación teatral y varias relaciones sentimentales alteradas por la magia. Los bosques próximos a Atenas reúnen situaciones donde las apariencias y los deseos se confunden. Shakespeare utiliza esos malentendidos para explorar el amor desde el humor y la imaginación.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hamlet, de William Shakespeare, comparte autor y forma teatral, pero su título nombra a Hamlet frente al sueño de una noche de verano de esta obra. Ambas se ofrecen como piezas sueltas de Shakespeare.",
+      "texto": "Medida por medida y El sueño de una noche de verano combinan elementos cómicos con conflictos sentimentales, pero desarrollan registros diferentes. La primera examina la sexualidad y las contradicciones entre virtud y deseo mediante una tragicomedia; la segunda utiliza un duende, una boda y una representación teatral para construir equívocos amorosos de carácter fantástico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057987"
+        "isbn-9788467073867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f39f9646dcca9f1d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bcc7d989c8bbdc45",
+  "origen": "copilot-web"
 }

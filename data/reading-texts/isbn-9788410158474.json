@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nereidas: 41 (Bromelia), de Iliaria Palleschi, combina la clasificación de fantasía con el formato de cómic y novela gráfica para público juvenil. Su pertenencia a Bromelia identifica la colección editorial, mientras que el componente fantástico define el ámbito narrativo de la obra.",
+      "texto": "Desde los 13 años, puede atraer a lectores de fantasía mitológica con protagonistas femeninas que desafían las normas de su comunidad. Las desapariciones en Perimele y la existencia de criaturas marinas protectoras enmarcan la búsqueda de independencia de Beroe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Liana Editorial publica Nereidas: 41 (Bromelia) en tapa blanda, con 160 páginas en castellano. Esta edición de Iliaria Palleschi pertenece a la colección Bromelia y lleva el ISBN 9788410158474.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada a partir de 13 años, la historia incorpora desapariciones inexplicables, criaturas amenazantes y situaciones de confrontación. La dimensión fantástica se relaciona con los conflictos de autonomía de una adolescente y con los secretos que mantienen las mujeres de su comunidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El silencio de las habitantes de Perimele alrededor de unas desapariciones encierra el misterio central de la narración. La decisión de Beroe de enfrentarse a su entorno introduce un conflicto personal que cuestiona incluso el papel protector de las criaturas ocultas bajo el mar.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rainbow Hills combina elementos mágicos con una amenaza que altera la aparente inocencia de su mundo fantástico. Nereidas sitúa esa convivencia entre fantasía y peligro en una isla marcada por desapariciones, donde las criaturas mitológicas intervienen en el conflicto de una adolescente con su comunidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413715599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30fa5573a23e391c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "dd60916cb3c634ad",
+  "origen": "chatgpt-web"
 }

@@ -4,46 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano poesía de Francisco José Guillem Lanuza publicada por Avant Editorial. No encaja con quien busca narrativa o ensayo extenso, porque la edición es en tapa blanda y consta de 184 páginas y la editorial la incluye en poesía, arte y diseño y tiempo libre.",
+      "texto": "La poesía centrada en los afectos cotidianos es el principal atractivo para lectores que buscan reconocerse en experiencias emocionales cercanas. El poemario recorre desde la complicidad entre amigos y la pasión amorosa hasta los recuerdos familiares y el sentimiento de pertenencia a la tierra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Del amor y la amistad presenta sus 184 páginas en un volumen manejable de Avant Editorial. Al ser el formato disponible en castellano, sirve para lectura breve, para regalo y para tenerlo a mano.",
+      "modulo": "encaje_documentado",
+      "texto": "Los vínculos humanos funcionan como eje de unas composiciones que alternan celebración, nostalgia y dolor emocional. El lenguaje de las imágenes poéticas permite acercarse al amor desde perspectivas que incluyen la pareja, la familia, la amistad y la relación con el arte.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La suerte de matar (Poesía), Del amor y la amistad coincide en poesía, con 184 páginas en tapa blanda de Avant Editorial frente a otra propuesta del catálogo. Comparado con Ciudad de amores, ambos giran en torno al amor, uno desde versos breves y el otro desde otro enfoque del mismo catálogo.",
+      "texto": "Ciudad de amores también explora la intimidad emocional mediante la poesía, aunque establece un diálogo entre los sentimientos personales y el espacio urbano. Del amor y la amistad amplía esa exploración hacia los vínculos familiares, la complicidad entre amigos y el arraigo afectivo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419154972",
         "isbn-9786078738809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2efbfbc91aca94c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "62323a23d2abc992",
+  "origen": "chatgpt-web"
 }

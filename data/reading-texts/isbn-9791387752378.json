@@ -4,33 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los guardianes de la bahía mágica: 2 está dirigido al público infantil que disfruta de la fantasía, los animales y los misterios. La enfermedad de Nana, el comportamiento extraño de Polizón y los peligros de la investigación introducen tensión; quienes busquen historias sin amenazas ni situaciones inquietantes encontrarán aquí un conflicto más intenso.",
+      "texto": "De 9 a 12 años, Los guardianes de la bahía mágica continúa las aventuras de Ruby Fairygale en Patch Island. Interesa a lectores que conocen su relación con Nana, Noah y las criaturas mágicas de la isla. La enfermedad de su abuela y la llegada de una veterinaria sospechosa convierten el cuidado de los animales en una investigación.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los guardianes de la bahía mágica: 2 está disponible en tapa dura, con 224 páginas en castellano. La encuadernación rígida resulta práctica para conservar el ejemplar y regalarlo, especialmente si se prevén varias lecturas. Es una edición física publicada por Editorial Alma.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja recomendada es de 9 a 12 años y la novela tiene 224 páginas. La historia combina animales, criaturas mágicas y un misterio relacionado con una nueva veterinaria. La traducción de Susana Andrés presenta una aventura en la que Ruby debe investigar mientras su abuela permanece fuera de Patch Island por enfermedad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los guardianes de la bahía mágica: 2 se relaciona directamente con La llamada de las criaturas mágicas: 1, también de Kira Gembri; sus títulos los identifican como entregas numeradas. Frente al misterio de la veterinaria y los animales de la isla que presenta el primero, el segundo se identifica por la llamada de criaturas mágicas. Ambos pertenecen al ámbito de la fantasía infantil.",
+      "texto": "La llamada de las criaturas mágicas presenta a Ruby Fairygale como aprendiz de veterinaria en Patch Island y desarrolla la desaparición de una criatura. Los guardianes de la bahía mágica continúa su historia con la enfermedad de Nana y las sospechas sobre una nueva veterinaria. Ambos combinan cuidado animal y misterio, pero el segundo introduce una amenaza vinculada al comportamiento de Polizón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752125"
@@ -39,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12b40b7b22ee97ff",
+  "encargo": 2,
+  "fuente_hash": "8f8d552a94d3cafd",
   "origen": "copilot-web"
 }

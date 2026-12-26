@@ -4,20 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soria diseña una vivienda singular junto al Mediterráneo y Luz trabaja guardias nocturnas en un hospital de Alicante. Juan José Gandulla cruza arquitectura, Cine Ideal y un monitor que se enciende sin paciente en 198 páginas de Teselas negras.",
+      "texto": "Lectores de terror psicológico ambientado en Alicante seguirán a Soria, arquitecto, y a Luz, en guardias nocturnas de hospital. Una casa junto al Mediterráneo y el Cine Ideal recuperado cruzan ambición y extrañeza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un monitor se enciende sin paciente en la unidad de recuperación y abre la duda de si todo tiene explicación. En paralelo, una clienta enigmática y un rival conocido presionan el proyecto de vivienda de Soria.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Sanatorio 2. La zona fantasma, de M. G. Bonaque, parte de la desaparición del sargento Balboa en Columbre. EL PROYECTO: Una obra de la serie «Teselas negras» (NOVELA) sitúa su suceso extraño en la unidad de recuperación de un hospital de Alicante, entre Soria y Luz.",
+      "texto": "El Sanatorio 2. La zona fantasma siembra pánico en Columbre tras desaparecer el sargento Balboa. El proyecto reparte la inquietud entre hospital, arquitectura y cine en Alicante, con vidas que se rozan.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -27,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea34cc2a7e946978",
+  "encargo": 2,
+  "fuente_hash": "f28014d7a9b09130",
   "origen": "meta-web"
 }

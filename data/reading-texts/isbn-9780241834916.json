@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos infantiles con mecanismos define la propuesta de DK para quienes buscan un libro de bichos centrado en la exploración táctil más que en una trama larga. En Infantil y juvenil > Edad sin indicar > Educación y consulta, sirve como apoyo temprano para nombrar y descubrir criaturas.",
+      "texto": "Peques de 0 a 3 años amantes de la naturaleza tiran, levantan, deslizan, buscan y tocan bichos. DK combina ilustraciones llamativas y textos rimados que invitan a participar y explorar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Veinticuatro páginas en cartón permiten accionar pestañas y lengüetas sin que el soporte ceda al manoseo frecuente. Se lee por turnos cortos, probando texturas y observando cada lámina.",
+      "texto": "Cada página cambia de mecanismo: pestañas, lengüetas y texturas para mirar y tocar. La rima acompaña el gesto y convierte la exploración en juego de curiosidad y aprendizaje temprano.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "24 páginas de cartón, 19.7 × 19.9 cm, se dirigen a 0 a 3 años con elementos interactivos distintos por página. El tema son los bichos, dentro de la colección Animalotes.",
       "evidencias": [
         "numero_paginas",
-        "edicion",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos), de DK es su pareja directa en estructura y cartón, con la diferencia de que sustituye los insectos por dinosaurios. Respecto a Dibujos adorables paso a paso (Dibujos adorables paso a paso): Más de 600 dibujitos súper monos, de DK, este volumen prioriza el estímulo sensorial inmediato frente a la copia guiada de trazos.",
+      "texto": "Dinos: El libro usa la misma colección de pestañas, lengüetas y texturas con dinosaurios. ¡Pop-Up sorpresa! - A la orilla del mar levanta solapas marinas; aquí se toca y desliza entre bichos.",
       "evidencias": [
-        "afines_catalogo",
-        "genero_amazon",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241834909",
-        "isbn-9780241821305"
+        "isbn-9780241859049",
+        "isbn-9780241856987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "047406da943ddb1c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "71e276a7ed91a2aa",
+  "origen": "meta-web"
 }

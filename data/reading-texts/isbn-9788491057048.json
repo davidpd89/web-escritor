@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jugador permite acercarse a la narrativa clásica de Fiódor M. Dostoievski mediante una novela de extensión contenida. Sus 224 páginas ofrecen una primera toma de contacto con la producción literaria del autor sin comenzar por sus obras más extensas.",
+      "texto": "La adicción de Alexei Ivanovitch a la ruleta interesa a lectores de ficción psicológica sobre dinero y dependencia. El joven trabaja como tutor de una familia rusa endeudada que reside en un hotel alemán. Sus apuestas y su búsqueda de aceptación terminan desplazando las relaciones personales que intenta mantener.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alexei Ivanovitch trabaja para una familia que afronta dificultades económicas y observa su relación arriesgada con el dinero. Su acercamiento a la ruleta se transforma en una dependencia que alterna ganancias y pérdidas. La novela relaciona esa conducta con el deseo de riqueza, amor y reconocimiento, mostrando cómo la adicción deteriora sus vínculos personales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jugador comparte con Estuche Dostoievski (contiene: Crimen y castigo | Memorias del subsuelo | El idiota): Ediciones icónicas el interés por la narrativa clásica del mismo escritor. La diferencia está en el alcance de la lectura: El jugador constituye una novela independiente, mientras que el estuche reúne tres obras distintas.",
+      "texto": "Memorias del subsuelo también examina comportamientos contradictorios, pero concentra el conflicto en el pensamiento de un funcionario hostil. El jugador traslada esa pérdida de control a las apuestas de Alexei Ivanovitch y sus consecuencias económicas. El idiota aborda otra relación problemática con el dinero, mediante un protagonista ingenuo expuesto a la manipulación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057314",
         "isbn-9788491058175",
-        "isbn-9788491058182"
+        "isbn-9788430628742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3950a4d784cea8a5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5b643f0cba74db84",
+  "origen": "copilot-web"
 }

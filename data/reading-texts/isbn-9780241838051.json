@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la arquitectura, los vehículos y la tecnología ficticia del Universo Cinematográfico de Marvel. Su planteamiento visual encaja menos con quienes buscan una novela de superhéroes o una historia centrada en sus personajes.",
+      "texto": "Seguidores adultos del universo cinematográfico de Marvel interesados en el despiece técnico hallan en Liz Marsham 200 páginas en tapa dura. DK explora edificios y naves más allá de su aparición en pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "edad_recomendada",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina el diseño y los mecanismos internos de edificios, naves y armamento ficticio. Las ilustraciones en sección permiten observar espacios y componentes que quedan fuera del encuadre cinematográfico, con ejemplos como la Torre de los Vengadores.",
+      "texto": "Detalla la distribución interna y el funcionamiento figurado de enclaves como la Torre de los Vengadores o el Helicarrier. El enfoque es enciclopédico y gráfico, apoyado en cortes transversales.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura facilita la consulta repetida de las ilustraciones y la conservación del volumen. Sus 200 páginas permiten utilizarlo como obra de referencia visual, sin necesidad de seguir una lectura consecutiva.",
+      "modulo": "lecturas_afines",
+      "texto": "Con Warhammer Age of Sigmar. La guía visual definitiva comparte el catálogo ilustrado de universos de ficción, pero cambia la fantasía bélica por el inventario de instalaciones del UCM. Frente a El Arte del Balón, sustituye la descomposición táctica deportiva por esquemas de escenarios.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241838044",
+        "isbn-9788409937110"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c26bf65e2e8c5056",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "338c301786e9ec82",
+  "origen": "gemini-web"
 }

@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro interesados en Medea y en la versión dirigida por Manuel Canseco. Quien busque una novela o una explicación introductoria del mito encontrará un texto teatral breve, de 122 páginas.",
+      "texto": "Interesa a estudiosos y aficionados a la puesta en escena trágica: Manuel Canseco fija en 122 páginas el montaje estrenado en Mérida en 1983.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Vincula el texto con un montaje presentado en Mérida en 1983, bajo dirección de Manuel Canseco. Julia Trujillo asumió el papel principal y Manuel Gallardo interpretó a Jasón en aquella función.",
+      "texto": "Una lectura ligada a la memoria de un espectáculo concreto, con reparto encabezado por Julia Trujillo, Manuel Gallardo y Jaime Blanch. El interés reside en el cruce entre texto clásico y dirección escénica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 122 páginas fáciles de llevar a un ensayo, una clase o una lectura dramatizada. Su extensión breve permite leer la obra completa en pocas sesiones y marcar intervenciones.",
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Timón de Atenas, comparte el vínculo con el repertorio de Mérida y la tradición dramática de gran formato. Se separa por el núcleo de venganza familiar frente a la sátira sobre la riqueza.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387644833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0d0fdbffa366557",
-  "origen": "meta-web"
+  "fuente_hash": "fc5f97af84e25817",
+  "origen": "gemini-web"
 }

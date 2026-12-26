@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado al público infantil que disfruta de las aventuras fantásticas contadas mediante viñetas. Sus 104 páginas ofrecen una lectura gráfica de extensión contenida, distinta de las novelas infantiles basadas principalmente en texto.",
+      "texto": "El segundo volumen de Animal Jack continúa las aventuras de un niño capaz de adoptar la forma de cualquier animal. Está recomendado desde los 6 años y combina fantasía con dificultades familiares. Jack enferma con frecuencia y su madre pierde el trabajo, mientras una búsqueda de tesoro reúne al protagonista con Gladys y una luciérnaga.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 104 páginas durante la lectura autónoma o compartida con un adulto. El soporte impreso facilita seguir la distribución de las viñetas, observar cada página completa y regresar a las secuencias anteriores sin depender de una pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "La montaña mágica ofrece 104 páginas de cómic para lectores desde los 6 años. Miss Prickly ilustra esta segunda entrega de Animal Jack, traducida por Juan Carlos Chandro. Las transformaciones del protagonista y su búsqueda de un tesoro se desarrollan mediante narración gráfica, con problemas familiares que añaden una dimensión emocional a la aventura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animal Jack 1. El corazón del bosque comparte autor y serie con Animal Jack 2 la montaña mágica, cuyo título lo identifica como el n.º 2. Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) también combina ficción fantástica y narración gráfica, pero pertenece a otra serie y presenta una autoría diferente.",
+      "texto": "Animal Jack 1. El corazón del bosque presenta el poder de transformación de Jack mediante una investigación sobre niños desaparecidos. Animal Jack 2 la montaña mágica conserva esa capacidad, pero introduce una búsqueda de tesoro y problemas relacionados con la salud y el empleo familiar. La segunda entrega cambia el misterio inicial por una aventura con consecuencias personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387744397",
-        "isbn-9788427223516"
+        "isbn-9791387744397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3a8926966c01275",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fe247f7a7eb0375e",
+  "origen": "copilot-web"
 }

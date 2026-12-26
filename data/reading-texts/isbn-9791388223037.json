@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de los libros breves y con familias que buscan compartir momentos de lectura. Sus 40 páginas permiten plantear sesiones cortas, frente a las lecturas extensas que suelen buscar los lectores más avanzados.",
+      "texto": "Peques desde 5 años escuchan con Daniel y Violín, su gato, chaparrón de madrugada tras tiempo sin llover. Luciano Lozano hace sonar cada gota en tejado, cristal, canalón o charco distinto.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece 40 páginas con una encuadernación resistente para el uso infantil. El soporte físico facilita la lectura compartida, la manipulación repetida del ejemplar y su conservación como regalo.",
+      "modulo": "edad_y_formato",
+      "texto": "40 páginas en tapa dura de 28 × 24 cm para 3 a 5 años, recomendado desde 5, dan álbum grande para mirar despacio. Concierto improvisado de gotas graves y agudas pide detenerse y despertar sentidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un chico como los demás comparte la participación de Luciano Lozano. La diferencia comprobable está en la autoría: Concierto de lluvia: 35 (Akialbum) aparece firmado por Luciano Lozano, mientras el otro libro reúne también a Chiara Delle Donne.",
+      "texto": "Un chico como los demás abre baúl de Ana con sombreros, gafas, varitas y telas para disfrazarse. Concierto de lluvia se detiene en gotas sobre tejado y charco con Daniel y su gato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387718183"
@@ -36,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d29826380239b14",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "da243f717a0d12b5",
+  "origen": "meta-web"
 }

@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo nuestro muérdago, de Emma Hurtado Martín, encaja con lectores de romance y narrativa juvenil. No encaja con quien busca ensayo o manuales, porque la editorial lo incluye en romance, novela juvenil.",
+      "texto": "Para lectoras desde 16 años de romance navideño, Emma Hurtado Martín deja a Maia sin casa y engañada por su novio. Su familia cree que nunca hace nada bien y su madre viene a conocer a un novio que, en realidad, no existe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bajo nuestro muérdago, de Emma Hurtado Martín, figura aquí en Tapa blanda, con 308 páginas y edición de Munyx Editorial en castellano. La tapa blanda permite llevar esas 308 páginas en la mochila, subrayar y prestar el ejemplar sin depender de batería. Con esa extensión, la lectura avanza de corrido y el formato resiste varias relecturas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, pesan la infidelidad con una compañera de trabajo, perder la casa y las críticas constantes de la familia. El tono busca risas y química, pero la mentira del novio inventado se sostiene ante una madre que viaja por su cumpleaños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Maia necesita un novio creíble durante unos días y Pol, su nuevo vecino, también sabe lo que es pasar las Navidades solo. El pacto para mantener la mentira ante su madre convierte un corazón roto en romance de risas, química y espíritu navideño.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 10 citas a ciegas (Ficción), de Ashley Elston, ambos comparten el ámbito del romance, pero Bajo nuestro muérdago es de Emma Hurtado Martín y figura también como narrativa juvenil. Frente a 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, la diferencia está en la autoría y el enfoque: uno articula cartas diarias, el otro es una novela de 308 páginas.",
+      "texto": "Jaque mate al amor, de Ali Hazelwood, cruza rivales de ajedrez jugándose corazón en competición. Bajo nuestro muérdago inventa en cambio novio navideño con Pol, frente a verano de atardeceres en Hechos de colores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9788408312604"
+        "isbn-9788427055209",
+        "isbn-9791387739225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a3b0d5c421b6a97",
+  "encargo": 2,
+  "fuente_hash": "f99792718de9096d",
   "origen": "meta-web"
 }

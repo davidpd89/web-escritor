@@ -1,39 +1,28 @@
 {
   "id": "isbn-9791388333507",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Nery Santos Gómez y prefiere un volumen breve de 148 páginas en tapa blanda editado por Pigmalion. No encaja con quien espera novela o ensayo extenso y quiere alejarse de la poesía que la editorial asigna a este título.",
+      "texto": "Las imágenes de animales y sus comportamientos interesarán a lectores de poesía sobre el cuerpo, los afectos y la supervivencia. Nery Santos Gómez establece correspondencias entre la experiencia humana y criaturas como la ballena, la loba o el colibrí para abordar la memoria y el instinto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura como Tapa blanda, con 148 páginas en edición de Pigmalion. Ese soporte sirve para lectura pausada, para subrayar versos y para tener el libro a mano, sin versión en otros formatos en esta ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "El comportamiento animal proporciona un repertorio de imágenes para expresar experiencias humanas como la pérdida, la protección y el desplazamiento. La segunda parte del poemario concentra la atención en los vínculos amorosos, desde el cuidado maternal hasta la atracción física y la entrega entre amantes.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Almazuela: Fronteras desdibujadas II y con ¡Pruébame!: Desdibujando fronteras, de Nery Santos Gómez, en autoría y en la inclusión en poesía. Cada título es una entrega distinta de la misma autora, y Yo, animal consta de 148 páginas en tapa blanda.",
+      "texto": "Almazuela: Fronteras desdibujadas II y ¡Pruébame!: Desdibujando fronteras permiten continuar la lectura de Nery Santos Gómez. Yo, animal desarrolla una exploración específica de los límites entre humanidad y naturaleza mediante imágenes de migración, cortejo, protección maternal y supervivencia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418888182",
@@ -43,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "838df8903d89cfa0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b348540bf9c763e0",
+  "origen": "chatgpt-web"
 }

@@ -1,35 +1,29 @@
 {
   "id": "isbn-9791399090185",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula, de Bram Stocker, encaja con quien busca Terror y con interés por la etiqueta Arte y diseño que le da Poebooks. No encaja con quien quiera alejarse de esos dos ámbitos que constan en la ficha editorial.",
+      "texto": "Coleccionistas de Drácula tienen novela y guía total en 600 páginas, con traducción de MIGUEL ÁNGEL LINARES. Transilvania, Valaquia y Londres se acompañan de cine, recetas y vampiros reales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 600 páginas de Drácula aguantan mejor la relectura y el regalo en estantería. Es el único que figura, pensado para lectura en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La acción fluye entre cientos de imágenes y documentos sobre escenarios, personajes y Vlad Tepes el Empalador. La portada facsímil de 1897, amarilla y rugosa, va bajo sobrecubierta con Bela Lugosi.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Cine de terror contado a los niños (Imágenes), comparte el Terror pero desde el cine explicado a niños, no desde la novela de Bram Stocker. Frente a Nosferatu: 1 (Novela gráfica), ambos parten del mito del vampiro, uno en prosa en tapa dura y otro en lenguaje de viñetas.",
+      "texto": "Nosferatu, de Diego Olmos, convierte al personaje icónico en novela gráfica. Cine de terror contado a los niños busca madurar mediante el miedo; esta edición suma novela, guía de viajes y gastronomía vampírica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788415448723",
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d339b43e43e9d8c0",
+  "encargo": 2,
+  "fuente_hash": "2fdcdbfca958a517",
   "origen": "meta-web"
 }

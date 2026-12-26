@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gratiela Vera Banica reúne aquí el poemario El mapa que dibujo a ciegas: 48 (Harp poetry), un volumen breve de 56 páginas. Su lectura encaja en quien sigue la colección Harp poetry y busca una entrega numerada, no una antología extensa.",
+      "texto": "La poesía de Gratiela Vera Banica interesa a quienes buscan una confrontación emocional con las experiencias dolorosas. Sus 56 páginas ofrecen una lectura breve cuyo propósito es acercarse a aquello que resulta difícil aceptar de la realidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El reconocimiento de una realidad dolorosa constituye el centro de este poemario. Su planteamiento concede importancia a la incomodidad emocional que produce enfrentarse a circunstancias cuya existencia resulta imposible negar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde se refugia la vida: 47 (Harp poetry), de Isabel Igelmo Ribera, es la comparación inmediata por compartir colección y numeración consecutiva. Cambia la autoría, de Isabel Igelmo Ribera a Gratiela Vera Banica, y con ella el conjunto de poemas de cada entrega.",
+      "texto": "100 poemas para matar el tiempo comparte con El mapa que dibujo a ciegas una aproximación reflexiva mediante la expresión lírica. El primero supone el regreso de Manuel Vivanco a la escritura poética tras una larga ausencia; el segundo parte del enfrentamiento emocional con la realidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399231922"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a940633cc7721051",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b1ef4f8de3195660",
+  "origen": "chatgpt-web"
 }

@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Stephen King y Peter Straub y busca terror con elementos de fantasía y misterio. No encaja con quien quiere una historia autoconclusiva breve, porque Casa Negra (El Talismán 2) (Éxitos) es continuación y pertenece a terror, fantasía y misterio y thriller.",
+      "texto": "Quien leyó El talismán reencuentra a Jack Sawyer detective retirado en Tamarack, Wisconsin, sin recordar los Territorios. Stephen King y Peter Straub lo arrastran ante asesinatos del Hombre Pez.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, un formato que sostiene mejor las 736 páginas de Casa Negra (El Talismán 2) (Éxitos) para relectura y préstamo. La edición de Plaza & Janés en tapa dura ocupa más en estantería y pesa para llevar, pero protege el bloque.",
+      "modulo": "encaje_documentado",
+      "texto": "Crímenes que recuerdan a Albert Fish despiertan recuerdos que Jack abandonó al dejar la policía. Una casa aterradora al final de un bosque concentra el mal que debe enfrentar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Talismán: 1 (Éxitos), del mismo Stephen King, Peter Straub, Casa Negra (El Talismán 2) (Éxitos) retoma la misma coautoría y mundo. Frente a La Milla Verde (edición especial limitada Verano) (Campaña | Ahora por menos), de Stephen King, cambia el foco carcelario por aventura fantástica con tono oscuro.",
+      "texto": "La Milla Verde ambienta horror en penitenciaría de condenados a muerte. El Talismán sigue a Jack niño hacia el oeste por su madre, frente a detective retirado que vuelve a los Territorios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466391313",
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e470d1607d0b479b",
+  "encargo": 2,
+  "fuente_hash": "171221c48aa593c9",
   "origen": "meta-web"
 }

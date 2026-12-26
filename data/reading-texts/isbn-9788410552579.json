@@ -1,37 +1,29 @@
 {
   "id": "isbn-9788410552579",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que empieza con un atlas, porque Mi primer atlas de océanos, de Adeline Ruel, anuncia ese primer acercamiento y tiene solo 12 páginas. Sirve para hojear, señalar y volver a abrirlo sin una lectura larga seguida. Quien busque información extensa sobre océanos o un libro para leer durante rato lo encontrará corto.",
+      "texto": "Niños que preguntan qué animales viven en el mar pueden buscarlos aquí tras las solapas, entre más de cien especies. Aparecen la ballena azul, el pez erizo, la gamba limpiadora y la grosella de mar en solo 12 páginas, pensadas para mirar y nombrar sin una explicación larga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un atlas infantil de 12 páginas de Adeline Ruel pensado para hojear sobre una mesa. La cubierta rígida evita que un ejemplar tan breve se doble al guardarlo entre libros más gruesos. También ayuda a mantenerlo abierto mientras se mira en compañía.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las solapas convierten cada página en una búsqueda: levantar, nombrar al pez erizo o a la grosella de mar y seguir. Con 12 páginas, funciona por picoteo y repetición, no como lectura seguida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Atlas de animales con solapas (Atlas con solapas), de Equipo Todolibro, también un atlas para público infantil. La diferencia está en el tema y en el gesto de lectura: aquel anuncia solapas y animales, mientras que Mi primer atlas de océanos, de Adeline Ruel, se ocupa de los océanos en 12 páginas. Uno invita a levantar solapas; el otro, a hojear un primer atlas breve.",
+      "texto": "Atlas de animales con solapas amplía el gesto de levantar pestañas a la fauna en general. Este se ciñe a los océanos y concentra ballena azul, pez erizo y gamba limpiadora en un solo hábitat.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410693111"
@@ -40,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb6ee66b3453e9de",
+  "encargo": 2,
+  "fuente_hash": "94a964466fdcd172",
   "origen": "meta-web"
 }

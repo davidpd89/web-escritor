@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mala mar, número 99, es la narrativa de Valentín Carrera en Ediciones del Viento. Quien busca una novela breve con el mar adverso como imagen central tiene 160 páginas con ese planteamiento.",
+      "texto": "La mala mar interesa a lectores de narrativa social que buscan historias duras sobre el trabajo y sus consecuencias familiares. Valentín Carrera retrata a los tripulantes del arrastrero gallego Riosil durante sus campañas frente a Irlanda y Bretaña. La novela incorpora el desempleo, las enfermedades y la espera de quienes permanecen en tierra, con una mirada directa a la precariedad marinera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La mala mar: 99, de Valentín Carrera, llega en castellano en tapa blanda de Ediciones del Viento, con 160 páginas y fecha editorial 2026-10-19. No hay versión en Kindle ni audiolibro entre los formatos disponibles, así que el número 99 se lee en ese impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "El arrastrero Riosil concentra una historia de supervivencia laboral marcada por temporales, accidentes y largas ausencias familiares. La mala mar presenta la pesca como un oficio atravesado por el riesgo físico, el contrabando y la frustración económica. Su conflicto no termina al regresar a puerto: también alcanza a las familias que dependen de cada campaña.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gorriona (Otras narrativas), de Reyes Aguilar, comparte la narrativa breve de colección. Carrera pone el peso en la mala mar y el número 99; Aguilar, en la gorriona del título y la serie Otras narrativas.",
+      "texto": "El pájaro y el niño y La mala mar comparten la atención a personas condicionadas por circunstancias difíciles. La primera desarrolla el encuentro entre Gastón, un anciano solitario, y Amelio, un niño que ha sufrido el abandono. Valentín Carrera amplía el conflicto a una tripulación pesquera y sus familias, con el trabajo marítimo como origen de la precariedad y las separaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410286702"
+        "isbn-9791388125492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37ec651e3c4b98e8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a13242e5d44d9fe5",
+  "origen": "copilot-web"
 }

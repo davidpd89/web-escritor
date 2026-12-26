@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788413921433",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dan Diésel 2: En poder de Khan, de César Mallorquí, continúa la identificación de las aventuras infantiles de Dan Diésel; el título lo identifica como el n.º 2. La referencia a Khan distingue esta entrega, clasificada como misterio, aventuras y ciencia ficción para público infantil.",
+      "texto": "Interesa a lectores juveniles de Dan Diésel que siguen la serie en su segundo libro. Dan vive en Terra Prima con su tío Marc y acompaña una misión en Gondwana.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 200 páginas de Dan Diésel 2: En poder de Khan se presentan en tapa dura, en una edición de Ediciones SM. El libro está publicado en castellano y fechado en 2021. Su extensión corresponde a esta entrega infantil de misterio y ciencia ficción protagonizada por Dan Diésel.",
+      "modulo": "encaje_documentado",
+      "texto": "Artes marciales con Gabriela, poder aún sin dominar, thugs y Caleb Gruck reparten la misión entre isla de dinosaurios y enigma personal. Khan, controlador de mentes, busca el Artefacto C.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La estrategia del parásito vigila y espía todo lo que hace y dice su huésped, en intriga juvenil sin dinosaurios. Dan Diésel 2 se mueve por portales transdimensionales, agentes secretos y superpoderes en Terra Prima.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491825234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2513623e6ceb25ea",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "198cfc2a09c2b71d",
+  "origen": "meta-web"
 }

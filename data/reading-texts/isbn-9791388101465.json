@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la fantasía de reencarnación, los poderes sobrenaturales y los dilemas morales. Se aleja de los gustos de quienes prefieren historias realistas, protagonistas sin habilidades extraordinarias o narrativa exclusivamente en prosa.",
+      "texto": "Desde 12 años, seguidores de Jinho llegan al nº 04 buscando objeto misterioso y precioso para hacer bien o mal. Rey Rojo asesinado por coalición demoníaca regresó a Tierra como adolescente normal conservando poderes.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 12 años, con asesinato previo por Maestros Demoníacos y poderes conservados en cuerpo adolescente. Objeto precioso puede usarse para bien o para mal, dilema central de Jinho.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un cómic de fantasía que combina la reencarnación con un conflicto sobre el uso del poder. La búsqueda de un objeto misterioso plantea una decisión moral, mientras que las capacidades sobrenaturales de Jinho contrastan con su existencia adolescente en la Tierra.",
+      "texto": "Hombre más poderoso de su universo vuelve a primera vida sin perder fuerza demoníaca. Buscar objeto misterioso obliga a decidir uso benéfico o maligno con enemigos de fondo.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas en una encuadernación rústica con solapas. El soporte impreso permite apreciar la composición de las viñetas y las solapas pueden utilizarse para marcar el punto de lectura entre sesiones.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "The Return of the Demon Master nº 03: 3 (Manhwa) comparte autoría con este volumen de Mayorang. La numeración de ambos títulos permite distinguirlos dentro de la colección, mientras que el conflicto específico del volumen actual gira alrededor de un objeto cuyo poder admite usos contrapuestos.",
+      "texto": "The Return of the Demon Master nº 03 anuncia acción, fantasía y aventura con Jinho reencarnado. El nº 04 concreta búsqueda de objeto precioso y elección entre bien y mal tras regreso del Rey Rojo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -44,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f9a9250f81577fc",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8f3fdc262ede01ae",
+  "origen": "meta-web"
 }

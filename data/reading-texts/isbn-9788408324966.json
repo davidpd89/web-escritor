@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen fantasía infantil con dragones de Susanna Isern y Melisa Maceiras Soares. Little Dragons 7. La magia del arcoíris propone una historia breve y no es un ensayo ni una guía para adultos.",
+      "texto": "Quien lee desde los 7 años series de dragones tiene aquí la séptima entrega de Little Dragons. Wanda, Zoa y Kumo buscan a la profesora Oti entre pistas engañosas y criaturas del bosque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 128 páginas pesan poco en la mochila y se abren con facilidad para lectura autónoma. En Kindle, la edición de Destino Infantil & Juvenil se lee en el móvil y permite llevar otros títulos de la serie.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 128 páginas en tapa blanda o Kindle, encaja en lectores que ya sostienen capítulos de aventura. La búsqueda de setas mágicas mantiene misterio sin exigir la extensión de una novela juvenil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 1 comparte magia, seres fantásticos y animales para pequeños lectores. Little Dragons concentra el conflicto en rescatar a Oti y ayudar a otro, no en presentar un mundo nuevo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408271833",
+        "isbn-9788408303961",
+        "isbn-9788408275350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82d24729d0758402",
+  "encargo": 2,
+  "fuente_hash": "c48d0ea1463b4775",
   "origen": "meta-web"
 }

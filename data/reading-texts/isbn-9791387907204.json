@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 92 páginas en mayúscula y fácil lectura, este cuento de Disney se orienta a la etapa infantil dentro de Infantil y juvenil > Edad sin indicar > Ficción literaria. Editorial GEU lo publica en tapa dura desde el 20 de julio de 2026 con el universo de Toy Story 5.",
+      "texto": "Primeros lectores de 5 a 7 años, también con dislexia o NEAE, leen aquí a Jessie, Woody y Buzz Lightyear. La historia de Toy Story 5 viene adaptada para avanzar sin barreras desde la primera página.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La letra MAYÚSCULA, los párrafos cortos y la sintaxis sencilla guían la lectura autónoma. Familias, docentes y especialistas en Pedagogía Terapéutica pueden usarlo para reforzar comprensión, concentración y confianza al terminar un libro completo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 92 páginas en mayúscula y Fácil Lectura, el cuento se dirige a niños desde los 5 años. La extensión impresiona menos porque el vocabulario está adaptado y cada párrafo reduce la frustración del inicio lector.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Toy Story 5. Primeros lectores en letra MAYÚSCULA, ambos aprovechan el universo de Toy Story 5 y la letra mayúscula para quienes empiezan a leer. Se diferencian en el planteamiento de ficha de Editorial GEU en tapa dura frente a la propuesta de primeros lectores del catálogo.",
+      "texto": "Toy Story 5. Primeros lectores en letra MAYÚSCULA también adapta la llegada de una tableta a Bonnie. Este cuento añade adaptación a Fácil Lectura y un diseño pensado para NEAE, dislexia y dificultades de aprendizaje.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -32,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03e38763a0ea921e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "55096d322b1beb42",
+  "origen": "meta-web"
 }

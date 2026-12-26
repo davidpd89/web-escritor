@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas de 9 a 12 años reciben aquí una guía de pubertad de Elena Molina en 128 páginas. La regla, tu cuerpo y tus emociones ordenan los asuntos de Crecer, ¡mil preguntas! Libros del Vencejo lo incluye en infantil y autoayuda.",
+      "texto": "De 9 a 12 años, las niñas que tienen dudas sobre la pubertad encontrarán respuestas prácticas y adaptadas a su edad. Elena Molina explica cómo prepararse para la primera menstruación, reconocer los cambios corporales y afrontar situaciones incómodas. También aborda las comparaciones entre amigas, la vergüenza y la necesidad de establecer límites personales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 72 preguntas permiten consultar asuntos concretos sin seguir un orden de lectura. El volumen tiene 128 páginas, ilustraciones en color y respuestas breves, adecuadas para niñas de 9 a 12 años. Incorpora un índice para localizar dudas, una guía de conversación familiar y actividades que pueden retomarse después de los primeros cambios de la pubertad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100.000 Por Qués para Niños Inteligentes: Preguntas y respuestas asombrosas sobre el espacio, los animales, el cuerpo humano, la ciencia, la historia y mucho más abarca espacio, animales e historia, no solo pubertad. Las niñas pueden hacerlo todo: Un cuento sobre creer en ti es un cuento, frente a esta guía de 9 a 12 años.",
+      "texto": "Lea: 1 comparte con Crecer, ¡mil preguntas! una preocupación habitual durante la pubertad: las diferencias en la llegada de la primera menstruación. La obra de Paloma Alma plantea esa inquietud desde la comparación con las amigas; Elena Molina responde mediante una guía de 72 preguntas que también explica cómo utilizar productos menstruales, afrontar situaciones incómodas y comprender los cambios corporales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788562463334",
-        "isbn-9781962144315"
+        "isbn-9791370520267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c15ccdccc58f6ee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2cd8f75a5676d625",
+  "origen": "copilot-web"
 }

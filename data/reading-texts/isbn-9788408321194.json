@@ -4,41 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo lo que somos juntos: 2 pertenece al romance y lleva la firma de Alice Kellen. Sus 384 páginas encajan con lectores adultos que buscan una novela sentimental de extensión media. Quien busque aventuras, misterio o una historia ajena a las relaciones románticas encontrará aquí un enfoque diferente; el título identifica la obra con el número 2.",
+      "texto": "El segundo libro de Deja que ocurra cierra la relación de Leah y Axel después de tres años de separación. Está pensado para quienes hayan leído la primera entrega y quieran conocer las consecuencias del reencuentro. Leah se dispone a exponer su trabajo artístico cuando Axel reaparece, obligándola a reconsiderar un pasado que todavía influye en sus decisiones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Todo lo que somos juntos: 2 ofrece tres formas de lectura: tapa blanda, Kindle y audiolibro. La edición física de Editorial Planeta tiene 384 páginas y permite leer sin dispositivos; Kindle facilita llevar el texto en formato digital y el audiolibro permite escucharlo. La elección depende de si se prefiere manejar un libro, leer en pantalla o escuchar la narración.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos es la comparación más directa, porque incluye en su título la misma obra de Alice Kellen. La diferencia está en el contenido anunciado: Todo lo que somos juntos: 2 tiene 384 páginas y se presenta como título individual, mientras que Deja que ocurra reúne dos obras en un mismo volumen. Ambos pertenecen al romance y comparten autora.",
+      "texto": "Todo lo que nunca fuimos presenta el origen del vínculo entre Leah y Axel, mientras Todo lo que somos juntos aborda su reencuentro después de una separación prolongada. Deja que ocurra ofrece ambas etapas en un solo tomo. Todo lo que somos juntos de Biblioteca Alice Kellen corresponde al mismo desenlace en otra presentación editorial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408323310",
+        "isbn-9788408321187",
         "isbn-9788408317074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a318a739b427c90",
+  "encargo": 2,
+  "fuente_hash": "ffded2c62c54e1d6",
   "origen": "copilot-web"
 }

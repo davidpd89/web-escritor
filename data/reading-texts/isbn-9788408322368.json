@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "608 páginas y el número 3 de la Serie Twisted marcan una lectura de romance continuada de Ana Huang. Booket lo incluye en romance, novela juvenil y narrativa contemporánea, con salida el 10 de junio de 2026.",
+      "texto": "La tercera entrega de Twisted interesa a lectores adultos de romances entre enemigos con acuerdos sexuales y secretos. Josh Chen y Jules Ambrose mantienen una rivalidad que desemboca en una relación sometida a reglas. La aparición de conflictos del pasado convierte ese pacto inicial en una prueba de confianza.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 17 años, Twisted Hate presenta una relación sexual sin compromiso inicial, marcada por hostilidad y atracción. Josh y Jules establecen condiciones para mantener separados el deseo y los sentimientos. También aparecen referencias a un pasado problemático que Jules intenta dejar atrás y a verdades personales capaces de alterar la relación.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Josh Chen y Jules Ambrose transforman su enemistad en un acuerdo íntimo que excluye expresamente el enamoramiento. Jules intenta concentrarse en su futuro como abogada, mientras Josh descubre una cercanía que contradice sus enfrentamientos habituales. La novela desarrolla el conflicto entre las reglas pactadas y la vulnerabilidad que surge cuando reaparecen secretos anteriores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Twisted Lies (Serie Twisted, 4) (Novela) es la entrega siguiente a Twisted Hate dentro de la misma serie de Ana Huang. Twisted Love (Serie Twisted, 1) (Novela) sirve como inicio, mientras este volumen ocupa el tercer puesto.",
+      "texto": "Twisted Games precede a Twisted Hate y plantea una relación prohibida por las obligaciones de una princesa y su guardaespaldas. Twisted Lies continúa después con un romance amenazado por mentiras y secretos. Twisted Hate concentra la tensión en un pacto sexual entre rivales que intentan impedir que la intimidad se convierta en compromiso sentimental.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408322351",
+        "isbn-9786073947947",
         "isbn-9788408322399",
-        "isbn-9788408322344"
+        "isbn-9786073948043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7b23b0c6b2e4486",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3ccee4671c662496",
+  "origen": "copilot-web"
 }

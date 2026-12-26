@@ -1,51 +1,39 @@
 {
   "id": "isbn-9788418308369",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elizabeth Wakefield aborda las finanzas desde el calificativo conscientes que lleva el título. Empresa Activa sitúa Finanzas conscientes en economía y empresa, con texto en castellano. La obra alcanza 264 páginas y tiene fecha editorial de 2026-11-10.",
+      "texto": "Lo aprovecharán quienes llegan a fin de mes sin saber en qué se fue sueldo y sienten estancamiento. Elizabeth Wakefield enseña gestionar ingresos antes que ganar más en 264 páginas con ejemplos reales. Patrones repetidos, miedo y culpa se revisan junto a hábitos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "264 páginas en castellano componen Finanzas conscientes, de Elizabeth Wakefield, en tapa blanda. Empresa Activa identifica ese impreso con el ISBN 9788418308369 y fecha editorial de 2026-11-10. La ficha de edición lo resume como Tapa blanda · Empresa Activa. También figuran Kindle y audiolibro entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Presupuesto realista, ahorrar sin privarse, eliminar deudas e hipotecas y préstamos ordenan caos financiero. Fondo de emergencia, patrimonio, inversión estratégica y jubilación miran futuro con tranquilidad. Invertir no consiste en hacerse rico rápido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "isbn13",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inversiones conscientes, de Elizabeth Wakefield, acota a las inversiones el planteamiento consciente que aquí abarca las finanzas. Ambos salen en Empresa Activa, pero Finanzas conscientes anuncia un campo más amplio.",
+      "texto": "Inversiones conscientes pregunta por fondos de inversión desde misma autoría de Wakefield. Hablemos de dinero une poder, conciencia y responsabilidad sobre ganar, gastar, ahorrar e invertir. Aquí presupuesto, deudas, hipoteca y fondo de emergencia van primero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418308406"
+        "isbn-9788418308406",
+        "isbn-9789689795797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3272f1b9f8e37c2",
+  "encargo": 2,
+  "fuente_hash": "1da10b8e57ce8ed0",
   "origen": "meta-web"
 }

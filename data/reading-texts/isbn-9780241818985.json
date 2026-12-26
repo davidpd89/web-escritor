@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para actividades sin pantallas en el ámbito infantil y juvenil, este volumen de 176 páginas reúne 1.000 propuestas lúdicas. Encaja con familias o grupos que buscan dinámicas listas para usar, menos orientado a la lectura lineal que a la práctica inmediata.",
+      "texto": "Familias con niños desde 4 años buscan 1.000 ideas para divertirse sin pantallas en tren, playa o cumpleaños. DK explica reglas desde la perspectiva de un niño, con ilustraciones en todo el libro.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "genero_amazon",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Los tableros de juego incluidos permiten sacar partido al ejemplar en tapa dura desde el primer momento sin preparar materiales externos. Funciona como repertorio de consulta rápida para elegir dinámicas de mesa o de grupo según el tiempo disponible.",
+      "texto": "Se elige por situación: patio con rayuela y canicas, papel con origami y batalla naval, cartas o aire libre. Incluye 5 tableros para oca, serpientes y escaleras, damas y parchís.",
       "evidencias": [
-        "titulo",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "En relación con LEGO® Ninjago - Universos, comparte el componente participativo y el público de DK aficionado a las propuestas manuales. Su dinámica se aparta de la construcción con piezas y modelos 4 en 1 al centrarse en tableros y repertorios de juegos variados.",
+      "modulo": "edad_y_formato",
+      "texto": "176 páginas ilustradas reúnen juegos para patio, viaje, casa, fiestas y mesa, desde 4 años. Los 5 tableros incluidos permiten jugar sin buscar material aparte para oca o parchís.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujos adorables paso a paso enseña más de 600 dibujitos desde cero. LEGO® Ninjago - Universos incluye 135 piezas y modelo 4 en 1; este libro resuelve con papel, cartas y tableros.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9780241821305",
         "isbn-9780241838013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cfc688a9bf1ae2f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2aa49ad19ea3307b",
+  "origen": "meta-web"
 }

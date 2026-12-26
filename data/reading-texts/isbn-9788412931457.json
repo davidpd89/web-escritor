@@ -4,46 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia ficción es la etiqueta principal de Agente del tiempo, novela de 258 páginas escrita por Brenda Peynado y editada por Crononauta. La fecha de publicación 2026-10-08 marca un lanzamiento reciente dentro del catálogo en castellano.",
+      "texto": "Lectores de ciencia ficción de mundos de bolsillo y segundas oportunidades siguen a Raquel cuarenta años después del descubrimiento. Su esposa Marlena vive en un universo colgado de su cuello y no le habla.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Crononauta ofrece Agente del tiempo en tapa blanda y en Kindle, ambos ligados a las 258 páginas de la edición en castellano. La tapa blanda corresponde al ISBN 9788412931457 y Kindle aporta la vía electrónica sin edición en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Corporaciones exprimen espacio y tiempo colonizables mientras Raquel carga errores y duelo. Salvar algo o a alguien del tiempo se vuelve oportunidad de redención personal y tecnológica.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cerca de La imitación de éxitos ya conocidos, de Malka Older, la obra de Brenda Peynado mantiene el foco especulativo de la ciencia ficción con un recorrido de 258 páginas. Respecto a Binti: Fuego sagrado, de Nnedi Okorafor, se diferencia por no figurar como continuación de serie en el título.",
+      "texto": "Dan Diésel 3: La máscara púrpura explora el universo paralelo de Terra Prima bajo tutela de un tío agente secreto. Agente del tiempo mira en cambio mundos de bolsillo colonizados por corporaciones y un matrimonio roto.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412571738",
-        "isbn-9788412661743"
+        "isbn-9788413922768"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d176045dc9e33b9b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3becc809a61b7609",
+  "origen": "meta-web"
 }

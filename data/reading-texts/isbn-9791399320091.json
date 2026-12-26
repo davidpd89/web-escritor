@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa, emociones a montones y el gato Rosalino: 4 cuentos de emociones: el trueno tremendo · la nube Lupe · el ventarrón gruñón · el arcoíris Iris (Recopilatorios de Rosa y el gato Rosalino), de David Valcárcel Crespo, encaja con niños que empiezan a poner nombre a emociones a través de cuentos cortos. No encaja con quien busca novela juvenil extensa, por su formato de 112 páginas en cuatro cuentos.",
+      "texto": "Las familias con niños de 2 a 4 años encontrarán cuatro historias para acompañar el aprendizaje emocional cotidiano. Las tormentas, las nubes, el viento y el arcoíris sirven de referencias concretas para reconocer el miedo, la tristeza, el enfado y la alegría.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 112 páginas en edición de Valcar Ediciones. La tapa dura resiste el uso repetido y el paso de manos entre hermanos o en clase, y facilita abrirlo por un cuento concreto.",
+      "modulo": "esta_edicion",
+      "texto": "El cuarto recopilatorio reúne en un único volumen los cuentos dedicados a las emociones de Rosa. La presentación especial utiliza tapa dura y un formato de 21 × 28 centímetros, manteniendo una portada propia y una página final ilustrada para cada historia.",
       "evidencias": [
-        "formatos_disponibles",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El índice permite escoger la historia que mejor corresponda al estado de ánimo del niño en ese momento. Cada relato propone una actividad diferente, desde preparar algo para un familiar ausente hasta practicar la respiración o expresar la alegría en compañía.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Aunque el recopilatorio alcanza las 112 páginas, sus cuatro narraciones independientes permiten distribuir la lectura en distintas sesiones. Las ilustraciones en color y las hojas de papel están destinadas a un uso acompañado por adultos durante los primeros años de infancia.",
+      "evidencias": [
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Rosa, sueños risueños y el gato Rosalino: 4 cuentos para dormir: el dinosaurio Hilario · el troll Pol · la dragona Ramona · el unicornio Arconio: 3 (Recopilatorios de Rosa y el gato Rosalino), de David Valcárcel Crespo, ambos comparten protagonistas y estructura de cuatro cuentos. Este título se centra en emociones y el otro en cuentos para dormir, por lo que uno sirve para hablar de estados de ánimo y el otro para rutina nocturna.",
+      "texto": "Rosa, sueños risueños y el gato Rosalino reúne cuatro historias vinculadas al momento de acostarse. Rosa, emociones a montones y el gato Rosalino conserva la estructura de recopilación, pero amplía las situaciones de lectura a diferentes estados emocionales que pueden aparecer durante el día.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399320046"
@@ -38,6 +50,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0f3110ff5763a42",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b73798f350f745a7",
+  "origen": "chatgpt-web"
 }

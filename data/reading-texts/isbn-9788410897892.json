@@ -4,29 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Fuerbringer Bermeo dedica Amazonía colombiana V: Otras costumbres. Otras culturas a las costumbres y culturas anunciadas en el subtítulo. Quien sigue esa serie sobre la Amazonía colombiana encuentra aquí el volumen identificado como V en el título.",
+      "texto": "Quienes rastrean la historia cultural de la Amazonía encuentran aquí una quinta entrega. Jorge Fuerbringer Bermeo reúne escenas de convivencia en cien páginas, con la revisión de La Vorágine y de las casas caucheras como eje. Publicado por Letrame el 18 de noviembre de 2026, sirve para situar el debate sobre manigua y selva.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Letrame publica Amazonía colombiana V: Otras costumbres. Otras culturas, de Jorge Fuerbringer Bermeo, en tapa blanda y también en Kindle. La edición impresa tiene 100 páginas en castellano, ISBN 9788410897892 y fecha editorial del 18 de noviembre de 2026, con el V visible en el título. Es, por tanto, una entrega breve de Jorge Fuerbringer Bermeo: 100 páginas en papel frente a la misma entrega en Kindle, sin audiolibro entre los formatos disponibles.",
-      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta entrega de Letrame reúne cien páginas en tapa blanda y Kindle. Abre con la voz de Carlos Hernán Fuerbringer Bermeo, que contextualiza la serie y discute el uso de manigua frente a selva.",
+      "evidencias": [
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El texto discute cómo se ha etiquetado el territorio amazónico frente a la denuncia social del caucho. Examina el peso de José Eustasio Rivera y el matiz léxico entre pantanos y bosques tropicales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de América victoriana, centrada en la formación de clases urbanas, aquí pesa la fricción entre selva y explotación. Comparte con El asedio perpetuo el interés por el miedo y la memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788432322198",
+        "isbn-9788412856798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d23868d873f65ad1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "80c1d0c868c36023",
+  "origen": "gemini-web"
 }

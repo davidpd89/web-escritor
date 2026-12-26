@@ -4,48 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ensayo breve y en los escritos públicos de Gustave Flaubert. Su planteamiento como carta abierta a una institución municipal se aleja de los intereses de quienes buscan narrativa de ficción o estudios históricos extensos.",
+      "texto": "Lectores de polémica cultural sobre la carta abierta de 1872 al ayuntamiento de Ruan: Gustave Flaubert concentra su réplica en 64 páginas. Libros de la Resistencia la publica en tapa blanda con traducción de Antonio Alarcón.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra plantea una crítica a los conservadores desde una carta abierta dirigida al ayuntamiento de Ruan. El contraste entre la identidad conservadora y aquello que realmente se conserva constituye el eje expresado en su título.",
+      "texto": "La negativa a levantar un monumento a Louis Bouilhet sirve de detonante para criticar el utilitarismo burgués. El texto adopta el tono combativo de la prensa de 1872 tras la Comuna de París.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Libros de la Resistencia se presenta en tapa blanda y reúne 64 páginas en castellano. Es un volumen breve que puede transportarse con facilidad y consultarse en papel, sin necesitar el espacio de una obra extensa.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madame Bovary (VINTAGE) comparte con esta carta abierta la autoría de Gustave Flaubert. La diferencia está en el tipo de lectura: Conservadores que no conservan nada: Carta abierta dirigida al ayuntamiento de Ruan (FUERA DE COLECCIÓN) plantea una intervención pública, mientras que Madame Bovary (VINTAGE) pertenece a la narrativa de ficción.",
+      "texto": "A diferencia de Madame Bovary, aquí no hay ficción costumbrista sino invectiva pública directa. Frente a Bibliomanía, desplaza el amor por los libros hacia el choque institucional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387788353"
+        "isbn-9791387788353",
+        "isbn-9791399023749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51a45bcc2885a737",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b16a0342833f02e8",
+  "origen": "gemini-web"
 }

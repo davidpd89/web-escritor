@@ -1,43 +1,37 @@
 {
   "id": "isbn-9791399253610",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las amigas muertas encaja con lectores de poesía que prefieren volúmenes de extensión reducida. Sus 80 páginas permiten abordar la lectura en sesiones breves, frente a quienes buscan una novela con una trama desarrollada.",
+      "texto": "La pérdida de amistades y el distanciamiento afectivo interesan a lectores de poesía introspectiva sobre las relaciones humanas. Ana Patricia Moya examina la huella que dejan las personas cuando sus trayectorias vitales se separan, desde una perspectiva alejada del sentimentalismo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las amigas muertas se presenta en tapa blanda, un formato manejable para un volumen de poesía de 80 páginas. Su extensión reducida favorece la lectura en desplazamientos y permite llevarlo habitualmente en el bolso o la mochila. El ejemplar impreso también facilita señalar versos, anotar interpretaciones al margen y recuperar fragmentos concretos sin depender de un dispositivo electrónico.",
+      "modulo": "encaje_documentado",
+      "texto": "Las relaciones que han dejado de formar parte del presente constituyen la materia emocional del poemario. La escritura aborda su persistencia en los recuerdos y examina cómo las experiencias compartidas pueden conservar su significado incluso después de que desaparezca la cercanía entre las personas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pildoras de papel (Poesía) comparte autoría y género literario con Las amigas muertas. Fábulas urbanas ofrece otra vía para ampliar la lectura de Ana Patricia Moya mediante un título distinto de su producción.",
+      "texto": "Inventario del tránsito y Las amigas muertas comparten la exploración poética de la memoria y las pérdidas afectivas. El primero incorpora el exilio a una reflexión más amplia sobre la condición humana; Las amigas muertas concentra su atención en el deterioro de las amistades y otros vínculos personales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494528828",
-        "isbn-9791399121742"
+        "isbn-9791399297522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f5c0da062dcbdb6",
+  "encargo": 2,
+  "fuente_hash": "c31b9331b03c24ca",
   "origen": "chatgpt-web"
 }

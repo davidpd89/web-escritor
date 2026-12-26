@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navidad y dos nombres propios, María y Elena, articulan el cuento infantil de Mari Cruz Ojeda publicado por Pequeños Valores. Sus 86 páginas lo alejan del álbum de pocas hojas y lo acercan a una lectura navideña continuada para niños. La editorial lo sitúa además en familia y crianza, según consta en la ficha de la edición en castellano.",
+      "texto": "De 4 a 9 años, está dirigido a niños que disfrutan de los cuentos navideños acompañados de juegos. Las diferencias de carácter entre las gemelas María y Elena sirven para abordar el reconocimiento de los errores, las disculpas y la posibilidad de modificar la propia conducta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pequeños Valores lo publica en tapa blanda con 86 páginas y también en Kindle. La elección es entre el ejemplar impreso de esa extensión y la lectura digital del mismo cuento.",
+      "modulo": "como_se_utiliza",
+      "texto": "Después de leer el cuento, los niños pueden resolver laberintos, colorear ilustraciones y participar en ejercicios de observación, cálculo y vocabulario. Las recetas y propuestas de manualidades permiten continuar la experiencia mediante actividades creativas realizadas en familia.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El libro distribuye sus 86 páginas entre la narración ilustrada y las propuestas educativas posteriores. Para el intervalo de 4 a 9 años contempla actividades de distinta naturaleza, desde tareas gráficas hasta ejercicios matemáticos y lingüísticos, en ediciones impresas y Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lucky Lyn-Lyn y el plan de Navidad: Un entrañable cuento ilustrado de Navidad para niños sobre la bondad y la alegría de dar comparte la presencia de Papá Noel y la educación afectiva. María y Elena desarrolla el aprendizaje del perdón e incorpora actividades para prolongar la experiencia después del relato.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789699598906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21e87d74560a2480",
-  "origen": "meta-web"
+  "fuente_hash": "8eef344d55ccd427",
+  "origen": "chatgpt-web"
 }

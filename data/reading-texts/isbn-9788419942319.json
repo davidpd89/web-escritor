@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ficción histórica y habituados a novelas extensas. Sus 700 páginas requieren una dedicación mayor que la de una narración breve, por lo que responde menos a quienes buscan una lectura corta o exclusivamente documental.",
+      "texto": "Para lectores adultos de novela histórica total, David Uclés descompone familia, pueblo y península en Guerra Civil. Clan olivarero de Jándula cruza destinos con Alberti, Lorca y Unamuno.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 18 años, con bombardeo, mina cerca de Brunete y mano cortada de santa. Soldado que se raja piel y maestro que enseña a hacerse muertos elevan crudeza en 700 páginas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Para una novela de 700 páginas, la tapa dura aporta una encuadernación resistente, mientras que la tapa blanda ofrece mayor flexibilidad durante el manejo. Kindle evita transportar un volumen de esa extensión y permite ajustar la letra. El audiolibro ofrece una alternativa para seguir la narración durante desplazamientos o actividades cotidianas.",
+      "modulo": "encaje_documentado",
+      "texto": "Un soldado se raja la piel para dejar salir ceniza, un poeta cose la sombra de una niña tras un bombardeo y un maestro enseña a hacerse los muertos. Lo fantástico apuntala la crudeza de la Guerra Civil entre lo épico y lo costumbrista, poético y grotesco a la vez.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciudad de las luces muertas: premio Nadal 2026 (Áncora & Delfín) comparte autoría con La península de las casas vacías: 529 (Nuevos Tiempos), pero constituye una obra distinta de David Uclés. Para quienes buscan el mismo título en otra edición, La península de las casas vacías (Best Seller | Ficción) ofrece una alternativa editorial.",
+      "texto": "La ciudad de las luces muertas, Premio Nadal 2026 del mismo David Uclés, oscurece Barcelona de posguerra. La península de las casas vacías abarca Iberia en guerra, frente a estuche con contenido extra de aquella novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466379816",
-        "isbn-9788423369225"
+        "isbn-9788423369225",
+        "isbn-9788466379816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6aaf381fb48f6013",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6ef6ed9934a5aec6",
+  "origen": "meta-web"
 }

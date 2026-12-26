@@ -4,44 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Fran Pintadera y busca un álbum ilustrado corto de monstruos. No encaja con quien quiere novela extensa, porque Terrible monstruo enorme (LIBRE ALBEDRIO) consta de 40 páginas y la editorial lo incluye en terror, infantil.",
+      "texto": "De 5 a 10 años, niños que disfrutan sustos divertidos oyen cada noche un estruendo en la ciudad. Fran Pintadera e Simone Spellucci presentan monstruo enorme que busca algo o a alguien.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura solo en Tapa dura, que es la edición de Www.editoriallibrealbedrio.com con 40 páginas para Terrible monstruo enorme (LIBRE ALBEDRIO), de Fran Pintadera. La tapa dura protege las 40 páginas del uso repetido y de manos pequeñas, queda bien a la vista y facilita la lectura compartida en voz alta en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "De 5 a 10 años, cuarenta páginas en tapa dura de 17 por 24 cm sostienen una noche de estruendo y voz que brama dónde estás. Calles oscuras y monstruo enorme que busca algo o a alguien dan susto tenebroso y divertidísimo. Ilustraciones de Simone Spellucci acompañan la búsqueda urbana de Fran Pintadera.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "autores",
-        "formato_edicion",
-        "idioma"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Antón Piñón huye del jabón, del mismo Fran Pintadera, mantiene autoría y público infantil pero cambia de personaje y de historia. Frente a El pulpo asesino (Universo Espanto #2), de Fran Pintadera, Luis San Vicente, comparte colección de monstruos y autor, con coautoría distinta en el segundo.",
+      "texto": "Antón Piñón huye del jabón en persecución doméstica: su abuela quiere darle una ducha y él odia agua con jabón. Peludópolis, 1 ofrece dos historias dando vuelta al libro con Súper Peludos y Chungui Luciérnagas. Frente a eso, Terrible monstruo enorme concentra miedo nocturno en una sola búsqueda por calles oscuras.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410557611",
-        "isbn-9791387614218"
+        "isbn-9788410557611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f38312f1ac3ed66e",
+  "encargo": 2,
+  "fuente_hash": "e28cf0fb20a09206",
   "origen": "meta-web"
 }

@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Experimentos de química, física y biología con instrucciones paso a paso ilustradas forman Experimentos científicos para niños, de Francesca Massa. Cada experimento indica su grado de dificultad.",
+      "texto": "Para niños a partir de 8 años que prefieren hacer antes que solo leer sobre ciencia. Encontrarán experimentos de química, física y biología con instrucciones ilustradas paso a paso, pensados para seguirlos en casa y comprobar el resultado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta Ediciones lo publica en tapa dura, con 104 páginas e ilustraciones. Es el único formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 8 años, el grado de dificultad de cada experimento permite elegir por dónde empezar y casi todos se pueden hacer sin ayuda. Son 104 páginas en tapa dura, de 22,5 por 28 centímetros y 687 gramos, con ilustraciones de Laura Tavazzi.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trucos de magia para niños, de Viola y Barbieri Autieri, también propone actividades para hacer, con magia con objetos y con cartas. Experimentos científicos para niños cambia la magia por experimentos de química, física y biología.",
+      "texto": "Trucos de magia para niños comparte la práctica guiada por niveles, pero busca efectos ante un público. Antigua Roma cambia el hacer por el conocer: presenta la vida en aquel imperio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410847262"
+        "isbn-9788410847262",
+        "isbn-9780241839362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc20641ac468a2c7",
+  "encargo": 2,
+  "fuente_hash": "f069536b57c38cfd",
   "origen": "meta-web"
 }

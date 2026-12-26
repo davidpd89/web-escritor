@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa) reúne versos vinculados a la generación del 27 bajo la firma de Averso Poesía. Su ficha pertenece a Poesía y lleva fecha editorial del 2026-10-15.",
+      "texto": "Una antología de veintidós poetas para lectores que desean ampliar su conocimiento de la generación del 27. La selección recupera voces femeninas como las de Saornil, Chacel y Cegarra e incorpora escritoras habitualmente situadas fuera de los límites del grupo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa), firmado por Averso Poesía, figura únicamente en Tapa blanda con 206 páginas en es. La ficha lo detalla como Tapa blanda · Averso Poesía, publicado el 2026-10-15 con ISBN 9791388327421 y adscrito a Poesía. Si buscas lectura en papel dentro de Colección Inversa, esta edición concentra todo el volumen sin variantes digitales ni de tapa dura en el catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "La antología recupera perspectivas poéticas femeninas del ambiente cultural español de los años veinte y treinta. La convivencia de autoras con trayectorias literarias e ideológicas diferentes permite explorar la emancipación, la búsqueda de autonomía y el cuestionamiento de las convenciones sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romancero de mujeres poetas de la guerra de España: (1936-1939) y Las Sinsombrero recuperan la participación femenina en la historia literaria española. El primero se concentra en la producción poética del ámbito republicano durante la guerra, mientras el segundo reúne escritoras relacionadas con la generación del 27 y sus aspiraciones de emancipación.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419877789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c24f12938f1bbb8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3d1e936c5320eb21",
+  "origen": "chatgpt-web"
 }

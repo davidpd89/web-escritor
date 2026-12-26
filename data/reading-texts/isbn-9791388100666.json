@@ -4,28 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars imperio n? 02 (Star Wars: Comics tomo marvel) reúne 1040 páginas de cómic para público juvenil. Quien busque una lectura breve o sin dibujos encontrará aquí un tomo demasiado extenso.",
+      "texto": "Quien sigue la caza de Jedi de Darth Vader tras La Venganza de los Sith tiene aquí el segundo tomo ómnibus. Sus 1040 páginas suman a Han Solo, Lando Calrissian y Obi-Wan Kenobi en Tatooine, además de piratas y droides.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 1040 páginas, el Tapa blanda exige leerlo apoyado y con calma en casa. No hay alternativa digital en los formatos disponibles, así que el peso forma parte de la decisión.",
+      "modulo": "encaje_documentado",
+      "texto": "Dark Times, Darth Vader and the Ninth Assassin y Cry of Shadows conviven con historias de droides y contrabandistas. La lectura es de archivo amplio: varias miniseries del lado oscuro y aventuras tempranas de iconos galácticos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars Clásicos Marvel USA nº 01 (Star Wars: Cómics Tomo Marvel) comparte universo y autoría de Varios autores. Este título lo identifica como el n.º 02, mientras el afín se presenta como nº 01.",
+      "texto": "Star Wars Clásicos Marvel USA nº 01 recupera la serie original de 1977 en ómnibus. Este tomo se sitúa tras el Episodio III y mezcla persecución de Jedi con Dass Jennir, piratas y los planes del Emperador.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387918255"
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c43345e0b10c25fb",
+  "encargo": 2,
+  "fuente_hash": "d9455c77e3e5de0d",
   "origen": "meta-web"
 }

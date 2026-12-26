@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles que disfrutan de la ciencia ficción y las aventuras en contextos distópicos o de facciones. No encaja con adultos que busquen literatura de terror clásico o temática infantil, dado que pertenece a la narrativa juvenil y a la ficción especulativa.",
+      "texto": "Lectores juveniles que quieren la saga completa de una vez encuentran Divergente, Insurgente, Leal y Cuatro reunidos en estuche. Tris no encaja en una sociedad dividida y busca dónde pertenece.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Elecciones que transforman o destruyen, romance inesperado y sociedad perfecta solo en apariencia dan el tono. La edad recomendada es a partir de 14 años para la tetralogía completa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Conformarse o descubrir un lugar propio es la tensión que recorre los cuatro libros del estuche. La distopía se lee como búsqueda de pertenencia dentro de un orden profundamente defectuoso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compara este estuche con «Divergente 1 - Divergente (Best Seller | Ficción)» y «La sexta facción 1 - La sexta facción (Veronica Roth)», ambos de Veronica Roth. Mientras que la novela individual ofrece el inicio de la historia, este volumen reúne las cuatro partes de la saga principal. Se diferencia de La sexta facción por centrarse en la ficción previa a la expansión del universo, manteniendo el tono juvenil y la estructura de facciones características de la autora.",
+      "texto": "Divergente 3 - Leal suelto sirve para completar la trilogía si ya tienes los anteriores. Este estuche reúne en cambio Divergente, Insurgente, Leal y Cuatro para leerlos seguidos sin comprarlos por separado.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427257757",
-        "isbn-9788427257672",
-        "isbn-9791388147920",
-        "isbn-9791388147937"
+        "isbn-9791388147951",
+        "isbn-9791388147920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10465174e4daec73",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "encargo": 2,
+  "fuente_hash": "062b366fe9f5df35",
+  "origen": "meta-web"
 }

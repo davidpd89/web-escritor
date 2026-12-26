@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que se acercan a Sherlock Holmes por primera vez con una selección corta. Con 176 páginas y sello Anaya Infantil y Juvenil, encaja con quien prefiere clásicos adaptados; no tanto con quien quiere la obra íntegra de Arthur Conan Doyle.",
+      "texto": "Interesa a lectores juveniles que quieren una selección de seis casos célebres de Holmes en 176 páginas. El arco cubre treinta años de servicios y presenta a Watson, Mycroft, Irene Adler y Moriarty sin leer novelas completas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 176 páginas, ligera para mochila y lectura en clase. En Kindle se lleva Los mejores casos de Sherlock Holmes (CLÁSICOS - Clásicos a Medida) sin añadir peso.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada caso muestra a Holmes como asesor que supera a la policía en talento y sagacidad, desenredando crímenes que parecían cerrados. El volumen también ordena su vida por encuentros decisivos, hasta la pelea mortal con Moriarty junto a una cascada en Suiza.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección Sherlock Holmes: Estudio en escarlata se detiene en la primera novela del detective. Los mejores casos de Sherlock Holmes salta entre seis obras y treinta años de servicios.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413932569",
+        "isbn-9788413935225",
+        "isbn-9788491055143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "253136ae2d216237",
+  "encargo": 2,
+  "fuente_hash": "efdc088b7e3e7fca",
   "origen": "meta-web"
 }

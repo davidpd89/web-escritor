@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía de aventuras y disfrutan de las historias desarrolladas en varios volúmenes. El título lo identifica como el tercer libro de Guardianes de la Ciudadela y sus 704 páginas se ajustan menos a quienes prefieren novelas breves e independientes.",
+      "texto": "Desde 12 años, para quien cierra Guardianes de la Ciudadela con Rox, Xein y Axlin. Son 704 páginas de última entrega, con una aldea perdida al oeste y la Última Frontera.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo permite incorporar a la biblioteca personal una novela de 704 páginas en formato compacto. Kindle resulta más práctico para leer durante los desplazamientos sin cargar con el volumen físico y permite adaptar el tamaño de letra en sesiones prolongadas.",
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto se reparte entre supervivientes que buscan refugio y la Senda del Manantial dentro de la Ciudadela. Las revelaciones afectan a la relación de los protagonistas y a la salvación de su mundo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y serie con El bestiario de Axlin (Guardianes de la Ciudadela 1) (Best Seller | Ficción) y El secreto de Xein (Guardianes de la Ciudadela 2) (edición escolar) (Serie Infinita). Sus títulos identifican esos volúmenes como los anteriores dentro de Guardianes de la Ciudadela, mientras que este corresponde al tercero.",
+      "texto": "El secreto de Xein (Guardianes de la Ciudadela 2) mantiene el conflicto dentro de la Ciudadela y de sus muros. Este cierre lo abre a la región del oeste, a los supervivientes que buscan refugio y a la Senda del Manantial.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419169785",
-        "isbn-9791387871598"
+        "isbn-9788419169785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b137f20f63570c8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "51cffafabdb4e7a7",
+  "origen": "meta-web"
 }

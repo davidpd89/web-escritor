@@ -1,50 +1,37 @@
 {
   "id": "isbn-9791387749231",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A solas con Madre, de Melissa Albert, pertenece a la ficción fantástica y está publicado por Umbriel. Su título sitúa la figura de Madre en el centro de la identificación de la obra, mientras que su clasificación editorial corresponde a fantasía. Se presenta como una novela de 448 páginas en castellano.",
+      "texto": "A solas con Madre interesa a lectores de misterio psicológico sobre familias marcadas por secretos y recuerdos contradictorios. Guinevere Sharpe creció convertida en personaje de los libros fantásticos de su madre, Edith. Años después de un incendio que destruyó su hogar, una exposición de su hermano Ennis la obliga a revisar aquella infancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 448 páginas de A solas con Madre se presentan en tapa blanda. Umbriel publica esta edición en castellano de Melissa Albert, identificada mediante el ISBN 9791387749231. La fecha editorial es 2026-10-06 y el volumen pertenece al ámbito de la fantasía.",
+      "modulo": "encaje_documentado",
+      "texto": "La infancia de Guinevere Sharpe existe tanto en sus recuerdos como en las aventuras mágicas que su madre publicó sobre ella y Ennis. Un incendio dejó a los hermanos como supervivientes y convirtió el pasado familiar en un misterio. La novela enfrenta la versión pública de aquella vida con los recuerdos que resurgen cuando Ennis presenta una obra artística dedicada a su madre.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de la magia práctica, de Alice Hoffman, comparte con A solas con Madre su vinculación con la fantasía y la presencia de una figura o concepto central en el título. Alice Hoffman identifica expresamente la magia práctica como asunto de su obra; Melissa Albert utiliza la figura de Madre para titular la suya. La comparación distingue una referencia directa a la magia de otra centrada en una figura denominada Madre.",
+      "texto": "Casa Negra y A solas con Madre combinan misterio y elementos vinculados a la fantasía, aunque sus planteamientos son diferentes. Casa Negra desarrolla un thriller fantástico de alcance épico; la novela de Melissa Albert utiliza los libros mágicos de Edith Sharpe para explorar una infancia familiar perturbadora. El interés se desplaza hacia un incendio sin resolver y la identidad construida por los recuerdos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387749187"
+        "isbn-9788401040290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30ba74de0657d4bd",
+  "encargo": 2,
+  "fuente_hash": "15accd8f28fea77a",
   "origen": "copilot-web"
 }

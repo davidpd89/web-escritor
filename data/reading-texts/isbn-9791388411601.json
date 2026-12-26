@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alberto Alonso sitúa Operación el centén de oro en el cruce entre la reconstrucción histórica y el enigma de intriga. Responde a lectores interesados en tramas de investigación ambientadas en el pasado, con un desarrollo concentrado en 324 páginas. La edición de Editorial Adarve reúne ambos registros en un volumen en castellano.",
+      "texto": "Interesa a lectores de thriller histórico con tesoro, cártel y operación de asalto. Alberto Alonso parte de 1660 y de Alonso de León rumbo a Nuevo León y Tejas, tras un centén de oro de 1609. Multimillonario, exoperativo SEAL y jefe de cártel se disputan la moneda.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trescientas veinticuatro páginas integran la edición en tapa blanda de Editorial Adarve, publicada el 25 de octubre de 2026 en castellano. El catálogo también recoge disponibilidad en Kindle para quienes prefieran lectura electrónica de la misma obra. No consta edición en tapa dura ni en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Un centén de oro de 1609, salido del Real Ingenio de Segovia, está en manos de un jefe de cártel mexicano. Multimillonario, su mujer, exoperativo SEAL y tres excompañeros preparan sustraerlo en Texas. Codicia y relaciones personales ocupan 324 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Imperio en la tormenta revisa la Gran Armada y un desastre inglés olvidado. Operación el centén de oro salta del siglo XVII a un asalto actual contra un cártel en Texas. El faro de la sirena combina faro y sirena misteriosa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410647442",
+        "isbn-9788466388535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd2ef02c6d5ac0cc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d2fc6d039e5a0de4",
+  "origen": "meta-web"
 }

@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teresa: Historia para todas las edades (WOOOBOOKS) propone un relato corto de Katia Campos sin acotar una franja etaria cerrada. Suma 40 páginas editadas por Babidi-bú el 2026-10-19.",
+      "texto": "De 10 a 16 años, lectores de relatos filosóficos siguen a Teresa descubriendo su mundo en el colegio. Katia Campos convierte cada capítulo en aprendizaje y crítica social, también legible por adultos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Únicamente aparece en Tapa dura la edición de Babidi-bu Libros para Teresa: Historia para todas las edades (WOOOBOOKS). Son 40 páginas en castellano con fecha 2026-10-19.",
+      "modulo": "edad_y_formato",
+      "texto": "Son 40 páginas ilustradas por Katia Campos para una franja amplia, de 10 a 16 años. La escuela funciona como espejo de la sociedad donde los pequeños ensayan futuros roles de adultos.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "titulo",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "otros_papeles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño tigre empieza el cole se centra en la ilusión del primer día de escuela. Teresa usa el colegio de otro modo: vivencias de una niña para pensar identidad y sociedad del mañana.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408295792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19fd5a36d65d8f09",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ebd68dfddbd265ea",
+  "origen": "meta-web"
 }

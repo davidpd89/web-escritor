@@ -4,22 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Xi Meng publica en Social Editorial una guía para chicas adolescentes de 185 páginas, incluida en familia y crianza y juvenil. Salió el 4 de diciembre de 2026 en castellano y consta en Tapa blanda, con Guide For Teen Girls in Spanish en el nombre de la obra.",
+      "texto": "Manual pensado para chicas de 9 a 17 años y madres o tutores que buscan resolver dudas sin rodeos. Xi Meng aborda menstruación, imagen corporal y límites digitales con tono cercano.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "titulo"
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne doce capítulos con diarios al cierre, glosario, quiz final, registro del ciclo y pacto personal. También aporta recuadros, carta inicial y veinte preguntas para conversar en casa con respaldo de recursos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía de Crecimiento Para Chicos Adolescentes: Guide for Teen Boys in Spanish, de Xi Meng, figura entre sus afines. Esta ficha suma 185 páginas y clasificación juvenil, frente al público de chicos adolescentes de ese otro título.",
+      "texto": "Con Guía de Crecimiento para Chicos Adolescentes comparte método, autoría de Xi Meng y estructura de consulta. Varía el foco corporal y relacional al centrarse en las preguntas y vivencias de las chicas.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -29,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e551fcdf51aaff92",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df0960712d53f129",
+  "origen": "gemini-web"
 }

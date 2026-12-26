@@ -4,36 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Celanova, Galicia y la historia de la patata en ese territorio. No encaja con quien busque una novela o un manual de cocina, porque el título anuncia un estudio centrado en un lugar y un producto.",
+      "texto": "Quien se interesa por Celanova y por la patata en Galicia tiene aquí un volumen breve de Ricardo Mínguez Abajo. Son 100 páginas centradas en ese lugar y ese cultivo, firmadas por un autor nacido en 1947.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Celanova y la patata en Galicia: 1 aborda la relación entre Celanova y la patata en Galicia desde el enfoque de Ricardo Mínguez Abajo. Su extensión de 100 páginas apunta a una aproximación concentrada a ese asunto local.",
+      "texto": "Celanova da el marco local y la patata, el hilo que recorre Galicia en el título. Ricardo Mínguez Abajo, de Camarma de Esteruelas, Madrid, y funcionario de carrera, firma ese acercamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 100 páginas, ligera para consultarla en casa o llevarla a Celanova. Al no figurar otros formatos, la lectura queda vinculada a ese ejemplar breve en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Al encuentro del zorro: Rastros y leyendas de un animal esquivo (Colección Naturaleza Salvaje), de José Ramón de Camps Galobart, este libro no se centra en un animal. Celanova y la patata en Galicia: 1 pone el foco en un territorio y en la patata, con una extensión de 100 páginas.",
+      "texto": "Al encuentro del zorro sigue rastros y leyendas de un animal esquivo en la naturaleza. Este libro se queda en Celanova y en la patata gallega como asunto local e histórico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399115949"
@@ -42,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91b63f5280002f92",
+  "encargo": 2,
+  "fuente_hash": "f3757edc8025a302",
   "origen": "meta-web"
 }

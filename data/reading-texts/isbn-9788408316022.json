@@ -4,54 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infantil y de solapas, El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) encaja con quienes buscan un acercamiento breve a la tradición en castellano. Ignacio Hernández Fernández firma este volumen publicado por Timun Mas Infantil el 2026-09-09.",
+      "texto": "Interesa a peques desde 6 años curiosos por Ratoncito Pérez y cuidado de dientes. Visita a castillo recorre museo de dientes raros, biblioteca, escuela dental y laboratorio en 14 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) funciona mediante las solapas y lengüetas integradas en su estructura de cartón. Con 14 páginas, el recorrido es directo y se apoya en el manejo físico del ejemplar.",
-      "evidencias": [
-        "titulo",
-        "edicion",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Timun Mas Infantil edita El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) como libro de cartón en tapa dura de 14 páginas. Es el único formato disponible en el catálogo para esta publicación en español.",
+      "modulo": "como_se_utiliza",
+      "texto": "Solapas funcionan como puertas de cada sala para descubrir colecciones, pistas y secretos dentales. En cada página hay diente de oro para buscar, además de claves sencillas de higiene dental diaria.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 6 años, tapa dura breve de 14 páginas encaja con actividades y desarrollo personal de 6 a 8 años. Solapas y búsqueda visual sostienen curiosidades contadas por Pérez sin texto largo.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los amigos del bosque. Libro con solapas (Libros con solapas y lengüetas), de Amy Adele comparte la presencia de solapas, mientras El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) se centra en el personaje de Ignacio Hernández Fernández. Frente a Los 12 meses del año. Un libro pop-up (Libros con solapas y lengüetas), de Peggy Nille, aquí no se plantea un formato desplegable pop-up sino un libro de cartón con solapas.",
+      "texto": "Los amigos del bosque levanta 25 solapas sobre ardillita y festín de invierno desde 3 años. El ratoncito Pérez usa puertas de castillo, museo dental y diente de oro para peques desde 6 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9788408317791",
-        "isbn-9788408187127"
+        "isbn-9788408317791"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "716694c7d8055c59",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9bff5cbce587b621",
+  "origen": "meta-web"
 }

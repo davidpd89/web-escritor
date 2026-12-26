@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La edad recomendada es de 8 a 12 años para este especial de manga de Luke Clover. Dentro se habla de público de 6 a 8 años y de dejar a un lado teléfono, tablet y videojuegos.",
+      "texto": "De 8 a 12 años, para fans del manga que necesitan pasatiempos sin pantallas en viajes y esperas. Hay tests de series famosas, chistes, crucigramas de vocabulario, nivel de japonés, dibujo de personajes y origami. Luke Clover lo reúne en 160 páginas para casa, coche, tren o avión.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Tests sobre series famosas de manga conviven con crucigramas de vocabulario, adivinanzas y trabalenguas para resolver en el propio libro. También hay espacio para practicar japonés, dibujar personajes manga y montar figuras de origami. Chistes, pasatiempos y curiosidades completan las actividades sin pantallas.",
+      "texto": "Se abre por cualquier actividad: probar nivel de japonés, dibujar personajes, hacer origami, adivinanzas y trabalenguas. Sirve en coche, tren, avión o sala de espera como complemento del cuaderno de verano.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "160 páginas en tapa blanda reúnen chistes, trabalenguas, pasatiempos y curiosidades de manga. La clasificación lo coloca de 6 a 8 años en cómic y novela gráfica.",
+      "texto": "160 páginas en tapa blanda para ratos largos sin teléfono ni tablet, recomendadas de 8 a 12 años. Tests de series, crucigramas de vocabulario, japonés y origami piden leer instrucciones y sostener la concentración por actividad.",
       "evidencias": [
         "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro antiaburrimiento. Especial videojuegos: Un libro perfecto para alejar a niños y niñas de las pantallas cambia el manga por videojuegos. Arta Game - Busca y encuentra propone buscar en imágenes tras la grieta del cielo, no tests ni origami.",
+      "texto": "El libro antiaburrimiento. Especial videojuegos cambia manga por videojuegos para alejar de pantallas. Arta Game - Busca y encuentra parte de una grieta del cielo; aquí las actividades son variadas y breves.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f26311e9020d764",
+  "encargo": 2,
+  "fuente_hash": "f0a168d9159f9080",
   "origen": "meta-web"
 }

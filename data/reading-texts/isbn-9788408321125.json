@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No abras este libro hasta que cumplas 9 (Varios) marca los 9 años como umbral en el título. Planeta Junior y Varios autores lo incluyen en infantil, con 160 páginas dirigidas a esa edad señalada.",
+      "texto": "Para niños a punto de cumplir o que ya han cumplido los 9 años, como libro de cumpleaños. Nueve mundos de la mitología nórdica y nueve cerebros de pulpo abren la celebración. Trivias disparatadas, chistes, juegos y dibujos componen el contenido.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda forman No abras este libro hasta que cumplas 9 (Varios) en Planeta Junior. En castellano y fechado en 2026-06-03, no ofrece tapa dura ni Kindle entre los formatos disponibles.",
+      "modulo": "como_se_utiliza",
+      "texto": "La gracia está en esperar a los 9 para abrirlo y luego usarlo a ratos todo el año. Pasatiempos y actividades entretienen durante horas sin orden obligatorio. Se alternan trivia, chiste, juego y dibujo según el momento.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Son 160 páginas en tapa blanda desde los 9 años, en actividades de 9 a 12 años. Da para sesiones repetidas, más que un cuaderno breve de fiesta. Conviene justo en ese cumpleaños, antes pierde el guiño.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No abras este libro hasta que cumplas 8 (Varios) repite la fórmula cambiando 9 por 8 en el título. Minecraft. El gran libro del crafteo se diferencia porque centra su título en Minecraft y el crafteo, no en una edad.",
+      "texto": "No abras este libro hasta que cumplas 8 celebra los 8 con tentáculos de pulpo y planetas. Este sube a los 9 con mundos nórdicos y cerebros de pulpo, manteniendo trivias y chistes. La diferencia práctica es solo la edad de quien lo recibe.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408321118",
-        "isbn-9788408305293"
+        "isbn-9788408321118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c02df6dd8e355f7",
+  "encargo": 2,
+  "fuente_hash": "f0ef8b22788ce7fd",
   "origen": "meta-web"
 }

@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance que leen a Alina Not y aceptan una novela de 432 páginas. El título lo identifica como el n.º 2 de Trilogía Azar, por lo que no encaja con quien busque un libro independiente o el cierre de la trilogía.",
+      "texto": "Yo, en ningún destino es la segunda entrega de Azar, una trilogía sobre las decisiones amorosas de Beth y Chris. Interesa a quienes han leído el comienzo de su relación y quieren seguir el conflicto que provoca la entrada de Beth en el programa de estudios que deseaba. El grupo de Teatro introduce además una tensión que afecta a Chris y Ben.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en edición de bolsillo de Booket. Con 432 páginas, se transporta mejor para leer fuera de casa y ocupa menos rigidez en la mochila que una tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La incorporación de Beth al grupo de Teatro enfrenta su vocación con los vínculos sentimentales construidos anteriormente. Lo que representa una oportunidad para ella despierta temores en Chris y plantea dificultades a Ben. Esta entrega intermedia desplaza la pregunta sobre el destino hacia las consecuencias de alcanzar una meta personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Nosotros, con buena suerte: Trilogía Azar, 3 (Novela), de Alina Not, porque continúa la misma Trilogía Azar con la misma autora. Se diferencia de Bad Ash 2. Sin miedo (Novela), de Alina Not, en la serie a la que pertenece cada título.",
+      "texto": "Nosotros, con buena suerte continúa la historia de Beth, Chris y Ben y cierra los conflictos que Yo, en ningún destino deja abiertos. La segunda entrega se centra en el impacto del grupo de Teatro y los estudios sobre las relaciones; la tercera retoma a los personajes después de una separación prolongada y examina sus nuevas prioridades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408316930",
-        "isbn-9788408268383"
+        "isbn-9788408316930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c87916420648c182",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "227c40dc0172951c",
+  "origen": "copilot-web"
 }

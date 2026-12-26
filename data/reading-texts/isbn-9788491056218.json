@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte de Iván Ilich, de Lev Tolstói, sitúa la muerte de su personaje titular en el centro de la lectura. Es una obra de narrativa clásica cuyo título anuncia un conflicto relacionado con el final de la vida. Penguin Clásicos la presenta en una edición breve de bolsillo.",
+      "texto": "Quien busque a Tolstói en 136 páginas seguirá a Iván, alto funcionario, ante una enfermedad terminal. Sus logros y su estatus no le dan consuelo cuando revisa las elecciones de su vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Clásicos publica La muerte de Iván Ilich en una edición de bolsillo de 136 páginas y tapa blanda. Entre los formatos disponibles también figuran tapa dura, Kindle y audiolibro. La edición de bolsillo en castellano lleva el ISBN 9788491056218, mientras que las otras opciones permiten elegir distinta encuadernación o formato de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Vivir conforme a expectativas sociales y profesionales se revela precario al deteriorarse la salud de Iván. La crisis existencial de Tolstói a los cuarenta y un años late tras esa revisión final.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La felicidad conyugal: Edición con prólogo y notas, de Lev Tolstói, comparte con La muerte de Iván Ilich el interés por experiencias humanas concretas. La diferencia está en el conflicto anunciado: La muerte de Iván Ilich se centra en la muerte del personaje titular, mientras que La felicidad conyugal: Edición con prólogo y notas aborda desde su título la vida matrimonial y destaca su aparato editorial.",
+      "texto": "Anna Karénina centra el conflicto en el adulterio célebre dentro de la alta sociedad. Infancia. Adolescencia. Juventud vuelve al joven Tolstói de 1852, 1854 y su tríptico inicial, lejos del funcionario terminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410907904"
+        "isbn-9788491058397",
+        "isbn-9791387964788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1cde7ef7ec5b573",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "424c5fa0deeafe2a",
+  "origen": "meta-web"
 }

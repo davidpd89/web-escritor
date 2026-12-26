@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cumplir 8 años marca el punto de partida que anuncia No abras este libro hasta que cumplas 8 (Varios). Planeta Junior lo sitúa en infantil, con Varios autores como firma colectiva.",
+      "texto": "Para niños a punto de cumplir o que ya han cumplido los 8 años, como regalo de cumpleaños. Ocho tentáculos de pulpo y ocho planetas abren la celebración del número. Trivias disparatadas, chistes, juegos y dibujos llenan las actividades.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se abre al cumplir los 8 y se usa a ratos, en cualquier momento del año. Pasatiempos y actividades mantienen entretenidos durante horas sin seguir una historia. Cada página propone algo distinto: trivia, chiste, juego o dibujo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas componen No abras este libro hasta que cumplas 8 (Varios) en tapa blanda. Planeta Junior publica esa única presentación en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "Son 160 páginas en tapa blanda marcadas desde los 8 años, en humor de 6 a 8 años. La extensión da para muchas sesiones cortas, no para una sola tarde. El gancho es la edad exacta, no un personaje.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No abras este libro hasta que cumplas 9 celebra los 9 años con mundos nórdicos y cerebros de pulpo. Este se queda en los 8, con planetas y tentáculos como guiño inicial. Ambos mezclan trivias, chistes y juegos; manda la edad del cumpleaños.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408321125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef0995b9ebcb6d2",
+  "encargo": 2,
+  "fuente_hash": "ef814260b00f3327",
   "origen": "meta-web"
 }

@@ -4,35 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hombre de Londres (PHOEBE), de Louise Bay, pertenece a la narrativa romántica y sitúa Londres en el centro de su identidad editorial. Sus 316 páginas corresponden a una obra publicada por Ediciones Pàmies dentro de la línea PHOEBE.",
+      "texto": "Quien busca romance contemporáneo en Londres encontrará a una protagonista de Indiana con cuarenta mil seguidores enfrentada a Cormack Hart. Él quiere demoler su edificio emblemático y la contrata durante treinta días para silenciarla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El hombre de Londres (PHOEBE) se presenta en tapa blanda, con una extensión de 316 páginas. Ediciones Pàmies publica esta versión en castellano dentro de la línea PHOEBE, con el ISBN 9791388504402.",
+      "modulo": "encaje_documentado",
+      "texto": "La tensión nace de trabajar para el heredero que amenaza el edificio que la hizo viral. A eso se suma su historia familiar: una madre ausente, un padre y dos hermanos abogados, y la sensación de no encajar en Indiana ni en Londres.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "36 días en Londres (Phoebe) es la comparación más directa con El hombre de Londres (PHOEBE): ambos títulos pertenecen a Louise Bay, comparten la referencia a Londres y aparecen vinculados a Phoebe. Amor intenso (Phoebe), también de Louise Bay, mantiene esa relación editorial, pero sustituye la referencia geográfica por una alusión a la intensidad amorosa.",
+      "texto": "36 días en Londres también cruza a una estadounidense con un británico antipático en la capital, aunque allí el choque parte del amor a primera vista. Amor intenso mantiene a Louise Bay y el romance contemporáneo, sin el conflicto del edificio por demoler.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388504327",
@@ -42,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68dad80aa97ab698",
-  "origen": "copilot-web"
+  "fuente_hash": "2e2251b65367a7ab",
+  "origen": "meta-web"
 }

@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Antonio Ruiz Reina firma La luz que se escapa: 77 (Cadí), romance de 245 páginas. El número 77 y la colección Cadí identifican esta entrega dentro del catálogo de Editorial Nazarí.",
+      "texto": "Lectores de dramas generacionales sobre caminos no elegidos y reencuentros tardíos. José Antonio Ruiz Reina abre en 245 páginas la trilogía Llano de Zafarraya entre el verano de 1977 y treinta años después.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Nazarí S.l. edita La luz que se escapa: 77 (Cadí), de José Antonio Ruiz Reina, únicamente en tapa blanda. La edición en castellano tiene 245 páginas y publicación editorial el 20 de noviembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Una historia de consecuencias diferidas entre Berta y Josan, marcada por un silencio juvenil que altera dos familias. El conflicto estalla al decidir si reabrir lo que quedó pendiente.",
       "evidencias": [
-        "edicion",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al margen de Texto e imagen. Más acá de la literatura comparada (Plural), aquí no hay ensayo de teoría comparada sino un pulso novelesco sobre deudas afectivas entre Cataluña y Andalucía. Coinciden en el peso de la palabra y el relato, pero el conflicto es íntimo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370382643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96eec73dccae15e6",
-  "origen": "meta-web"
+  "fuente_hash": "4b43cda371be112c",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joaquín Calomarde firma El parador como una propuesta de narrativa contemporánea en castellano sin adscripción a saga numerada. Su extensión de 288 páginas encaja con quien busca un volumen de longitud media dentro del catálogo.",
+      "texto": "El parador interesa a lectores adultos de ficción especulativa sobre la muerte, la memoria y la necesidad de reconocimiento. Joaquín Calomarde imagina un espacio donde los fallecidos continúan existiendo mientras alguien los recuerda. La ambición literaria de Gabriel convierte esa regla sobrenatural en un conflicto de supervivencia.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Sargantana edita El parador en tapa blanda con un total de 288 páginas. La publicación figura registrada el 23 de septiembre de 2026 sin alternativa digital ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La novela está recomendada desde los 18 años y comienza con la muerte de Gabriel en un atropello. Su permanencia en El Parador depende de que los vivos conserven su recuerdo, lo que introduce el miedo a desaparecer definitivamente. También aparecen relaciones afectivas desiguales, dudas sobre la salud mental y secretos inquietantes.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gabriel intenta conseguir que Rocío recupere un manuscrito cuya publicación podría impedir que caiga en el olvido. Para lograrlo debe contactar con los vivos y colaborar con otros habitantes de El Parador. La novela enfrenta su deseo de fama póstuma con unas reglas sobrenaturales que amenazan su continuidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Ahora el viento es más oscuro se aproxima por su presencia como obra independiente en el catálogo, mientras que Colores de mis memorias (Las estaciones de los McKee) introduce un marco de serie familiar ausente en El parador. Respecto a Comerás flores: 345, difiere al no llevar numeración de colección en el título.",
+      "texto": "El cielo está vacío también desarrolla una historia perturbadora entre dos mundos contrapuestos, con relaciones marcadas por emociones intensas. El parador convierte esa separación en una frontera entre vivos y muertos. Su conflicto se centra en conservar la memoria de una persona y en las consecuencias de buscar reconocimiento después de morir.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781105061615",
-        "isbn-9788409940707",
-        "isbn-9788410178595"
+        "isbn-9788426431363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c15e1fe85c31a848",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "04bfa91bd040a533",
+  "origen": "copilot-web"
 }

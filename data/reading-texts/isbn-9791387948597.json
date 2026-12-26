@@ -3,29 +3,39 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para un libro de 24 páginas que se maneja en sesiones cortas de lectura. Al ser bilingüe español-inglés, esa edición concentra ambos idiomas en el mismo ejemplar.",
+      "modulo": "para_quien",
+      "texto": "De 5 a 7 años, El Dragón que No Tenía Fuego interesa a niños que ya practican la lectura bilingüe a nivel intermedio. Es la cuarta entrega de una colección de nueve libros con dificultad creciente. Pascual, un dragón incapaz de lanzar fuego, recibe ayuda de unos niños cerca de Olot, en una historia sobre dificultades y colaboración.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El Dragón que No Tenía Fuego reúne 24 páginas en tapa blanda y está recomendado entre los 5 y los 7 años. Su posición como cuarto libro de la colección marca el paso al nivel intermedio de lectura en español e inglés. La aventura de Pascual cerca de Olot permite practicar ambos idiomas mediante una situación fantástica concreta.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Valiente / Brave (Bilingual Edition): Spanish-English Book for Early Readers, Level 1 / Libro Bilingüe Español-Inglés Para Aprender a Leer, Nivel 1 Volume 2 (Bilingual Early Readers (Spanish-English), también de Maria Grau I Saló. Ambos son bilingües para primeros lectores; este se anuncia en nivel 2 y aquel en nivel 1.",
+      "texto": "Valiente pertenece a la misma colección bilingüe, pero ocupa el segundo volumen y trabaja un nivel principiante mediante una historia sobre la amistad entre una niña y un perro. Daniel, El Bombero inicia la serie con rescates y situaciones cotidianas. El Dragón que No Tenía Fuego aumenta la dificultad lectora y utiliza un conflicto fantástico protagonizado por Pascual, que necesita ayuda para conseguir lanzar fuego.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387948573"
+        "isbn-9791387948573",
+        "isbn-9791387948566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bde3a860522592e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9e348cc99309639b",
+  "origen": "copilot-web"
 }

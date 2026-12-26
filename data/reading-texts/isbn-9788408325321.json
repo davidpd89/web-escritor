@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para quien vive con gato y busca un lugar donde anotar manías, fotos y recuerdos en orden. Mi gato. Libro de recuerdos (Varios), de Varios autores, tiene 64 páginas y está incluido por la editorial en tiempo libre, infantil, por lo que no funciona como cuento ni como guía de cuidados.",
+      "texto": "Peques desde los 6 años que conviven con un gato conservan sus datos, fotos y aventuras compartidas. Diario, cuaderno y álbum se unen para guardar anécdotas divertidas e instantes emotivos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, pensado para soportar uso con bolígrafo, fotos y pegatinas en sus 64 páginas. La edición en tapa dura de Planeta Junior lo hace más resistente como recuerdo guardado que como libro para llevar en el móvil.",
+      "modulo": "edad_y_formato",
+      "texto": "La indicación de 6 años y sus más de 60 páginas en tapa dura encajan con escribir y pegar fotos impresas. Se rellena a lo largo del tiempo, como recuerdo duradero del gato y no como cuento.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados) y de La mansión de los enigmas (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados), que son colecciones de 201 acertijos, Mi gato. Libro de recuerdos (Varios) no pide resolver nada. Es un cuaderno de memoria, no un libro de ingenio.",
+      "texto": "Mi perro. Libro de recuerdos ofrece la misma mezcla de diario y álbum para fotos y momentos. La diferencia es la mascota que ocupa las páginas, perro frente a gato, y las anécdotas que cada familia guarda.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420440095",
-        "isbn-9788420487694"
+        "isbn-9788408325314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "feb49c0fc81b344e",
+  "encargo": 2,
+  "fuente_hash": "7f36db6c30a62924",
   "origen": "meta-web"
 }

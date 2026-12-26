@@ -1,49 +1,38 @@
 {
   "id": "isbn-9791387550554",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gil de Echauri y Zárate, de Javier Vicuña Urtasun, se sitúa entre la biografía y la historia, con una figura identificada por su nombre como asunto central. Sus 272 páginas ofrecen una extensión media para lectores interesados en el estudio histórico de personas concretas.",
+      "texto": "Gil de Echauri y Zárate interesa a lectores de biografía histórica centrada en las instituciones de la España de los Austrias. Javier Vicuña Urtasun reconstruye su trayectoria mediante documentos de archivo relacionados con universidades, la corte de Felipe IV y la Inquisición. El recorrido llega hasta sus vínculos con las instituciones religiosas de Tudela y Roncesvalles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lamiñarra publica Gil de Echauri y Zárate en tapa blanda, con 272 páginas en castellano. Esta edición de Javier Vicuña Urtasun reúne el contenido histórico y biográfico en un volumen impreso identificado con el ISBN 9791387550554.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria de Gil de Echauri y Zárate sirve para recorrer ámbitos académicos, políticos y religiosos del Siglo de Oro. La investigación utiliza documentación de los cargos y destinos que ocupó, desde Sigüenza y Alcalá de Henares hasta la corte de Felipe IV. El enfoque biográfico permite relacionar decisiones individuales con el funcionamiento institucional de la España de los Austrias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Javier de Borbón-Parma, el príncipe místico del carlismo (Memorias y biografías), de Ricardo Mateos Sainz de Medrano, comparte con Gil de Echauri y Zárate el enfoque biográfico sobre figuras vinculadas a la historia. Ricardo Mateos Sainz de Medrano delimita su obra al príncipe místico del carlismo, mientras que Javier Vicuña Urtasun centra la suya en Gil de Echauri y Zárate, a lo largo de 272 páginas.",
+      "texto": "Rosa maría de castro y centurión también reconstruye una vida vinculada a instituciones de poder, pero se centra en una noble del siglo XVIII y su actividad económica. Agustín penón y Federico García Lorca comparte el interés por la investigación biográfica documentada. Gil de Echauri y Zárate sitúa ese trabajo en la España de los Austrias y sus redes académicas, cortesanas y eclesiásticas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370204891"
+        "isbn-9788413204369",
+        "isbn-9788418567933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5dbabb05257ba55",
+  "encargo": 2,
+  "fuente_hash": "101e28ab0e89b081",
   "origen": "copilot-web"
 }

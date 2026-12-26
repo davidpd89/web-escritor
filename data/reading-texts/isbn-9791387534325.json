@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mo Yan firma La prostitución divina en una edición de Kailas Editorial clasificada en Relatos. Su extensión de 184 páginas sitúa la lectura en piezas breves, no en una novela larga de un solo arco.",
+      "texto": "Los trece cuentos de La prostitución divina interesan a lectores de narrativa china con elementos grotescos y fantásticos. Mo Yan utiliza voces infantiles para mostrar la violencia moral de los adultos durante los años cincuenta y sesenta del siglo XX. El erotismo, las exageraciones de los narradores y las referencias al folclore construyen una visión incómoda de la obediencia y la humillación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La mirada de niños sometidos a la autoridad adulta une trece historias ambientadas en la China de mediados del siglo XX. Mo Yan combina experiencias corporales, episodios humillantes y motivos mitológicos para representar las consecuencias íntimas de la violencia social. Los narradores exageran, distorsionan y cuentan los hechos con una oralidad que impide aceptar sus versiones sin reservas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La prostitución divina presenta en castellano la traducción del chino realizada por Blas Piñero Martínez. El volumen reúne trece relatos en 184 páginas y conserva una estructura de voces narrativas diferentes, muchas de ellas infantiles. La combinación de lenguaje oral, erotismo y referencias al folclore chino es un rasgo importante para valorar esta recopilación.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kailas Editorial publica 184 páginas con dos opciones registradas: Tapa blanda y Kindle. La tapa blanda corresponde a la edición impresa descrita; Kindle es la alternativa digital de La prostitución divina.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La flor de algodón blanco comparte autor, Mo Yan, con La prostitución divina, por lo que la comparación parte de la misma firma. Frente a 13 Elefantes Rosados, de Gaba Agudo Adriani, cambia la autoría y se mantiene el terreno de los Relatos.",
+      "texto": "La flor de algodón blanco también relaciona erotismo, poder y sociedad china, pero desarrolla una novela centrada en Fang Biyu y el simbolismo del algodón. Cuentos completos comparte el interés por las deformaciones grotescas de la realidad y la ruptura de convenciones narrativas. La prostitución divina utiliza trece relatos de perspectiva infantil para examinar la obediencia y la violencia social.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387534134",
-        "isbn-9789801883333"
+        "isbn-9788483933824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1292ef00ec3f91d7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6ae09139670d8f60",
+  "origen": "copilot-web"
 }

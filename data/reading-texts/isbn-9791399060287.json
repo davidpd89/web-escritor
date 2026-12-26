@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Antonio Torralba encaja con lectores interesados en la historia de la música, la impresión y la figura de Ottaviano Petrucci. Su orientación hacia el ensayo biográfico responde a intereses culturales e históricos antes que a la búsqueda de una aventura de ficción.",
+      "texto": "Conviene a amantes de música antigua, libros y humanismo renacentista en una nouvelle de 96 páginas. Antonio Torralba sigue a Ottaviano Petrucci, impresor de Fossombrone entre 1466 y 1539. Venecia tipográfica y triple impresión fijan música en papel con tipos móviles.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Atrapar fugacidad musical en papel guía talleres tipográficos, laguna veneciana y cartiera de Acquasanta. Río Metauro y batanes acompañan una peripecia vital e intelectual del siglo XVI. La técnica de triple impresión revoluciona cultura occidental.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece un volumen de 96 páginas con una cubierta rígida que favorece su conservación. Por su temática musical y artística, el formato resulta adecuado tanto para la lectura individual como para incorporarlo a una biblioteca especializada.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El libro de Antonio Torralba y El barro dorado: Balada de manises, de José Andrés Muniain Hernández, presentan desde sus títulos referencias a oficios y técnicas artísticas. El primero centra su atención en la imprenta musical y su inventor, mientras que el segundo remite al trabajo con el barro.",
+      "texto": "El barro dorado canta desde Navarra la epopeya de Manises con barro y fuego, sin imprenta musical. Marilyn Monroe y las estrellas de Hollywood noveliza biografías de cultura universal en otro siglo. Petrucci, en cambio, persigue tipos móviles para fijar música.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466370127",
         "isbn-9791388202391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f9db81145969d88",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "13843a92d514d140",
+  "origen": "meta-web"
 }

@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Charles Dickens en una edición cuidada en tapa dura, de 208 páginas, para leer o regalar en época navideña. La extensión permite terminarlo en pocas sesiones sin entrar en una novela larga. Quien prefiera misterio extenso o una recopilación amplia encontrará aquí una propuesta más concentrada.",
+      "texto": "El carácter huraño de Ebenezer Scrooge sostiene un relato navideño sobre el deterioro de las relaciones personales. Interesa a lectores adultos que buscan una historia de transformación moral mediante apariciones sobrenaturales. Los encuentros con los fantasmas permiten revisar las emociones que el protagonista había reprimido.",
       "evidencias": [
-        "autores",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege sus 208 páginas y da a la edición de Austral Editorial un aspecto más adecuado para guardar o regalar. Al no ser un volumen grueso, se maneja bien en casa y también se transporta sin demasiado peso. Para leerlo cada año, esa rigidez ayuda a conservarlo mejor.",
+      "modulo": "encaje_documentado",
+      "texto": "La visita de Jacob Marley altera la rutina de Scrooge en la víspera navideña. A partir de ese encuentro, las figuras del pasado, el presente y el futuro ponen en cuestión su egoísmo y su trato hacia las personas cercanas. La tensión nace del contraste entre su comportamiento habitual y los sentimientos que las apariciones despiertan.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Canción de Navidad (Clasicos), de Charles Dickens, porque comparte título base y autor. También se acerca a Cuento de Navidad, de Charles Dickens, con otra forma de nombrar la misma historia navideña.",
+      "texto": "Cuento de Navidad desarrolla el mismo encuentro de Ebenezer Scrooge con Jacob Marley y los espíritus de distintas Navidades. Cuentos de Navidad, en su edición especial con cantos tintados, también recupera la transformación del protagonista durante una noche de apariciones. Las tres opciones comparten el argumento y permiten escoger entre distintas presentaciones editoriales.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388398025",
         "isbn-9789361909955",
-        "isbn-9791370192709",
-        "isbn-9791399221107"
+        "isbn-9791399221107",
+        "isbn-9791370093457",
+        "isbn-9791370192709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75862a54743ecd45",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "31909d5002f6cc54",
+  "origen": "copilot-web"
 }

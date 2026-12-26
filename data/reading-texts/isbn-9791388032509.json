@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La narrativa breve de Fiódor M. Dostoievski es el principal interés de Novela en nueve cartas y otros cuentos: 463 (Libros del Tiempo). El volumen de 544 páginas reúne diferentes piezas narrativas, por lo que permite acercarse a su producción literaria mediante historias independientes en lugar de una única novela extensa.",
+      "texto": "Los cuentos de Dostoievski reunidos entre 1845 y 1877 interesan a lectores que quieren conocer su vertiente satírica y humorística. Novela en nueve cartas presenta engañadores que terminan engañados, mientras El señor Projarchin examina la avaricia. La selección también incluye historias sobre generosidad y crítica de los prejuicios sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación combina situaciones de engaño, avaricia y generosidad con relatos de intención satírica. La mujer ajena y el marido debajo de la cama, Bobok y El cocodrilo representan la vertiente humorística del autor. El conjunto permite observar cómo Dostoievski utilizó personajes sometidos a circunstancias injustas para examinar conflictos individuales y sociales.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Fiódor Dostoievski comparte el interés por la narrativa breve del autor, mientras que Novela en nueve cartas y otros cuentos: 463 (Libros del Tiempo) identifica expresamente una pieza de estructura epistolar. Los pájaros y otras historias de cine: Relatos que inspiraron grandes películas: 48 (Colección Escolar) reúne textos de distintos escritores seleccionados por su relación con el cine.",
+      "texto": "Cuentos de Fiódor Dostoievski también reúne narrativa breve del autor, mientras Novela en nueve cartas y otros cuentos delimita su selección a textos escritos entre 1845 y 1877. El jugador desarrolla en forma de novela la ludopatía y sus consecuencias. Esta recopilación alterna conflictos psicológicos con situaciones satíricas sobre engaños, avaricia y prejuicios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388032189",
-        "isbn-9788408320449"
+        "isbn-9788408320449",
+        "isbn-9788491057048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "184809a3e8b5c35b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fe99b02e238c589b",
+  "origen": "copilot-web"
 }

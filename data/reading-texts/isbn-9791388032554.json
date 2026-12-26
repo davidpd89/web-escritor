@@ -4,22 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Rossetti ocupa el 346 de Las Tres Edades con una novela juvenil en castellano de Ediciones Siruela. Sus 252 páginas la colocan entre las entregas extensas de esa colección, con publicación editorial fechada en 2026-10-07.",
+      "texto": "Cinco cuentos tradicionales reinterpretados por Ana Rossetti componen esta lectura juvenil desde los 14 años. Interesa a quienes disfrutan reconociendo historias conocidas en escenarios actuales. Cenicienta, La princesa y el guisante y la leyenda del Pez Nicolás adquieren nuevos conflictos, acompañados por ilustraciones de María Espejo.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para estas cinco reinterpretaciones de cuentos clásicos. La competición de un casting, las decisiones matrimoniales y los conflictos sobre el valor de las posesiones introducen cuestiones sociales y personales. El humor y la fantasía acompañan esas situaciones, sin que se describan escenas de violencia explícita.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cenicienta encuentra una nueva forma de magia en la vida cotidiana, mientras La princesa y el guisante se convierte en una competición de casting. La princesa que no se quería casar obtiene un desenlace más acorde con sus deseos. Los cinco relatos modifican situaciones y finales tradicionales para examinar la libertad de sus protagonistas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "María Espejo ilustra esta edición de Ediciones Siruela, publicada en octubre de 2026 dentro de Las Tres Edades. El volumen reúne cinco relatos de Ana Rossetti en 252 páginas. Las imágenes incorporan detalles y una ambientación misteriosa que acompaña las nuevas versiones de cuentos y leyendas tradicionales.",
+      "evidencias": [
+        "otros_papeles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "titulo",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de las ciudades: 312 (Las Tres Edades) comparte colección y autora con Rase otra vez: 346 (Las Tres Edades). La diferencia visible está en la numeración, 312 frente a 346, dentro de Las Tres Edades.",
+      "texto": "El libro de las ciudades también transforma materiales tradicionales mediante la escritura poética de Ana Rossetti, pero utiliza mitos sobre el origen de poblaciones. Rase otra vez reinterpreta cuentos como Cenicienta y La princesa y el guisante desde situaciones actuales. Ambos revisan narraciones heredadas para plantear cuestiones sobre la sociedad y las decisiones individuales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788418708602"
@@ -28,6 +56,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3768ee308a1a4b98",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3d398e5655b342a6",
+  "origen": "copilot-web"
 }

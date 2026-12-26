@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hyde Street nº 01: 1 (Terror) reúne a Geoff Johns con Ivan Reis, Danny Miki, Brad Anderson y Francis Portela en un arranque de serie. El título lo identifica como el n.º 01, así que la entrada es por este volumen de Planeta Cómic.",
+      "texto": "Desde los 14 años, los aficionados al cómic de terror sobrenatural pueden adentrarse en el primer volumen de Hyde Street. Su interés narrativo reside en los secretos de unos personajes condenados a competir entre sí y en las consecuencias de sus decisiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo publica con 200 páginas y encuadernación en tapa dura. También consta en Kindle, sin otra edición impresa entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La orientación hacia mayores de 14 años acompaña una historia con referencias a la muerte, el sadismo y las condenas sobrenaturales. También aparece un personaje obsesionado con perder peso, circunstancia que puede resultar delicada para lectores sensibles a cuestiones de imagen corporal.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una decisión equivocada puede conducir a una calle cuyos habitantes necesitan conseguir almas para escapar. La rivalidad entre personajes como MR. X-RAY y ZASCA articula una narración de terror en la que las motivaciones individuales y los secretos adquieren especial importancia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casaca Roja nº 01: 1 (Ciencia ficción) comparte a Geoff Johns y Brad Anderson y también abre con un n.º 01, pero su rótulo es Ciencia ficción frente al Terror de Hyde Street nº 01: 1 (Terror). Rook: Exodus nº 01: 1 (Ciencia ficción) repite ese arranque numerado con Geoff Johns.",
+      "texto": "Geiger 02 y Hyde Street presentan historias de cómic construidas alrededor de situaciones de tensión. El primero continúa una narración de ciencia ficción, mientras Hyde Street inicia una historia de terror sobrenatural centrada en personajes que compiten por reunir almas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388100123",
-        "isbn-9791388101533"
+        "isbn-9791387919597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84723465c02f189d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "38a203394ed3b243",
+  "origen": "chatgpt-web"
 }

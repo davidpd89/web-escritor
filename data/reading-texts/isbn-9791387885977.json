@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Servamp núm. 20 de Tanaka Strike y busca una entrega de 196 páginas de fantasía con vampiros y acción. No encaja con quien empieza la historia desde cero, porque el título lo identifica como el n.º 20 y exige conocer lo anterior.",
+      "texto": "Tomo 20 de 21, a partir de 16 años, para quien llega a batalla final contra Tsubaki sin saltos. Tanaka Strike mueve a Mahiru y grupo de Londres hacia Tokio, con Tsurugi controlado y preparativos de reencarnación del conde.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 196 páginas ligeras para llevar y leer entre entregas. La edición de Devir mantiene el tamaño de colección y facilita guardar los tomos juntos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, terror shōjo, control de Tsurugi y sugestión implantada a Misono resultan delicados. Reencarnación del conde preparada por Mikuni y Lily, represión de Jeje por Ildio y luna roja elevan confusión.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mikuni y Lily preparan reencarnación mientras Misono recupera recuerdos verdaderos al deshacerse sugestión tras frenar a Jeje. Frentes de Londres y Tokio convergen contra Tsubaki, con propósitos cruzados bajo luna roja nocturna.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie exacta con Servamp 18, de Tanaka Strike y Servamp núm. 19, de Tanaka Strike, pero este es el número posterior y continúa la misma línea argumental. Frente a Servamp Núm. 21, de Tanaka Strike, que avanza hacia la reencarnación del conde, este se sitúa justo antes en la cronología de la colección.",
+      "texto": "Servamp núm. 19 incendia mansión Arisuin y turbulenta conspiración de Envidia. Servamp Núm. 21 anuncia cuenta atrás del conde; este tomo 20 abre batalla final y devuelve memoria a Misono.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387885229",
         "isbn-9791387885717",
         "isbn-9791370520465"
       ]
@@ -39,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e08d19fafd4c923",
+  "encargo": 2,
+  "fuente_hash": "3243285aadf34430",
   "origen": "meta-web"
 }

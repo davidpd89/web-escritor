@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tirso de Molina es el autor de El burlador de Sevilla, presentado con prólogo y notas en 176 páginas. Quien lea teatro con apoyo editorial, y no solo el texto dramático, encuentra aquí ese acompañamiento.",
+      "texto": "El burlador de Sevilla interesa a lectores del teatro clásico que quieran conocer el mito del seductor desafiante. Tirso de Molina construye el conflicto alrededor del honor, la justicia y la responsabilidad individual. Las notas y el prólogo de esta edición facilitan el acercamiento al lenguaje y a las cuestiones morales de la obra.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El comportamiento del seductor de Tirso de Molina desencadena un conflicto entre el deseo personal y las normas sociales. La obra examina las consecuencias de desafiar el honor y la justicia, con el destino como parte de su reflexión moral. Su estructura dramática convierte las decisiones del protagonista en el motor de la tensión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Prólogo y notas enmarcan El burlador de Sevilla en Editorial Letra Minúscula, en tapa blanda. Esa presentación distingue la versión de Tirso de Molina de una reproducción sin aparato editorial.",
+      "texto": "Las 163 notas de El burlador de Sevilla están pensadas para aclarar dificultades de comprensión durante la lectura. El prólogo ofrece las claves principales del texto y ayuda a situar su conflicto moral. Esta combinación de introducción y anotaciones resulta útil para estudiar la obra de Tirso de Molina o leerla por primera vez con apoyo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda de Editorial Letra Minúscula forman la única opción registrada para El burlador de Sevilla. No constan Kindle ni audiolibro para esta edición con prólogo y notas de Tirso de Molina.",
+      "modulo": "lecturas_afines",
+      "texto": "La celosa de sí misma comparte con El burlador de Sevilla el teatro de Tirso de Molina y los conflictos derivados de las relaciones personales. La primera desarrolla una comedia de enredo, mientras que El burlador de Sevilla convierte la seducción en una cuestión de honor, justicia y responsabilidad. El peso moral del comportamiento del protagonista marca la diferencia entre ambas lecturas.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "autores"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788498165067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b35792725f992ccb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "655fac7268de04c2",
+  "origen": "copilot-web"
 }

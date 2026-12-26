@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias e historia que buscan el Diario de Anne Frank en nueva edición. No encaja con quien quiere ficción o una lectura corta, porque Anne Frank firma 424 páginas.",
+      "texto": "Lectores de bolsillo que comparan ediciones tienen aquí 424 páginas con texto ampliado en una cuarta parte. Anne escribió a los trece años mientras ocho personas se ocultaban de la Gestapo en Amsterdam hasta agosto de 1944.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos presenta esta nueva edición en libro de bolsillo como definitiva y más completa que anteriores. La diferencia práctica frente a otras tiradas está en esa cuarta parte añadida y en sus 424 páginas.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda como libro de bolsillo de Penguin Clásicos, en castellano y con 424 páginas de Anne Frank. El formato de bolsillo ayuda a llevar un diario extenso fuera de casa y a leerlo por entradas marcando páginas. Aun así, 424 páginas forman un tomo grueso: cabe mejor en bolso o mochila que en un bolsillo pequeño.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sentimientos de Anne y sus acompañantes sostienen el testimonio sobre horror nazi durante la reclusión de 1942 a 1944. La familia había emigrado a Amsterdam en 1933 y Anne murió en Bergen-Belsen en marzo de 1945.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Diario (HISTORIAS INOLVIDABLES), de Anne Frank, por compartir autora y diario. Se diferencia porque aquí el título dice nueva edición y la edición es de Penguin Clásicos con 424 páginas.",
+      "texto": "El diario de Anne Frank en primera versión recupera omisiones sobre sexualidad, cuerpo y madre que Otto dejó fuera. Diarios de la casa de atrás añade cuentos y reproduce cuadernos sin cortes ni añadidos editoriales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387788148"
+        "isbn-9788410206984",
+        "isbn-9788466358460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20114958338b6eed",
+  "encargo": 2,
+  "fuente_hash": "c21986a435bbec5e",
   "origen": "meta-web"
 }

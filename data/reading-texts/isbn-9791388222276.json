@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hábitats de las nueve regiones conocidas ordenan esta guía de 208 páginas de The Pokémon Company. Quien ya consulta la Pokédex encontrará aquí cómo se alimentan y conviven las especies.",
+      "texto": "Recomendado para niños de 7 a 10 años fans de Pokémon que preguntan cómo viven de verdad. Datos de la Pokédex ordenan hábitats, comportamientos y relaciones con el entorno.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 10 años, 208 páginas en tapa dura con ilustraciones a todo color invitan a hojear por regiones. Nueve regiones conocidas permiten comparar ecosistemas, alimento y convivencia entre especies.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía definitiva de la región Paldea (Libro oficial) (Guía Pokémon): Pokémon Escarlata | Pokémon Púrpura se limita a Paldea. Pokécology (Guía Pokémon) amplía el foco a ecosistemas, comportamiento y relaciones con el entorno en nueve regiones.",
+      "texto": "Guía de los Pokémon legendarios y singulares se centra en míticos y legendarios, no en ecología cotidiana. Guía visual del mundo Pokémon repasa historia de la saga; Pokécology mira hábitats, alimento y convivencia entre especies.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419650443"
+        "isbn-9788419169013",
+        "isbn-9788490437964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e61d2b4beffc1cf",
+  "encargo": 2,
+  "fuente_hash": "58adb869ee313117",
   "origen": "meta-web"
 }

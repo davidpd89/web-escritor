@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa romántica contemporánea que buscan una novela extensa de Alice Kellen. Sus 480 páginas requieren una dedicación distinta de la que supone leer un relato romántico breve, y su género responde a intereses diferentes de los de quienes buscan principalmente misterio o aventuras.",
+      "texto": "Cinco personajes articulan una historia coral de amor, amistad y secretos compartidos. Encaja con lectores de romance contemporáneo interesados en las relaciones de grupo y las diferencias de origen social. Cuatro amigos de infancia abren un local nocturno y conocen a Dalia, cuya llegada altera sus vínculos mientras resurgen conflictos que habían permanecido ocultos.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Samuel, Abel, Max y Tristán convierten su amistad de barrio en un proyecto empresarial al inaugurar un local de copas. La aparición de Dalia, criada en un entorno acomodado, introduce una nueva relación dentro del grupo. Entre encuentros nocturnos y celebraciones, las diferencias personales y los secretos amenazan la estabilidad de sus vínculos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El Club del Olvido (edición especial) se presenta en tapa dura, con 480 páginas en castellano. El volumen de Editorial Planeta se identifica mediante el ISBN 9788408318255, que permite localizar esta edición concreta al buscar un ejemplar para regalo o colección.",
+      "texto": "Esta edición especial de El Club del Olvido se presenta en tapa dura, frente a las alternativas en tapa blanda y formato digital. Sus 480 páginas contienen la historia de Samuel, Abel, Max, Tristán y Dalia, cuyos vínculos cambian tras la inauguración de un local nocturno. La encuadernación rígida es el rasgo que distingue esta presentación.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación resistente para una novela de 480 páginas destinada a conservarse después de la lectura. Por su extensión y formato físico, resulta más apropiada para leer en casa o incorporar a una colección que para quien prioriza transportar el menor peso posible.",
-      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos comparte autoría con El Club del Olvido (edición especial). La diferencia para quien busca ampliar sus lecturas de Alice Kellen reside en la composición de los volúmenes: el primero reúne dos títulos, mientras que el segundo presenta una novela de 480 páginas en edición especial.",
+      "texto": "Nosotros en la luna también explora cómo los vínculos afectivos transforman la identidad, pero se centra en dos personas separadas por la distancia. El Club del Olvido utiliza un grupo de cinco personajes y un negocio nocturno como núcleo de los conflictos. Deja que ocurra comparte la presencia de heridas emocionales, aunque desarrolla principalmente una relación de pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408317074"
@@ -49,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca04e15e8a4b9b3b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "119335887d21d995",
+  "origen": "copilot-web"
 }

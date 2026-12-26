@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cántame Una Historia. Cuentos Latinos En Verso / Sing Me a Story se dirige al público infantil interesado en los cuentos expresados mediante versos. La combinación de poesía y relatos encaja menos con quien prefiere una narración continua en prosa o un libro centrado en actividades prácticas.",
+      "texto": "De 8 a 12 años, antología en verso para lectores que entran a poesía desde música latina. Aida Salazar edita a Margarita Engle, David Bowles, Juan Felipe Herrera y otros autores de novela en verso. Bachata, hip hop, Selena y dembow aparecen como materias de relatos breves.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cántame Una Historia. Cuentos Latinos En Verso / Sing Me a Story tiene una edición en tapa blanda de 272 páginas, publicada por Vintage Espanol. El formato permite conservar los cuentos y volver a sus versos en distintas sesiones de lectura, tanto individual como compartida.",
+      "modulo": "edad_y_formato",
+      "texto": "272 páginas de relatos breves en verso, no novela única de un protagonista. Se puede leer por autores o géneros musicales en sesiones cortas. Público infantil y juvenil encuentra voces múltiples latinas en un volumen.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fábulas Y Versos: Doña Iguana y Don Conejo, La Mariposa Monarca, La Libélula, el Mono y el Leopardo comparte con Cántame Una Historia. Cuentos Latinos En Verso / Sing Me a Story la combinación de narración y verso. La obra de Mari Lauret Fuerte identifica fábulas protagonizadas por animales, mientras que la de Aida Salazar se presenta como una colección de cuentos latinos en verso.",
+      "texto": "Fábulas y Versos ofrece tres cuentos en verso para 4 a 8 años, con Doña Iguana y Don Conejo. Cántame Una Historia sube edad y reúne autores latinos en torno a bachata, hip hop y dembow. Cambia fábula animal breve por antología musical e identitaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc20b264137c939d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d8e76414b94252b5",
+  "origen": "meta-web"
 }

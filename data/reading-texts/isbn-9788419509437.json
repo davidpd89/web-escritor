@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las criaturas de Thra son el objeto de consulta de Cristal oscuro. Bestiario: La guía definitiva de las criaturas de Thra. (NeoPerson Club). Adam Cesare firma una obra de referencia sobre ese universo fantástico, dirigida a lectores interesados en conocer sus criaturas mediante un bestiario, en lugar de seguir una trama novelesca.",
+      "texto": "Las criaturas de Thra protagonizan una guía ilustrada para seguidores del universo de Cristal oscuro. Adam Cesare reúne descripciones de sus habitantes y dibujos de Iris Compiet, vinculada artísticamente a Brian Froud. El recorrido incluye seres presentes en la película de 1982 y en sus posteriores ampliaciones narrativas, con especial atención a su apariencia y características.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cristal oscuro. Bestiario: La guía definitiva de las criaturas de Thra. (NeoPerson Club) tiene una edición de 170 páginas en tapa dura, publicada por Neo Person. Esta presentación reúne el contenido del bestiario en un volumen encuadernado con cubierta rígida.",
+      "modulo": "esta_edicion",
+      "texto": "Cristal oscuro. Bestiario reúne en tapa dura 170 páginas dedicadas a la fauna fantástica de Thra. Las ilustraciones corresponden a Iris Compiet, discípula de Brian Froud, artista conceptual de la película original. El volumen combina imágenes y comentarios sobre las criaturas e incorpora referencias a las novelas, los cómics y la serie Cristal oscuro: La era de la resistencia.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Thra se presenta como un mundo donde animales, plantas y minerales mantienen relaciones que desdibujan sus diferencias habituales. El bestiario examina esas formas de vida mediante ilustraciones y explicaciones individuales. Su enfoque combina documentación de un universo ficticio y diseño artístico, desde las criaturas de la película de Jim Henson hasta las incorporadas en relatos posteriores.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enciclopedia ilustrada de las criaturas del bosque comparte el formato de catálogo de seres fantásticos, pero reúne figuras de tradiciones mitológicas vinculadas a distintos lugares. Mitos y leyendas también utiliza recursos visuales para presentar criaturas y personajes legendarios. Cristal oscuro. Bestiario se distingue por documentar un único universo ficticio, Thra, y sus distintas versiones audiovisuales y literarias.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387852177",
+        "isbn-9780241839355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6797497f82a9c2e1",
+  "encargo": 2,
+  "fuente_hash": "469b34d6bdf47271",
   "origen": "copilot-web"
 }

@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Huella de carbono de producto y organización, con código SEAG01, es el tema de Begoña Martínez Escudier. Sus 298 páginas apuntan a formación aplicada a producto y organización.",
+      "texto": "Técnicos que calculan huella de producto y de organización para planes de minimización tienen aquí el curso SEAG01. Begoña Martínez Escudier une cambio climático, derechos de emisión y verificación.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "298 páginas con tapa blanda componen la única edición SEAG01 de IC Editorial. Begoña Martínez Escudier firma el texto en castellano, fechado el 2026-09-01. No hay Kindle ni audiolibro para huella de carbono.",
+      "modulo": "esta_edicion",
+      "texto": "SEAG01 identifica este manual de IC Editorial en tapa blanda, con 298 páginas de objetivos y contenidos por bloques. Su recorrido va del marco internacional, europeo y nacional a casos de éxito en gestión.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "ISO 14067, PAS 2050 y GHG protocol sirven para producto; ISO 14064, ISO 14069 y PAS 2060, para organización. También trata cap and trade, presupuestos de carbono, compensación y comunicación de resultados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "SEA_A_1697_01. Preparación y mantenimiento de los equipos de aplicación. SEA_C_001_4B comparte autora, Begoña Martínez Escudier, y carácter de módulo. Aquel trata equipos de aplicación en control de plagas; este mide huella de carbono de producto y organización.",
+      "texto": "SEA_A_1697_02 enseña a seleccionar el biocida adecuado para una intervención de plagas. Huella de carbono de producto y organización cambia de escala: emisiones, ciclo de vida, CO2 equivalente y mercados voluntarios.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370274290"
+        "isbn-9791370274092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8228866fa8d67659",
+  "encargo": 2,
+  "fuente_hash": "af0ff68cc4cea50c",
   "origen": "meta-web"
 }

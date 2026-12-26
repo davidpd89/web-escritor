@@ -1,35 +1,28 @@
 {
   "id": "isbn-9791399033755",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El olvido de un triunfo se dirige a lectores interesados en el ensayo y la divulgación científica. Sus 184 páginas permiten abordar una obra de no ficción de extensión contenida, distinta de las lecturas centradas en personajes y conflictos novelescos.",
+      "texto": "Las conexiones entre ciencia, cine y música interesarán a lectores que disfrutan aprendiendo desde la cultura cotidiana. El recorrido incluye figuras como Alan Turing y Carl Sagan, además de cuestiones científicas como las vacunas o la tabla periódica.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Raspabook contiene 184 páginas en castellano. Su extensión contenida y su cubierta flexible facilitan el transporte, la anotación de pasajes y la consulta posterior de fragmentos durante la lectura del ensayo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Daniel Torregrosa utiliza referencias artísticas y acontecimientos de actualidad para examinar la presencia del conocimiento científico en la sociedad. La estructura en crónicas permite relacionar descubrimientos, acontecimientos históricos y formas de pensamiento que ayudan a interpretar sus consecuencias.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El olvido de un triunfo comparte su orientación ensayística y científica con Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo). La diferencia reside en el enfoque anunciado por cada obra: Roger Bartra aborda cuestiones relacionadas con el cerebro y la conciencia, mientras Daniel Torregrosa centra su título en un triunfo olvidado.",
+      "texto": "Antropología del cerebro comparte el interés por las relaciones entre conocimiento y cultura, desde cuestiones específicas como la conciencia y el libre albedrío. El olvido de un triunfo amplía el campo de observación mediante crónicas que enlazan disciplinas científicas con referencias artísticas e históricas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388054129"
@@ -38,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bd10ca1ade249bc",
+  "fuente_hash": "ef25f062fd81e9b6",
   "origen": "chatgpt-web"
 }

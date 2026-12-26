@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ilusión y el eco, firmado por Ricardo Martínez Llorca, corresponde a un ensayo vinculado al ámbito artístico dentro del catálogo. Su planteamiento se apoya en la edición publicada por Villa de Indianos sin detallar un programa práctico ni un caso clínico.",
+      "texto": "Aficionados al cine que buscan miradas personales más que un canon cerrado. Ricardo Martínez Llorca recorre sesenta películas, de El gabinete del doctor Caligari a Cafarnaúm, en 294 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 294 páginas, La ilusión y el eco aparece únicamente en Tapa blanda bajo el sello Villa de Indianos. La ficha registra esta edición en castellano con fecha de publicación 2026-11-19.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda publicada por Villa de Indianos con prólogo de Ricardo Martínez Llorca. El propio arranque aclara que no levanta un catálogo definitivo ni un ranking, sino un conjunto de impresiones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido cruza títulos como El tercer hombre, Centauros del desierto, París, Texas y Calabuch desde la anécdota. Prioriza el ángulo subjetivo y el detalle que reabre una película conocida en primera persona.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cine que prefiguró a Hitler examina un foco histórico y político muy acotado sobre el cine alemán de los años veinte. Esta obra reparte la atención en sesenta películas de épocas y tonos distintos, con tono de charla.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399268737"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f61b23fad911b69a",
+  "fuente_hash": "89c616bdf6f6f1cd",
   "origen": "gemini-web"
 }

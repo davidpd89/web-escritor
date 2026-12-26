@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788414065914",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que empieza con libros breves y se fija en un animal protagonista, como plantea El perro más grande, de Ben Lerwill. Sus 34 páginas y la edición de Patas apuntan a una lectura corta, para compartir o releer. No encaja con quien busque divulgación extensa, capítulos largos o un texto pensado para adultos.",
+      "texto": "Pequeños desde 4 años pasean con Bestia chihuahua entre mimos, almohadones y parque. Ben Lerwill cruza beagle juguetona, bulldog dormilón y perros de tamaños distintos. Elena Gallo Krahe traduce 34 páginas ilustradas por Mark Chambers.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "traduccion",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Patas, las 34 páginas de El perro más grande aguantan mejor el manoseo infantil, las relecturas y el traslado en la mochila. Ese acabado también lo hace más presentable para regalar a un niño. Al no haber Kindle ni tapa blanda entre los formatos disponibles, la lectura se hace siempre con el ejemplar físico.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 4 años y 34 páginas en tapa dura, paseo al parque compara personalidades caninas. Narices olfateadoras, lametones y ladridos llenan encuentros breves. Pregunta por más grande ordena tamaños encontrados.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El mundo de noche: Descubre el mundo que despierta cuando duermes, de Ben Lerwill. Este se centra en el perro más grande y aquel en el mundo nocturno, con un planteamiento distinto.",
+      "texto": "La vuelta al mundo en 80 árboles produce savia roja y raíces en agua. El mundo bajo tierra pregunta qué ocurre bajo suelo pisado. Bestia chihuahua compara perros camino al parque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414065167"
+        "isbn-9788411206457",
+        "isbn-9788414074114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "301b6aadb2785977",
+  "encargo": 2,
+  "fuente_hash": "752443816b72af94",
   "origen": "meta-web"
 }

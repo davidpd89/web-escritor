@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornia - La enciclopedia ilustrada propone a Ana Punset en formato de enciclopedia ilustrada, no como episodio numerado. Montena lo clasifica en infantil y guías y referencia dentro de Universo Unicornia.",
+      "texto": "La enciclopedia de Unicornia interesa a niños desde los 7 años que ya conocen las aventuras de Claudia y sus amigos. Reúne información sobre personajes, criaturas y escenarios de distintos países mágicos, de modo que permite consultar detalles del universo creado por Ana Punset sin seguir una nueva trama.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Unicornia - La enciclopedia ilustrada admite tapa dura y Kindle, dos opciones frente a los episodios en tapa blanda de Universo Unicornia. Montena fecha la edición impresa el 2026-06-25, con 192 páginas en castellano. Ana Punset firma así el volumen más extenso entre los citados de Unicornia en esta ficha.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los apartados dedicados a Claudia, Sara, Paula y Lucas permiten consultar personajes, lugares y criaturas por separado. También hay curiosidades y juegos que se pueden completar durante la lectura. Funciona como libro de consulta para recordar elementos de las aventuras y explorar detalles del mundo de Unicornia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, las ilustraciones de Diana Vicedo acompañan la información sobre el mundo de Unicornia. Sus 192 páginas reúnen contenidos de consulta, curiosidades y actividades, por lo que no requieren una lectura seguida. El formato de enciclopedia permite volver a los apartados que más interesen.",
+      "evidencias": [
+        "edad_recomendada",
+        "otros_papeles",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magicornia 5 - El libro extraordinario (Universo Unicornia) comparte Universo Unicornia y autora con la enciclopedia ilustrada. Ana Punset pasa de la enciclopedia ilustrada a un episodio numerado, Magicornia 5 - El libro extraordinario (Universo Unicornia).",
+      "texto": "Unicornia - El libro de recetas mágicas también amplía el universo de Ana Punset mediante actividades, pero se centra en preparar platos en familia. Rescatadoras de Unicornios 1 - Viaje al país de las sirenas desarrolla una aventura con sus personajes. Esta enciclopedia reúne información y juegos en lugar de seguir una misión concreta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387809546"
+        "isbn-9791387973025",
+        "isbn-9788419501295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef9ee31c5da87beb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9c5cb4fe7ee5755a",
+  "origen": "copilot-web"
 }

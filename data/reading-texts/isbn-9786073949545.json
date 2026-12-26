@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una supervivencia en una isla desierta vertebra esta aventura firmada por Mikecrack El Trollino Y Timba Vk, con edición bilingüe en el título y 176 páginas. La trama gira en torno a un naufragio de tono ligero pensado para lectores de tramas rápidas. Encaja con quien busque un relato breve de aventuras sin desarrollos extensos.",
+      "texto": "De 9 a 12 años, Los Compas interesa a lectores de aventuras humorísticas con amigos enfrentados a situaciones extremas. Mike, Timba y Trolli terminan aislados en una isla después de un accidente marítimo. Los tiburones y la incertidumbre del rescate convierten sus vacaciones en una prueba de supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato recogido para esta edición de Editorial Planeta, con 176 páginas en castellano. La ficha indica publicación prevista para el 26 de enero de 2027 bajo el sello Editorial Planeta.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 9 y los 12 años, Los Compas: ¡Al abordaje! desarrolla una aventura de naufragio a lo largo de 176 páginas. La historia comienza durante una excursión veraniega en barco por las islas de Tropicubo. El accidente contra unas rocas y la llegada a una isla desierta sostienen una narración de supervivencia con humor.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Compas se convierten en bebés también utiliza situaciones extraordinarias para explorar la amistad del grupo, aunque recupera sus orígenes. Los Compas: ¡Al abordaje! los sitúa ante un peligro inmediato: un naufragio cerca de Tropicubo. La convivencia en una isla desierta sustituye el recuerdo de su pasado por la necesidad de colaborar para sobrevivir.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427054820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d66da6424033ae14",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "30f9d21fd6856fc0",
+  "origen": "copilot-web"
 }

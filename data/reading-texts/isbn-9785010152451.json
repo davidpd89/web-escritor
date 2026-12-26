@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "N. Svetlishin reúne a destacados jefes militares de la Gran Guerra Patria de 1941-1945 en 588 páginas. Editorial Progreso lo incluye en biografías y memorias, con una introducción crítica.",
+      "texto": "Las trayectorias de los mandos del Ejército Rojo interesan a lectores de biografía militar e historia soviética. N. Svetlishin reúne dieciocho semblanzas de generales y mariscales, entre ellos Zhúkov, Kóniev y Rokossovski. Los perfiles relacionan sus orígenes con las decisiones tomadas en Stalingrado, Kursk y otras campañas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Destacados jefes militares recupera la publicación de Moscú de 1985 con traducción de Vidiella. Dmitry Chasovennikov incorpora una introducción crítica que contextualiza las semblanzas de Svetlishin. Se conserva también el texto introductorio del general Ivanov y los retratos de los dieciocho mandos soviéticos examinados.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cherniajovski: Relato sobre el estratega. Con una introducción crítica se centra en un solo estratega, frente a los varios jefes de N. Svetlishin. El joven Marx: Con una introducción crítica abandona el ámbito militar por Marx.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las campañas de Stalingrado, Kursk y Bielorrusia sirven para examinar las decisiones de dieciocho responsables militares soviéticos. N. Svetlishin reconstruye sus trayectorias desde los primeros destinos hasta el mando de grandes frentes. Los retratos combinan evolución profesional y participación en operaciones decisivas de la guerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cherniajovski y Destacados jefes militares reconstruyen trayectorias de comandantes del Ejército Rojo. Sharípov sigue la carrera individual de Cherniajovski, mientras Svetlishin reúne dieciocho semblanzas. El segundo relaciona los ascensos militares con decisiones tomadas durante las campañas de Stalingrado y Kursk.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9785010152246",
-        "isbn-9785010151942"
+        "isbn-9785010152246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df1b8a1e821e02c9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "02cb18fabff83ea5",
+  "origen": "copilot-web"
 }

@@ -1,38 +1,28 @@
 {
   "id": "isbn-9791399297508",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aberración, de Santiago López de Hoyos, encaja con lectores que buscan un cruce entre misterio y ciencia ficción en 162 páginas. La ficha de Ápeiron Ediciones sitúa el título dentro de esas dos líneas temáticas sin detallar un rango de edad concreto.",
+      "texto": "Los aficionados a la ficción especulativa sobre sociedades amenazadas pueden encontrar aquí un conflicto centrado en el poder. La aparición de un ser dotado de capacidades superiores, originado por las decisiones de una élite temerosa, introduce una amenaza adicional en un mundo próximo al colapso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge Aberración únicamente en tapa blanda, con 162 páginas publicadas por Ápeiron Ediciones. Es la edición de referencia del ISBN 9791399297508, con fecha de 2026-10-15.",
+      "modulo": "encaje_documentado",
+      "texto": "La fragilidad del mundo narrado constituye el punto de partida de un conflicto provocado por quienes ocupan posiciones privilegiadas. Sus decisiones originan una criatura cuyas facultades alteran el equilibrio existente, vinculando la amenaza colectiva con las consecuencias del ejercicio del poder.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gijón 2085: 47, de Rubén González Tuero, Aberración comparte el cruce de ciencia ficción y misterio, aunque la obra de Santiago López de Hoyos tiene 162 páginas. También se aproxima a Blackout Europa, de José María Palazón Molina, por el terreno especulativo que reúne el catálogo.",
+      "texto": "Gijón 2085: 47 y Blackout Europa son otras opciones de lectura. El rasgo particular de Aberración es el origen de su amenaza: las decisiones arriesgadas de una élite dominada por el miedo dan lugar a un ser cuyas capacidades superan las de los demás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419964373",
@@ -42,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f579808f12a0c771",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d4bc243f9f7a9a0a",
+  "origen": "chatgpt-web"
 }

@@ -4,50 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieren leer a Rainer Maria Rilke en edición bilingüe alemán-español. Quien busque narrativa o una lectura sin textos en alemán encontrará aquí un planteamiento distinto.",
+      "texto": "Interesados en Orfeo, Eurídice y ménades dentro de poesía moderna hallarán sonetos compuestos en febrero de 1923. Doscientas cuarenta y ocho páginas cierran ciclo iniciado diez años atrás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Aceptación radical de finitud y condición efímera en elegías se desplaza hacia Orfeo como dios de poesía y nuevo credo vital. Cantor que bajó a infiernos por Eurídice y fue despedazado por ménades metaforiza reinserción en naturaleza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Lumen reúne los Sonetos a Orfeo de Rainer Maria Rilke en versión bilingüe alemán-español, de modo que el texto original y la traducción conviven en el mismo volumen. El título anuncia además poemas y cartas inéditos, un contenido que la distingue de una edición solo con los sonetos. Son 248 páginas en tapa blanda, publicadas en 2026.",
+      "texto": "Bilingüe alemán-español en centenario de Rilke, con traducción nueva de Adan Kovacsics y Andreu Jaume en 248 páginas. Cartas de época, poemas esbozados o descartados y fragmentos de Ovidio amplían material complementario.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 248 páginas para leer y consultar el texto bilingüe en papel. Ese formato facilita subrayar y volver a los poemas y cartas sin depender de una pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Elegías de Duino (CLASICOS DE LA LITERATURA), también de Rainer Maria Rilke, pero esta edición añade el texto bilingüe alemán-español y material inédito. Cartas a un joven poeta (Ed. Centenario) (Ilustrados) comparte autoría y se centra en cartas, mientras aquí el eje son los sonetos.",
+      "texto": "Elegías de Duino se ofrece bilingüe con ensayo previo, comentarios analíticos y notas de Juan Barja. Cartas a un joven poeta cambia soneto por consejo epistolar a Franz Xaver Kappus entre 1903 y 1908.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387521479",
-        "isbn-9791387922498"
+        "isbn-9788417951627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "874bef9d8fe689bb",
+  "encargo": 2,
+  "fuente_hash": "d24156d24dd83643",
   "origen": "meta-web"
 }

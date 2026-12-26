@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes consultan comentarios bíblicos con apoyo tipográfico encuentran en Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print una obra de consulta extensa. José María de Rus Martínez figura al frente de esta edición de Clie pensada para estudio sostenido.",
+      "texto": "Pastores, maestros y grupos de estudio bíblico usarán texto Reina-Valera Revisada con 17.515 notas. Esta presentación Leathersoft con índice suma mapas, concordancia amplia e introducciones a cada libro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Revisión ampliada con 2.000 notas nuevas, 3.000 revisadas y un 15 % más de contenido que la anterior de Editorial CLIE. Palabras de Jesús en rojo y tipografía Comfort Print distinguen el uso diario.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El estudio bíblico con apoyo visual a dos colores vertebra Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print. Incorpora índice en el propio título para localizar pasajes y notas sin recorrer a ciegas sus 2240 páginas.",
+      "texto": "Comprender, enseñar y aplicar las Escrituras guía notas temáticas, bosquejos e introducciones. Aportaciones de 416 colaboradores conviven con el comentario asociado a Matthew Henry.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dos mil doscientas cuarenta páginas figuran en la tapa blanda de Clie para esta referencia Leathersoft con interior a dos colores y Comfort Print. Es la única opción listada en esta ficha, sin variante Kindle ni audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de Juan comenta un conjunto concreto para liturgia y lectura personal o grupal; esta Biblia abarca todo el texto con aparato de estudio. La variante con índice e interior a dos colores comparte contenido y cambia presentación.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788422022589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "350fbc8ce259c712",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a78e8b574e696921",
+  "origen": "meta-web"
 }

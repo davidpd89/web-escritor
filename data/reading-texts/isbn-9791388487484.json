@@ -4,47 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bug ego vol. 04, firmado por One Kiyoko y SHITARA, encaja con lectores de cómic que buscan humor y fantasía en un volumen breve. Con 200 páginas publicadas por Editorial Ivrea el 2026-10-22, el título indica que es una cuarta entrega dentro de su numeración.",
+      "texto": "El vol. 04 sigue a Hitsujiya y Kokudo para lectores de manga de instituto con misterio. Kokudo guarda un cuaderno de hacks que alteran la realidad y otros también saben usarlos sin reparos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dos cientos páginas en encuadernación bunko componen la edición de Editorial Ivrea para Bug ego vol. 04. El catálogo registra únicamente tapa blanda, con ISBN 9791388487484 y publicación fechada el 2026-10-22.",
+      "modulo": "encaje_documentado",
+      "texto": "Un buenazo recién llegado intenta ayudar a socializar a un compañero rarito y solitario. Los trucos empiezan como tonterías inofensivas y pronto traen consecuencias chungas, en comedia con toque de misterio.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Konosuba 11, de Masahito Watari, donde el protagonista es un hikikomori aficionado al manga y los videojuegos, Bug ego vol. 04 llega en formato bunko de Editorial Ivrea con One Kiyoko y SHITARA. En comparación con Iruma-Kun, En el Instituto Demoniaco 19, de Osamu Nishi, este volumen centra su ficha en el tramo de 200 páginas en castellano.",
+      "texto": "Iruma-Kun, en el Instituto Demoniaco 19 lleva a Iruma al infierno tras venderlo sus padres a un demonio. Bug ego se queda en un instituto corriente donde un cuaderno provoca fenómenos raros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388487972",
         "isbn-9791388450389"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f794bf5dbe20212a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e6335c018bfe7a6d",
+  "origen": "meta-web"
 }

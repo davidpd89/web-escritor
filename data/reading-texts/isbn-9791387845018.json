@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La librera que odiaba la Navidad combina librería y Navidad en el título de Lauren Izquierdo. Suma de Letras lo incluye en narrativa contemporánea y romance, con fecha editorial del 2026-10-08. La novela suma 320 páginas.",
+      "texto": "Lectoras de romcom navideña que se sienten Grinch siguen a Cata, dueña de un book café en Chamberí que odia diciembre. Un working nomad caótico y un ahijado de villancicos alteran su plan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cata regenta un book café en Chamberí y detesta diciembre porque le trae recuerdos que prefiere olvidar, mientras su ahijado insiste con villancicos. Familia disfuncional, clientes extravagantes y fingir que todo va bien aprietan por un lado; un working nomad caótico e imprevisible, por otro. La romcom de 320 páginas juega a que enamorarse de papá Noel no entraba en sus planes.",
+      "evidencias": [
         "sinopsis_editorial",
-        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La librera que odiaba la Navidad, de Lauren Izquierdo, consta con Suma de Letras en tapa blanda y en Kindle. Son 320 páginas en castellano, con fecha editorial del 2026-10-08. El ISBN 9791387845018 no registra audiolibro, así que las opciones son impresa o Kindle.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Noches blancas: Tres historias de amor inolvidables, de John Green, Lauren Myracle y Maureen Johnson, reparte el amor en tres historias frente a la librera de Lauren Izquierdo. Cherry Baby, de Rainbow Rowell, presenta su título en inglés.",
+      "texto": "Hasta que el calendario nos separe propone veinticuatro planes para volver a creer en la magia navideña. La librera que odiaba la Navidad parte en cambio del rechazo a diciembre en un book café de Chamberí.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415594772",
-        "isbn-9788491299837"
+        "isbn-9788408327431"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "162dd8bb951d686c",
+  "encargo": 2,
+  "fuente_hash": "f519f0df31808e1a",
   "origen": "meta-web"
 }

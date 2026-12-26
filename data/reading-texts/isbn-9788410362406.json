@@ -4,56 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una aventura pirata de Spidey y su superequipo ocupa este Pequecuentos de Marvel para público infantil. Libros Disney lo edita en libro de cartón de 28 páginas, con ISBN 9788410362406 y fecha 2026-07-08. Su formato breve lo diferencia de cuentos más extensos del mismo equipo.",
+      "texto": "Conviene a peques desde los 3 años que empiezan su primera colección Marvel en cartón. El formato pequeño y colorido presenta una aventura pirata de Spidey y su superequipo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Pequecuentos indica lectura breve y seguida de la aventura pirata en 28 páginas de cartón. No anuncia solapas, sonidos ni figuritas: el uso es leer el cuento de Spidey y su superequipo.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "28 páginas de cartón de Libros Disney, con ISBN 9788410362406 y fecha 2026-07-08, se catalogan en tapa dura. Es la única presentación para Spidey y su superequipo. Aventura pirata. Pequecuentos. No figuran Kindle ni audiolibro entre las opciones de compra.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Misión contra Rhino: Cuento pone a Rhino en el título frente a esta aventura pirata. Spidey y su superequipo. Aventura pirata. Pequecuentos se distingue por el cartón y sus 28 páginas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se maneja como libro de cartón pequeño, para pasar páginas con poca destreza y llevarlo encima. Sus 172 g y tamaño reducido favorecen repetir la aventura pirata sin ayuda constante.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 3 años, 28 páginas en tapa dura de cartón colorido encajan en manos pequeñas. Pesa 172 g, así que funciona como Pequecuentos de bolso frente a álbumes grandes de actividades.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spidey y su superequipo. Mi libro para llevar también presume portabilidad, sin concretar piratas. Los Vengadores. La hora del Doctor Doom: Cuento cambia cartón pequeño por enfrentamiento con un villano nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410362499"
+        "isbn-9788410362604",
+        "isbn-9788410362666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e77238cac2cb071",
+  "encargo": 2,
+  "fuente_hash": "c7a8eced8a3a1763",
   "origen": "meta-web"
 }

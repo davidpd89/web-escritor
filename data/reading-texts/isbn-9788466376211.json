@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en una novela breve de M.C. Beaton; el título lo identifica como el n.º 1 de Agatha Raisin. Quien prefiera historias largas o empezar por una entrega avanzada encontrará aquí una lectura de 256 páginas y el arranque de la serie.",
+      "texto": "El primer libro de Agatha Raisin se recomienda a lectores que quieren comenzar una serie de misterio rural con humor británico. La protagonista abandona Londres para jubilarse en los Cotswolds, pero termina implicada en una muerte durante un concurso de cocina. Su intento de integrarse en el pueblo se convierte en una investigación criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para llevar sus 256 páginas en el bolso y prestarla después. En Kindle, Agatha Raisin y la quiche letal (Agatha Raisin 1) (Best Seller | Ficción) se lee en el móvil sin cargar el ejemplar de Penguin Bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Agatha Raisin busca reconocimiento entre sus nuevos vecinos mediante un concurso gastronómico, aunque presenta una quiche comprada como si fuera propia. La muerte de uno de los jueces la obliga a admitir el engaño y a investigar lo ocurrido. El misterio utiliza su necesidad de aceptación y su carácter competitivo para desarrollar una pesquisa entre habitantes del pueblo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Agatha Raisin y el veterinario cruel (Agatha Raisin 2) (Best Seller | Ficción), también de M.C. Beaton, porque continúa la misma serie. La diferencia está en el orden: este título abre la secuencia y aquel ocupa el siguiente lugar indicado en su título.",
+      "texto": "Agatha Raisin y el veterinario cruel continúa la serie con una muerte sospechosa relacionada con una inyección y una investigación compartida entre vecinos. Cómo matar a una chismosa también sitúa un asesinato en una comunidad rural británica, pero el conflicto nace de los secretos difundidos por la víctima. La quiche letal presenta el primer caso de Agatha, cuyo intento de integrarse en el pueblo termina implicándola en una investigación criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466375474"
+        "isbn-9788466375474",
+        "isbn-9788419722300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04dff1b11129bd6c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2fe845a78d1499ad",
+  "origen": "copilot-web"
 }

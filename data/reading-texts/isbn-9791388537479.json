@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Belén, Carlitos y dos gatos persiguen a la Reina Ignorancia, que hace desaparecer historias de grandes científicas. María Núñez Gualda lleva el rescate por océanos, laberintos y la Luna en 130 páginas.",
+      "texto": "De 10 a 16 años, encaja con lectores de aventuras que prefieren rescates ligados a inventos y descubrimientos antes que duelos clásicos. María Núñez Gualda envía a Belén, Carlitos y dos gatos desde océanos hasta la Luna.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado de 10 a 16 años, suma 130 páginas en rústica ligera de 160 g, editado el 14 de diciembre de 2026 con ilustraciones de Livia De Simone. Su metraje agrupa las distintas etapas de búsqueda en un volumen de bolsillo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ellah y la lluvia infinita: 0 (Suricatos 08.0) busca el lugar de un hada en el mundo mágico. Niñas curiosas contra la Reina Ignorancia: 0 (Suricatos 08.0) comparte colección y cambia el objetivo: rescatar científicas y referentes STEM.",
+      "texto": "Se acerca a Metty Jones y la brújula sombría por el viaje fantástico de iniciación, pero aquí el motor es recuperar trayectorias científicas borradas. A diferencia de Anna Kadabra. Estuche Aventuras legendarias 1 y 2, orienta el humor hacia laberintos y divulgación STEM.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388436147"
+        "isbn-9788414360224",
+        "isbn-9788408295518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e24578cd75377f77",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c45d089f19f3f0aa",
+  "origen": "gemini-web"
 }

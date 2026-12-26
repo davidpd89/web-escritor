@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angelina Delgado Librero combina poesía e ilustración infantil en Llegará mi voz a tu planeta (ILUSTRADOS). La voz que busca llegar a un planeta marca el asunto central para quien lea poesía infantil en castellano. La etiqueta ILUSTRADOS señala además que la imagen forma parte de la propuesta.",
+      "texto": "Interesa a niños desde 9 años que leen poesía ilustrada con planetas y robots. Angelina Delgado Librero da voz a una niña de diez años con amigos en la luna y hermana en otra galaxia. Quim Torres ilustra semillas, teletransporte y especies extinguidas que vuelven.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "titulo",
-        "idioma"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9788410016637 identifica la edición del 2026-10-26 de A Buen Paso Editorial. Reúne 60 páginas en castellano y tapa blanda dentro de ILUSTRADOS, sin Kindle ni audiolibro disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 9 años y 60 páginas en tapa blanda forman un poemario bitácora ilustrado por Quim Torres. Hermana en otra galaxia, semillas, teletransporte y especies extinguidas que vuelven llenan el futuro. La ventana sirve para adivinar humanos y robots.",
       "evidencias": [
-        "isbn13",
-        "fecha_publicacion",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El baile diminuto mira poéticamente el mundo de los insectos con María José Ferrada. Llegará mi voz a tu planeta mira cielos, luna y mensajes interplanetarios desde una habitación. Cuarto de juguetes pregunta qué secretos guarda una puerta cerrada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418488849",
+        "isbn-9788413432984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a0a73469d8bef45",
+  "encargo": 2,
+  "fuente_hash": "d8f8190443098ca8",
   "origen": "meta-web"
 }

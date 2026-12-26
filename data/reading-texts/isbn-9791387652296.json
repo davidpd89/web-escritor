@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "392 páginas dan a Diferente (edición limitada · Verano) (Campaña | Ahora por menos), de Eloy Moreno, una extensión amplia dentro de la narrativa juvenil. Su lectura pide más recorrido que un título juvenil breve.",
+      "texto": "Diferente interesa a lectores juveniles que disfrutan de historias con enigmas y preguntas sobre lo que se considera normal. Eloy Moreno utiliza una trama de sorpresas para explorar la diferencia y los valores sociales asociados a ella. La novela combina el misterio argumental con una reflexión sobre la manera de percibir a otras personas.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La diferencia y la normalidad constituyen los dos conceptos alrededor de los que gira Diferente. Eloy Moreno los introduce mediante una narración construida con enigmas y revelaciones, de modo que las preguntas sociales forman parte del desarrollo del misterio. El interés reside tanto en comprender lo ocurrido como en revisar las ideas sobre aquello que se aparta de lo habitual.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo firma esta versión como libro de bolsillo dentro de Campaña | Ahora por menos. El título añade edición limitada · Verano y la fecha es 2026-05-06.",
+      "texto": "La edición limitada Verano de Diferente presenta la novela en formato de bolsillo dentro del catálogo de Penguin Bolsillo. Reúne 392 páginas y conserva el planteamiento de misterio relacionado con la diferencia y la normalidad. La denominación distingue esta tirada comercial, cuya presentación es en tapa blanda.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "titulo",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Redes (Invisible 2) (edición especial) se identifica en el título como segunda parte de Invisible, mientras Diferente (edición limitada · Verano) (Campaña | Ahora por menos) no muestra numeración de serie. Invisible comparte autor, Eloy Moreno, pero no la mención a edición limitada.",
+      "texto": "Diferente comparte con Redes el interés por las presiones sociales que condicionan la percepción de uno mismo. Diferente plantea preguntas sobre la normalidad mediante una historia de enigmas. Redes desarrolla ese conflicto desde la experiencia de una adolescente que compara su vida con las imágenes idealizadas de los influencers.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416588435",
-        "isbn-9788419514486"
+        "isbn-9788419514882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5552ee8d30925d18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20d730f48cf174f7",
+  "origen": "copilot-web"
 }

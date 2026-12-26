@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otra vida (ZONA DE FICCIONES), de Gustavo Dessal, se incluye en narrativa contemporánea. Interzona lo publica en castellano con fecha 2026-11-09, dentro de ZONA DE FICCIONES. El título sitúa una otra vida como eje de la ficción, sin presentarla como parte de una serie numerada.",
+      "texto": "Para lectores de thriller con humor negro entre despachos madrileños y selva brasileña. Gustavo Dessal cruza a Ramón Cárdenas, ingeniero inseguro, con Laurence Guillaume, ejecutiva francesa solitaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Encargo corporativo rutinario salta a intriga internacional con persecuciones y lealtades caras. Madre sobreprotectora, ambición moderna y deseo de romper pasado empujan a buscar otra existencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "264 páginas tiene Otra vida (ZONA DE FICCIONES), de Gustavo Dessal, en tapa blanda, con ISBN 9789877901528. Interzona lo publica en castellano con fecha 2026-11-09. La única presentación recogida es ese volumen impreso, sin Kindle ni audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "La cena secreta comparte thriller internacional, presentado entre Hitchcock y Tarantino por Raphael Montes. Otra vida mezcla en cambio encargo en Madrid, selva brasileña y humor negro de Gustavo Dessal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388137105"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1456959084edcdac",
+  "encargo": 2,
+  "fuente_hash": "78f7ba3e0ea0bccc",
   "origen": "meta-web"
 }

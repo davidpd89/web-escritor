@@ -4,39 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de Humor y de Economía y empresa desde una mirada satírica y quiere un clásico breve de Honoré de Balzac. No encaja con quien espera un manual actual de finanzas, porque El arte de pagar sus deudas sin gastar un céntimo: en diez lecciones o Manual de derecho comercial: 22 (Literatura Universal) tiene 164 páginas y plantea el tema en clave literaria.",
+      "texto": "La sátira de las deudas y los negocios interesa a lectores de humor literario y obras poco conocidas de Balzac. Este falso manual comercial apareció anónimamente en 1827 y se atribuye a una colaboración con E. M. de Saint-Hilaire. Su interés reside en la ironía sobre las obligaciones económicas, no en ofrecer soluciones financieras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 164 páginas de El arte de pagar sus deudas sin gastar un céntimo: en diez lecciones o Manual de derecho comercial: 22 (Literatura Universal) caben en cualquier bolso y se prestan bien para lectura fragmentada por lecciones. Al figurar solo Tapa blanda, es la edición para anotar y regalar.",
+      "modulo": "encaje_documentado",
+      "texto": "La obra adopta la apariencia de un manual para resolver deudas sin desembolsar dinero. Su planteamiento convierte una cuestión comercial en una broma literaria sobre las dificultades económicas. Publicada en la imprenta de Balzac, pertenece a su producción juvenil y se presenta como una pieza satírica, no como un tratado jurídico práctico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede poner junto a La obra maestra desconocida: 2 (Libros singulares), de Honoré de Balzac, que comparte autor y formato breve pero se centra en arte y no en deudas. Frente a Gym (Panorama de narrativas), de Verena Kessler, que es sátira contemporánea sobre superación personal, este título mantiene humor decimonónico ligado al comercio.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387624538",
-        "isbn-9788433951991"
+        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: no nombra ningún título de afines_catalogo",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "b2a16d7ca91a8efd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d03f263514199e6e",
+  "origen": "copilot-web"
 }

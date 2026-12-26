@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores en etapa de iniciación encuentran en este volumen bilingüe español-inglés de Bernat Cussó un apoyo para familiarizarse con ambos idiomas. El título lo identifica como el n.º 5 dentro de una serie graduada de nivel 2. Conviene a hogares o aulas que trabajan vocabulario básico con textos cortos.",
+      "texto": "De 5 a 7 años, sirve a peques que practican lectura inicial en español e inglés con un apoyo narrativo sencillo. Bernat Cussó firma el quinto título de una serie escalonada pensada para ganar soltura en ambos idiomas.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial el Pirata publica esta edición en tapa blanda de 24 páginas en castellano, con fecha de 21 de septiembre de 2027. No se contemplan formatos Kindle ni audiolibro en la ficha. Su brevedad responde al tramo inicial de lectura bilingüe.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 24 páginas en tapa blanda, encaja en el tramo de 5 a 7 años como lectura corta de refuerzo. Editorial el Pirata plantea un avance gradual de dificultad, adecuado para sesiones breves en casa o en aula bilingüe.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trompa Larga / Long Trunk pertenece al mismo itinerario bilingüe pero en un peldaño superior de la colección. Valiente / Brave sitúan el inicio en un nivel más temprano, frente al tramo intermedio de este león en la sabana.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948641",
+        "isbn-9791387948573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c65b9d167b096cb",
+  "fuente_hash": "3276b9997a091d23",
   "origen": "gemini-web"
 }

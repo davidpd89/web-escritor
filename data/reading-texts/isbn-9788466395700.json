@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia del quidditch centra una lectura infantil destinada a conocer el funcionamiento y las particularidades del deporte mágico. Entre los asuntos tratados figuran el origen de la snitch dorada, el movimiento de las bludgers y la simbología del uniforme de los Wigtown Wanderers.",
+      "texto": "Niños desde 9 años fans del quidditch consultan el ejemplar de la biblioteca de Hogwarts. Responde de dónde viene la snitch dorada, cómo viven las bludgers y por qué un cuchillo marca a los Wigtown Wanderers.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen de Penguin Bolsillo consta de 144 páginas y reproduce ficticiamente un ejemplar de la biblioteca del Colegio Hogwarts. Su presentación convierte el libro en una pieza del propio universo narrativo, concebida como material de consulta para sus estudiantes aficionados al quidditch.",
+      "texto": "Penguin Bolsillo presenta una edición limitada en libro de bolsillo, copia del ejemplar de Hogwarts. La traducción es de Alicia Dellepiane Rawson y los beneficios van a Comic Relief.",
       "evidencias": [
-        "editorial",
         "edicion",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 9 años encajan con 144 páginas de consulta sobre snitch, bludgers y equipos. El bolsillo refuerza ese uso de manual breve para volver a datos como los tres segundos y medio de Roderick Plumpton en 1921.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte la estructura de libro de consulta sobre el mundo mágico, aunque estudia criaturas en lugar de competiciones deportivas. Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter) amplía ese universo mediante relatos tradicionales de los magos.",
+      "texto": "Biblioteca Hogwarts reúne Animales fantásticos y dónde encontrarlos, Quidditch a través de los tiempos y Los cuentos de Beedle el bardo en estuche. Harry Potter y el prisionero de Azkaban es novela ilustrada por Xavier Bonet, no manual deportivo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395687",
-        "isbn-9788466395694"
+        "isbn-9788419275820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f011f8223647d062",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "463213afb355aa3c",
+  "origen": "meta-web"
 }

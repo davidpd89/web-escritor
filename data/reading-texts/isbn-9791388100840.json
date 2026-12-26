@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica la entrega de Gokurakugai de Yuto Sano como el n.º 01 de la serie. Se trata de un manga shonen de fantasía clasificado como lectura juvenil. Esta presentación incorpora un llavero como complemento del volumen.",
+      "texto": "El primer volumen de Gokurakugai introduce una serie shōnen para lectores desde los 12 años interesados en acción sobrenatural e investigaciones urbanas. Tao y Alma trabajan resolviendo encargos en una ciudad dominada por el crimen y criaturas que atacan a las personas. El caso de una desaparición permite conocer su actividad y las amenazas del escenario.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 176 páginas del volumen inicial de Gokurakugai, de Yuto Sano, se presentan en tapa blanda. Planeta Cómic publica esta versión en castellano con el llavero anunciado en el título. La fecha de publicación editorial es 2026-07-01.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 12 años y el contenido incluye delincuencia, desapariciones y monstruos que se alimentan de seres humanos. Los enfrentamientos forman parte del trabajo de Tao y Alma en una ciudad donde las autoridades no mantienen el orden. El peligro físico y la violencia sobrenatural son elementos constantes de la premisa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gokurakugai presenta una estructura inicial basada en encargos: Tao y Alma aceptan problemas ajenos a cambio de una remuneración. La búsqueda de un joven desaparecido conduce a criaturas violentas y revela la dimensión sobrenatural de la ciudad. La combinación de investigación, combate y marginalidad urbana establece el funcionamiento de la serie.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gokurakugai nº 06: 6 (Manga Shonen) pertenece a la misma serie de Yuto Sano que el volumen inicial acompañado de un llavero. El título de la primera obra citada la identifica como el n.º 6 y presenta a Alma ante las consecuencias de una batalla que ha dejado inconsciente a Nei. La entrega inicial se distingue por el complemento incluido en su presentación.",
+      "texto": "Gokurakugai nº 06 desarrolla conflictos posteriores relacionados con la venganza y los recuerdos traumáticos de Nei, mientras este primer tomo presenta el trabajo de Tao y Alma. After God 7 comparte un entorno amenazado por fuerzas superiores a los humanos, pero sitúa la supervivencia en un Tokio apocalíptico. Gokurakugai utiliza una ciudad criminal y casos de desaparición como punto de partida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388102134"
+        "isbn-9791388102134",
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f78cba8534d99a50",
+  "encargo": 2,
+  "fuente_hash": "0408da58530aab7b",
   "origen": "copilot-web"
 }

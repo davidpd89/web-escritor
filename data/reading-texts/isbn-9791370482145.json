@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a aficionados al manga y al anime con interés específico en Death Note. Su carácter de volumen temático de una colección encaja menos con lectores que buscan una novela independiente ajena a la cultura del manganime.",
+      "texto": "El enfrentamiento intelectual entre Light Yagami y L centra este estudio para aficionados al thriller psicológico japonés. Sus páginas examinan la construcción de los personajes, las decisiones morales que condicionan sus enfrentamientos y la repercusión cultural de Death Note.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 144 páginas en una encuadernación rígida. Este formato facilita la conservación del ejemplar como parte de una colección física y su consulta en sucesivas ocasiones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La posibilidad de ejercer un poder absoluto sobre otras personas sirve para estudiar la relación entre justicia, responsabilidad y ambición. El análisis presta atención al deterioro de los ideales de los personajes y a los mecanismos narrativos que sostienen la tensión de sus enfrentamientos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección Mundo Manganime: Studio Ghibli comparte el formato de estudio cultural dedicado a creaciones japonesas. El volumen sobre Death Note delimita su análisis a una serie concreta y examina cómo un enfrentamiento psicológico permite plantear preguntas sobre la justicia y los límites morales del poder.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791370482152",
+        "isbn-9791370482138",
+        "isbn-9791370078188",
+        "isbn-9791370078171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f135d94cfb33342",
+  "encargo": 2,
+  "fuente_hash": "28d257d6ad834ae9",
   "origen": "chatgpt-web"
 }

@@ -1,31 +1,38 @@
 {
   "id": "isbn-9791387713201",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pregunta por la identidad personal aparece en el propio título de Yo. ¿Quién?: 9, de Jorge Burón. Su clasificación como ensayo sitúa la obra en el terreno de la reflexión, mientras que el título lo identifica como el n.º 9.",
+      "texto": "Yo. ¿Quién? interesa a lectores de ensayo filosófico y literario sobre la identidad y sus formas de representación. Jorge Burón organiza la reflexión mediante aforismos que conectan mitología, arte y escritura autobiográfica. Narciso, Valéry, Sontag y Las Meninas sirven para examinar las relaciones entre conciencia personal y ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La pregunta por quién habla cuando alguien dice «yo» articula un recorrido por distintas representaciones de la identidad. Jorge Burón examina el reflejo de Narciso, los diarios de Sontag y la autoficción como formas de construir una presencia personal. Los aforismos permiten relacionar referencias distantes sin imponer una explicación única del sujeto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "América Latina moderna?: Globalización e identidad comparte con Yo. ¿Quién?: 9 el interés por la identidad formulado desde una pregunta. La obra de Jorge Larraín sitúa esa cuestión en América Latina y la relaciona con la globalización, mientras que el título de Jorge Burón plantea directamente la pregunta por el yo.",
+      "texto": "Dame veneno que quiero vivir y Yo. ¿Quién? comparten la reflexión sobre cómo se construye la imagen personal. Leticia Sala Bufill examina la presión estética, el envejecimiento y los cuidados corporales; Jorge Burón estudia el yo mediante mitos, espejos y textos literarios. El primero parte de prácticas sociales contemporáneas y el segundo de representaciones culturales de distintas épocas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560002501"
+        "isbn-9788433949615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33587e62313a77eb",
+  "encargo": 2,
+  "fuente_hash": "f156d1e5dd56c07b",
   "origen": "copilot-web"
 }

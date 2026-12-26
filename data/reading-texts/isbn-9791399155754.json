@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 y encaja con quien quiere empezar por el texto original de L. Frank Baum, con 306 páginas de recorrido por Oz. No encaja con quien busca una reescritura moderna o una edición centrada solo en imágenes, porque mantiene la autoría de L. Frank Baum y el relato de partida.",
+      "texto": "El comienzo de la saga de Oz interesa a lectores que quieren conocer sus novelas originales y continuar más allá de la primera aventura. Este volumen reúne El Maravilloso Mago de Oz y Dorothy y el Mago en Oz, publicadas en 1900 y 1908. La segunda llevaba tiempo descatalogada en España, por lo que la recopilación permite recuperar ambas etapas del universo creado por Baum.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece en tapa blanda dentro de los formatos disponibles, con 306 páginas. Esa presentación de El Mago de Oz: 1 (Desafiando a Oz) aguanta bien la lectura continuada y cabe en mochila sin ocupar como un cartoné.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos novelas permiten seguir el desarrollo inicial del universo de Oz desde su primera publicación. El Maravilloso Mago de Oz establece el punto de partida de la saga, mientras Dorothy y el Mago en Oz amplía sus historias. La recopilación también sitúa estos relatos dentro de una tradición de reinterpretaciones culturales y lecturas queer.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El Mago de Oz (edición especial conmemorativa) (Ediciones Conmemorativas), de L. Frank Baum, comparte autoría y texto base, pero El Mago de Oz: 1 (Desafiando a Oz) se presenta como arranque numerado de Desafiando a Oz. Frente a El mago de Oz: Escenas pop up en 3D (Cuentos y ficción), de L. Frank Baum, que prioriza el despliegue visual en 3D, esta edición de Kabo&bero Ediciones mantiene la lectura corrida en tapa blanda de 306 páginas.",
+      "texto": "El maravilloso Mago de Oz ofrece por separado la aventura inicial de Dorothy, mientras El Mago de Oz reúne esa novela con Dorothy y el Mago en Oz. La diferencia está en la continuidad: este volumen incorpora una segunda historia de la saga. El mago de Oz presenta el clásico mediante escenas tridimensionales, con mayor atención a la experiencia visual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491056928",
-        "isbn-9788428575096"
+        "isbn-9788428575096",
+        "isbn-9791387722449",
+        "isbn-9788491056928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b67886d3a048e48",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e459d6075d1dfbaf",
+  "origen": "copilot-web"
 }

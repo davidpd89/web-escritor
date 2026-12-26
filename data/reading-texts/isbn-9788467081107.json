@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Real Academia Española reúne términos jurídicos en un glosario panhispánico de 216 páginas. Quien necesita consultar vocabulario jurídico con alcance panhispánico tiene aquí esa obra de referencia.",
+      "texto": "Los términos jurídicos explicados en lenguaje claro son el objeto de este glosario de la Real Academia Española. Se dirige a ciudadanos que necesitan comprender documentos legales y a profesionales interesados en una comunicación jurídica accesible. Parte del Diccionario panhispánico del español jurídico, revisado para facilitar la comprensión de sus definiciones.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Espasa publica Glosario panhispánico de términos jurídicos (NUEVAS OBRAS REAL ACADEMIA) en tapa blanda y en Kindle. El impreso suma 216 páginas frente a la consulta digital.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La comprensión del vocabulario legal constituye el eje del Glosario panhispánico de términos jurídicos. Un equipo de especialistas en Derecho, comunicación y lexicografía revisa definiciones procedentes de una obra académica anterior. El proyecto se integra en la Red Panhispánica de Lenguaje Claro y Accesible y busca reducir las dificultades de interpretación de los textos jurídicos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario de la lengua española comparte el carácter académico y la función de consulta, pero abarca el vocabulario general del idioma. Glosario panhispánico de términos jurídicos se limita al lenguaje legal y reformula sus explicaciones para hacerlas más comprensibles. Su utilidad se concentra en interpretar conceptos jurídicos sin depender de conocimientos técnicos previos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467083965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0257adc5c16c440d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f39ed9aa4d23d34c",
+  "origen": "copilot-web"
 }

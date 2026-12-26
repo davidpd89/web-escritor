@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gabriel Ventura reúne en Apuntes Para Un Incendio de Los Ojos una obra de poesía de 128 páginas. La brevedad y el título, construido con la imagen del incendio de los ojos, definen su propuesta frente a un libro narrativo.",
+      "texto": "Para lectores interesados en poesía fragmentada sobre imágenes, fuego y rebelión estética. En 128 páginas, estatuas decapitadas, templos quemados y fotografía de Comuna de París en 1871 abren archivo extraño.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas tiene el impreso en tapa blanda de Apuntes Para Un Incendio de Los Ojos, de Gabriel Ventura, publicado por Editorial Anagrama. También está en Kindle, de modo que el poemario en castellano puede elegirse en papel o en formato Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Iconoclastia y adoración de imágenes se piensan desde miedo a que imágenes estén vivas. Lenguaje como cuerpo errático y poroso busca más ojo, más piel y límite donde despeñarse.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda Editorial Anagrama de 128 páginas que traduce por primera vez al castellano poesía de Gabriel Ventura. También está en Kindle y se presenta como poemario sobre espíritu disruptivo del arte.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con la mirada: -Poemas-, de Emiliano Martín, coincide en poner la mirada en el centro del título y en anunciarse como poemas. Apuntes Para Un Incendio de Los Ojos desplaza esa mirada hacia el incendio, mientras el título de Emiliano Martín la presenta de forma directa.",
+      "texto": "Poemas y canciones reúne poesía y canción en biblioteca de autor de Bertolt Brecht. Apuntes para un Incendio de los Ojos fragmenta poemas como piedras rebeldes ante estatua derrocada de Napoleón.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781300042952"
+        "isbn-9788420669830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "444dc00adc95a6bd",
+  "encargo": 2,
+  "fuente_hash": "e61a84ba534386e0",
   "origen": "meta-web"
 }

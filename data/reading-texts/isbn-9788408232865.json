@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tres cerditos, Caperucita roja y Alicia en el País de las Maravillas se reúnen en 256 páginas de Yoyo para lectores infantiles de cuentos clásicos. Es una recopilación de varios cuentos, no una sola historia larga.",
+      "texto": "Pequeños desde 3 años entran en cuentos clásicos con Los tres cerditos, Caperucita roja y Alicia en el País de las Maravillas. La recopilación junta varias joyas conocidas para elegir una cada vez.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 3 años se combinan con 256 páginas de recopilación, un volumen grueso para leer por cuentos sueltos. Cerditos, Caperucita y Alicia permiten variar de historia sin cambiar de libro.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mis primeros cuentos de animales: Cuéntame un cuento (Cuentos y ficción) también agrupa cuentos infantiles, centrados en animales. Érase una vez (Recopilatorio de cuentos) mezcla en cambio clásicos como Los tres cerditos y Alicia en el País de las Maravillas.",
+      "texto": "Mis primeros cuentos de animales recopila doce cuentos protagonizados por animales encantadores. Cuéntame un cuento espeluznante mezcla brujas, fantasmas y zombis bailarines con humor; aquí mandan clásicos como Caperucita roja.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428574488"
+        "isbn-9788428574488",
+        "isbn-9786313075041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5142b60ca39cf3a6",
+  "encargo": 2,
+  "fuente_hash": "0581b20fe5e6a672",
   "origen": "meta-web"
 }

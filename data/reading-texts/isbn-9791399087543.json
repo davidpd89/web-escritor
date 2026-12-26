@@ -1,44 +1,37 @@
 {
   "id": "isbn-9791399087543",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel Gómez reúne poesía en Candela (Rara Avis), un volumen de 120 páginas publicado por Los Libros del Gato Negro. Rara Avis aparece entre paréntesis en el título, dato útil para distinguir esta edición de otros libros llamados Candela.",
+      "texto": "El slam y una abuela llamada Candela dan forma a un poemario pensado también para jóvenes. Daniel Gómez dedica el libro a quien lo empujó a la poesía y suma vídeos y canciones accesibles mediante códigos QR.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En castellano y en tapa blanda llega Candela (Rara Avis), con 120 páginas y fecha editorial 2026-11-09. Los Libros del Gato Negro no ofrece Kindle ni audiolibro para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Frescura, reivindicación y compromiso conviven con colaboraciones de otros artistas en vídeos y canciones. Un poema construido con versos de varios autores refuerza ese carácter compartido, cercano a los eventos donde el autor acerca la poesía.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las antípodas de un hombre (Rara Avis) comparte el paréntesis Rara Avis con Candela (Rara Avis). Aquel título pone a un hombre y sus antípodas en primer plano, mientras este se titula con una sola palabra, Candela.",
+      "texto": "Idolatría de lo plano analiza cómo la cultura digital y las redes sociales afectan a la belleza y la poesía. Candela se mueve en un registro personal y de slam, con QR a vídeos y canciones y una dedicatoria a su abuela.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399087536"
+        "isbn-9791399201130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38a54b4d8e82c854",
+  "encargo": 2,
+  "fuente_hash": "f87a4ee3b0ff345a",
   "origen": "meta-web"
 }

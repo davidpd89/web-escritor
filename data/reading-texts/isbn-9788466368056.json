@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la narrativa contemporánea de John Grisham y busca una novela de 448 páginas. No encaja con quien quiere cómic, clásicos juveniles o relatos breves.",
+      "texto": "Novela deportiva de Grisham para quien quiere salir del juzgado y entrar en la cancha. Samuel Sooleymon, adolescente de Sudán del Sur, tiene salto prodigioso y velocidad, pero mucho trabajo por delante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 448 páginas de El sueño de Sooley (Best Seller | Ficción) se manejan como libro de bolsillo para lectura continuada. En Kindle, entre los formatos disponibles, facilita llevarlo completo y retomar la lectura en distintos dispositivos.",
+      "modulo": "encaje_documentado",
+      "texto": "Un torneo de exhibición en Estados Unidos puede ser su oportunidad si se convierte en leyenda en doce meses. La determinación nace de ayudar a su familia a escapar de la guerra de su país.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tapadera sigue a Mitch McDeere, tercero de Harvard, acosado por ofertas de bufetes. La granja mira a un niño en Arkansas en 1952; Sooley es ascenso deportivo con guerra detrás.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788499080826",
+        "isbn-9788401042706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3d42147e784e11a",
+  "encargo": 2,
+  "fuente_hash": "088fdb4ad9e5e63f",
   "origen": "meta-web"
 }

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen la serie Wandance y leen manga en tomos cortos. No encaja con quien busque un primer tomo, porque el título lo identifica como el n.º 06 y la lectura sigue lo ocurrido en entregas anteriores.",
+      "texto": "Las semifinales del concurso de baile hacen del sexto tomo de Wandance una lectura para aficionados a la rivalidad artística. Kabo debe demostrar sus capacidades frente a Kabeya, un adversario que convierte su presencia escénica en una herramienta de intimidación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 160 páginas y cómodo para leer en trayectos. Al ser un tomo intermedio de Coffee, conviene tener cerca los anteriores para seguir la serie sin interrupciones.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los 14 años, este episodio aborda la presión de competir ante espectadores y enfrentarse a un rival provocador. La confianza en las propias habilidades y el manejo de la intimidación son cuestiones presentes en el desarrollo del enfrentamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La mascarilla característica de Kabeya forma parte de una actuación diseñada para desafiar a su contrincante y entusiasmar a los asistentes. El interés narrativo reside en descubrir qué respuesta encontrará Kabo mediante sus propios movimientos para conseguir clasificarse.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Wandance nº 01: 1 (Manga Seinen), de Coffee, este tomo continúa la misma serie en lugar de presentarla. Frente a Wandance nº 08, de Coffee, se sitúa dos entregas antes, con Kabo todavía lejos de la batalla de breaking que describe ese volumen posterior.",
+      "texto": "Wandance nº 08 comparte el interés por los desafíos que afronta Kabo dentro de la danza urbana. Mientras el sexto tomo desarrolla un enfrentamiento directo contra Kabeya durante las semifinales, el octavo traslada la exigencia competitiva a los preparativos de una batalla de breaking.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411612937",
         "isbn-9791388103797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c4fe1f5334823e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d3b7a321c9670abc",
+  "origen": "chatgpt-web"
 }

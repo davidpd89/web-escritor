@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el quinto volumen de la historia de la Tierra Media, con El camino perdido y otros relatos como contenido anunciado. Quien sigue esa serie debe ubicarlo en ese punto antes de leerlo.",
+      "texto": "Christopher Tolkien edita este quinto tomo sobre mitos de Valinor, pensado para lectores que estudian la Tierra Media antes de El Señor de los Anillos. Cierra temas que ocupaban a su padre hasta fines de 1937.",
       "evidencias": [
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las dos presentaciones recogidas para las 536 páginas de Minotauro. La primera corresponde al volumen impreso en castellano y la segunda, a la lectura digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Mitos y leyendas heroicas de Valinor y la Tierra Media se presentan en su fase ya muy desarrollada antes del cambio de rumbo. Es lectura de archivo y evolución, no novela cerrada, en 536 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos inconclusos Ilustrada por A.Lee, J.Howe,T.Nasmith (revisada) (Biblioteca J. R. R. Tolkien) también reúne relatos, pero anuncia ilustración y revisión. Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) se aparta de la Tierra Media citada en el título y pasa a las cartas.",
+      "texto": "Cuentos inconclusos Ilustrada por A.Lee, J.Howe,T.Nasmith (revisada) reúne relatos sobre la Historia de la Tierra Media en colección narrativa. El camino perdido y otros relatos completa temas previos a El Señor de los Anillos, en volumen de archivo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445008911",
         "isbn-9788445013625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd97a53c1668de78",
+  "encargo": 2,
+  "fuente_hash": "f2352d6aca141128",
   "origen": "meta-web"
 }

@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de cómic bélico interesados en las tensiones personales y políticas que surgen entre combatientes. Su tratamiento de la violencia y las divisiones internas encaja menos con quienes buscan aventuras militares ligeras centradas exclusivamente en la acción.",
+      "texto": "El cuarto volumen de Historias de la guerra interesa a lectores adultos de cómic bélico centrado en conflictos históricos. Garth Ennis sigue a voluntarios irlandeses que participan en el avance aliado hacia Alemania. Las tensiones políticas heredadas de Irlanda complican la convivencia del grupo mientras afronta los últimos combates de la Segunda Guerra Mundial.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores desde los 18 años encontrarán escenas de guerra y enfrentamientos violentos durante el final de la Segunda Guerra Mundial. La unidad irlandesa participa en operaciones militares y arrastra conflictos políticos internos. El tratamiento incluye sangre, peligro de muerte y divisiones entre compañeros, contenidos propios de una narración bélica para adultos.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 80 páginas, una extensión que permite completar la lectura en pocas sesiones. El soporte físico facilita conservar el cómic y volver sobre sus secuencias gráficas.",
+      "modulo": "encaje_documentado",
+      "texto": "Una unidad de voluntarios irlandeses combate junto a los aliados pese a la neutralidad de su país. La proximidad de Alemania y el final de la Segunda Guerra Mundial sitúan la acción en una ofensiva militar. El conflicto no se limita al enemigo exterior: las divisiones históricas de Irlanda también enfrentan a los integrantes del grupo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Johnny Red. Una pareja de héroes (One Shot) y Johnny Red. El Hurricane (One Shot) comparten la autoría de Garth Ennis y la ambientación en la Segunda Guerra Mundial. Ambos desarrollan conflictos vinculados a operaciones militares, mientras que Historias de la guerra 4 - nuestros gansos salvajes concede especial importancia a las divisiones entre voluntarios irlandeses.",
+      "texto": "Johnny Red. Una pareja de héroes también se sitúa en los últimos meses de la Segunda Guerra Mundial y sigue operaciones contra las fuerzas nazis. Historias de la guerra incorpora además el conflicto político entre voluntarios irlandeses. Johnny Red. El Hurricane traslada la acción a los combates aéreos de Stalingrado, mientras este volumen se centra en una unidad terrestre.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c00bea36e941cc38",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ac5eb159763eec6d",
+  "origen": "copilot-web"
 }

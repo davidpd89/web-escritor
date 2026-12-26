@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La violencia (El Pasaje de los Panoramas) es una obra de Marise Ferro incluida en narrativa contemporánea. Su pertenencia a El Pasaje de los Panoramas permite identificarla dentro de esa colección de Errata naturae. Se dirige a lectores adultos interesados en narrativa contemporánea y en las obras publicadas bajo ese sello editorial.",
+      "texto": "Para lectoras de novela de formación italiana recuperada de 1967, junto a Alba de Céspedes. Marise Ferro encierra a Antonia Orengo, de diecinueve años, en una villa de Liguria en 160 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La violencia (El Pasaje de los Panoramas) cuenta con una edición de 160 páginas en tapa blanda, publicada por Errata naturae. El volumen de Marise Ferro está editado en castellano y fechado el 2027-01-25. Esta presentación corresponde al ISBN 9791387597542.",
+      "modulo": "encaje_documentado",
+      "texto": "Piero, padre adinerado y despótico, maltrata a una esposa elegida modesta y resignada. Antonia, sin escuela ni amigas, observa con furia una jaula dorada hasta que Marina y Augusta entran en esa órbita.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Errata naturae que recupera en castellano una novela publicada en 1967. Las 160 páginas la sitúan junto a la literatura de Alba de Céspedes para lectoras actuales de los años sesenta italianos.",
+      "evidencias": [
         "edicion",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las palabras de la noche, de Natalia Ginzburg, trata felicidad y amor según el prólogo citado de Italo Calvino. La noche será negra y blanca reencuentra a un padre en Denver; aquí la violencia es doméstica y burguesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426432711",
+        "isbn-9788412421590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0cec648a8e1c5fa",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1946af157a55ca59",
+  "origen": "meta-web"
 }

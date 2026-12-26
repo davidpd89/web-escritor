@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miedo: 85 (Cuadernos), de Stefan Zweig, reúne 144 páginas entre clásicos y narrativa contemporánea. La colección Cuadernos y el título Miedo marcan una lectura breve centrada en esa palabra.",
+      "texto": "El chantaje contra Irene Wagner sostiene una novela breve de Stefan Zweig sobre culpa y miedo al descubrimiento. Interesa a lectores de ficción psicológica centrada en conflictos matrimoniales y amenazas personales. Una relación extramatrimonial pone en peligro la estabilidad familiar que Irene había comenzado a considerar rutinaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Irene Wagner mantiene una relación con un pianista después de ocho años de matrimonio. Una mujer descubre el encuentro y utiliza esa información para chantajearla. El relato sigue el deterioro emocional de Irene ante la posibilidad de perder a su marido, sus hijos y su posición social, convirtiendo el miedo en el centro del conflicto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Una historia crepuscular: 69, de Stefan Zweig, aquí el título nombra directamente el miedo y añade Cuadernos. Carta de una desconocida: 21 desplaza el centro hacia una desconocida y su carta.",
+      "texto": "24 horas en la vida de una mujer también examina las consecuencias de una relación sentimental que desafía las convenciones sociales. Miedo introduce una amenaza distinta: el chantaje que sufre Irene Wagner después de ser descubierta con su amante. La tensión procede de su temor a perder la familia y la seguridad que había dado por sentadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495359476",
-        "isbn-9788416011681"
+        "isbn-9788410155954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bd4a6b4d35611f2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e22af16438126696",
+  "origen": "copilot-web"
 }

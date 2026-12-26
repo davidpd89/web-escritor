@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva Diaz Perez sitúa Hijos del Mediodía en la Sevilla de la revista Mediodía, la generación del 27 y la Exposición Iberoamericana de 1929. Son 528 páginas de novela histórica para público adulto.",
+      "texto": "Lectores de novela histórica sobre la España previa a la Guerra Civil tienen aquí la Sevilla de hace cien años. La revista Mediodía, la generación del 27 y la Exposición Iberoamericana de 1929 sostienen un relato que llega hasta las puertas del conflicto.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aunque consta a partir de 9 años, su asunto adulto pide valorar la dictadura monárquica, la llegada de la Segunda República y el avance hacia una guerra civil. Esos hechos históricos y su desenlace violento pueden resultar duros para lectores infantiles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sevilla, la revista Mediodía y la generación del 27 marcan el arranque temporal, con la Exposición Iberoamericana de 1929 como referencia. Después aparecen una dictadura monárquica, la Segunda República y el umbral de la Guerra Civil, además de un paseo literario por aquella ciudad.",
+      "texto": "Sevilla funciona como escenario y como memoria literaria, con un paseo por la ciudad de la época incluido en el volumen. La lectura sigue el paso de la dictadura a la República, de modo que lo íntimo queda atravesado por el cambio político.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Paseo Editorial edita Hijos del Mediodía en tapa blanda y en castellano, con 528 páginas. La publicación editorial indicada es 2026-10-02. No constan Kindle ni audiolibro en los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Como La península de las casas vacías, mira hacia la España que desemboca en la Guerra Civil, pero se detiene antes, en la Sevilla de Mediodía. La catedral del mar también recrea una ciudad histórica, aunque su época y su conflicto quedan muy lejos de 1929.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388177",
+        "isbn-9788466379816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6488de80ba3a118",
+  "encargo": 2,
+  "fuente_hash": "915c1fb474f66696",
   "origen": "meta-web"
 }

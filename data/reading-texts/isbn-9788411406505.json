@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la colección Eerie y quiere la entrega 19 de 27, con 288 páginas de historieta de terror de Varios autores. Encaja también con quien colecciona los volúmenes de Planeta Cómic por entregas y los lee por historias. No encaja con quien busca una novela de terror sin imágenes ni una lectura infantil de miedo suave.",
+      "texto": "Para coleccionistas de Eerie que avanzan por sus Archivos y buscan el tomo 19 de 27. Primo Eerie presenta monstruos, necrófagos y terrores en relatos breves. El tono burlón del anfitrión enmarca el susto sin convertirlo en novela continua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se leen cómodamente como álbum y se guardan junto a otras entregas de la colección. En Kindle se lleva entero en el móvil para leerlo en trayectos sin cargar el tomo.",
+      "modulo": "encaje_documentado",
+      "texto": "Antología de horror con presentador macabro y piezas autoconclusivas. Cada relato busca erizar la piel con criaturas y amenazas distintas, sin un protagonista único que cosa el volumen. Se lee a saltos, eligiendo historia según el tipo de monstruo apetecido.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 09/29: 9 (Terror), de Varios autores, pertenece a la misma tradición de antología de terror en cómic, con autores variados y relatos breves. La diferencia está en la cabecera: Eerie 19/27 (Terror) continúa su propia numeración dentro de la colección, en lugar de la serie Creepy.",
+      "texto": "Creepy nº 25/29 usa a Tío Creepy como guía por tumbas, duda y desesperación. Eerie 19/27 pone a Primo Eerie al frente de monstruos y necrófagos. Cambia el anfitrión y el archivo, pero se mantiene la antología breve de terror clásico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406116"
+        "isbn-9788411406277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fede92f99bf83fc9",
+  "encargo": 2,
+  "fuente_hash": "c35a6000fd29dffc",
   "origen": "meta-web"
 }

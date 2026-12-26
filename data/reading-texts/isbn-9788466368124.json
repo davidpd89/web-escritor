@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne Jacobs y sus 528 páginas apuntan a quien busca novela histórica extensa en bolsillo. Quien prefiera lecturas breves o cerradas en un solo volumen encontrará aquí el título lo identifica como el n.º 1 de Café del Ángel.",
+      "texto": "La primera entrega de Café del Ángel interesa a lectores de sagas familiares ambientadas en la posguerra. En Wiesbaden, en 1945, el empeño de Hilde por devolver al café familiar su prestigio reúne los conflictos propios de la reconstrucción y los secretos personales que dejó la contienda.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 528 páginas, la tapa blanda sirve para llevarla a diario sin el peso de un tomo rígido. Kindle aligera ese volumen en el móvil y el audiolibro permite seguirla sin leer en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de Luisa desde Prusia Oriental introduce un conflicto de identidad y pertenencia dentro del café. Su rivalidad con Hilde adquiere otra dimensión cuando ambas descubren que sus respectivas experiencias durante la guerra están vinculadas por un secreto.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La villa de las telas (La villa de las telas 1) (Best Seller | Ficción), también de Anne Jacobs, comparte autoría y saga familiar extensa. Frente a ese inicio, El Café del Ángel. Una época dorada (Café del Ángel 5) (Best Seller | Ficción) pertenece a la misma serie que este libro.",
+      "texto": "El Café del Ángel. Años turbulentos continúa la historia del establecimiento alemán y de la familia responsable de mantenerlo abierto. El Café del Ángel. Una época dorada prolonga ese recorrido hasta una quinta entrega en la que un viaje permite explorar nuevas aspiraciones personales.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466381383",
-        "isbn-9788466346238"
+        "isbn-9788401025464",
+        "isbn-9788466381383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a35ea370beee0eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ec4c4131382d87e4",
+  "origen": "chatgpt-web"
 }

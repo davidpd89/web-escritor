@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caos adolescente (CUENTOS PARA ALARGAR-LA-VIDA), de María José Narváez López, se dirige a lectores interesados en relatos juveniles con tono de humor. Las etiquetas de Narrativa juvenil y Humor conviven con una publicación de Babidi-bu Libros fechada el 2026-11-16. Quien busque una novela extensa o un tratado académico encontrará aquí una propuesta breve centrada en cuentos.",
+      "texto": "Adolescentes de 12 a 16 años que ríen con desastres escolares reciben diario de Mery ilustrado por Duke. Clases imposibles, profes difíciles, amigos caóticos, matemáticas tortura, flashmobs y flautas insufribles se cuentan con sarcasmo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "edicion",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción registrada para Caos adolescente (CUENTOS PARA ALARGAR-LA-VIDA), con 82 páginas en castellano. La ficha de Babidi-bu Libros no incorpora edición Kindle ni audiolibro entre sus formatos disponibles. Todo el recorrido de lectura queda fijado en esas 82 páginas impresas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Tramo de 12 a 16 años coincide con instituto, dramas y paciencia escasa de Mery. Humor y sarcasmo sobre profes y amigos no introducen contenido adulto según sinopsis, centrada en pequeños desastres escolares.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Diario absurdo convierte cada día escolar en aventura divertidísima sin misterio central. Sobrevivir a clases, flashmobs inesperados y flautas se deja por escrito como caos adolescente reconocible.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No mires dentro del váter enfrenta a Niki Zas con primo repelente al cumplir quince años. Cómo ligar en Prime Time lleva a Ernesto a programa de citas júnior televisivo buscando novia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468383583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d218e58c05f5c8b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8818dfd6d1114f2b",
+  "origen": "meta-web"
 }

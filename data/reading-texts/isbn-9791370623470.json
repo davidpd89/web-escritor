@@ -1,34 +1,29 @@
 {
   "id": "isbn-9791370623470",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personal limpieza y cocina Galicia. Test está orientado a la preparación mediante preguntas de examen relacionadas con el personal de limpieza y cocina en Galicia. Editorial MAD presenta este material de Varios autores como un libro de formación, con el formato de test anunciado expresamente en el título.",
+      "texto": "Interesa a opositores a limpieza y cocina del personal gallego autonómico. La batería de test cubre temas generales y específicos del Programa Oficial para afianzar contenidos y preparar la oposición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial MAD publica Personal limpieza y cocina Galicia. Test en tapa blanda, con 118 páginas en castellano. La edición está atribuida a Varios autores y se publicó el 2026-11-11. El volumen corresponde al material de test para personal de limpieza y cocina identificado en su título.",
+      "modulo": "lecturas_afines",
+      "texto": "Test subalternos comunidad autonoma de Galicia también ofrece test, para personal subalterno gallego. Ayudante de cocina de la Comunidad de Castilla y León (Grupo IV Personal Laboral). Temario Materias Comunes desarrolla temas comunes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370623517",
+        "isbn-9791370625429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "789b68ba19847203",
-  "origen": "copilot-web"
+  "fuente_hash": "7e71b77a1364e22c",
+  "origen": "meta-web"
 }

@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susana Corcuera titula Esos huesos bajo la Ceiba / Those Bones Under the Ceiba una narrativa contemporánea breve. Quien busca una novela de 168 páginas con la Ceiba en el título encuentra aquí esa imagen central.",
+      "texto": "Quien prefiere novelas breves sobre comunidades e ideales puede seguir a Juan y Mariana en La Ceiba durante décadas. Llegan jóvenes, atraídos por el oasis que Ramón levantó en un pueblo rodeado de selva. Susana Corcuera lo cuenta en 168 páginas, hasta que una sombra de Ramón desmorona lo construido.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial ofrece Esos huesos bajo la Ceiba / Those Bones Under the Ceiba en tapa blanda, Kindle y audiolibro. La edición impresa tiene 168 páginas en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Durante décadas la comunidad florece y la vida de Juan con Mariana parece confirmar aquel proyecto. Una sombra de Ramón, evitada por todos, termina desmoronando lo construido sobre silencios.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regreso a Trieste pregunta por lealtades y hogar tras las heridas de los Balcanes. Esos huesos bajo la Ceiba pregunta qué queda cuando una vida se alimentó de un engaño compartido.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388111075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee9de07ef7ca230b",
+  "encargo": 2,
+  "fuente_hash": "a9856e31ed138aff",
   "origen": "meta-web"
 }

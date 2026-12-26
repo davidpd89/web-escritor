@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lista invisible (WOOOBOOKS), de Florencia Bazán, anuncia una lista que no se ve dentro de la colección WOOOBOOKS de Babidi-bú. La editorial lo incluye en economía y en infantil y juvenil, y sus 36 páginas lo dejan en cuento breve.",
+      "texto": "Interesa a niños de 6 a 9 años que piden muchos regalos y deben elegir uno. Florencia Bazán sitúa a Mora en el Reino Fortunia, entre deseos de cumpleaños y necesidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bu Libros publica La lista invisible (WOOOBOOKS) en tapa dura y en castellano, con 36 páginas. El cuento de Florencia Bazán se ofrece solo en ese álbum impreso, sin Kindle ni tapa blanda entre los formatos disponibles.",
-      "evidencias": [
-        "edicion",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "MONEY Academy 1. MONEY Academy y la fuente de la eterna riqueza (La isla del tiempo), de Natalia de Santiago, comparte el interés por el dinero que sugiere la clasificación en economía. ¡Un, dos, tres, abrir, abrir y abrir! (EL EQUILIBRIO DE MORFEO), de Paula Zurdo, se apoya en contar y abrir, frente a una lista invisible.",
+      "modulo": "edad_y_formato",
+      "texto": "6 a 9 años y 36 páginas en tapa dura dejan un cuento breve de educación financiera. Flora y Aurora ayudan a Mora con la lista invisible y la lupa mágica del corazón. Ilustra Florf, con hábitos saludables desde los primeros años.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MONEY Academy 1. MONEY Academy y la fuente de la eterna riqueza enseña economía mediante aventuras de Natalia de Santiago. La lista invisible concentra la lección en elegir regalo de cumpleaños distinguiendo deseo y necesidad. Minecraft Oficial: El mundo de Minecraft recorre la historia de un videojuego.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388537097",
+        "isbn-9788410645660",
         "isbn-9788408280422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ed68b15c86242ef",
+  "encargo": 2,
+  "fuente_hash": "69a059b1c84edba9",
   "origen": "meta-web"
 }

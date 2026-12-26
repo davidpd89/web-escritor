@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue manga en curso y ya conoce la serie de Kuzushiro. El título lo identifica como el n.º 8, con 176 páginas en tapa blanda, así que no funciona como entrada suelta ni para quien no lee cómic y novela gráfica.",
+      "texto": "El octavo tomo de La esposa de mi hermano continúa la convivencia de dos mujeres unidas por una pérdida familiar. Interesa a lectores desde los 12 años que siguen historias cotidianas sobre duelo y vínculos afectivos. Shino Kishibe, estudiante de bachillerato, afronta un cambio personal cuando se cumple un año de la muerte de su hermano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda según los formatos disponibles. Con 176 páginas, La esposa de mi hermano nº 08: 8 (Manga Seinen) se lee en una sentada y se guarda junto al resto de la colección.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La muerte del hermano de Shino Kishibe constituye el trasfondo emocional de este manga recomendado desde los 12 años. La historia aborda el duelo y la relación entre dos mujeres que se consideran familia sin ser hermanas biológicas. Su tono es introspectivo y se centra en la convivencia y los cambios personales posteriores a la pérdida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Shino Kishibe tiene 17 años y cursa bachillerato cuando se cumple el primer aniversario del fallecimiento de su hermano. El relato sigue su convivencia con otra mujer a la que considera una hermana. Esta octava entrega sitúa el conflicto en una etapa de cambio personal y en la manera en que ambas mantienen su vínculo cotidiano.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La luna en una noche de lluvia 1 (Yuri): Universo Manga, de Kuzushiro, comparte autora y formato manga, pero cambia de línea yuri a historia familiar. Con La luna en una noche de lluvia 8 (Yuri) la diferencia es de serie y tono, aunque ambos son entregas avanzadas del mismo dibujante.",
+      "texto": "La luna en una noche de lluvia 8 también desarrolla un vínculo entre dos jóvenes mediante situaciones cotidianas, pero se centra en la relación romántica de Kanon y Saki. La esposa de mi hermano aborda una relación familiar construida tras una muerte. Ambos mangas utilizan los cambios emocionales de sus protagonistas como eje narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962814",
         "isbn-9788419686220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e5a5314575d04da",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "90d559e73191b048",
+  "origen": "copilot-web"
 }

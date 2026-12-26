@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas de Duniya (El hueco al final del mundo), de Rodolfo Martínez, encaja con quien busca ciencia ficción y aventuras en una entrega de 298 páginas. La editorial lo incluye en ciencia ficción y aventuras, en castellano. Quien no siga ficción especulativa con trasfondo de serie no es su lector natural.",
+      "texto": "Duniya se recorre desde la Era de las Ciudades hasta los hechos de El hueco al final del mundo. Interesa a quien ya sigue la saga de Rodolfo Martínez y quiere orígenes, catástrofe antigua y claves del presente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa dura y en la edición de Spórtula, con 298 páginas. La tapa dura le da cuerpo en estantería y aguanta el uso continuado. No constan otras opciones en tapa blanda, Kindle o audiolibro para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Mitos cambiantes sobre una civilización perdida ordenan la primera parte del volumen. La lectura es de historia interna y reconstrucción tras la catástrofe, más que de una aventura centrada en un solo protagonista.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Apéndices de lenguas, alfabetos, ciencia, tecnología, sociedades y cronología completan el volumen de Spórtula. Esa parte lo distingue como complemento de consulta para El hueco al final del mundo, en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deberes cortesanos (El hueco al final del mundo) y Crónicas de Duniya (El hueco al final del mundo) comparten autor y la marca El hueco al final del mundo, ambos en ciencia ficción y aventuras. El cazador es la presa (El hueco al final del mundo) sigue en la misma línea de serie, por lo que la diferencia está en qué entrega se quiere leer dentro del mismo universo.",
+      "texto": "Deberes cortesanos sigue a Ibyra al volver a Iratembe como hija de la Distribuidora, en plena trama. El cazador es la presa arranca con Kláiner en Volkenskap y los verjóngers, antes de esta historia general.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399256123",
@@ -40,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a5d5f430c5a7910",
+  "encargo": 2,
+  "fuente_hash": "f850325447a02c57",
   "origen": "meta-web"
 }

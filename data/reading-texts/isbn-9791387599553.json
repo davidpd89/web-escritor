@@ -4,41 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que el viento se llevó: Nueva Edición: 173, de Margaret Mitchell, pertenece al ámbito de la novela histórica y el romance clásico. Su extensión de 816 páginas y la combinación de ambos géneros definen una lectura de largo recorrido. El título presenta expresamente esta publicación como una nueva edición.",
+      "texto": "Lo que el viento se llevó interesa a lectores de novela histórica sobre la Guerra de Secesión y la sociedad esclavista del Sur. Scarlett O'Hara y Rhett Butler protagonizan una relación marcada por los cambios políticos y económicos. La extensión de 816 páginas permite desarrollar tanto el romance como el derrumbe de los privilegios de los propietarios de plantaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reino de Cordelia S.l. publica Lo que el viento se llevó: Nueva Edición: 173 en tapa dura y con 816 páginas. El título también cuenta con Kindle y audiolibro, dos alternativas a la edición impresa. Las 816 páginas corresponden al volumen encuadernado en tapa dura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada para Lo que el viento se llevó. La novela presenta una sociedad basada en la esclavitud, las desigualdades raciales y los privilegios económicos, además de un conflicto bélico. Estos elementos requieren distinguir la representación histórica de las actitudes de los personajes hacia las personas esclavizadas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre Scarlett O'Hara y Rhett Butler se desarrolla durante la crisis de una sociedad que depende del trabajo esclavo en las plantaciones de algodón. La resistencia de los propietarios sureños a perder sus privilegios conduce al conflicto con las reformas impulsadas por Lincoln. La novela combina drama sentimental y transformación histórica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones a color de Fernando Vicente y la traducción de Susana Carral Martínez distinguen esta versión de Lo que el viento se llevó. Reino de Cordelia presenta el texto de Margaret Mitchell en tapa dura, con una nueva traducción orientada a respetar el original. El trabajo gráfico acompaña una novela de 816 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Café del Ángel. Años turbulentos (Café del Ángel 2) (Éxitos), de Anne Jacobs, comparte con Lo que el viento se llevó: Nueva Edición: 173 su proximidad a la narrativa histórica. La diferencia identificable está en su presentación: el título de Anne Jacobs señala expresamente el número 2 de Café del Ángel, mientras que la obra de Margaret Mitchell se anuncia como una nueva edición de un clásico de 816 páginas.",
+      "texto": "La sonata sin nombre y Lo que el viento se llevó relacionan un romance difícil con las tensiones de una época histórica. La primera presenta el amor entre una joven acomodada y un violinista rumano en el Madrid de posguerra; la segunda sitúa a Scarlett O'Hara y Rhett Butler en la sociedad esclavista del Sur. Ambas vinculan las diferencias sociales con el conflicto sentimental.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401025464"
+        "isbn-9788466685108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "510ebbe7f966a17f",
+  "encargo": 2,
+  "fuente_hash": "0e23fb54358eaa0f",
   "origen": "copilot-web"
 }

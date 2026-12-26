@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con un enfoque infantil y un giro de misterio, Don Pedito y la Fábrica del Popó: El Misterio de la Estación del Agua conecta con quienes buscan un caso breve. La obra de María Mauldin figura entre las propuestas de misterio e infantil en el catálogo de Editorial Unseen Ink. Sus 32 páginas permiten resolver la lectura en una sesión corta.",
+      "texto": "De 4 a 8 años, resulta adecuado para niños que están aprendiendo hábitos relacionados con la hidratación y la digestión. La tercera aventura de Don Pedito y la Fábrica del Popó convierte la desaparición del agua en un misterio que requiere escuchar las observaciones de los demás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Editorial Unseen Ink es la única presentación registrada para Don Pedito y la Fábrica del Popó: El Misterio de la Estación del Agua. Reúne 32 páginas en castellano bajo el sello Editorial Unseen Ink, con ISBN 9781967382309.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 32 páginas permiten compartir el cuento en sesiones breves de lectura familiar o escolar. La búsqueda de pistas relacionadas con el agua, el tablero del equipo y las indicaciones finales para adultos facilitan la conversación sobre los hábitos de hidratación y la cooperación.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Pedito y la Fábrica del Popó: El Gran Enredo de la Fibra comparte el acercamiento infantil a los hábitos relacionados con la digestión. Mientras aquella aventura presta atención a la fibra, El Misterio de la Estación del Agua explica la función de la hidratación y su influencia sobre las deposiciones.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781967382286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d73cb16f3e8f4a25",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "dd1e665a1d9eb677",
+  "origen": "chatgpt-web"
 }

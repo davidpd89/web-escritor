@@ -4,48 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance juvenil que buscan una novela de extensión considerable o quieren comenzar una nueva serie. Sus 544 páginas responden a un tipo de lectura diferente del que buscan quienes prefieren relatos románticos breves.",
+      "texto": "Los diez mandamientos de Casey Adams abre la bilogía Liberty Haven con un romance ambientado en un internado británico. Interesa a lectores juveniles que disfruten de relaciones condicionadas por secretos, normas personales y diferencias sociales. Casey intenta mantenerse fiel a los principios de una amiga ausente mientras conoce a Gray, un estudiante becado por su talento para la natación.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen visualmente esta edición en tapa blanda de Crossbooks. El volumen contiene 544 páginas en castellano y el título lo identifica como el n.º 1 de Liberty Haven.",
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de Casey Adams a Liberty Haven convierte una lista de mandamientos en su principal defensa emocional. El internado representa para ella una imposición familiar, y la relación con Gray pone a prueba sus principios. El conflicto combina la pérdida de una amistad, el rechazo al nuevo entorno y la dificultad de ayudar a alguien enamorado de otra persona.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda combina las 544 páginas de la novela con el acabado decorativo de los cantos tintados. Este detalle físico tiene especial relevancia cuando el ejemplar se destina a una colección personal o a un regalo.",
+      "modulo": "esta_edicion",
+      "texto": "Los diez mandamientos de Casey Adams cuenta con una presentación de cantos tintados, un acabado decorativo en los bordes de las hojas. Esta versión de Crossbooks se publicó el 11 de marzo de 2026 y corresponde al primer volumen de Liberty Haven. Su característica distintiva es la presentación física, mientras que la historia continúa en una segunda entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "edicion",
+        "fecha_publicacion",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Bad Ash 1. Saltan chispas (Ficción) y Bad Ash 2. Sin miedo (Novela), ambos de Alina Not. La diferencia para quien ya conoce estos libros está en la serie: Liberty Haven pertenece a una colección distinta y su título lo identifica como el n.º 1.",
+      "texto": "Los siete propósitos de Oliver Grayson continúa el romance iniciado en Los diez mandamientos de Casey Adams. El primero presenta las reglas que Casey utiliza para afrontar su llegada al internado y su relación con Gray; el segundo muestra el regreso de los protagonistas a Liberty Haven tras una crisis sentimental. Son dos partes consecutivas de una misma historia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408243274",
-        "isbn-9788408268383"
+        "isbn-9788408321538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f09dda562d7a9fb8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "a7917a3fc60ce0bb",
+  "origen": "copilot-web"
 }

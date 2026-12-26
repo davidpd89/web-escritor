@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público son los lectores juveniles que disfrutan de las historias fantásticas desarrolladas mediante viñetas. Se ajusta menos a quienes buscan ficción realista o prefieren que toda la narración se construya exclusivamente mediante texto.",
+      "texto": "Cuarta entrega para seguidores del webtoon que ya conocen el juego de Yijae contra la Muerte. Este tomo baja el ritmo hacia una razón para vivir encontrada en una cafetería.",
       "evidencias": [
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda contiene 280 páginas en castellano. Su presentación física permite apreciar la composición gráfica de cada página y conservar la entrega junto a otros ejemplares de la colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Yijae vuelve en el cuerpo de Geonu, admirado por su exterior y vacío por dentro según teme. Trabajar a media jornada y confiar en alguien convierte la supervivencia en vínculo, no solo en prueba.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Norma publica 280 páginas en tapa blanda grande, dentro de una serie de cinco volúmenes. El webtoon suma más de 250 millones de visualizaciones y cuenta con serie en Prime Video.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El juego de la muerte 01: 1 pertenece a la misma obra y comparte la autoría de Wonsik Lee y HONEYCHAN. Ambos volúmenes se distinguen por la numeración de sus entregas, de modo que corresponden a momentos diferentes de la lectura.",
+      "texto": "El juego de la muerte 01 plantea las trece muertes y el pacto inicial con la Muerte. The player who can't level UP 01 cambia reencarnaciones por niveles bloqueados; ambos parten de un protagonista al límite.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467979756"
+        "isbn-9788467979756",
+        "isbn-9788467984224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6239ace5a3b775a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "29073af32d7161e6",
+  "origen": "meta-web"
 }

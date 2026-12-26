@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca aventura con pandilla y toques de ciencia ficción para lectores de primaria alta. La Pandilla Morada y La cápsula Del Tiempo (Literatura infantil), de Antonio Puente Mayor, propone misterio y trabajo en grupo y no encaja con quien espera álbum muy breve o novela adulta.",
+      "texto": "De 9 a 12 años, lectores de misterio cofrade tienen 176 páginas en barrio del Arenal sevillano. Caja del siglo XVII, collar de Zaqueo y perro viajero al pasado amenazan inspiración de Ruiz Gijón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 176 páginas de La Pandilla Morada y La cápsula Del Tiempo (Literatura infantil) se llevan a clase y permiten lectura por entregas. Al estar solo en tapa blanda, no hay edición en tapa dura, Kindle o audiolibro para este título.",
+      "modulo": "lecturas_afines",
+      "texto": "La Pandilla Morada. El Misterio del Nazareno parte de basílica de la Esperanza Macarena en Sevilla. La Pandilla Morada y La cápsula Del Tiempo parte de obras en Arenal y problema temporal antes de Viernes Santo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415943518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a1c6847b683b289",
+  "encargo": 2,
+  "fuente_hash": "64e47660618d6c2f",
   "origen": "meta-web"
 }

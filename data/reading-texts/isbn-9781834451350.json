@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Max Knight abre la saga Las naves negras como capitán encargado de eliminar a un traficante de armas. Es el número 1 de 2, así que conviene empezar aquí antes de seguir la amenaza contra la Unión.",
+      "texto": "La primera entrega de Las naves negras interesa a aficionados a la ciencia ficción militar con conflictos de escala galáctica. El protagonismo del capitán Max Knight y las operaciones contra enemigos desconocidos definen una aventura de acción que forma parte de una serie de dos libros.",
       "evidencias": [
         "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Imperio galáctico, invasión extraterrestre y primer contacto se cruzan en una misión que sale del espacio conocido. La persecución de una leyenda convierte el encargo inicial contra el traficante en un conflicto por la supervivencia humana.",
+      "texto": "Una operación contra un traficante de armas termina cuestionando la seguridad de la Unión. La búsqueda de una posible leyenda fuera de las regiones espaciales conocidas introduce incertidumbre en una aventura donde la supervivencia de toda la especie depende del resultado de la expedición.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Paseo Lunar y Las naves negras utilizan las expediciones espaciales para desarrollar misiones de búsqueda. La novela gráfica sitúa su investigación en los comienzos de la civilización humana, mientras G.P. Hudson parte de una sociedad galáctica consolidada que debe afrontar una amenaza contra su existencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410287877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5025c5cb48fae77b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b63ecf421bf426df",
+  "origen": "chatgpt-web"
 }

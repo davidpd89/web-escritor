@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "School Bus Graveyard 1 (Random Cómics), de Red, combina cómic y novela gráfica con aventuras, terror y novela juvenil según la editorial. El título lo identifica como el n.º 1 y el volumen alcanza 272 páginas.",
+      "texto": "Quienes disfrutan del terror juvenil con protagonistas obligados a colaborar pueden empezar por School Bus Graveyard. Este primer volumen reúne los episodios 1 al 32 del WEBTOON de Red y presenta una amenaza sobrenatural que transforma las relaciones entre compañeros de instituto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa blanda forman School Bus Graveyard 1 (Random Cómics) en Random Cómic. La edición en castellano, fechada en 2026-09-17, no incluye Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El terror de supervivencia está recomendado a partir de los 16 años. Las apariciones monstruosas, las persecuciones y el peligro de muerte en un entorno nocturno pueden resultar angustiosos para adolescentes especialmente sensibles a las amenazas sobrenaturales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La soledad habitual de Ashlyn se convierte en un obstáculo cuando necesita confiar en sus compañeros para sobrevivir. El conflicto combina la búsqueda de explicaciones para un fenómeno inexplicable con la dificultad de establecer vínculos bajo una presión extrema.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Monstruos de Universal: El fantasma de la ópera comparte con School Bus Graveyard la irrupción del horror en espacios cotidianos. Los crímenes que alteran la carrera de Christine Daaé en la Ópera de París contrastan con las amenazas sobrenaturales que obligan a Ashlyn y sus compañeros a colaborar para sobrevivir.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388484155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f7cafd3ee9e3af8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9835af950205fb5b",
+  "origen": "chatgpt-web"
 }

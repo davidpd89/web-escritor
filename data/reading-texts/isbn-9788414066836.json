@@ -4,49 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con peques que empiezan con álbumes en libro de cartón y familias que leen en voz alta historias de 31 páginas. No encaja con quien busca novela con capítulos o texto largo, pues es un álbum ilustrado de Editorial Luis Vives pensado para primera infancia.",
+      "texto": "Niños que se aferran a su rincón conocido reconocerán a Kevin, empeñado en dormir y comer eucalipto sin bajar del árbol. Sus amigos lo invitan a jugar, él se niega por miedo al caos del suelo y solo el derrumbe de su refugio lo obliga a afrontar ese temor.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como álbum de tapa dura de 31 páginas, página a página, señalando ilustraciones y repitiendo estribillos. Su formato de libro de cartón resiste manos pequeñas y permite abrir, cerrar y volver atrás sin romper.",
+      "texto": "La invitación a jugar y la negativa de Kevin permiten parar antes de la caída del árbol y preguntar qué teme del suelo. Después, el desenlace se lee como consecuencia de un cambio forzado, no de una orden.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, en libro de cartón de Editorial Luis Vives. Ese cartón grueso aguanta golpes, babas y lecturas repetidas y se sostiene abierto en mesa o alfombra.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección, autora y formato con El Desordenasaurio (Álbumes ilustrados), de Rachel Bright, aunque cambia el protagonista y la situación que afronta. Con La tortuga que cambió su rumbo (Álbumes ilustrados), también de Rachel Bright, coincide en álbum ilustrado de Editorial Luis Vives, con otra aventura animal pensada para leer acompañado.",
+      "texto": "La tortuga que cambió su rumbo pone a Tula a renunciar a llegar primera al mar para rescatar a su hermanito rezagado en la playa. Kevin, en cambio, no decide por otro ni por valentía: se queda sin árbol y debe bajar pese a su miedo al suelo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414074121",
         "isbn-9788414064078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46de26ce997735e1",
+  "encargo": 2,
+  "fuente_hash": "36a5edb1ae15f12e",
   "origen": "meta-web"
 }

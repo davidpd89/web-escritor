@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Rosa Montero interesados en Cuentos verdaderos (Hispánica), 336 páginas entre ensayo y narrativa contemporánea. No es para quien busque solo novela de género.",
+      "texto": "Lectores de periodismo literario español tienen crónicas de 336 páginas publicadas entre 1978 y 1988. Juicio del Nani, éxodo de Riaño y gira del papa muestran Transición caleidoscópica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda en los formatos disponibles. La edición en castellano en tapa blanda facilita la lectura pausada y las anotaciones.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda Alfaguara de 336 páginas, con prólogo donde autora invita a pasar y ver curiosidades. Reúne textos de El País escritos con técnicas de ficción y leídos hoy como relatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "idioma"
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Violencia, esperanza, democratización y modernización se cruzan en reportajes de años ochenta. Realidad insólita se vuelve literatura sin perder nombres, juicios, giras y estragos concretos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con La ridícula idea de no volver a verte (Biblioteca Breve). Cuentos verdaderos (Hispánica) reúne historias reales contadas por Rosa Montero, mientras La ridícula idea de no volver a verte (Biblioteca Breve) se articula en torno al duelo y la memoria.",
+      "texto": "El peligro de estar cuerda defiende diferencia y creatividad desde mente y proceso creativo. Cuentos verdaderos defiende mirada periodística sobre España turbulenta de 1978-1988.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466378437",
-        "isbn-9788432215483"
+        "isbn-9788432251252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71928da0cd70d76c",
+  "encargo": 2,
+  "fuente_hash": "3a5f2116e46e3324",
   "origen": "meta-web"
 }

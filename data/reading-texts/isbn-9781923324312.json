@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "228 páginas de Cuentos selectos sitúan a Roberto Pérez-Franco entre narrativa contemporánea y relatos, con edición en castellano en tapa dura de Zirie. Encaja en la búsqueda de cuentos del autor con más extensión que Maldad, de Roberto Pérez-Franco. Frente a Textos escogidos, de Roberto Pérez-Franco, aquí la forma declarada en el nombre es el cuento.",
+      "texto": "Gusta a lectores de cuento breve que quieran recorrer a Roberto Pérez-Franco entre 1992 y 2024. Reúne sesenta y tres piezas, del microcuento al relato largo, seleccionadas por el propio autor.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vida, Hacia el jardín y La intrusa concentran los elogios de jurados y críticos panameños citados. El conjunto alterna precisión formal, calor humano y desenlaces sorprendentes en formatos muy distintos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maldad, de Roberto Pérez-Franco, comparte autor, pero reduce el foco a la maldad frente a una selección de cuentos. Textos escogidos, de Roberto Pérez-Franco, no limita su denominación a cuentos como Cuentos selectos.",
+      "texto": "Textos escogidos amplía el panorama a más de ciento treinta cuentos, poemas y ensayos del mismo periodo. Maldad se centra en Chicho y Nena, mientras aquí manda la variedad de sesenta y tres cuentos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781923324381",
-        "isbn-9781923324299"
+        "isbn-9781923324299",
+        "isbn-9781923324381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ec5b86e61110173",
+  "encargo": 2,
+  "fuente_hash": "aac0bc9761333e50",
   "origen": "meta-web"
 }

@@ -4,47 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álbum de cartón para primeros lectores y prelectores, Un bicho extraño (Formato grande) (Acartonados) propone una rima encadenada sin final cerrado. Mon Daporta transforma una criatura con forma de huevo en un ratón y devuelve la escena a su punto de partida.",
+      "texto": "Un bicho extraño está recomendado desde los 3 años para niños que disfrutan de cuentos rimados y transformaciones visuales. Una criatura de aspecto indefinido va adquiriendo rasgos hasta convertirse en ratón. El formato grande facilita seguir las ilustraciones durante la lectura compartida, y la estructura permite regresar al principio sin interrumpir el relato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Girar el libro en cada doble página según las indicaciones al pie marca la dinámica de lectura compartida. El texto acompaña el juego como un cuento de nunca acabar, enlazando el final de una vuelta con el comienzo de la siguiente.",
+      "texto": "Las páginas se recorren siguiendo las rimas y observando cómo aparecen los rasgos del animal. Cuando la criatura se convierte en ratón, el texto indica que debe girarse el libro para continuar la transformación en sentido inverso. El procedimiento permite repetir la historia de forma circular, como ocurre en los cuentos tradicionales que no tienen un cierre definitivo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kalandraka Editora edita este título únicamente en tapa dura, como libro de cartón de 14 páginas. La fecha de publicación corresponde a 2026-11-05 dentro de la línea de acartonados en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 3 años son la edad mínima recomendada para esta edición de formato grande y 14 páginas. Las dobles páginas combinan ilustraciones de Óscar Villán con versos breves situados bajo las imágenes. Su estructura reversible permite manipular el volumen y continuar la lectura después de girarlo, sin necesidad de comenzar otra historia.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Buenas noches, Conejito (Llena de luz tus sueños), que guía el descanso nocturno con troqueles y luz tenue, Un bicho extraño (Formato grande) (Acartonados) se apoya en el giro continuo y la rima. Con Mis melodías clásicas de Navidad. Con 7 melodías (Libros con sonido) comparte el estímulo sensorial dirigido a peques, pero prescinde de módulos musicales.",
+      "texto": "Agua que baña y Un bicho extraño comparten una aproximación ilustrada a elementos reconocibles por los niños pequeños. Agua que baña forma parte de una serie dedicada a los elementos naturales, mientras que Un bicho extraño utiliza rimas para transformar progresivamente una criatura en ratón. La estructura circular y la necesidad de girar el libro distinguen esta última lectura.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320517",
-        "isbn-9781806072798"
+        "isbn-9791387686550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a22367816566fefc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "cd4776ae24b4ad56",
+  "origen": "copilot-web"
 }

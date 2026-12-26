@@ -4,41 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensada para público infantil y juvenil que quiera una aventura de piratas en viñetas a partir de la obra de Robert Louis Stevenson. Quienes prefieran novela tradicional o tramas sin persecuciones ni enfrentamientos marítimos conectarán menos con La isla del tesoro (Novela gráfica): 2 (Obras maestras en novela gráfica).",
+      "texto": "La isla del tesoro presenta a lectores infantiles una aventura de piratas mediante una novela gráfica. Jim Hawkins encuentra un mapa que conduce a un tesoro, pero debe compartir barco con Long John Silver, un pirata peligroso. La historia combina la búsqueda del oro con la incertidumbre sobre las intenciones de quienes participan en la expedición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Únicamente se ofrece en tapa dura, con 160 páginas en castellano bajo el sello de Editorial Base. Soporta bien el uso repetido y el regalo infantil, aunque carece de versión Kindle y de audiolibro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte historia y autoría con La isla del tesoro: 92 (NUEVA FONTANA), de Robert Louis Stevenson, pero opta por el formato de novela gráfica. Respecto a El extraño caso del doctor Jekyll y el señor Hyde (CON-PULSIÓN), de Robert Louis Stevenson, cambia el tono de aventuras por otro registro.",
+      "texto": "La Isla del Tesoro Comic y La isla del tesoro comparten la aventura de Jim Hawkins y la búsqueda de un tesoro pirata. Ambas presentan la historia de Robert Louis Stevenson mediante el lenguaje del cómic. Esta edición destaca el conflicto con Long John Silver, cuya presencia a bordo introduce una amenaza para quienes intentan encontrar el oro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788466243223",
         "isbn-9788408270898",
-        "isbn-9788416827978",
-        "isbn-9791399169850"
+        "isbn-9788416827978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8077a981febc89c8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5546161978597e28",
+  "origen": "copilot-web"
 }

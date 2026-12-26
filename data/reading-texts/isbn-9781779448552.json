@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "36 páginas y la serie Los Guardianes de la Bondad sitúan Oli, el Guardián de la Bondad, de Paula Parker, en lectura infantil breve. Religión y espiritualidad e infantil son sus clasificaciones editoriales.",
+      "texto": "De 4 a 8 años, Oli, el Guardián de la Bondad interesa a niños que están aprendiendo a convivir con las diferencias. Oli, un gato Catamus, recibe burlas de otros animales que solo reparan en su aspecto. La historia trabaja la necesidad de ser reconocido por el carácter y los actos, no únicamente por los rasgos externos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 36 páginas ofrecen una lectura breve para niños de 4 a 8 años sobre las burlas y la aceptación personal. Amy Zhing firma las ilustraciones y Renee Ingham la traducción. El conflicto de Oli permite conversar durante la lectura sobre cómo afectan los comentarios de otros animales y por qué importa reconocer la amabilidad.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Círculo de la Bondad: Una Historia de los Guardianes de la Bondad, de Paula Parker, comparte serie y autora con Oli, el Guardián de la Bondad. Este título se centra en Oli como guardián.",
+      "texto": "El Círculo de la Bondad y Oli, el Guardián de la Bondad pertenecen a Los Guardianes de la Bondad y tratan la necesidad de sentirse reconocido. Oli recibe burlas por sus diferencias, mientras el protagonista del otro cuento intenta hacerse escuchar durante el regreso a la escuela. Ambos presentan situaciones de exclusión para trabajar la empatía y el respeto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9781779448316"
@@ -28,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed6bf54dabfa3e31",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6b53a01abe76d6b9",
+  "origen": "copilot-web"
 }

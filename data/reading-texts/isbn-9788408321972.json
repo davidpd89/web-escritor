@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela romántica de Alice Kellen de 496 páginas y que ya conocen la historia por la serie. Quien prefiera un relato corto o una novela sin trama romántica central encontrará aquí una lectura larga y centrada en ese tema.",
+      "texto": "El recorrido de Grace Peterson interesa a lectores adultos de romance sobre duelo, identidad y nuevos vínculos. Tras la muerte de su hermana, recibe un juego que le indica cómo comenzar a recuperar sus propios deseos. La primera instrucción la conduce hasta Will Tucker, cuya presencia altera su vida cotidiana en Nebraska.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo de Booket, un formato manejable para una novela de 496 páginas. Esa presentación facilita llevarla encima y viene con cartel de serie, un añadido para quien la quiera conservar.",
+      "modulo": "encaje_documentado",
+      "texto": "Grace pierde el propósito que había dado sentido a su vida cuando fallece la hermana a la que esperaba salvar. El juego de El mapa de los anhelos le propone una serie de pasos que comienzan con encontrar a Will Tucker. La relación entre ambos introduce secretos y decisiones que dificultan avanzar sin revisar el pasado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El chico que dibujaba constelaciones (Novela), de Alice Kellen, comparte autora y romance contemporáneo. El mapa de los anhelos. Edición con cartel de serie se distingue por ser la novela en la que se ha basado la serie y por su edición con cartel.",
+      "texto": "Todo lo que nunca fuimos también parte de una pérdida familiar que condiciona una relación sentimental. El mapa de los anhelos convierte el duelo en el comienzo de una búsqueda guiada por instrucciones y encuentros inesperados. El arte de ser nosotros comparte el interés por las relaciones afectivas, aunque desarrolla una historia independiente de la de Grace Peterson.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408277064",
-        "isbn-9788408268154"
+        "isbn-9788408311140",
+        "isbn-9788408320258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15e72c1acc190ef7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "55000461ddd428b3",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hombre vol. 1 de 2, de Antonio Segura, es una entrega de narrativa gráfica cuyo título la identifica como el volumen 1 de 2. Esta edición de ECC Ediciones reúne 304 páginas y permite comenzar por la primera parte antes de continuar con Hombre vol. 2 de 2.",
+      "texto": "La primera mitad de esta recopilación interesa a lectores de ciencia ficción posapocalíptica con influencias del western. Antonio Segura y José Ortiz trasladan la lucha por la supervivencia individual a un planeta marcado por las guerras, la escasez energética y las catástrofes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El derrumbe de la civilización constituye el punto de partida de una historieta publicada originalmente entre 1981 y 1994. Su planteamiento relaciona la supervivencia del protagonista con problemas ambientales y sociales que permiten una lectura reflexiva del futuro humano.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las páginas originales de José Ortiz han sido restauradas para una recopilación distribuida en dos volúmenes. El proyecto editorial contempla una historia inédita, dibujos y bocetos anteriormente desconocidos, además de prólogos escritos por Paco Roca y Alfonso Font.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hombre vol. 2 de 2 es la comparación más directa con Hombre vol. 1 de 2: ambos títulos identifican dos entregas numeradas de Hombre. También puede relacionarse con Hombre integral (José Ortiz): 1, cuyo argumento sigue a un superviviente en un territorio de ruinas y tribus. La diferencia documentada es la presentación: Hombre vol. 1 de 2 aparece como primera parte de una división en dos volúmenes.",
+      "texto": "Hombre vol. 2 de 2 continúa la exploración del mismo mundo devastado y completa la recopilación iniciada en este volumen. Hombre integral ofrece otra presentación de ese universo narrativo, cuyo protagonista recorre una sociedad desintegrada bajo la necesidad constante de sobrevivir.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410330351",
@@ -31,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ae374f71523520c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "98ae594a9834aba0",
+  "origen": "chatgpt-web"
 }

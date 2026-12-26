@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isabelle Engel firma La candidata favorita (Romántica), una novela de romance vinculada a la novela juvenil en el catálogo de Fandom Books. Sus 368 páginas encajan con lectores habituales de historias románticas contemporáneas dentro de ese arco.",
+      "texto": "Desde los 16 años, La candidata favorita interesa a lectores de romance contemporáneo con secretos y rivalidad televisiva. Georgia Rose participa en un concurso de citas para investigar a sus productores, pero encuentra como presentador a Rhett Auburn, con quien tuvo una relación fugaz. La necesidad de ocultar su identidad complica tanto su investigación como la atracción entre ambos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza en los 16 años por una historia que combina relaciones románticas, manipulación y competencia. El concurso televisivo incluye chantajes, traiciones y citas que ponen en peligro a sus participantes. La tensión procede de los secretos de Georgia y de su relación con Rhett, además de las presiones para llegar a la final.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fandom Books publica esta novela en tapa blanda con 368 páginas y dispone además de edición en Kindle. No aparecen opciones en tapa dura ni en audiolibro en los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Georgia Rose se infiltra en un reality de citas para publicar una investigación contra sus responsables. Debe llegar a la final sin revelar quién es, mientras el presentador resulta ser Rhett Auburn, un antiguo encuentro sentimental. El conflicto combina la investigación periodística, las maniobras entre concursantes y una atracción que amenaza con comprometer su objetivo profesional.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En comparación con Entre líneas (Romántica), de Mai M. Moreno, comparte la etiqueta romántica del catálogo, pero cada título desarrolla su propio conflicto sentimental. Frente a Altitud: No dejes que el pasado te corte las alas (Romántica), de Ema Dinkel, se mantiene en el mismo registro de romance sin repetir su planteamiento argumental.",
+      "texto": "El gran premio también sitúa una relación romántica dentro de un concurso televisivo, aunque sus participantes compiten mediante magia en Miami. La candidata favorita utiliza un reality de citas como escenario de una investigación encubierta y una atracción entre concursante y presentador. Ambas combinan rivalidad y romance, pero una incorpora hechizos y la otra secretos profesionales y chantajes.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419831798",
-        "isbn-9788419831590"
+        "isbn-9791370172077"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "712e3f6dfa72d33f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "98b2009784737d3a",
+  "origen": "copilot-web"
 }

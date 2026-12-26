@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la piedra filosofal inicia la historia de Harry Potter con su entrada en el mundo de la magia. J.K. Rowling presenta a un niño de once años que vive con sus tíos en Privet Drive y cuya vida cambia cuando Rubeus Hagrid le comunica que es mago y que podrá estudiar en Hogwarts.",
+      "texto": "Niños desde los 8 años que empiezan Harry Potter tienen aquí el primer volumen de siete. Cartas caen en el número 4 de Privet Drive y Hagrid anuncia su plaza en Hogwarts.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Son 288 páginas en tapa blanda para lectores a partir de los 8 años, antes de la nueva serie de HBO. Harry cumple once años cuando Hagrid irrumpe y le revela que es mago.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Harry Potter y la piedra filosofal: (Edición serie) figura en tapa blanda, Kindle y audiolibro. La edición impresa de Salamandra tiene 288 páginas en castellano, mientras que las otras opciones permiten acceder a la misma obra mediante lectura digital o narración sonora.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal (edición Gryffindor del 20º aniversario) (Harry Potter 1): Valor · Coraje · Audacia (Español) presenta la misma obra de J.K. Rowling con una identificación editorial distinta. La versión afín destaca Gryffindor y el 20º aniversario, mientras que Harry Potter y la piedra filosofal: (Edición serie) se identifica por su vinculación con la serie.",
+      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1) se presenta para lectores más jóvenes. Esta edición serie invita a leer el mismo arranque, cartas en Privet Drive y Hagrid a los once años, antes de la serie de HBO.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498388879",
-        "isbn-9788418174070",
-        "isbn-9788419868282"
+        "isbn-9788419868282",
+        "isbn-9788419275806",
+        "isbn-9788418796746",
+        "isbn-9788498388879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d62bbcc83a66bdc",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "18b8914b53516ad9",
+  "origen": "meta-web"
 }

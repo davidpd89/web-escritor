@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan misterio y aventuras en un libro de 128 páginas. Quien prefiera una historia cerrada en un solo volumen encontrará que el título lo identifica como el n.º 2.",
+      "texto": "De 7 a 9 años, para niños lectores de Los Cazatesoros en su segunda entrega. Chicha y Tifón buscan con la capitana Barbayaya y Remo el Patinete Alado, escondido en el Cementerio de Barcos de Isla Ballena.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cazatesoros 2 - El patinete alado se lleva con facilidad en la mochila y sus 128 páginas se leen en papel sin un tomo pesado. En Kindle cabe en un lector o en el móvil para leer fuera de casa y no ocupa sitio junto a los otros volúmenes. La elección depende de si se prefiere hojearlo y guardarlo en la estantería o llevarlo siempre encima.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada decisión con el mapa y el orden de los capítulos acerca o aleja del tesoro. Piratas rivales, enigmas traicioneros y pistas confusas se combinan con pasatiempos, retos y un glosario.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 128 páginas y edad de 7 a 9 años, mantiene el formato interactivo ilustrado de la serie. Está en tapa blanda y Kindle, y el Patinete Alado capaz de volar da el objetivo visual de la misión.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cazatesoros 1 - El cromo de oro, del mismo autor, Enrique Carlos Martín. También se acerca a Cazatesoros 3 - El pastel infinito, mientras que este volumen queda entre ambos por su numeración.",
+      "texto": "Cazatesoros 1 - El cromo de oro ordena capítulos desordenados tras el tesoro más buscado. Aquí el objetivo vuela y espera en el Cementerio de Barcos, mientras Cazatesoros 3 - El pastel infinito busca un dulce mágico inagotable.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387809126",
@@ -36,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34d91d62835f23f9",
+  "encargo": 2,
+  "fuente_hash": "da53b315f254c5e1",
   "origen": "meta-web"
 }

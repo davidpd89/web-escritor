@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Saga La Catedral del Mar agrupa en un solo título de Penguin Bolsillo la serie histórica de Ildefonso Falcones. La editorial lo sitúa entre aventuras, narrativa contemporánea y novela histórica.",
+      "texto": "Estuche para quien quiere la saga completa de Arnau sin comprar los tres volúmenes por separado. Recorre del siglo XIV a 1442, de la miseria del fugitivo a nietos que sirven al rey de Aragón.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Arnau trabaja de palafrenero, estibador, soldado y cambista hasta que la envidia lo pone en manos de la Inquisición. Luego Hugo Llor y Marina heredan protección, enemigos crueles y ataques al palacio familiar.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados) ofrece únicamente el primer volumen numerado. Saga La Catedral del Mar se presenta como conjunto de la saga, en libro de bolsillo de Penguin Bolsillo.",
+      "texto": "En el amor y en la guerra aísla la tercera entrega, con la conquista de Nápoles como fondo. El pintor de almas salta a 1901 y al modernismo; la saga se queda en Barcelona medieval y renacentista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466388177"
+        "isbn-9788466394222",
+        "isbn-9788425372421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f93a98531ddf242f",
+  "encargo": 2,
+  "fuente_hash": "618a275fdb3a9fd4",
   "origen": "meta-web"
 }

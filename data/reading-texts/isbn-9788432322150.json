@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alberto Toscano examina la figura de Trump y el desgaste de la hegemonía estadounidense, un enfoque pensado para lectores de ensayo político. El título lo identifica como el n.º 1 dentro de la colección Singular de Siglo XXI de España Editores.",
+      "texto": "Analistas de política estadounidense hallarán a Trump como síntoma y catalizador, no causa única. Autoritarismo, guerras culturales y alianzas político-tecnológicas se examinan en 216 páginas traducidas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tiempo de monstruos: Trump y la crisis de la hegemonía estadounidense: 1 (Singular) se distribuye en una única edición en castellano de 216 páginas en tapa blanda. El catálogo de Siglo XXI de España Editores no registra alternativa en Kindle ni audiolibro para esta referencia del 2026-10-14. Quien busque lectura digital o audio no encontrará otra modalidad listada en la ficha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Revanchismo identitario y liderazgo carismático explican parte del auge autoritario. La pérdida de hegemonía estadounidense enmarca confrontación, declive y redefinición del papel mundial del país.",
       "evidencias": [
-        "titulo",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Ilustración oscura estudia pensamiento neorreaccionario y su influencia sobre política de Donald Trump. Tiempo de monstruos amplía a hegemonía estadounidense, guerras culturales y poder tecnológico aliado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430629459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bdbb1d4c83da8bd",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9fac7bd32728a6b7",
+  "origen": "meta-web"
 }

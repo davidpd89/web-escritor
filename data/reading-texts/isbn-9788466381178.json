@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maia abre Las Siete Hermanas en la obra de Lucinda Riley, con 560 páginas publicadas por Penguin Bolsillo. Narrativa contemporánea, familia y crianza y novela histórica figuran como adscripciones editoriales, y los afines continúan la serie con Tiggy, Star y CeCe.",
+      "texto": "La primera entrega de Las Siete Hermanas se recomienda a lectores adultos de sagas familiares con ambientación histórica. La investigación de Maia conecta Río de Janeiro con los ambientes artísticos de París y la historia de una joven dividida entre sus aspiraciones personales y las expectativas matrimoniales de su familia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La muerte del padre adoptivo de Maia desencadena una investigación familiar que conduce hasta Río de Janeiro. La historia de Izabela Bonifacio, relacionada con los preparativos para construir el Cristo Redentor, introduce un conflicto entre las obligaciones familiares y la libertad de elegir su futuro.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo la fecha el 2025-03-26, en castellano, con 560 páginas e ISBN 9788466381178. Maia y Lucinda Riley distinguen esta versión inicial de Las Siete Hermanas frente a las entregas afines de Tiggy, Star y CeCe.",
+      "texto": "La encuadernación en tapa dura y la decoración pictórica de los cantos distinguen esta tirada especial limitada. Penguin Bolsillo publicó el 26 de marzo de 2025 esta presentación de 560 páginas de la novela que abre el ciclo familiar protagonizado por Maia y sus hermanas.",
       "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "isbn13",
-        "sinopsis_editorial",
-        "autores",
-        "afines_catalogo"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hermana sombra (edición limitada · Verano) (Las Siete Hermanas): La historia de Star (Campaña Ahora por menos) cambia a Maia por Star. La hermana luna (edición limitada · Verano) (Las Siete Hermanas 5): La historia de Tiggy (Campaña | Ahora por menos) avanza hasta Tiggy.",
+      "texto": "La hermana sombra y La hermana perla continúan el ciclo familiar inspirado en la mitología griega y la astrología. Las siete hermanas establece el origen de las investigaciones individuales mediante la muerte del padre adoptivo y centra su primera historia en los ambientes artísticos de Río de Janeiro y París.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466388818",
-        "isbn-9788466381147"
+        "isbn-9788466381147",
+        "isbn-9788466387828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "819181fcaf2eece2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "644bf533296b8513",
+  "origen": "chatgpt-web"
 }

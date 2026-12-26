@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve de Albert Camus en castellano, con 128 páginas y vínculo con clásicos y filosofía. Es lectura adulta corta, para leer seguida o releer por partes. No encaja con quien busca lectura infantil o una novela larga de muchas sesiones.",
+      "texto": "El extranjero ofrece a lectores de narrativa filosófica un protagonista cuya apatía desafía las convenciones morales. Meursault vive en Argelia y responde con indiferencia tanto a la pérdida de su madre como a sus vínculos afectivos. Camus lleva esa actitud hasta un crimen, convirtiendo una existencia aparentemente rutinaria en una reflexión sobre la conciencia y la responsabilidad.",
       "evidencias": [
-        "categorias",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La desconexión emocional de Meursault organiza una novela sobre la dificultad de encontrar significado a los actos humanos. La muerte materna, el afecto de otra persona y la comisión de un crimen reciben respuestas igualmente distantes. Camus utiliza esa continuidad de comportamiento para cuestionar las normas sociales y explorar las consecuencias de vivir sin una conciencia moral reconocible.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por presentarse como edición especial dentro de Best Seller | Ediciones Conmemorativas, en tapa dura de Penguin Bolsillo. Consta con 128 páginas y publicación editorial de 2025-11-27. Frente a un bolsillo, es la opción pensada para conservar o regalar.",
+      "texto": "El extranjero aparece en esta edición especial de tapa dura con 128 páginas. María Teresa Gallego Urrutia y Amaya García Gallego firman la nueva versión castellana de la novela que Camus publicó originalmente en 1942. La encuadernación y la actualización del texto traducido distinguen esta presentación de la obra, ambientada en Argelia y centrada en la indiferencia moral de Meursault.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, con 128 páginas en edición de Penguin Bolsillo. La tapa dura protege un texto breve si se va a releer, prestar o regalar. No consta en Kindle, así que no es la opción para leerlo en el móvil.",
-      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con La muerte feliz (Contemporánea | Narrativa), de Albert Camus, por compartir autor. Se diferencia porque este es El extranjero (edición especial) (Best Seller | Ediciones Conmemorativas).",
+      "texto": "La caída también examina la justicia y las contradicciones del individuo moderno, aunque desarrolla su conflicto mediante un monólogo. La muerte feliz antecede a El extranjero y permite observar una etapa previa de las preocupaciones narrativas de Camus. Aquí la reflexión existencial se construye a través de la indiferencia de Meursault ante el duelo, las relaciones afectivas y un crimen.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466354769",
         "isbn-9788466354967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efb684a963cdf09d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "57b90325c51cb2bb",
+  "origen": "copilot-web"
 }

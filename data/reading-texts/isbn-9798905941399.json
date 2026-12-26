@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que siguen a Jason, una rana robot, mientras observa osos polares en clima frío. Aprenden qué comen, cómo se adaptan y para qué sirve el hielo marino, con preguntas y una actividad al final.",
+      "texto": "Niñas y niños de 6 a 12 años curiosos por animales e inteligencia artificial seguirán a Jason, rana robot. Observa osos polares, su comida, cómo viven en climas fríos y por qué el hielo marino sostiene su supervivencia.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "E-robotic Press ofrece El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares en tapa dura y tapa blanda. Ambas opciones corresponden a un libro de 36 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y seis páginas en tapa dura o blanda encajan de 6 a 12 años con definiciones, datos curiosos y preguntas. Hábitats, cadenas alimentarias, conservación y cambios del entorno se cierran con actividad práctica.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Viaje de Jason la Rana(TM) Robot de IA para Explorar el Mundo del Tyrannosaurus rex mantiene a Jason la Rana cambiando osos polares por Tyrannosaurus rex. Este volumen se queda en hábitats, cadenas alimentarias y conservación de osos polares.",
+      "texto": "El Viaje de Jason la Rana(TM) Robot de IA para Explorar el Mundo del Tyrannosaurus rex lleva al robot a fósiles y dinosaurios. Con osos polares el foco es hielo marino, clima frío, comida y conservación actual.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9798905941535"
@@ -35,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "560b17591d6f7fcf",
+  "encargo": 2,
+  "fuente_hash": "0d0ae8af5d84a477",
   "origen": "meta-web"
 }

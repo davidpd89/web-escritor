@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jota Briones muere tres veces según el título de Eduardo Varas C., un planteamiento que la editorial vincula con el misterio y la narrativa contemporánea. Bunker Books fija la fecha editorial en el 2026-10-14. La obra suma 240 páginas.",
+      "texto": "Las tres muertes de Jota Briones interesa a lectores de narrativa experimental sobre violencia, culpa y responsabilidad criminal. Eduardo Varas C. plantea tres destinos posibles para un mismo delincuente. La estructura permite examinar cómo cambia la interpretación de sus actos según el desenlace y cuestiona la separación entre realidad y ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las tres muertes de Jota Briones, de Eduardo Varas C., consta con Bunker Books en tapa blanda y en Kindle. Son 240 páginas en castellano, con fecha editorial del 2026-10-14. El ISBN 9791399230710 no registra audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Los tres destinos imaginados para Jota Briones organizan una novela que examina distintas consecuencias de la violencia. La repetición de un mismo criminal en escenarios alternativos permite cuestionar cómo se construye la figura del monstruo. El relato utiliza esa estructura para relacionar culpa, identidad y versiones posibles de los acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lugar de los secretos y Las tres muertes de Jota Briones parten de crímenes para explorar sus consecuencias. Tana French sitúa su historia alrededor del asesinato de Chris Harper, ocurrido cerca de un colegio femenino. Eduardo Varas C. desplaza la atención hacia un mismo criminal y tres destinos alternativos, con una estructura que cuestiona la realidad narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491872429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad75b728c7a2754f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "60d5afadf7303389",
+  "origen": "copilot-web"
 }

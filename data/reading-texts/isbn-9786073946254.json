@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lexie Axelson abre con Mariposa (Reinas 1) / Mariposa (Queens Command 1) una serie identificada en el título con el n.º 1. Sus 424 páginas piden empezar por este volumen antes que por entregas posteriores.",
+      "texto": "Inicio de serie de 424 páginas para lectores de romance militar oscuro con jerarquías rígidas y tensión prohibida. Lexie Axelson sitúa el choque en un curso de fuerzas especiales. Encaja con tramas de rivalidad y atracción.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mariposa llega con ISBN 9786073946254 y cubierta blanda como único soporte citado. El impreso alcanza 424 páginas, con fecha editorial del 26 de enero de 2027. Ni Kindle ni audiolibro figuran entre las alternativas de compra.",
+      "modulo": "encaje_documentado",
+      "texto": "La protagonista debe superar el adiestramiento de Kade O'Connell, instructor severo y padre de su exnovio, sin revelar lo que sabe. El conflicto enfrenta disciplina castrense y deseo.",
       "evidencias": [
-        "titulo",
-        "isbn13",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Tras el hielo la tensión entre competición exigente y romance, aunque aquí el entorno es militar y oscuro en vez de deportivo. Frente a A mil por hora, endurece el vínculo con la figura del instructor.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408321965",
+        "isbn-9788466683449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22fcf690e106f99f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cff6607612d5af6b",
+  "origen": "gemini-web"
 }

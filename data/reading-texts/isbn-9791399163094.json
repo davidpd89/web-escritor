@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una aldea de decapitados da nombre y escenario a OCHIKUBIMURA: La Aldea de los Decapitados, de Cho Rokuro. Kibook Ediciones lo clasifica en cómic y novela gráfica y en terror, con 196 páginas en castellano. Su público es el lector adulto de manga de terror que busca una historia cerrada en un solo volumen impreso.",
+      "texto": "Interesa a lectores de manga seinen y terror que prefieren tomo único cerrado de 196 páginas. Fuyumiya, deprimida sin trabajo ni familia, acepta ir a la montaña con su amiga Hata. Estatuas misteriosas, torii derruido y pequeña aldea convierten la escapada en historia perturbadora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kibook Ediciones imprime OCHIKUBIMURA: La Aldea de los Decapitados en tapa blanda como única opción, sin Kindle ni audiolibro. Cho Rokuro firma 196 páginas en castellano bajo el ISBN 9791399163094. La fecha editorial es 2026-10-08.",
+      "modulo": "encaje_documentado",
+      "texto": "Perderse en la montaña, hallar estatuas misteriosas y un torii derruido y llegar a una pequeña aldea forman el arranque perturbador. Depresión previa de Fuyumiya tiñe la escapada antes de entrar en la aldea.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batman: Detective Comics núm. 11/ 36 se anuncia como historia gótica de Batman en serie abierta. OCHIKUBIMURA cierra en cambio en tomo único de aldea, estatuas y torii derruido.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419811455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a7e49ef5f838988",
+  "encargo": 2,
+  "fuente_hash": "d1a0bb005b9ef268",
   "origen": "meta-web"
 }

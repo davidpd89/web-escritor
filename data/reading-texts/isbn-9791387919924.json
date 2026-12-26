@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yuama continúa un Manga Yuri romántico en el tomo que el título marca como 05/06. La numeración indica una serie de seis entregas y sitúa esta cerca del cierre.",
+      "texto": "Interesa a lectoras yuri desde los 12 años: el tomo 5 acerca el final de Shizuku y Kaori. Escribir su historia de amor y visitar el hospital fortalecen una relación que Shiori rechaza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "164 páginas en tapa blanda forman el volumen 5 publicado por Planeta Cómic. Un amor de tinta y espuma nº 05/06: 5 (Manga Yuri) no consta en Kindle ni en audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Hospital, visitas a Kaori enferma y rechazo de Shiori, su hermana pequeña, dan el peso delicado a este tomo 5 de 164 páginas. La recomendación desde los 12 años acompaña un romance yuri agridulce donde Shizuku escribe su historia de amor.",
       "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Shizuku se queda junto a Kaori y convierte visitas hospitalarias en escritura de su historia. El conflicto se desplaza del fingimiento inicial a la oposición familiar y al final cercano.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un amor de tinta y espuma nº 04/06: 4 (Manga Yuri) precede directamente a esta entrega de Yuama. Café Liebe nº 12 (Manga Yuri), de Miman, cambia de serie y de autora manteniendo la etiqueta Manga Yuri.",
+      "texto": "Un amor de tinta y espuma nº 04/06 descubre la enfermedad tras desmayo en el parque con Ruri y plantea dejar de fingir que son novias. Este tomo 5 responde con Shizuku quedándose, visitando el hospital, escribiendo su historia y afrontando a Shiori.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387918224",
-        "isbn-9791387921880"
+        "isbn-9791387918224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b68e56338f3db6c",
+  "encargo": 2,
+  "fuente_hash": "ca3a9533c41832a7",
   "origen": "meta-web"
 }

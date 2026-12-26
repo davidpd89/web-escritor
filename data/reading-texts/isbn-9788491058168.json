@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en la narrativa breve de Franz Kafka pueden acercarse a ella mediante La metamorfosis y otros cuentos: Ediciones icónicas. Penguin Clásicos reúne el contenido en un volumen de 144 páginas.",
+      "texto": "Quien entra en Kafka por relatos breves puede empezar por Gregor Samsa convertido en bicho monstruoso. Le acompañan La condena y El fogonero, tres piezas que el autor planeó publicar juntas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La Metamorfosis. Y otros relatos comparte con La metamorfosis y otros cuentos: Ediciones icónicas la presencia de La Metamorfosis y la estructura de recopilación narrativa. Carta al padre: Edición con prólogo y notas ofrece, en cambio, un texto epistolar acompañado de materiales de comentario.",
+      "modulo": "encaje_documentado",
+      "texto": "Familia, identidad, pequeñoburguesía, dinero y deberes filiales atraviesan los tres relatos. La transformación de Gregor es el golpe inicial; los otros dos textos completan ese mundo de obligación y culpa.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ediciones icónicas de Penguin Clásicos recoge La metamorfosis con La condena y El fogonero en 144 páginas. La selección recupera el conjunto que Kafka quiso reunir y no llegó a concretar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Metamorfosis. Y otros relatos cambia El fogonero por La muralla china junto a La metamorfosis y La condena. Esta edición icónica mantiene en cambio el trío pensado por Kafka para salir junto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441444928",
-        "isbn-9788410908239"
+        "isbn-9788441444928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5078fb0530850b46",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "24a49878db2374f6",
+  "origen": "meta-web"
 }

@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quienes buscan una lectura breve de terror clásico, La llamada de Cthulhu (Ed. 2026) (Clásicos ilustrados) ocupa 112 páginas. Editorial Alma publica este título de H. P. Lovecraft en castellano.",
+      "texto": "El lector recomendado empieza por dos piezas breves de Lovecraft en edición ilustrada. Junta La llamada de Cthulhu y El ser en el umbral en 112 páginas de tapa dura, con traducción de Jesús Cañadas e ilustración de Sebastián Cabrol.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La primera dio lugar a los Mitos de Cthulhu y reescribió la novela gótica como mitología moderna. Dioses innombrables, posesiones, manuscritos maléficos y horrores sin forma pueblan estas páginas de pesadilla.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llamada de Cthulhu y El color que cayó del cielo (Ficción Kids) comparte con este libro la narración que encabeza ambos títulos, pero incorpora una segunda obra identificada por su nombre. Los mitos de Cthulhu (Panorama) ofrece otra aproximación editorial al universo narrativo de Cthulhu.",
+      "texto": "En las montañas de la locura y otros relatos amplía la selección en Clásicos ilustrados. Este tomo se queda en dos textos, La llamada de Cthulhu y El ser en el umbral, para una entrada corta al ciclo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427251670",
-        "isbn-9791387752415"
+        "isbn-9788417430047",
+        "isbn-9788432237676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6a4958c1e28508f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "dcc0eb9a23a98456",
+  "origen": "meta-web"
 }

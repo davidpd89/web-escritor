@@ -3,43 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Los nueve libros, de Flavia Company i Navau, pertenece a la narrativa contemporánea y presenta desde su título una referencia a nueve libros. Su extensión de 608 páginas lo sitúa entre las obras narrativas largas, un dato relevante para lectores adultos interesados en propuestas literarias de amplio desarrollo.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de la voz de Haru organiza una estructura de relatos entrelazados que relacionan experiencias íntimas con preguntas universales. La obra plantea que el valor de los acontecimientos reside también en sus efectos posteriores, más allá de las emociones inmediatas. El amor, la muerte y la continuidad de la existencia aparecen dentro de una narración de orientación reflexiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Navona Editorial publica Los nueve libros en tapa blanda, con 608 páginas en castellano. El volumen está identificado con el ISBN 9788410180635 y tiene fecha de publicación editorial del 2026-06-30.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llave: Mi vuelta al mundo en solitario comparte con Los nueve libros la autoría de Flavia Company i Navau y el interés por una propuesta narrativa construida alrededor de un concepto central. La llave anuncia expresamente una vuelta al mundo en solitario, mientras que Los nueve libros utiliza una referencia a nueve libros como elemento identificador de su título.",
+      "texto": "La llave también utiliza la transformación personal como eje, pero desarrolla esa búsqueda mediante una vuelta al mundo en solitario. Un corazón orgulloso presenta un conflicto más concreto: una escultora en los Estados Unidos de los años treinta debe afrontar una disyuntiva personal. Los nueve libros apuesta por una composición de narraciones donde Haru reflexiona sobre el tiempo y el significado de lo vivido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410180949"
+        "isbn-9788410180949",
+        "isbn-9789992083130"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "59d2849224fc0a3a",
+  "encargo": 2,
+  "fuente_hash": "e4c07539d88d1776",
   "origen": "copilot-web"
 }

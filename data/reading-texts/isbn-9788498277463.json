@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcos-Ricardo Barnatán reúne seis décadas de escritura poética (1965-2026) en A los astros y a la luna. Poesía reunida (1965-2026). Conviene a lectores que buscan una panorámica cronológica de un autor frente a una antología temática breve. Su extensión amplia pide una lectura pausada y por tramos.",
+      "texto": "La poesía reunida de Marcos-Ricardo Barnatán entre 1965 y 2026 interesa a lectores de poesía española contemporánea. El volumen permite recorrer una escritura caracterizada por la experimentación verbal y las referencias culturales. Jaime Siles destaca sus vínculos con el barroco de Góngora y la condensación expresiva presente en Arcana mayor.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Dilema reúne este volumen en 580 páginas en tapa blanda, en castellano, con fecha 2026-10-30. El formato impreso concentra todo el recorrido poético de A los astros y a la luna. Poesía reunida (1965-2026) en una única tirada en rústica. Cada ejemplar mantiene la secuencia cronológica de 1965 a 2026 sin divisiones en tomos separados.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 17 años marcan la edad mínima recomendada para esta recopilación de poesía. Sus 580 páginas reúnen una trayectoria extensa, con cambios de lenguaje y referencias a tradiciones literarias como el barroco. La dificultad procede principalmente de la densidad expresiva, la experimentación formal y las alusiones culturales, más que de un conflicto narrativo.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El recorrido poético de 1965 a 2026 permite observar la evolución del lenguaje de Marcos-Ricardo Barnatán durante varias décadas. Su escritura combina ecos de Góngora con procedimientos de condensación verbal asociados a Arcana mayor. La lectura se articula alrededor de las posibilidades expresivas del poema y de una concepción de la palabra vinculada al misterio.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como si hubiera muerto una niña remite a la tradición poética española de la generación del 50 y dialoga con un título anterior de Carlos Sahagún. A los astros y a la luna ofrece un recorrido más amplio por la obra de Marcos-Ricardo Barnatán, desde 1965 hasta 2026. Ambos permiten acercarse a la poesía española contemporánea, aunque desde propuestas y estructuras diferentes.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387599485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0685e98a9287256",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "586c2f5445437e92",
+  "origen": "copilot-web"
 }

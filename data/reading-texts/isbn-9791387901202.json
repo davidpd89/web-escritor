@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juegos de búsqueda visual en escenarios de jardines secretos definen Princesas. ¿Dónde están las Princesas? Jardines secretos (¿Dónde está?), obra de Disney en 48 páginas. Libros Disney lo editó en tapa dura el 2026-09-09 dentro de Infantil y juvenil > Edad sin indicar > Actividades, manualidades y juegos.",
+      "texto": "Niñas desde los 5 años que buscan en escenas tienen aquí jardines secretos de Princesas Disney. Entre flores y árboles se esconden Ariel, Jasmine, Rapunzel y Bella.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, 48 páginas en tapa dura entrenan atención, concentración y percepción visual. Cada jardín añade objetos y tesoros botánicos para buscar además de princesas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Funciona con la misma mecánica de localización de personajes que Toy Story. ¿Dónde están los juguetes? (¿Dónde está?), de Disney y Zootrópolis. ¿Dónde están Judy y Nick? (¿Dónde está?), de Disney. La diferencia para quien lo abre está en el universo y el escenario: Princesas. ¿Dónde están las Princesas? Jardines secretos (¿Dónde está?) traslada el reto a jardines secretos de princesas, lejos de las propuestas de pegatinas o destrucción de Stitch. Destroza este libro, de Disney.",
+      "texto": "Disney. ¿Dónde está? Especial Navidad busca personajes Disney y Pixar en aventura navideña. Jardines secretos se queda entre flores y árboles, con tesoros botánicos y princesas escondidas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901578",
-        "isbn-9791387901455",
-        "isbn-9791387901561"
+        "isbn-9791387902254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89623462fd9b77f2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "616a308a2dac9920",
+  "origen": "meta-web"
 }

@@ -4,46 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de la ciencia ficción combinada con aventuras y elementos de misterio. Sus 544 páginas ofrecen una lectura extensa, alejada de lo que busca quien prefiere relatos breves o novelas centradas principalmente en conflictos cotidianos sin componentes de ficción científica.",
+      "texto": "El despertar de Ryland Grace sin recuerdos inicia una historia de exploración espacial para lectores de ciencia ficción científica. Su nave está lejos de la Tierra y sus compañeros han muerto. La misión consiste en detener una amenaza capaz de acabar con la humanidad, pero primero debe averiguar qué ocurrió y por qué está allí.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un astronauta recupera la conciencia después de un coma prolongado y descubre que es el único superviviente de su tripulación. La amnesia le impide comprender inicialmente el propósito de la misión. El relato avanza mediante recuerdos recuperados y problemas científicos que debe resolver para impedir una catástrofe terrestre desde una nave interestelar.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada incorpora cantos tintados y encuadernación en tapa dura, características físicas relevantes para quienes coleccionan libros. Publicada por Penguin Bolsillo el 8 de abril de 2026, contiene 544 páginas en castellano y se identifica mediante el ISBN 9791387871185.",
+      "texto": "Proyecto Hail Mary se presenta aquí en una edición especial limitada de Penguin Bolsillo, con tapa dura y cantos tintados. El volumen contiene 544 páginas y conserva la historia de Ryland Grace y su misión interestelar. Los cantos decorados y la encuadernación distinguen esta presentación de las versiones ordinarias de bolsillo.",
       "evidencias": [
         "titulo",
+        "edicion",
         "editorial",
-        "formato_edicion",
         "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la edición limitada con sus cantos tintados como objeto de colección o regalo. El formato Kindle evita transportar las 544 páginas del ejemplar impreso y facilita la lectura durante desplazamientos. El audiolibro permite seguir la narración mientras se realizan otras actividades que dejan las manos ocupadas.",
-      "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte con esta novela la autoría de Andy Weir, el género de ciencia ficción y el tratamiento físico de edición limitada. Otra opción es Universo Andy Weir (edición estuche con: El marciano | Proyecto Hail Mary | Artemisa) (Best Seller | Ficción), que reúne varias obras del autor frente al volumen individual de 544 páginas.",
+      "texto": "El marciano comparte el aislamiento espacial y la necesidad de aplicar conocimientos científicos para sobrevivir, pero parte de una evacuación que deja atrás al protagonista. Proyecto Hail Mary añade una amnesia inicial y una amenaza de extinción para la humanidad. Universo Andy Weir reúne ambas novelas junto a Artemisa, centrada en una conspiración dentro de una ciudad lunar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413143781",
+        "isbn-9791388147272",
         "isbn-9791388147470",
         "isbn-9791387652043"
       ]
@@ -51,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94484911f05cd733",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1e45236e6384c0e6",
+  "origen": "copilot-web"
 }

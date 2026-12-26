@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terror en cómic y 264 páginas, con el título lo identifica como 09/27, apuntan a quien ya sigue series numeradas de ese género y lee en viñetas. No encaja con quien evita el terror, busca una novela en prosa o quiere empezar por un volumen sin numeración previa. La extensión exige más tiempo que un número breve de grapa.",
+      "texto": "Atrae a quien sigue los Archivos de Eerie por autores y portadas, no solo por sustos. El volumen 9 reúne los números 42 a 46 de la revista original. Richard Corben, Doug Moench, Reed Crandall y Paul Neary firman historias clásicas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "264 páginas en tapa blanda se hojean y se prestan como cómic en papel, con el peso propio de un volumen grueso. En Kindle, esas mismas páginas se llevan en el móvil y se leen sin cargar el ejemplar. La decisión es entre ver las viñetas en papel o ganar portabilidad en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Recopilación de revista con relatos de terror y color concentrado en las cubiertas de Luis Domínguez y Sanjulián. Colaboradores habituales como Tom Sutton, Steve Skeates, Esteban Maroto y Jerry Grandenetti dan variedad gráfica. El placer está en comparar manos dentro de un mismo formato.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 09/29: 9 (Terror) comparte autoría de Varios autores y el planteamiento de cómic de terror con numeración visible en el título. La diferencia inmediata es la cabecera y la serie a la que remite cada numeración, 09/27 frente a 09/29. Quien coleccione una de las dos debe fijarse en ese dato antes de comprar el otro.",
+      "texto": "Eerie 19/27 se presenta desde Primo Eerie, entre monstruos, necrófagos y terrores que erizan la piel. Este volumen 9 ordena la lectura por números originales, autores reconocibles y portadas a color. Uno pone el acento en el anfitrión macabro; el otro, en la nómina y la procedencia editorial.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406116"
+        "isbn-9788411406505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a2101e672aee4ee",
+  "encargo": 2,
+  "fuente_hash": "56775e1089043713",
   "origen": "meta-web"
 }

@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ortografía jurídica (Narrativa), de Alfredo Asumendi, se sitúa entre el humor y la política de actualidad. Su título relaciona las convenciones de escritura con el ámbito jurídico, mientras la denominación Narrativa identifica la forma literaria de esta obra publicada por Plasson e Bartleboom.",
+      "texto": "Interesa a lectores adultos de comedia política y sátira sobre España. Alfredo Asumendi sigue la búsqueda de una Constitución extraviada en un baño de bar madrileño que arreglaría el país.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ortografía jurídica (Narrativa) se publica en tapa blanda, con 528 páginas en castellano. Plasson e Bartleboom edita este volumen de Alfredo Asumendi, identificado con el ISBN 9788410483606 y fechado el 2026-11-23.",
+      "modulo": "encaje_documentado",
+      "texto": "Pensiones a medio pagar, bares de viejo y calles sucias encierran desencanto político y memoria perdida. Una Constitución olvidada detrás de un retrete desata persecución entre facciones y militantes.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics) trata corrupción española en viñetas. Nuestra pandilla (Contemporánea | Narrativa), de Philip Roth, cambia Madrid lisérgico por narrativa de Roth.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417247003",
+        "isbn-9788499082165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "133dd44aa994bfc8",
-  "origen": "copilot-web"
+  "fuente_hash": "90b472e80e0422e0",
+  "origen": "meta-web"
 }

@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción de H.G. Wells que buscan una novela de 208 páginas. No encaja con quien prefiere historias realistas sin invasiones ni elementos fantásticos.",
+      "texto": "Quien busca el origen de las invasiones extraterrestres tiene aquí la novela de Marte de H. G. Wells. Su interés está en la mirada científica y política sobre una humanidad segura de sí misma que descubre su fragilidad.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La guerra de los mundos: Ediciones icónicas solo está en tapa blanda, como libro de bolsillo de 208 páginas. Ese tamaño encaja para llevarlo en mochila y leerlo en trayectos sin el peso de una edición grande. Si buscas leer en pantalla, esta ficha no ofrece alternativa digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Marcianos llegados de Marte ponen en cuestión la supervivencia humana en una fábula con descripciones científicas. La amenaza exterior sirve para hablar de vanidad, tecnología futura y entresijos políticos, más que de una victoria heroica.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Félix J. Palma firma la introducción de esta entrega de Penguin Clásicos. Recupera además la traducción clásica de Julio Vacarezza, leída por generaciones enteras, en un volumen de bolsillo de 208 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El hombre invisible, de H.G. Wells, por autoría y ciencia ficción. Se diferencia de La isla del doctor Moreau en el conflicto que anuncia el título, aquí una guerra entre mundos.",
+      "texto": "Frente a El hombre invisible, donde el peligro nace de un científico que se oculta, aquí la amenaza llega de Marte y afecta a toda la humanidad. La máquina del tiempo comparte la especulación científica de Wells, pero cambia la invasión por el viaje a un futuro lejano.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491055419",
-        "isbn-9788408289197"
+        "isbn-9788491052395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "003bd8b970aa5dca",
+  "encargo": 2,
+  "fuente_hash": "e5c4654edff06adb",
   "origen": "meta-web"
 }

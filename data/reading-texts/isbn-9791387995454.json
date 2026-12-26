@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terror, cómic y novela gráfica y relatos definen Cthulhu 34, de Varios autores en Diabolo Ediciones, para lectores adultos que buscan historias inquietantes en viñetas. Quien evita el terror, prefiere prosa continua o busca un tomo infantil quedará fuera de ese planteamiento. Sus 136 páginas también lo sitúan como lectura breve frente a una novela de terror extensa.",
+      "texto": "Número 34 de revista para lectores de cómic de terror por historias cortas, con más páginas que nunca. Trae Mantícora, La casa que heredé, El payaso y la muerte y Alambre de espino.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda (Bunko) de Diabolo Ediciones dan un tomo manejable para leer relatos sueltos y llevarlo en una bolsa pequeña. Ese formato favorece abrirlo por una historia concreta y releerla sin sostener un álbum grande. Para coleccionar junto a otros tomos de terror, ocupa menos estantería que un volumen en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Antología de oscuridad, misterio y horror que cierra el último episodio de Kadath entre relatos independientes. Se lee a saltos por pesadilla elegida, no como novela gráfica continua.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos victorianos de fantasmas para Navidad (Clásica) comparte el terror en relatos breves de Varios autores. La diferencia está en el formato: cuentos frente a cómic y novela gráfica.",
+      "texto": "Cuentos victorianos de fantasmas para Navidad recopila trece cuentos victorianos en prosa. Creepy nº 09/29 es recopilatorio clásico de terror en cómic; Cthulhu 34 mezcla historias nuevas y final de Kadath.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445022955"
+        "isbn-9788445022955",
+        "isbn-9788411406116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17e766e27748c331",
+  "encargo": 2,
+  "fuente_hash": "fa5388e10a98306e",
   "origen": "meta-web"
 }

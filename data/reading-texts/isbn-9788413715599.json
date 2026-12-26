@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "German Orozco y José Luis Ucha firman un noir purpurina titulado Rainbow Hills. El paréntesis CAOS forma parte del título y Bang Ediciones lo cataloga como cómic y novela gráfica. Su extensión es de 128 páginas.",
+      "texto": "Viñetas de investigación con esposas mágicas: German Orozco y José Luis Ucha cruzan pesquisa callejera y fauna feérica en 24 horas. Funciona para quien busque un giro cínico dentro de escenarios de cuento.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda componen Rainbow Hills: Un noir purpurina (CAOS). Bang Ediciones registra esa única vía, en castellano y con ISBN 9788413715599. La fecha editorial es 2026-11-23.",
+      "modulo": "encaje_documentado",
+      "texto": "La desaparición del cuerno de Fabio durante su concierto obliga a Rita y Ramona a colaborar encadenadas con un margen de 24 horas antes de la fiesta central de Fedora. El conflicto une urgencia policial y choque de modales en un entorno fantástico.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El departamento de asuntos folkloespirituales del ayuntamiento de kamakura comparte la convivencia entre burocracia y criaturas sobrenaturales, aunque en clave más reposada. Bungou stray dogs 02 aprieta el registro hacia el duelo de facciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467984620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9c69f5c1016de2c",
-  "origen": "meta-web"
+  "fuente_hash": "e165e5c20c6498e2",
+  "origen": "gemini-web"
 }

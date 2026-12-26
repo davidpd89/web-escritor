@@ -4,27 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue manga de humor y busca el tomo que el título identifica como el n.º 11. No encaja con quien prefiere empezar una serie desde el principio o busca una novela solo con texto.",
+      "texto": "La undécima entrega de Grand Blue Dreaming encaja con aficionados a las comedias de grupo y las excursiones accidentadas. En esta ocasión, los integrantes del club de buceo visitan una isla cuya apariencia paradisíaca oculta circunstancias que ninguno había previsto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, con 192 páginas para leer en papel y guardar junto a otros tomos. Es un formato manejable para llevarlo fuera de casa sin el peso de una edición mayor.",
+      "modulo": "encaje_documentado",
+      "texto": "El aislamiento insular proporciona el escenario para una aventura construida alrededor de expectativas frustradas. La presencia inesperada de otros elementos en una isla aparentemente deshabitada altera los planes del grupo y convierte el viaje recreativo en una sucesión de complicaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Grand Blue Dreaming nº 16, de Kenji Inoue, Kimitake Yoshioka, porque comparte autoría y serie. Se diferencia en el número de tomo, ya que este título lo identifica como el n.º 11.",
+      "texto": "Grand Blue Dreaming nº 16 comparte el recurso de convertir una escapada en una experiencia muy distinta de la prevista. En aquella entrega predominan las complicaciones románticas, mientras el tomo 11 desarrolla el humor mediante los descubrimientos inesperados del club de buceo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388101830"
@@ -33,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e375e68dcd4a455",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "de34ca8df7431971",
+  "origen": "chatgpt-web"
 }

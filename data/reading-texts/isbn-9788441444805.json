@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "256 páginas reúnen las Narraciones extraordinarias de Edgar Allan Poe en formato de relatos. Su extensión queda por debajo de colecciones más amplias del mismo autor y permite avanzar cuento a cuento.",
+      "texto": "Para lectores que conocen a Poe por cine y televisión y buscan intensidad original. Relatos concentrados y personalísimos llevan lo humano por caminos pavorosos en 256 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Narraciones extraordinarias se ofrece en tapa blanda y en Kindle, ambas opciones vinculadas a Editorial Edaf. El impreso tiene 256 páginas y fecha de 2026-03-13; Kindle mantiene la misma recopilación de Edgar Allan Poe sin ese tomo físico en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Misterio y terror con pulso de campana gigantesca, más allá de contenido melodramático. Vida de sombras penetrada por descubrimientos inéditos en obra universalmente conocida del bostoniano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) anuncia trece relatos de Edgar Allan Poe en su presentación. Cuentos de terror nombra directamente ese género en el título, frente a Narraciones extraordinarias, que subraya lo extraordinario.",
+      "texto": "El gato negro ilustrado suma misterio e imaginación con imágenes. Los crímenes de la Rue Morgue desafía con enigma policial parisino; Narraciones extraordinarias presenta el núcleo más conocido sin centrarse en un caso.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058458",
-        "isbn-9788467083927"
+        "isbn-9788477026204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18d5eef558426ce6",
+  "encargo": 2,
+  "fuente_hash": "fe2ca7c53995c1f0",
   "origen": "meta-web"
 }

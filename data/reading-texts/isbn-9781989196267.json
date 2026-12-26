@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "74 páginas de A R.Ruiz componen una ficción contemporánea sobre discapacidad, según su clasificación. Es una lectura breve de Far Signal Books, alejada en extensión de una novela larga.",
+      "texto": "Quien lee ciencia ficción breve sigue a Elena Vela, ingeniera de Continuidad, el día en que se firma la paz. Más de dos millones de conciencias serán desconectadas en veinticuatro horas, incluida la de Tomás.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras veintisiete años de guerra, los soldados caídos hablan con sus familias gracias a Continuidad. Elena decide qué significa salvar una vida mientras alguien intenta impedir que termine la guerra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La estación deshabitada, del mismo A R.Ruiz, se clasifica en colonización y exploración espacial. Cuando Termine la Guerra queda en ficción contemporánea sobre discapacidad, con 74 páginas.",
+      "texto": "Modo manual sitúa en 2097 sistemas que coordinan tránsito, energía, hospitales y comunicaciones. La estación deshabitada lleva veintitrés años de colonos en Meridian ante Nacre; aquí la cuenta atrás es de veinticuatro horas.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781989196342"
+        "isbn-9781989196342",
+        "isbn-9781989196403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1705fe03cead0dc",
+  "encargo": 2,
+  "fuente_hash": "4af039ca58cdf10e",
   "origen": "meta-web"
 }

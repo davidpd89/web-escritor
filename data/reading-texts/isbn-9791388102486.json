@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francia, España, Alemania e Italia aportan más de 17 autores a Manga Issho nº 08: 8 (Universo Planeta Manga), antología europea de 336 páginas. Series e historias cortas conviven en un volumen de Planeta Cómic pensado para probar géneros distintos.",
+      "texto": "Adecuado para aficionados al manga que quieren picotear series y relatos breves firmados por autores de Francia, España, Alemania e Italia. Esta octava entrega de Universo Planeta Manga reúne más de 300 páginas —336 en total— con registros variados. Quien busque una sola trama continua no la hallará aquí.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Shonen, seinen, BL y yuri conviven en una antología al estilo japonés impulsada por cuatro editoriales europeas. Esa mezcla de géneros en más de 300 páginas define la lectura, frente a seguir una sola serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aunque figura recomendado a partir de 6 años, la antología mezcla shōnen y seinen junto a propuestas BL y yuri. Conviene revisar cada historia corta antes de compartirla con lectores muy pequeños, porque el abanico temático no es uniforme.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne piezas cortas y continuaciones de cuatro editoriales europeas con más de 17 autores de Francia, España, Alemania e Italia. El tomo en tapa blanda alterna registros de shōnen, seinen, BL y yuri en 336 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Manga issho n? 07 (Universo planeta manga) es el número anterior de la misma antología europea. Planeta Manga nº 07: 7 (Universo Planeta Manga) comparte colección, pero Manga Issho nº 08 reúne talento de cuatro editoriales europeas.",
+      "texto": "Frente a Planeta Manga nº 07, más ligado al seguimiento de series de la casa, este número amplía el cruce de editoriales europeas en formato antológico. Con Manga issho n? 07 comparte la fórmula de escaparate coral, pero avanza en la numeración de la colección.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388100796",
-        "isbn-9791388102295"
+        "isbn-9791388102295",
+        "isbn-9791388100796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bc4f47edb03d755",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7daf921f5dba04c0",
+  "origen": "gemini-web"
 }

@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue a Croqueta y Empanadilla y quiere una historia navideña breve de 52 páginas. No encaja con quien busque novela larga o ensayo; Una navidad con Croqueta y Empanadilla (NOVELA GRAFICA), de Ana Oncina, trabaja el humor cotidiano de adornar el árbol y los propósitos.",
+      "texto": "Seguidores de Croqueta y Empanadilla tienen una entrega navideña breve de Ana Oncina, con árbol, polvorones y propósitos incumplidos. Son 52 páginas para estas fechas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Adornar el árbol e hincharse a polvorones sustituyen la convivencia larga por escenas de temporada. La pareja vuelve en clave dulce de Navidad, sin viaje ni mudanza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición en tapa blanda con 52 páginas en castellano, publicada el 2026-11-12. Consta como cómic y novela gráfica y presenta a los personajes de Ana Oncina en un especial de Navidad.",
+      "texto": "Ediciones la Cúpula la presenta en tapa blanda como edición especial navideña de 52 páginas. Se distingue de los volúmenes numerados por centrarse solo en árbol, propósitos y polvorones.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 52 páginas, la tapa blanda resulta manejable para regalo y lectura rápida en sobremesa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Croqueta y empanadilla - 20ª edición (NOVELA GRAFICA), de Ana Oncina, que recoge el inicio de la pareja, esta entrega se centra en la Navidad. Con Croqueta y Empanadilla 1, de Ana Oncina, comparte autores y tono de humor cotidiano, pero aquí condensa la acción en un especial navideño.",
+      "texto": "Croqueta y Empanadilla en Japón cambia Navidad por aventuras niponas de la pareja. Croqueta y Empanadilla 1 presenta enamorarse e irse a vivir juntos, antes de estos polvorones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418809118",
-        "isbn-9788410264755"
+        "isbn-9788411616232",
+        "isbn-9788410264755",
+        "isbn-9788418809118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "851f9d3c2e89566f",
+  "encargo": 2,
+  "fuente_hash": "acb96a8adf5dbece",
   "origen": "meta-web"
 }

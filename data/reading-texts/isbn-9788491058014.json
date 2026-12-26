@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rebeca encaja con lectores adultos que disfrutan del misterio dentro de la literatura clásica. Su extensión de 464 páginas responde menos a las preferencias de quienes buscan una lectura breve que puedan terminar en pocas sesiones.",
+      "texto": "Lectores de suspense psicológico clásico llegan a Manderley con la segunda señora De Winter y un marido apenas conocido. La mansión en Cornualles guarda intacta la presencia de Rebeca muerta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rebeca puede leerse en tapa blanda de bolsillo o en Kindle. La edición física reúne 464 páginas en un formato pensado para facilitar el transporte, mientras que la digital permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Habitación intacta, vestidos listos y señora Danvers devota a la primera esposa ahogan a la joven esposa. Investigar el verdadero destino de Rebeca convierte presentimiento en secreto de Manderley.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebeca comparte autoría con Después de medianoche. Trece historias para no dormir: Prólogo de Stephen King, una colección de suspense psicológico. Ambas obras permiten acercarse a la narrativa de misterio de Daphne Du Maurier, aunque la segunda distribuye la lectura entre historias independientes.",
+      "texto": "Carmilla (edición especial conmemorativa) forja el vampiro femenino en terror gótico breve. Rebeca se queda en cambio en mansión, matrimonio nuevo y fantasmal primera esposa sin vampiro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467084429"
+        "isbn-9788491058274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "564a5419a46e5e7b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "780430796922150d",
+  "origen": "meta-web"
 }

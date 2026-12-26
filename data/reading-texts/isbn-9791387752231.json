@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere volver a los casos cortos de Arthur Conan Doyle en orden de lectura manejable. Las aventuras de Sherlock Holmes (El Jardín Secreto) es misterio en formato relato, con 304 páginas repartidas en piezas independientes. No encaja con quien espera novela larga con un solo caso.",
+      "texto": "Para lectores que entran en Holmes por relatos breves y variados junto a Watson. Doce casos de The Strand Magazine incluyen un carbunclo, una banda moteada y una liga de pelirrojos, entre escándalos y desapariciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 304 páginas en la edición de Editorial Alma. Ese acabado protege las relecturas sueltas y queda bien como ejemplar de colección en estantería. No hay en esta referencia tapa blanda ni Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Casos de escándalos aristocráticos, desapariciones y crímenes imposibles resueltos por observación y deducción. El Londres victoriano sostiene relatos ágiles que fijaron bases de la ficción detectivesca moderna.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las memorias de Sherlock Holmes reúne otro volumen ilustrado con Moriarty en el horizonte. Escándalo en Bohemia se centra en un visitante enmascarado en Baker Street; Las aventuras ofrece variedad de doce casos para picotear.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491056850",
+        "isbn-9791370310066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ceab15d010bd0414",
+  "encargo": 2,
+  "fuente_hash": "bdb7cf4d09cd47c7",
   "origen": "meta-web"
 }

@@ -4,24 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El castillo interesa a quienes buscan la narrativa extensa de Franz Kafka dentro de los clásicos literarios. Austral Editorial publica esta novela en castellano con una extensión de 464 páginas.",
+      "texto": "Lectores pacientes de Kafka que aceptan un peregrinaje infinito por un pueblo tienen aquí su novela del agrimensor. Joseph K. necesita permiso del castillo antes de empezar el trabajo para el que fue llamado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un encargo sencillo se atasca en aclaraciones con autoridades que señorean el pueblo desde el castillo. La acción es buscar acceso y beneplácito, calle a calle, sin ponerse manos a la obra.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La metamorfosis y otros cuentos (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) permite conocer la faceta de Franz Kafka como autor de relatos. Incluye La metamorfosis, La condena y El fogonero, mientras que El castillo presenta una novela independiente.",
+      "texto": "La metamorfosis y otros cuentos concentra en relatos breves familia, dinero y deberes filiales. El castillo estira en cambio la espera ante la autoridad durante 464 páginas de novela.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788466397148"
@@ -30,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d56cb1b7cc53dc3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3d4d06ddcb085b7a",
+  "origen": "meta-web"
 }

@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Osvaldo Baigorria publica en ZONA DE ENSAYOS esta obra, ya en su 3ra ed según el título. Quien lee ensayo y conoce esa colección de Interzona tiene aquí una reedición, no una primera aparición.",
+      "texto": "Reedición ampliada de 216 páginas para lectores de ensayo cultural que cuestionan la productividad continua. Osvaldo Baigorria reúne textos sobre pereza, ocio y crítica al consumo desde 1995.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con el sudor de tu frente (3ra ed) (ZONA DE ENSAYOS) alcanza 216 páginas en tapa blanda en Interzona, con fecha del 23 de noviembre de 2026. Osvaldo Baigorria firma esa tercera edición en castellano, ISBN 9789877901399, sin tapa dura ni formato digital.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Contrapone contemplación y utopías antiproductivistas a la alienación del tiempo libre contemporáneo. Convoca referencias de Séneca a Roland Barthes, Kropotkin, Stevenson y Charles Fourier.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la felicidad a la facilidad desplaza el debate hacia el confort y la ligereza, sin el eje histórico sobre trabajo y ocio. Descendientes de tiresias plantea una pausa frente al ruido mediático, con menor carga de archivo ensayístico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370674397",
+        "isbn-9788409949915"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97061bcfc5a839bb",
-  "origen": "meta-web"
+  "fuente_hash": "597ce924535faa68",
+  "origen": "gemini-web"
 }

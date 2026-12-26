@@ -4,41 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta el español con frecuencia y quiere la obra lexicográfica académica de referencia. Se dirige a hablantes de español repartidos por todo el mundo. Quien busque lectura seguida o un diccionario de bolsillo encontrará aquí una obra de consulta en dos volúmenes.",
+      "texto": "La vigesimocuarta edición del Diccionario de la lengua española está destinada a quienes necesitan consultar el vocabulario del español en una obra académica. Resulta pertinente para docentes, correctores, traductores y estudiantes. La Real Academia Española presenta esta edición en dos volúmenes, dentro de una tradición lexicográfica iniciada en 1780.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El Diccionario de la lengua española. Vigesimocuarta edición recoge el léxico del español en dos volúmenes. Su trayectoria arrancó en 1780, con una edición renovada que prescindía de las citas de autores y retomaba el primer diccionario académico. La clasificación es guías y referencia.",
+      "texto": "El Diccionario de la lengua española reúne el trabajo lexicográfico de la Real Academia Española en una obra de consulta general. Su enfoque es académico y se dirige al conjunto de hablantes del español, no a una especialidad profesional concreta. La edición mantiene la continuidad histórica del diccionario publicado por primera vez en 1780.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura con s/cub. + estuche, sus 3672 páginas quedan protegidas para la consulta habitual en casa o en la biblioteca. Es una edición para tener a mano y usar durante años, no para llevar en la mochila.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Glosario panhispánico de términos jurídicos (NUEVAS OBRAS REAL ACADEMIA), de Real Academia Española, comparte la autoría de la Real Academia Española y el carácter de obra de referencia. El Diccionario de la lengua española abarca el léxico general del español, mientras el glosario se centra en términos jurídicos.",
+      "texto": "Glosario panhispánico de términos jurídicos también busca aclarar significados, pero limita su vocabulario al ámbito legal y adapta las explicaciones al lenguaje claro. Diccionario de la lengua española ofrece una consulta lingüística general. La diferencia principal está en la amplitud del léxico y en el público al que se dirige cada obra.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788467081107"
@@ -47,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae6377bf85e23c2d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8eb82bfa96e9fa6c",
+  "origen": "copilot-web"
 }

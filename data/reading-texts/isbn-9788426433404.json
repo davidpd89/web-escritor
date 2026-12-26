@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor inventado (Premio Lumen 2026) (Narrativa) encaja con lectores interesados en ficción contemporánea de extensión media firmada por Paula Klein. Consta de 320 páginas en castellano, publicadas por Lumen el 2026-10-01.",
+      "texto": "Lectores de novela sobre matrimonio y engaño siguen a Miranda tras la caída de Charles, periodista admirado en Francia. Él inventó reportajes; para ella, el escándalo mayor no es el fraude, sino el abandono.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda, Kindle y Audiolibro configuran las vías de acceso a esta obra de 320 páginas. El sello Lumen respalda la edición impresa en tapa blanda, con escucha en Audiolibro y lectura electrónica en Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Miranda filma un documental sobre Hélène y André, juntos más de sesenta años, mientras reúne testimonios sobre las mentiras de Charles. Esa pareja longeva le devuelve preguntas sobre lo que eligió no ver en su matrimonio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los informantes también trata traiciones privadas y públicas con tensiones familiares de alcance social. El asesinato del perdedor mira a la España negra de Camilo José Cela; aquí el fraude periodístico desnuda una pareja.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466361699",
+        "isbn-9788466356060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8809d9ee73807714",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3bf4ecf1ad9a560d",
+  "origen": "meta-web"
 }

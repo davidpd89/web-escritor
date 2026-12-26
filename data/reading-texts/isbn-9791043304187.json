@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya lee la serie de Nikaido Ko y quiere seguir Contigo bajo la lluvia, 4 (Seinen - Contigo bajo la lluvia) en orden. No encaja con quien busque un primer volumen, porque el título lo identifica como el n.º 4.",
+      "texto": "Cuarto volumen de Contigo bajo la lluvia, de seis, para lectores desde 12 años de seinen cotidiano. Chica y ¿perro o mapache? se comunican escribiendo carteles en 144 páginas en tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato resistente para guardar sus 144 páginas y releerlas sin que se deteriore el lomo. No hay edición en tapa blanda, Kindle ni audiolibro para este volumen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada desde 12 años, con primavera, colores y olores que empujan a pasear y ver amigos. Sinopsis no menciona violencia; delicadeza está en comunicación por carteles con animal incierto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Amistad entre chica y animal que escribe carteles se mueve en primavera de colores y olores embriagadores. Salidas a calle, paseos y encuentros con amigos dan ritmo cotidiano a cuarto volumen seinen, mientras duda entre perro y mapache mantiene extrañeza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Contigo bajo la lluvia, 5 (Seinen - Contigo bajo la lluvia), también de Nikaido Ko, este cuarto volumen va justo antes y conviene leerlo primero para no perder el hilo. Ambos comparten autor y serie, así que la diferencia está en el punto de la historia, no en el planteamiento.",
+      "texto": "Contigo bajo la lluvia, 5 mira un año después de conocerse y repasa sucesos previos a primer encuentro, con memoria como motor. Este cuarto volumen se queda en primavera presente: carteles para comunicarse, paseos, olores y amigos en calle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791043304194"
@@ -33,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa2e961518dc2d99",
+  "encargo": 2,
+  "fuente_hash": "252de5ca550cafcb",
   "origen": "meta-web"
 }

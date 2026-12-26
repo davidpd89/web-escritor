@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spider-Man. Cuentos de 5 minutos. Listo para la acción, de Marvel, encaja con quien busca aventuras de superhéroes en relatos cortos. Quien busque narrativa contemporánea para adultos o un manual técnico no lo encontrará aquí.",
+      "texto": "Sirve a niños de 4 a 6 años que aguantan cuentos de cinco minutos con varios héroes. Spider-Man protege Nueva York junto a Iron Man, Black Panther, Ant-Man, Doctor Extraño y Viuda Negra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa dura, con 192 páginas en la edición de Editorial Planeta. La tapa dura protege mejor las 192 páginas de cuentos cortos pensados para lectura por episodios.",
+      "modulo": "edad_y_formato",
+      "texto": "De 4 a 6 años, 192 páginas en tapa dura forman recopilatorio para leer por historias, no de una sentada. Cada relato dura unos cinco minutos y rota apariciones estelares de Marvel.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Spider-Man. Cuentos de 3 minutos para ir a dormir, de Marvel, comparte personaje y autoría y cambia la duración por relato de 5 minutos a 3. Mantiene el formato de 192 páginas en tapa dura para público infantil frente a otras propuestas del mismo universo",
+      "texto": "Spider-Man. Cuentos de 3 minutos para ir a dormir baja la duración y suma a Spider-Gwen y Miles Morales. Los Vengadores. La hora del Doctor Doom: Cuento concentra el conflicto en un solo villano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362512"
+        "isbn-9788410362512",
+        "isbn-9788410362666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0fb33a23599015f5",
+  "encargo": 2,
+  "fuente_hash": "fe1a60b9f14ec6a1",
   "origen": "meta-web"
 }

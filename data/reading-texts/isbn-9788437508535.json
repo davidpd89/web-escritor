@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología personal (Poesía), de Luis García Montero, encaja con lectores que buscan poesía seleccionada por el propio autor. Con 208 páginas, permite leer poemas sueltos o en sesiones cortas; quien busque narrativa encontrará otro tipo de libro.",
+      "texto": "Antología personal reúne poemas de Luis García Montero sobre el amor, la familia y la experiencia de vivir en la ciudad. Interesa a lectores de poesía contemporánea que buscan una voz vinculada a situaciones reconocibles y emociones íntimas. El tono melancólico permite abordar los cambios personales desde imágenes de la vida cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Antología personal (Poesía), de Luis García Montero, en tapa blanda y con 208 páginas, forma un volumen manejable para leer poemas sueltos o en sesiones cortas. La edición de FCE de España en castellano se lleva con facilidad y permite abrirlo por cualquier poema sin cargar con un ejemplar pesado.",
+      "modulo": "encaje_documentado",
+      "texto": "La vida familiar, las relaciones amorosas y el movimiento de la ciudad proporcionan las imágenes centrales de esta selección. Luis García Montero utiliza experiencias habituales para expresar emociones personales y reflexionar sobre lo vivido. La melancolía atraviesa una escritura que relaciona la intimidad con los espacios y las circunstancias del día a día.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Prometeo (Hispánica) comparte con Antología personal (Poesía) la autoría de Luis García Montero. Prometeo (Hispánica) se presenta como ensayo, mientras que Antología personal (Poesía) reúne poesía.",
+      "texto": "Y ahora ya eres el dueño del puente de Brooklyn permite conocer el comienzo de la trayectoria poética de Luis García Montero, mientras que Antología personal reúne una selección centrada en el amor, la familia y la vida urbana. Almenara amplía el contexto hacia la poesía contemporánea de Andalucía y Marruecos, con autores y tendencias diferentes. La antología personal mantiene el foco en una sola voz.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788420463056"
+        "isbn-9788410073951",
+        "isbn-9791399232493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2df02468da8e82b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "007fe9fe4f16a55c",
+  "origen": "copilot-web"
 }

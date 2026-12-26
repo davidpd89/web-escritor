@@ -4,46 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes que disfrutan de las historias introspectivas, la sensibilidad artística y los conflictos familiares. Encaja menos con quienes prefieren seguir una única trama extensa dominada por la acción.",
+      "texto": "A partir de 16 años, se ajusta a lectores de piezas cortas que privilegian la imagen y la introspección sobre la intriga. Carmen Galvañ Bernabé reúne en 88 páginas nueve textos breves atravesados por la soledad y el paso del tiempo.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 16 años por su carga melancólica y el peso simbólico del desencanto. Las piezas abordan el letargo y las mentiras íntimas desde una prosa contenida, sin apoyarse en golpes de efecto.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El lienzo de las musas: Relatos premiados reúne nueve historias de orientación intimista y expresión poética. La pintura funciona como recurso narrativo para explorar los recuerdos, las emociones y aquello que permanece oculto dentro de las familias.",
+      "texto": "Plantea una galería de estampas donde cuadros, espejos y confesiones ponen a prueba lo que se da por cierto. El conflicto reside en la distancia entre el deseo y la realidad que devuelve el pasado.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 88 páginas en tapa blanda permiten llevar el libro durante los desplazamientos cotidianos. La organización en nueve relatos facilita distribuir la lectura en sesiones dedicadas a historias individuales.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la estela de un legado, también de Carmen Galvañ Bernabé, comparte el interés por los vínculos familiares y la influencia del pasado. Frente a la conservación de una herencia familiar, El lienzo de las musas: Relatos premiados aborda distintas experiencias personales mediante historias independientes.",
+      "texto": "Dialoga con Bajo la estela de un legado en la exploración de vínculos heredados, pero fragmenta el recorrido en nueve estampas autónomas. Frente a La huella invisible, prescinde del marco chamánico para quedarse en el retrato doméstico y pictórico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399178555"
+        "isbn-9791399178555",
+        "isbn-9788409958498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "335af3fec701d78a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d663b2fe7fe8c9d1",
+  "origen": "gemini-web"
 }

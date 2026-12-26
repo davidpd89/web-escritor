@@ -4,47 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tres mosqueteros (cómic) traslada el título de Alexandre Dumas a una presentación en cómic de Austral Editorial. Se clasifica entre cómic y novela gráfica, clásicos y novela juvenil. Son 64 páginas en castellano, fechadas el 2024-04-10.",
+      "texto": "Desde los 12 años, esta adaptación gráfica facilita el acercamiento a las aventuras de D’Artagnan y sus compañeros. Sus 64 páginas presentan el enfrentamiento entre los mosqueteros y quienes conspiran contra el monarca mediante una narración en formato de cómic.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial consigna Los tres mosqueteros (cómic) en tapa blanda y en Kindle. El impreso atribuido a Alexandre Dumas tiene 64 páginas en castellano. La referencia 9788408286172 lleva fecha 2024-04-10.",
+      "modulo": "encaje_documentado",
+      "texto": "La aspiración de D’Artagnan de ingresar al servicio del rey pronto se cruza con los planes políticos del cardenal Richelieu. La intervención de Milady de Winter y el conde Rochefort incorpora el espionaje a una aventura sostenida por la amistad y la defensa del honor.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El conde de Montecristo (Clásicos ilustrados) comparte autor y condición de clásico ilustrado, pero su protagonista es el conde de Montecristo. El tulipán negro también lleva la firma de Alexandre Dumas y cambia los mosqueteros por el tulipán del título.",
+      "texto": "El conde de Montecristo ofrece otra aproximación a las aventuras folletinescas mediante una trama de numerosos giros argumentales. Los tres mosqueteros, en su adaptación al cómic, propone un recorrido más breve y visual por las conspiraciones y los enfrentamientos de sus protagonistas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788418395574",
-        "isbn-9788417951689",
         "isbn-9788413626703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20da0e4d15621aa4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa84b088a2c5c320",
+  "origen": "chatgpt-web"
 }

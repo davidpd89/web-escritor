@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo escucha historias de su abuelo y una noche de luna roja se transforma en niño lobo. Melina Fernández Moreira y Héctor Fernández Moreira cuentan en 40 páginas esa duda entre sueño, leyenda y realidad.",
+      "texto": "De 8 a 12 años, resulta útil para quienes buscan fantasía con aire de leyenda y duda sobre lo ocurrido al despertar. Melina Fernández Moreira y Héctor Fernández Moreira centran el giro en Pablo bajo una luna roja.",
       "evidencias": [
-        "titulo",
         "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Indicado de 8 a 12 años, reúne 40 páginas en cartoné de 17 × 24 cm y 309 g, con dibujos de Javier Fernández. Salió el 7 de diciembre de 2026 con metraje ágil para una lectura completa.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gendrago (WOOOBOOKS) también presenta un protagonista fantástico, una silueta de luz nacida antes que el tiempo. Luna de sangre (EL EQUILIBRIO DE MORFEO) parte en cambio de Pablo, la escuela, los bosques y las historias de su abuelo.",
+      "texto": "Dialoga con Gendrago en el uso de criaturas míticas infantiles, pero aquí el detonante es un relato familiar y una transformación nocturna. Frente a El Castillo de la Abuela, desplaza el legado hacia el desconcierto onírico.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9781951372606",
         "isbn-9791388537066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98f6f0072f303834",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8f9f38d5f5b19a92",
+  "origen": "gemini-web"
 }

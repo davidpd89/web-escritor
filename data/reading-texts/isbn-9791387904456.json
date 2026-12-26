@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Michael Pollan y busca una exploración de la conciencia que combine ciencia y filosofía. Encaja con lectores de filosofía, psicología y divulgación científica que disfrutan de un recorrido que va de laboratorios a encuentros con novelistas y monjes budistas. No encaja con quien quiere un manual breve de técnicas o un texto centrado solo en datos de laboratorio.",
+      "texto": "Aparece un mundo interesa a lectores adultos que buscan comprender qué es la conciencia y cómo se relaciona con el cerebro. Michael Pollan examina las investigaciones sobre la experiencia subjetiva y conversa con científicos, filósofos y monjes budistas. El recorrido combina neurociencia y preguntas filosóficas sobre la percepción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el misterio de cómo la materia gris genera un punto de vista subjetivo, el nacimiento en los noventa de una ciencia de la conciencia centrada en la actividad cerebral y el giro hacia teorías como el panpsiquismo. El enfoque es narrativo y de viaje, desde un laboratorio en Seattle hasta una cueva en Nuevo México, preguntándose si la ciencia objetiva tiene herramientas para la experiencia en primera persona.",
+      "texto": "La dificultad de explicar cómo surge la experiencia consciente constituye el centro de la investigación de Michael Pollan. El autor revisa las teorías basadas en la actividad neuronal y otras propuestas, como el panpsiquismo. También cuestiona hasta dónde puede llegar el método científico al estudiar experiencias personales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de Debate de 352 páginas. Ese formato facilita subrayar y llevarlo en mochila, con un tamaño manejable para una lectura que alterna ciencia y filosofía.",
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Natural y la Lógica de la Consciencia y Aparece un mundo examinan cuestiones relacionadas con la mente y la conciencia. Antonio Damasio plantea la relación entre inteligencia humana e inteligencia artificial, mientras Michael Pollan investiga el origen de la experiencia subjetiva y los límites de su explicación científica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076393338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "157ec351de4b42be",
-  "origen": "meta-web"
+  "fuente_hash": "0eb5172edd803ada",
+  "origen": "copilot-web"
 }

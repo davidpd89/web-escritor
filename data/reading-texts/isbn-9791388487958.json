@@ -1,46 +1,39 @@
 {
   "id": "isbn-9791388487958",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kingdom 42 encaja con lectores de cómic interesados en las aventuras y la ficción histórica. La obra de Yashuisa Hara tiene 200 páginas y su título la identifica como el n.º 42. Resulta menos adecuada para quien busca una novela histórica escrita exclusivamente en prosa o una lectura independiente sin referencias a una numeración anterior.",
+      "texto": "Interesa a seguidores de Kingdom en volumen 42: China hacia 300 a.c. está dividida en siete reinos que luchan por cada palmo con vecinos. Guerras civiles intestinas continúan en 200 páginas de Yashuisa Hara.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kingdom 42 se publica en tapa blanda, con 200 páginas en castellano. La edición de Editorial Ivrea ofrece un volumen físico que puede guardarse junto a otros títulos de la colección. La encuadernación flexible facilita transportarlo y consultar sus páginas sin el peso añadido de una cubierta rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "Terreno disputado palmo a palmo entre siete reinos y guerras civiles internas sostienen conflicto bélico continuo. Escala histórica china antigua exige seguir facciones y frentes en volumen avanzado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kingdom 42 tiene su comparación más directa en Kingdom 41, también de Yashuisa Hara. Ambos comparten autoría y numeración, aunque sus títulos identifican entregas diferentes de la misma serie. Otra referencia es El guerrero del antifaz: Edición 80º aniversario vol. 03, que comparte su vinculación con el cómic de aventuras, pero pertenece a una obra de Manuel Gago.",
+      "texto": "Kingdom 41 presenta mismo escenario de siete reinos hacia 300 a.c. en volumen anterior. El 42 continúa guerras civiles y lucha por terreno, para leer después del 41.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388450457",
-        "isbn-9791388074141"
+        "isbn-9791388450457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcf42c27796752d9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bf0b2bb744f3a63b",
+  "origen": "meta-web"
 }

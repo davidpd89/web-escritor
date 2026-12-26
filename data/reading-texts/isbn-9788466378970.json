@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "488 páginas ocupa El mundo de ayer (Contemporánea | Narrativa), de Stefan Zweig, en Penguin Bolsillo. Su extensión lo separa de las piezas breves del autor y lo acerca a un balance amplio de época.",
+      "texto": "Las memorias de Stefan Zweig interesan a lectores de historia cultural europea y testimonios del exilio. Escritas desde la pérdida de su mundo anterior, reconstruyen el periodo de entreguerras, el avance del nazismo y el comienzo de la Segunda Guerra Mundial. La experiencia personal sirve para examinar el deterioro de la convivencia cultural en Europa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El mundo de ayer se presenta en una edición de bolsillo de Penguin Bolsillo con 488 páginas. Reúne el testimonio autobiográfico de Stefan Zweig sobre la Europa que conoció antes del exilio y su transformación durante el ascenso del nazismo. El formato permite acceder a sus memorias en un volumen independiente de tapa blanda.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La desaparición de una cultura europea plural constituye el eje de El mundo de ayer. Zweig describe cómo los nacionalismos y el nazismo alteraron la convivencia y aceleraron la fragmentación de Europa central. Su perspectiva combina memoria individual y análisis histórico desde la experiencia de un intelectual obligado a abandonar su entorno.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo de ayer: memorias de un europeo: 44 añade memorias de un europeo al mismo título base. Magallanes, también de Stefan Zweig, pone el foco en Magallanes en lugar del mundo de ayer.",
+      "texto": "El mundo de ayer: Memorias de un europeo ofrece otra edición de las mismas memorias, con una nueva traducción y un texto concluido en 1942. El mundo de ayer: memorias de un europeo presenta igualmente la obra autobiográfica de Zweig. Esta edición de bolsillo mantiene el recorrido por el exilio, los nacionalismos y la desaparición del mundo cultural europeo anterior a la guerra.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788495359490",
-        "isbn-9788494966859",
-        "isbn-9788410313835"
+        "isbn-9788410313835",
+        "isbn-9788495359490"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57a0b2241c86179e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "232009c8c85a2eb6",
+  "origen": "copilot-web"
 }

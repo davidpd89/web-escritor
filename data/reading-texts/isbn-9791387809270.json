@@ -4,44 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Britney S. Lewis publica Luna de sangre (Lo más visto) en Montena, dentro de fantasía, romance y novela juvenil según la ficha editorial. Quien busca esa combinación juvenil tiene 400 páginas en castellano.",
+      "texto": "16 años y romantasy de vampiros y lobos para quien quiere campus, secretos y una madre desaparecida. Mira Owens empieza en la Universidad de Lakeland queriendo dejar atrás las leyendas de su pueblo del Medio Oeste.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena reúne Luna de sangre (Lo más visto), de Britney S. Lewis, en 400 páginas en tapa blanda. La edición en castellano lleva fecha 2026-10-01 y no incluye Kindle ni audiolibro entre los formatos disponibles. El ISBN 9791387809270 corresponde a ese volumen impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "16 años marca el umbral, con ataques de animales, casos sin resolver y una historia antigua empapada de sangre. La desaparición materna a los trece años de Mira añade duelo y peligro mortal.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Julian Santos insiste en que Mira abandone el campus y ella se niega a quedarse sin respuestas. Los mitos de lobos protectores y una no muerta enamorada dejan de ser cuento cuando sale la luna de sangre.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Primera edición limitada con cantos pintados, en tapa blanda de Montena y también Kindle, con 400 páginas. Traducción de Cristina Macía Orio para una edición pensada para coleccionar el romantasy.",
+      "evidencias": [
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rey de guerra y sangre (Lo más visto), de Scarlett St. Clair, comparte la referencia Lo más visto y nombra guerra y sangre. Luna de sangre (Lo más visto), de Britney S. Lewis, pone la luna junto a la sangre en el título.",
+      "texto": "El rey de los lobos abre trilogía de hombres lobo y amores prohibidos desde BookTok. El libro de Azrael pone el foco en enamorarse de la villana; aquí el secreto es familiar y universitario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419650689"
+        "isbn-9786073874762",
+        "isbn-9788427257894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be1edd62f7b90129",
+  "encargo": 2,
+  "fuente_hash": "a9f6fa9692377176",
   "origen": "meta-web"
 }

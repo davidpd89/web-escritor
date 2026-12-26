@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Claudio Nizzi firma esta cuarta entrega de Tex: ¡Doc!: 4, el título lo identifica como el n.º 4 de la serie. Quienes siguen el wéstern en viñetas encuentran aquí una publicación de Laramie Ediciones en castellano fechada el 17 de septiembre de 2026.",
+      "texto": "Aficionados a western en cómic grande tienen 232 páginas con Doc Holliday retirado en Leadville. Tex y Carson investigan asesinatos con torno de dentista mientras Cowboys supervivientes mueren.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Laramie Ediciones publica Tex: ¡Doc!: 4 únicamente en tapa blanda, con 232 páginas en castellano. No figura edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles de esta ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "Pistolero jugador, libreta negra con nombres tachados y dos Rangers tras la pista forman el misterio. El recorrido por Colorado y Nuevo México desemboca en un enfrentamiento sangriento en Skeleton Canyon.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marshal Bass integral volumen 3 plantea persecución abierta: el marshal y siete rangers de Texas siguen a una banda de comanches. Tex: ¡Doc! plantea sospecha cerrada sobre Doc Holliday, con asesinatos cometidos con torno de dentista y nombres tachados en su libreta negra.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387927592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1afb4645f21d3bc6",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f6376b292d78cb56",
+  "origen": "meta-web"
 }

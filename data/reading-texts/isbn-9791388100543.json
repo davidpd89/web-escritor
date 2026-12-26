@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gunnm Alita Mars Chronicle nº 09/11: 9 (Manga Seinen), de Yukito Kishiro, pertenece a una serie de manga de ciencia ficción. El título lo identifica como el n.º 9 y muestra la numeración 09/11, por lo que su posición dentro de la colección resulta relevante para seguir la continuidad de la historia.",
+      "texto": "La novena entrega de Gunnm Alita Mars Chronicle gustará a seguidores de los conflictos personales de Keun. La aparición de Gyapollo transforma una situación de aparente tranquilidad en una amenaza directa contra el grupo, marcada por una enemistad de carácter personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Gunnm Alita Mars Chronicle nº 09/11: 9 (Manga Seinen) en tapa blanda, con 168 páginas en castellano. El volumen de Yukito Kishiro corresponde a la edición del 25 de junio de 2026 y mantiene la identificación numérica de la entrega.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, conviene tener presente que el conflicto incluye la captura de Yôko como rehén. También aparecen referencias al sometimiento de una población por fuerzas armadas, elementos que pueden inquietar a lectores sensibles al secuestro y la violencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La liberación de Dejah Thoris del control de las milicias de Fardarrig marca el contexto de esta aventura. La amenaza posterior reduce el margen de actuación de los protagonistas y desplaza la tensión desde el conflicto colectivo hacia la supervivencia individual.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gunnm Alita Mars Chronicle nº 10/11, de Yukito Kishiro, es la comparación más directa por pertenecer a la misma serie y continuar su numeración. El título lo identifica como el n.º 10 y su descripción anuncia una batalla del Panzer Kunst contra Mecanismo, mientras que Gunnm Alita Mars Chronicle nº 09/11: 9 (Manga Seinen) corresponde a la entrega identificada con el número anterior.",
+      "texto": "Gunnm Alita Mars Chronicle nº 10/11 continúa los conflictos de esta entrega. Mientras el noveno volumen introduce el secuestro de Yôko y la enemistad entre Gyapollo y Keun, el siguiente desarrolla un enfrentamiento entre Panzer Kunst y Mecanismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791388100550"
@@ -39,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43c86816ed825efd",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "35da97e93364843f",
+  "origen": "chatgpt-web"
 }

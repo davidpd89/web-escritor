@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Takuya Okada firma un manga seinen de 176 páginas, publicado por Planeta Cómic y ambientado en una granja. Chika aparece en un entorno donde cazar y devorar al débil marca la norma, y la pregunta por comer vida sostiene el thriller.",
+      "texto": "Tercero de tres, 176 páginas, para lectores desde los 17 años que ya siguen este thriller de granja. Rige que el fuerte caza y se come al débil, y Chika entra en ese mundo de ley natural cruda.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 17 años, con pesadilla prohibida y pregunta directa sobre comer vida. El encuentro de Chika ocurre en un mundo sometido a supervivencia cruda, no apto para estómagos sensibles.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Animales humanos nº 03 pregunta por el sentido de alimentarse de otros seres vivos dentro de una granja. Ese interrogante sostiene un thriller rural de tono crudo, organizado alrededor de la ley natural y del encuentro con Chika.",
+      "texto": "Invierte la granja como escenario seguro y la convierte en regla de caza entre humanos. Pregunta qué sentido tiene comer vida cuando la máxima reduce a todos a fuerte o débil.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales humanos nº 01: 1 (Manga Seinen) abre la serie de Takuya Okada, antes de este tercer volumen en la granja. Onin 2 - Onin y el misterio del bosque propone misterios y aventuras con magia para otro público, sin la máxima del fuerte que caza al débil.",
+      "texto": "Animales humanos n? 02 ya invertía supervivencia en fábula oscura inquietante. Animales humanos nº 01 presentaba la granja como pesadilla prohibida; este tercer tomo exige venir de antes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388101298",
         "isbn-9791387779429",
-        "isbn-9791387994556"
+        "isbn-9791370341589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60518f2ae02206c6",
+  "encargo": 2,
+  "fuente_hash": "95bb237ed7beff6a",
   "origen": "meta-web"
 }

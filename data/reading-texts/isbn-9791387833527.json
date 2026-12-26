@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ajedrez en el título y 96 páginas definen Novela de ajedrez (Clásicos), de Stefan Zweig. Arpa Editores la sitúa entre clásicos y narrativa contemporánea para quien busca ese tablero como eje.",
+      "texto": "El duelo entre Mirko Czentovic y el doctor B. interesa a lectores de ficción psicológica sobre aislamiento y resistencia mental. La partida transcurre en un transatlántico y enfrenta a un campeón calculador con un hombre marcado por la persecución. El ajedrez sirve para explorar cómo una habilidad puede convertirse en obsesión.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Novela de ajedrez enfrenta dos formas de inteligencia mediante una partida disputada durante una travesía marítima. Mirko Czentovic domina el cálculo, mientras el doctor B. utiliza una capacidad desarrollada bajo condiciones de aislamiento. La tensión surge cuando el juego reactiva las consecuencias psicológicas de su pasado y amenaza con desestabilizarlo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Novela de ajedrez incorpora la traducción de José Rafael Hernández Arias, responsable también del prólogo. La edición de Arpa Editores reúne 96 páginas del relato publicado póstumamente en 1942. El texto pertenece a la etapa de exilio de Stefan Zweig y utiliza el enfrentamiento ajedrecístico para examinar los efectos del totalitarismo.",
+      "evidencias": [
         "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela de ajedrez: 10 repite título y autor con otro número, frente a esta marca Clásicos de Arpa Editores. Amok (Clásicos) comparte colección, pero deja el ajedrez fuera del título.",
+      "texto": "Novela de ajedrez- 24 horas en la vida de una mujer- carta de una desconocida/ momentos estelares de la humanidad incluye este relato junto a otras obras de Stefan Zweig. La edición independiente concentra la lectura en el duelo entre Mirko Czentovic y el doctor B. Carta de una desconocida aborda otra obsesión, construida alrededor de una relación sentimental unilateral.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387833510",
+        "isbn-9788497947411",
+        "isbn-9791387833503",
         "isbn-9788495359452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a674958d81478551",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2381c49f2b750f8d",
+  "origen": "copilot-web"
 }

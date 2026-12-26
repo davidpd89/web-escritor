@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Krabat presenta una historia de fantasía juvenil protagonizada por un muchacho de catorce años que queda atrapado en un aprendizaje de magia oscura. Otfried Preussler sitúa el conflicto en Koselbruch, donde el protagonista debe afrontar las consecuencias de un pacto que amenaza su libertad y su vida.",
+      "texto": "De 14 a 16 años, Krabat interesa a lectores de fantasía oscura con conflictos sobre libertad y sacrificio. Un joven huérfano acepta aprender con un molinero en Koselbruch sin comprender el precio de su formación. La magia prohibida convierte su aprendizaje en una lucha por conservar la voluntad y la vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Krabat está recomendado de 14 a 16 años y contiene elementos de fantasía oscura relacionados con pactos diabólicos. El protagonista, huérfano desde pequeño, se enfrenta a una magia que amenaza su libertad, su alma y su supervivencia. La presencia de muerte, coerción y peligro sobrenatural puede resultar intensa para lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La magia negra y el precio de adquirir conocimientos prohibidos sostienen el conflicto de Krabat. Tras quedarse huérfano, el protagonista llega a un molino de Koselbruch por indicación de once cuervos aparecidos en un sueño; allí, su aprendizaje se convierte en una lucha por recuperar la libertad, con la amistad y el amor como elementos centrales.",
+      "texto": "Un sueño protagonizado por once cuervos conduce a Krabat hasta un molino donde comienza un aprendizaje aparentemente prometedor. La formación oculta un pacto que compromete su libertad y su vida. La novela transforma el deseo de adquirir conocimientos mágicos en un conflicto de resistencia, donde la amistad y el amor intervienen frente al dominio de las artes oscuras.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Krabat cuenta con una edición de 272 páginas en tapa dura publicada por Editorial Alma. El volumen está escrito en castellano y se identifica mediante el ISBN 9791387752453, con fecha editorial del 2026-10-28.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una tentación de susurros y lobos: La isla mártir #1 comparte con Krabat el recurso a una magia prohibida que compromete la seguridad de sus protagonistas. En la historia de Amanda Connolly, Maeve intenta salvar a su hermana gravemente herida mediante esa magia; en la de Otfried Preussler, Krabat acepta aprender artes oscuras en Koselbruch y queda sometido a un pacto que amenaza su libertad y su vida.",
+      "texto": "Krabat comparte con Una tentación de susurros y lobos el peligro de recurrir a una magia prohibida. En Krabat, el aprendizaje de las artes oscuras amenaza la libertad y la vida del protagonista. Una tentación de susurros y lobos presenta a Maeve, que arriesga cuanto tiene para conseguir una magia capaz de salvar a su hermana herida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786316599896"
@@ -49,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dca325b0dfb6b070",
+  "encargo": 2,
+  "fuente_hash": "e79e2afd46776f07",
   "origen": "copilot-web"
 }

@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesías Completas se presenta como Unica Colección Autorizada Por El Autor, aunque la ficha atribuye la obra a Anónimo. Son 328 páginas en castellano de Legare Street Press, del 2023-07-18, incluidas en historia, poesía y disponibles en Tapa blanda.",
+      "texto": "Para amantes de poesía que buscan colección amplia en un solo volumen de 328 páginas. Amor y naturaleza aparecen entre temas diversos de poemas reunidos como colección autorizada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "genero_amazon"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lectura de conjunto poético, no poemario temático cerrado: selección exhaustiva permite saltar entre amor, naturaleza y otros asuntos. La amplitud manda sobre hilo narrativo o argumental.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Peso-duro: Poema Epico... se anuncia como un poema épico singular en su título. Poesías Completas: Unica Colección Autorizada Por El Autor reúne en cambio poesías completas en una colección autorizada por el autor.",
+      "texto": "Historia y Cartas Autenticas en Prosa y Verso Des los Celebres Amantes Abelardo y Eloisa combina prosa y verso en torno a ambos amantes y sus cartas. Poesías Completas ofrece repertorio variado sin pareja protagonista.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021215666"
+        "isbn-9781021215277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ceb3694e0d13dabd",
+  "encargo": 2,
+  "fuente_hash": "210e2f26d4d26ae6",
   "origen": "meta-web"
 }

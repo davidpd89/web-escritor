@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veo una vara de almendro. Veo una olla que hierve: 23 (Libros inútiles), de Angélica Liddell, encaja con lectores de poesía que siguen a Angélica Liddell. Quien busque narrativa juvenil ligera encontrará un registro poético distinto, con 288 páginas.",
+      "texto": "Interesa a lectores de poesía litúrgica de Angélica Liddell: el laude se vuelve lápida y alabanza en 288 páginas. Abuelos, tierra labrada y olla sobre estrébedes sostienen un verbo atávico de sed.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 288 páginas, volumen medio que se sostiene bien en lectura continuada. La tapa blanda facilita llevarlo y anotar versos.",
+      "modulo": "encaje_documentado",
+      "texto": "El poemario funciona como laude, lápida y alabanza que sacude el sueño para empezar y soportar el día. Verbo de abuelos, tierra labrada y olla sobre estrébedes reclama al Amado como en el rezo, entre sed, zanja y mordedura del agua.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Una costilla sobre la mesa: 14 (Libros Inútiles), de Angélica Liddell, comparte colección y autoría de Angélica Liddell, con distinto título dentro de Libros inútiles. Frente a Guerra interior: 38 (Libros robados), de Angélica Liddell, mantiene la autoría y cambia de serie y enfoque.",
+      "texto": "Una costilla sobre la mesa trasciende lo confesional hacia misterio e incomprensible en clave mística. Veo una vara de almendro arraiga esa búsqueda en abuelos, olla al fuego y tierra.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495291905",
         "isbn-9788495291578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5294ad661ae8220",
+  "encargo": 2,
+  "fuente_hash": "513d461cc9b264f2",
   "origen": "meta-web"
 }

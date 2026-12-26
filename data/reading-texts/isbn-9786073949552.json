@@ -1,34 +1,39 @@
 {
   "id": "isbn-9786073949552",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El Hijo del Oligarca / London Falling suma 496 páginas que pesan, pero siguen siendo manejables para lectura prolongada. Al estar solo en ese soporte, sirve para subrayado y notas, sin alternativa aquí en tapa dura o audiolibro.",
+      "modulo": "para_quien",
+      "texto": "La muerte de Zac Brettler interesa a lectores de periodismo narrativo sobre corrupción y secretos familiares. Patrick Radden Keefe reconstruye las circunstancias de su caída desde un apartamento londinense. La supuesta identidad del joven como hijo de un oligarca ruso conduce a sus padres hacia ambientes vinculados al dinero ilícito.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El hijo del oligarca examina una muerte inexplicada desde dos perspectivas: la investigación de los negocios oscuros de Londres y el duelo de los padres. La afirmación de Zac sobre su supuesto origen familiar introduce dudas acerca de su identidad. Patrick Radden Keefe relaciona esas incógnitas con el dinero, la corrupción y las aspiraciones sociales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El imperio del dolor: La historia secreta de la dinastía que reinó en la industria farmacéutica (Best Seller | Ficción), de Patrick Radden Keefe, por misma autoría de Patrick Radden Keefe y por tratar poder económico desde investigación. Con No digas nada: Una Historia Real De Crimen Y Memoria En Irlanda Del Norte (Best Seller | Ficción), de Patrick Radden Keefe, comparte enfoque de crimen real, mientras El Hijo del Oligarca / London Falling de Patrick Radden Keefe suma 496 páginas en tapa blanda sobre otro caso.",
+      "texto": "El imperio del dolor también investiga las relaciones entre riqueza, poder y responsabilidades ocultas, aunque se centra en una dinastía farmacéutica. El hijo del oligarca parte de la muerte de Zac Brettler y de las preguntas de sus padres. La investigación se adentra en el Londres del dinero ilícito y examina la identidad que el joven había construido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466363662",
-        "isbn-9788466356091"
+        "isbn-9788432251269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73800a23d6e4b0c5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "43149b2571d6ca77",
+  "origen": "copilot-web"
 }

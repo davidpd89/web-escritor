@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca entender el contrabando en México encuentra más de 160 entradas de Alejandro Almazán, reportero de la narcoviolencia. Recorre contrabandistas, presidentes, militares, agentes de la DEA y conceptos del fenómeno.",
+      "texto": "Las más de 160 entradas de Narcopedia interesan a lectores que investigan la historia del narcotráfico mexicano. Alejandro Almazán combina perfiles de contrabandistas con políticos, policías, empresarios y figuras religiosas. La organización enciclopédica permite consultar personajes y conceptos por separado, con información procedente de archivos periodísticos y bibliográficos.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,24 +12,37 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Random House Grupo Editorial reúne más de 160 entradas en 600 páginas, con prólogo de FROYLÁN ENCISO. Alejandro Almazán basa cada entrada en búsqueda hemerográfica y bibliográfica para rescatar fuentes originales. En algunos casos añade datos o anécdotas personales ligados a esa entrada.",
+      "texto": "Narcopedia se presenta en un volumen de 600 páginas en tapa blanda, con prólogo de Froylán Enciso. Su estructura reúne más de 160 entradas documentadas mediante fuentes hemerográficas y bibliográficas. La extensión permite incorporar perfiles, instituciones y conceptos, además de recuerdos personales y versiones contrapuestas de determinados acontecimientos.",
       "evidencias": [
-        "editorial",
         "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "edicion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El Mayo Zambada y Felipe Calderón aparecen junto a El Pozolero, Manuel Bartlett y el general Cienfuegos. También figuran el narcocorrido, Jesús Malverde y la Santa Muerte, contrastando versiones distintas de cada caso.",
+      "texto": "El narcotráfico mexicano aparece como una red histórica de relaciones entre delincuencia, instituciones públicas y otros sectores sociales. Alejandro Almazán examina figuras como El Mayo Zambada y Felipe Calderón junto a organismos como la DEA y la DFS. Su método combina investigación documental, experiencias periodísticas y relatos divergentes sobre los mismos hechos.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castejón también reconstruye episodios de violencia y vulneración de derechos mediante una perspectiva histórica, aunque se ocupa de una localidad concreta entre 1931 y 1945. Narcopedia amplía el análisis a las redes del narcotráfico mexicano durante más de un siglo. Asalto final a la justicia comparte el interés por las instituciones, pero se centra en el funcionamiento judicial español.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491723288",
+        "isbn-9788410944688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee865b4f54dab9f3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eeaaff0291698aab",
+  "origen": "copilot-web"
 }

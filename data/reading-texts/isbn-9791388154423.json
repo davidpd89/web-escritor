@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iván, presentado como detective de primera, protagoniza El gran Iván y la lista perdida dentro de Huesitos. Marjorie Weinman Sharmat plantea un caso infantil de aventuras en torno a esa lista perdida. Sus 80 páginas lo sitúan como lectura breve para público infantil que empieza con misterios.",
+      "texto": "Lectores desde 7 años que empiezan con misterios breves seguirán a Iván, detective con gabardina, sombrero y gusto por las tortitas. Debe encontrar la lista de la compra de Claudio antes del mediodía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Blackie Books lo publica en tapa dura con 80 páginas. No constan Kindle ni audiolibro entre los formatos de esta edición.",
+      "modulo": "edad_y_formato",
+      "texto": "80 páginas en tapa dura, ilustradas por Marc Simont, encajan con primeros lectores de 7 años en adelante. Julia Viejo traduce un caso cerrado alrededor de una lista desaparecida y un plazo hasta el mediodía.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "otros_papeles",
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El detective Sopapo y tú 1. El caso del cuadro misterioso comparte el detective infantil y el caso por resolver. El gran Iván y la lista perdida centra su enigma en una lista, no en un cuadro misterioso.",
+      "texto": "Sherlock Holmes Comic adapta misterios del detective en novela gráfica para primeros lectores. El gran Iván cuenta su caso en prosa breve, con pruebas, olfato detectivesco y la lista de Claudio por recuperar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408298359"
+        "isbn-9788466242868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "273d70d24d04c38c",
+  "encargo": 2,
+  "fuente_hash": "8393ccbe046c7248",
   "origen": "meta-web"
 }

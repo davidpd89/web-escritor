@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spider-Man da título a ¿Dónde está Spider-Man?, un libro infantil de Marvel organizado en torno a esa pregunta. Sus 48 páginas lo hacen más extenso que un cuento breve de la misma línea.",
+      "texto": "Interesa a niños desde los 5 años que disfrutan buscar figuras entre multitudes dibujadas. Deben localizar a Spider-Man, sus amigos y enemigos mientras supervillanos siembran caos en Nueva York.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "48 páginas en tapa dura forman la única opción de Libros Disney para este título. No figura Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, 48 páginas en tapa dura grande reparten 14 escenas llenas de detalle. Es el número 1 de 2 y trabaja atención, concentración, percepción visual y agilidad mental.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spider-Man. Cuentos de 3 minutos para ir a dormir comparte protagonista y autoría de Marvel. Aquel título anuncia cuentos breves para dormir; este se ordena alrededor de localizar a Spider-Man.",
+      "texto": "Los Vengadores. ¿Dónde están los Vengadores? amplía la búsqueda a Iron Man, Capitán América, Thor y Hulk. Marvel. ¿Dónde está Doctor Doom? recorre mundos distintos; este se queda en calles neoyorquinas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362512"
+        "isbn-9788418610752",
+        "isbn-9788410362673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a457320023645236",
+  "encargo": 2,
+  "fuente_hash": "d58e2bc3b98c959d",
   "origen": "meta-web"
 }

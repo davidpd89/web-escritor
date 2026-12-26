@@ -4,54 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amy Adele firma Los amigos del bosque. Libro con solapas (Libros con solapas y lengüetas) pensando en lecturas infantiles en castellano con elementos manipulables. Timun Mas Infantil lo publica en su línea de solapas y lengüetas con fecha 2026-09-09.",
+      "texto": "Interesa a familias con peques desde 3 años que leen libro de cartón con solapas en voz alta. Ardillita visita amigos del bosque al final del otoño mientras construyen, cocinan y reúnen para festín de invierno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Timun Mas Infantil en libro de cartón trae 25 solapas de diferentes formas y tamaños con sorpresas. Ilustraciones de Amy Adele están repletas de detalles y textos cortos y sencillos para compartir en familia.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Los amigos del bosque. Libro con solapas (Libros con solapas y lengüetas) se recorre levantando solapas sobre una base de libro de cartón. Sus 16 páginas permiten una lectura corta y compartida.",
+      "texto": "Se lee levantando solapas para revelar datos curiosos: árboles añaden anillo anual a tronco, zorros ven en oscuridad y osos viven hasta veinticinco años. Cada visita de ardillita esconde construcción, cocina o acopio invernal.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de cartón en tapa dura de 16 páginas, así llega Los amigos del bosque. Libro con solapas (Libros con solapas y lengüetas) de Timun Mas Infantil. No figuran alternativas digitales ni de audio.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 3 años, 16 páginas de cartón aguantan manos pequeñas y lectura acurrucada en madriguera. Formato breve con 25 solapas convierte aprendizaje visual e interactivo en juego compartido.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "formato_edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas), de Ignacio Hernández Fernández comparte la colección y el recurso de las solapas, pero Los amigos del bosque. Libro con solapas (Libros con solapas y lengüetas) suma 16 páginas y un reparto distinto. Frente a Estrellita, ¿dónde estás?, de Alberta Torres, que sitúa a los amigos del bosque a la espera de la estrellita de Navidad, esta edición se define como libro de cartón con solapas.",
+      "texto": "El callejón Susto celebra Halloween con libro desplegable de sorpresas escalofriantes de Ingela P. Arrhenius. Los amigos del bosque levanta solapas tiernas sobre otoño, invierno y habitantes forestales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408316022",
-        "isbn-9791370344153"
+        "isbn-9788408315186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b2404f8e4ad1960",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0752779fd50a000e",
+  "origen": "meta-web"
 }

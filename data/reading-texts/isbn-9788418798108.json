@@ -3,42 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Laura Gallego reúne aquí El bestiario de Axlin, El secreto de Xein y La misión de Rox en un solo estuche. Es la opción juvenil de fantasía para leer la Trilogía Guardianes de la Ciudadela completa y en orden.",
+      "modulo": "encaje_documentado",
+      "texto": "El arco va de la ruta de Axlin entre aldeas a los secretos de la Guardia y la Última Frontera. Leerlo seguido hace visibles los cambios de escenario: caminos, Ciudadela y región del oeste.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena suma 1664 páginas en tapa dura para los tres volúmenes, con alternativa Kindle. El impreso concentra la trilogía en un estuche; el electrónico evita ese único bloque de 1664 páginas.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El bestiario de Axlin (Guardianes de la Ciudadela 1) (Best Seller | Ficción) contiene solo la primera entrega, mientras que este estuche añade El secreto de Xein y La misión de Rox. Cuatro lunas 4: Sombras de plata, también de Laura Gallego, pertenece a otra serie.",
+      "texto": "El bestiario de Axlin suelto sirve para probar el inicio sin cargar con los tres volúmenes. Estuche Guardianes de la Ciudadela es la otra presentación conjunta, centrada en que saber leer salva la vida.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387871598",
-        "isbn-9791387871611",
-        "isbn-9788410557703",
-        "isbn-9788419169785"
+        "isbn-9791387871758"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "1f5efbf74875b5dc",
+  "encargo": 2,
+  "fuente_hash": "9cb7a99a67bca066",
   "origen": "meta-web"
 }

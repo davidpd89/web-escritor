@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 3 años, Mickey. Feliz Navidad: Libro con mecanismos encaja en la franja de 3 a 5 años para quienes buscan un libro de actividades navideñas. Con solo 8 páginas, acompaña a Mickey y a Pluto mientras decoran galletas y el árbol, esperan a Papá Noel y abren regalos.",
+      "texto": "Niños desde los 3 años que manipulan libros tienen aquí a Mickey y Pluto en Navidad. Ayudan a decorar galletas y árbol, esperan a Papá Noel y abren regalos por la mañana.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Los mecanismos integrados en el cartón permiten que el niño levante solapas y tire de lengüetas a lo largo de las 8 páginas. Así participa en los preparativos de la Navidad y en la mañana festiva junto a Mickey y sus amigos.",
+      "texto": "Se juega levantando solapas y tirando de lengüetas en un libro de cartón con mecanismos. Cada gesto acompaña preparar la casa, recibir a Papá Noel y despertar para los regalos.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, sus 8 páginas en tapa dura encajan como primer libro navideño manipulable. La brevedad se compensa con solapas y lengüetas para repetir decorar galletas y árbol.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Clásicos Disney. Cuento de Navidad: Una historia de Mickey y sus amigos, que desarrolla una trama clásica de larga extensión, este título se centra en el juego manual con solapas y lengüetas. También se aparta de Mickey Mouse. Cuentos de 5 minutos. Navidad, pensado como recopilatorio de relatos breves para leer antes de dormir.",
+      "texto": "Clásicos Disney. Cuento de Navidad: Una historia de Mickey y sus amigos se comparte en familia como clásico. Mickey. Feliz Navidad es de cartón con mecanismos, para levantar solapas desde los 3 años.",
       "evidencias": [
-        "edicion",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788419487827",
-        "isbn-9791387902261"
+        "isbn-9788419487827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26fda18bf9724300",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "3d05dedd14660cff",
+  "origen": "meta-web"
 }

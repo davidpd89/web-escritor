@@ -3,25 +3,19 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge Quiropterocenosis de Hornos de Cal, Sancti Spíritus, Cuba: La comunidad o ensamble de murciélagos presente en esta localidad espirituana de la Isla de Cuba en la edición Tapa blanda · Editorial Academica Espanola, idioma es, con 56 páginas. Su fecha de publicación es 2026-10-20 y el ISBN 9786630593822 identifica este único formato disponible.",
+      "modulo": "para_quien",
+      "texto": "Especialistas en fauna cubana tienen la primera evaluación de murciélagos de Hornos de Cal, en Sancti Spíritus. Abel Hernández Muñoz reunió 364 individuos de 11 especies en 10 muestreos, cinco lluviosos y cinco de seca.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biogeografía del Caribe Insular: La distribución de la flora y la fauna por las Antillas, de Abel Hernández Muñoz, amplía el marco geográfico hacia la distribución de flora y fauna en las Antillas. Aquí el enfoque se concentra en el ensamble de murciélagos de una localidad espirituana concreta.",
+      "texto": "Biogeografía del Caribe Insular amplía el foco a flora y fauna de las Antillas y a sus ecosistemas. Aquí el trabajo se estrecha a una localidad espirituana, con red de niebla y capturas inspeccionadas cada 30 minutos.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786630347937"
@@ -30,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63497a4e2da47655",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a2bfcd7654d17c79",
+  "origen": "meta-web"
 }

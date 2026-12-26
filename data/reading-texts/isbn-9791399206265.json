@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Partiendo de la sustracción del Códice Tonalámatl de Aubin en 1982, la obra de José Ramón Jouve Martín encaja con lectores atraídos por el expolio documental y la intriga histórica. Cruza memoria mesoamericana, archivos y persecuciones a lo largo de 288 páginas.",
+      "texto": "Se recomienda a lectores de novela histórica sobre manuscritos perseguidos y expolio cultural. José Ramón Jouve Martín parte del robo en 1982 del Códice Tonalámatl de Aubin en la Biblioteca Nacional de Francia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina novela histórica y misterio alrededor de manuscritos perseguidos desde las hogueras de fray Diego de Landa hasta maniobras diplomáticas del siglo XX. La trama vincula el robo de José Luis Castañeda con la sombra de los Centzon Totochtin.",
+      "texto": "José Luis Castañeda sustrajo códice mesoamericano para recuperarlo para México, según relato. Bibliotecas saqueadas, falsificadores, policías y bibliófilos obsesivos cruzan siglos hasta intrigas diplomáticas.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Rosamerón edita Cuatrocientos conejos en tapa blanda con 288 páginas y también ofrece versión Kindle. La edición digital acompaña a la copia impresa en español sin modificar la extensión declarada.",
+      "modulo": "lecturas_afines",
+      "texto": "Secreto nazi pregunta quién financió ascenso de Hitler con Leopoldo Mendívil López. Cuatrocientos conejos persigue códices mayas quemados por fray Diego de Landa y manuscritos supervivientes.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073873406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a29981c29220a51",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4d2c84df6b624343",
+  "origen": "meta-web"
 }

@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pobre, paralítico y muerto seguido de El cochecito: 72 (Ficción) encaja con lectores adultos interesados en la narrativa humorística y en conocer distintas obras de Rafael Azcona. Su composición reúne dos títulos, por lo que responde menos a quien busca una única obra publicada de manera independiente.",
+      "texto": "Interesa a lectores de Rafael Azcona que prefieran relatos breves con humor absurdo. Tres historias sobre lotería, silla de ruedas eléctrica y cadáver de un cura se acompañan de El cochecito, reescritura de Paralítico llevada al cine por Marco Ferreri.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pobreza, vejez, hipocresía y falta de solidaridad se miran con ternura y sinsentido. Un vendedor de lotería reparte participaciones de más, don Anselmo quiere silla eléctrica pudiendo caminar y nadie acepta el cadáver.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los dos textos anunciados en el título dentro de un volumen de 256 páginas. La edición Kindle permite disponer de ambos en un mismo archivo digital y modificar el tamaño de la letra durante la lectura.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción) comparte autor y estructura editorial, pues también reúne dos títulos de Rafael Azcona. El pisito: 70 (Ficción) ofrece otra aproximación a su narrativa mediante una edición centrada en una sola obra.",
+      "texto": "Los europeos es una novela ambientada en Madrid en 1958, con un conflicto sostenido a lo largo del relato. Pobre, paralítico y muerto reparte el humor entre tres relatos breves y añade El cochecito, reescritura de uno de ellos, sobre pobreza, vejez e hipocresía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418998829",
-        "isbn-9788418998904"
+        "isbn-9788418998911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b275ef2cc377688",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2d158bfba2982af8",
+  "origen": "meta-web"
 }

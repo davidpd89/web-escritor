@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de 5 minutos marca lecturas breves protagonizadas por dinosaurios en Susaeta - Dinosaurios (Cuentos de 5 minutos). Susaeta Ediciones lo incluye en infantil y también en relatos. Se publica el 9 de septiembre de 2026 en castellano.",
+      "texto": "Dinosaurios reúne desde los 3 años seis cuentos ilustrados protagonizados por criaturas prehistóricas. Interesa a niños que disfrutan de relatos breves sobre dinosaurios y aventuras ambientadas en su mundo. Las ilustraciones de Dean Gray acompañan historias que pueden leerse por separado durante la lectura compartida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 3 años son la edad mínima recomendada para este volumen de 48 páginas y seis cuentos. El formato de 21 × 21,5 cm incorpora ilustraciones de Dean Gray. La división en relatos independientes permite leer una historia cada vez, con los dinosaurios como protagonistas de las distintas aventuras.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "48 páginas en tapa dura reúne Susaeta - Dinosaurios (Cuentos de 5 minutos), con ISBN 9791370341572. Susaeta Ediciones lo edita en castellano. Los formatos disponibles no recogen tapa blanda, Kindle ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "isbn13",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Unicornios (Cuentos de 5 minutos) mantiene los cuentos de 5 minutos y sustituye los dinosaurios por unicornios. Animales reúne seis cuentos ilustrados con animales como protagonistas.",
+      "texto": "Susaeta - Unicornios comparte con Dinosaurios la estructura de seis cuentos ilustrados, pero utiliza criaturas fantásticas en lugar de animales prehistóricos. Cuentos para soñar también reúne relatos de imaginación, aunque presenta una selección más extensa y emplea letra manuscrita para acompañar las primeras lecturas. Dinosaurios concentra sus historias en aventuras prehistóricas para niños desde los 3 años.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9791370341596",
-        "isbn-9791370341589",
-        "isbn-9791370343149"
+        "isbn-9791370345808",
+        "isbn-9791370341589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b5d6791f3add330",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5118a3cd2234e417",
+  "origen": "copilot-web"
 }

@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo entre nosotros (Lo más visto) encaja con lectores juveniles interesados en las relaciones sentimentales dentro de la narrativa contemporánea. Sus 528 páginas responden mejor a quienes buscan una novela romántica extensa que a quienes prefieren historias breves o centradas en otros géneros.",
+      "texto": "Lectores juveniles de romance LGTBIQ+ acompañan a Mateo Luarte, de 15 años y cero intimidad. Un intercambio lo lleva un mes a Northwood, con la familia Green y Tom, que habla español perfecto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 528 páginas y permite disfrutar de una lectura prolongada en papel sin el peso adicional de una cubierta rígida. Por su extensión, resulta más apropiada para repartir la lectura en varias sesiones que para llevar un volumen pequeño en desplazamientos cortos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada de 14 años, con descubrimiento personal y cercanía creciente entre Mateo, de 15 años, y Tom en Northwood. Casa llena de padres, abuelos, tía y primo insoportable empuja su búsqueda de intimidad, sin que la presentación detalle escenas explícitas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Northwood, pueblo a una hora de Londres, sustituye el intercambio previsto en la capital y lo deja con la familia Green. La banda de Tom lo acoge, prepara el festival anual de música y estrecha una relación donde Mateo se descubre a sí mismo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un secreto navideño comparte autoría con El mundo entre nosotros (Lo más visto), por lo que ambos permiten explorar la narrativa de Juan Arcones. El primero ofrece un punto de partida específicamente navideño, marcado por dificultades laborales y de vivienda, mientras que el segundo pertenece al romance juvenil contemporáneo.",
+      "texto": "Un secreto navideño deja a Oliver sin trabajo ni piso ante el hostal navideño de su padre, en clave de refugio amenazado. El mundo entre nosotros saca a Mateo de una casa saturada hacia Northwood, Tom, su banda y un festival de música durante un mes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -37,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6877e0ab18e6fc14",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d67e2e8b44b3a4d4",
+  "origen": "meta-web"
 }

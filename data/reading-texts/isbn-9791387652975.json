@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica publicada como La guardiana de libros (Best Seller | Ficción) de Mario Escobar, con encuadre en historia, narrativa contemporánea y aventuras según la editorial. No encaja con quien evita la ficción histórica de corte best seller en formato libro de bolsillo.",
+      "texto": "Interesa a lectores de novela histórica sobre libros prohibidos en Alemania nazi. Mario Escobar sitúa en Berlín, 1933, a Helene Nathan, directora de una de las bibliotecas más grandes del país.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "edicion"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, como libro de bolsillo de Penguin Bolsillo, sus 368 páginas se leen seguidas y se prestan sin preocuparse por la batería. En Kindle esas mismas 368 páginas de La guardiana de libros (Best Seller | Ficción) de Mario Escobar viajan en el móvil y permiten cambiar tamaño de letra y retomar donde ibas.",
+      "modulo": "encaje_documentado",
+      "texto": "Régimen nazi busca destruir obras que Helene protege en misión peligrosa por textos capaces de cambiar historia. Guerra y fanatismo convierten biblioteca en símbolo de resistencia y esperanza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara de forma directa con Canción de cuna de Auschwitz (Best Seller | Ficción), de Mario Escobar, y con La librera de Madrid (Best Seller | Ficción), del mismo autor, por compartir autoría, sello Penguin Bolsillo y el rótulo Best Seller | Ficción. Frente a ellos mantiene el mismo encuadre editorial en historia y narrativa contemporánea, cambiando escenario y protagonistas.",
+      "texto": "Canción de cuna de Auschwitz sigue a madre que se sacrifica por niños en campo de concentración. La guardiana de libros defiende biblioteca berlinesa y libros prohibidos desde 1933.",
       "evidencias": [
-        "autores",
-        "editorial",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413149721",
-        "isbn-9788410381285"
+        "isbn-9788413149721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f3f4ba9c1c2e554",
+  "encargo": 2,
+  "fuente_hash": "85e5773214ac5d5d",
   "origen": "meta-web"
 }

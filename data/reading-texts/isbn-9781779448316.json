@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paula Parker firma una historia infantil de 36 páginas sobre los Guardianes de la Bondad. Miriam Laundry Publishing la incluye en infantil, con la bondad como eje nombrado en el propio título.",
+      "texto": "De 4 a 8 años, El Círculo de la Bondad interesa a niños que están aprendiendo a escuchar y hacerse escuchar en grupo. Leroy regresa a la escuela con algo importante que contar, pero nadie parece prestarle atención. El relato utiliza esa frustración para trabajar la empatía y el reconocimiento de los demás.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 36 páginas están recomendadas para niños de 4 a 8 años y permiten abordar una situación reconocible durante la vuelta al colegio. Amy Zhing ilustra la historia de Leroy y Renee Ingham firma la traducción. La extensión facilita leerla acompañados y conversar sobre la frustración de hablar sin recibir atención.",
+      "evidencias": [
         "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial",
-        "titulo"
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oli, el Guardián de la Bondad (La serie Los Guardianes de la Bondad), de Paula Parker, presenta a Oli dentro del mismo grupo. Este libro se nombra como El Círculo de la Bondad, con el círculo como centro frente al personaje de Oli.",
+      "texto": "Oli, el Guardián de la Bondad pertenece a la misma serie y también presenta a un animal que siente que los demás no reconocen su valor. Oli recibe burlas por sus diferencias, mientras Leroy experimenta la indiferencia de sus compañeros durante el regreso a clase. Los dos cuentos trabajan la empatía desde situaciones distintas de exclusión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9781779448552"
@@ -28,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62629b602933aee4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "15a4adf797a053bb",
+  "origen": "copilot-web"
 }

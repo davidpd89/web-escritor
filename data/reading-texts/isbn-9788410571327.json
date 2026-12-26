@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788410571327",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sonic. La velocidad, ahora en 3D: XXII (Videojuegos legendarios) trata la relación entre Sonic, la velocidad y la representación tridimensional. Su enfoque interesa a lectores que buscan contenidos sobre este videojuego y su dimensión visual en 3D. El título lo identifica como el n.º XXII de Videojuegos legendarios.",
+      "texto": "El salto de Sonic a las tres dimensiones interesa a jugadores que quieran comprender los desafíos del diseño tridimensional. El recorrido examina las dificultades de trasladar la velocidad característica del personaje a nuevos entornos y las decisiones tomadas por sus desarrolladores.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sonic. La velocidad, ahora en 3D: XXII (Videojuegos legendarios) cuenta con 152 páginas en tapa dura. RBA Coleccionables publica el volumen en castellano, con fecha editorial de junio de 2026. Esta edición está identificada como XXII dentro de Videojuegos legendarios.",
+      "modulo": "esta_edicion",
+      "texto": "Como volumen XXII de Videojuegos legendarios, reúne un recorrido específico por la etapa tridimensional de Sonic. Publicado en tapa dura, combina testimonios, contexto histórico y análisis del desarrollo de la franquicia, desde Sonic Adventure hasta Sonic Frontiers.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El recorrido desde Sonic Adventure hasta Sonic Frontiers reúne testimonios y análisis del trabajo de los desarrolladores. Permite conocer los obstáculos creativos del salto a las tres dimensiones y los intentos de SEGA por recuperar a sus seguidores mediante nuevas formas de experimentar con la velocidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donkey Kong. La leyenda de las plataformas (Videojuegos legendarios) comparte con Sonic. La velocidad, ahora en 3D: XXII (Videojuegos legendarios) el interés por videojuegos vinculados al movimiento y las plataformas. La diferencia está en el enfoque de sus títulos: Donkey Kong destaca el género de plataformas, mientras que Sonic pone el acento en la velocidad y el 3D.",
+      "texto": "Super Mario 64. El amanecer de la era 3D permite comparar la transformación tridimensional de dos personajes asociados a los videojuegos de plataformas. El estudio dedicado a Sonic presta especial atención a los problemas de conservar la velocidad como elemento distintivo de la experiencia de juego.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410572621"
+        "isbn-9788410571211",
+        "isbn-9788410571303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "072e218502d9f0c7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b43707368b0199a8",
+  "origen": "chatgpt-web"
 }

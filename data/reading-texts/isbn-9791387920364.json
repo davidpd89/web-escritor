@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fake Fact Lips nº 01/02 (Manga Boys Love) se dirige a lectores juveniles interesados en el manga romántico y las relaciones amorosas entre personajes masculinos. Encaja menos con quienes buscan una novela romántica escrita en prosa en lugar de una narración gráfica.",
+      "texto": "El inicio de Fake Fact Lips se recomienda a lectores desde los 14 años que disfrutan de romances boys' love entre rivales. Ryo y Zen compiten desde el instituto y vuelven a enfrentarse como compañeros de trabajo. La historia utiliza su orgullo y sus escasas habilidades sentimentales para convertir una rivalidad prolongada en atracción.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La rivalidad romántica de Ryo y Zen está recomendada desde los 14 años. El manga incluye conversaciones sobre experiencias sexuales, consumo de alcohol y una competición de seducción entre compañeros adultos. El tratamiento combina humor y tensión afectiva, con situaciones de intimidad que conviene tener en cuenta al elegirlo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Planeta Cómic reúne 226 páginas en castellano y permite disfrutar de las viñetas y los diálogos en papel, sin depender de una pantalla. Su cubierta flexible facilita el transporte para leer fuera de casa, aunque requiere más cuidado que una encuadernación rígida. Para regalar o coleccionar, conviene tener presente que el título identifica este ejemplar como la primera de dos entregas.",
+      "modulo": "encaje_documentado",
+      "texto": "Ryo y Zen trasladan al departamento de ventas una competición que comenzó durante sus años escolares. Sus discusiones sobre conquistas y experiencias amorosas terminan convirtiéndose en un desafío sentimental. La narración utiliza la rivalidad profesional y el orgullo de ambos para desarrollar una relación que ninguno sabe gestionar con naturalidad.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fake fact lips n? 02/02 (Manga boys' love) comparte autoría y temática romántica con este volumen de Machi Suehiro. La diferencia está en la numeración: los títulos identifican respectivamente la segunda y la primera entrega de la obra.",
+      "texto": "Fake fact lips n? 02 continúa la relación de Ryo y Zen y se concentra en sus inseguridades como pareja, mientras este primer volumen desarrolla el paso de la rivalidad al romance. Afterimage slow motion, vol 2 también pertenece al manga romántico, pero continúa otra historia dentro del universo Twilight Outfocus.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388101137"
+        "isbn-9791388495366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a68a2acfcc689e51",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "81a5231df38b9a90",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Don Jorge Chaparro Bueno pone a un ladrón y la seda en el centro del título Ladrón de Seda. Sus 318 páginas dan espacio a una intriga sostenida en torno a ese personaje, para quien sigue historias de robo y ocultación.",
+      "texto": "Thriller criminal en primera persona con ascenso delictivo: Don Jorge Chaparro Bueno sigue a un camarero que entra en redes de poder en Marbella. Encaja con seguidores de intriga negra centrada en la impostura.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Jorge Chaparro Bueno lo edita en tapa blanda con 318 páginas. No constan Kindle ni audiolibro para Ladrón de Seda.",
+      "modulo": "encaje_documentado",
+      "texto": "Una pregunta en barra abre paso a mentiras, identidades prestadas y un último golpe con algo que perder. La tensión crece cuando el engaño deja de ser táctica y contamina el propio juicio.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Huérfanos comparte el pulso policial sombrío, pero Ladrón de Seda ancla el riesgo en la infiltración costera y el lujo. Lo que ocultan los hijos desplaza el secreto hacia el ámbito familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410455948",
+        "isbn-9786073948067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0670cd958bcd567a",
-  "origen": "meta-web"
+  "fuente_hash": "8a5fa189c90244dd",
+  "origen": "gemini-web"
 }

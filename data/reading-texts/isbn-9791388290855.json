@@ -1,50 +1,46 @@
 {
   "id": "isbn-9791388290855",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escarcha, de Jorge de Leonardo, pertenece a la ficción de misterio y también aparece vinculada a las aventuras. Su clasificación editorial sitúa el misterio como componente principal, por lo que responde al interés de lectores adultos que buscan ese tipo de narrativa en una obra de extensión breve.",
+      "texto": "Interesa a quienes leyeron Calima y quieren regreso de Tirso Cuevas y Rafael Minas en 158 páginas. Secuestro en madrugada de exsubinspector obliga a hijo Martín a buscar nueva reliquia contrarreloj para salvarlo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Escarcha, de Jorge de Leonardo, se presenta en tapa blanda, con 158 páginas, una extensión breve dentro de la narrativa de misterio y aventuras. Platero Ediciones publica el volumen en castellano, con fecha editorial del 2026-11-01. Esta edición impresa se identifica con el ISBN 9791388290855 y reúne la obra en un solo volumen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Secuestro en madrugada, enemigo ancestral e historia de sangre y fuego sitúan lectura desde 16 años. Hermandad decidida a destruir reliquias cristianas añade amenaza religiosa y violencia anunciada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Carrera por reliquia tras recuperar tres fragmentos de la Verónica mezcla rescate familiar y conspiración. Viejos fantasmas regresan meses después con mensaje que condiciona liberación paterna.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 3 - El último minuto (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado y Bárbara Montes, ofrece una referencia cercana a Escarcha por la combinación de misterio y aventura. La diferencia identificable está en la estructura editorial: Amanda Black 3 - El último minuto lleva un número de entrega en el título, mientras que Escarcha, de Jorge de Leonardo, se presenta sin numeración de serie.",
+      "texto": "La clave de Mozart sitúa enigma en Viena a principios de diciembre, sin reliquias cristianas. El espía de Gibraltar plantea lealtad y traición históricas, frente a secuestro contemporáneo de Minas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418054525"
+        "isbn-9791370310400",
+        "isbn-9788425374425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c5c3e6225c437e5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "891646701914da49",
+  "origen": "meta-web"
 }

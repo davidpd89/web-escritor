@@ -3,25 +3,45 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Editorial Letra Minúscula reúne ambos relatos con prólogo y notas, con fecha de publicación 2026-10-01. Esa combinación de dos títulos en un solo volumen es lo que separa esta edición de las que ofrecen cada texto por separado.",
+      "modulo": "para_quien",
+      "texto": "Lectores de relatos de Tolstói encontrarán dos narraciones del invierno ruso en 150 páginas. Naturaleza, miedo y diferencias sociales ponen a sus personajes ante decisiones límite.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 150 páginas forman un libro manejable para leer un relato y retomar el otro en otro momento. No hay otro formato disponible, por lo que la decisión depende de si ese acabado ligero encaja con el uso previsto.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos historias breves combinan aventura, profundidad psicológica y reflexión moral bajo un invierno implacable. La condición humana se prueba cuando el miedo y la desigualdad aprietan al mismo tiempo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Notas y prólogo acompañan una nueva traducción cuidada y accesible de ambas narraciones. El volumen reúne La tormenta de nieve y Amo y criado en 150 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos de Sebastopol sitúa a un joven oficial de artillería en 1854 bajo asedio en la guerra de Crimea. La sonata a Kreutzer cambia el invierno ruso por una confesión de celos durante un viaje en tren.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788483597286",
+        "isbn-9788410908376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a56f429c274fa49",
+  "encargo": 2,
+  "fuente_hash": "14a2340a2299a451",
   "origen": "meta-web"
 }

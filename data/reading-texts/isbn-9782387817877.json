@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boabdil y su intérprete Hernando De Baeza centran una fuente para quien estudia los últimos tiempos del reino de Granada. La Sociedad de Bibliófilos Españoles lo publicó como núm. 217 en 1868.",
+      "texto": "Los últimos años del reino de Granada interesan aquí a lectores que quieran estudiar el periodo mediante testimonios históricos. Hernando De Baeza, intérprete de Boabdil, aporta una relación de acontecimientos acompañada de otros documentos. El volumen conserva la presentación de las páginas publicadas en 1868, una característica relevante para investigadores y aficionados a la bibliografía histórica.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La reproducción mantiene la composición de las páginas publicadas en Madrid en 1868 por M. Rivadeneyra para la Sociedad de Bibliófilos Españoles. Conserva el prólogo dedicado a la conquista de Granada y los documentos que acompañan el testimonio de Hernando De Baeza. El texto no ha sido recompuesto tipográficamente.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Prólogo sobre la conquista de Granada antecede a la relación de Hernando de Baeza y otros documentos. El conjunto reúne sucesos del reino granadino contados desde el entorno de Boabdil.",
+      "texto": "La desaparición del reino de Granada se examina mediante documentos históricos y el relato de alguien vinculado directamente a la corte de Boabdil. El prólogo ofrece un marco sobre la conquista, mientras que la relación de Hernando De Baeza permite acercarse a los acontecimientos desde una perspectiva testimonial.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La enseñanza entre los musulmanes españoles. Bibliófilos y bibliotecas en la España musulmana (1925) estudia enseñanza y bibliotecas en la España musulmana. Relaciones de algunos sucesos de los últimos tiempos del reino de Granada (1868) reproduce una relación coetánea al entorno de Boabdil.",
+      "texto": "La enseñanza entre los musulmanes españoles. Bibliófilos y bibliotecas en la España musulmana comparte el interés por el pasado andalusí, pero se centra en su cultura educativa y bibliográfica. El volumen de Hernando De Baeza permite estudiar los últimos acontecimientos del reino de Granada mediante testimonios históricos reproducidos según la publicación de 1868.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9782387815576"
@@ -34,5 +43,6 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb9987b760b087d2",
-  "origen": "meta-web"
+  "origen": "copilot-web",
+  "encargo": 2
 }

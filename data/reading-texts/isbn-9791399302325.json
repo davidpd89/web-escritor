@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) se presenta como una continuación de QUIERO, por lo que su relación con ese título es el principal dato para situar la lectura. Gillian Anderson firma esta obra, clasificada como ensayo y vinculada también al ámbito de las biografías y memorias.",
+      "texto": "Antología de 312 páginas para adultos desde 18 años que buscan testimonios directos y explícitos sobre el deseo femenino. Gillian Anderson reúne cartas anónimas de más de cincuenta países en la traducción de Laura Gómez Carrascal.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) tiene 312 páginas en su edición de tapa blanda. Ediciones Camelot0 publica esta versión en castellano, identificada con el ISBN 9791399302325.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Fetiches, vínculos variados y escenas cotidianas aparecen sin filtro en textos traducidos por Laura Gómez Carrascal. El enfoque da voz coral a remitentes de entre dieciocho y ochenta años.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LUST: Deseo, poder y placer examina el erotismo desde el ensayo cultural, mientras este volumen arma un mosaico de cartas. Frente a La complacencia que destruye el criterio, cambia el debate tecnológico por la confesión íntima.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798237674699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96e284e7796a3358",
-  "origen": "copilot-web"
+  "fuente_hash": "c213089799ec4c52",
+  "origen": "gemini-web"
 }

@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bud, de diez años, huye en Flint, Míchigan, en 1936 buscando a Herman E. Calloway a partir de unos folletos. Quien lee de 9 a 12 años sigue esa búsqueda con su maleta y sus reglas para mentir mejor.",
+      "texto": "De 9 a 12 años, Me llamo Bud, no Buddy interesa a lectores de cómic histórico con aventuras y humor. Bud busca a su padre en Flint, Míchigan, durante 1936, siguiendo unos folletos musicales que conservaba su madre. Las viñetas a todo color acompañan las dificultades de un niño huérfano que utiliza sus propias reglas para afrontar el hambre y el miedo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Christopher Paul Curtis aparece adaptado e ilustrado por Micheline Hess en novela gráfica a todo color. Vintage Espanol publica esta versión en castellano el 13 de abril de 2027.",
+      "texto": "Me llamo Bud, no Buddy adapta la novela de Christopher Paul Curtis a una narración gráfica ilustrada por Micheline Hess. Esta versión presenta la búsqueda familiar de Bud mediante viñetas a todo color, conservando su ambientación en Flint durante 1936. El volumen tiene 352 páginas y se publica en tapa blanda.",
       "evidencias": [
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "352 páginas en tapa blanda sitúan el volumen por encima de un cómic breve para 9 a 12 años. Las viñetas sostienen la huida de Bud y el hambre y el miedo que encuentra en el camino.",
+      "texto": "Bud Caldwell protagoniza una novela gráfica de 352 páginas recomendada entre los 9 y los 12 años. Las ilustraciones en color sitúan su búsqueda familiar en Flint, Míchigan, durante 1936. La historia aborda la pérdida de la madre, el hambre y el miedo, pero incorpora humor mediante las reglas que Bud inventa para desenvolverse.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "formato_edicion",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los niños de la Resistencia y Me llamo Bud, no Buddy sitúan aventuras infantiles en épocas de dificultades históricas. El primero aborda la esperanza de liberación durante la guerra tras el desembarco de Normandía; el segundo sigue a un huérfano que busca a su padre en 1936. La historia de Bud concentra el conflicto en la supervivencia y la identidad familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388439254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "712b58924518a3e3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ed49d416f5435dc6",
+  "origen": "copilot-web"
 }

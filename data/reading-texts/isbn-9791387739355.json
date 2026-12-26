@@ -4,38 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El veredicto (Novela negra), de Michael Connelly, encaja con quien busca misterio en forma de novela negra. Con 464 páginas, pide tiempo y atención, así que no encaja con quien busque una lectura corta o infantil.",
+      "texto": "Lectores que llegan desde la serie de Netflix encuentran aquí la novela en que se basa. Mickey Haller hereda la defensa del magnate Walter Elliott tras el asesinato de su colega Jerry Vincent.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, que sostiene bien una lectura larga de 464 páginas y funciona como regalo. Al ser la única opción de los formatos disponibles, la elección es tomarlo así o esperar a otra edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Elliott está acusado de matar a su esposa y al amante de esta, mientras el asesino de Vincent puede ir a por Haller. Harry Bosch lo usa como cebo y ambos acaban obligados a colaborar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estrella del desierto (Novela negra), también de Michael Connelly, comparte autor y misterio, aunque cada título plantea un caso distinto. Frente a El abogado del Lincoln (Novela negra), del mismo autor, se acerca al thriller legal, mientras El veredicto (Novela negra) se presenta como novela negra.",
+      "texto": "Campo de pruebas lleva a Haller contra Tidalwaiv, coloso de la inteligencia artificial. El veredicto lo mantiene en defensa penal clásica, con un magnate del cine acusado y Bosch investigando en paralelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387739546",
-        "isbn-9791387739362"
+        "isbn-9791387596637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "198291195600388e",
+  "encargo": 2,
+  "fuente_hash": "6c4535860ce71ee7",
   "origen": "meta-web"
 }

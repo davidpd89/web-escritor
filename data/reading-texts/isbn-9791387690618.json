@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Benito Pérez Galdós aparece aquí dentro de Noches Blancas, con el título lo identifica como el n.º 60. La sombra: 60 (Noches Blancas) se clasifica entre clásicos y narrativa contemporánea.",
+      "texto": "Se lo recomendaría a lectores de Galdós fantástico influido por Poe y Hoffmann. Primera novela corta: doctor Anselmo, trasunto de Fausto, crea rival desde retrato de Paris por celos de Elena.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nocturna Ediciones lo publica únicamente en tapa blanda. Son 300 páginas en castellano para La sombra: 60 (Noches Blancas).",
+      "modulo": "encaje_documentado",
+      "texto": "Sombra surgida del lienzo se materializa ante todos y desata violencia entre cordura y alucinación. Edición suma Celín, Tropiquillos y Theros, breves sociales con elementos simbólicos, en 300 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Doña Perfecta enfrenta enamorados de dos mundos de España; La sombra convierte celos en rival fantástico. Fortunata y Jacinta despliega Madrid y dos mujeres en novela extensa, frente a delirio concentrado de Anselmo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491050131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01284051290c48cd",
+  "encargo": 2,
+  "fuente_hash": "fcd02e5164dae88c",
   "origen": "meta-web"
 }

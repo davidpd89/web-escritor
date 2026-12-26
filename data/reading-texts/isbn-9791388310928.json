@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un trastero encantado da título a este cuento infantil de María Pereiro Díaz De La Espina, dentro de Cuentos para alargar la vida. Fantasía y aventuras marcan su clasificación editorial.",
+      "texto": "De 6 a 9 años, Colección El trastero encantado reúne cuatro cuentos de fantasía con hadas, animales y objetos misteriosos. Interesa a primeros lectores que disfruten de historias breves ambientadas en lugares imaginarios. Las estaciones, un banquete de animales y una tienda de antigüedades proporcionan escenarios diferentes para cada aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura tiene Colección El trastero encantado: 0 (Cuentos para alargar la vida), de María Pereiro Díaz De La Espina. Babidi-bú lo publica en castellano el 5 de octubre de 2026. No aparecen Kindle ni audiolibro.",
+      "modulo": "edad_y_formato",
+      "texto": "Colección El trastero encantado está recomendada de 6 a 9 años y contiene cuatro cuentos en 40 páginas. Las historias presentan hadas relacionadas con las estaciones, animales como Escarola y Silvana y una tienda llamada Sueños pasados. Las ilustraciones de Carmen Álvarez acompañan esta recopilación de fantasía infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aventuras de la ratita Candelita y Colección El trastero encantado combinan animales y magia en historias infantiles. Candelita visita Villaflor durante una celebración navideña; El trastero encantado reúne cuatro cuentos sobre hadas, cumpleaños y lugares misteriosos. Ambas utilizan escenarios fantásticos, pero la segunda presenta varias historias independientes.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399282450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4c076e5fcb8b173",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f297ae4d4f8c8b26",
+  "origen": "copilot-web"
 }

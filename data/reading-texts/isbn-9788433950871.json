@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una novela de Sergio Pitol de 304 páginas publicada por Editorial Anagrama. No encaja si espera poesía o ensayo, porque consta como narrativa contemporánea en tapa blanda.",
+      "texto": "El desfile del amor interesa a lectores de intrigas históricas con humor y personajes de identidades ambiguas. Sergio Pitol sitúa el misterio en el México de 1942, entre exiliados políticos, agentes secretos y círculos intelectuales. Un historiador intenta reconstruir un asesinato antiguo mediante documentos, pero las versiones contradictorias dificultan establecer qué ocurrió.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial",
-        "formato_edicion",
-        "idioma"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 304 páginas se leen y transportan con comodidad y es el formato disponible en Editorial Anagrama para esta edición. Al estar solo en Tapa blanda, concentra la lectura, el subrayado y la conservación.",
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de un asesinato cometido en 1942 permite recorrer distintos ambientes políticos y sociales de la capital mexicana. El historiador que intenta resolverlo encuentra documentos y testimonios atravesados por confusiones, intereses y personajes difíciles de identificar. Pitol combina reconstrucción histórica, pesquisa detectivesca y comedia de equívocos para cuestionar la posibilidad de alcanzar una verdad definitiva.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El desfile del amor incorpora un prólogo de Pablo Maurette en esta edición de Anagrama. La novela, reconocida con el Premio Herralde en 1984, se presenta en 304 páginas y formato de tapa blanda. El texto introductorio acompaña una obra que combina investigación criminal, reconstrucción del México de 1942 y humor basado en identidades y versiones contradictorias.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diarios: 1968-1980 (Narrativas hispánicas), de Sergio Pitol comparte autor y lengua, pero El desfile del amor (Compactos) se mueve en la novela y no en el diario. Con Domar a la divina garza mantiene a Sergio Pitol como autor y cambia de propuesta narrativa dentro del mismo idioma es.",
+      "texto": "Diarios: 1968-1980 permite conocer la experiencia personal y el proceso creativo de Pitol mediante escritura autobiográfica, mientras El desfile del amor convierte la reconstrucción del pasado en una investigación ficticia. El mago de Viena también se presenta con un prólogo específico, aunque aquí el conflicto se centra en un asesinato de 1942 y en la imposibilidad de aclarar las versiones de sus testigos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "idioma"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433950925",
-        "isbn-9788433950987"
+        "isbn-9788433951113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be29d10a186d5d87",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ba3c90a45b5d9e5a",
+  "origen": "copilot-web"
 }

@@ -4,19 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 4 años, Norita presenta en español e inglés la música, la comida, los colores y las tradiciones de la República Dominicana. Son 36 páginas ilustradas con frases sencillas para familias y aulas multiculturales.",
+      "texto": "Entre los 4 y los 6 años, resulta adecuado para pequeños lectores de familias bilingües o entornos multiculturales. La música, la gastronomía y las costumbres dominicanas proporcionan situaciones cercanas para descubrir vocabulario en inglés y español mientras se explora la identidad cultural.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 36 páginas ilustradas y la cubierta rígida facilitan la lectura compartida desde los cuatro años. La sencillez de las frases en ambos idiomas permite detenerse en las imágenes, reconocer palabras y conversar sobre las tradiciones representadas durante sesiones breves.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Giraffes Reach / Las Jirafas Se Alargan (Bilingual Buddies), de Rebecca Glaser, es un libro fotográfico bilingüe sobre jirafas. Norita: Mi primer libro dominicano /My first Dominican Book: 0 (La casita esdrújula) usa el bilingüismo para la identidad dominicana.",
+      "texto": "Giraffes Reach / Las Jirafas Se Alargan comparte con Norita la presentación bilingüe en inglés y español. El primero utiliza fotografías de jirafas para introducir acciones relacionadas con estos animales; el segundo emplea ilustraciones y referencias culturales dominicanas para ampliar el vocabulario infantil.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798889880578"
@@ -25,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3cb266cbafc7376",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "076739fef09a768b",
+  "origen": "chatgpt-web"
 }

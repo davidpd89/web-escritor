@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ronaldo protagoniza una biografía ilustrada de 46 páginas dentro de la serie Mi Héroe. Ceco Mali la dirige al público infantil que sigue fútbol y lee vidas deportivas con ilustraciones.",
+      "texto": "A niños de 5 a 12 años aficionados al fútbol que siguen a Cristiano Ronaldo. Esta biografía ilustrada no oficial recorre su camino desde Madeira hasta estadios internacionales con textos sencillos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 46 páginas ilustradas en color encajan con primeros lectores y con quienes ya leen solos. La colección Mi Héroe presenta vidas deportivas en formato breve, aquí en edición española.",
+      "evidencias": [
         "numero_paginas",
-        "autores",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Supercracks del fútbol. Lamine Yamal, de Matt y Tom Oldfield, comparte futbolista como centro para niños. Aquí el formato es biografía ilustrada de Ronaldo en 46 páginas, firmada por Ceco Mali.",
+      "texto": "Supercracks del fútbol. Kylian Mbappé y Supercracks del fútbol. Lamine Yamal acercan a estrellas actuales en clave infantil. Este volumen se centra en Ronaldo, su origen en Madeira y el esfuerzo sostenido.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408317609",
         "isbn-9788408311348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10faf6d03039cdec",
+  "encargo": 2,
+  "fuente_hash": "20eeecc712cdf58e",
   "origen": "meta-web"
 }

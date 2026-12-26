@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en la pintura, los inventos y la infancia de personajes históricos. Sus 72 páginas permiten un primer acercamiento biográfico a Leonardo da Vinci, frente a las biografías extensas destinadas al público adulto.",
+      "texto": "Para niños lectores de 7 a 10 años, Mario Iván Martínez presenta al pequeño Leo antes de la Mona Lisa. En campo italiano explora, pregunta y vive aventuras junto a su tío Checco.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 72 páginas en tapa blanda, Kindle y audiolibro encaja como biografía breve para jóvenes lectores. Aceptado en taller de Verrocchio en Florencia, Leo inicia formación que lo llevará a corte del rey de Francia.",
+      "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 72 páginas y permite alternar la lectura autónoma con la acompañada por un adulto. Kindle facilita llevar el libro en un dispositivo electrónico, mientras que el audiolibro permite conocer la historia mediante la escucha.",
+      "modulo": "lecturas_afines",
+      "texto": "Leonardo da Vinci, de Álvaro Ortiz, conmemora vida de genio muy divertido para pequeños curiosos. De niños, inventos y pinceles se centra en infancia con Checco y Verrocchio, frente a Severo Ochoa descifrando secretos de la vida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448852474",
+        "isbn-9788400116545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e325da319f04f57",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5e68aa73bf83656b",
+  "origen": "meta-web"
 }

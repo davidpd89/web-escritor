@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sir Arthur Conan Doyle reúne Estudio en Escarlata, Las aventuras de Sherlock Holmes y Las memorias de Sherlock Homes en un pack de misterio. Quien quiera una sola historia breve debe contar con 960 páginas en total.",
+      "texto": "Estuche de tres obras y 960 páginas para recorrer inicio y relatos breves sin comprar por separado. Estudio en escarlata abre con asesino vengativo y siguen Las aventuras y Las memorias.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato listado, en libro de bolsillo de Penguin Clásicos, para el pack de Sir Arthur Conan Doyle con Estudio en Escarlata y otros dos títulos. Las 960 páginas forman un volumen grueso para leer en casa por historias, más que un bolsillo ligero para llevar a diario en un abrigo.",
+      "modulo": "encaje_documentado",
+      "texto": "Primer caso novelado más relatos breves de lunares, pepitas de naranja y problema final con Moriarty. El arco va de las callejuelas londinenses con Watson a cuentos donde una pista mínima abre el misterio.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ilustraciones originales de Sidney Paget como en The Strand y traducción de Esther Tusquets unen los tres volúmenes. Es bolsillo en estuche, pensado para conservar el conjunto fundamental.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estudio en escarlata: Ediciones icónicas ofrece una de las piezas por separado, también de Sir Arthur Conan Doyle. Sherlock Holmes (pack con: Estudio en Escarlata | Las aventuras de Sherlock Holmes | Las memorias de Sherlock Homes): 27001 agrupa tres títulos en un solo pack.",
+      "texto": "Estudio en escarlata Ediciones icónicas recupera a D.H. Friston y el almanaque de 1887 en un solo libro. Las memorias de Sherlock Holmes se vende en tapa dura ilustrada; el pack ordena tres etapas juntas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057888",
-        "isbn-9788491057765"
+        "isbn-9788491056850",
+        "isbn-9788491057888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c4aa6dc0d00715c",
+  "encargo": 2,
+  "fuente_hash": "ad71c9c0700eb0e1",
   "origen": "meta-web"
 }

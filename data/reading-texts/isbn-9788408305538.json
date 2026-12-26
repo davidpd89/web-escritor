@@ -4,57 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alejandra Beneyto firma La luz de todos nuestros otoños dentro de Ficción, clasificado en romance. Quien lee romance contemporáneo tiene una novela de 536 páginas publicada por Crossbooks.",
+      "texto": "Para lectoras de romance contemporáneo sobre amistad que se rompe y segundas miradas. Adriana pensó que acabaría con Danny, su mejor amigo, pero él se casa con otra y ella se cruza con Alex, su hermano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La nostalgia por el futuro imaginado con Danny choca con el regreso de Adriana a Portland. Allí están su familia y también Alex, y esa vuelta la obliga a dudar de lo que creía querer.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Crossbooks marca La luz de todos nuestros otoños como edición con cantos tintados dentro de Ficción. Alejandra Beneyto aparece en tapa blanda, en castellano y con 536 páginas, con fecha editorial 2026-09-23.",
+      "texto": "Los cantos tintados distinguen esta edición en tapa blanda de Alejandra Beneyto, de 536 páginas. También hay Kindle, pero el acabado de los cantos es el rasgo físico que separa este ejemplar.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "536 páginas en tapa blanda con cantos tintados forman la edición de Crossbooks fechada el 2026-09-23. Alejandra Beneyto no consta en Kindle ni en audiolibro, así que este romance de Ficción se lee en ese volumen tintado.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todas las historias llevan tu nombre: Edición cantos tintados (Ficción), de Andrea Longarela, comparte cantos tintados y colección Ficción. La diferencia visible está en la autoría y la extensión: Alejandra Beneyto firma aquí 536 páginas frente al título de Andrea Longarela.",
+      "texto": "Deja que ocurra reúne en un único volumen la bilogía de Alice Kellen Todo lo que nunca fuimos y Todo lo que somos juntos. Aquí una sola novela de 536 páginas sigue a Adriana entre Danny y Alex, mientras Misterio con aroma a canela se sitúa en Cinnamon Falls.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408317937"
+        "isbn-9791388015410",
+        "isbn-9788408317074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "315c52f1842e1187",
+  "encargo": 2,
+  "fuente_hash": "07c4c0fe3fbb24d1",
   "origen": "meta-web"
 }

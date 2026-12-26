@@ -4,23 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcelo Ungarit explica P = NP sin una sola fórmula matemática, a partir de un Sudoku difícil frente a uno terminado. En 148 páginas conecta ese enigma con dinero en el banco, mensajes privados, tráfico y medicina.",
+      "texto": "Divulgación de 148 páginas para lectores curiosos por la computación teórica que prefieren relatos sin ecuaciones. Marcelo Ungarit traza el enigma con ejemplos de criptografía, tráfico y medicina.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cuatro etapas ordenan el misterio: qué significan P y NP y los cimientos con Alan Turing, Kurt Gödel en 1956, Stephen Cook y Leonid Levin. El enfoque evita fórmulas y presenta el problema como una investigación intelectual.",
+      "texto": "Enlaza los primeros modelos en papel ideados por Alan Turing y la misiva de 1956 de Kurt Gödel con los aportes paralelos de Stephen Cook y Leonid Levin. Plantea el salto entre resolver y verificar como una intriga científica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mate a las mates, de Miquel Capó Dolz, propone 120 retos de ingenio y matemáticas, frente a la explicación de un solo problema sin resolver. El universo cuántico: Hacia una nueva visión de la realidad (Metatemas), de Dani Jiménez Albiac, divulga física cuántica, no computación.",
+      "texto": "A diferencia de Mate a las mates, planteada como batería de retos lúdicos, este texto privilegia la crónica histórica del problema. Con El universo cuántico comparte divulgación sin tecnicismos pesados, pero se concentra en complejidad algorítmica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b3915645f556152",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f455dca07784c001",
+  "origen": "gemini-web"
 }

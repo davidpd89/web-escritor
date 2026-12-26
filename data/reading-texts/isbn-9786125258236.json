@@ -1,40 +1,32 @@
 {
   "id": "isbn-9786125258236",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alejandro Aronés Albitres firma Alma de nieve para público infantil, con Ediquid. Son 126 páginas en castellano, extensión de lectura infantil continuada. La nieve del título centra este libro infantil de Alejandro Aronés Albitres.",
+      "texto": "De 5 a 12 años, Alma de nieve interesa a niños que disfrutan de historias sobre el valor personal y las apariencias. Un niño, un maestro y un gallo pequeño protagonizan una narración que cuestiona la relación entre tamaño y valentía. El conflicto permite conversar sobre cómo reconocer las capacidades de alguien sin juzgarlo por su aspecto.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Alma de nieve, de Alejandro Aronés Albitres, sale con Ediquid en tapa blanda y Kindle. El impreso infantil suma 126 páginas en castellano. Kindle ofrece esa misma historia de nieve sin las 126 páginas encuadernadas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Para edades de 5 a 12 años, Alma de nieve ofrece una narración de 126 páginas protagonizada por un niño, un maestro y un gallo. La historia utiliza personajes de distinta naturaleza para transmitir una enseñanza sobre el valor individual. Su extensión corresponde a un libro infantil más largo que un cuento breve, con una propuesta centrada en un aprendizaje personal.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El guardián de los brotes comparte el público infantil y un título centrado en un guardián. Alma de nieve, de Alejandro Aronés Albitres, pone en cambio la nieve en el centro y alcanza 126 páginas.",
+      "texto": "El guardián de los brotes y Alma de nieve comparten una enseñanza infantil sobre el reconocimiento de las cualidades individuales. El primero destaca que cada niño necesita una atención diferente para desarrollarse. La historia de Alejandro Aronés Albitres utiliza a un pequeño gallo, un maestro y un niño para cuestionar que el tamaño determine el valor de alguien.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9789564242378"
@@ -43,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27015f96e1be8cb0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c62f7e7fa640def9",
+  "origen": "copilot-web"
 }

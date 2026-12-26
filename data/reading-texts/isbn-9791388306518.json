@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de literatura clásica que buscan cuentos ambientados en las celebraciones navideñas. Su composición permite recuperar el hábito de leer mediante historias independientes, aunque no responde a quien busca una novela navideña con personajes recurrentes y una trama continua.",
+      "texto": "A partir de 14 años, interesa a lectores de clásicos navideños en antología de lujo de 256 páginas. Reúne a Dylan Thomas en Gales, Nikolái Gógol, E. T. A. Hoffmann, Victor Benedictsson y O. Henry.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años según edición, con cuentos clásicos de Navidad de varios países y épocas. Cascanueces y Nochebuena piden lector juvenil capaz de seguir antología literaria, no álbum infantil.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 256 páginas responde al uso como regalo navideño o volumen destinado a conservarse y releerse cada temporada. La edición Kindle permite llevar la antología en un dispositivo móvil y ajustar el tamaño de letra durante la lectura de cada cuento.",
+      "modulo": "encaje_documentado",
+      "texto": "Cinco cuentos navideños contrastan infancia en Gales, Nochebuena rusa y regalo de Reyes. Edición de lujo en tapa dura convierte antología breve en lectura estacional de clásicos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos: 386 (Voces / Literatura) comparte con esta antología la presencia de Nikolái Gógol, pero concentra la lectura en su producción cuentística. Las almas muertas presenta otra faceta del mismo escritor mediante una trama centrada en una operación comercial insólita, frente a la selección de historias navideñas de diferentes autores.",
+      "texto": "El cascanueces aísla cuento de E. T. A. Hoffmann con Rey de los Ratones en clásicos ilustrados. Cuentos completos amplía a Nikolái Gógol como padre del realismo ruso, más allá de Navidad.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788483933824",
-        "isbn-9788410180604"
+        "isbn-9788418933943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fa93afadf1bf932",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "bb64a988360ea445",
+  "origen": "meta-web"
 }

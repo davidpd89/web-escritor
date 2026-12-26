@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer El perseguidor de Julio Cortázar en una edición breve de 96 páginas y busca narrativa contemporánea concentrada en pocos personajes. No encaja con quien quiere una novela larga o una historia con trama policial cerrada.",
+      "texto": "Lectores de clásico del siglo XX siguen últimos días de Johnny Carter, saxofonista entre lucidez y autodestrucción. Julio Cortázar homenajea a Charlie Parker en 96 páginas ilustradas por José Muñoz.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 96 páginas que se terminan en una sentada y se prestan bien. La edición de Libros del Zorro Rojo está pensada para lectura atenta y para conservar en estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Historia breve con trasfondo existencial convierte virtuosismo musical en filo de autodestrucción. Publicada en 1959, se lee como experiencia iniciática junto a Rayuela según fervor de lectores.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vuelta al día en ochenta mundos compone collage de invenciones, homenajes y digresiones. Poesía completa Julio Cortázar reúne verso; El perseguidor concentra relato existencial de saxofonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788432321917",
+        "isbn-9786073857413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f39ac591472df8f",
+  "encargo": 2,
+  "fuente_hash": "9e39901d2ef796a5",
   "origen": "meta-web"
 }

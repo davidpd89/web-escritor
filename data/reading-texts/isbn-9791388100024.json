@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen Lector omnisciente nº 05: 5 (Manhwa) de Sleepy-C y ya conocen la serie, porque el título lo identifica como el n.º 5. No encaja con quien quiera empezar desde cero, porque entra a mitad de la historia.",
+      "texto": "El quinto volumen de Lector omnisciente sitúa a Dok-ja y su grupo en una batalla naval durante el rescate de Jung-hyuk. Recomendado desde los 12 años, interesa a lectores de acción fantástica con conflictos emocionales. La culpa que atormenta a Lee Ji-hye complica una situación que parecía controlada.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción cómoda para seguir la colección tomo a tomo. Sus 272 páginas lo hacen fácil de llevar y de guardar junto a los demás volúmenes.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada desde los 12 años y contiene un enfrentamiento naval peligroso. Lee Ji-hye aparece afectada por recuerdos traumáticos y sentimientos de culpa que le impiden actuar como se espera de ella. La combinación de combate y sufrimiento psicológico puede resultar intensa para lectores sensibles a estas situaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El grupo de Dok-ja intenta rescatar a Jung-hyuk de los Cines Daehan y termina participando en la recreación de una batalla naval. La ventaja inicial desaparece cuando Lee Ji-hye queda paralizada por su sufrimiento emocional. El conflicto enfrenta las expectativas sobre su papel heroico con la necesidad de superar una experiencia traumática.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Lector omnisciente 04 (Webtoon accion), de Sleepy-C, este es el siguiente tomo y continúa la serie en el mismo formato manhwa. Frente a Lector omnisciente nº 06: 6 (Manhwa), de Sleepy-C, este n.º 5 se lee antes para no perder el orden de la historia.",
+      "texto": "Lector omnisciente 04 desarrolla negociaciones difíciles con Gong Pil-du y el misterio de las zonas verdes. El quinto volumen desplaza la acción hacia una batalla naval y el conflicto personal de Lee Ji-hye. Lector omnisciente nº 06 introduce nuevos lectores que amenazan la ventaja de Dokja al conocer también la historia de TWSA.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387919580",
@@ -34,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82626e9e53876e74",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c153b03cdb60f45",
+  "origen": "copilot-web"
 }

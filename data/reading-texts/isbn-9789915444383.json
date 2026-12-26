@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Fantasía con Romance y Aventuras desde el inicio de una serie. No encaja con quien quiera ciencia ficción pura o un tomo breve, porque esta edición consta de 509 páginas y se adscribe a aventuras, fantasía y romance.",
+      "texto": "Interesa a lectores de fantasía épica y space opera que empiezan saga por el libro 1. Fernando Alonso Mega presenta a Innânna, princesa heredera de los Darwê en las Pléyades.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una traición en la corte de Datôi empuja a Innânna a huir a la Tierra primitiva, sin corona ni guardia. Nemurêh la busca y los Kitaríes resurgen del exilio con venganza acumulada. Rituales lunares e intrigas interplanetarias ocupan 509 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 509 páginas resisten la relectura y funcionan bien como regalo dentro de la edición de Nnaiobes Editorial. En Kindle se lleva completo en el móvil y permite retomar la lectura en cualquier momento.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Luces y Sombras de Datôi II: El Regreso de los Kitaríes, de Fernando Alonso Mega, comparte autor y mundo, pero este es el inicio y aquel el título lo identifica como el n.º II. Frente a Corazones en alta mar 2: Espadas y coronas, de Ana Cuadrado Dorrio, se diferencia por ambientación y autoría, aunque ambos combinan aventuras y romance.",
+      "texto": "Luces y Sombras de Datôi II: El Regreso de los Kitaríes continúa con exilio, boda disfrazada de condena y fuego. Este primer tomo plantea la fuga de Innânna y su supervivencia entre una tribu humana. Eterna presenta a Sir Una como mayor heroína del Dominio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789915448411",
-        "isbn-9791399020168"
+        "isbn-9789915448411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a10c43630920b711",
+  "encargo": 2,
+  "fuente_hash": "a93fc6255eb10e8b",
   "origen": "meta-web"
 }

@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Diario de Wiska presenta Mi Vida En La Escuela / The New School (El Diario de Wiska), de Harriet Muncaster, como diario escolar. Alfaguara Infantil lo incluye en fantasía e infantil, con 208 páginas. La escuela y el formato diario son las dos claves de entrada.",
+      "texto": "Para lectores de 6 a 9 años que disfrutan de historias escolares contadas mediante un diario personal. El comienzo de la serie presenta a Wiska, una niña diminuta que debe acostumbrarse a su nuevo hogar y aprender a relacionarse con compañeras cuyos comentarios le incomodan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las anotaciones personales de Wiska acercan sus preocupaciones escolares al lector mediante textos sencillos y capítulos de poca extensión. El volumen contiene 208 páginas con ilustraciones en color a lo largo de la narración y está concebido para las primeras lecturas desde los 7 años.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Harriet Muncaster aparece con Alfaguara Infantil en tapa blanda y Kindle para Mi Vida En La Escuela / The New School (El Diario de Wiska). La edición impresa suma 208 páginas y es del 2026-10-20. Audiolibro no figura entre los formatos disponibles.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Isadora Moon Y La Aventura En Bici / Isadora Moon Rides a Bike comparte autora, Harriet Muncaster, y título bilingüe. Mi Vida En La Escuela / The New School (El Diario de Wiska) cambia de protagonista y se anuncia como diario escolar.",
+      "texto": "Isadora Moon 1 y 2 - Pack con: Isadora Moon va al colegio | Isadora Moon va de excursión también reúne experiencias infantiles en un entorno fantástico. El diario de Wiska distingue su propuesta mediante la narración personal de una mudanza, la formación de nuevas amistades y las diferencias entre compañeras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9786073871846"
+        "isbn-9791387949631",
+        "isbn-9791388277290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95883e3a1c0e4e81",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cfe91c97951a03cd",
+  "origen": "chatgpt-web"
 }

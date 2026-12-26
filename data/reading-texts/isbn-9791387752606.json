@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los clásicos y de las historias románticas con enredos sociales y personajes que se equivocan al juzgar a los demás. No encaja con quien busque una novela corta o actual, porque esta Emma de Jane Austen tiene 544 páginas y pertenece a la narrativa clásica.",
+      "texto": "Emma Woodhouse interesa a lectores de comedia romántica clásica donde los errores de juicio provocan conflictos sentimentales. Su posición acomodada le permite intervenir en las relaciones de Harriet Smith y otros conocidos. Jane Austen utiliza los malentendidos resultantes para cuestionar la seguridad de una protagonista que cree comprender a todos menos a sí misma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en esta edición Pocket, un formato manejable pese a sus 544 páginas. Esa presentación lo hace cómodo para leerlo poco a poco en casa o llevarlo en el bolso sin el peso de una edición de mayor tamaño.",
+      "modulo": "encaje_documentado",
+      "texto": "Emma Woodhouse considera innecesario casarse, pero dedica su tiempo a dirigir las relaciones sentimentales de otras personas. Su intervención en el futuro de Harriet Smith provoca equívocos que terminan afectándola personalmente. La novela utiliza la ironía para explorar cómo los privilegios y la confianza excesiva distorsionan la interpretación de los sentimientos ajenos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Emma (Biblioteca Jane Austen) en que comparte título y autora, Jane Austen, con esta Emma (Pocket). Se diferencia de ella en la presentación: esta es la edición Pocket, con 544 páginas en tapa blanda.",
+      "texto": "Emma presenta la misma novela en la colección Club Victoria, mientras Emma (Pocket) ofrece una edición con traducción de Laura Fernández e ilustraciones de Dàlia Adillon. Lata Jane Austen reúne esta historia con Orgullo y prejuicio y Sentido y sensibilidad. La edición independiente permite seguir los errores de Emma como casamentera sin alternar con otras novelas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9788408304982"
+        "isbn-9788491058229",
+        "isbn-9789361907920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f23fa332fa41f01",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b628ef5b27eaf1dd",
+  "origen": "copilot-web"
 }

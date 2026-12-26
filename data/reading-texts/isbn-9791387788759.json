@@ -4,35 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Eyre (VINTAGE) incorpora la novela de Charlotte Brontë a la colección VINTAGE de Newton Compton Editores. La editorial la presenta entre los clásicos, la narrativa contemporánea y la novela histórica. Esta versión en castellano tiene 416 páginas y está destinada a la lectura de ficción adulta.",
+      "texto": "La voz de una institutriz que defiende su dignidad interesa a lectores de clásicos románticos con protagonistas independientes. Jane Eyre arrastra una infancia de maltrato y encuentra en Thornfield Hall una relación que desafía su prudencia. La atracción por Rochester convive con episodios inquietantes y una crítica a las restricciones sociales impuestas a las mujeres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jane Eyre construye su independencia después de crecer entre humillaciones y pérdidas familiares. Su empleo como institutriz la conduce a una mansión donde la relación con Rochester despierta sentimientos contradictorios. El ambiente de presagios introduce una tensión que obliga a la protagonista a conciliar afecto, dignidad y juicio personal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La señora Dalloway (VINTAGE), de Virginia Woolf, comparte con Jane Eyre (VINTAGE) su pertenencia a la línea VINTAGE. La diferencia está en la autoría y en la obra: Jane Eyre corresponde a Charlotte Brontë y La señora Dalloway a Virginia Woolf. La edición de Jane Eyre publicada por Newton Compton Editores tiene 416 páginas.",
+      "texto": "Jane Eyre, de Club Victoria, permite seguir con más detalle la infancia de la protagonista, marcada por el maltrato familiar y su educación en un internado. La edición Vintage también presenta esa búsqueda de independencia, pero destaca la tensión sentimental con Rochester y los sucesos inquietantes de la mansión. El Estuche Hermanas Brontë incorpora además Cumbres borrascosas, otra novela de pasiones enfrentadas a las convenciones sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399083491",
-        "isbn-9791387788810"
+        "isbn-9788491058403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74a5b62c6a51b4e1",
+  "encargo": 2,
+  "fuente_hash": "c3cb935865080579",
   "origen": "copilot-web"
 }

@@ -1,45 +1,39 @@
 {
   "id": "isbn-9791388519772",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El caos de sentir, firmado por Alec, se dirige a lectores de poesía de extensión breve que buscan un conjunto compacto de 94 páginas. Talón de Aquiles presenta la obra en castellano sin añadir notas de serie ni marco narrativo.",
+      "texto": "Para lectores de poemas personales tras una huella difícil de borrar. Alec atraviesa amor, dolor, soledad, perdón y pérdida hasta esperanza, en 94 páginas sin historia lineal.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Talón de Aquiles ofrece esta edición en rústica con 94 páginas y fecha de publicación del 2026-10-01, sin opción paralela de audiolibro o Kindle. Todo el cuerpo del libro se concentra en ese único soporte impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Emociones se cruzan, se contradicen y vuelven al intentar entender lo sentido. Romperse, perderse y encontrarse de nuevo ordena el recorrido antes de volver a ver la luz.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo referente al alma, de Carla Laredo se sitúa en la misma órbita lírica que El caos de sentir dentro del catálogo. En cambio, Bitácora de un instante, de Miguel Ángel Guinea Cabrera sugiere un registro de anotación puntual frente a la unidad de 94 páginas de Alec.",
+      "texto": "Atemporal se presenta como cartografía del alma humana. Bitácora de un instante navega momentos mínimos que dejan huella en memoria; El caos de sentir vuelve sobre emociones contradictorias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388122132",
+        "isbn-9789962284642",
         "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4921a6862229e906",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "54c6154dd1cab4b3",
+  "origen": "meta-web"
 }

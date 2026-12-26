@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un diario de la guerra del Pacífico heredado en Shinshû desencadena fenómenos paranormales y desapariciones en este manga de 196 páginas de Hiya Kuraichi. Encaja con lectores de terror y misterio familiar que investigan sucesos inexplicables junto a Yûji, Yuriko y Sôichirô Hokuto.",
+      "texto": "Tomo único de terror y misterio situado en Shinshû tras recibir un cuaderno antiguo. Yûji y Yuriko recurren a Sôichirô Hokuto cuando aparecen lápidas dañadas y desapariciones. Resulta adecuado para quien busca investigación ocultista con raíz histórica.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Coincide con La sombra de la grulla dorada en la pesquisa paranormal ligada a secretos familiares, pero traslada la acción de los años sesenta y la AIDP al Shinshû contemporáneo. En contraste con Caminando con la muerte 4 (Seinen), abre el conflicto en un solo tomo a partir de la lápida dañada y el cuaderno de Sadaichi Kuki.",
+      "modulo": "encaje_documentado",
+      "texto": "El motor del relato es la obsesión vital registrada por Sadaichi Kuki al final de la guerra del Pacífico. Sus ecos contaminan el círculo cercano y convierten la ayuda externa en foco de duda. Son 196 páginas de atmósfera cerrada y desconfianza.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Caminando con la muerte, el peligro aquí se filtra por un legado familiar y no por una compañía mortal declarada. Con La sombra de la grulla dorada comparte archivos y secretos heredados, aunque en un marco japonés contemporáneo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410305830",
         "isbn-9788467982671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d82a6e91483c1ffd",
+  "encargo": 2,
+  "fuente_hash": "ddcb1deaaf2c5597",
   "origen": "gemini-web"
 }

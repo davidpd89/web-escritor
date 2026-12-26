@@ -4,56 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Vaquero firma esta novela de 400 páginas dirigida al público juvenil atraído por el romance. Su ficha la sitúa dentro de una tirada de Colección Especial con precio reducido.",
+      "texto": "Desde los 17 años, cuatro personajes se encuentran en una feria gastronómica de Akranes, Islandia, durante las fiestas navideñas. Interesa a lectores de romance juvenil coral con vínculos de familia elegida y segundas oportunidades. Viktor, Greta, Kristin y Óskar llegan al encuentro por motivos distintos y deben afrontar asuntos pendientes.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 17 años y la novela reúne conflictos sentimentales y familiares de cuatro protagonistas. Greta debe reencontrarse con su pasado, mientras Kristin busca escapar de su situación. El peso emocional procede de los recuerdos, las decisiones difíciles y las relaciones personales durante una celebración navideña.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una feria culinaria en Akranes reúne a Viktor, que busca progresar profesionalmente; Greta, obligada a volver a un entorno familiar; Kristin, que necesita alejarse de su vida, y Óskar, que busca ingresos. La convivencia y las actividades navideñas relacionan sus historias. El conflicto gira alrededor de lo que cada uno debe abandonar para avanzar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket edita Aquello que dejamos atrás: Edición limitada a precio especial (Colección Especial) como tirada de bolsillo en castellano con ISBN 9788408326984. Sus 400 páginas mantienen la firma de María Vaquero dentro de una presentación específica distinta de otras reimpresiones del catálogo.",
+      "texto": "Booket publicó esta edición limitada en octubre de 2026 dentro de su Colección Especial. El volumen de 400 páginas incorpora un capítulo adicional a la historia de la feria gastronómica de Islandia. Es una edición de bolsillo que amplía el contenido narrativo mediante ese material extra.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "edicion",
-        "idioma",
-        "isbn13",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de bolsillo es el único formato recogido para estas 400 páginas de María Vaquero en Booket, sin variante Kindle ni audiolibro. La edición en castellano (ISBN 9788408326984) fija la elección en ese formato reducido de la Colección Especial.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "editorial",
-        "idioma",
-        "isbn13",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con El cielo que nos une (Novela), conserva la voz de María Vaquero y el registro romántico, pero se presenta como tirada limitada de bolsillo. Con Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial) comparte el sello de edición especial, sin pertenecer a su serie.",
+      "texto": "El cielo que nos une también desarrolla un romance relacionado con vínculos previos y cambios personales, pero se concentra en dos amigos de infancia. Aquello que dejamos atrás reúne cuatro trayectorias durante una celebración gastronómica navideña en Islandia. Melodía de medianoche comparte el interés por personajes que intentan superar experiencias dolorosas mediante nuevas relaciones.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408319993",
-        "isbn-9788408325635"
+        "isbn-9788408318354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "102a431793e52f2b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7d2dbf35e4cc6bc6",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien disfruta de romance con misterio en clave juvenil y no le frenan las 480 páginas. No encaja con quien busca solo romance sin intriga o solo thriller sin componente romántico, porque Lágrimas de Tinta, de Lourdes Siles Atienza, cruza ambos hilos.",
+      "texto": "Los lectores juveniles desde los 12 años que buscan suspense psicológico y conflictos escolares encontrarán un secreto compartido. Noa y Alan viven condicionados por un acontecimiento del pasado que ha deteriorado las relaciones entre sus amigos. Sus 480 páginas desarrollan las consecuencias del silencio, la culpa y el miedo a revelar lo ocurrido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle. La tapa blanda, con 480 páginas, resiste mejor la relectura y el préstamo entre amigas; el Kindle aligera el peso y deja llevar la novela completa en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "El silencio sobre un acontecimiento pasado sostiene el conflicto entre Noa, Alan y su grupo de amigos. Las hostilidades dentro del instituto parecen relacionadas con una experiencia que ninguno puede explicar abiertamente. La incertidumbre sobre aquella noche convierte las relaciones personales en parte del misterio y mantiene la tensión alrededor de las consecuencias de revelar lo ocurrido.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover), de Emma Colt, que también une misterio y romance con un recurso físico, Lágrimas de Tinta apuesta por una extensión mayor. Con El legado Hawthorne (Una herencia en juego 2) (Best Seller | Ficción), de Jennifer Lynn Barnes, comparte herencia juvenil y enigmas, pero aquí la autora es Lourdes Siles Atienza y el eje es tinta y lágrimas, no una saga de legados.",
+      "texto": "Cuenta atrás para salvarte también combina misterio y elementos románticos dentro de una narración juvenil, aunque incorpora páginas selladas como recurso de lectura. Lágrimas de Tinta concentra la intriga en un secreto compartido por estudiantes y en las consecuencias emocionales de mantenerlo oculto. El legado Hawthorne presenta otro misterio juvenil, pero pertenece a una serie centrada en una herencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788427255876",
@@ -36,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d2e6d42f72bd3c6",
-  "origen": "meta-web"
+  "fuente_hash": "4877385bf894b654",
+  "origen": "copilot-web"
 }

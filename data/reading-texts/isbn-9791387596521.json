@@ -4,51 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere seguir a Nora en novela gráfica, cuando a medianoche llega a una biblioteca y puede probar vidas que podría haber vivido. Quien prefiera solo texto sin dibujo encontrará aquí 256 páginas ilustradas a partir de la obra de Matt Haig, con Fred Fordham.",
+      "texto": "Novela gráfica de 256 páginas para lectores que ya conocen la obra de Matt Haig o buscan fantasía existencial en viñetas. Sigue a Nora ante el dilema de ensayar otras vidas a medianoche.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía sobre arrepentimientos y vidas alternativas, ordenada por una biblioteca a la que Nora llega a las doce de la noche. El centro está en elegir cómo vivir cuando se abren muchas opciones posibles.",
+      "texto": "A medianoche, Nora accede a un espacio donde puede ensayar existencias descartadas y medir sus remordimientos. El conflicto gira en torno a elegir cómo vivir ante un abanico inabarcable.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Adn Editorial Grupo Anaya con 256 páginas. Para la novela gráfica de Matt Haig sobre Nora y la biblioteca de medianoche, ese acabado protege mejor el volumen si se relee, se presta o se regala. No hay opción en Kindle ni en tapa blanda entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El Tren de la Medianoche, de Matt Haig, por compartir autoría y un título ligado a la medianoche, aunque este volumen es una novela gráfica sobre Nora. Frente a La vida imposible (Novela contemporánea), también de Matt Haig, la diferencia principal está en el formato visual de 256 páginas.",
+      "texto": "Comparte con La vida imposible la inquietud existencial del autor, pero resuelve el viaje mediante secuencia ilustrada. Frente a Biblioteca conan, cambia la espada y brujería por un drama introspectivo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387596491",
         "isbn-9791387739324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e138812de031881",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89803df0755818ef",
+  "origen": "gemini-web"
 }

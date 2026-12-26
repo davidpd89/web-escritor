@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "San Fernando da nombre a la casa del título de Juan Carlos Mazuera, publicado por Editorial Mazuera en narrativa contemporánea. Son 398 páginas en castellano, con fecha editorial del 28 de noviembre de 2026, y Doña Stella del mismo autor figura entre sus lecturas afines.",
+      "texto": "Lectores de autoficción coral con toques fantásticos y vínculos de parentesco. Juan Carlos Mazuera despliega en 398 páginas el refugio levantado por Donaciano Delgadillo y sus hermanas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Doña Stella, también de Juan Carlos Mazuera, es la comparación inmediata dentro del catálogo. Beatus Iberus, de Francisco Hermoso de Mendoza, sigue a Rafael recorriendo el Ebro en bicicleta a sus setenta años, un planteamiento distinto del título centrado en san Fernando.",
+      "modulo": "encaje_documentado",
+      "texto": "Convierte el refugio de Donaciano Delgadillo en escenario donde conviven fogones, velorios, primos y apariciones como la mujer de velo negro. El conflicto une realismo mágico y memoria familiar incluso después de vender el inmueble. Amplía el umbral que dejó entreabierto El niño que juró salir del agujero.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Complementa a Doña Stella ampliando el foco desde la madre hacia Mercedes, Ofelia, Fania, Helena y Hortencia en un mismo inmueble. Frente a Entre lobos, sustituye la tensión juvenil contracultural por un realismo mágico de sobremesa.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798997117535",
-        "isbn-9791399308334"
+        "isbn-9791388051227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30dcbe21a3878c1a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b6d0105cdc97a01c",
+  "origen": "gemini-web"
 }

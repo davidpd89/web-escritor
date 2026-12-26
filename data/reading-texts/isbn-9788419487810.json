@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos breves de Stitch para la hora de dormir estructuran esta entrega de Cliper Plus, uniendo ficción literaria infantil con orientaciones del método BabyREM. A diferencia de un libro de aventuras continuadas, su extensión de 72 páginas en tapa dura se reparte en piezas cortas de acompañamiento nocturno. Se apoya en cuentos, fábulas y mitos con un componente práctico sobre el descanso.",
+      "texto": "Niños desde los 4 años para dormir con Stitch tienen aquí cinco cuentos de su ‘Ohana en 72 páginas. Están Un día en el cole, Ángel como nuevo experimento, Stitch y la voz de Ángel y La competición de surf.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Olga Sesé, coach del sueño infantil y fundadora de BabyRem, firma la introducción de esta tapa dura de Cliper Plus. Sus consejos enmarcan cinco historias, de Un día en el cole a ¡Vamos, Stitch, vamos!, para calma nocturna.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 4 años, 72 páginas en tapa dura grande dan cinco historias para leer una por noche. Del cole y Ángel a la competición de surf, el cierre busca tranquilidad antes de dormir.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos por compartir el entorno de Stitch y el formato antológico, aunque no coincide en su propósito funcional. El recopilatorio reúne siete piezas sin el marco de Método BabyREM, mientras que este título integra consejos para dormir bien en 72 páginas.",
+      "texto": "7 cuentos de Lilo & Stitch: Recopilatorio de cuentos suma siete historias traviesas de Lilo y Stitch sin foco en dormir. Este baja a cinco, nombra a Ángel y la competición de surf, y añade introducción de Olga Sesé.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387901516"
@@ -29,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c44015d600e58dfc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "c75985186896d3aa",
+  "origen": "meta-web"
 }

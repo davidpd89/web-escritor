@@ -4,50 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve de Albert Camus en castellano, con 128 páginas y vínculo con clásicos y filosofía. Es lectura adulta corta, útil para leer en pocos ratos y releer. No encaja con quien busca un libro infantil o una novela extensa.",
+      "texto": "La indiferencia de Meursault ante la muerte y el afecto convierte El extranjero en una lectura para interesados en el absurdo existencial. Ambientada en Argelia, la novela de Albert Camus sigue a un oficinista incapaz de atribuir consecuencias morales a sus actos. Su brevedad y la distancia emocional del protagonista concentran el conflicto en la relación entre conciencia y responsabilidad.",
       "evidencias": [
-        "categorias",
-        "autores",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por presentarse como edición especial limitada Verano, dentro de Campaña | Ahora por menos. Es libro de bolsillo de Penguin Bolsillo, con 128 páginas y publicación editorial de 2026-07-02. Se diferencia de una edición especial en tapa dura por ese formato de bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Meursault afronta la muerte de su madre, sus relaciones personales y un crimen con una pasividad que cuestiona las expectativas sociales sobre el comportamiento humano. Camus sitúa esa desconexión en la Argelia del siglo XX y construye una novela donde el conflicto no depende solo de los acontecimientos, sino de la ausencia de respuesta emocional y moral del protagonista.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, como libro de bolsillo de Penguin Bolsillo de 128 páginas. Conviene para llevarlo encima, leer en trayectos y prestarlo sin un volumen pesado. No consta en Kindle, así que la opción digital no está entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Esta versión de El extranjero incorpora la traducción al español de María Teresa Gallego Urrutia y Amaya García Gallego. Publicada como edición especial limitada Verano, presenta la novela de 1942 en formato de bolsillo y 128 páginas. La nueva traducción es el principal elemento textual que la distingue, mientras el formato facilita acceder a una obra breve de Camus.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "traduccion",
+        "sinopsis_editorial",
         "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con La caída (Contemporánea | Narrativa), de Albert Camus, por compartir autor. Se diferencia porque este es El extranjero (edición especial limitada Verano) (Campaña | Ahora por menos).",
+      "texto": "La caída también explora la justicia y las contradicciones morales, pero utiliza un monólogo como forma narrativa. La muerte feliz es una novela anterior de Camus que anticipa cuestiones desarrolladas en El extranjero. Esta última concentra el conflicto en Meursault, cuya apatía ante la muerte, el amor y el crimen permite examinar la responsabilidad individual desde una perspectiva existencial.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466354769"
+        "isbn-9788466354769",
+        "isbn-9788466354967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90dbd27b10d66c02",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bac79c8e7e6b0075",
+  "origen": "copilot-web"
 }

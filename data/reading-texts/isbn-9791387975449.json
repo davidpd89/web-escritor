@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en la faceta ensayística y narrativa de Javier Marías encuentran ambas vertientes en Aquí me paro (Hispánica). Alfaguara sitúa este volumen entre el ensayo, los relatos y la literatura memorialística.",
+      "texto": "Interesa a lectores de Javier Marías que buscan piezas breves menos transitadas entre 2001 y 2020. Artículos, discursos, prólogos y ensayos dispersos en periódicos y revistas se reúnen en 328 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara en tapa blanda recupera textos de difícil acceso, no una novela reeditada. Zonas desconocidas de Marías se ordenan como reencuentro para conocidos y puerta para primera vez.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Memoria personal, política, cuestiones sociales, cine, series y fútbol conviven con autores predilectos. Mirada irónica, lúcida y melancólica atraviesa oficio de escribir y homenajes culturales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Así que pasen treinta años (Hispánica) y Miramientos (Hispánica) permiten ampliar la lectura de Javier Marías dentro de Hispánica. Aquí me paro (Hispánica) reúne intereses literarios que abarcan desde la narrativa breve hasta el ensayo.",
+      "texto": "Miramientos retrata brevemente escritores preferidos en lengua española desde fotografías comentadas. Aquí me paro dispersa temas entre 2001 y 2020, de fútbol a política y memoria personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387846039",
         "isbn-9788420476186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ecdd396920389e5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "98481f5fa6019852",
+  "origen": "meta-web"
 }

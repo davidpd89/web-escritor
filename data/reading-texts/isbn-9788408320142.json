@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tú eres mi persona (Novela), de Sandra Miró, es romance en 400 páginas, una extensión para quien quiere seguir una relación durante varias sesiones de lectura. Quien prefiera un relato corto, misterio o fantasía encontrará aquí una novela centrada en el vínculo que anuncia el título, sin cambiar de género.",
+      "texto": "El romance juvenil se combina aquí con el duelo y los prejuicios familiares. Es una lectura para quienes buscan relaciones sentimentales condicionadas por heridas anteriores. Carolina intenta que su padre recupere la ilusión tras enviudar, mientras Antía desconfía de una desconocida relacionada con él. Ambas deberán revisar sus ideas sobre los demás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tú eres mi persona (Novela), de Sandra Miró, tiene 400 páginas en libro de bolsillo de Booket, un tamaño para llevar en bolso grande y leer en papel en el transporte o en la cama. En Kindle no ocupa sitio y permite aprovechar esperas cortas desde el móvil, retomando la novela justo donde se dejó.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos situaciones familiares convergen alrededor de una relación que despierta desconfianza. Carolina lleva siete años intentando convivir con la ausencia de su madre y el aislamiento de su padre. Antía, preocupada por su hermana Vera, interpreta negativamente las acciones de una joven desconocida. La novela plantea cómo el dolor y los prejuicios afectan a los vínculos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Solo déjate llevar (Novela), de Sandra Miró, comparte autora y anuncia una banda de rock y un amor que crece a escondidas. Tú eres mi persona (Novela) se diferencia porque su título pone el acento en la persona elegida.",
+      "texto": "Ese algo especial también propone un romance juvenil donde asumir riesgos sentimentales resulta decisivo, mientras Tú eres mi persona añade el duelo y las tensiones familiares. Solo déjate llevar desarrolla una relación durante un viaje musical por la Ruta 66; aquí el acercamiento depende de superar desconfianzas dentro del entorno cotidiano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408333227",
         "isbn-9788408326960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "476a60231c1ea8f7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dcfb79da22de8ee9",
+  "origen": "copilot-web"
 }

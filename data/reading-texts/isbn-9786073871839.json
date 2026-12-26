@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer Año marca el punto de entrada que anuncia Sophie Lark en Kingmakers: Primer Año / Kingmakers: Year One. Son 416 páginas de romance vinculadas a ese primer curso.",
+      "texto": "La universidad mafiosa Kingmakers interesa a lectores adultos de romance oscuro con rivalidades familiares y violencia. Leo y Anna llegan juntos a una institución donde los herederos del crimen organizado aprenden a ejercer el poder. Dean Yenin convierte su deseo de venganza contra Leo en una amenaza para la relación entre ambos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "416 páginas en tapa blanda componen la edición de Montena de Kingmakers: Primer Año / Kingmakers: Year One. Está en castellano y no se ofrece en Kindle ni en audiolibro. Es el único formato disponible para el romance de Sophie Lark.",
+      "modulo": "encaje_documentado",
+      "texto": "Kingmakers reúne a descendientes de organizaciones criminales que compiten por influencia y supervivencia. La amistad de infancia entre Leo y Anna queda amenazada cuando Dean Yenin intenta destruir a su rival arrebatándole aquello que más aprecia. El conflicto romántico está condicionado por las reglas de poder de la universidad y la violencia mafiosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "King Makers presenta la misma historia de Leo, Anna y Dean Yenin en otra edición, con la universidad mafiosa como escenario. Secretos y pasiones prohibidas en Grimstone también combina atracción y peligro, pero utiliza una mansión y sospechas de asesinato. Dioses eléctricos comparte el romance oscuro con relaciones de poder entre protagonistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410396685",
+        "isbn-9791388259289",
+        "isbn-9788427052789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1c2870451834d6e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0b687cd1ec912a4c",
+  "origen": "copilot-web"
 }

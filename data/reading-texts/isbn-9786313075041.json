@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren cuentos de miedo corto y dosificado, con toques de humor. No encaja con quien evita sustos o busca terror adulto con tensión prolongada, porque son 104 páginas de relatos breves para público infantil.",
+      "texto": "El lector recomendado tiene de 3 a 4 años y prueba miedo con humor. Ogros vegetarianos, zombis que bailan, brujas de mal humor, fantasmas sensibles y monstruos desafinados protagonizan relatos de terrorcito amable en 104 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa dura de Gato de Hojalata, con 104 páginas. La tapa dura protege mejor en la mochila y en la lectura compartida en voz alta, y permite abrir y cerrar sin doblar esquinas.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura de Gato de Hojalata con ilustraciones de Martín Morón en cada escena. Las imágenes potencian atmósfera inquietante y divertida a la vez, clave en un libro para asustarse y reír al mismo tiempo.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "104 páginas en tapa dura para 3 a 4 años, dentro de ficción de 3 a 5 años. Es largo para esa edad si se lee de una vez, pero son relatos para compartir con leve escalofrío y sonrisa.",
+      "evidencias": [
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cthulhu 34 por reunir relatos de miedo de Varios autores, pero aquel apunta a lector adulto y este mantiene el susto en nivel que da un poquito de miedo. Frente a Cuentos victorianos de fantasmas para Navidad (Clásica), comparte antología de fantasmas, con tono actual y extensión más breve en Cuéntame un cuento espeluznante (que me dé un poquito de miedo).",
+      "texto": "Mis primeros cuentos de animales recopila doce cuentos de animales encantadores para descubrir el mundo. Cuéntame un cuento espeluznante cambia animales por brujas y ogros vegetarianos, con miedo amable ilustrado por Martín Morón.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387995454",
-        "isbn-9788445022955"
+        "isbn-9788428574488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8151b2c897939f39",
+  "encargo": 2,
+  "fuente_hash": "4eec97d75e1d6f86",
   "origen": "meta-web"
 }

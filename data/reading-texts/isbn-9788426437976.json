@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y sigue a Piedad Bonnett; La voz de las cosas (Poesía) cuenta con 56 páginas en edición de Lumen del 2026-09-03. No encaja si buscas una novela con trama y capítulos extensos.",
+      "texto": "La voz de las cosas interesa a lectores de poesía donde las imágenes amplían el significado de los versos. Piedad Bonnett ilustra sus propios poemas y relaciona experiencias de dolor, memoria y ternura con símbolos cotidianos y fantásticos. El resultado combina escritura e ilustración para explorar las heridas personales y la resistencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 56 páginas de La voz de las cosas (Poesía) aguantan mejor la relectura y el regalo en la edición de Lumen. En Kindle, el mismo texto de Piedad Bonnett se lleva entero en el móvil para leer poemas sueltos.",
+      "modulo": "encaje_documentado",
+      "texto": "Los poemas de Piedad Bonnett examinan experiencias humanas como la pérdida, el recuerdo y la capacidad de resistir al sufrimiento. Las ilustraciones realizadas por la propia autora acompañan los versos y añaden una dimensión visual a sus símbolos. El libro combina elementos cotidianos y fantásticos para relacionar vivencias íntimas con emociones compartidas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La voz de las cosas reúne 56 páginas de poesía ilustrada por Piedad Bonnett, autora tanto de los versos como de las imágenes. La edición en tapa dura presenta ambos lenguajes dentro del mismo volumen. Los dibujos forman parte del planteamiento de la obra y amplían las asociaciones entre memoria, dolor y ternura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que No Tiene Nombre comparte con La voz de las cosas la exploración del dolor y la memoria desde la experiencia personal, aunque utiliza el testimonio en prosa. La mujer incierta también parte de vivencias de Piedad Bonnett, pero examina la identidad femenina mediante la autobiografía. La voz de las cosas concentra esas emociones en poemas acompañados de ilustraciones propias.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410299214",
+        "isbn-9786073880121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ac991e132a7a732",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "412d07a1ad3111c0",
+  "origen": "copilot-web"
 }

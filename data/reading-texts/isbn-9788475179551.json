@@ -4,22 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alejandro Céspedes aparece en Poesia Hiperion con un libro de 80 páginas en tapa dura. La editorial lo incluye a la vez en novela juvenil, relatos y poesía, así que su adscripción no es única.",
+      "texto": "Los accidentes de tráfico y los mensajes publicitarios articulan la poesía de Flores en la cuneta. Interesa a lectores de poesía crítica sobre la muerte y las contradicciones del consumo. Cada composición toma como título un lema comercial de vehículos y transforma su significado mediante imágenes relacionadas con la fragilidad humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La repetición de accidentes de tráfico funciona como imagen de una sociedad donde la muerte convive con los mensajes de felicidad asociados al consumo. Alejandro Céspedes utiliza eslóganes de automóviles para titular los poemas y cuestionar sus promesas. El contraste entre lenguaje comercial y sufrimiento humano organiza la reflexión poética.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Taller de relojería: 54 comparte autor, Alejandro Céspedes, con Flores en la cuneta (Poesia Hiperion). La diferencia visible está en la colección Poesia Hiperion y en las 80 páginas de este volumen.",
+      "texto": "Taller de relojería también parte de una mirada crítica sobre un mundo deteriorado y utiliza la creación artística como forma de examinarlo. Flores en la cuneta concreta esa preocupación en los accidentes de tráfico y la publicidad automovilística. Su estructura vincula cada poema con un lema comercial reinterpretado desde la experiencia de la muerte.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399099157"
@@ -28,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c6441a55e9dfb1b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "454de8822f6aebb5",
+  "origen": "copilot-web"
 }

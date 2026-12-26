@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La combinación de fantasía y romance define Elixir de amor y otros medicamentos homeopáticos: 12 (Ciencia ficción | Fantasía), de Celia Añó Espí. El título introduce el amor y los medicamentos homeopáticos como elementos de su propuesta, dentro de una obra catalogada también como romantasy.",
+      "texto": "Para lectoras de fantasía acogedora romántica, Celia Añó Espí sigue a Galena graduada en Farmacia sin trabajo. Monta farmacia ambulante en Tierras Baldías, hogar de licántropos que se curan solos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Elixir de amor y otros medicamentos homeopáticos: 12 (Ciencia ficción | Fantasía) puede elegirse en tapa blanda o Kindle. La edición impresa de Les Editorial tiene 212 páginas en castellano, mientras que Kindle ofrece la versión digital de esta obra de Celia Añó Espí.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "genero_amazon",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Heartless Hunter. Crimson Moth Libro 1. Ella Salva Brujas. Él Las Caza, Juntos Arderán, de Kristen Ciccarelli, comparte con Elixir de amor y otros medicamentos homeopáticos: 12 (Ciencia ficción | Fantasía) la combinación de fantasía y elementos románticos. El primero anuncia un conflicto entre una salvadora de brujas y su perseguidor; la obra de Celia Añó Espí vincula en su título el amor con los elixires y los medicamentos homeopáticos.",
+      "modulo": "encaje_documentado",
+      "texto": "Encargos de elixir de amor la hacen notoria aunque sean jarabes de azúcar falsos. Dos licántropos rivales enamorados y Plenilunio, colmillo plateado, piden favor insólito y peligroso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El irresistible encanto de tu peor enemigo enfrenta sanadora excepcional y asesino encantador a fuego lento. Elixir de amor engaña en cambio con jarabes a licántropos, frente a Casa de flama y sombra y Bryce Quinlan fuera de Midgard.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419501479"
+        "isbn-9786073841146",
+        "isbn-9788466392310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4b8f6e225f669d5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e01a47bfd386c90e",
+  "origen": "meta-web"
 }

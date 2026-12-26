@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un perro y sus recuerdos centran Mi perro. Libro de recuerdos (Varios), de Varios autores, en 64 páginas. Quien busque un cuento cerrado o tenga un gato como mascota encontrará un planteamiento distinto al que necesita.",
+      "texto": "Niños desde los 6 años con perro guardan datos, fotos impresas y anécdotas de su compañero. El libro mezcla diario, cuaderno y álbum para revivir aventuras e instantes emotivos vividos juntos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mi perro. Libro de recuerdos (Varios), de Planeta Junior, reúne 64 páginas en Tapa dura. La cubierta rígida protege mejor un libro que se abre para completar recuerdos, volver a mirarlo y conservarlo junto a fotografías o notas del perro. No hay formato digital, por lo que escribir y hojear se hace sobre el ejemplar físico.",
+      "modulo": "edad_y_formato",
+      "texto": "Más de 60 páginas en tapa dura, indicadas desde los 6 años, dejan espacio para escribir y pegar fotos. No se lee de una vez: se completa poco a poco como legado de recuerdos del perro.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi gato. Libro de recuerdos (Varios) es el paralelo directo, cambiando perro por gato. La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados) se aleja hacia los acertijos, frente al recuerdo de una mascota.",
+      "texto": "Mi gato. Libro de recuerdos repite diario, cuaderno y álbum de fotos para un compañero de vida. Cambia la mascota protagonista, del perro al gato, manteniendo datos, momentos y fotos impresas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408325321",
-        "isbn-9788420440095"
+        "isbn-9788408325321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5abbb83fd2bb9557",
+  "encargo": 2,
+  "fuente_hash": "77041d68211437c1",
   "origen": "meta-web"
 }

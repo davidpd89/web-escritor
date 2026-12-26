@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de una pista es el elemento de intriga anunciado por La pista: 56, de Carolyn Wells. La obra figura entre los títulos de misterio y thriller, aunque su descripción editorial también la relaciona con la narrativa contemporánea y juvenil; el número 56 forma parte de su identificación bibliográfica.",
+      "texto": "Lectores a partir de 14 años de misterio clásico tienen aquí a Carolyn Wells, precursora de Agatha Christie. Madeleine Van Norman aparece apuñalada en la biblioteca la noche anterior a su boda, con nota de suicidio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Menoscuarto Ediciones publica La pista: 56 en tapa blanda, con 288 páginas en castellano. El volumen de Carolyn Wells corresponde a la edición fechada el 28 de septiembre de 2026 y presenta el número 56 integrado en el título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con cadáver, apuñalamiento y posible asesinato como centro en 288 páginas. Ironía y galería de personajes del entorno suavizan el crimen sin quitar resolución compleja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Indicios contra suicidio obligan a revisar heredera, fortuna, mansión y entorno conmocionado por el crimen. Mecanismos clásicos del género y traducción de Marco Porras sostienen el enigma de biblioteca.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El coleccionista: 11 (SeisDoble), de Rafa Melero Rojo, comparte con La pista: 56, de Carolyn Wells, su vinculación con la narrativa de misterio y la identificación mediante un número en el título. El primero presenta la figura de un coleccionista y pertenece a SeisDoble, mientras que el segundo destaca una pista como elemento central de la intriga.",
+      "texto": "Asesinato en el monte Fuji es novela negra clásica japonesa inédita en español, con Ichijo Harumi de veinticinco años. Noche eterna de Agatha Christie parte de sueño hecho realidad peligroso, sin heredera apuñalada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419964410"
+        "isbn-9791387640668",
+        "isbn-9788467085099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc7e2cf122a08137",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c4e3ab7f4ec7ee15",
+  "origen": "meta-web"
 }

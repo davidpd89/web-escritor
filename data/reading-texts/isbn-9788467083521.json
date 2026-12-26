@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tu risa me hace libre es novela histórica de José Antonio Lucero en Editorial Espasa. Sus 608 páginas en castellano suponen una lectura larga dentro de la novela histórica. Se distingue de La maestra y La madrina de guerra, también de José Antonio Lucero, por su título en primera persona.",
+      "texto": "Los aficionados a la novela histórica de raíz biográfica encontrarán una aproximación literaria a Josefina Manresa y Miguel Hernández. La relación sentimental comparte protagonismo con la labor de una mujer que preservó el legado de su marido en circunstancias marcadas por la censura y la persecución.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cortejo entre una joven costurera y un poeta en la Orihuela de 1934 establece el punto de partida de la narración. Tras la muerte de Miguel Hernández en prisión, la conservación de sus escritos se convierte para Josefina en una forma de resistencia frente al olvido impuesto por la dictadura.",
+      "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "608 páginas en tapa dura componen Tu risa me hace libre en Editorial Espasa. También consta en Kindle, alternativa a ese volumen impreso en castellano de José Antonio Lucero. No figura tapa blanda entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La maestra (Best Seller | Ficción) comparte autor, José Antonio Lucero, y presentación como ficción. Tu risa me hace libre se titula con una frase en primera persona; La maestra (Best Seller | Ficción) se titula con un oficio.",
+      "texto": "La madrina de guerra comparte la recuperación narrativa de mujeres cuyo papel histórico ha quedado relegado. Su atención se dirige a las madrinas durante la Guerra Civil, mientras Tu risa me hace libre reconstruye la trayectoria de Josefina Manresa y su defensa de la memoria literaria de Miguel Hernández.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410381919"
+        "isbn-9788413148526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b005b070c2bc2839",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "352f9e9a2c28b0f9",
+  "origen": "chatgpt-web"
 }

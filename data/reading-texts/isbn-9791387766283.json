@@ -4,21 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por las canciones populares y su relación con la literatura define el perfil lector de Cancionero popular: Obra musical (Biblioteca Lorca). Sus 128 páginas se centran en la faceta musical de Federico García Lorca, vinculada también a su producción poética.",
+      "texto": "Músicos, intérpretes y estudiosos del folclore español pueden acercarse aquí a la producción musical de Federico García Lorca. La presencia de letras y partituras permite conocer directamente las canciones que compuso o armonizó y explorar esta faceta de su actividad creativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre la formación musical culta y las tradiciones populares andaluzas constituye uno de los ejes del volumen. La recopilación atiende tanto a las primeras composiciones del autor como a su recuperación del cancionero español y al componente musical de su dramaturgia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juego y teoría del duende (Flamenco y cultura popular) comparte con el cancionero la atención a las manifestaciones artísticas populares. La diferencia reside en el enfoque: la reflexión sobre el duende y el flamenco frente a una recopilación centrada en la obra musical.",
+      "texto": "Juego y teoría del duende permite ampliar el acercamiento a la cultura artística popular mediante una conferencia lorquiana presentada en edición crítica. Cancionero popular ofrece una aproximación directamente musical, basada en las composiciones, armonizaciones y materiales escritos para su interpretación.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388127267"
@@ -27,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4ed1e15addb36f2",
+  "encargo": 2,
+  "fuente_hash": "23b0f3c296c6c5d1",
   "origen": "chatgpt-web"
 }

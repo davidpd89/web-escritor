@@ -1,34 +1,22 @@
 {
   "id": "isbn-9791039584197",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprendiz de detective 6. Misterio en la nieve pertenece a Primeras lecturas. Emmanuel Tredez firma un misterio breve de 40 páginas, con el título identificándolo como el n.º 6.",
+      "texto": "El sexto Aprendiz de detective propone un misterio breve para niños que disfruten resolviendo pistas durante la lectura. Enzo y Émile están de vacaciones en la montaña cuando comienzan a recibir mensajes cifrados. Sus planes de esquí y patinaje quedan atravesados por la búsqueda del remitente anónimo.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Auzou publica Aprendiz de detective 6. Misterio en la nieve (Primeras lecturas) en Tapa blanda. 40 páginas componen la única edición recogida en castellano.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El detective Sopapo y tú 7. El caso del monstruo de las nieves acerca nieve y caso detectivesco a Aprendiz de detective 6. Misterio en la nieve (Primeras lecturas). Emmanuel Tredez firma el misterio en la nieve e Isaac Palmiola y Fran Fuego firman el caso del monstruo de las nieves.",
+      "texto": "El detective Sopapo y tú y Aprendiz de detective comparten investigaciones infantiles en las que el misterio se combina con situaciones poco habituales. Sopapo afronta un caso relacionado con un monstruo de las nieves; Enzo y Émile intentan descifrar mensajes anónimos durante unas vacaciones en la montaña. El segundo invita a seguir las pistas para identificar al remitente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408326328"
@@ -37,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bfee9975ee9160a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "76915d3cae967766",
+  "origen": "copilot-web"
 }

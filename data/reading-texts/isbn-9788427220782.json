@@ -4,38 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien ya leyó la primera entrega de la serie Ficción Kids de Anh Do y quiere continuar. Chica lobo 2 - La huida (Ficción Kids) mantiene aventuras en 224 páginas. No encaja con quien busca un libro autoconclusivo sin continuidad.",
+      "texto": "Los niños que leyeron el primer Chica lobo y siguen a Gwen tienen aquí el tomo 2 de 3. Tras cuatro años en el bosque, Gwen ve a otras personas, pero la capturan y la llevan a un campamento peligroso, lejos de su manada y de su familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura las 224 páginas quedan protegidas para lectura frecuente. En Kindle se lee en cualquier sitio sin añadir peso. Ambos constan de la edición.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Chica lobo 1 - Perdidos en el bosque (Ficción Kids), de Anh Do, este volumen continúa directamente y el título lo identifica como el n.º 2. Frente a Ninja Kid 1 - De tirillas a ninja (Peques), de Anh Do, cambia de serie y de tono, aunque mantiene autoría de Anh Do.",
+      "texto": "Chica lobo 1 presenta el bosque lleno de amenazas donde Gwen sobrevive con seis animales. En esta segunda parte el peligro cambia de sitio: un campamento con barrotes y vallas, prisioneros que pueden ser amigos o enemigos y Águila y los perros buscando cómo encontrarla.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788427213586",
-        "isbn-9788427215030"
+        "isbn-9788427213586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edf406a9b8e32f94",
+  "encargo": 2,
+  "fuente_hash": "8ae827ae36b7f16c",
   "origen": "meta-web"
 }

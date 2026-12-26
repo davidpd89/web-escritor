@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en la conquista de México encontrarán en RIUS una aproximación al tema mediante la narrativa gráfica. Su combinación de historia y cómic responde al interés por conocer este proceso histórico a través de un lenguaje visual.",
+      "texto": "Para lectores de monero mexicano, RIUS resume con ironía triste historia de México en 152 páginas. Creador de Los Agachados y Mis Supermachos recuenta humillaciones, hurtos y saqueos de intervenciones extranjeras.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial publica este cómic de RIUS en un volumen de 152 páginas con encuadernación flexible. El formato comercializado es la tapa blanda y el contenido está en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Desde Conquista hasta políticas injustas del mercado mundial, conquista parece no acabarse nunca. Pensado como ayuda propagandística para PMT de Heberto Castillo, queda compendio crítico de relaciones internacionales.",
       "evidencias": [
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "366 historias del fútbol mundial que deberías conocer, de Alfredo Relaño, organiza el fútbol mundial día a día. La interminable conquista de México, en cambio, recorre humillaciones, hurtos y saqueos desde la Conquista hasta el mercado mundial, frente a De la escasez a la opulencia, centrada en alimentación y comunidad en Euskal Herria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467076899",
+        "isbn-9791388215261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "862deb51bfe85d43",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b8b68a7dc13cae68",
+  "origen": "meta-web"
 }

@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan cómic y romance de Ana Oncina Tortosa. No encaja con quien prefiere una novela en prosa, porque sus 208 páginas se presentan como manga.",
+      "texto": "Recomendado para lectores de manga autoconclusivo sobre adolescente solitaria en verano. Erika quiere tranquilidad para sus gustos, pero su madre la apunta a campamento con muchos adolescentes.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Planeta Cómic. Con 208 páginas, es un volumen en papel manejable para leer y llevar en la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "Primer tomo manga original de Ana Oncina tras Planeta Manga, con Premio PLATA internacional de Japón. El conflicto es salir de la soledad elegida hacia convivencia forzada de campamento.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Planeta Manga: Planeta (Universo Planeta Manga), también de Ana Oncina Tortosa y dentro del mismo universo indicado en el título. Se diferencia en el título concreto, Just Friends, frente a Planeta en aquel volumen.",
+      "texto": "Planeta Manga: Just Friends (Integral) añade historias cortas Neko GRL, Mangaka y Not a regular day a Erika. Cofre 5º Aniversario Planeta Manga lo convierte en coleccionista limitada con extras.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387781248",
+        "isbn-9788411616225",
         "isbn-9788411404402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aafc487c611b2d8a",
+  "encargo": 2,
+  "fuente_hash": "643439d2051ed2be",
   "origen": "meta-web"
 }

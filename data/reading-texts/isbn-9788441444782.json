@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera versión de la autora es el rasgo que distingue El diario de Anne Frank. Primera versión de la autora, de Anne Frank. Quien compara versiones del diario encuentra esa precisión en el propio título de Editorial Edaf.",
+      "texto": "Lectores que ya conocen el diario y quieren el texto inicial sin corrección editorial tienen aquí la primera versión de Anne. Incluye despertar sexual, cambios en su cuerpo y comentarios despectivos hacia su madre, omitidos por Otto Frank.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "352 páginas tiene la tapa blanda de Editorial Edaf. También hay Kindle para El diario de Anne Frank. Primera versión de la autora.",
+      "modulo": "esta_edicion",
+      "texto": "La segunda traducción al castellano desde el neerlandés original busca espontaneidad manuscrita y mirada femenina actualizada. Recupera todas las omisiones de la versión popularizada por Otto, único superviviente, en 352 páginas en tapa blanda.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Dos años de clausura en la Casa de atrás, anexo a las oficinas de Otto en Ámsterdam, se cuentan con sencillez y lucidez. Edith, Margot y Anne maduran bajo represión antisemita, y el valor documental está en no seleccionar pasajes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario (HISTORIAS INOLVIDABLES) pertenece a otra colección, mientras este volumen subraya Primera versión de la autora. El diario de Anne Frank (novela gráfica) (Best Seller | Ficción) traslada el diario a novela gráfica.",
+      "texto": "Diario de Anne Frank en edición escolar añade material didáctico de Camila Paz para trabajar en clase. El diario de Anne Frank en Clásicos ilustrados parte del cuaderno recibido el 12 de junio de 1942, con presentación más breve.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466378567",
         "isbn-9788410206984",
-        "isbn-9791387788148",
         "isbn-9788466358460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73446790457ece3e",
+  "encargo": 2,
+  "fuente_hash": "4591e2ffbaed0f4c",
   "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yuval Zommer dedica Nuestros bosques: 2 (Nuestras maravillas) al público infantil. Quien busque un libro infantil sobre bosques dentro de esa serie tiene el tema y el número indicados en el título.",
+      "texto": "De 4 a 12 años, Nuestros bosques acerca la naturaleza a niños interesados en los animales y los ecosistemas del planeta. Yuval Zommer presenta desde las secuoyas de California hasta el bosque asociado a Robin Hood. El recorrido introduce especies como el panda gigante y el oso espíritu, además de explicar la importancia ambiental de los espacios forestales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 4 y los 12 años, Nuestros bosques ofrece 48 páginas dedicadas a conocer distintos entornos forestales. El formato de 25 × 34 cm y la participación de Yuval Zommer como autor e ilustrador acompañan un contenido de divulgación natural. Es el segundo título de Nuestras maravillas y reúne ejemplos de bosques y animales de diferentes regiones.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nuestros bosques: 2 (Nuestras maravillas), de Yuval Zommer, se presenta en tapa dura con Editorial Eccomi. Tiene 48 páginas en castellano, fecha del 19 de octubre de 2026 y ningún otro formato entre los disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Panda rojo y Nuestros bosques comparten el interés por acercar la fauna a los lectores infantiles. El libro de Tyler Grady se concentra en una especie concreta, mientras Yuval Zommer amplía la perspectiva hacia ecosistemas completos. Sus ejemplos incluyen los bosques de California y animales tan distintos como los perezosos y los pandas gigantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "otros_papeles"
+      ],
+      "enlaces": [
+        "isbn-9781647905354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "208dea690953e0bf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2616ae9bc7a1aa18",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las tierras baldías pertenece a la narrativa fantástica y de aventuras de Stephen King, con una clasificación comercial vinculada también al terror. Sus 624 páginas constituyen una entrega extensa de La Torre Oscura.",
+      "texto": "Para seguidores de La Torre Oscura que llegan al tercer tomo de siete. Roland ya viaja con Eddie y Susannah entrenados, aunque falta incorporar a alguien muerto dos veces.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fantasía de travesía hacia Lud a través de tierras baldías envenenadas, con ka-tet incompleto. El tren rabioso convierte desplazamiento en amenaza, mientras pasado de Eddie y Susannah pesa en grupo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados distinguen la presentación especial de Las tierras baldías publicada por Penguin Bolsillo. El volumen en castellano salió el 16 de julio de 2026 dentro de la campaña dedicada a La Torre Oscura.",
+      "texto": "Cantos pintados distinguen esta edición especial en bolsillo de 624 páginas. Traducción de Jorge Luis Mustieles Rebullida y Fabio Andrés Ferreras; también consta en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su antecedente inmediato en la numeración editorial es La llegada de los tres (La Torre Oscura 2) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). Los dos libros pertenecen a La Torre Oscura y presentan entregas consecutivas de la misma serie de Stephen King.",
+      "texto": "La llegada de los tres precede directamente y deja a Roland febril tras enfrentarse al Hombre de negro. Aquí el grupo ya se entrena como pistoleros y avanza hacia Lud, no hacia reclutamiento inicial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392266",
-        "isbn-9788466392365"
+        "isbn-9788466392266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91379e91869c1e0f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5c52e1b28c485ed1",
+  "origen": "meta-web"
 }

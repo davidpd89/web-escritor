@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Don Pedito y la Fábrica del Popó: El Gran Enredo de la Fibra se dirige a lectores infantiles, con 32 páginas en castellano. María Mauldin lo edita con Editorial Unseen Ink desde el 2026-10-03.",
+      "texto": "Entre los 4 y los 8 años, este cuento interesa a pequeños lectores que están descubriendo cómo funciona su cuerpo. La segunda aventura de Don Pedito explica la presencia de fibra en diferentes alimentos y presenta los errores cotidianos como oportunidades de aprendizaje compartido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Treinta y dos páginas en encuadernación rústica reúnen Don Pedito y la Fábrica del Popó: El Gran Enredo de la Fibra. La ficha recoge únicamente la tirada física bajo el ISBN 9781967382286, en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "El cuento ocupa 32 páginas e incluye una actividad para identificar alimentos con fibra, un tablero y orientaciones destinadas a los adultos. Su planteamiento contempla la lectura familiar durante las comidas o antes de acostarse, con contenidos adaptados a niños de 4 a 8 años.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
-        "isbn13",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Don Pedito y la Fábrica del Popó: El Misterio de la Estación del Agua, de María Mauldin, este volumen mantiene el mismo universo y autora pero gira hacia el enredo de la fibra. En contraste con Días ruidosos, mundos Intensos: Entendiendo la sensibilidad de su hijo: 2 (Cerebros Intensos), de María Mauldin, no adopta el formato de orientación familiar sobre sensibilidad.",
+      "texto": "Don Pedito y la Fábrica del Popó: El Misterio de la Estación del Agua continúa las investigaciones educativas dentro del mismo escenario. La segunda entrega explica la función alimentaria de la fibra, mientras la tercera convierte la desaparición del agua en el centro de un nuevo misterio.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9781967382309",
-        "isbn-9781967382101"
+        "isbn-9781967382309"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de9d9ca33fc16561",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "34fdb6b0b71d9ce9",
+  "origen": "chatgpt-web"
 }

@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Simon Spurrier junto a Matías Bergara firma CODA: Falso amanecer para Moztros Producciones. Se clasifica en fantasía y cómic y novela gráfica, con fecha del 19 de noviembre de 2026 en castellano.",
+      "texto": "Seguidores de la fantasía apocalíptica en viñetas que ya conocen el mundo de Hum. El relato retoma la calma frágil del exbardo y de Serka, guerrera urken retirada, en un entorno en ruinas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon",
         "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "idioma"
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas en castellano tiene Falso amanecer en la presentación de Moztros Producciones. Es tapa dura y no constan Kindle ni audiolibro entre sus formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Relato de fantasía apocalíptica centrado en el exbardo Hum y la guerrera retirada Serka. Sus 144 páginas en tapa dura sitúan el conflicto en un refugio rodeado de un entorno tenebroso.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Step by Bloody Step (Fantasía) comparte a Simon Spurrier y Matías Bergara, pero lleva otro título y la marca Fantasía. Coda, de Simon Spurrier, comparte el nombre Coda sin el subtítulo Falso amanecer de este volumen.",
+      "texto": "Coda abre el mismo universo de Simon Spurrier desde el arranque del viaje. Falso amanecer llega con el matrimonio ya asentado en el retiro, bajo la presión de un apocalipsis cada vez más tenebroso.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788411123204",
         "isbn-9788418955877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "870a26c29032d00e",
-  "origen": "meta-web"
+  "fuente_hash": "39fe0bce05a00785",
+  "origen": "gemini-web"
 }

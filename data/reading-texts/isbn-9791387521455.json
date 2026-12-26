@@ -1,36 +1,46 @@
 {
   "id": "isbn-9791387521455",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1200 páginas ocupa La Ilíada de Homero en Abada Editores, publicada el 30 de abril de 2026. Amazon la ubica en Literatura antigua y medieval, Mitos, leyendas y sagas y Poesía épica.",
+      "texto": "Estudiosos de Homero que quieran griego y castellano frente a frente tienen una edición bilingüe de 1200 páginas. Javier Pérez aporta introducción de ciento ochenta páginas, más de 500 notas e índices.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuatro días del décimo año de la Guerra de Troya concentran la acción, como subrayó Aristóteles en su Poética. Esa estrechez temporal se lee aquí con aparato crítico y reconstrucciones de Troya y Micenas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Martin L. West y su edición crítica de Teubner (1998-2000) sirven de base a la traducción revisada de Javier Pérez. Incluye cinco figuras, foto aérea de Micenas y mapa de Grecia con guerreros troyanos y aqueos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ilíada (Austral Singular) presenta Ilíada en la colección Austral Singular, frente a las 1200 páginas de Abada Editores. Odisea (13/20) cambia de poema dentro de Homero, de Ilíada a Odisea.",
+      "texto": "Ilíada de Austral Singular se presenta como el gran clásico griego junto a la Odisea, sin el bilingüe ni las más de 500 notas de aquí. Pack Homero junta los dos poemas en bolsillo, lejos del aparato filológico de esta edición de 1200 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788467055214",
-        "isbn-9791370092795"
+        "isbn-9789361905452",
+        "isbn-9788491058144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec12ac973d1247da",
+  "encargo": 2,
+  "fuente_hash": "453cb7a903c0f583",
   "origen": "meta-web"
 }

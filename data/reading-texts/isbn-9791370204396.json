@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Robles firma en El lado izquierdo de la vida (Novela) una entrega breve de narrativa contemporánea, con 208 páginas publicadas por Almuzara. Quien busque una ficción actual de extensión contenida encuentra aquí un título fechado el 2026-10-20 en castellano.",
+      "texto": "Recomendado para lectores de novela contemporánea de encierro, ictus y secretos matrimoniales en marzo de 2020. Francisco Robles pone informe confidencial de UCO junto a mensajes de otra mujer.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo reúne Tapa blanda y Kindle para El lado izquierdo de la vida (Novela), con la edición impresa de Almuzara fijada en 208 páginas. La ficha de referencia corresponde a Tapa blanda · Almuzara, con fecha de 2026-10-20.",
+      "modulo": "encaje_documentado",
+      "texto": "Miedo exterior y grietas domésticas enfrentan supervivencia corporal y derrumbe de matrimonio. Traición, culpa y amor preguntan qué queda cuando medio cuerpo deja de responder.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Amigo Chirel, Novela, de Camba Francisco: El Amigo Chirel, Novela, de Camba Francisco., este título comparte la etiqueta de novela dentro del catálogo. En cambio, El rector no tiene quien le escriba, de Francisco Piniella: El rector no tiene quien le escriba, de Francisco Piniella. introduce otro marco de autoría y título sin añadir datos de extensión en la ficha.",
+      "texto": "Agua turbia trata clase, deseo y miedo donde agua nunca limpia del todo. El lado izquierdo de la vida encierra a Ana entre informe de UCO, ictus de Manuel y secretos.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021289070",
-        "isbn-9791388290251"
+        "isbn-9791370094096"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05f2960943e71d12",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a756a04c185984de",
+  "origen": "meta-web"
 }

@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de México organizada mediante 101 preguntas es la propuesta de 101 preguntas de historia de México / 101 Questions About Mexican History, de Carlos Silva. Su estructura interrogativa se orienta a lectores adultos interesados en conocer el pasado mexicano mediante cuestiones diferenciadas, en lugar de partir de un relato histórico continuo.",
+      "texto": "Para lectores que preguntan historia de México, Carlos Silva responde 101 cuestiones desde juego de pelota. Decena Trágica, milagro mexicano y alternancia del año 2000 ordenan dudas puntuales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "101 preguntas de historia de México / 101 Questions About Mexican History se publica en tapa blanda, con 248 páginas en castellano. Penguin Random House Grupo Editorial presenta esta edición de Carlos Silva con el ISBN 9786073873444.",
+      "modulo": "esta_edicion",
+      "texto": "Nueva edición revisada y profundamente actualizada en tapa blanda de 248 páginas. Incorpora mujeres en luchas sociales, neoliberalismo, populismo y perspectivas de México hacia el 2030.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Enormes minucias al modo de G. K. Chesterton convierten dudas cotidianas en verdad profunda. Identidad mestiza e historia como construcción cultural se debaten pregunta a pregunta.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guerra civil española, de Pierre Vilar, explica conflicto que marcó España del siglo XX. 101 preguntas se queda en México y su democracia frágil, frente a Cuestiones políticas desde Grecia clásica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491998747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfd062c8b3750cc6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a2decbe1f36a9be7",
+  "origen": "meta-web"
 }

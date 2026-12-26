@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Taz Turbo protagoniza una mañana a las carreras en el libro de Richard Bass. Con 32 páginas de RBG Publishing, se dirige al público infantil que sigue a un personaje nombrado en el título.",
+      "texto": "De 4 a 8 años, el segundo libro de Taz Turbo ayuda a niños con TDAH o dificultades para organizarse antes del colegio. Las distracciones de Taz convierten tareas sencillas en una carrera contra el reloj. Su robot Focus Pal introduce una rutina visual de cinco pasos que permite trabajar la autonomía sin presentar la falta de atención como una culpa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "32 páginas tiene RBG Publishing en tapa blanda para Taz Turbo y la Mañana a las Carreras. También consta en Kindle, única alternativa digital a ese impreso.",
+      "modulo": "como_se_utiliza",
+      "texto": "La Lista de Despegue de Taz Turbo convierte la preparación matutina en cinco tareas representadas mediante dibujos. El cuento permite identificar distracciones habituales, como un cómic o un calcetín extraviado, y después seguir una secuencia visual con cuenta atrás. La herramienta puede servir para practicar una rutina antes de salir hacia el colegio.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Para niños de 4 a 8 años, Taz Turbo y la Mañana a las Carreras presenta una historia de 32 páginas sobre atención y organización cotidiana. Es la segunda entrega de una serie de seis libros. Su extensión breve y la lista ilustrada de cinco pasos permiten combinar la lectura acompañada con la práctica de hábitos matutinos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Habilidades para la Vida para Chicas Adolescentes con TDAH y Taz Turbo y la Mañana a las Carreras comparten el aprendizaje de estrategias para organizarse y mejorar la atención. El primero ofrece 110 habilidades destinadas a adolescentes. El cuento de Taz adapta ese propósito a niños de 4 a 8 años mediante un robot y una lista visual para preparar la salida al colegio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ],
+      "enlaces": [
+        "isbn-9781958350812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f26eb06998078e86",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "346e98ce479c89a4",
+  "origen": "copilot-web"
 }

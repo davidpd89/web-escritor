@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que resuelven sopas de letras encuentran aquí un misterio ligado a un club de detectives de mascotas. Rar Press lo presenta en 80 páginas, una extensión breve para sostener el juego de búsqueda de palabras.",
+      "texto": "De 7 a 10 años, los niños aficionados a los enigmas y las mascotas pueden resolver cuatro casos mediante sopas de letras. Mia, Leo y Copito investigan la desaparición de varios animales en la calle del Arce. Las pistas permiten identificar responsables y escondites mediante mensajes formados con letras sobrantes.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 80 páginas combinan 28 sopas de letras con cuatro investigaciones de dificultad progresiva. Los primeros casos utilizan palabras horizontales y verticales; después aparecen las diagonales, siempre sin términos escritos al revés. El tamaño de letra, las soluciones y el diploma facilitan el uso autónomo entre los 7 y los 10 años.",
+      "evidencias": [
         "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El detective Sopapo y tú 1. El caso del cuadro misterioso, de Isaac Palmiola y Fran Fuego, también pone un caso en el centro. La diferencia está en el mecanismo: El Club del Detective de Mascotas se define como misterio de sopas de letras, mientras aquel se anuncia por el cuadro misterioso.",
+      "texto": "El duende que envolvía los deseos y El Club del Detective de Mascotas comparten personajes infantiles y situaciones que requieren encontrar una solución. El primero desarrolla un cuento navideño sobre la amistad, mientras el segundo convierte cuatro desapariciones de animales en actividades de búsqueda de palabras y deducción. La lectura se combina aquí con ejercicios escritos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408298359"
+        "isbn-9787370786789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63bea2592f9dbc70",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2bd9e668d63013a4",
+  "origen": "copilot-web"
 }

@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La madeja de ariadna, de Prudencio Tercero Nieto, se sitúa en el ámbito de la poesía. Su clasificación editorial también la relaciona con la novela juvenil, de modo que reúne referencias a la escritura poética y a la literatura dirigida a lectores jóvenes.",
+      "texto": "La madeja de ariadna interesa a lectores desde los 14 años de poesía sobre el cuidado y la fragilidad de los vínculos. Prudencio Tercero Nieto reúne imágenes de infancia, amor y enfermedad alrededor de un padre enfermo y otras figuras afectivas. La escritura utiliza símbolos míticos para expresar la necesidad de acompañar a quienes sufren.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores desde los 14 años encontrarán poemas que tratan la enfermedad familiar, el deterioro de la memoria y el duelo. La figura de un padre enfermo y la cercanía de la muerte aportan una carga emocional importante. El lenguaje es simbólico y combina ternura cotidiana con imágenes de pérdida y vulnerabilidad.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La madeja de ariadna se publica en un volumen de 92 páginas encuadernado en tapa blanda. Platero CoolBooks presenta esta edición en castellano de la obra de Prudencio Tercero Nieto, identificada con el ISBN 9791388290084.",
+      "modulo": "encaje_documentado",
+      "texto": "La necesidad de acompañar a los seres queridos organiza los poemas de La madeja de ariadna. El padre enfermo, la infancia recordada y la relación amorosa aparecen unidos por imágenes de hilos y crepúsculos. La voz poética alterna expresión íntima y cadencia cercana a la plegaria para convertir la escritura en una forma de cuidado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De puño, letra y corazón comparte con La madeja de ariadna su vinculación con la expresión literaria personal. El título de Ana Montes remite a la escritura y los sentimientos, mientras que la obra de Prudencio Tercero Nieto se identifica como poesía y utiliza la imagen de una madeja asociada a ariadna.",
+      "texto": "Corte/frecuencia y La madeja de ariadna examinan las dificultades de mantener vínculos humanos. Roberto Vudoyra sitúa los problemas de comunicación en un entorno atravesado por la tecnología; Prudencio Tercero Nieto aborda la enfermedad, el duelo y la necesidad de acompañamiento. La segunda utiliza símbolos míticos y familiares para expresar esa fragilidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388290657"
+        "isbn-9791388356513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "959ae11991dae1bc",
+  "encargo": 2,
+  "fuente_hash": "9fe8d6286ff74d7a",
   "origen": "copilot-web"
 }

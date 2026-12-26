@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791399220698",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pasos y nubes (HISPANIOLA), de Juan Malpartida, pertenece al ámbito del ensayo según su clasificación editorial. El título forma parte de HISPANIOLA y reúne 482 páginas, una extensión considerable para una obra de este tipo.",
+      "texto": "El diario intelectual de un escritor interesará a quienes disfrutan de lecturas autobiográficas abiertas a la filosofía. Juan Malpartida registra tres años de transformaciones personales e históricas, alternando experiencias cotidianas con reflexiones sobre pensadores y autores de distintas épocas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Confluencias publica Pasos y nubes (HISPANIOLA) en tapa blanda, con 482 páginas en castellano. La edición, identificada mediante el ISBN 9791399220698, tiene fecha de publicación del 2026-11-02.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las inquietudes filosóficas de tradición griega y latina se entrelazan con las experiencias cotidianas del escritor. Los retratos de pensadores clásicos y modernos permiten examinar cuestiones recurrentes de la existencia humana desde una perspectiva personal orientada hacia el conocimiento.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fractal: del Salón de pasos perdidos es una referencia cercana a Pasos y nubes (HISPANIOLA) por su vinculación con la escritura de reflexión personal y el ámbito memorialístico. El título de Andrés Trapiello remite expresamente al Salón de pasos perdidos, mientras que Juan Malpartida presenta su obra bajo el título Pasos y nubes (HISPANIOLA), clasificada editorialmente como ensayo.",
+      "texto": "La persistencia de la memoria: Diarios I (2001-2006) comparte el formato de diario y la voluntad de interpretar la experiencia personal. José María Lassalle aborda cuestiones relacionadas con la política y la identidad, mientras Pasos y nubes concede mayor espacio a las preguntas filosóficas y los retratos literarios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411487603"
+        "isbn-9788430628612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bba370e8fd6b974",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "67016fbe2049a1f9",
+  "origen": "chatgpt-web"
 }

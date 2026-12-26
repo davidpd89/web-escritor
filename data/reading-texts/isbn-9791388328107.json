@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores infantiles interesados en figuras históricas y relatos breves de hazañas. Quien busque una biografía exhaustiva o ficción de larga extensión no encajará con su planteamiento de 80 páginas.",
+      "texto": "Desde los 7 años, encaja con lectores interesados en conocer personajes destacados de la historia de España. Las trayectorias del Cid Campeador, Isabel la Católica y otras figuras permiten descubrir acontecimientos históricos mediante las decisiones y desafíos de sus protagonistas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Su presentación en tapa dura de 80 páginas facilita el manejo en lectura compartida y resiste bien el uso repetido o el regalo. En este catálogo no figura edición electrónica ni en audio.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 80 páginas en tapa dura reúnen perfiles históricos acompañados por las ilustraciones de Leah Ballard. Para lectores a partir de 7 años, la distribución del contenido entre diferentes personajes facilita alternar la lectura autónoma con momentos de descubrimiento compartido.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "otros_papeles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, por el enfoque divulgativo sobre personajes, pero acota el recorrido a 10 figuras vinculadas a España. A diferencia de Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques, de Vincent Dugomier, no centra el foco en un único episodio bélico.",
+      "texto": "Protagonistas de la Historia comparte el acercamiento al pasado mediante las vidas de figuras destacadas. Hicieron historia delimita su recorrido al ámbito español, mientras que Heroínas de la historia centra la atención en las contribuciones femeninas que han recibido menor reconocimiento histórico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427215023",
-        "isbn-9791388439148"
+        "isbn-9788466239097",
+        "isbn-9788412763188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcb3933d254ae02e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "403f9231d555d64b",
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de un sueño, de Emelina López, se adscribe a biografías y memorias y también a arte y diseño. Peripeciaslibros lo publica en castellano con 158 páginas. Esa doble clasificación lo separa de una memoria sin vínculo artístico anunciado.",
+      "texto": "A los lectores interesados en las trayectorias artísticas condicionadas por el exilio les puede interesar este testimonio. La experiencia de una cantante lírica cubana permite conocer las dificultades de desarrollar una carrera musical cuando las circunstancias políticas obligan a abandonar el país.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Peripeciaslibros publica tapa blanda de 158 páginas como único formato. No figura edición digital.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los recuerdos de la Habana anterior a 1959 aportan una dimensión costumbrista mediante escenas de infancia y juegos infantiles. Junto a esa memoria aparece la enseñanza musical como una forma de transmitir a los alumnos la perseverancia que ha marcado la trayectoria de la protagonista.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Famesick comparte la reflexión sobre el precio personal de perseguir una aspiración profesional, aunque concede especial atención a la enfermedad y la fama. Memorias de un sueño sitúa esa búsqueda en las dificultades del exilio y en la continuidad de una vocación por el canto lírico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388092022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31396b81817bfab8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d37d8323d71f50f6",
+  "origen": "chatgpt-web"
 }

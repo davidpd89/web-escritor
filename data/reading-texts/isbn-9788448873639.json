@@ -4,47 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores a partir de 7 años que disfrutan de los animales con poderes, las misiones de rescate y el humor. Su combinación de viñetas y narración resulta menos adecuada para quienes prefieren novelas infantiles compuestas principalmente por texto.",
+      "texto": "Desde los 7 años, los primeros lectores de cómic pueden continuar las misiones de la Brigada Felina en su segunda entrega. Susanna Isern combina viñetas de acción y humor con el rescate de Paco, capturado por la Manada Lupina. La búsqueda de la guarida del Conde Zarpafilada mantiene el suspense, mientras una sección final en prosa permite practicar otra forma de lectura.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Está pensado para primeros lectores a partir de 7 años y tiene 80 páginas en tapa dura. Las viñetas y los textos accesibles acompañan el aprendizaje de la lectura autónoma, mientras que la sección narrativa final introduce una modalidad de lectura diferente.",
+      "texto": "El rescate de Paco se desarrolla en 80 páginas recomendadas desde los 7 años, con opciones de tapa dura y Kindle. Las viñetas dinámicas y el texto accesible están pensados para quienes comienzan a leer de manera autónoma. Al final aparece una parte narrativa que permite pasar del lenguaje del cómic a una lectura continuada en prosa.",
       "evidencias": [
+        "sinopsis_editorial",
         "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 80 páginas durante el manejo habitual y permite recorrer las viñetas sobre papel. La edición Kindle evita transportar el volumen físico, aunque una pantalla amplia puede facilitar la lectura de los bocadillos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 1. El poder del amuleto comparte con Brigada Felina 2 - El secreto de Zarpafilada la autoría de Susanna Isern y la presencia de elementos extraordinarios vinculados a los animales. El primero sitúa un amuleto en el centro de su título, mientras que la Brigada Felina afronta una misión de rescate mediante una historia contada en viñetas.",
+      "texto": "Brigada Felina 1 - Los guardianes de isla Brumosa es el punto de partida de los personajes que regresan en El secreto de Zarpafilada. La primera entrega presenta su misión inicial; la segunda continúa después de aquel encargo y convierte el rescate de Paco en el nuevo conflicto. Ambas forman una lectura seriada de cómic infantil con humor y acción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408271833"
+        "isbn-9788448873226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00e66c1ee970f2a1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "12721825eba1fff0",
+  "origen": "copilot-web"
 }

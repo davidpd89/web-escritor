@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco Esquinas de Mario Vargas Llosa interesa a lectores de narrativa con trasfondo de misterio y política contemporánea. No encaja con quien busque fantasía juvenil o una guía de viajes.",
+      "texto": "El uso político de la prensa sensacionalista interesa a lectores de ficción sobre corrupción y manipulación informativa. La novela examina cómo el periodismo puede servir tanto para destruir la reputación de los adversarios del poder como para defender los intereses de la sociedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda de Penguin Bolsillo de 320 páginas y Kindle, en castellano del 2018-03-01. La blanda de Cinco Esquinas (Contemporánea | Narrativa) resulta cómoda para lectura lineal y préstamo; el Kindle concentra esas 320 páginas en el móvil para desplazamientos y lectura nocturna sin peso.",
+      "modulo": "encaje_documentado",
+      "texto": "La utilización de los escándalos periodísticos durante la dictadura de Fujimori proporciona el marco político de la narración. El conflicto contrapone la degradación de la actividad informativa al potencial de la prensa para recuperar su responsabilidad pública y contribuir a la defensa de las libertades.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiempos recios (Contemporánea | Narrativa) del mismo autor comparte interés por poder y política, con sello de narrativa contemporánea. La llamada de la tribu (Hispánica) cambia de registro hacia ensayo, manteniendo autoría y reflexión política.",
+      "texto": "Tiempos recios comparte con Cinco Esquinas el interés por la manipulación de la información al servicio de determinados intereses políticos. La primera desarrolla una conspiración internacional durante la Guerra Fría; la segunda concentra su reflexión en el empleo del sensacionalismo periodístico bajo la dictadura de Fujimori.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420431994",
         "isbn-9788466360470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a7025eac3b064de",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd752cab9673ea7b",
+  "origen": "chatgpt-web"
 }

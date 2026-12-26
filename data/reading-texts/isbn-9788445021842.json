@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve y de 64 páginas, esta reinterpretación de una leyenda japonesa sobre la nieve y el primer amor encaja con lectores atraídos por relatos líricos. El encuentro de un leñador con una figura surgida del temporal marca el tono de la pieza.",
+      "texto": "Interesa a lectores de leyendas japonesas breves e ilustradas por Loputyn. En 64 páginas, un leñador abre su puerta a una chica esbelta aparecida en un torbellino de nieve.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Loputyn plantea una lectura corta vinculada a la soledad, la belleza efímera de la nieve y el cruce entre fantasía y romance. La acción se concentra en una escena invernal sin el desarrollo extenso de una novela tradicional.",
+      "texto": "Amor, soledad y belleza efímera de la nieve sostienen una silueta apenas visible. El viento invade la estancia con copos cuando el leñador corre hacia la joven inocente.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa dura forman las alternativas registradas, con tapa dura como edición base de 64 páginas en castellano. La ficha indica Tapa dura · Minotauro y fecha de publicación 2026-11-18.",
+      "modulo": "lecturas_afines",
+      "texto": "Disney. Alas de estrella presenta a una hada cálida entre deber y corazón en la Hondonada de las Hadas. La joven del corazón de nieve reinterpreta una leyenda japonesa de amor y soledad en 64 páginas.",
       "evidencias": [
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387526320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46affc4431ace1c6",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e248cf8d70399515",
+  "origen": "meta-web"
 }

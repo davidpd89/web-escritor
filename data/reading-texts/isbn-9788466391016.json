@@ -4,58 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laetitia Colombani firma esta narrativa contemporánea de 208 páginas en castellano, pensada para quien busca una extensión contenida dentro de una campaña promocional. Penguin Bolsillo la edita como libro de bolsillo bajo el sello Verano. Se ajusta a lectores que prefieren un volumen breve frente a novelas extensas.",
+      "texto": "La edición especial de verano de La trenza reúne las historias de Smita, Giulia y Sarah en tres países distintos. Interesa a lectores de narrativa social que busquen una novela breve sobre mujeres enfrentadas a límites familiares, laborales y culturales. Sus decisiones conectan tres trayectorias que avanzan de forma paralela.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En Badlapur, Smita desafía las normas de casta para proteger el futuro de su hija. Giulia intenta salvar un taller de pelucas en Palermo, mientras Sarah afronta en Montreal una crisis que altera sus prioridades profesionales. Las tres historias se desarrollan por separado y construyen una reflexión común sobre la capacidad de decidir ante situaciones adversas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo lanzó en 2026 esta tirada limitada vinculada a la campaña Verano con ISBN 9788466391016. Reúne 208 páginas en castellano en formato de bolsillo. Su diferencia frente a otras ediciones reside en esa fecha de publicación y en el etiquetado promocional.",
+      "texto": "La versión publicada en junio de 2026 pertenece a una campaña especial limitada de verano de Penguin Bolsillo. Mantiene las 208 páginas de la novela y la traducción de José Antonio Soriano Marco. Se presenta como libro de bolsillo, con un formato de 13,1 × 19,4 cm y un peso de 176 gramos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda, Kindle y Audiolibro conviven en la ficha de La trenza (edición especial limitada Verano) (Campaña | Ahora por menos). La edición impresa de Penguin Bolsillo concentra 208 páginas en castellano, mientras que Kindle y Audiolibro cubren la lectura digital y la escucha sin páginas físicas.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "traduccion",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Un día sin mujeres, de Laetitia Colombani: Un día sin mujeres, de Laetitia Colombani., ambos títulos responden a la misma autora en narrativa contemporánea, pero esta edición se presenta como tirada limitada de bolsillo de 208 páginas. Frente a El extranjero (edición especial limitada Verano) (Campaña | Ahora por menos), de Albert Camus: El extranjero (edición especial limitada Verano) (Campaña | Ahora por menos), de Albert Camus., comparte el marco de campaña de verano aunque cambia la firma y el catálogo de procedencia.",
+      "texto": "El vuelo de la cometa comparte la atención a mujeres que afrontan desigualdades, pero concentra el conflicto en el encuentro entre Léna y una niña en India. La trenza presenta tres historias paralelas situadas en India, Italia y Canadá. Un día sin mujeres utiliza una estructura coral semejante, aunque conecta a sus protagonistas mediante una huelga internacional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418107801",
-        "isbn-9788466380331"
+        "isbn-9788466380362",
+        "isbn-9788418107801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a7a3e13c7f27c61",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d29bf89081776c5d",
+  "origen": "copilot-web"
 }

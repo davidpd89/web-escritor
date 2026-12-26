@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ensayo de Hilario J. Rodríguez y en una lectura de 280 páginas en castellano. No encaja con quien busca una novela, porque la editorial lo incluye en ensayo.",
+      "texto": "Lectores que disfrutan libros-biblioteca seguirán una historia familiar entre otras historias, tiempos y escenarios. Un tío borrado, Portugal en 1953 y Brasil en 1992 abren el misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Construyendo Babel (SIN COLECCION), de Hilario J. Rodríguez, salió el 2023-04-12 en Editorial Contraseña, en castellano y en tapa blanda. Sus 280 páginas dan para una lectura de ensayo por capítulos, sin obligar a sostener un volumen grueso durante sesiones largas. La tapa blanda se guarda sin dificultad en la mochila y se abre con una mano en el transporte público.",
+      "modulo": "encaje_documentado",
+      "texto": "Entre ensayo y novela, personajes mueren y resucitan en una misma frase y el amor surge mientras se diluye. Comenzar y acabar constantemente convierte la lectura en red de libros mencionados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Presentada en tapa blanda por Editorial Contraseña, suma 280 páginas en la edición de 2023. Su rasgo distintivo no es un aparato crítico, sino leerse como biblioteca que se apropia de otros libros.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cine y guerra: De la prehistoria al siglo XXI (Chaplin) comparte autor, Hilario J. Rodríguez, y un enfoque de ensayo, aunque se centra en cine y guerra en lugar de en el tema de Construyendo Babel (SIN COLECCION). El arte de viajar sin moverse del sitio: Atlas de viajes reales e imaginarios (Paisaje mini) también es del mismo autor y se acerca al viaje, real e imaginario, desde una propuesta distinta.",
+      "texto": "El arte de viajar sin moverse del sitio también cruza memoria, literatura y mapas, pero como ensayo viajero. Cinco maneras de volver a casa trata familias elegidas en tono divertido, sin biblioteca intertextual ni resurrecciones.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410356467",
-        "isbn-9791387687229"
+        "isbn-9791387687229",
+        "isbn-9791388220210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c440fd40e803abb8",
+  "encargo": 2,
+  "fuente_hash": "b02502c7ac0442d9",
   "origen": "meta-web"
 }

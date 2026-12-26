@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "12 páginas en tapa dura de Séverine Cordier acercan el carnaval de los animales al aprendizaje temprano. Editorial Planeta lo incluye en infantil, en castellano.",
+      "texto": "Desde 1 año, Mi primer Carnaval de los animales interesa a niños que comienzan a escuchar música clásica mediante imágenes. El libro reúne seis fragmentos de Camille Saint-Saëns dedicados al elefante, el cisne, el acuario y otros motivos. Los botones sonoros permiten relacionar cada composición con su ilustración.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Mi primer Carnaval de los animales presenta seis fragmentos musicales en un libro de cartón resistente de 12 páginas. Las ilustraciones de Séverine Cordier acompañan composiciones de Camille Saint-Saëns sobre animales y escenarios. Los botones están adaptados a manos pequeñas y permiten activar cada pieza de forma independiente.",
+      "evidencias": [
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Libros con sonido señala el uso sonoro de Mi primer Carnaval de los animales. Salió el 28 de enero de 2026 en castellano.",
+      "texto": "Las dobles páginas de Mi primer Carnaval de los animales contienen botones para escuchar fragmentos de Camille Saint-Saëns. Cada pulsación activa una pieza relacionada con la imagen correspondiente, como el cisne o los fósiles. El niño puede repetir las melodías mientras observa los dibujos y reconoce los distintos animales representados.",
       "evidencias": [
-        "titulo",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mis animales de la música clásica. Con 7 melodías (Libros con sonido) comparte animales y música clásica con Séverine Cordier. Este tiene 12 páginas y no anuncia 7 melodías en el título.",
+      "texto": "Mi primer Carnaval de los animales. Con 7 melodías y Mi primer Carnaval de los animales presentan la misma obra musical de Camille Saint-Saëns en formato infantil sonoro. La edición de seis fragmentos incluye doce páginas, mientras la versión extendida incorpora una séptima melodía. Ambas utilizan imágenes y botones para acompañar la escucha.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408320487"
+        "isbn-9788408320524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78cfda155aeab18d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f85d025f58668451",
+  "origen": "copilot-web"
 }

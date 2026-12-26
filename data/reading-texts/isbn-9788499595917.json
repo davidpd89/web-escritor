@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan de mesa 1583 1627 se centra en una figura concreta y en el periodo histórico delimitado por las fechas de su título. Ignacio Cano Rivero firma este volumen perteneciente al ámbito del arte y el diseño. Su planteamiento identifica tanto el nombre objeto de estudio como el marco cronológico de referencia.",
+      "texto": "Conviene a estudiosos y aficionados a la imaginería del Barroco andaluz. Ignacio Cano Rivero recorre en 256 páginas la evolución de Juan de Mesa, desde su formación junto a Juan Martínez Montañés hasta la Virgen de las Angustias. Es un catálogo pensado para consultar obra por obra.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Juan de mesa 1583 1627 cuenta con 256 páginas en tapa blanda. Agencia Andaluza de Instituciones Cultur publica esta edición de Ignacio Cano Rivero en castellano, con fecha del 18 de noviembre de 2026. El volumen mantiene en su título las fechas que delimitan el estudio.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina encargos para la Cartuja de las Cuevas, crucificados, figuras para vestir y representaciones infantiles. El enfoque sigue el cuarto centenario de su fallecimiento para leer la madurez técnica del taller. Conecta devoción contrarreformista y presencia física.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte y poder en la coleccion de la casa de alba coincide en el valor documental de las colecciones históricas vinculadas a la nobleza. Cambia el foco panorámico por el estudio monográfico de un escultor. Frente a Calavera, prioriza la talla devocional sobre el ensayo cultural.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434441187",
+        "isbn-9791399292626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24f4f269dcbf487f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6fdb0f8dc9d92311",
+  "origen": "gemini-web"
 }

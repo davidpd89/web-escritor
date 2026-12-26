@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grant Kinkead dedica 234 páginas a Understanding Hidroponia dentro de Understanding - Español. Quien busca hidroponía en castellano tiene aquí ese único asunto como centro del volumen.",
+      "texto": "Sirve a estudiantes, docentes y cultivadores que quieren entender la química y la fisiología del cultivo sin suelo antes de montar un sistema. Grant Kinkead articula quince capítulos sobre pH, conductividad, oxígeno radicular y sensores en lugar de limitarse a tablas de riego. Incluye 34 ilustraciones explicativas, glosario y referencias científicas.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Corresponde a la versión en español traducida de la segunda edición inglesa dentro de la saga Understanding - Español, en tapa dura de 234 páginas. Kinkead Publishing suma recursos complementarios en línea, índice analítico y glosario técnico para apoyar el estudio del volumen.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la hidroponía como cruce de biología, química y física aplicada al crecimiento vegetal y a la dinámica del agua. El enfoque privilegia el diagnóstico de carencias, la microbiología y las mediciones frente a las recetas cerradas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El animal que se pregunta: Una gran historia de cómo el universo aprendió a preguntarse por qué trata del universo, no de hidroponía. Absurdamente Lógico: Acertijos de cuadrícula lógica absurdos para adultos – de fácil a nivel experto propone acertijos para adultos.",
+      "texto": "Comparte vocación didáctica con Chuleta de física y química ESO, pero Understanding Hidroponia concentra las fórmulas y mediciones en un solo sistema vivo, el cultivo sin suelo. A diferencia de Diseño de Algoritmo para Sistema de Seguimiento Solar de dos Ejes, no se ciñe a un prototipo ingenieril sino a la fisiología de la planta.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781064482339",
-        "isbn-9788384880708"
+        "isbn-9783995165428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e703dfe38683a8c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "39b2cb288afca9a9",
+  "origen": "gemini-web"
 }

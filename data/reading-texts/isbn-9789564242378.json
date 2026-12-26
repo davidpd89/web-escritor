@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El guardián de los brotes, de Helen Martínez Ferreira, pertenece a la literatura infantil y utiliza la figura de un guardián vinculada a los brotes como referencia central. La obra tiene 34 páginas y se sitúa también en el ámbito de la autoayuda según su clasificación editorial, lo que añade una orientación de desarrollo personal a su presentación.",
+      "texto": "De 3 a 10 años, niños que necesitan cuidados distintos encuentran esa idea en Helen Martínez Ferreira. Cada niño merece manos que lo acompañen a crecer, sin un único modo de cuidado.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja declarada va de 3 a 10 años y el libro tiene 34 páginas, breve para leer y conversar. Su centro no es una aventura, sino aceptar que crecer pide acompañamientos diferentes.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El guardián de los brotes puede elegirse en tapa blanda o Kindle. La edición impresa de Ediquid tiene 34 páginas en castellano y corresponde al ISBN 9789564242378; Kindle ofrece la alternativa de lectura digital de la obra de Helen Martínez Ferreira.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "No sé cómo decirlo, de Agustina Escobar Aguirre, comparte con El guardián de los brotes su orientación infantil y la vinculación con cuestiones de desarrollo personal. El primero trata la expresión de los sentimientos y la petición de ayuda; Helen Martínez Ferreira presenta una obra cuyo título gira alrededor de un guardián y los brotes, con una clasificación que incluye infantil y autoayuda.",
+      "texto": "No sé cómo decirlo, de Agustina Escobar Aguirre, ayuda a poner en palabras lo que se siente y a pedir ayuda. El guardián de los brotes se sitúa en quien acompaña: manos distintas para niños distintos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -41,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a587a0824c8cb09b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6c3a0540b9c343ff",
+  "origen": "meta-web"
 }

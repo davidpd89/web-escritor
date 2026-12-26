@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años marca la clasificación juvenil de esta novela romántica de Ali Hazelwood, con 464 páginas en Tubolsillo. La editorial la adscribe a romance y novela juvenil y la fecha el 2026-01-08, junto a afines como Caída libre (Novela romántica) y Novia (Romantasy).",
+      "texto": "Mallory Greenleaf regresa al ajedrez por necesidad económica y termina enfrentándose al campeón mundial Nolan Sawyer. La novela interesa a lectores juveniles de romance que busquen competición, rivalidad y responsabilidades familiares. El conflicto combina el regreso a una actividad dolorosa con una atracción inesperada.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mallory había abandonado el ajedrez después de que perjudicara a su familia, pero acepta participar en un torneo benéfico. Su victoria sobre Nolan despierta el interés del campeón y abre la posibilidad de obtener premios económicos. La protagonista debe decidir cómo afrontar una nueva oportunidad deportiva mientras mantiene sus obligaciones con su madre y sus hermanas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caída libre (Novela romántica) mantiene el romance de Ali Hazelwood sin la marca juvenil desde 12 años citada aquí. Mortal & Inmortal: Dos romances paranormales añade lo paranormal a la comparación.",
+      "texto": "Caída libre también relaciona romance y competición, aunque se desarrolla entre deportistas universitarios y contiene una relación sexual explícita. Jaque mate al amor utiliza el ajedrez para enfrentar a dos rivales con situaciones personales muy distintas. La teoría del amor comparte los choques entre protagonistas, pero los sitúa en el ámbito académico de la física.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387739386",
-        "isbn-9791388108341"
+        "isbn-9788419822192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "359d1edebb695644",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df0bcadf7caffdcf",
+  "origen": "copilot-web"
 }

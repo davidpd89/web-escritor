@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del misterio, la ambientación histórica y las aventuras contadas mediante viñetas. Su formato de cómic ofrece una experiencia de lectura gráfica, diferente de la que buscan quienes prefieren las novelas escritas íntegramente en prosa.",
+      "texto": "A partir de 13 años, para quien entra por primera vez en el palacio imperial de Maomao. Este número 01 la sitúa como criada tras trabajar de herbolaria en el barrio del placer.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 13 años. El punto delicado está en el rumor sobre la corta vida de los hijos del emperador y en el pasado de Maomao en el barrio del placer.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un misterio de corte ambientado en la Edad Media, sostenido por la curiosidad y el ansia de saber de Maomao. No parte de un encargo oficial, sino de un rumor sobre la familia imperial que una criada decide comprobar por su cuenta.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Devir publica esta edición conmemorativa en castellano, con 184 páginas y encuadernación flexible. El título la identifica como el n.º 01, por lo que corresponde al volumen inicial de la numeración y permite comenzar la colección por esta edición de aniversario.",
+      "texto": "La Edición Aniversario llega en tapa blanda de Devir, con 184 páginas. Trae traducción de Olinda Cordukes Salleras e ilustración de Nekokurage, datos a tener en cuenta si se compara con otra edición.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 184 páginas de narración gráfica en un volumen físico de cubierta flexible. Este formato permite seguir la distribución de las viñetas sobre el papel y facilita la incorporación del volumen a una colección de cómics.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "traduccion",
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de la boticaria (la novela original) 1, de Touko Shino y Hyuganatsu, ofrece la historia en formato narrativo en prosa. Frente a esa versión, la edición de aniversario presenta la obra mediante viñetas, una diferencia que permite elegir entre la lectura de la novela original y la narración gráfica.",
+      "texto": "Comparado con Los diarios de la boticaria (la novela original) 1, este tomo resume el punto de partida en formato gráfico. La novela detalla la vida con su padre y el secuestro por traficantes antes del palacio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -46,6 +52,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea456f9b068378c1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1ee48185f9cff298",
+  "origen": "meta-web"
 }

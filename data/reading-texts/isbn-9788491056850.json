@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta idóneo para seguidores del misterio clásico y los relatos de investigación protagonizados por Sherlock Holmes. No encaja con quien busca una novela de trama continua o un acercamiento puramente académico sin componente narrativo.",
+      "texto": "Volumen posterior a Las aventuras para lectores que buscan a Moriarty. Caballos de carreras desaparecidos, tratados navales robados y El problema final con Watson apesadumbrado cierran el recorrido.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Enigmas variados que escalan desde caballos desaparecidos y tratados navales robados hasta el encuentro dramático con Moriarty. Cada relato prueba la deducción frente a secretos, robos y un archienemigo a la altura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Corresponde al sello Penguin Clásicos en castellano, con 320 páginas y componente ilustrado indicado en el título. El título lo identifica como el n.º 4, dentro de un conjunto de entregas vinculadas al personaje.",
+      "texto": "Tapa dura especial de Penguin Clásicos con ilustraciones originales de Sidney Paget, como acompañaron los relatos en The Strand a fines del siglo XIX. Traducción de Esther Tusquets en 320 páginas, siguiendo la estela de Las aventuras de Sherlock Holmes. El atractivo está en ver a Holmes, Watson y Moriarty con la imagen visual que los fijó para sus primeros lectores.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la única opción de Las memorias de Sherlock Holmes (edición ilustrada): 4 en Penguin Clásicos, en castellano. Sus 320 páginas conservan mejor el lomo y las láminas ante relecturas, estanterías compartidas o un regalo, aunque pesan más en trayectos diarios que una rústica. En esta ficha no se ofrece versión en tapa blanda, Kindle ni audiolibro para leer o escuchar en el móvil.",
+      "modulo": "lecturas_afines",
+      "texto": "Las aventuras de Sherlock Holmes conmemora 125 años con Paget y primeros relatos. Escándalo en Bohemia concentra un encargo de conde enmascarado; Las memorias avanza hasta la pelea con Moriarty.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491057765",
+        "isbn-9791370310066",
+        "isbn-9788491055143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85ff909dc66bf9ac",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2b04d4fbf6914350",
+  "origen": "meta-web"
 }

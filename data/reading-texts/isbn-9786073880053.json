@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michael Ondaatje centra El paciente inglés / The English Patient en un paciente identificado como inglés desde el título. Son 312 páginas de novela histórica, con título bilingüe en castellano e inglés. Esa combinación de personaje, extensión y marco histórico define la lectura que se anuncia.",
+      "texto": "Pensada para lectores de ficción coral de posguerra: Michael Ondaatje reúne a cuatro figuras en una villa italiana al cierre de la Segunda Guerra Mundial. Los recuerdos del desierto africano entrelazan memoria y pérdida.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "312 páginas en tapa blanda forman el volumen de Michael Ondaatje fechado el 2027-05-04. El título se presenta como El paciente inglés / The English Patient en esta edición en castellano. No se recogen Kindle ni tapa dura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La convivencia forzada entre una enfermera, un rastreador sij, un superviviente cínico y un paciente quemado reconstruye identidades borradas. Avanza por saltos íntimos más que por trama bélica lineal.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La lluvia en el Nilo comparte el peso de los silencios heredados, pero aquí el encuadre es la resaca de guerra en una villa italiana. Frente a El vampiro de Clarendon House, de enigma clínico, el misterio es la biografía difusa del herido.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788437508696",
+        "isbn-9791370203788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8227d19f5a8c8087",
-  "origen": "meta-web"
+  "fuente_hash": "f88864694d95c17c",
+  "origen": "gemini-web"
 }

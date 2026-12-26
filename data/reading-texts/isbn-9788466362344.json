@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer un clásico breve de George Orwell con trasfondo político. Quien busque una novela larga o un ensayo encontrará aquí un texto corto y concentrado.",
+      "texto": "Recomiendo esta definitiva a coleccionistas de Rebelión en la granja en tapa dura. Sátira de Revolución rusa y estalinismo, escrita en 1945, sigue a animales de la Granja Solariega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única presentación disponible en esta ficha es la tapa dura de Penguin Bolsillo, con 136 páginas. Esa brevedad permite leer Rebelión en la granja: Edicion Definitiva Avalada Por the Orwell Estate (Best Seller | Ediciones Conmemorativas), de George Orwell, en pocas sesiones y volver a pasajes concretos. La tapa dura protege mejor el ejemplar en la estantería y en préstamos dentro de casa que una edición de bolsillo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Aval de The Orwell Foundation y texto fijado por Peter Davison sostienen la edición conmemorativa. Marcial Souto traduce en versión publicada por primera vez en 2013, señalada como más reciente.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "1984 (Áncora & Delfín) comparte la autoría de George Orwell y el trasfondo político, aunque su trama es distópica y más extensa. Frente a esa novela, Rebelión en la granja: Edicion Definitiva Avalada Por the Orwell Estate (Best Seller | Ediciones Conmemorativas) condensa su crítica en 136 páginas.",
+      "texto": "Estuche 1984 + Rebelión en la granja junta dos novelas en un estuche, sin texto definitivo fijado por Peter Davison. Dentro de la ballena cambia Granja Solariega y sátira de 1945 por artículos políticos y crítica cultural de 1936 a 1946.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057253",
-        "isbn-9788423367771",
-        "isbn-9788423365050"
+        "isbn-9788445022917",
+        "isbn-9788434440494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c4317c9729b10b1",
+  "encargo": 2,
+  "fuente_hash": "f550f30a1b20b3ff",
   "origen": "meta-web"
 }

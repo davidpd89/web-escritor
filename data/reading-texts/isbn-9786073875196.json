@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enviado Especial / Special Correspondent, de Arturo Pérez-Reverte, está orientado a lectores interesados en historia del siglo XX y XXI y en textos de ensayo y correspondencia. Sus 616 páginas exigen un seguimiento sostenido, propio de quien busca reconstrucciones amplias antes que piezas breves. La cercanía en el catálogo con Una historia de España (Best Seller | Ficción) sitúa el interés en el contexto histórico del autor.",
+      "texto": "Las crónicas de guerra de Arturo Pérez-Reverte permiten seguir su trayectoria como reportero durante veintiún años. Interesa a lectores de periodismo, historia contemporánea y memoria de los conflictos armados. El volumen reúne textos escritos en los setenta y ochenta junto a reflexiones posteriores sobre violencia, verdad y manipulación.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Enviado Especial / Special Correspondent presenta en tapa blanda una recopilación de 616 páginas ordenada cronológicamente. Incluye reportajes de los primeros años de actividad del autor y artículos posteriores sobre conflictos y memoria. El prólogo de Arturo Pérez-Reverte explica cómo las experiencias bélicas permanecieron en su recuerdo e influyeron en su escritura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "genero_amazon",
+        "edicion",
         "numero_paginas",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Arturo Pérez-Reverte examina la guerra desde la experiencia directa de quien ha presenciado combates y sus consecuencias humanas. Las crónicas registran acontecimientos, mientras los artículos posteriores revisan cuestiones como la cobardía, la dignidad y la manipulación informativa. El conjunto relaciona el ejercicio periodístico con la memoria personal y la creación literaria.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Enviado especial: Una biografía de guerra (Hispánica), de Arturo Pérez-Reverte, este volumen incorpora título bilingüe y se publica en tapa blanda con disponibilidad en Kindle y audiolibro. Frente a Los barcos se pierden en tierra: Textos y artículos sobre barcos, mares y marinos (1994-2011) (Best Seller | Ficción), de Arturo Pérez-Reverte, concentra su extensión de 616 páginas en el eje de historia del siglo XX y XXI y correspondencia en lugar de crónicas marítimas.",
+      "texto": "Enviado especial reúne el mismo recorrido periodístico en otra presentación editorial. Los barcos se pierden en tierra también recopila artículos de Arturo Pérez-Reverte, pero se centra en la navegación y la vida marítima entre 1994 y 2011. Enviado Especial / Special Correspondent concentra sus textos en los conflictos armados y las reflexiones nacidas de la experiencia como corresponsal.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466360104",
@@ -32,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4a7f288356406a8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5ccf086fcefb5426",
+  "origen": "copilot-web"
 }

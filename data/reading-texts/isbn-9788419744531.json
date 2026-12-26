@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hipatia y Catalina de Alejandría dan nombre al ensayo de Ana Rossetti en la Biblioteca de Ensayo / Serie menor de Ediciones Siruela. Tiene 188 páginas y fecha de 22 de noviembre de 2023.",
+      "texto": "Hipatia y Catalina de Alejandría permiten examinar los conflictos religiosos y políticos que marcaron sus vidas. Interesa a lectores de ensayo histórico que quieran conocer cómo Ana Rossetti relaciona ambas figuras con la defensa de la razón y la libertad. La obra combina sus trayectorias con la transformación social y cultural de Alejandría.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La intolerancia religiosa y sus consecuencias sobre la libertad intelectual articulan el análisis de Hipatia y Catalina. Rossetti contrapone sus vínculos con la filosofía, la ciencia y la fe, y estudia el contexto político que rodeó sus muertes. El recorrido incorpora una interpretación personal del declive de Alejandría como espacio de convivencia cultural.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una mano de santos: 55 (Las Tres Edades) también es de Ana Rossetti, pero pertenece a Las Tres Edades. Somos un cuerpo herido: Hipatia y Catalina de Alejandría: 85 (Biblioteca de Ensayo / Serie menor) se ubica en una colección de ensayo y gira en torno a Hipatia y Catalina de Alejandría.",
+      "texto": "El libro de las ciudades también recurre al pasado para reflexionar sobre la organización de las sociedades, pero parte de relatos legendarios sobre fundaciones urbanas. Somos un cuerpo herido examina personajes históricos y conflictos religiosos en Alejandría. Rase otra vez comparte la revisión de narraciones tradicionales, aunque utiliza cuentos de ficción y humor.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788478443727"
+        "isbn-9791388032554",
+        "isbn-9788418708602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60ce487f062b7367",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c6b223ca3abace09",
+  "origen": "copilot-web"
 }

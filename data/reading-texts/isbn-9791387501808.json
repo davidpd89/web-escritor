@@ -1,49 +1,56 @@
 {
   "id": "isbn-9791387501808",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pastel e invierno dan título al libro infantil de Ledidia Costas, Pastel de invierno, en solo 22 páginas. Triqueta Verde lo presenta como libro de cartón, un soporte pensado para primeras lecturas. Quien busque un cuento largo para leer por capítulos tiene aquí el extremo contrario en extensión.",
+      "texto": "Peques de 4 a 7 años acompañan a Pelusa por el gran árbol buscando ingredientes de pastel. Ledicia Costas repite visitas acumulativas para anticipar, recordar y participar en la lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "22 páginas en libro de cartón, registrado como tapa dura, es la presentación de Triqueta Verde para Pastel de invierno, de Ledidia Costas. La edición en castellano tiene publicación editorial 2026-10-22. No hay tapa blanda ni Kindle entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Libro de cartón troquelado en forma de árbol, con ilustraciones de Sara Sánchez y pequeños detalles para observar. La forma del árbol acompaña el recorrido de Pelusa rama a rama en invierno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Visita tras visita se suman ingredientes y cada vecino aporta algo a cambio de probar un pedazo. La estructura repetitiva invita a anticipar qué viene y a recordar lo ya reunido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Coche rojo, coche verde (Primeras Travesías) pone dos coches diferenciados por el color en el título. Pastel de invierno, de Ledidia Costas, centra la escena en un pastel y en el invierno, con 22 páginas en libro de cartón. Ambos son títulos infantiles breves, pero uno mira a vehículos y el otro a una estación y un alimento.",
+      "modulo": "edad_y_formato",
+      "texto": "22 páginas acartonadas y troqueladas encajan con primeras lecturas compartidas de 4 a 7 años. Amistad, cooperación y generosidad se cuentan en una historia cálida de invierno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
         "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escarlatina, la cocinera cadáver, de Ledicia Costas, pone el cumpleaños en el Día de los Difuntos. Pastel de invierno baja el tono a cooperación vecinal y estructura acumulativa para peques.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786075840628"
+        "isbn-9788414364222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "142a538e1a0c4b1a",
+  "encargo": 2,
+  "fuente_hash": "9754b150be4a0d15",
   "origen": "meta-web"
 }

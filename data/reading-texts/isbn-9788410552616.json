@@ -1,48 +1,41 @@
 {
   "id": "isbn-9788410552616",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David MacPhail firma El castillo del dragón, una entrega breve de 32 páginas publicada por Ediciones SM el 2026-10-15. Su extensión y temática fantástica lo sitúan en lectura infantil en castellano.",
+      "texto": "De 3 a 5 años, El castillo del dragón interesa a niños que disfrutan buscando objetos mientras conocen la vida en los castillos. David MacPhail utiliza escenas ilustradas para mostrar su construcción, sus habitantes y las actividades de los caballeros. La observación de detalles permite introducir también los asedios y las celebraciones de victorias.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única encuadernación disponible para El castillo del dragón, en una edición de Ediciones SM con ISBN 9788410552616. Sus 32 páginas en castellano se presentan bajo la referencia Tapa dura · Ediciones SM y fecha de publicación 2026-10-15, sin alternativa digital ni en rústica.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 3 y los 5 años, El castillo del dragón ofrece 32 páginas ilustradas de 24,2 × 29,6 cm. El formato permite observar escenas amplias y localizar detalles relacionados con la vida en una fortaleza. La propuesta combina una actividad visual de búsqueda con información sobre caballeros, construcción y defensa de castillos.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "isbn13",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El dragón comelotodo (Gira la rueda), de Anna MILBOURNE: El dragón comelotodo (Gira la rueda), de Anna MILBOURNE. comparte dragones y formato breve, pero incorpora mecanismo interactivo de rueda. Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! (Juan Gómez-Jurado y Bárbara Montes): Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! usa castillo como escenario, aunque se plantea como libro de enigmas.",
+      "texto": "El mar y El castillo del dragón utilizan la búsqueda de elementos ilustrados para aprender sobre un entorno concreto. El primero incorpora sonidos y animales marinos que deben localizarse en sus páginas. El segundo presenta escenas de castillos y propone encontrar detalles mientras se conocen sus habitantes, las construcciones defensivas y las actividades de los caballeros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410269064",
-        "isbn-9781806070374"
+        "isbn-9788410552609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dcfd3210019be2a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b16b00acbfe2e45c",
+  "origen": "copilot-web"
 }

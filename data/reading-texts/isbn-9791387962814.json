@@ -4,52 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna en una noche de lluvia 1 (Yuri): Universo Manga, de Kuzushiro, se dirige a lectores juveniles interesados en el romance y las relaciones entre personajes con experiencias diferentes. La historia aborda el acercamiento entre dos jóvenes estudiantes y no se centra en la acción o la aventura, sino en la confianza y la comunicación.",
+      "texto": "La primera entrega de La luna en una noche de lluvia presenta una relación entre dos compañeras marcada por dificultades de comunicación. Interesa a lectores desde los 14 años que buscan manga romántico sobre confianza y acercamiento emocional. Saki intenta conocer a Kanon, una estudiante sorda que mantiene cierta distancia con quienes la rodean.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para este manga yuri sobre el acercamiento sentimental entre Saki y Kanon. La sordera de Kanon influye en su relación con los compañeros y aparece vinculada al aislamiento social. El conflicto se centra en la comunicación, la confianza y las dificultades para establecer vínculos, sin que la descripción indique violencia explícita.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El título lo identifica como el n.º 1 y abre una historia romántica protagonizada por dos estudiantes que empiezan a conocerse en el entorno escolar. La sordera de una de ellas condiciona su relación con los demás, mientras la otra intenta encontrar una forma de acercarse y establecer confianza.",
+      "texto": "Un encuentro accidental camino de una clase de piano pone en contacto a Kindaichi Saki con Oikawa Kanon. Más tarde coinciden en el aula y Saki conoce la sordera de su compañera. El manga desarrolla el acercamiento entre ambas desde la dificultad para comunicarse y la resistencia inicial de Kanon a establecer relaciones de confianza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 176 páginas de La luna en una noche de lluvia 1 (Yuri): Universo Manga en un volumen físico. Este formato permite conservar el tomo y leer sus páginas sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion",
-        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La luna en una noche de lluvia 9 (Yuri), de Kuzushiro, continúa la historia de Saki y Kanon y permite contrastar el comienzo de su relación con un volumen posterior. La esposa de mi hermano nº 08: 8 (Manga Seinen), también de Kuzushiro, ofrece otra lectura de la misma autora, aunque este primer tomo se centra en el romance entre dos estudiantes.",
+      "texto": "Más allá del amor también inicia una historia romántica juvenil entre personajes con formas distintas de relacionarse, pero parte del contraste entre una chica considerada perfecta y un joven conflictivo. La luna en una noche de lluvia sitúa la comunicación y la sordera en el centro del acercamiento. Su octavo tomo continúa posteriormente la relación entre Kanon y Saki.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419686305",
-        "isbn-9791388100321"
+        "isbn-9791387962807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7a966f286f40861",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "344205760dcac665",
+  "origen": "copilot-web"
 }

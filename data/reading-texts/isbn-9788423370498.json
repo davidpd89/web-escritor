@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "2112 páginas en tapa dura de Ediciones Destino marcan Borges: Edición al cuidado de Daniel Martino (Imago Mundi), de Adolfo Bioy Casares. Su ubicación en diarios y cartas e historia del siglo XX y XXI lo orienta a una lectura adulta de consulta prolongada.",
+      "texto": "Borges interesa a investigadores y lectores de literatura argentina que quieran conocer al escritor a través de conversaciones privadas. Adolfo Bioy Casares registró durante más de cuarenta años sus encuentros con Jorge Luis Borges, desde discusiones literarias hasta anécdotas personales. Sus 2112 páginas ofrecen un testimonio extenso de la amistad y del ambiente intelectual que compartieron.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Borges recupera el diario de Adolfo Bioy Casares en una edición definitiva preparada por Daniel Martino, veinte años después de su primera publicación. El texto ha sido revisado íntegramente y enriquecido con identificaciones y referencias procedentes de nuevas investigaciones. Un índice analítico facilita consultar las conversaciones, personas y asuntos recogidos a lo largo de sus 2112 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las conversaciones entre Borges y Bioy Casares permiten reconstruir una relación literaria que comenzó en 1931 y quedó documentada desde 1947. Los registros abarcan filosofía, lenguas, religión, cine, música y debates sobre escritores contemporáneos. El enfoque combina memoria personal y testimonio cultural, con observaciones espontáneas que alternan erudición, polémica y humor.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología de la literatura fantástica: 45 (Pocket) reúne a Adolfo Bioy Casares, J.L. Borges y Silvia Ocampo, mientras Borges: Edición al cuidado de Daniel Martino (Imago Mundi) firma solo Adolfo Bioy Casares. Frente a La invención de Morel; El gran Serafín (Letras Hispánicas), aquí pesan los diarios y cartas y las 2112 páginas.",
+      "texto": "Antología de la literatura fantástica reúne obras seleccionadas por Borges, Bioy Casares y Silvia Ocampo, mientras este diario permite conocer las conversaciones y criterios literarios de dos de sus responsables. La invención de Morel muestra la vertiente narrativa de Bioy Casares mediante una ficción de componentes filosóficos. Borges documenta su relación intelectual y personal durante décadas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788435017947",
-        "isbn-9788437603391"
+        "isbn-9788466360272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3fb2dc6cee70b33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "111e447e8037a603",
+  "origen": "copilot-web"
 }
