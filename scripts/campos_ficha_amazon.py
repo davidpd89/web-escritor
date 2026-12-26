@@ -18,7 +18,7 @@ CAMPOS_LIBRO_FICHA = (
     'peso_g',               # gramos de esta edición (idem)
     'tambien_compraron',    # [id de libro del catálogo]: carrusel «Los clientes que compraron este producto también»
     'tambien_vieron',       # [id de libro del catálogo]: «… vieron este producto también» y «Libros relacionados»
-    'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro (no se pinta aún: diseño con David)
+    'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro («Más datos de la edición»)
     'duracion_audiolibro_min',  # minutos de la ficha del audiolibro (idem)
     'otros_idiomas',        # [{idioma, asin}]: la misma obra traducida (selector «Idioma» de la ficha), sin el castellano
     'formatos_en_suscripcion',  # {formato: día visto}: a 0 € con Kindle Unlimited (ebook) o Audible (audiolibro)

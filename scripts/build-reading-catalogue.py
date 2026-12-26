@@ -4508,8 +4508,14 @@ def sample_link(b):
             'Empieza a leer<span class="sr-only">: fragmento oficial de la editorial</span>' + NEW_TAB + '</a></p>')
 
 
+def duracion_texto(minutos):
+    """750 → «12 h 30 min»."""
+    h, m = divmod(minutos, 60)
+    return ' '.join(x for x in (f'{h} h' if h else '', f'{m} min' if m else '') if x)
+
+
 def amazon_edition_rows(b):
-    """Lo que la ficha de Amazon dice de esta edición (docs/amazon-campos.md §8): otros papeles, medidas, peso y los
+    """Lo que la ficha de Amazon dice de esta edición (docs/amazon-campos.md §8): otros papeles, medidas, peso, narración del audiolibro y los
     puestos en los más vendidos (los tres mejores por categoría, sin el general de «Libros», con su fecha). Traducción,
     cubierta y prólogo van en «Datos de la edición» (edition_data_rows), no aquí."""
     rows = []
@@ -4521,6 +4527,10 @@ def amazon_edition_rows(b):
         rows.append(('Medidas', ' × '.join(_cm(x) for x in b['dimensiones_cm']) + ' cm'))
     if b.get('peso_g'):
         rows.append(('Peso', f"{b['peso_g']} g"))
+    if b.get('narradores'):
+        rows.append(('Narración del audiolibro', ', '.join(b['narradores'])))
+    if b.get('duracion_audiolibro_min'):
+        rows.append(('Duración del audiolibro', duracion_texto(b['duracion_audiolibro_min'])))
     mv = b.get('mas_vendidos_amazon')
     if mv:
         puestos = sorted((p for p in mv['puestos'] if p['categoria'].casefold() != 'libros'), key=lambda p: p['puesto'])[:3]

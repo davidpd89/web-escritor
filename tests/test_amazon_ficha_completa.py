@@ -265,6 +265,13 @@ class BuilderFicha(unittest.TestCase):
         self.assertEqual(rows['Peso'], '242 g')
         self.assertEqual(rows['Más vendidos en Amazon'], 'nº 2 en A; nº 4 en B (22 de diciembre de 2026)')
 
+    def test_narracion_y_duracion_del_audiolibro(self):
+        """26/12/2026: David aprueba enseñarlos; sin el dato no hay fila."""
+        rows = dict(builder.amazon_edition_rows({'narradores': ['Ana Ruiz', 'Luis Gil'], 'duracion_audiolibro_min': 750}))
+        self.assertEqual(rows, {'Narración del audiolibro': 'Ana Ruiz, Luis Gil', 'Duración del audiolibro': '12 h 30 min'})
+        self.assertEqual([builder.duracion_texto(m) for m in (45, 120)], ['45 min', '2 h'])
+        self.assertEqual(builder.amazon_edition_rows({}), [])
+
     def test_relacionados_de_amazon_delante_sin_la_misma_obra(self):
         libros = [{'id': 'yo', 'titulo': 'Uno', 'autores': ['X'], 'estado': 'publicado', 'tambien_compraron': ['otra-ed', 'ajeno', 'borr'], 'tambien_vieron': ['ajeno', 'visto']},
                   {'id': 'otra-ed', 'titulo': 'Uno', 'autores': ['X'], 'estado': 'publicado'},
