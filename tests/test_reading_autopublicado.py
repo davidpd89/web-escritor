@@ -121,7 +121,7 @@ class PanelDelCatalogo(unittest.TestCase):
     def test_sin_casilla_de_autopublicados(self):
         self.assertFalse(hasattr(builder, 'SELF_PUBLISHED'))
         self.assertEqual(builder.edition_tokens({'titulo': 'Dune', 'autopublicado': True}), [])
-        self.assertEqual(builder.edition_tokens({'titulo': 'Dune (Edición coleccionista)'}), [builder.SPECIAL_EDITION])
+        self.assertEqual(builder.edition_tokens({'titulo': 'Dune (Edición coleccionista)'}), [builder.SPECIAL_EDITION, 'edicion-coleccionista'])
 
 
 class EdicionSinSinopsisCastellana(unittest.TestCase):

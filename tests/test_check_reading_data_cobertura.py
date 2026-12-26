@@ -19,6 +19,8 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Reparto en ficheros del HTML ya generado: si falta o sobra una tarjeta, falla el troceado, no un libro.
+    'test_catalogue_index.CatalogueIndexTest.test_card_files_hold_every_card_once_with_the_html_of_its_page',
     # Muestra de 40 libros con uno roto a propósito: la validación previa de la publicación de Amazon aparta ese libro.
     'test_amazon_publicacion_robusta.CatalogoValidadoAntesDeLaPR.test_el_libro_que_falla_vuelve_a_main_y_el_resto_sale',
     'test_amazon_publicacion_robusta.CatalogoValidadoAntesDeLaPR.test_una_sinopsis_rota_no_llega_a_la_pr',

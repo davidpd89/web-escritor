@@ -92,7 +92,7 @@ const renderFacetsLaterWith = (cards, root, facetTally) => {
   const behind = /\n {2}const yieldBehindPaint = /.test(src) ? line('yieldBehindPaint') : '';
   return new Function('root', 'cards', 'facetTally', `${line('yieldTask')}\n${behind}\n${line('SLICE_MS')}\n${block('inSlices')}
     const form = {}, facetKey = () => 'clave', holdInPlace = paint => paint(), renderFacets = () => {}, showResultsTop = () => {};
-    let facetCache = null, filterMoved = false, facetJob = 1, restCols = null, firstFacets = null;
+    let facetCache = null, filterMoved = false, facetJob = 1, restCols = null, firstFacets = null, paintedKey = '', ready = true;
     ${def}
     return v => renderFacetsLater(v, facetJob);`)(root, cards, facetTally);
 };
@@ -172,7 +172,7 @@ test('si al llegar el resto ya se pidió otro estado, el panel se pinta antes co
     const facetKey = v => v.estado + '|' + (v.grupo || '');
     const facetTally = v => { let n = 0; return {add: () => { n++; }, done: () => ({v, n})}; };
     const renderFacets = (v, counts) => painted.push([facetKey(v), counts.n]);
-    let facetCache = null, filterMoved = false, facetJob = 1, restCols = ['group'], firstFacets = null, arrive;
+    let facetCache = null, filterMoved = false, facetJob = 1, restCols = ['group'], firstFacets = null, arrive, paintedKey = '', ready = true;
     const paintDone = Promise.resolve(), rest = new Promise(done => { arrive = done; });
     const addRest = () => rest.then(() => { restCols = null; });
     ${def}
@@ -191,7 +191,7 @@ test('sin otro estado pedido, los recuentos de la pestaña se pintan una sola ve
   const run = new Function(`${line('yieldTask')}\n${line('SLICE_MS')}\n${block('inSlices')}
     const form = {}, cards = [1, 2], painted = [], showResultsTop = () => {}, holdInPlace = paint => paint(), yieldBehindPaint = yieldTask;
     const facetKey = v => v.estado, facetTally = () => ({add: () => {}, done: () => ({})}), renderFacets = v => painted.push(v.estado);
-    let facetCache = null, filterMoved = false, facetJob = 1, restCols = ['group'], firstFacets = null;
+    let facetCache = null, filterMoved = false, facetJob = 1, restCols = ['group'], firstFacets = null, paintedKey = '', ready = true;
     const paintDone = Promise.resolve(), addRest = async () => { restCols = null; };
     ${def}
     return {renderFacetsLater, painted};`)();
