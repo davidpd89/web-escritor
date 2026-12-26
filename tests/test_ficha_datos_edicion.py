@@ -77,6 +77,7 @@ class FichaRenderizada(unittest.TestCase):
     def setUpClass(cls):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.data = data
+        m.index_categories(data)  # sin el índice, cada ficha recalcula los parecidos de todo el catálogo (minutos)
         cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         cls.original = next(b for b in data['libros'] if b['estado'] == 'publicado' and b.get('isbn13') and m.amazon_destination(b))
 
@@ -102,6 +103,54 @@ class FichaRenderizada(unittest.TestCase):
         self.assertIn('<dt>Traducción</dt><dd>Luis Traductor</dd>', section)
         self.assertNotIn('Título original', section)
         self.assertNotIn('Colección', section)
+
+    def test_todos_los_datos_a_la_vista_y_la_sinopsis_primero(self):
+        page = self.render(numero_paginas=321, peso_g=450, edad_recomendada='A partir de 12 años', narradores=['Eva Voz'], duracion_audiolibro_min=750)
+        self.assertNotIn('Más datos de la edición', page)  # plegado no lo abría nadie (David, 26/12)
+        section = page[page.index('<section class="catalogue-edition-data"'):]
+        section = section[:section.index('</section>')]
+        for row in ('<dt>Páginas</dt><dd>321</dd>', '<dt>Peso</dt><dd>450 g</dd>', '<dt>Idioma</dt>', '<dt>Formato</dt>',
+                    '<dt>Edad recomendada</dt><dd>A partir de 12 años</dd>', '<dt>Duración del audiolibro</dt><dd>12 h 30 min</dd>'):
+            self.assertIn(row, section)
+        labels = re.findall('<dt>(.*?)</dt>', section)
+        self.assertEqual(len(labels), len(set(labels)), 'una fila repetida')
+        self.assertLess(page.index('catalogue-synopsis-heading'), page.index('datos-edicion'))
+        self.assertIn('Lo narra Eva Voz y dura 12 h 30 min.', page)
+        self.assertIn('La edad recomendada en Amazon es a partir de 12 años.', page)
+
+    def test_orden_de_la_saga_en_las_preguntas_solo_sin_huecos(self):
+        tomos = [{**self.original, 'id': f's{n}', 'titulo': f'Tomo {n} (Serie [edición de lujo] {n}): Con regalo'} for n in (1, 2, 3)]
+        antes = m.saga_of
+        try:
+            m.saga_of = lambda data, b: ('Serie', [(n, [x]) for n, x in enumerate(tomos, 1)], 1)
+            pregunta, respuesta = m.saga_faq(tomos[1], self.data)
+            self.assertEqual(pregunta, '¿En qué orden se lee la saga «Serie»?')
+            self.assertEqual(respuesta, 'Tomo 2 es el libro 2 de la saga «Serie». Orden de lectura: 1. Tomo 1; 2. Tomo 2; 3. Tomo 3.')
+            m.saga_of = lambda data, b: ('Serie', [(3, [tomos[1]]), (4, [tomos[2]])], 0)
+            self.assertEqual(m.saga_faq(tomos[1], self.data), ('¿Qué número de la saga «Serie» es Tomo 2?',
+                                                               'Tomo 2 es el libro 3 de la saga «Serie». Después, Tomo 3 (libro 4).'))
+        finally:
+            m.saga_of = antes
+
+    def test_empieza_aqui_en_la_cabecera_del_autor(self):
+        libro = {**self.original, 'titulo': 'Marfil (Enfrentados 1)', 'fecha_publicacion': '2020-01-01'}
+        own = {'por_donde_empezar': [{'titulo': 'Marfil', 'motivo': 'Abre la saga. Luego viene Ébano.'}]}
+        anchor = m.data_anchor(m.published_books(self.data))
+        card = m.author_start_card(own, [libro], anchor)
+        self.assertIn('Empieza aquí', card)
+        self.assertIn('<p>Abre la saga.</p>', card)
+        self.assertIn('rel="sponsored nofollow noopener noreferrer"', card)
+        self.assertIn('href="#empezar"', card)
+        self.assertEqual(m.author_start_card(own, [{**libro, 'fecha_publicacion': '2999-01-01'}], anchor), '')
+        self.assertEqual(m.author_start_card(own, [{**libro, 'titulo': 'Otro'}], anchor), '')
+        self.assertEqual(m.author_start_card(None, [libro], anchor), '')
+
+    def test_puesto_en_mas_vendidos_solo_si_es_bueno(self):
+        def ranks(*xs):
+            return {'mas_vendidos_amazon': {'fecha': '2026-12-26', 'puestos': [{'categoria': c, 'puesto': p} for c, p in xs]}}
+        self.assertIn('Nº 3 de los más vendidos en Fantasía en Amazon', m.bestseller_line(ranks(('Libros', 1), ('Terror', 80), ('Fantasía', 3))))
+        self.assertEqual(m.bestseller_line(ranks(('Terror', 80))), '')
+        self.assertEqual(m.bestseller_line({}), '')
 
     def test_empieza_a_leer_en_la_ficha(self):
         self.assertNotIn('Empieza a leer', self.render())

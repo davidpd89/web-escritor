@@ -73,13 +73,13 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 
 | Dato de la página | Dónde se ve en la web |
 |---|---|
-| Título, autores, traductor e ilustrador | Tarjeta, ficha y «Más datos de la edición» |
+| Título, autores, traductor e ilustrador | Tarjeta, ficha y «Datos de la edición» |
 | Sinopsis | Ficha, tal cual la da la editorial. Si falta, la busca aparte el trabajo «Sinopsis pendientes» (ver abajo) |
 | Editorial, fecha y páginas | Ficha |
-| Idioma e ISBN | «Más datos de la edición» |
-| Peso y medidas | «Más datos de la edición» |
+| Idioma e ISBN | «Datos de la edición» |
+| Peso y medidas | «Datos de la edición» |
 | Categorías | Género, subgénero y público |
-| Puestos en más vendidos | «Más datos de la edición» |
+| Puestos en más vendidos | «Datos de la edición»; el mejor, si está entre los 50 primeros, también en la cabecera |
 | Saga y número (también si Amazon la pone como «Parte de») | Orden de lectura y «Siguiente». Si el título nombra la misma serie con otro número, manda el del título. Hay página de saga con 3 tomos, contando los que solo numera el título |
 | Edad de lectura | Infantil y juvenil |
 | Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |

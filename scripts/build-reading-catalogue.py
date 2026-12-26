@@ -1699,11 +1699,19 @@ def own_text_section(b, data=None):
     blocks = ''.join(own_block_html(x, live, b['titulo']) for x in t['bloques']) if t else ''
     if not blocks:
         return ''
-    # Sin sinopsis de la editorial, debajo va la descripción base de la carga («Edición de X en castellano… Consta de
-    # N páginas»): rotularla «Sinopsis» prometía un argumento que no hay (t22, 24/12, «La guerra de los mundos»).
+    return '<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2>' + blocks + '</section>'
+
+
+def synopsis_section(b):
+    """La sinopsis con su encabezado, delante de nuestro texto (David, 26/12): es lo primero que busca quien llega."""
+    paragraphs = ''.join('<p>' + esc(p) + '</p>' for p in synopsis_paragraphs(b))
+    if not paragraphs:
+        return ''
+    # Sin sinopsis de la editorial va la descripción base de la carga («Edición de X en castellano… Consta de N
+    # páginas»): rotularla «Sinopsis» prometía un argumento que no hay (t22, 24/12, «La guerra de los mundos»).
     heading = 'Sinopsis de la editorial' if has_real_synopsis(b) else 'Descripción de la edición'
-    return ('<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2>' + blocks
-            + '</section><h2 class="catalogue-synopsis-heading">' + heading + '</h2>')
+    return ('<h2 class="catalogue-synopsis-heading">' + heading + '</h2><div class="catalogue-synopsis" data-catalogue-description>'
+            + paragraphs + '</div>')
 
 
 # Reseñas de lectores (scripts/resenas_lectores.py, decisión de David del 23/12/2026): síntesis sin firma de opiniones
@@ -2745,18 +2753,68 @@ def amazon_rating_line(b):
     return f'<p class="catalogue-rating-line">{line}</p>'
 
 
-def book_faq(b):
-    """Preguntas de la ficha con respuesta en los datos (las de las tareas 7 y 8 se añaden aquí)."""
-    faq = []
+def faq_title(b):
+    """El título como lo diría un lector: sin edición, colección ni subtítulo («Harry Potter y el cáliz de fuego»)."""
+    title = display_title(b['titulo'])
+    short = re.split(r'\s*[(\[:]', title)[0].strip()
+    return short if len(short) > 2 else title
+
+
+SAGA_FAQ_MAX = 12  # con más entregas la respuesta sería una lista interminable: el orden está en la página de la saga
+
+
+def saga_faq(b, data):
+    """(pregunta, respuesta) con el orden de lectura de la saga; None sin saga o sin números."""
+    if data is None or not (saga := saga_of(data, b)):
+        return None
+    nombre, entregas, mio = saga
+    if not entregas[mio][0] or len(entregas) < 2:
+        return None
+    hoy = data_anchor(published_books(data))
+    answer = f'{faq_title(b)} es el libro {entregas[mio][0]} de la saga «{nombre}».'
+    titulo = lambda i: faq_title(b if i == mio else _entrega(entregas[i], hoy))
+    # Solo se llama orden de lectura a una lista sin huecos: con el 3 y el 4 a secas parecería que se empieza por el 3.
+    if len(entregas) <= SAGA_FAQ_MAX and [str(n) for n, _ in entregas] == [str(i) for i in range(1, len(entregas) + 1)]:
+        return (f'¿En qué orden se lee la saga «{nombre}»?',
+                answer + ' Orden de lectura: ' + '; '.join(f'{e[0]}. {titulo(i)}' for i, e in enumerate(entregas)) + '.')
+    if mio and entregas[mio - 1][0]:
+        answer += f' Antes va {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
+    if mio + 1 < len(entregas) and entregas[mio + 1][0]:
+        answer += f' Después, {titulo(mio + 1)} (libro {entregas[mio + 1][0]}).'
+    return f'¿Qué número de la saga «{nombre}» es {faq_title(b)}?', answer
+
+
+def book_faq(b, data=None):
+    """Preguntas de la ficha con respuesta en los datos: sin el dato, la pregunta no sale."""
+    faq, title = [], faq_title(b)
+    if saga := saga_faq(b, data):
+        faq.append(saga)
+    age = (b.get('edad_recomendada') or '').strip()
+    if age:
+        faq.append((f'¿Para qué edad es {title}?', 'Es un libro para adultos, según la ficha de Amazon.' if age == 'Adultos'
+                    else f'La edad recomendada en Amazon es {age[:1].lower() + age[1:]}.'))
+    prices = amazon_prices(b)
+    if len(prices) > 1:
+        names = [FORMATS[o['formato']].lower() if o['formato'] != 'ebook' else 'Kindle' for o in prices]
+        low = min(prices, key=lambda o: o['precio_centimos'])
+        low_name = names[prices.index(low)]
+        faq.append((f'¿En qué formatos está {title}?', f'En {_spanish_list(names)}. El más barato en Amazon es {low_name}, por {money(low["precio_centimos"])}'
+                    + (f' (precio del {fecha_es(low["fecha_verificacion"])})' if low.get('fecha_verificacion') else '') + '.'))
+    if included(b, 'ebook'):
+        faq.append((f'¿Está {title} en Kindle Unlimited?', 'Sí: Amazon lo ofrecía dentro de Kindle Unlimited el '
+                    + fecha_es(b['formatos_en_suscripcion']['ebook']) + '. Conviene confirmarlo en su ficha, porque el catálogo cambia.'))
+    if b.get('narradores'):
+        long = f' y dura {duracion_texto(b["duracion_audiolibro_min"])}' if b.get('duracion_audiolibro_min') else ''
+        faq.append((f'¿Quién narra el audiolibro de {title}?', f'Lo narra{"n" if len(b["narradores"]) > 1 else ""} {_spanish_list(b["narradores"])}{long}.'))
     if hit := amazon_rating_fresh(b):
         shown, votes, day = rating_facts(hit)
-        faq.append((f'¿Qué opinan los lectores de {display_title(b["titulo"])}?',
+        faq.append((f'¿Qué opinan los lectores de {title}?',
                     f'Tiene una nota media de {shown} sobre 5 en Amazon, con {votes} (dato del {day}).'))
     return faq
 
 
-def book_faq_html(b):
-    faq = book_faq(b)
+def book_faq_html(b, data=None):
+    faq = book_faq(b, data)
     return ('<section aria-labelledby="book-faq" class="catalogue-faq"><h2 id="book-faq">Preguntas frecuentes</h2>'
             + ''.join('<details class="catalogue-details"><summary>' + esc(q) + '</summary><p>' + esc(r) + '</p></details>' for q, r in faq)
             + '</section>') if faq else ''
@@ -3507,7 +3565,8 @@ def amazon_tags(b, limit=None, links=None):
                 break
             for s in slugs:
                 label = names[k][s]
-                if label.casefold() not in seen:
+                # «Edad sin indicar» sirve para filtrar; en la ficha no dice nada y se contradecía con «A partir de 9 años».
+                if label.casefold() not in seen and not label.casefold().endswith('sin indicar'):
                     seen.add(label.casefold())
                     page = (pages.get((s, None)) if k == 'grande' else pages.get((v['grande'][0], s)) if k == 'tipo'
                             else None)
@@ -4521,7 +4580,7 @@ def _cm(x):
     return f'{x:g}'.replace('.', ',')
 
 
-# Papeles de la firma que van a «Datos de la edición» (D4 tarea 8): el resto sigue en «Más datos de la edición».
+# Papeles de la firma que van a «Datos de la edición» (D4 tarea 8): el resto, en amazon_edition_rows.
 PAPEL_CUBIERTA = re.compile(r'\b(cubierta|portada)\b', re.I)
 PAPEL_PROLOGO = re.compile(r'pr[oó]log|ep[ií]log|introducci[oó]n|\bnotas?\b', re.I)
 
@@ -4547,9 +4606,9 @@ def edition_data_rows(b):
     return [(k, v) for k, v in rows if v]
 
 
-def edition_data_section(b):
+def edition_data_section(b, rows=None):
     """Sección visible «Datos de la edición»; '' si no queda ninguna fila."""
-    rows = edition_data_rows(b)
+    rows = edition_data_rows(b) if rows is None else rows
     if not rows:
         return ''
     return ('<section class="catalogue-edition-data" aria-labelledby="datos-edicion"><h2 id="datos-edicion">Datos de la edición</h2><dl>'
@@ -4576,11 +4635,12 @@ def amazon_edition_rows(b):
     """Lo que la ficha de Amazon dice de esta edición (docs/amazon-campos.md §8): otros papeles, medidas, peso, narración del audiolibro y los
     puestos en los más vendidos (los tres mejores por categoría, sin el general de «Libros», con su fecha). Traducción,
     cubierta y prólogo van en «Datos de la edición» (edition_data_rows), no aquí."""
-    rows = []
+    rows, papeles = [], {}  # dos ilustradores, una sola fila
     for x in b.get('otros_papeles') or []:
         if PAPEL_CUBIERTA.search(x.get('papel') or '') or PAPEL_PROLOGO.search(x.get('papel') or ''):
             continue
-        rows.append((x['papel'][:1].upper() + x['papel'][1:], x['nombre']))
+        papeles.setdefault(x['papel'][:1].upper() + x['papel'][1:], []).append(x['nombre'])
+    rows += [(papel, ', '.join(nombres)) for papel, nombres in papeles.items()]
     if b.get('dimensiones_cm'):
         rows.append(('Medidas', ' × '.join(_cm(x) for x in b['dimensiones_cm']) + ' cm'))
     if b.get('peso_g'):
@@ -4591,12 +4651,28 @@ def amazon_edition_rows(b):
         rows.append(('Duración del audiolibro', duracion_texto(b['duracion_audiolibro_min'])))
     mv = b.get('mas_vendidos_amazon')
     if mv:
-        puestos = sorted((p for p in mv['puestos'] if p['categoria'].casefold() != 'libros'), key=lambda p: p['puesto'])[:3]
+        puestos = best_ranks(b)[:3]
         if puestos:
             fecha = mv['fecha'][:10]
             cuando = f" ({int(fecha[8:10])} de {MONTHS_ES[int(fecha[5:7])]} de {fecha[:4]})" if re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha) else ''
             rows.append(('Más vendidos en Amazon', '; '.join(f"nº {p['puesto']} en {p['categoria']}" for p in puestos) + cuando))
     return rows
+
+
+BESTSELLER_TOP = 50  # un puesto peor no dice nada a quien está eligiendo
+
+
+def best_ranks(b):
+    """Puestos por categoría en los más vendidos de Amazon, del mejor al peor y sin el general de «Libros»."""
+    return sorted((p for p in (b.get('mas_vendidos_amazon') or {}).get('puestos', []) if p['categoria'].casefold() != 'libros'), key=lambda p: p['puesto'])
+
+
+def bestseller_line(b):
+    """«Nº 3 en Thrillers sobrenaturales»: el mejor puesto, si está entre los 50 primeros; con su fecha en la tabla."""
+    best = next(iter(best_ranks(b)), None)
+    if not best or best['puesto'] > BESTSELLER_TOP:
+        return ''
+    return f'<p class="catalogue-byline">Nº {best["puesto"]} de los más vendidos en {esc(best["categoria"])} en Amazon</p>'
 
 
 @con_dueno(1)
@@ -4610,8 +4686,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     upcoming=b in cached(data,'upcoming',lambda:upcoming_books(published_books(data)))
     countries=author_countries(b)
     # El ISBN no se ve (D4 tarea 8): va en el JSON-LD y en <meta property="book:isbn">.
-    rows=[('Edición',b['edicion'].split(' · ')[0]),('Idioma',LANGUAGES.get(b.get('idioma'),b.get('idioma'))),(('País del autor' if len(b['autores'])==1 else 'País de la autoría'),', '.join(countries)),*amazon_edition_rows(b)]
-    details='<details class="catalogue-details"><summary>Más datos de la edición</summary><dl>'+''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in rows if v)+'</dl></details>'
+    # Todo a la vista en «Datos de la edición»: lo que iba plegado en «Más datos de la edición» no lo abría nadie (David, 26/12).
+    edition_rows=[(k,v) for k,v in (('Formato',b['edicion'].split(' · ')[0]),('Páginas',str(b.get('numero_paginas') or '')),('Idioma',LANGUAGES.get(b.get('idioma'),b.get('idioma'))),('Edad recomendada',b.get('edad_recomendada')),*edition_data_rows(b),*amazon_edition_rows(b),(('País del autor' if len(b['autores'])==1 else 'País de la autoría'),', '.join(countries))) if v]
     fragment=''  # Audio and samples are not rendered until all editions can support them.
     reviews=approved_reviews_for(b)
     extra=render_approved_reviews(reviews)
@@ -4634,14 +4710,14 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li>'+''.join('<li><a href="'+esc(href)+'">'+esc(label)+'</a></li>' for label,href in trail)+'<li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+amazon_rating_line(b)+byline(b)+more_author_link(data,b)+saga_link(data,b)+parecidos_link(data,b)+'</header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, links=category_links(data, published_books(data))) or tags(cats, limit=DETAIL_TAGS))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li>'+''.join('<li><a href="'+esc(href)+'">'+esc(label)+'</a></li>' for label,href in trail)+'<li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+amazon_rating_line(b)+bestseller_line(b)+byline(b)+more_author_link(data,b)+saga_link(data,b)+parecidos_link(data,b)+'</header>'+buy+synopsis_section(b)+sample_link(b)+own_before+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b,edition_rows)+(amazon_tags(b, limit=DETAIL_TAGS, links=category_links(data, published_books(data))) or tags(cats, limit=DETAIL_TAGS))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else (),libro=b)
     compare,compare_faq,faq=edition_compare(b,anchor)
-    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+saga_carousel(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
+    main+=editorial_signals(b)+extra+book_faq_html(b,data)+'</div></article>'+compare+start_reading(data,b)+saga_carousel(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
     main+='<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a>'+'</div></main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
@@ -5651,6 +5727,25 @@ def author_text_sections(a, t, selected, related_by_name, editions=('author-book
     return nav_html, before, after
 
 
+def author_start_card(own, selected, anchor):
+    """«Empieza aquí» en la cabecera del autor (diseño aprobado por David, 26/12): portada, motivo y compra del primer libro
+    recomendado, con el resto a un toque. Solo si ese libro está en el catálogo, ya ha salido y se puede comprar."""
+    first = next(iter((own or {}).get('por_donde_empezar') or []), None)
+    if not first:
+        return ''
+    key = edition_key(first['titulo'])
+    b = next((x for x in selected if edition_key(x['titulo']) == key and is_released(x, anchor) and amazon_destination(x)), None)
+    if not b:
+        return ''
+    reason = re.split(r'(?<=[.!?])\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', first['motivo'].strip())[0]
+    return ('<aside class="catalogue-start-card" aria-label="Por dónde empezar">'
+            + '<a class="catalogue-start-card__cover" href="' + url(b) + '" tabindex="-1" aria-hidden="true">' + image(b, True, '96px', 'catalogue-start-card__img', '') + '</a>'
+            + '<div><span class="catalogue-start-badge">Empieza aquí</span><p class="catalogue-start-card__title"><a href="' + url(b) + '">' + esc(faq_title(b)) + '</a></p>'
+            + '<p>' + esc(reason) + '</p><a class="catalogue-buy-link" href="' + esc(amazon_destination(b)) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Comprar en Amazon: '
+            + esc(faq_title(b)) + ' (otra pestaña)">Comprar en Amazon <span aria-hidden="true">↗</span></a>'
+            + '<p class="catalogue-start-card__more"><a href="#empezar">Otras formas de empezar</a></p></div></aside>')
+
+
 def author_lead(a, genre_names, person_like, summary):
     """Entradilla de un autor sin biografía: quién es según Wikidata («economista indio», con años) si se sabe, y si no
     la frase de géneros. Un colectivo se queda con el recuento."""
@@ -5912,7 +6007,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     books_html=upcoming_html+('<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>'+position+items+pager+'</section>' if items else '')
     if first:
         hero=('<header class="catalogue-author-hero'+(' catalogue-author-hero--photo' if photo else '')+'">'+photo+'<div><p class="eyebrow">Autores · Libros recomendados</p><h1>'+esc(a['nombre'])+'</h1>'
-              +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>'+release_milestones(selected,anchor,own)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
+              +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>'+author_start_card(own,selected,anchor)+release_milestones(selected,anchor,own)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
               +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>')
         extra=after+(author_atlas_places(a) if person_like else '')+context+editorial_signals(selected=selected)
     else:
