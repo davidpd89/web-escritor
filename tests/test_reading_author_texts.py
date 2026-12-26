@@ -399,5 +399,38 @@ class AutoresDesdeCarriles(unittest.TestCase):
             self.assertFalse((out / '.reservas/libre').exists())
 
 
+
+class NumeroDeColeccionTest(unittest.TestCase):
+    """26/12 (.ci/repaso-final-web-2026-12-25.md, clase 8): biografías con el título crudo de Amazon, «Nueva York: 6
+    (La Línea del Horizonte Ediciones, 2026)». El payload quitaba el paréntesis y dejaba suelto el número."""
+
+    def test_el_payload_da_el_titulo_como_se_muestra(self):
+        books = [{'titulo': 'Nueva York: 6 (La Línea del Horizonte Ediciones)', 'editorial': 'La Línea del Horizonte'},
+                 {'titulo': 'El libro moebius (edición cantos tintados)', 'editorial': 'Alfaguara'}]
+        with mock.patch.object(rat, 'author_books', return_value=books),                 mock.patch.object(builder, 'similar_authors', return_value=[]):
+            p = rat.payload({'slug': 'catherine-lacey', 'nombre': 'Catherine Lacey'}, {}, books, [])
+        self.assertEqual([x['titulo'] for x in p['libros_en_la_web']], ['Nueva York', 'El libro moebius'])
+
+    def test_validate_quita_el_numero_suelto(self):
+        bio = BIO + ' Publicó Nueva York: 6 (La Línea del Horizonte Ediciones, 2026) y La campaña escarlata: 2 (2014).'
+        faq = [{'pregunta': '¿Por dónde empiezo?', 'respuesta': 'Por La campaña escarlata: 2 (2014), la segunda de la trilogía.'}]
+        text, _ = rat.validate(PAYLOAD, answer(biografia=bio, faq=faq))
+        self.assertIn('Nueva York (La Línea del Horizonte Ediciones, 2026)', text['biografia'])
+        self.assertIn('La campaña escarlata (2014).', text['biografia'])
+        self.assertNotRegex(json.dumps(text, ensure_ascii=False), r'[^\W\d_]: \d+ \(')
+
+    def test_no_toca_horas_versiculos_ni_titulos_con_numero(self):
+        for texto in ('A las 10: 30 (hora de Madrid).', 'Juan 3: 16 (versículo).', 'Publicó 1984 (1949) y Tomo 2 (2001).'):
+            self.assertEqual(rat.sin_numero_de_coleccion(texto), texto)
+
+    def test_ningun_texto_publicado_lleva_el_numero_de_coleccion(self):
+        malos = {}
+        for f in sorted((ROOT / 'data/reading-author-texts').glob('*.json')):
+            crudo = f.read_text(encoding='utf-8')
+            if rat.NUMERO_DE_COLECCION.search(crudo):
+                malos[f.name] = rat.NUMERO_DE_COLECCION.search(crudo).group(0)
+        self.assertEqual(malos, {})
+
+
 if __name__ == '__main__':
     unittest.main()

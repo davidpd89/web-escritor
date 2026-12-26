@@ -9,8 +9,11 @@ Dos cortes que no hacemos nosotros (medido sobre data/reading-catalogue/libros, 
 NO son cortes (y no se tocan): la sinopsis_breve acaba en «…» a propósito; un «...» de suspense en la
 sinopsis de otra editorial («...el humanitarismo...»); firmas, listas de reseñas, títulos o series sin punto final.
 
-Reparación: se recorta a la última frase completa; si queda demasiado corta, se descarta la sinopsis_completa
-(la ficha sigue con su sinopsis_breve). Lo mismo importa `reparar_en_origen` (regla `sinopsis_cortada`) y lo usa el
+Reparación: se recorta a la última frase completa; si queda demasiado corta, se descarta la sinopsis_completa.
+26/12: entonces la ficha publicaba como sinopsis entera su sinopsis_breve, que acaba en «…» (es un extracto): 24 fichas
+cortadas a la vista y fuera de toda cola de lectura (`sin_sinopsis` solo relee libros sin breve ni completa). Una ficha
+cuya única sinopsis es la breve en «…» también es un corte: se quitan breve, tipo y fuente y vuelve a la cola
+(sinopsis_almacen, reading-amazon-audit); la sinopsis no se inventa. Lo mismo importa `reparar_en_origen` (regla `sinopsis_cortada`) y lo usa el
 contrato tests/test_reading_sinopsis_cortada.py: lo que el contrato rechaza es exactamente lo que se repara.
 
 Uso sobre los datos existentes (mismo código que la carga):
@@ -124,25 +127,44 @@ def recortar_a_frase(texto):
     return corte if len(corte) >= MINIMO_TRAS_RECORTAR else ''
 
 
+CAMPOS_SINOPSIS = ('sinopsis_breve', 'sinopsis_tipo', 'sinopsis_fuente_url')
+
+
+def solo_breve_cortada(book):
+    """Motivo si la única sinopsis de la ficha es la breve y acaba en «…»: la ficha la pinta entera y se ve cortada."""
+    if book.get('sinopsis_completa') or book.get('sinopsis_tipo') == 'resumen_propio':
+        return None
+    breve = book.get('sinopsis_breve')
+    if isinstance(breve, str) and breve.rstrip().endswith(('…', PUNTOS_SUSPENSIVOS)):
+        return 'solo la sinopsis breve, cortada en «…»'
+    return None
+
+
 def detecta_sinopsis_cortada(book):
-    return sinopsis_cortada(book.get('sinopsis_completa'), book.get('sinopsis_fuente_url'))
+    return sinopsis_cortada(book.get('sinopsis_completa'), book.get('sinopsis_fuente_url')) or solo_breve_cortada(book)
 
 
 def repara_sinopsis_cortada(book, ctx=None):
-    """Recorta a la última frase completa o descarta la sinopsis_completa. Devuelve los campos cambiados."""
+    """Recorta la sinopsis_completa a la última frase completa o la descarta; si solo queda la breve cortada en «…»,
+    la ficha se queda sin sinopsis y vuelve a la cola de lectura. Devuelve 1 si cambia algo."""
     if not detecta_sinopsis_cortada(book):
         return 0
-    arreglada = recortar_a_frase(book['sinopsis_completa'])
-    if arreglada:
-        book['sinopsis_completa'] = arreglada
-    else:
-        del book['sinopsis_completa']
+    if sinopsis_cortada(book.get('sinopsis_completa'), book.get('sinopsis_fuente_url')):
+        arreglada = recortar_a_frase(book['sinopsis_completa'])
+        if arreglada:
+            book['sinopsis_completa'] = arreglada
+        else:
+            del book['sinopsis_completa']
+    if solo_breve_cortada(book):
+        for campo in CAMPOS_SINOPSIS:
+            book.pop(campo, None)
     return 1
 
 
 # --- datos existentes -----------------------------------------------------------------------------------------------
 def aplicar(raiz, escribir=False):
-    """Pasa el mismo reparador por cada trozo del catálogo. Devuelve (reparadas, descartadas, motivos, ids)."""
+    """Pasa el mismo reparador por cada trozo del catálogo. Devuelve (reparadas, descartadas, motivos, ids);
+    descartadas = fichas sin sinopsis completa tras reparar (vuelven a la cola si tampoco les queda la breve)."""
     reparadas = descartadas = 0
     motivos, ids = {}, []
     for ruta in sorted((raiz / 'data/reading-catalogue/libros').glob('*.json')):
