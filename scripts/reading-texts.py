@@ -2081,6 +2081,12 @@ def esperar(args, segundos, dormir=None):
     dormir(segundos)
 
 
+def espera_vacia(args):
+    """Segundos hasta volver a mirar con la cola de libros a cero. Con fichas de autor y editorial por hacer, la lista nueva
+    puede llegar justo entonces: dormir 10 min la dejaba sin usar (26/12, ChatGPT parado casi media hora)."""
+    return 60 if getattr(args, 'autores_si_vacio', False) else 600
+
+
 STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
 
 
@@ -2776,7 +2782,7 @@ RELEVO_DIR = '.cache/relevo'
 RELEVO_LOCK = 'preparando.lock'
 RELEVO_HORIZONTE = 1500  # libros de cabeza de cola con payload, más los demás de sus autores (--agrupar-autor los junta)
 RELEVO_MINIMO = 300      # con menos libros con payload en la cola se pide otro relevo, antes de quedarse sin ellos
-RELEVO_FICHAS = 40       # fichas de autor y de editorial candidatas, sin reservar: el carril reserva la suya al usarla
+RELEVO_FICHAS = 120      # fichas de autor y de editorial candidatas, sin reservar: el carril reserva la suya al usarla
 RELEVO_MAX_S = 60 * 60   # el árbol de Amazon y lo demás que no entra en la clave de la cola se releen cada hora
 RELEVO_LOCK_STALE_S = 5 * 60  # el preparador renueva el cerrojo cada RELEVO_LATIDO_S: uno parado más que esto murió
 RELEVO_LATIDO_S = 30
@@ -3518,7 +3524,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             print('Sin pendientes', flush=True)
             break
         elif autor_si_vacio(args, out, lote.fuente_fichas) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
-            esperar(args, 600)
+            esperar(args, espera_vacia(args))
         if not lote.adelantar:
             lote.refrescar()
     lote.cerrar()
