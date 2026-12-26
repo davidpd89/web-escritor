@@ -135,6 +135,8 @@ class Cola(unittest.TestCase):
         self.assertEqual((cuenta['revision'], guardados), (sd.LOTE, [sd.LOTE]))
         self.assertEqual(almacen[catalogo['libros'][0]['isbn13']]['ia']['motivo'], 'sin_respuesta')
         self.assertEqual(almacen[catalogo['libros'][0]['isbn13']]['miradas'], list(sa.FUENTES), 'la marca se conserva')
+        self.assertEqual(almacen[catalogo['libros'][0]['isbn13']]['ia']['hasta'], (HOY + timedelta(days=1)).isoformat(),
+                         'una respuesta rota de ChatGPT no aparta el libro 30 días')
 
 
 if __name__ == '__main__':

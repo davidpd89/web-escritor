@@ -50,6 +50,8 @@ MAX_PAGINAS = 5
 EXTRACTO = 2500        # caracteres de cada página que se le dan a ChatGPT para redactar
 MIN_HECHOS = 200       # con menos texto comprobado no hay de qué escribir
 REINTENTO_DIAS = 30
+# ChatGPT no contestó por ese libro (JSON roto o cortado): no dice nada de sus fuentes, se repite al día siguiente.
+PASAJEROS = {'sin_respuesta', 'sin_redaccion'}
 CARRIL_ESPERA_MIN = 10
 
 PROMPT_BUSCAR = '''Busca en internet páginas concretas sobre cada libro de la lista (ISBN | título | autor | editorial).
@@ -323,7 +325,7 @@ def documentar(catalogo, almacen, hoy, *, enviar, pedir, segundos, max_libros=No
             else:
                 marca = almacen.get(isbn) if isinstance(almacen.get(isbn), dict) else {}
                 almacen[isbn] = {**marca, 'ia': {'fecha': hoy.isoformat(), 'motivo': r['motivo'],
-                                                 'hasta': (hoy + timedelta(days=REINTENTO_DIAS)).isoformat(),
+                                                 'hasta': (hoy + timedelta(days=1 if r['motivo'] in PASAJEROS else REINTENTO_DIAS)).isoformat(),
                                                  **({'urls': r['urls']} if r.get('urls') else {})}}
                 cuenta['revision'] += 1
         print(f'  lote {i // LOTE + 1}: {json.dumps(cuenta)}', flush=True)
