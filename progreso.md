@@ -5,3 +5,4 @@
 - 03:21 · min 116 · Páginas y buscador
 - 03:32 · min 127 · Contratos
 - 03:44 · min 139 · Vuelta de montaje en 23 min: 4 fallos de datos: test_reading_author_split.AuthorSplitTest.test_retired_profiles_point_to_existing_heirs; test_reading_editorial_shouting.PublishedCatalogueTests.test_no_meta_description_or_card_opens_with_a_shouted_tagline; test_reading_text_encoding.ReadingTextEncodingTest.test_published_books_have_no_mojibake; test_reading_sinopsis_cortada.ContratoDelCatalogo.test_ninguna_sinopsis_publicada_esta_cortada_por_la_
+- 03:53 · min 148 · Páginas y buscador
