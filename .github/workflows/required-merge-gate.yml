@@ -591,9 +591,53 @@ jobs:
   # Contrato del artefacto público: antes era un workflow propio que repetía estos pasos con su propio checkout y
   # Pagefind (2-10 min de runner por PR). Mismo nombre de job = mismo check obligatorio del ruleset. Sin `needs`:
   # arranca tras las comprobaciones previas, en paralelo a los contratos.
+  # Los contratos que nombran lo que cambia la PR (scripts/puerta_previa.py), en el hueco de la construcción: hasta 8 min
+  # en paralelo, sin nivel nuevo ni espera añadida. Los demás siguen de noche (David, 23/12). El 26/12 #3198 entró en verde
+  # y dejó rojo en main el contrato del propio script que tocaba. Lo que ya falla en main avisa y no para la PR.
+  contratos-tocados:
+    name: Contratos de lo tocado
+    if: ${{ github.event_name == 'pull_request' && !startsWith(github.head_ref, 'automation/') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install shared Python dependencies
+        run: |
+          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); requirements.txt se compila de requirements.in (test_requirements_lock).
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+
+      - name: Contratos que nombran lo que cambia esta PR
+        env:
+          CONTRATO_TIMEOUT_S: '240'
+          PUERTA_TOPE_S: '540'
+        run: python scripts/puerta_previa.py --contra-base
+
   public-artifact-contract:
     name: public-artifact-contract
-    needs: construir
+    needs: [construir, contratos-tocados]
     # Es el check obligatorio del ruleset y GitHub da por aprobado un obligatorio saltado: el 25/12 #3136 entró en main
     # con «Construir generados» en rojo (obra duplicada) porque este job se saltaba. Con `always()` sale rojo.
     if: ${{ always() }}
@@ -604,6 +648,12 @@ jobs:
         env:
           CONSTRUIR: ${{ needs.construir.result }}
         run: test "$CONSTRUIR" = success
+
+      # Saltado en las PR de datos y de noche, que pasa todos los contratos.
+      - name: Exigir los contratos de lo tocado
+        env:
+          TOCADOS: ${{ needs.contratos-tocados.result }}
+        run: test "$TOCADOS" = success || test "$TOCADOS" = skipped
 
       - name: Checkout
         uses: actions/checkout@v7

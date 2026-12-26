@@ -3,6 +3,7 @@
 Los dos fallos de #1924 (07/12/2026) son el caso de prueba: un workflow nuevo debe alcanzar al contrato del
 registro de departamentos aunque este no nombre el workflow, y un test tocado se elige siempre.
 """
+import subprocess
 import sys
 from pathlib import Path
 
@@ -139,6 +140,37 @@ def test_recortar_llena_el_umbral_con_workflows_y_lo_que_nombra_lo_tocado(tmp_pa
     assert set(propios) == {'tests/test_propio.py', 'tests/test_workflow_policy.py', 'tests/test_x0.py', 'tests/test_x1.py'}
     assert delegados == 4
     assert 'tests/test_lejos.py' not in puerta_previa.recortar(elegidos, raiz, 100)[0]
+
+
+def test_recortar_prefiere_los_contratos_de_lo_que_nombran_pocos(tmp_path: Path) -> None:
+    """26/12: en #3198 el contrato de un módulo pequeño quedaba detrás de los 40 del lector de Amazon."""
+    elegidos = {f'tests/test_a{i}.py': 'nombra scripts/grande.py' for i in range(9)}
+    elegidos['tests/test_z.py'] = 'nombra scripts/pequeno.py'
+    assert 'tests/test_z.py' in puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 2)[0]
+
+
+def _con_contrato(tmp_path: Path, monkeypatch, en_base: str, ahora: str) -> None:
+    raiz = _repo(tmp_path, {'tests/test_algo.py': en_base, 'data/x.json': '{}', 'assets/x.css': '',
+                            'scripts/run-unittest-contract.py': 'import runpy, sys\nrunpy.run_path(sys.argv[1])\n'})
+    for orden in (['init', '-q'], ['add', '-A'], ['commit', '-q', '-m', 'base'], ['branch', 'base']):
+        subprocess.run(['git', '-c', 'user.name=x', '-c', 'user.email=x@example.com', '-c', 'commit.gpgsign=false', *orden],
+                       cwd=raiz, check=True)
+    (raiz / 'tests/test_algo.py').write_text(ahora, encoding='utf-8')
+    monkeypatch.setattr(puerta_previa, 'raiz_actual', lambda: raiz)
+    monkeypatch.setattr(puerta_previa, 'tocados', lambda base, cwd: (['scripts/a.py'], []))
+    monkeypatch.setattr(puerta_previa, 'elegir', lambda rutas, r, nuevos: {'tests/test_algo.py': 'tocado'})
+
+
+def test_contra_base_no_para_por_lo_que_ya_fallaba(tmp_path: Path, monkeypatch, capsys) -> None:
+    _con_contrato(tmp_path, monkeypatch, 'raise SystemExit(1)\n', 'raise SystemExit(1)\n')
+    assert puerta_previa.main(['--base', 'base', '-j', '1']) == 1
+    assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 0
+    assert 'ya fallan en base' in capsys.readouterr().out
+
+
+def test_contra_base_para_por_lo_que_rompe_la_pr(tmp_path: Path, monkeypatch) -> None:
+    _con_contrato(tmp_path, monkeypatch, 'pass\n', 'raise SystemExit(1)\n')
+    assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 1
 
 
 def test_main_delega_en_actions_por_encima_del_umbral(tmp_path: Path, monkeypatch, capsys) -> None:
