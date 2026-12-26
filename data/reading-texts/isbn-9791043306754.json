@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue la serie de Masakuni Igarashi y quiere continuar Sintonía del corazón a medianoche, 6 en orden. No encaja con quien busque empezar la historia aquí, porque el título lo identifica como el n.º 6.",
+      "texto": "El volumen 6 de Sintonía del corazón a medianoche está pensado para lectores de manga romántico que conocen al club de radioaficionados. Continúa las vacaciones de sus integrantes en la playa y las relaciones entre cuatro chicas con aspiraciones artísticas y un compañero metódico. La edad recomendada comienza en los 12 años.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en la edición en castellano de Pika Ediciones, así que quien busque este sexto volumen de Masakuni Igarashi tiene una única opción en este catálogo. Sus 192 páginas en tapa dura se guardan bien en la estantería junto a los demás volúmenes y resisten la relectura. Quien lea habitualmente en el móvil o prefiera escuchar tendrá que cambiar de título o esperar otra edición, porque no hay Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con una recomendación desde los 12 años, este tomo presenta una comedia sentimental ambientada entre estudiantes de instituto. El humor y los intereses románticos acompañan las actividades del grupo durante el verano. La premisa se centra en la convivencia adolescente y en los proyectos relacionados con la voz.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El club de radioaficionados traslada sus encuentros a un entorno playero durante las vacaciones escolares. Las aspiraciones de cuatro jóvenes vinculadas al trabajo con la voz conviven con las relaciones personales del grupo. El contraste entre sus personalidades y la disciplina del protagonista masculino sostiene la comedia romántica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Sintonía del corazón a medianoche, 8, también de Masakuni Igarashi, este sexto volumen va antes en la serie y conviene leerlo primero para seguir el hilo. Frente a Sintonía del corazón a medianoche, 9, del mismo autor, la diferencia está en el punto de la historia y en el club de radioaficionados que aparece en ese volumen posterior.",
+      "texto": "Sintonía del corazón a medianoche, 7 continúa directamente las actividades estivales del mismo grupo, sin cambiar de protagonistas ni de escenario. Sintonía del corazón a medianoche, 9 desplaza parte del interés hacia la lectura teatral. El sexto tomo pertenece a la etapa de convivencia veraniega de la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791043309656",
+        "isbn-9791043306891",
         "isbn-9791043309663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d10d50ec45c0826a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c54651f5b2ba77ca",
+  "origen": "copilot-web"
 }

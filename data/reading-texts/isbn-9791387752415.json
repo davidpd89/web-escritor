@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados al terror clásico que buscan una lectura extensa de H. P. Lovecraft tienen en Los mitos de Cthulhu (Panorama) un volumen de 576 páginas. Editorial Alma lo incorpora a su catálogo de clásicos del género.",
+      "texto": "El lector recomendado quiere los relatos centrales del horror cósmico en un solo tomo de 576 páginas. Incluye, entre otros, el relato de Cthulhu, el de Dunwich, el de Innsmouth y El que susurra en la oscuridad, piezas fundamentales del ciclo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fuerzas ancestrales, entidades primigenias y conocimientos prohibidos hacen descubrir tarde la insignificancia humana frente a un universo inmenso e indiferente. Dioses dormidos, cultos secretos, ciudades olvidadas y el Necronomicón pueblan el ciclo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cuentos de Terror / Horror Stories reúne cuentos y novelas breves de terror sobrenatural, mientras que Los mitos de Cthulhu (Panorama) se presenta bajo la denominación de los mitos. Ambos volúmenes pertenecen a la narrativa de terror de H. P. Lovecraft.",
+      "modulo": "esta_edicion",
+      "texto": "Colección Panorama en tapa dura, con prólogo de S. T. Joshi y nueva traducción de Jesús Cañadas. Añade ilustración de John Coulthart, así que se distingue por aparato crítico y presentación, no solo por reunir relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "otros_papeles",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Terror antologa cuentos y novelas breves inquietantes del maestro del terror sobrenatural. Los mitos de Cthulhu acota a un ciclo concreto, con Dunwich e Innsmouth y prólogo de S. T. Joshi.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786073878524"
@@ -28,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a2e99f63718a26",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c474b03b59c62ce8",
+  "origen": "meta-web"
 }

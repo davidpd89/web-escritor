@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una clara llamada (SENSIBLES A LAS LETRAS), de Upton Sinclair, se sitúa entre la novela histórica y el misterio. Su extensión de 764 páginas corresponde a una narración larga, publicada por Hoja de Lata dentro de la colección SENSIBLES A LAS LETRAS.",
+      "texto": "Interesa a lectores de novela histórica que siguen a Lanny Budd en su novena entrega. Upton Sinclair lo envía en julio de 1943 como agente secreto 103 de Roosevelt, desde Ostia hacia Roma antes del desembarco en Sicilia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Una clara llamada (SENSIBLES A LAS LETRAS) puede adquirirse en tapa blanda o Kindle. La edición impresa de Hoja de Lata tiene 764 páginas en castellano y lleva el ISBN 9791387554521; Kindle constituye la alternativa digital de la obra de Upton Sinclair.",
+      "modulo": "encaje_documentado",
+      "texto": "Italia está harta del Duce, cuya caída prepara el rey, mientras Hitler se desmorona entre frente ruso y avance aliado hacia Normandía. Lanny conoce a Eva Braun y Himmler y visita el Führerbunker bajo la Cancillería.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Secreto nazi / Nazi Secret pregunta quién financió el ascenso de Hitler, en clave de investigación. Hierro y oro (Histórica), de Yeyo Balbás, se sitúa en octubre de 1529, muy lejos de Roma en 1943.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388504334",
+        "isbn-9786073873406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2862a698adcbb8cd",
-  "origen": "copilot-web"
+  "fuente_hash": "c52782bee2d055d6",
+  "origen": "meta-web"
 }

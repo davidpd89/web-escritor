@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de novela histórica interesados en la figura del escritor como personaje literario. Su planteamiento de retrato personal encaja menos con quienes buscan principalmente aventuras históricas o un manual sobre el oficio de escribir.",
+      "texto": "Amantes de novela biográfica literaria tienen 472 páginas de Colm Tóibín sobre Henry James. Londres tras fracaso teatral, Venecia y casa de campo en Rye muestran miedos y búsqueda de palabra adecuada.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Retrato interior de escritor nacido en Estados Unidos que hizo suya Europa. Dudas ante felicidad y obsesión por escritura limpia y honda sustituyen a biografía de fechas y obras.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 472 páginas en un formato pensado para facilitar el transporte. Kindle permite prescindir del volumen físico y modificar el tamaño de letra durante sesiones prolongadas de lectura.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Mago. La historia de Thomas Mann (Contemporánea | Narrativa) comparte autor y el interés por convertir la figura del escritor en materia narrativa. En cambio, Un largo invierno, también de Colm Tóibín, sitúa el conflicto en el ámbito familiar mediante la desaparición de una madre, alejándose del retrato de una figura literaria.",
+      "texto": "El Mago. La historia de Thomas Mann retrata siglo XX a través de otro novelista europeo. The Master se queda con Henry James entre recepciones aburridas, laguna veneciana y estudio en Rye.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395090",
-        "isbn-9788426434456"
+        "isbn-9788466395090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d405714a461a56b0",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "51ef18cad0f10092",
+  "origen": "meta-web"
 }

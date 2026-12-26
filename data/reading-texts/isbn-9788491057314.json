@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen y castigo: Ediciones icónicas interesa a quienes buscan una novela clásica con componentes de misterio dentro de la literatura mundial. Las 720 páginas del volumen de Penguin Clásicos sitúan la lectura entre las propuestas de largo recorrido de Fiódor M. Dostoievski.",
+      "texto": "Raskólnikov interesa a lectores de novelas psicológicas que plantean dilemas morales sin ofrecer respuestas sencillas. El estudiante intenta justificar un asesinato mediante una teoría sobre el bien colectivo, pero su conciencia termina enfrentándose a sus propios argumentos. La extensión permite seguir ese conflicto con detenimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "genero_amazon",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Crimen y castigo: Ediciones icónicas y Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento) ofrecen dos acercamientos a la narrativa de Fiódor M. Dostoievski. El primero incorpora elementos de misterio, mientras que el segundo presenta una novela de orientación filosófica acompañada de ilustraciones.",
+      "modulo": "encaje_documentado",
+      "texto": "El asesinato de una prestamista desencadena una crisis que ocupa el centro de Crimen y castigo. Dostoievski examina la distancia entre las ideas de Raskólnikov y su capacidad para soportar las consecuencias de llevarlas a la práctica. La tensión procede tanto del delito como del deterioro psicológico de quien lo ha cometido.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Rafael Cansinos Assens firma la traducción, revisada y actualizada para esta publicación de Penguin Clásicos. El volumen incorpora una introducción de David McDuff, traductor y especialista en Dostoievski. Estos materiales permiten abordar la novela con una contextualización crítica y un texto castellano sometido a revisión.",
+      "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El idiota comparte con Crimen y castigo el interés por personajes sometidos a conflictos morales, aunque allí predominan la ingenuidad y las relaciones marcadas por el dinero y la manipulación. En Crimen y castigo, el conflicto nace de una decisión criminal y se desarrolla mediante la culpa. El estuche Dostoievski permite leer ambas junto a Memorias del subsuelo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491058182",
+        "isbn-9788491058175",
         "isbn-9788430628742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2755bd426a097df",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "139fe0cd19ba05c8",
+  "origen": "copilot-web"
 }

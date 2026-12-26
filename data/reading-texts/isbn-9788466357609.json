@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance ambientado en un contexto histórico define la orientación de Inés del alma mía (Best Seller | Ficción), de Isabel Allende, para lectores adultos. Amazon la sitúa en novela romántica histórica y Penguin Bolsillo la incluye tanto en romance como en novela histórica. La combinación coloca las relaciones sentimentales dentro de una narración vinculada al pasado.",
+      "texto": "La conquista de América desde una perspectiva femenina atraerá a lectores de novelas históricas con una dimensión sentimental. Inés Suárez, una costurera extremeña, desafía las restricciones impuestas a las mujeres del siglo XVI al emprender una nueva vida al otro lado del Atlántico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de un marido desaparecido desemboca en una relación amorosa con Pedro de Valdivia y en la participación de Inés en la conquista de Chile. La narración contrapone las aspiraciones personales de su protagonista con la crueldad y los peligros del proceso conquistador.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hija de la fortuna (Best Seller | Ficción) comparte con Inés del alma mía (Best Seller | Ficción) la autoría de Isabel Allende y su vinculación editorial con la novela histórica. Inés del alma mía aparece específicamente clasificada como romance histórico, mientras que Hija de la fortuna se presenta como ficción de la misma autora. La distinción principal está en el peso explícito del componente romántico en la clasificación de Inés del alma mía.",
+      "texto": "Hija de la fortuna ofrece otro recorrido narrativo de Isabel Allende vinculado a la historia familiar latinoamericana. Mientras aquella novela pertenece a un ciclo que abarca varias generaciones, Inés del alma mía concentra su argumento en una mujer involucrada en la conquista del siglo XVI.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466360685"
@@ -29,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62cb7ac20219d7e6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1203ac4162678a3c",
+  "origen": "chatgpt-web"
 }

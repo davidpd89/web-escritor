@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mauricio Wiesenthal firma El maestro de amor: 402, narrativa contemporánea de 336 páginas en Editorial Acantilado. El título pone el amor y la figura del maestro en el centro de la propuesta narrativa.",
+      "texto": "Quienes disfrutan de las leyendas filosóficas encontrarán en Chandala un protagonista cuya búsqueda trasciende lo material. Su elección de la pobreza, la medicina y la enseñanza infantil permite explorar distintas formas de entender el propósito de la existencia.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El maestro de amor: 402, de Mauricio Wiesenthal, ocupa 336 páginas en tapa blanda de Editorial Acantilado. Esa edición en castellano, numerada 402, es la que recogen los formatos disponibles, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Una India imaginaria, desligada de una época histórica concreta, sirve de escenario para un recorrido iniciático. La musicalidad de la prosa y los significados simbólicos de las palabras tienen tanto peso en la experiencia de lectura como los acontecimientos narrados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pinacoteca soñada comparte con El maestro de amor la construcción de un espacio imaginario para desarrollar una reflexión intelectual. Rafael Argullol organiza su recorrido mediante columnas dedicadas al arte y la estética, mientras Mauricio Wiesenthal recurre a una leyenda de carácter filosófico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387964740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78716acae78d5049",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b835012b8f39b371",
+  "origen": "chatgpt-web"
 }

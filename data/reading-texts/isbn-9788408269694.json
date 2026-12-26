@@ -4,40 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 dentro de Minecraft. Pequeño diario de un aldeano pringao 2: Narrativa, de Cube Kid. Mantiene 96 páginas y suma humor a las aventuras.",
+      "texto": "El segundo libro de Pánfilo continúa sus aventuras en Minecraft y está pensado para lectores infantiles. Blurp y Crujemonstruos siguen acompañándolo, pero la aparición de una guerrera cambia el rumbo de la expedición. El portal al Nether introduce una dimensión peligrosa y prepara el futuro combate contra el Enderdragón.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "96 páginas en tapa blanda es la opción impresa de Planeta Junior. También consta Kindle para este volumen en castellano.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Pequeño diario de un aldeano pringao 1: Narrativa es el paso anterior en la misma serie pequeña. Este volumen, identificado por el título como el n.º 2, conserva a Cube Kid y las 96 páginas.",
+      "texto": "Minecraft. Pequeño diario de un aldeano pringao 1 presenta las aspiraciones guerreras de Pánfilo y sus primeros encuentros con criaturas hostiles. En esta continuación, la aventura incorpora a Blurp, Crujemonstruos y una guerrera que abre el camino al Nether. Minecraft. Pequeño diario de un aldeano pringao 3 prosigue esa preparación con la búsqueda del End.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408275725",
         "isbn-9788408269687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdfa99090547b9d2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "122fde9407f71c8d",
+  "origen": "copilot-web"
 }

@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las sagas familiares son el principal referente de lectura de La casa de los espíritus (edición serie) (Best Seller | Ficción), de Isabel Allende. Esta presentación se dirige a adultos interesados en la ficción contemporánea centrada en la vida familiar, dentro de una edición vinculada a la serie y publicada por Penguin Bolsillo.",
+      "texto": "Quienes disfrutan del realismo mágico integrado en la historia familiar encontrarán ese equilibrio en la vida de los Trueba. Las facultades sobrenaturales de Clara del Valle conviven con problemas sentimentales, diferencias sociales y acontecimientos políticos que afectan a sus descendientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La gran casa de la esquina funciona como espacio de encuentro entre recuerdos, secretos familiares y manifestaciones sobrenaturales. Las sucesivas generaciones permiten observar cómo las relaciones privadas se transforman bajo la presión de los conflictos colectivos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche La casa de los espíritus | Mi nombre es Emilia del Valle (Best Seller | Ficción) comparte con La casa de los espíritus (edición serie) (Best Seller | Ficción) una novela de Isabel Allende. La edición serie presenta La casa de los espíritus como volumen individual de 456 páginas, mientras que el estuche reúne esa obra con Mi nombre es Emilia del Valle. La diferencia principal está en adquirir una sola novela o ambas juntas.",
+      "texto": "Hija de la fortuna y Mi nombre es Emilia del Valle amplían el recorrido por el mismo universo familiar. Las tres novelas están vinculadas a una historia generacional que supera el siglo de extensión, por lo que permiten continuar explorando distintas ramas de ese mundo narrativo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381161"
+        "isbn-9788466360685",
+        "isbn-9788466393706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfc38c326e1bacdc",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "310e3a29a37c384b",
+  "origen": "chatgpt-web"
 }

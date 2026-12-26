@@ -4,48 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de cartón en castellano para primeras lecturas sobre un perrito en entorno urbano. No encaja con quien quiere una historia larga, porque Susaeta - Perrito en la ciudad (Sobre ruedas) tiene 16 páginas y formato de manipulación.",
+      "texto": "Un coche de juguete y una carretera desplegable convierten este libro en un escenario urbano para niños pequeños. La propuesta combina la lectura con el desplazamiento físico del vehículo por la ciudad. Sus páginas de cartón se extienden para formar el recorrido, de modo que el juego continúa fuera de la disposición habitual de un libro.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se utiliza haciendo rodar y moviendo: el subtítulo Sobre ruedas indica mecanismo móvil para acompañar a Perrito en la ciudad. El libro de cartón de 16 páginas de Susaeta Ediciones permite empujar el elemento y seguir el recorrido con el dedo.",
-      "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura en edición de libro de cartón. Sus 16 páginas en tapa dura soportan mejor la manipulación con ruedas y el uso repetido por manos pequeñas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con A rodar, de Susaeta Ediciones, que propone accionar interruptores para iluminar la acción, este mantiene la idea de movimiento pero centrada en Perrito en la ciudad. Frente a A dormir (Abrazalibro), de Susaeta Ediciones, cambia el momento de ir a dormir por el paseo urbano.",
+      "modulo": "como_se_utiliza",
+      "texto": "El libro se despliega para formar la carretera que atraviesa la ciudad. Después se coloca el coche de juguete sobre el recorrido y se mueve siguiendo el trazado. El niño puede alternar la observación de las páginas con el desplazamiento del vehículo por el escenario extendido.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Conejito en la granja utiliza también un escenario desplegable y un vehículo de juguete, pero sustituye la ciudad y el coche por una granja y un tractor. Susaeta - Perrito en la ciudad mantiene el juego de desplazamiento sobre una carretera urbana. En la granja de Pepito incorpora otro tipo de interacción, con solapas, piezas precortadas y un tractor emergente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370340629",
-        "isbn-9791370344283"
+        "isbn-9791370341756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c76e20c49eb0ce8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d8a00ab7a48a2523",
+  "origen": "copilot-web"
 }

@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Divergente 2 - Insurgente (Best Seller | Ficción) encaja con lectores juveniles interesados en la ciencia ficción con componentes románticos. El título lo identifica como el n.º 2, por lo que encaja menos con quienes prefieren comenzar una saga desde su primera entrega.",
+      "texto": "Segundo volumen para lectores que terminaron Divergente y siguen la iniciación de Tris ya convertida en problema. Los disturbios entre facciones empujan la historia hacia la guerra en 464 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Sacrificio, pérdida, carga y batalla encadenan el tono de esta entrega de disturbios e ideologías enfrentadas. La edad recomendada es a partir de 14 años.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El día de iniciación debía celebrar la facción elegida y termina en conflicto abierto. Líderes en tiempos de guerra y secretos que afloran suben las consecuencias de cada decisión.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo contiene 464 páginas encuadernadas en tapa blanda. Su presentación favorece el transporte durante los desplazamientos y permite incorporar el volumen a una colección física de la saga.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte saga y autoría con Divergente 1 - Divergente (Best Seller | Ficción) y Divergente 3 - Leal (Best Seller | Ficción). La numeración de los títulos distingue el orden de lectura: el primero precede a Insurgente y el tercero ocupa la posición posterior.",
+      "texto": "Divergente 3 - Leal lleva a Tris más allá de los límites conocidos tras la fractura de las facciones. Divergente 2 - Insurgente se queda en cambio en la escalada interna, con disturbios y guerra entre ideologías.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791388147951",
         "isbn-9791388147999",
-        "isbn-9791388147920",
-        "isbn-9791388147937",
-        "isbn-9788427257757",
-        "isbn-9791388147951"
+        "isbn-9791388147920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ef336d37ccaac6d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "003ee1d71a76dbff",
+  "origen": "meta-web"
 }

@@ -4,30 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ledicia Costas abre Zodiakids con El poder de las estrellas, una aventura infantil de 160 páginas ilustrada por Guille Rancel. El humor y la ciencia, naturaleza y cómo funciona marcan el tono de este primer volumen.",
+      "texto": "Desde los 9 años, Zodiakids interesa a lectores de fantasía con humor, criaturas mágicas y protagonistas infantiles. El primer volumen presenta a Estela, una niña de diez años vinculada al Ofiuco, un signo perdido del zodiaco. Su serpiente mágica desobediente introduce dificultades en una misión colectiva para proteger las estrellas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "El poder de las estrellas inaugura Zodiakids en una edición de tapa dura con ilustraciones de Guille Rancel. El volumen reúne 160 páginas y presenta el universo mágico creado por Ledicia Costas. Los dibujos acompañan la historia de Estela, su serpiente zodiacal y los niños elegidos para defender las estrellas.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El poder de las estrellas está recomendado desde los 9 años y combina 160 páginas con ilustraciones de Guille Rancel. La edición en tapa dura presenta una aventura de magia zodiacal narrada por Estela, que acaba de cumplir diez años. Es el primer libro de una serie de tres, con una misión que enfrenta a los Zodiakids con el Rey de la Oscuridad.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Zodiakids 2. La luna de sangre continúa la serie de Ledicia Costas y Guille Rancel tras este arranque con las estrellas. Brujas y dragones 2: La bruja mala del oeste mantiene a Ledicia Costas, aunque traslada el conflicto a Trisol con ilustraciones de Luis Miguel Pérez.",
+      "texto": "Zodiakids 2 continúa las aventuras mágicas iniciadas en El poder de las estrellas, pero introduce un eclipse lunar y una amenaza contra la Tierra. Zodiakids 3 prolonga el mismo universo de criaturas y secretos cósmicos. El primer volumen explica el origen de los poderes de Estela y su relación con el Ofiuco, un signo perdido del zodiaco.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788408324591",
-        "isbn-9791387501877"
+        "isbn-9788408331162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c3d990cec7a0f97",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8c72809507c75653",
+  "origen": "copilot-web"
 }

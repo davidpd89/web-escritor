@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que quieran empezar la serie Game Changers con Cambiar el juego (Game Changers 1): Game Changer (Lo más visto), de Rachel Reid. Quien busque una historia autoconclusiva sin continuidad de serie puede preferir otro título.",
+      "texto": "El inicio de Game Changers interesa a quienes disfrutan del romance deportivo entre hombres con conflictos de identidad. La historia combina la intimidad sexual de una pareja adulta con las dificultades de mantener una relación bajo la presión del hockey profesional.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Montena, sin otras opciones entre los formatos disponibles. Sus 432 páginas suponen un volumen de grosor medio, que se lee en varias sesiones y se guarda sin ocupar tanto como una edición en tapa dura. Al ser el primer volumen de Game Changers, conviene empezar por esta edición si se quiere seguir la serie en orden.",
+      "modulo": "encaje_documentado",
+      "texto": "La diferencia entre la vida pública de Scott Hunter y su relación privada con Kip Grady sostiene el conflicto romántico. La cercanía de los playoffs aumenta la tensión entre las aspiraciones profesionales del deportista y las necesidades afectivas de su pareja.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El precio a pagar y Un Mismo Objetivo comparten con Cambiar el juego el entorno sentimental del hockey profesional. Esta primera entrega desarrolla específicamente las dificultades de un capitán para reconocer en público la relación que mantiene fuera de la pista.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387972578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09b74b27f3798a42",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "02c5f0e36fd47961",
+  "origen": "chatgpt-web"
 }

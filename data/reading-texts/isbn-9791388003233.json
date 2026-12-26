@@ -4,35 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Best seller. La cara oculta de la Luna (Novela gráfica), de Joan Mundet, encaja con quien busca cómic y novela gráfica de misterio en una lectura corta. Sus 72 páginas en tapa dura concentran la trama sin desarrollo propio de novela extensa; quien quiera prosa larga no lo encontrará aquí.",
+      "texto": "Amantes de metaliteratura en cómic tienen novela gráfica de 72 páginas en tapa dura. Escritor de éxito ve su ficción reflejar y quizá alterar realidad familiar mientras su hija lee.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Best seller. La cara oculta de la Luna (Novela gráfica) se presenta con 72 páginas y edición de Cartem Cómics. La cubierta rígida aguanta mejor la relectura y el préstamo y funciona como objeto de regalo visible en estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Novela gráfica de 72 páginas donde la última ficción de un escritor de éxito empieza a reflejar su vida familiar. La lectura de su hija entrelaza ambas historias y convierte obsesión, trauma y secretos en thriller psicológico con drama familiar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y formato con Bob & Janis, de Joan Mundet: Bob & Janis, de Joan Mundet., por lo que mantiene la mano de Joan Mundet en cómic y novela gráfica. Best seller. La cara oculta de la Luna (Novela gráfica) se diferencia por su inclusión en misterio y por sus 72 páginas en tapa dura, frente al enfoque distinto del otro título del mismo autor.",
+      "texto": "Bob & Janis viaja a finales de años 60, concierto y Formentera hippie con diario recuperado. Best seller. La cara oculta de la Luna encierra espejo entre autor, hija lectora y secreto familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388003356"
@@ -41,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fd7f82a0452422f",
+  "encargo": 2,
+  "fuente_hash": "1cf6858eb5ab589e",
   "origen": "meta-web"
 }

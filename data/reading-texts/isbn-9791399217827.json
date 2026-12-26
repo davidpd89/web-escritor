@@ -4,47 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía es la clasificación de Vuelo Del Lugano, de Fernando Sarria, publicado por Olifante. Ediciones de Poesia. Sus 94 páginas en castellano forman un poemario breve en torno a la imagen del lugano.",
+      "texto": "Amantes de poesía breve con aves como símbolo seguirán el cambio del mirlo habitual por el lúgano. Fernando Sarria lo convierte en metáfora de vida y afirmación en el paisaje, con prólogo de Joaquín Sánchez Vallés.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "94 páginas en tapa blanda (Bunko) componen Vuelo Del Lugano, de Fernando Sarria. Olifante. Ediciones de Poesia lo publica en castellano como libro de poesía, con publicación editorial el 2026-09-09. Esa tapa blanda (Bunko) es el único formato, con ISBN 9791399217827.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Almendro Amargo, de Ángel Guinda, comparte vecindad poética con Vuelo Del Lugano. La diferencia está en la imagen del título: almendro frente a lugano, y en la firma de Fernando Sarria.",
+      "texto": "Almendro Amargo, de Ángel Guinda, aparece en el catálogo sin descripción de su contenido. Vuelo del Lugano sí documenta su eje: el lúgano como metáfora vital frente al mirlo habitual de Fernando Sarria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399002584"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
-  "fuente_hash": "267a4a8a58b8563d",
+  "encargo": 2,
+  "fuente_hash": "cb3a7c3e8d26c6db",
   "origen": "meta-web"
 }

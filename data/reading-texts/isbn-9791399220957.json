@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vasileios Papatheocharis coloca la Navidad en el centro de Los siete ecos de la Navidad: 1 (Si), una obra de 524 páginas. El título lo identifica como el n.º 1 de Si, dato clave antes de empezar por este volumen y no por otro posterior.",
+      "texto": "Diciembre de 1989 vuelve para Jack Fincher en una novela de fantasía navideña y familia perdida. Nueve fotografías y siete días lo devuelven a Plattsmouth, donde los rostros conocidos no saben lo que él recuerda.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Mágica Narrativa edita Los siete ecos de la Navidad: 1 (Si) en tapa blanda y también en Kindle. Con 524 páginas, la diferencia práctica está entre el volumen impreso de Vasileios Papatheocharis y su versión digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada momento familiar parece ligeramente distinto de como Jack lo guardaba, y cada respuesta abre otra duda. Nostalgia, miedo, humor y pérdida sostienen la pregunta de si debe cambiar lo sucedido o cambiar él.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ilustraciones interiores acompañan una edición especial de 524 páginas en tapa blanda, también en Kindle. La extensión da espacio a los siete días en Plattsmouth y a las nueve fotografías que ponen en marcha el regreso.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De ciconias y orioles parte de cigüeñas que oscurecen el cielo de Cóndido cada 3 de febrero. Los siete ecos de la Navidad usa en cambio fotografías familiares para volver a diciembre de 1989 y revisar recuerdos que no coinciden.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399233445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00611b0440f439ad",
+  "encargo": 2,
+  "fuente_hash": "279710d827336428",
   "origen": "meta-web"
 }

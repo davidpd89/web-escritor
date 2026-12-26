@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan de las historias románticas contemporáneas narradas mediante viñetas. El título lo identifica como el n.º 24 de una colección numerada hasta el 30, de modo que encaja especialmente con seguidores de la serie y menos con quienes buscan una primera toma de contacto con ella.",
+      "texto": "Desde los 12 años, el volumen 24 de Llegando a ti interesa a lectores que siguen el último curso escolar de Sawako. El festival del instituto reúne a sus compañeros un año después de una confesión sentimental importante. La participación de Sawako en las actividades de clase y las sorpresas del encuentro marcan una etapa de despedida.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo",
-        "categorias",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Llegando a ti está recomendado desde los 12 años y presenta en este volumen una celebración escolar marcada por recuerdos sentimentales. Sawako participa activamente en el último festival de su etapa estudiantil, un año después de una confesión. El contenido se centra en relaciones personales y emociones vinculadas al final del instituto.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 176 páginas en tapa blanda ofrecen una edición física en castellano para continuar la colección de manga de Karuho Shiina. La extensión del volumen facilita alternar su lectura con otras entregas y permite conservarlo en una biblioteca organizada por orden de numeración.",
+      "modulo": "encaje_documentado",
+      "texto": "El último festival escolar reúne a Sawako y sus compañeros cuando ha transcurrido un año desde una confesión que cambió sus relaciones. Sawako asume responsabilidades dentro de su clase y participa en una celebración llena de acontecimientos inesperados. La historia utiliza esa actividad colectiva para señalar el cierre progresivo de una etapa compartida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Llegando a ti nº 25/30 y Llegando a ti nº 26 pertenecen a la misma colección romántica de Karuho Shiina. Esos volúmenes posteriores abordan los sentimientos de Sawako y las decisiones relacionadas con su futuro académico, mientras que el presente título corresponde a una entrega anterior.",
+      "texto": "Llegando a ti nº 25 continúa la historia con dudas sobre la universidad y la evolución de las relaciones sentimentales. Llegando a ti nº 26 desarrolla después una discusión entre Sawako y Kazehaya sobre sus planes tras graduarse. El volumen 24 permanece en el entorno escolar y concentra la atención en el último festival compartido por los protagonistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388101670",
         "isbn-9791388103735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24812081dff791e8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "41beb42885cb8b82",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la saga Divergente y quiere la historia de Cuatro dentro del universo de ciencia ficción y romance que indica la editorial. No encaja con quien busca una novela autoconclusiva fuera de la serie o sin el marco juvenil.",
+      "texto": "Seguidores de la trilogía que quieren la mirada de Tobias tienen aquí su spin-off en 256 páginas. Cuatro historias y tres escenas más revisitan momentos conocidos desde su perspectiva.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Amor, sacrificio y peligro vuelven desde Tobias, con su pasado como carga de fondo. La edad recomendada se mantiene a partir de 14 años, igual que en la trilogía.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La transferencia, El iniciado, El hijo y El traidor ordenan el recorrido de Tobias por la saga. No avanza la trama principal: cambia el punto de vista sobre elecciones ya conocidas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se llevan en la mochila y se prestan con facilidad. En Kindle, el mismo texto de Veronica Roth queda disponible en el móvil para leer entre trayectos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Divergente 1 - Divergente (Best Seller | Ficción), del mismo autora, que abre la saga, este volumen amplía a un personaje concreto. Frente a Divergente 2 - Insurgente (Best Seller | Ficción), que continúa la trama principal, Cuatro funciona como complemento y no como avance cronológico.",
+      "texto": "Divergente 1 - Divergente cuenta el arranque desde Beatrice y su elección de facción. Divergente - Cuatro desplaza en cambio el foco a Tobias, en historias breves y escenas añadidas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388147999",
-        "isbn-9791388147937",
-        "isbn-9788427257757",
-        "isbn-9791388147944"
+        "isbn-9791388147937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0db8e4777420cfd",
+  "encargo": 2,
+  "fuente_hash": "08372c827e225a63",
   "origen": "meta-web"
 }

@@ -1,49 +1,54 @@
 {
   "id": "isbn-9791387884208",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Puaj! (Infantil), escrito por Julie Massy, se dirige a lectores de Infantil y juvenil que buscan una lectura breve de 42 páginas. La ficha lo registra en castellano bajo el sello Tramuntana Editorial, con publicación fechada el 2026-10-19 y ISBN 9791387884208.",
+      "texto": "Desde los 2 años, ¡Puaj! propone un juego de anticipación con pequeños desastres cotidianos. Julie Massy utiliza un charco, un plátano demasiado maduro y la arena del gato para provocar situaciones cómicas. El paso de página devuelve las cosas a su sitio y permite repetir el juego con cada nueva ocurrencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato registrado para ¡Puaj! (Infantil), presentado como libro de cartón. Sus 42 páginas salen bajo Tramuntana Editorial.",
+      "modulo": "como_se_utiliza",
+      "texto": "El charco de barro y los demás objetos de ¡Puaj! permiten preguntar al niño qué ocurrirá antes de pasar la página. Cada situación plantea una acción disparatada y después muestra cómo desaparece el desorden. La lectura compartida puede apoyarse en la repetición, las exclamaciones y la anticipación de las consecuencias.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "edicion",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 2 años, las 42 páginas de ¡Puaj! permiten compartir una lectura basada en acciones sencillas y consecuencias visibles. El formato cuadrado de 14 × 14 cm y la tapa dura facilitan su manejo durante la lectura acompañada. Las ilustraciones de Mathilde Filippi forman parte de una propuesta centrada en el humor visual.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre las obras próximas, A dormir (Abrazalibro), de Susaeta Ediciones comparte la brevedad de la lectura inicial, aunque ¡Puaj! (Infantil) reúne 42 páginas con firma de Julie Massy. A diferencia de Agua (Todo lo que me rodea), de Cécile Roumiguière, su título se apoya en una interjección de rechazo antes que en un elemento natural.",
+      "texto": "Susaeta - Un camión de bomberos por dentro y ¡Puaj! parten de la curiosidad infantil, aunque la desarrollan de maneras diferentes. El primero invita a conocer el interior de un vehículo, mientras que Julie Massy juega con las consecuencias cómicas de manipular objetos cotidianos. En ¡Puaj!, la sorpresa aparece al pasar la página y comprobar cómo se resuelve cada desastre.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370340629",
-        "isbn-9791399153347"
+        "isbn-9791370340162",
+        "isbn-9791370340155",
+        "isbn-9791370340186",
+        "isbn-9791370340179"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca6e0888cbac0914",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "bcb23a35839b1499",
+  "origen": "copilot-web"
 }

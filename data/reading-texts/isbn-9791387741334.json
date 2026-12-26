@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles que disfrutan de los misterios relacionados con leyendas y criaturas sobrenaturales. La presencia de vampiros introduce una temática fantástica que puede resultar menos adecuada para quienes prefieren historias cotidianas sin elementos sobrenaturales.",
+      "texto": "A partir de 7 años, el tercer Cazamisterios de leyendas convierte al lector en ayudante de los detectives. Ulises, Nora y Bruno investigan una denuncia de secuestro relacionada con un supuesto vampiro de Transilvania. Cada capítulo termina con un enigma que debe resolverse para continuar, de modo que la participación del niño forma parte del desarrollo de la historia.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 128 páginas de narrativa infantil. La rigidez de la cubierta ayuda a proteger el ejemplar durante el uso frecuente, tanto en lecturas autónomas como compartidas, y facilita su conservación junto a otros volúmenes de la colección.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 128 páginas de Los vampiros de Transilvania combinan capítulos breves, dibujos a color y viñetas de cómic ilustradas por Damián Zain. Desde los 7 años, los lectores pueden avanzar por una investigación independiente y detenerse al final de cada capítulo para resolver una prueba. El formato alterna narración y pequeños desafíos de deducción relacionados con la leyenda vampírica.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cazamisterios 11 - El caso de la fiesta de disfraces (Jóvenes lectores) y Los cazamisterios 12 - El caso de la misión en la Luna comparten autora y temática detectivesca con esta obra de Patricia García-Rojo. Frente a los casos vinculados a una celebración o una misión espacial, Cazamisterios de leyendas 3 - Los vampiros de Transilvania (Jóvenes lectores) centra su propuesta en las leyendas sobrenaturales.",
+      "texto": "Los cazamisterios 11 comparte los protagonistas y la investigación de sucesos extraños, pero plantea el robo de un disfraz durante Halloween. Los cazamisterios 12 conserva la fórmula detectivesca y traslada el caso a una misión en la Luna. Los vampiros de Transilvania se diferencia por utilizar una leyenda sobrenatural como punto de partida e incluir enigmas que el lector debe resolver.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387949617",
@@ -39,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f01f736f4145114",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "155925f7b989ee00",
+  "origen": "copilot-web"
 }

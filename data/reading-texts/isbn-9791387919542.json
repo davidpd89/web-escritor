@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles aficionados al manga shonen que ya siguen colecciones de varios volúmenes. El título lo identifica como el n.º 40/45, una numeración avanzada que encaja menos con quienes buscan comenzar la lectura desde el principio.",
+      "texto": "Interesa a lectores juveniles de Haikyû!! que entran en la recta final con el tomo 40 de 45 y 14 años como edad recomendada. Kamomedai va a por Azumane, atormentado por regalar puntos al rival, en 184 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 184 páginas de manga en castellano. El formato físico permite apreciar las viñetas sobre papel, consultar páginas anteriores durante la lectura e incorporar el volumen a una colección ordenada por numeración.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 14 años como edad recomendada, lo delicado es la culpa deportiva de Azumane ante los bloqueos de Hirugami. La presión se cuenta en puntos y escapatorias, sin otros contenidos señalados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hirugami vence la enorme presión sin apenas alterarse mientras Azumane, incapaz de encontrar escapatoria, carga con la culpa. En un partido que va y viene, silenciosamente despierta el arma principal del Karasuno.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Haikyû!! nº 41/45 (Manga Shonen) comparte autoría y colección con este volumen, aunque presenta una numeración posterior. El arte de Haikyû!! ofrece una alternativa para los lectores interesados en el trabajo gráfico de Haruichi Furudate, pues reúne ilustraciones del manga en lugar de presentarse como una entrega narrativa numerada.",
+      "texto": "Haikyû!! nº 41/45 se anuncia cerca del final, con el último set decisivo del segundo partido. El tomo 40 prepara ese choque desde la culpa por los puntos regalados y los bloqueos que no se atraviesan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388100369",
-        "isbn-9788411617765"
+        "isbn-9791388100369"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65991ba59eb6d367",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c3860ef57f5f1879",
+  "origen": "meta-web"
 }

@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pertenece al ámbito de las publicaciones infantiles relacionadas con el arte y el diseño. Sus 48 páginas encajan con quienes buscan una lectura de extensión reducida, frente a quienes prefieren obras extensas dirigidas a adultos.",
+      "texto": "De 5 a 8 años, interesa a niños que empiezan a soñar con bailar y aún no conocen grandes escenarios. Isaac Hernández, bailarín principal, sitúa su comienzo en el patio de su casa y lo cuenta como perseverancia.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 48 páginas de esta edición en tapa blanda permiten manejar un ejemplar de extensión reducida. El formato físico facilita su uso tanto en sesiones de lectura individual como en momentos de lectura compartida.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 5 a 8 años encaja con 48 páginas sobre sueños, perseverancia y creer en ellos. El patio funciona como lugar de comienzo que cada lector puede buscar en su propia casa.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "J. A. Bayona: el niño que quería volar comparte infancia, imaginación y perseverancia, pero hacia el cine como refugio. Freddie Mercury cambia patio y danza por Farrokh Bulsara y la banda Queen.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412992397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3faf88f326509faa",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c73deeafab72b98b",
+  "origen": "meta-web"
 }

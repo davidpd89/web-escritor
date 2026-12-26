@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kasumi Yasuda coloca Fool night, vol. 10 justo antes del vol 11, en plena continuidad de Fool night. Quien viene siguiendo la serie desde entregas anteriores encuentra aquí el paso previo a ese siguiente volumen.",
+      "texto": "La décima entrega encaja con seguidores de la ciencia ficción distópica interesados en los dilemas de la transformación corporal. Tôshirô dispone de un tiempo limitado antes de completar su conversión en planta, mientras la aparición de un asesino con capacidades semejantes altera sus perspectivas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El 29 de septiembre de 2026 Milky Way Ediciones publica Fool night, vol. 10 en tapa blanda de 192 páginas. Kasumi Yasuda no aparece en Kindle ni audiolibro entre los formatos disponibles; el ISBN 9791388495021 señala esta edición en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La florificación vincula la precariedad económica con la renuncia progresiva a la condición humana. En este volumen, el encuentro de Tôshirô con IVY se combina con la investigación de Yomiko sobre el responsable de su transformación, introduciendo un misterio relacionado con el funcionamiento de esa técnica.",
       "evidencias": [
-        "fecha_publicacion",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosmos 05 comparte el interés por personajes cuyas capacidades extraordinarias modifican su relación con los demás. Kaede Mizumori puede detectar las mentiras, mientras que Fool night sitúa los poderes de Tôshirô dentro de una transformación biológica irreversible que condiciona su futuro y su supervivencia.",
+      "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2d53a8a62579819",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aef86a513da65354",
+  "origen": "chatgpt-web"
 }

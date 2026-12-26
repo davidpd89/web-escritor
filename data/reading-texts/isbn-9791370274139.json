@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "COM_A_3001_02, dentro de COM_C_002_3B, se dedica a la grabación de datos y textos. Beatriz Coronado García desarrolla el tema en 208 páginas en castellano con IC Editorial. Su fecha editorial es 2026-09-21.",
+      "texto": "Teclear sin mirar, con un máximo de un 5% de errores, marca el objetivo mecanográfico. Conviene a quien grabe datos y textos evitando duplicidades y cuidando ergonomía y confidencialidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "COM_A_3001_02 puede tomarse en tapa blanda o Kindle, ambas opciones de IC Editorial. La paginación de referencia llega a 208 páginas en castellano para la grabación de datos y textos de COM_C_002_3B. Consta con fecha 2026-09-21 e ISBN 9791370274139.",
+      "modulo": "esta_edicion",
+      "texto": "IC Editorial lo presenta en tapa blanda dentro de la serie COM_C_002_3B, también en Kindle. Son 208 páginas para siete unidades, de organización documental a corrección de errores y escáner.",
       "evidencias": [
+        "edicion",
         "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Las unidades avanzan de clasificar documentos a teclado extendido, velocidad, transcripción y digitalización. Sirve para practicar colocación de dedos, precisión, corrección final y protección de la información grabada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entorno publicitario-IMSV026PO se centra en publicidad, frente a la grabación de datos y textos de COM_A_3001_02. Comparten autora, Beatriz Coronado García, y estructura de manual con código, no la materia.",
+      "texto": "HOT_A_3036_01. Limpieza y desinfección de utillaje, equipos e instalaciones pertenece a manipulación de alimentos, no a oficina. HOT_A_3037_05. Realización de las operaciones de postservicio organiza cierres de áreas de servicio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411354691"
+        "isbn-9791370274061",
+        "isbn-9791370273798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "542327b1565d2e4e",
+  "encargo": 2,
+  "fuente_hash": "108f3b10e1b2cfb2",
   "origen": "meta-web"
 }

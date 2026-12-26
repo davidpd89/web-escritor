@@ -1,41 +1,36 @@
 {
   "id": "isbn-9788410391208",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia de amor de Ashley Poston con un elemento imaginario y tiempo para 352 páginas en castellano. El título, Un amor de novela, ya anuncia ese cruce entre relación y libros, así que quien evite lo fantástico o quiera terminar en una tarde puede preferir otra lectura. Tampoco es la opción para quien busque una historia sin componente amoroso.",
+      "texto": "Un amor de novela interesa a lectores de romances que juegan con los límites entre ficción y realidad. Eileen Merriweather llega accidentalmente a Eloraton, el pueblo de su serie romántica favorita, después de una ruptura. Allí descubre una historia detenida y conoce a un librero que cuestiona su intención de intervenir en el destino del lugar.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda conviene si se quiere el ejemplar físico para prestar o guardar. El Kindle conviene para leer las 352 páginas en pantalla y llevarlo junto a otros libros.",
+      "modulo": "encaje_documentado",
+      "texto": "Una avería deja a Eileen en Eloraton, un pueblo literario atrapado en el último libro inacabado de su creadora. La protagonista intenta proporcionar un desenlace a sus habitantes mientras se enfrenta a la resistencia de un librero desconocido. El conflicto combina el deseo de controlar los finales felices con la posibilidad de encontrar uno propio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con A siete años de ti, de Ashley Poston, por autoría y por el cruce de romance y fantasía. También se acerca a El jardín de algún día, de Ashley Poston, aunque este título alude directamente a una novela dentro de su nombre.",
+      "texto": "A siete años de ti y Un amor de novela sitúan el romance en espacios donde funcionan reglas extraordinarias. Clementine encuentra un apartamento que conecta épocas distintas; Eileen entra en Eloraton, un pueblo surgido de sus novelas favoritas. La segunda utiliza la ficción dentro de la ficción para examinar las expectativas sobre el amor y los finales felices.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410391154",
-        "isbn-9788410391598"
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcdbd8c2fc8797dc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6fa683244a804a34",
+  "origen": "copilot-web"
 }

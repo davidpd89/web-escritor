@@ -1,36 +1,46 @@
 {
   "id": "isbn-9791387526948",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En 56 páginas en tapa blanda, Stitch. Superstickers gira en torno a Stitch dentro de Infantil y juvenil > Edad sin indicar. Libros Disney lo publicó el 17 de junio de 2026 para el público infantil.",
+      "texto": "Fans de Stitch desde los 3 años pegan y colorean junto a Lilo, Ángel y sus amigos. Las pegatinas gigantes y brillantes convierten al experimento más gamberro en protagonista de pasatiempos y juegos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Cada página propone colorear, jugar o colocar pegatinas sin una historia que seguir. El uso es manual y por ratos, eligiendo dónde van Stitch, Lilo o Ángel según el pasatiempo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 56 páginas e indicación desde los 3 años, las pegatinas grandes facilitan el manejo infantil. Los juegos y el coloreado permiten avanzar sin leer instrucciones complejas ni terminar el libro de una vez.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Stitch. Destroza este libro coincide en el protagonismo de Stitch y en el enfoque participativo, pero prescinde de la dinámica de intervención destructiva sobre el volumen. Respecto a Toy Story. ¿Dónde están los juguetes? (¿Dónde está?), cambia la mecánica de búsqueda visual por el álbum de pegatinas.",
+      "texto": "Stitch. Destroza este libro propone destrucción a la altura del Experimento 626. Superstickers mantiene a Stitch en un terreno más tranquilo: pegatinas brillantes, pasatiempos y páginas para colorear con Lilo y Ángel.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901561",
-        "isbn-9791387901578"
+        "isbn-9791387901561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56e4f02afcb20dfb",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0efcf15679ccd5b1",
+  "origen": "meta-web"
 }

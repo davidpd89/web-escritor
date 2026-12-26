@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de novela histórica interesados en Eugenia de Montijo y en Napoleón III, en un libro de Pilar Eyre de 432 páginas. No encaja con quien prefiera ficción contemporánea sin base histórica o lecturas para público juvenil.",
+      "texto": "Para lectores de emperatrices ambiciosas, corte española convulsa y París del siglo XIX en novela histórica de 432 páginas. Eugenia de Montijo nace en Granada en mitad de un terremoto, es rechazada por el duque de Alba, intenta suicidarse por amor y envidia a su hermana. Después dicta moda junto a Napoleón III, que le fue infiel desde el viaje de bodas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee en papel y se presta o regala como ejemplar físico de 432 páginas. Kindle reduce el peso para viajar y el audiolibro permite seguir la vida de Eugenia de Montijo escuchando, sin depender de la pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Belleza, soberbia, honor y amor a la belleza conviven con infidelidad desde el viaje de bodas. Crinolina, perfume, color malva, Canal de Suez e imperio en México marcan su poder.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Señoras bien (Novela), de Pilar Eyre, así que sirve para continuar con su narrativa si ya se conoce ese título. Se diferencia de Franco confidencial: Con nuevo prólogo de la autora (Imago Mundi) porque este libro se presenta como novela histórica centrada en Eugenia de Montijo y Napoleón III.",
+      "texto": "Sucesión retrata a Letizia, Felipe, Sofía y Juan Carlos en un relevo reciente. Señoras bien sigue a Andrea y su estudio de arquitectura cuarenta años después; Pasión imperial se va a una española que conquistó Francia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423368051",
         "isbn-9788408300892",
-        "isbn-9788408318699"
+        "isbn-9788410943872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e439a6eeff9618c7",
+  "encargo": 2,
+  "fuente_hash": "6ad0e80074d4e3a6",
   "origen": "meta-web"
 }

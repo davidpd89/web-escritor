@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Varia protagoniza el título de Snezhana Karmanova en un libro infantil de 80 páginas. Desarrollo y cuestiones personales y sociales es una de sus clasificaciones junto a ficción literaria.",
+      "texto": "Interesa a niños de 6 a 10 años que siguen pistas con amigos en un pueblo en primavera. Varia, Vania, Fedia y Vitia buscan tres gatitos, exploran una buhardilla y levantan una casa en un roble.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Varia y su mapa secreto ocupan 80 páginas en tapa dura, con ilustraciones de acuarela de casas de pueblo y paisajes primaverales. La franja señalada va de 5 a 15 años, aunque la historia se orienta sobre todo a 6 a 10.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando las almohadas huelen a sueños, también de Snezhana Karmanova, pregunta de dónde vienen los sueños. La primavera de Varia se distingue en el catálogo por sus 80 páginas frente a aquella historia de almohadas.",
+      "texto": "Tres huellas de lobo cambia la primavera del pueblo por un bosque nevado y huellas de tres lobos. Cuando las almohadas huelen a sueños pregunta de dónde vienen los sueños, sin barril en el barranco ni navaja grabada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9789908998855",
         "isbn-9789908998596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a15275d84c56366e",
+  "encargo": 2,
+  "fuente_hash": "851bcad0b5bc6c42",
   "origen": "meta-web"
 }

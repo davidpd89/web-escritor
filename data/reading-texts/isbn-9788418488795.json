@@ -1,50 +1,40 @@
 {
   "id": "isbn-9788418488795",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En el mar, de Antonia Rodenas Camarasa, está clasificado como infantil por Editorial Iglú y se publicó el 2026-10-30. Sus 44 páginas en castellano concentran la propuesta en el mar del título, sin subtítulo que añada otro escenario. Es una extensión propia de álbum para primeros años de lectura compartida.",
+      "texto": "Entre los 5 y los 12 años, puede disfrutarse por sus rimas y las ocurrencias de sus personajes marinos. Un tiburón que prepara dulces y un percebe que se pinta las uñas despiertan la curiosidad por descubrir qué celebración están organizando bajo el agua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Iglú lo editó en castellano en tapa dura, con 44 páginas y fecha 2026-10-30. No hay tapa blanda ni Kindle de En el mar de Antonia Rodenas Camarasa. La decisión se reduce a ese álbum rígido de 44 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 44 páginas en tapa dura combinan acuarelas y composiciones rimadas que favorecen la lectura compartida. El ritmo de los versos permite practicar la expresión oral, mientras los detalles de las ilustraciones ofrecen oportunidades para anticipar la sorpresa final.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agua que baña (Elementos de la Naturaleza), de Patricia Strauch, Mauro Zoladz, se acerca por el agua como elemento central. En el mar, de Antonia Rodenas Camarasa, concreta ese agua en el mar y suma 44 páginas en tapa dura.",
+      "texto": "Rimas y animales comparte el acercamiento al lenguaje poético mediante personajes del mundo animal y versos fáciles de recordar. En el mar concentra las situaciones humorísticas en un escenario submarino, donde los preparativos de una fiesta mantienen la curiosidad durante la lectura.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387686550"
+        "isbn-9781735371931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d865e392b246d271",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ae7732655b721108",
+  "origen": "chatgpt-web"
 }

@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic con fantasía y humor que aceptan entrar en un integral identificado en el título como el n.º 7. No encaja con quien busque el comienzo de la serie o una novela solo en texto.",
+      "texto": "La séptima entrega integral interesa especialmente a quienes siguen los ciclos Cénit y Monstruos de La mazmorra. El volumen recupera seis álbumes de una saga que combina la revisión humorística de las convenciones fantásticas con el desarrollo de un universo narrativo propio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 312 páginas pesan menos para leer un integral extenso en varias sesiones. Es el único formato disponible, así que las viñetas se leen en papel.",
+      "modulo": "esta_edicion",
+      "texto": "Cuatro álbumes de Cénit y dos de Monstruos se reúnen en este volumen de 312 páginas. La recopilación recoge la reanudación del trabajo de Joann Sfar y Lewis Trondheim después de seis años de interrupción, con la participación de Boulet, Bastien Quignon y David B.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La mazmorra. Integral 1 (Nuevo pvp), de BOULET, Joann Sfar, Lewis Trondheim, Sfar Trondheim, por compartir serie y formato integral. Se diferencia en el lugar dentro de la serie: aquel se identifica como el n.º 1 y este como el n.º 7.",
+      "texto": "La mazmorra. Integral: 8 continúa la recopilación del mismo universo fantástico construido a partir de la parodia. El séptimo integral ocupa el lugar inmediatamente anterior y concentra su contenido en seis álbumes de Cénit y Monstruos, correspondientes a la reanudación de la serie tras una larga pausa.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467984965",
         "isbn-9788467984552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "969dfd1a9447935e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "66f27b1c1e15bf8d",
+  "origen": "chatgpt-web"
 }

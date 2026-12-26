@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su combinación de romance y humor en viñetas encaja con lectores jóvenes interesados en las relaciones sentimentales desde una perspectiva cómica. Responde menos a quienes buscan una historia romántica desarrollada exclusivamente mediante prosa.",
+      "texto": "Lectoras de comedia romántica siguen Mechanical Marie núm. 02, asistente robot de Arthur sin que él sepa que es humana. Aki Akimoto suma asesinos a sueldo y sicario enamorado matriculado en su instituto.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "12 años es la edad indicada para asesinos que intentan liquidar a Arthur y triángulo letal con sicario. Si se descubre que Marie es humana será despedida, pese a complacer caprichos del heredero.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 160 páginas, la edición en tapa blanda ofrece un volumen de extensión contenida para la lectura en papel. La cubierta flexible facilita guardarlo en una mochila o incorporarlo a una colección de cómics.",
+      "modulo": "encaje_documentado",
+      "texto": "Desconfiado con personas, Arthur se enamora perdidamente de su asistente robot ignorando su humanidad. Combatir sicarios mientras complace caprichos se complica cuando uno se enamora de Marie a primera vista.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mechanical Marie núm. 01: 1 y Mechanical Marie núm. 03: 3 pertenecen a la misma colección de Aki Akimoto. Sus títulos identifican entregas distintas, situadas antes y después del volumen actual.",
+      "texto": "Mechanical Marie núm. 03 reconoce Marie que se enamora de Arthur entre asesinos a sueldo e isla tropical. Mechanical Marie Núm. 04 suma falsa pérdida de memoria y bache académico; este 02 plantea triángulo letal con sicario en el instituto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387885441",
-        "isbn-9791387885892"
+        "isbn-9791387885892",
+        "isbn-9791370520090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c294ab8c4ea9335c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c9625baa0d3b78a9",
+  "origen": "meta-web"
 }

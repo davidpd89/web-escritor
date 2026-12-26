@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El vínculo entre una madre y su hijo es el asunto de ¡Mamá SIEMPRE está ahí! (Mommy and Me Always Together), de LaChey Maynard. La obra pertenece a la literatura infantil y presenta la compañía materna como idea central, reforzada por el subtítulo en inglés Mommy and Me Always Together.",
+      "texto": "De 3 a 7 años, niños de madres solteras se ven en un vínculo contado desde la presencia constante. La madre aparta sus sueños, acompaña alegrías y retos y procura que sus hijos no se sientan solos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Mamá SIEMPRE está ahí! (Mommy and Me Always Together) cuenta con tapa blanda y Kindle. La edición impresa de Ariel Writes Books tiene 25 páginas en castellano y está identificada con el ISBN 9798998070303; Kindle ofrece la alternativa de lectura digital.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 25 páginas encajan con la franja de 3 a 7 años y una lectura breve compartida. El tema no es una aventura con giros, sino la dedicación diaria de una madre soltera en cada etapa de sus hijos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenas Noches, mi Bendición también habla desde una madre, en forma de carta de amor. Este álbum pone el acento en criar sin pareja y en estar presente en descubrimientos, retos y alegrías cotidianas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781962111416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "515f36d924e69b59",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "345702678ae43d95",
+  "origen": "meta-web"
 }

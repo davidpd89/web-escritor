@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica de Antonio Pérez Henares de 512 páginas con trasfondo de aventuras. Con edición en libro de bolsillo de Penguin Bolsillo, no encaja con quien quiera un relato breve o un ensayo.",
+      "texto": "La convivencia entre sapiens y neandertales durante una glaciación interesa a lectores de ficción ambientada en la prehistoria. Antonio Pérez Henares imagina un enfrentamiento entre ambas especies y reconstruye sus formas de supervivencia. La novela incorpora creencias, organización social y relaciones con la fauna prehistórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una glaciación altera las condiciones de supervivencia de sapiens y neandertales y desencadena un conflicto violento entre ambos grupos. La novela presenta la extinción de una especie como resultado de ese enfrentamiento imaginado. También recrea prácticas sociales, expresiones artísticas y relaciones con los animales del entorno.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La canción del bisonte (Best Seller | Ficción) ofrece 512 páginas en bolsillo de Penguin Bolsillo. En Kindle se lleva entero en el móvil, y en Audiolibro permite la escucha, según los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y sello con La tierra de Álvar Fáñez (Novela histórica), de Antonio Pérez Henares, ambientada en el medievo. La canción del bisonte (Best Seller | Ficción), de Antonio Pérez Henares, con 512 páginas en libro de bolsillo de Penguin Bolsillo, cambia de escenario histórico.",
+      "texto": "El último cazador también utiliza la prehistoria para narrar un choque entre comunidades, pero enfrenta sociedades cazadoras con grupos dedicados a la agricultura. La canción del bisonte sitúa el conflicto entre sapiens y neandertales durante una glaciación. Ambas novelas combinan supervivencia, cambios históricos y violencia colectiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416392056"
+        "isbn-9788413145150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e7d72a5b53e36a5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f5a5c9eb9cfd11eb",
+  "origen": "copilot-web"
 }

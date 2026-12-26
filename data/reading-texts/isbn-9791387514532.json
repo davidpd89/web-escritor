@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Almodóvar aparece en el título de la novela de Beatriz Chinchón, La chica que se perdió Almodóvar. Acen la sitúa en narrativa contemporánea. El texto ocupa 218 páginas en castellano.",
+      "texto": "Enredos de barrio con efecto dominó: Beatriz Chinchón coloca a Chus, dueña de una peluquería, en una cadena de favores que se desbordan. Encaja con quien disfrute de comedia de equivocaciones sin coartada limpia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "218 páginas tiene el impreso en tapa blanda de Acen. También hay Kindle para La chica que se perdió Almodóvar, de Beatriz Chinchón. El ISBN registrado es 9791387514532, fechado el 2026-11-23.",
+      "modulo": "encaje_documentado",
+      "texto": "Atender a una clienta dispara malentendidos y decisiones torpes que convierten la rutina en un guion improvisado. El conflicto avanza por acumulación: cada intento de arreglo complica el anterior.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro lleno roza con La chica que se perdió Almodóvar el cruce entre vida diaria y ficción, aunque aquí manda el enredo farsesco. El sonido de la memoria apuesta por un drama de época más pausado.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387596835",
+        "isbn-9788410439504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f475948e109b9805",
-  "origen": "meta-web"
+  "fuente_hash": "5e55a45353cebeb3",
+  "origen": "gemini-web"
 }

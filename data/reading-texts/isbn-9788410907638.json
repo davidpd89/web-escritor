@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de 23 relatos cortos de ficción histórica sobre el origen, evolución y actualidad de la domesticación del pájaro canario. No encaja con quien busque una novela larga o un tratado técnico de ornitología, porque son piezas breves de Miguel Ángel Jiménez.",
+      "texto": "Atrae a lectores de ficción histórica breve sobre animales y domesticación. Miguel Ángel Jiménez narra en 23 relatos el origen y actualidad del canario doméstico. Jaulas, plumas y hogares marcan más de quinientos años.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 178 páginas se leen cómodo por relatos independientes y pesa poco para transportar. En tapa dura aguanta mejor la relectura y el préstamo. En Kindle permite llevar los 23 relatos en el móvil y buscar términos de canaricultura.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada capítulo funciona como cuento de un pasaje del ayer. El recorrido va de las Islas Afortunadas a confines del mundo. Gorjeos domésticos sirven para mirar lo oscuro y radiante humano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 Mejores Cuentos - Uruguay reúne cuentos viscerales del Río de la Plata. Historias de la canaricultura sigue un solo animal a través de siglos. Entre Libros y Sombras no centra su propuesta en domesticación animal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907645",
+        "isbn-9786582140327",
+        "isbn-9798988971146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e6a5472baa4088e",
+  "encargo": 2,
+  "fuente_hash": "a479db55a686743f",
   "origen": "meta-web"
 }

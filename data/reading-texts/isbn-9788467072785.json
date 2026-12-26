@@ -4,33 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una novela de misterio de Agatha Christie acompañada de material didáctico tienen en Y no quedó ninguno (edición con recursos didácticos) una opción específica. Austral Editorial publica este volumen de 320 páginas, que incorpora recursos destinados al estudio de la obra.",
+      "texto": "Y no quedó ninguno interesa a lectores de misterio que quieran analizar una trama de asesinatos entre sospechosos aislados. Agatha Christie reúne a diez invitados en una isla y convierte sus secretos en el origen de una amenaza compartida. Esta versión incorpora materiales para estudiar la novela después de leerla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los invitados a una mansión reciben una acusación colectiva mediante una grabación y pronto descubren que uno de ellos ha sido asesinado. La sospecha recae sobre los supervivientes, mientras una canción infantil parece anticipar el desarrollo del peligro. La novela explora la culpa y la desconfianza dentro de un espacio cerrado.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Y no quedó ninguno recupera el título original de la novela anteriormente conocida como Diez negritos. Guillermo Berdugo firma las ilustraciones y Silvia Iriso aporta una introducción y propuestas de trabajo. Esta versión combina el relato de Agatha Christie con materiales didácticos para estudiar sus personajes, conflictos y construcción del misterio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) permite continuar con el misterio de Agatha Christie mediante una estructura de relatos protagonizados por Poirot. Y no quedó ninguno (edición con recursos didácticos) presenta una novela acompañada de material para trabajar su lectura.",
+      "texto": "La ratonera también utiliza un alojamiento aislado y la amenaza de un asesino entre sus ocupantes, pero desarrolla el conflicto como una obra teatral. Y no quedó ninguno presenta diez invitados en una isla y una secuencia de crímenes vinculada a una canción. Su edición didáctica añade propuestas para analizar la narración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325680"
+        "isbn-9788467085129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e377cdce3f3fe3b4",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ebd5447d09338387",
+  "origen": "copilot-web"
 }

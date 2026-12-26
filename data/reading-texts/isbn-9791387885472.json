@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la narrativa gráfica de ambientación contemporánea. Su carácter de entrega numerada encaja menos con quienes buscan una historia independiente o prefieren la narrativa exclusivamente textual.",
+      "texto": "Lectores de shôgi en manga siguen el núm. 04, con Shimada 8º dan agotado contra Sôya en el Shishiô. Chica Umino suma sesión de estudio donde Kiriyama descubre puntos en común con Sôya.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "14 años marca la recomendación para deterioro físico de Shimada tras duro enfrentamiento contra Sôya. La duda es si conseguirá jugar en su tierra natal, en 176 páginas de torneo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Estudiar con Shimada acerca a Kiriyama a Sôya, rival que agota al maestro en el Shishiô. Condición física que se deteriora poco a poco convierte jugar en tierra natal en meta frágil.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 176 páginas de esta edición se presentan en tapa blanda, con una encuadernación flexible para la lectura habitual. El formato permite reunir las distintas entregas de la colección y transportarlas por separado.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El león de marzo núm. 03: 3 y El león de marzo núm. 05: 5 comparten autoría y colección con este volumen de Chica Umino. Sus títulos identifican entregas inmediatamente anterior y posterior, respectivamente, dentro de la numeración de la colección.",
+      "texto": "El león de marzo núm. 18 enfrenta por fin a Rei con Shimada por aspirantes al Shishiô. El león de marzo núm. 03 cuida a Rei enfermo en casa Kawamoto; este 04 mira el cuerpo de Shimada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387885359",
-        "isbn-9791387885861"
+        "isbn-9791387885731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55298f28d4e638e6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "61ff52e809d0ad51",
+  "origen": "meta-web"
 }

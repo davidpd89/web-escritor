@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 3 y encaja con lectores de Cómic y novela gráfica que siguen la serie de Toshio Maeda en Terror y Fantasía. Urotsukidoji Vol. 3, de Toshio Maeda, tiene 320 páginas en tapa blanda. No encaja con quien busque cómic infantil o relato autoconclusivo.",
+      "texto": "Volumen 3 para adultos que siguen manga de terror erótico con demonios. Toshio Maeda mantiene a Amano buscando pistas sobre el Señor del Mal y protegiendo a Nagumo Tatsuo. Son 320 páginas en tapa blanda, dentro de seinen.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "formatos_disponibles",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 320 páginas de Urotsukidoji Vol. 3 permiten una lectura seguida propia de un volumen de manga extenso. Es el formato que figura y en edición para esta entrega.",
+      "modulo": "encaje_documentado",
+      "texto": "Leyenda de resurrección en cuerpo adolescente, medio demonio en mundo humano y chico torpe en despertar sexual. Nagumo se ve involucrado con todo tipo de demonios mientras Amano oculta planes. El conflicto mezcla búsqueda, protección y amenaza sobrenatural.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Urotsukidoji 1 abre la leyenda del Señor del Mal y la llegada de Amano. Urotsukidoji 2 continúa esa búsqueda con Nagumo ya implicado entre demonios. Este tercer volumen exige venir de atrás para seguir planes y protecciones.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399042085",
+        "isbn-9791399179606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a33e7458ed0f0a9",
+  "encargo": 2,
+  "fuente_hash": "6a440f2b1e90c2e0",
   "origen": "meta-web"
 }

@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que lee cómic extenso, porque este tomo tiene 520 páginas. El título lo identifica como núm. 01, así que sirve para empezar, pero no para una lectura corta.",
+      "texto": "Para lectores a partir de 16 años atraídos por los años perdidos de William Shakespeare sin constancia documental. Es el primer volumen de dos, con 520 páginas sobre cómo un joven de pueblecito inglés se convierte en poeta y dramaturgo capitalino.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 16 años. El material delicado está en teorías y especulaciones sobre un vacío biográfico, no en una trama contemporánea de violencia anunciada.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda aligera Siete Shakespeares núm. 01: 1, un volumen de cómic de 520 páginas que se lee por sesiones y se apoya mejor sobre la mesa que en la mano durante mucho rato. Es el único formato disponible, pensado para el papel y para seguir la serie tomo a tomo. Su extensión pide pausas, aunque el formato blando reduce el peso frente a una edición rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa convierte un hueco histórico en misterio de transformación: escasa formación, pueblo inglés y sacudida de la sociedad capitalina. La pregunta es cómo se produjo semejante cambio.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación clara es con Siete Shakespeares Núm. 02: 2, de Harold Sakuishi, porque continúa la serie. También se acerca a BECK (edición kanzenban) 17 (Shônen) por compartir autor, aunque ese título anuncia otro tomo y otra serie.",
+      "texto": "Siete Shakespeares Núm. 02 continúa la historia en el segundo volumen de la saga. BECK (edición kanzenban) 17 cambia teatro y biografía por el final de una historia musical contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791370520410",
-        "isbn-9788410305922"
+        "isbn-9791370520410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79387bd9d20abafc",
+  "encargo": 2,
+  "fuente_hash": "4524221cc47be69c",
   "origen": "meta-web"
 }

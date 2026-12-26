@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Zambrano reúne aquí libros de 1930-1939 en el volumen I de sus Obras Completas, publicado por Galaxia Gutenberg. Son 1176 páginas adscritas a ensayo, filosofía, poder y política, un alcance distinto al de títulos sueltos como Los sueños y el tiempo u Ortega en el catálogo afín.",
+      "texto": "El primer volumen de las obras completas interesa a investigadores y lectores que estudian la formación intelectual de Zambrano. Los escritos publicados entre 1930 y 1939 permiten seguir el tránsito desde sus preocupaciones políticas iniciales hasta la formulación de la razón poética.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Galaxia Gutenberg fecha la versión revisada el 2026-07-01, con 1176 páginas en castellano e ISBN 9791388019609. María Zambrano y el tramo 1930-1939 delimitan el volumen I de Obras Completas frente a volúmenes centrados en Ortega o Unamuno citados entre los afines.",
+      "texto": "Horizonte del liberalismo, Los intelectuales en el drama de España, Pensamiento y poesía en la vida española y Filosofía y poesía integran esta edición revisada. Las cuatro obras quedan reunidas en un volumen de 1176 páginas encuadernado en tapa dura.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "isbn13",
         "sinopsis_editorial",
-        "autores",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La búsqueda de un liberalismo social, el compromiso republicano y la crítica del nihilismo europeo marcan diferentes momentos de estos escritos. Zambrano examina también la separación histórica entre filosofía y poesía para desarrollar una concepción del conocimiento capaz de relacionarlas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los sueños y el tiempo (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zambrano) acota la lectura a un título de María Zambrano, frente a los libros de 1930-1939 reunidos aquí. El corazón en llamas reúne cartas, artículos y poemas de la filósofa.",
+      "texto": "Los sueños y el tiempo comparte la indagación filosófica sobre las condiciones del conocimiento y la existencia, centrada allí en la conciencia. Libros (1930-1939) permite estudiar los antecedentes de ese pensamiento mediante cuestiones políticas, culturales y epistemológicas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370092696",
-        "isbn-9791388306280"
+        "isbn-9791370092696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3831ef0abc5d5eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "25d6da9cc0655b87",
+  "origen": "chatgpt-web"
 }

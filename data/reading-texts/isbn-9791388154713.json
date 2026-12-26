@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásicos Liberados publica la Ilíada de Homero en 464 páginas, como edición portátil en tapa blanda. La editorial la sitúa entre clásicos, historia y narrativa contemporánea, con publicación el 2026-09-16. Frente a ODISEA Liberada (edición portátil), este tomo trae la Ilíada.",
+      "texto": "Quien lee la Ilíada buscando una versión accesible tiene aquí el texto de Samuel Butler en castellano. Miguel Temprano García lo vierte siguiendo la pista de Borges sobre las versiones homéricas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La epopeya se presenta como poema para recitar, con hexámetro y ritmo pensado para música. Esa oralidad conecta cantares de gesta, romances de ciego y rap en una tradición continua.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición portátil en tapa blanda recupera un Clásicos Liberados con ilustración de Calpurnio. Calpurnio completa así el trabajo iniciado para la Odisea, con investigación y documentación previas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ODISEA Liberada (edición portátil) comparte el formato portátil y cambia la Ilíada por la Odisea de Homero. Ilíada (edición especial conmemorativa) (Ediciones Conmemorativas) ofrece el mismo título en edición conmemorativa.",
+      "texto": "ODISEA Liberada ofrece el otro poema homérico en el mismo formato portátil en tapa blanda. ILÍADA Liberada se concentra en la guerra y en un verso pensado para recitarse con música.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410323995",
-        "isbn-9788491058137",
-        "isbn-9788427255982"
+        "isbn-9788410323995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e4aa9252df515d1",
+  "encargo": 2,
+  "fuente_hash": "44966ea0ed52010f",
   "origen": "meta-web"
 }

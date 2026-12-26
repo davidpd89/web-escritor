@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Cierva Blanca y el Cazador de Brujas enfrenta en su título a una cierva blanca con un cazador de brujas, en una obra de Arnulfo Ariel Ríos clasificada en fantasía y novela histórica. Con 129 páginas en castellano, es una lectura fantástica breve frente a novelas del género de mayor extensión.",
+      "texto": "Interesa a lectores de fantasía histórica con mitología chiricana de raíces europeas y autóctonas. Arnulfo Ariel Ríos sigue a Sotero Villalba, héroe analfabeto guiado por jesuita Venancio Otero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "129 páginas en tapa blanda forman la edición en castellano publicada por Ríos Aparicio, Arnulfo Ariel. La Cierva Blanca y el Cazador de Brujas, de Arnulfo Ariel Ríos, se ofrece solo en ese formato impreso, sin alternativa en Kindle o audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Testimonios transmitidos en familia del autor sostienen lucha entre bien y mal en tiempos de guerra. Aparición de Cierva Blanca desentraña origen de antigua maldición en 129 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosamala convierte crimen real de guerra civil española en historia gótica de brujas lorquiana. La Cierva Blanca y el Cazador de Brujas busca maldición en Chiriquí, con sacerdote jesuita como mentor.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788432251436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6084fd9e05185c8e",
+  "encargo": 2,
+  "fuente_hash": "36e6eb43368ad22c",
   "origen": "meta-web"
 }

@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jim Hawkins se embarca en la Hispaniola tras caer un mapa en sus manos, con Long John Silver a bordo. Quien busca piratas, motín y tesoro escondido en Robert Louis Stevenson tiene aquí esa travesía.",
+      "texto": "El viaje de Jim Hawkins en la Hispaniola interesa a lectores de aventuras marítimas con piratas y traiciones. Robert Louis Stevenson convierte la búsqueda de un tesoro en una prueba de confianza, donde el peligro procede de los propios tripulantes. La relación con Long John Silver introduce una ambigüedad constante entre ayuda, manipulación y amenaza.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Alianza Editorial publica el 11 de marzo de 2027 una edición especial con cantos tintados en tapa dura. Son 300 páginas en castellano de la aventura de Jim Hawkins y la Hispaniola.",
+      "modulo": "encaje_documentado",
+      "texto": "Un mapa conduce a Jim Hawkins hacia una isla donde se oculta una fortuna, pero las disputas por el botín amenazan la expedición. Los preparativos de un motín obligan al joven a distinguir aliados de enemigos. La novela combina exploración, engaños y supervivencia, con Long John Silver como figura central de las lealtades cambiantes.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos tintados distinguen esta presentación especial de La Isla del Tesoro, publicada en tapa dura por Alianza Editorial. Sus 300 páginas contienen la traducción de Fernando Santos Fontenla. La edición conserva el relato narrativo de Jim Hawkins, desde el hallazgo del mapa hasta el enfrentamiento con los piratas que buscan apoderarse del oro.",
+      "evidencias": [
         "titulo",
         "edicion",
         "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla del tesoro (Novela gráfica): 2 (Obras maestras en novela gráfica) cuenta mapas secretos y piratas en viñetas. Esta edición de Alianza Editorial ofrece el texto de Robert Louis Stevenson con cantos tintados.",
+      "texto": "La isla del tesoro (Novela gráfica) comparte con esta edición la búsqueda de oro y los enfrentamientos entre piratas. La versión gráfica presenta el conflicto mediante viñetas, mientras el texto de Robert Louis Stevenson desarrolla en prosa las sospechas de Jim Hawkins y la conducta ambigua de Long John Silver. Ambas permiten seguir la misma aventura mediante formas narrativas diferentes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410043992",
@@ -39,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eae62a48353bcdae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4049faa864e87012",
+  "origen": "copilot-web"
 }

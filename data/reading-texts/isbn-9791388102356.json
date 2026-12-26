@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores del universo Star Wars interesados en tramas de espionaje tienen en Star Wars: Honor entre ladrones una novela de James S.A. Corey centrada en Han Solo. La misión reúne a Chewbacca, Leia Organa y Luke Skywalker junto a la agente rebelde Scarlet Hark.",
+      "texto": "A partir de 12 años, esta novela de Star Wars sigue una misión de espionaje encabezada por Han Solo. Está dirigida a lectores de aventuras espaciales con persecuciones, alianzas y operaciones encubiertas. El intento de rescatar a Scarlet Hark se transforma en una búsqueda de secretos robados que podrían alterar el equilibrio entre la Rebelión y el Imperio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 12 años, contiene emboscadas, traiciones, amenazas de muerte y referencias a la destrucción de planetas. Los protagonistas atraviesan escenarios peligrosos y afrontan enfrentamientos vinculados a una guerra galáctica. La violencia forma parte de una aventura de espionaje y resistencia frente al poder imperial.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conflicto parte de la orden de extraer a una espía tras las líneas imperiales, pero se complica cuando un pirata intenta vender secretos que el Imperio protege incluso destruyendo planetas. Calles urbanas, una jungla letal y un templo con trampas marcan el avance hacia una batalla final por el control de la galaxia.",
+      "texto": "Leia encarga a Han Solo extraer a una agente rebelde infiltrada en territorio imperial. Scarlet Hark rechaza abandonar su misión porque pretende recuperar información robada antes de que llegue al Imperio. Han, Chewbacca y sus aliados deben seguirla entre trampas y traiciones, mientras una amenaza capaz de decidir el futuro de la galaxia aumenta las consecuencias del fracaso.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De los mismos autores, La puerta de Abadón pertenece a la serie The Expanse, mientras que aquí el tono responde a la aventura galáctica con personajes clásicos de la Rebelión. Frente a Proyecto Hail Mary, que se concentra en la ciencia ficción de supervivencia, este relato prioriza el espionaje coral y el combate espacial.",
+      "texto": "Star Wars Boba Fett también sitúa a su protagonista entre intereses imperiales y rebeldes, pero utiliza una antología de historias centradas en una recompensa. Honor entre ladrones desarrolla una misión continuada de espionaje. La princesa y el sinvergüenza comparte el protagonismo de personajes de Star Wars, aunque orienta su propuesta hacia el amor y las aventuras.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387871123",
-        "isbn-9788410466876"
+        "isbn-9791388100932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9201e9ed4c0083e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "05e2792b958fdf9e",
+  "origen": "copilot-web"
 }

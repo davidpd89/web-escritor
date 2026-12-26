@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791399228496",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La familia da nombre a El libro de familia, poemario de Víctor Alarcón publicado por Editorial Ultramarina C&d. Con 124 páginas en castellano, el título orienta la lectura hacia ese ámbito familiar antes que hacia un tema abstracto o un lugar concreto.",
+      "texto": "Conviene a lectores de poesía familiar marcada por exilio, emigración y regreso en 124 páginas. Genealogía va de Cataluña de antepasados a Caracas de infancia y vuelve a Barcelona, con padres, abuelos, hermanos y otros afectos conversando entre vivos y muertos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cartografía íntima de padres, abuelos y hermanos reconstruye identidad desde historias heredadas. Guerra Civil española y desplazamiento a Venezuela dan fondo histórico a pérdida y vínculos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ultramarina C & D encuaderna en tapa blanda las 124 páginas de El libro de familia. No aparece versión digital entre los formatos disponibles, así que el poemario de Víctor Alarcón queda ligado a ese ejemplar impreso fechado el 2026-11-01.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cancionero: 28 remite a canciones desde el título, frente a la familia que nombra El libro de familia. Bazar de estados fallidos: 13 (México Ultramarino) sitúa su imagen en un bazar y en estados fallidos, lejos del ámbito familiar de Víctor Alarcón.",
+      "texto": "Latitud cero (Poesía) viaja por Ecuador para explorar identidad, memoria y pertenencia. El libro de familia sigue ruta familiar entre Cataluña, Caracas y Barcelona, con genealogía explícita.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399056761",
-        "isbn-9788412861679"
+        "isbn-9791388054419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cddade72ef74bacc",
+  "encargo": 2,
+  "fuente_hash": "84557dc46cad2d13",
   "origen": "meta-web"
 }

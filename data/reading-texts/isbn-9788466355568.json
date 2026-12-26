@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corresponde a lectores que buscan en castellano Crónicas: 1944-1953 (Contemporánea | Narrativa), de Albert Camus, incluido por la editorial en ensayo y política y actualidad. No encaja con quien quiere novela de ficción o relato de aventuras.",
+      "texto": "Crónicas: 1944-1953 resulta de interés para lectores de periodismo político y debates intelectuales de la posguerra francesa. Albert Camus reúne artículos publicados en prensa, especialmente editoriales de Combat, revista que dirigió entre 1944 y 1947. También incorpora respuestas a controversias relacionadas con El hombre rebelde, mostrando su intervención en las discusiones de la época.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece únicamente como Tapa blanda, con 272 páginas en libro de bolsillo de Penguin Bolsillo. Ese formato en bolsillo facilita la consulta por tramos de las crónicas de 272 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La intervención pública de Camus durante la posguerra constituye el eje de estos escritos periodísticos. Los editoriales de Combat permiten seguir su análisis de los acontecimientos contemporáneos, mientras los textos sobre El hombre rebelde muestran su participación en polémicas intelectuales. El enfoque combina comentario político, argumentación personal y disposición al debate.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Crónicas argelinas (Contemporánea | Narrativa), de Albert Camus, comparte autor Albert Camus y tipo de obra cronística, aunque Crónicas: 1944-1953 (Contemporánea | Narrativa) acota el intervalo 1944-1953. Frente a El hombre rebelde (Contemporánea | Narrativa), de Albert Camus, también de Albert Camus, coincide en ensayo, pero aquel se encuadra en filosofía y poder y política.",
+      "texto": "Crónicas argelinas también reúne artículos de Camus, pero delimita su atención a Argelia, el colonialismo y los conflictos de identidad nacional. España y el precio de la libertad recoge intervenciones sobre el franquismo y la memoria política española. Crónicas: 1944-1953 ofrece un panorama más amplio de su actividad periodística durante los años posteriores a la guerra.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466355575",
-        "isbn-9788466356169"
+        "isbn-9791388092510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "377707e6df705d41",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a707eeb2cff5c429",
+  "origen": "copilot-web"
 }

@@ -3,34 +3,34 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trotalibros Editorial publica Los intrusos: 51 (Piteas), de Dorothy Macardle, solo en Tapa dura. Son 384 páginas en castellano, con publicación el 30 de septiembre de 2026. El 51 y Piteas del título identifican esta Tapa dura de 384 páginas.",
+      "modulo": "para_quien",
+      "texto": "Lectores de novela gótica de fantasmas tienen aquí Cliff End, casa sobre acantilados de Devon habitada según los vecinos. Roderick y Pamela Fitzgerald llegan a empezar de nuevo y dudan de supersticiones locales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Habitaciones, escalofríos, silencios y aromas acercan a secretos enterrados y muertos que se niegan a marcharse. Publicada en 1941, combina suspense psicológico y belleza atmosférica para hablar de memoria y duelo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ahí fuera gritando (Terror), de Jordan Peele, comparte la marca explícita de terror en su presentación. Los intrusos: 51 (Piteas), de Dorothy Macardle, se distingue por el 51 y por Piteas en el título.",
+      "texto": "Como aceite en sus huesos lleva a Dora, madre que llora a sus hijas, a una pensión cerca del mar para dormir. Caminando con la muerte sigue a la familia Kurosu en manga seinen, otro formato de duelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445018347"
+        "isbn-9788412822151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19ece2879181af1a",
+  "encargo": 2,
+  "fuente_hash": "75d4898f67f13975",
   "origen": "meta-web"
 }

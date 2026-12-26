@@ -4,52 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Superthings - El libro de la película está dirigido a lectores desde los 7 años interesados en superhéroes, villanos y aventuras de acción. La historia combina capítulos narrativos con páginas de cómic y conflictos entre personajes enfrentados; encaja menos con quienes buscan relatos cotidianos sin elementos fantásticos.",
+      "texto": "Desde los 7 años, los seguidores de Superthings pueden leer la historia de la película mediante capítulos y páginas de cómic. Kai, Finn y Mia participan en un conflicto entre héroes y villanos originado por una energía misteriosa. El formato combina narración e imágenes para lectores que empiezan a seguir aventuras más extensas.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edición de Beascoa se publica en castellano, en tapa dura, con 80 páginas y una edad recomendada desde los 7 años. Alterna capítulos con páginas de cómic y presenta una aventura protagonizada por Kai, Finn y Mia, que deben colaborar ante una amenaza relacionada con los Superthings.",
+      "texto": "Superthings - El libro de la película tiene 80 páginas y está recomendado desde los 7 años. Alterna capítulos narrativos con secuencias de cómic, lo que permite seguir la acción mediante texto e imágenes. La historia incluye enfrentamientos entre personajes transformados y una misión contra Mr. King.",
       "evidencias": [
-        "editorial",
-        "idioma",
-        "edicion",
+        "titulo",
         "numero_paginas",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Superthings - El libro de la película reúne sus 80 páginas en un volumen físico que combina narración y viñetas, adecuado para consultar las escenas ilustradas en papel. Kindle ofrece la versión digital para leerla en dispositivos compatibles, preferiblemente con una pantalla que permita apreciar las páginas de cómic.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Superthings. Libro juguete - Súper busca y encuentra comparte con Superthings - El libro de la película los héroes y villanos de ese universo, pero propone localizar personajes y objetos en escenarios ilustrados en vez de seguir una narración por capítulos. Piratix. Primeras lecturas 2 - El banquete del Kraken, también de Magicbox, plantea otra aventura de acción, centrada en una moneda de poder y un barco legendario.",
+      "texto": "Superthings. Libro juguete - Súper busca y encuentra también utiliza héroes, villanos y escenarios de Kaboom City, pero propone localizar personajes y objetos en las ilustraciones. Superthings - El libro de la película desarrolla una aventura narrativa con capítulos y páginas de cómic. La diferencia está entre resolver búsquedas visuales y seguir una historia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788448874834",
         "isbn-9788448873790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ecfdb6665037534",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "bedfea0e592a2410",
+  "origen": "copilot-web"
 }

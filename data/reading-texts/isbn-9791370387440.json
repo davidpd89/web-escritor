@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Posverdad y democracia se enfrentan ya en el título de Enrique Herreras, dentro de Ágora. Son 164 páginas en castellano, una extensión contenida para seguir un argumento político sin dispersarse en varios frentes. Tirant Humanidades lo fecha editorialmente el 2026-11-23.",
+      "texto": "A partir de 16 años, interesa a lectores preocupados por la manipulación informativa y la estabilidad democrática. El ensayo examina cómo la distorsión deliberada de los hechos interviene en las campañas electorales, condiciona las opiniones colectivas y afecta al funcionamiento institucional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tirant Humanidades publica 164 páginas en tapa blanda y también versión Kindle. No consta audiolibro para La posverdad contra la democracia (Ágora).",
+      "modulo": "temas_y_enfoque",
+      "texto": "Herreras interpreta la posverdad como un cambio cultural relacionado con la privatización del debate público en Internet y la desregulación neoliberal. Desde esa perspectiva, estudia sus conexiones con los populismos, los mensajes de odio y el desarrollo de la inteligencia artificial.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luces de emergencia: Contra los populismos y el frentismo aborda también las tensiones que generan la confrontación política y los populismos. Frente a la perspectiva de un representante político, La posverdad contra la democracia sitúa el problema en las estructuras culturales e informativas que favorecen esas divisiones.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467083828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee2c28c8d8a3ab69",
-  "origen": "meta-web"
+  "fuente_hash": "f74715250036a4ac",
+  "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inma R. abre Planeta Manga: El violinista y el nerd nº 01 dentro de Universo Planeta Manga. El título junta a un violinista y un nerd y se clasifica entre romance, juvenil y cómic y novela gráfica. Son 232 páginas para este primer número identificado.",
+      "texto": "Desde los 17 años, El violinista y el nerd interesa a lectores de romance juvenil entre personajes de temperamentos opuestos. Inma R. presenta a Izumi, un joven reservado que prefiere programar videojuegos, y a Demian, un aspirante a violinista que intenta acercarse a él. La historia desarrolla las dificultades para reconocer los sentimientos y establecer una relación afectiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo publica en tapa blanda con 232 páginas. No consta otra presentación para este nº 01.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 17 años, la historia aborda la atracción romántica entre dos jóvenes y las dificultades para expresar sus sentimientos. Izumi mantiene una actitud de aislamiento que contrasta con el carácter abierto de Demian. El conflicto emocional se centra en el miedo a establecer vínculos, la resistencia a reconocer el afecto y las diferencias de personalidad.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Izumi prefiere permanecer encerrado programando videojuegos y evita las relaciones personales. La llegada de Demian, que aspira a convertirse en violinista, altera esa rutina y plantea un acercamiento romántico. El conflicto se desarrolla alrededor de la dificultad de Izumi para reconocer sus sentimientos y permitir que otra persona forme parte de su vida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wild Beast Forest House también desarrolla relaciones BL, pero su tercera entrega se centra en amenazas de venganza y celos que afectan a varias parejas. Manner OF death comparte el romance sometido a dificultades y presenta un desenlace de relación. El violinista y el nerd concentra su historia en el acercamiento entre un programador antisocial y un aspirante a músico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387779955",
+        "isbn-9788467979466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0aeacc9759f698e3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "24fbcd3a6d6783d8",
+  "origen": "copilot-web"
 }

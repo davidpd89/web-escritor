@@ -4,47 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores de intriga criminal y sagas familiares que busquen una entrega conmemorativa de 480 páginas. Eva García Sáenz de Urturi sitúa esta edición en el cruce de misterio, narrativa contemporánea y vínculos domésticos, con fecha de 2026-06-03. El volumen en tapa dura encaja con quien sigue el catálogo de la autora sin exigir una lectura breve.",
+      "texto": "Primera entrega de Kraken para lectores de thriller policial con rito y arqueología. Unai López de Ayala persigue crímenes que vuelven cuando Tasio Ortiz de Zárate está a punto de salir de prisión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta tirada de Editorial Planeta reúne 480 páginas en tapa dura como edición ilustrada del 10.º aniversario. El sello la adscribe a Autores Españoles e Iberoamericanos y fija su publicación en 2026-06-03. Frente a otras referencias, figura como única opción impresa declarada en tapa dura dentro de la ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "Investigación contrarreloj en Vitoria: una pareja muerta en la Catedral Vieja por picaduras en la garganta reabre asesinatos de hace dos décadas. Mitología, leyendas y secretos de familia presionan al perfilador y a la subcomisaria Alba.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autora y clima de intriga con El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos), aunque esta entrega se presenta como edición ilustrada de 10.º aniversario y la otra se rotula como entrega inicial con cantos decorados. Frente a El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos), rotulada como cuarta entrega de la serie, este volumen mantiene las 480 páginas en tapa dura.",
+      "modulo": "esta_edicion",
+      "texto": "Décimo aniversario ilustrado en tapa dura, con diseño nuevo y personajes dibujados tal como los concibió Eva García Sáenz de Urturi. Suma escenarios principales y dos mapas desplegables, de Álava y de Vitoria.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial",
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Libro Negro de las Horas lleva a Kraken a buscar un libro legendario en una semana, con su madre muerta como amenaza imposible. Las Lobas de la Ciudad Blanca se mueve a la Montaña Alavesa y al anonimato digital; aquí el rito mira a restos arqueológicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408310884",
-        "isbn-9788408310938"
+        "isbn-9788408310938",
+        "isbn-9788408332558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e9b9640cbf7bfdd",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "61093789b5baaa9f",
+  "origen": "meta-web"
 }

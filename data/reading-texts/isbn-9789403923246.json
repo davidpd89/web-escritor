@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El portarretrato Tato pertenece a Coleccion Infantil - Serie Valores y suma 42 páginas de Manuel Herrera. Bookmundo lo incluye en infantil en castellano. Tato y su portarretrato distinguen este volumen dentro de la Serie Valores.",
+      "texto": "De 3 a 12 años, resulta útil para familias que quieren trabajar enfados y disculpas con un apoyo narrativo breve. Noveno tomo de Coleccion Infantil - Serie Valores, Manuel Herrera centra el giro en Catalina, Tato, Mariela y Aventurero.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se presta a ensayar el semáforo emocional —detenerse, respirar y actuar— tras episodios de frustración en casa. Incluye páginas para colorear y enlaces QR a canciones originales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cubierto de 3 a 12 años en 42 páginas de rústica, 21.59 × 27.94 cm y 163 g, fechado en diciembre de 2026 en Bookmundo. La medida amplia acomoda bien actividades compartidas en mesa.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La farola Lola: 10 (Coleccion Infantil - Serie Valores), de Manuel Herrera, comparte Coleccion Infantil - Serie Valores y cambia Tato por Lola. Ese volumen lleva el número 10 en su título.",
+      "texto": "Se empareja con La farola Lola en estructura, códigos QR y tono moralizante, pero desplaza el foco de la prudencia en la calle hacia la reparación de vínculos en el hogar.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789403949192"
@@ -29,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ccc70c7c62c0af6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f91994b711c360ab",
+  "origen": "gemini-web"
 }

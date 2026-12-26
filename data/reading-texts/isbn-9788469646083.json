@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lili no puede dormir da título al número 4 de Único y Cencerro, de Mar Benegas, a partir de 3 años. Son 48 páginas de fantasía infantil con animales, dentro de libros didácticos de Editorial Bruño.",
+      "texto": "A partir de los 3 años, la cuarta aventura de Único y Cencerro acompaña a primeros lectores con una historia sobre el descanso. Lili, un hada pequeña que ha dejado de soñar, recibe ayuda del unicornio Único mediante una solución mágica. El texto rimado y la combinación de mayúsculas y letra ligada permiten practicar la lectura con una situación cercana.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "genero_amazon"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Lili no puede dormir ofrece 48 páginas ilustradas a todo color para niños desde los 3 años. Las frases rimadas aparecen con letra ligada y mayúsculas, de manera que pueden utilizarse para reconocer palabras en distintos formatos. La historia breve del hada Lili y el remedio de Único facilita una lectura compartida con principio y resolución claros.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Único y Cencerro, 5. El castillo encantado (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Único y Cencerro) sigue la misma serie y edad, cambiando el problema de Lili por un castillo. Aprender a leer con... Los Detectives Zoopencos 12. El vampiro sin dientes: En letra MAYÚSCULA para aprender a leer (libros para niños a partir de 5 años). Elige tu propia historia sube a 5 años y a letra mayúscula.",
+      "texto": "Único y Cencerro, 3. El Gran Mago comparte con Lili no puede dormir el uso de magia, humor y rimas para acompañar las primeras lecturas. En El Gran Mago, Único busca ayuda para controlar sus hechizos; en Lili no puede dormir, intenta resolver las dificultades de un hada que ha dejado de soñar. Ambos combinan mayúsculas y letra ligada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469646090",
-        "isbn-9788408324386"
+        "isbn-9788469646076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7360afae7e92beea",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "681b0353133d34ce",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Procesos judiciales, crónicas antiguas y pliegos de cordel articulan el interés de Gabinete maravilloso de curiosidades y fenómenos del Dr. Carabba para lectores atraídos por lo insólito documentado en España. Cada caso cierra con una referencia bibliográfica que remite a su origen documental.",
+      "texto": "Interesa a lectores de curiosidades históricas españolas: Teodoro Carabba reúne hechos y personajes fuera de lo normal. Cada relato cierra con referencia bibliográfica y se apoya en procesos, periódicos, crónicas o estudios.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Sucesos y personajes extraordinarios de distintos puntos de España se examinan aquí cruzando prensa, estudios científicos y estampas populares. Teodoro Carabba defiende el valor de los impresos antiguos como vía por la que circulaban noticias entre la población.",
+      "texto": "Trata lo extraordinario sin renunciar a comprobarlo en documentos de época. El enfoque defiende incluso pliegos de cordel como vía por la que noticias trascendentales llegaban a la gente corriente.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Edición en rústica de Editorial Páramo con 164 páginas, fechada el 2026-11-15 en castellano, define el único soporte disponible para Gabinete maravilloso de curiosidades y fenómenos del Dr. Carabba. La ficha no contempla alternativa en tapa dura ni edición electrónica.",
+      "modulo": "lecturas_afines",
+      "texto": "El robo de los ptolomeos: Y otras distracciones memorables en la Biblioteca Nacional (ENSAYO) investiga desapariciones de obras valiosas. Este gabinete comparte archivo y rareza, pero dispersa sus casos por España y documenta cada relato con su fuente.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387618292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be9d3db4660542b1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "de2ec60b407271a7",
+  "origen": "meta-web"
 }

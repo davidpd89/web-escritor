@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que siguen series de jóvenes lectores y conocen a Patricia García-Rojo. El título lo identifica como el n.º 4 y suma 208 páginas, por lo que no encaja con quien quiere una historia autoconclusiva sin continuidad.",
+      "texto": "De 9 a 12 años, los lectores que siguen a Mía, Beth y Zoe encontrarán aquí la cuarta entrega de Secreto de Bruja. Patricia García-Rojo traslada la aventura al reino de las hadas, donde las protagonistas deben reconocer peligros relacionados con la magia negra. El libro incorpora conjuros, ilustraciones y un test para poner a prueba lo aprendido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo Tapa dura. Para Secreto de bruja 4 - El bosque de las hadas (Jóvenes lectores), con 208 páginas, ese formato protege el uso repetido y el préstamo entre lectores.",
+      "modulo": "edad_y_formato",
+      "texto": "Los lectores de 9 a 12 años tienen en El bosque de las hadas una aventura de 208 páginas con ilustraciones a página completa. El diseño utiliza el morado y combina la narración con un grimorio de hechizos y una prueba final. Es la cuarta entrega de Secreto de Bruja, una serie centrada en las experiencias mágicas de tres amigas.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Secreto de bruja 5 - El diario de los sueños (Jóvenes lectores), también de Patricia García-Rojo, comparte serie y autora y continúa la misma línea de fantasía, pero cambia de entrega: el título lo identifica como el n.º 4 frente al n.º 5. Con Pisco y Visco. Planeta Mozzarella (Soberanos del cosmos 1), de la misma autora, coincide en autoría pero no en universo: uno es brujas y bosque y el otro abre otra colección.",
+      "texto": "El diario de los sueños y El bosque de las hadas pertenecen a Secreto de Bruja y mantienen la combinación de misterio, amistad y magia. El bosque de las hadas es la cuarta entrega y desarrolla una visita al territorio de las hadas con peligros relacionados con la magia negra; El diario de los sueños continúa la serie como quinto libro. Ambos siguen las aventuras de las jóvenes brujas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788491225744",
         "isbn-9791388277894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3924f97464d1dbbd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dee8a412578ec896",
+  "origen": "copilot-web"
 }

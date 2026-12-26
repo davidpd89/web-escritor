@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa juvenil que busquen romance con misterio de Isabel Plantinet; No siempre llueve en París suma 502 páginas. No encaja si se quiere teatro breve o un manual técnico.",
+      "texto": "De 12 a 17 años, quien mezcla misterio y romance juvenil puede seguir a Alba desde Valladolid hasta Les Loges, internado a las afueras de París. Llega tras una pérdida y un corazón roto, a punto de cumplir quince años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, No siempre llueve en París ofrece 502 páginas de Editorial Letra Minúscula para lectura seguida. En Kindle, esas 502 páginas se llevan completas en el móvil y permiten ajustar tamaño de letra.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja indicada va de 12 a 17 años, con pérdida, corazón roto y decisiones difíciles de adolescencia. Un antiguo cementerio y un secreto enterrado añaden misterio sin salir del internado y la familia de acogida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Uniformes, normas y nuevos amigos en Les Loges esconden un misterio ligado a un cementerio antiguo. Un chico inesperado desordena el empezar de cero de Alba entre Francia y su vida anterior en Valladolid.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover), por mezclar romance y misterio para público joven, mientras No siempre llueve en París de Isabel Plantinet tiene 502 páginas. Frente a El legado Hawthorne (Una herencia en juego 2) (Best Seller | Ficción), de Jennifer Lynn Barnes, el de Isabel Plantinet mantiene París como escenario y no una saga de juegos de herencia.",
+      "texto": "Cuenta atrás para salvarte comparte misterio romántico y secretos, pero en un pueblo y con páginas selladas. La última vez que pienso en ti cambia internado y cementerio por misterio en el mundo editorial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427255876",
-        "isbn-9791387652500"
+        "isbn-9788408318804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4a3eddb04583243",
+  "encargo": 2,
+  "fuente_hash": "40172c0e48912d81",
   "origen": "meta-web"
 }

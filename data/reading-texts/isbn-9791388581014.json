@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791388581014",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra teatral de Juan Manuel Brun publicada por Uvedebe con 130 páginas, fechada el 2026-10-20. El tábano encaja con quien busca texto dramático en formato de volumen corto.",
+      "texto": "Público de dramaturgia contemporánea arriesgada ve a Sócrates junto a Trump, Belén Esteban, Platón y Lobezno. Juan Manuel Brun reivindica palabra y diálogo frente a ensimismamiento y frivolidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El tábano cuenta con 130 páginas en Tapa blanda, bajo la denominación Tapa blanda · Uvedebe. El catálogo no recoge otras encuadernaciones para esta referencia.",
+      "modulo": "encaje_documentado",
+      "texto": "Grecia clásica y figuras actuales se citan en una propuesta bizarra solo en apariencia. El caos aparente busca coherencia interna mediante riesgo formal y defensa del diálogo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte vecindad en el catálogo con El mosso, de Luis Miguel González Cruz y con Hámster, de Paloma Córdoba. A diferencia de conjuntos de certamen como Caza mayor / el homenaje / apagón: XIX Certámen animat.Sur: 177 (Teatro Contemporáneo), de Víctor Iriarte, Manuel Alejandro del Rosario Urbin, Helena Carla Gonçalo Ferreira, El tábano reúne sus 130 páginas en un título unitario.",
+      "texto": "Norma Jeane Baker de Troya usa parodia con dimensión ética y estética según Anne Carson. Seis personajes en busca de autor revolucionó el teatro de Luigi Pirandello, frente a Sócrates conversando con Lobezno.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418885792",
-        "isbn-9791387644918",
-        "isbn-9791388581045"
+        "isbn-9791387604622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2071dbf942f00802",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5d3ebe641b7e77c8",
+  "origen": "meta-web"
 }

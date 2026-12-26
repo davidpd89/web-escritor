@@ -1,46 +1,45 @@
 {
   "id": "isbn-9788426430984",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo de Virginia Woolf en Un cuarto propio (Ensayo), de 160 páginas y edición de Lumen. Es una lectura breve para quien quiere un texto de ideas y no una novela. Quien prefiera ficción, una trama larga o varios cientos de páginas encontrará otro tipo de libro.",
+      "texto": "Resulta de interés para quienes estudian cómo ha cambiado el papel de la mujer dentro de la creación artística. Virginia Woolf cuestiona su reducción histórica a la figura de la musa y reivindica su capacidad para convertirse en autora de sus propias obras.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda y Kindle para las 160 páginas de Un cuarto propio (Ensayo), en la edición de Lumen. El papel facilita subrayar, anotar márgenes y volver a pasajes concretos de Virginia Woolf. Kindle conviene para llevarlo en el móvil o en un lector junto a otros ensayos sin cargar el ejemplar.",
+      "modulo": "esta_edicion",
+      "texto": "Jorge Luis Borges firma la traducción española que recoge este volumen. Su participación distingue esta versión del ensayo y aporta una interpretación lingüística realizada por un escritor que conoció y valoró la obra de Virginia Woolf en vida de la autora.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La autonomía material ocupa un lugar central en el pensamiento feminista desarrollado en estas páginas. Disponer de ingresos propios y de intimidad para escribir son condiciones concretas mediante las que la autora relaciona las circunstancias personales con la desigualdad política.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Una habitación propia: Ediciones icónicas, de Virginia Woolf, con un título muy cercano. También se acerca a Tres guineas (Narrativa), de la misma autora, aunque su título no remite a un cuarto.",
+      "texto": "Tres guineas prolonga las cuestiones feministas planteadas en Un cuarto propio. Ambos ensayos forman parte de una misma línea de reflexión, cuyo punto de partida es la relación entre las circunstancias materiales de las mujeres y su autonomía intelectual.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788426432827",
-        "isbn-9788419243782",
-        "isbn-9788466373852",
-        "isbn-9788491057116"
+        "isbn-9788419243782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9dd651bb559472e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a822a62093e8d36f",
+  "origen": "chatgpt-web"
 }

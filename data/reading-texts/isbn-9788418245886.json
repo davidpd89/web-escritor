@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Martín Gaite aparece aquí en la Colección Escolar de / Literatura de Ediciones Siruela, con el número 42 en el título. Sus 256 páginas lo sitúan como lectura juvenil de narrativa contemporánea, no como una pieza breve de paso.",
+      "texto": "La combinación de ficción, recuerdos y reflexión literaria interesa a estudiantes y lectores de novelas introspectivas. La conversación nocturna de una escritora con un visitante desconocido permite acercarse a una narración que cuestiona las fronteras entre los géneros literarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a El cuarto de atrás (edición limitada) (Best Seller | Ficción), esta versión se presenta como 42 (Colección Escolar de / Literatura). Entre visillos (Best Seller | Ficción), también de Carmen Martín Gaite, cambia de título y de marco editorial, mientras aquí el eje es El cuarto de atrás en clave escolar.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, la lectura permite reflexionar sobre las restricciones sociales que condicionaban las aspiraciones de las mujeres. La recuperación de experiencias personales, el amor y el olvido exige interpretar conflictos emocionales que adquieren significado a través de los recuerdos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una noche de insomnio y la identidad desconocida del visitante proporcionan el componente de suspense que sostiene la conversación. Los recuerdos de juventud en Salamanca se entrelazan con las reflexiones de la protagonista sobre la escritura, dentro de una ficción con elementos autobiográficos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El prólogo de Jordi Pacheco acompaña esta publicación perteneciente a la Colección Escolar de Literatura. Su introducción ofrece claves para interpretar la convivencia del suspense, la memoria y la reflexión sobre la creación literaria dentro de una misma narración.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre visillos coincide en examinar las dificultades que encuentran las mujeres para desarrollar sus propias aspiraciones. El cuarto de atrás incorpora esa preocupación a una estructura conversacional y autobiográfica, donde las experiencias del pasado también sirven para reflexionar sobre la creación literaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466381819",
@@ -29,6 +49,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "507f9bca4c926d70",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "628edf365d2ff286",
+  "origen": "chatgpt-web"
 }

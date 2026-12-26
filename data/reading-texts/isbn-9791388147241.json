@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "400 páginas de Juan Gómez-Jurado en misterio y aventuras, clasificadas en acción y aventura y en mujeres detectives. Su catálogo afín lo separa de Amanda Black 1 - Una herencia peligrosa, escrita con Bárbara Montes, porque aquí firma solo Juan Gómez-Jurado.",
+      "texto": "Quien busca un thriller vaticano con una inspectora al frente sigue aquí a Paola Dicanti entre cardenales y rumores. La muerte de Juan Pablo II y la elección del nuevo pontífice enmarcan dos asesinatos que la seguridad de Roma intenta ocultar.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Libro de bolsillo de Penguin Bolsillo, 400 páginas y fecha 2026-10-01 identifican esta presentación. La novela de Juan Gómez-Jurado queda clasificada por la editorial en misterio y aventuras.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, aquí firma solo Juan Gómez-Jurado. Amanda Black 10 - La película maldita (Juan Gómez-Jurado y Bárbara Montes) además forma parte de una serie numerada.",
+      "modulo": "encaje_documentado",
+      "texto": "Roma llena de fieles y el Vaticano cerrado por la sucesión papal crean el tablero de la investigación. Paola Dicanti trabaja contra los obstáculos internos y con el padre Fowler, exmilitar en quien no confía, mientras el asesino continúa su juego.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo recupera en bolsillo el debut de Juan Gómez-Jurado, anterior a la trilogía Reina Roja. La edición limitada de Black Friday lo presenta en formato manejable de 400 páginas, sin que consten prólogo ni materiales añadidos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 2 - El amuleto perdido comparte autor, pero es una serie infantil de aventuras y no un caso criminal adulto. Aquí el misterio se traslada al Vaticano, con asesinatos, una inspectora y una conspiración de silencio institucional.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788417921378",
-        "isbn-9788419910547"
+        "isbn-9788418054327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1df397c9236876e6",
+  "encargo": 2,
+  "fuente_hash": "7ff1be1f3c0e15dd",
   "origen": "meta-web"
 }

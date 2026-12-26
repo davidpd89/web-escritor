@@ -1,35 +1,28 @@
 {
   "id": "isbn-9791387643362",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sainetes para un mundo WOKE, de José María García Páez, se orienta a lectores de teatro interesados en piezas breves relacionadas con debates culturales contemporáneos. El término sainetes identifica una forma dramática concreta, mientras que WOKE delimita la referencia temática anunciada por el título.",
+      "texto": "Aficionados al sainete de Arniches y los hermanos Quintero leerán doce piezas satíricas escritas en 2022. José María García Páez pone a gentes sencillas ante la ideología WOKE y la memoria selectiva que no comprenden.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sainetes para un mundo WOKE reúne 204 páginas en tapa blanda, en una edición de Eride Ediciones. José María García Páez firma este volumen en castellano, cuya fecha editorial corresponde a abril de 2025.",
+      "modulo": "encaje_documentado",
+      "texto": "Ironía sin ánimo de faltar, según el planteamiento, ordena situaciones difíciles o esperpénticas del mundo moderno. Un sainete se dedica a la desmemoria y al rencor, y el conjunto se presenta como probablemente irrepresentable hoy.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Franco!, ¿dónde estás? - El día que Pacheco se perdió en el súper (TEATRO) comparte con Sainetes para un mundo WOKE su vinculación con la escritura dramática. José María García Páez firma ambos títulos, pero el primero presenta una pregunta y una situación protagonizada por Pacheco, mientras que Sainetes para un mundo WOKE anuncia varias piezas teatrales breves relacionadas con una referencia cultural contemporánea.",
+      "texto": "¡Franco!, ¿dónde estás? lleva la sátira teatral de García Páez a Pacheco perdido en el súper. Sainetes para un mundo WOKE reparte el blanco en doce piezas breves, de EE. UU. de América a España y la desmemoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417659479"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc9d53cad6c61bca",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "690ac60f4878a097",
+  "origen": "meta-web"
 }

@@ -4,51 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jugador: Edición con prólogo y notas se dirige a lectores adultos que buscan narrativa clásica acompañada de materiales de contextualización. Su propuesta se aparta de las ediciones centradas exclusivamente en el texto literario, porque incorpora un prólogo y notas. La obra tiene 230 páginas.",
+      "texto": "La dependencia de la ruleta y el amor por Polina arrastran a un joven preceptor hacia decisiones cada vez más arriesgadas. El jugador interesa a lectores de ficción psicológica sobre adicción, dinero y obsesión. La ambientación en el balneario alemán de Ruletemburgo permite observar cómo el juego condiciona las relaciones personales.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Letra Minúscula incorpora un prólogo y notas que complementan la lectura del texto literario de Fiódor Dostoievski. El volumen consta de 230 páginas en castellano y se distingue de las ediciones que presentan únicamente la obra original.",
+      "modulo": "encaje_documentado",
+      "texto": "Un preceptor enamorado de Polina frecuenta la ruleta de Ruletemburgo y compromete su estabilidad económica. La novela relaciona la atracción sentimental con el impulso de apostar y el orgullo personal. Dostoievski parte de su propia experiencia en casinos alemanes para construir un conflicto sobre la pérdida de control y sus consecuencias.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El jugador: Edición con prólogo y notas está disponible en tapa dura y tapa blanda, con una edición de referencia de 230 páginas. La tapa dura resulta adecuada para conservar el volumen y consultarlo repetidamente; la blanda ofrece una encuadernación más flexible para transportarlo. Ambas opciones permiten leer la obra de Fiódor Dostoievski en papel.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Ismael Quiroga Bustelo firma la nueva traducción de El jugador publicada por Editorial Letra Minúscula. Esta edición incorpora un prólogo y 163 notas explicativas destinadas a contextualizar el texto. El volumen tiene 230 páginas y presenta la novela junto a materiales de apoyo para comprender sus referencias y circunstancias.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Noches blancas (Clásicos) y El jugador: Edición con prólogo y notas comparten autor: Fiódor Dostoievski. La diferencia comprobable está en la presentación editorial: El jugador: Edición con prólogo y notas anuncia expresamente materiales complementarios y tiene 230 páginas. Noches blancas (Clásicos) aparece identificado como otro título clásico del mismo escritor.",
+      "texto": "Memorias del subsuelo también explora comportamientos contradictorios y conflictos con la razón, pero mediante el pensamiento de un funcionario aislado. El jugador convierte esa pérdida de control en una dependencia concreta de la ruleta. El idiota examina otro choque entre individuo y sociedad, protagonizado por un hombre ingenuo expuesto a intereses económicos y manipulación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412804638"
+        "isbn-9788430628742",
+        "isbn-9788491058175",
+        "isbn-9788416827855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08b21cdd4049f22c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0c1fe0017baa566e",
+  "origen": "copilot-web"
 }

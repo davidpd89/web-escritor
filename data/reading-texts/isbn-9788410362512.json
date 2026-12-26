@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que conocen a Spider-Man y disfrutan de cuentos cortos antes de dormir. No encaja con quien busque una novela larga de aventuras, porque son relatos breves de 48 páginas.",
+      "texto": "Gusta a niños desde los 3 años que necesitan cuento muy breve antes de dormir. Spider-Man, Spider-Gwen y Miles Morales protagonizan aventuras de tres minutos para cerrar el día.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas resisten el uso repetido y la lectura en la cama. En Kindle se lleva entero en el móvil para leer fuera de casa.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, 48 páginas en tapa dura o Kindle permiten elegir un relato de tres minutos por noche. También sirve en otros momentos, sin exigir una lectura larga seguida.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte sello y protagonista con Pequeña Biblioteca Disney. Spider-Man va a la granja, de Marvel, aunque ese título pertenece a la Pequeña Biblioteca Disney. Pequeña Biblioteca Disney. Iron Man construye un robot, de Marvel, cambia el protagonista a Iron Man.",
+      "texto": "Spider-Man. Cuentos de 5 minutos. Listo para la acción alarga cada historia y suma héroes invitados. Spidey y su superequipo. Aventura pirata. Pequecuentos es cartón pequeño, no recopilatorio nocturno.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362574",
-        "isbn-9788410362468"
+        "isbn-9788416914609",
+        "isbn-9788410362406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe416a7c9b27d6d1",
+  "encargo": 2,
+  "fuente_hash": "fee878039863e1cd",
   "origen": "meta-web"
 }

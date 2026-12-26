@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detectives de barrio 2 - ¿Quién ha mangado el Quijote? plantea para el público infantil un misterio centrado en la desaparición del Quijote. El título lo identifica como el n.º 2 de Detectives de barrio, la serie de Isaac Palmiola que también incluye un caso sobre la identidad de un loro. Su planteamiento combina una investigación detectivesca con las aventuras infantiles.",
+      "texto": "El segundo caso de Detectives de barrio interesa desde los 7 años a lectores de misterios infantiles sobre robos. Vero y Pepe Bollo deben proteger un ejemplar valioso de El Quijote, pero el libro desaparece. La investigación pone a prueba su colaboración y amenaza la continuidad de su agencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Detectives de barrio 2 - ¿Quién ha mangado el Quijote? se ofrece en tapa dura y Kindle. Montena publica la edición impresa con 128 páginas en castellano y fecha editorial de 2026-09-03. La tapa dura corresponde al volumen físico, mientras que Kindle es la alternativa digital del mismo título.",
+      "modulo": "edad_y_formato",
+      "texto": "El robo de El Quijote protagoniza una aventura de 128 páginas recomendada desde los 7 años. La segunda entrega mantiene el humor y la rivalidad entre Vero y Pepe Bollo mientras investigan la desaparición. El caso puede leerse como una investigación concreta dentro de la continuidad de Detectives de barrio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detectives de barrio 1 - ¿Quién es el loro Culo? pertenece a la misma serie de Isaac Palmiola, pero su pregunta central gira alrededor de la identidad de un loro, mientras que Detectives de barrio 2 - ¿Quién ha mangado el Quijote? plantea una desaparición. El detective Sopapo y tú 1. El caso del cuadro misterioso comparte el planteamiento de un caso detectivesco, aunque sitúa el misterio alrededor de un cuadro.",
+      "texto": "Detectives de barrio 1 - ¿Quién es el loro Culo? presenta el comienzo de la colaboración entre Vero y Pepe. El segundo volumen sustituye la competición por un puesto de aprendiz por la responsabilidad de resolver un robo. El detective Sopapo y tú 1. El caso del cuadro misterioso también propone investigar un objeto relacionado con un misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408298359",
-        "isbn-9791387809508"
+        "isbn-9791387809508",
+        "isbn-9788408298359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b202b6698814fc7",
+  "encargo": 2,
+  "fuente_hash": "bb0ab40cfc64b567",
   "origen": "copilot-web"
 }

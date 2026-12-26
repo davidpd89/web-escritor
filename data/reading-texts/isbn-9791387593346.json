@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Death or marriage vol 02 continúa en cómic la serie de COJOMO, dentro de fantasía, romance y juvenil. El título lo identifica como el vol 02, así que el orden importa antes de empezar por esta entrega. Son 162 páginas en castellano para quien ya siga la historia.",
+      "texto": "El volumen 02 pide haber leído el anterior: es para seguidores de Tsukako y su búsqueda de pareja con probabilidades rematadamente bajas. Una trampa de Shiori la acorrala hasta que aparecen un otaku, una gyaru y un shinigami.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "162 páginas en tapa blanda (Bunko) componen la edición en castellano de Ediciones Babylon. La fecha editorial recogida es 2026-10-09 y no figura Kindle ni audiolibro. El volumen impreso es, por tanto, la única vía recogida para leer este vol 02 de COJOMO.",
+      "modulo": "encaje_documentado",
+      "texto": "Comedia romántica manga donde el método para casarse se vuelve situación desesperada y giro sobrenatural. El shinigami misterioso desplaza la pregunta desde el romance hacia cómo saldrá Tsukako del acorralamiento.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kamisama kiss 09 también mezcla romance juvenil y elementos sobrenaturales, con Nanami viajando en el tiempo hasta Kuromaro. Death or marriage vol 02 se queda en cambio en la trampa de Shiori y la aparición del shinigami.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370581411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faa3e5a44736c71c",
+  "encargo": 2,
+  "fuente_hash": "ffbea60c010312a4",
   "origen": "meta-web"
 }

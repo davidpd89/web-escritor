@@ -1,35 +1,46 @@
 {
   "id": "isbn-9788415083917",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "León Tolstói es el autor de Guerra y Paz en la edición de Alba Editorial. Sus 512 páginas lo convierten en una lectura adulta extensa en castellano. Guerra y paz, enfrentadas en el título, resumen su eje.",
+      "texto": "Lectores de Tolstói dispuestos a seguir a Pierre Bezújov, Andréi Bolkonski y Natasha Rostova tienen aquí la Rusia de las guerras napoleónicas. Familias aristocráticas y grandes acontecimientos se entrelazan en 512 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alba Editorial ofrece Guerra y Paz, de León Tolstói, en encuadernación dura con 512 páginas e ISBN 9788415083917. También consta en Kindle, sin encuadernación blanda entre los formatos disponibles. La edición impresa en castellano lleva fecha editorial 2026-11-11.",
+      "modulo": "encaje_documentado",
+      "texto": "Campos de batalla e intrigas políticas conviven con vida cotidiana, relaciones familiares y emociones íntimas. Amor, destino, guerra, muerte y fe se cruzan mientras Europa se transforma a principios del siglo XIX.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Jorge Fymark Vidovic López firma traducción, edición crítica y prólogo desde el ruso original. El texto recuerda la publicación seriada entre 1865 y 1867 y la primera edición completa en Moscú en 1869.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jadzhi Murat concentra el conflicto en el Cáucaso y en un solo protagonista, frente a varias familias aristocráticas rusas. La tormenta de nieve / Amo y criado reúne dos narraciones breves de invierno, miedo y diferencias sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388306235",
+        "isbn-9788410908154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47453d08efdec715",
+  "encargo": 2,
+  "fuente_hash": "91ac41062c1a5649",
   "origen": "meta-web"
 }

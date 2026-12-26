@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños y jóvenes lectores con ganas de participar en la trama hallan en Sobrevive al desafío pirata una aventura interactiva de 64 páginas. Emily Hawkins y Ruby Fresson combinan decisiones de ruta con datos sobre cómo trazar un rumbo y cómo eran las batallas marinas.",
+      "texto": "De 7 a 12 años, Sobrevive al desafío pirata interesa a niños que disfrutan tomando decisiones durante la lectura. Cada elección modifica la ruta y los peligros de una expedición marítima. La Ruleta de Supervivencia introduce resultados variables mientras se presentan aspectos de la navegación y los combates piratas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Este libro-juego exige elegir en cada tramo qué camino tomar ante los peligros y los tesoros en juego. Una Ruleta de Supervivencia decide si la elección del lector resulta acertada o conduce al desastre dentro de la travesía pirata.",
+      "texto": "La expedición pirata avanza mediante elecciones sobre rutas y riesgos, sin un recorrido único por las páginas. Después de decidir, se utiliza la Ruleta de Supervivencia para comprobar el resultado. El mecanismo permite repetir la partida y explorar alternativas, mientras las situaciones introducen conocimientos sobre navegación y enfrentamientos navales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sobrevive al desafío pirata está pensado para edades de 7 a 12 años y reúne 64 páginas en tapa dura. Su extensión combina información sobre la vida pirata con decisiones que alteran el desarrollo de la partida. La ruleta incorporada añade una actividad manipulativa que exige participar en lugar de limitarse a leer.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Historia natural de las hadas, aunque cambia la fantasía contemplativa por el riesgo de una aventura interactiva con ruleta. Frente a la lectura lineal de Minecraft Oficial: La noche de los murciélagos, aquí el lector altera el curso de la historia.",
+      "texto": "Minecraft Oficial: La noche de los murciélagos comparte con Sobrevive al desafío pirata las amenazas y la resolución de peligros durante una aventura. En Minecraft, un grupo investiga invasiones de criaturas; en el libro pirata, el lector decide las rutas y utiliza una ruleta para determinar consecuencias. La diferencia principal está en la participación directa mediante elecciones.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410649149",
         "isbn-9788410645530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2aa869605a566732",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "98ddbf6ccd625982",
+  "origen": "copilot-web"
 }

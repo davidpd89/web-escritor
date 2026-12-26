@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano el ensayo de Cristina Rivera Garza sobre La Castañeda (Best Seller | Ficción) desde Historia y Ensayo; no encaja con quien espera novela con trama y personajes. Sus 384 páginas en tapa blanda piden lectura atenta y seguida.",
+      "texto": "La historia del manicomio mexicano de La Castañeda interesa a lectores de historia social y de la psiquiatría. Cristina Rivera Garza recupera las experiencias de quienes vivieron alrededor de la institución fundada en 1910, atendiendo tanto a los internos como a sus interlocutores.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda entre los formatos disponibles de La Castañeda (Best Seller | Ficción), con 384 páginas en Libro de bolsillo · Penguin Bolsillo. Ese volumen de Penguin Bolsillo se lleva bien en bolsa y permite subrayar sin preocuparse por la cubierta.",
+      "modulo": "esta_edicion",
+      "texto": "La reconstrucción histórica de La Castañeda ocupa 384 páginas en el formato de bolsillo de Penguin Bolsillo. Esta presentación permite acceder en un volumen compacto a un texto que reúne perspectivas de pacientes, médicos y familiares sobre el internamiento psiquiátrico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El lenguaje de la psiquiatría naciente sirve para examinar cómo los médicos interpretaban las experiencias de sus pacientes. Los testimonios y diálogos permiten explorar la relación entre el sufrimiento mental, las circunstancias económicas, las creencias religiosas y los conflictos afectivos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El invencible verano de Liliana (Best Seller | Ficción), de Cristina Rivera Garza comparte autora y colección, pero aquel aborda memoria familiar y este se centra en La Castañeda (Best Seller | Ficción). Con Escrituras geológicas / Geological Writings, de Cristina Rivera Garza coincide en autoría y ensayo, aunque el segundo trabaja escritura y territorio y no un caso histórico concreto.",
+      "texto": "El invencible verano de Liliana ofrece otra aproximación de Cristina Rivera Garza a experiencias humanas atravesadas por el sufrimiento, desde la escritura memorialística. La Castañeda amplía la perspectiva hacia una institución colectiva y las distintas voces que intervienen en ella.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381246",
-        "isbn-9786073877558"
+        "isbn-9788466381246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "322bfc37dd6b8a1a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8d663f3ad046e08d",
+  "origen": "chatgpt-web"
 }

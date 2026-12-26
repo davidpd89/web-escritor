@@ -4,47 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la experimentación literaria, los cambios de registro y las novelas que reflexionan sobre la propia lectura. Se aparta de las preferencias de quienes buscan una trama lineal, pues las interrupciones de las historias forman parte de su estructura.",
+      "texto": "Si una noche de invierno un viajero interesa a lectores de novelas experimentales sobre el propio acto de leer. Italo Calvino convierte al lector en protagonista de una historia formada por diez comienzos de novelas que nunca consigue terminar. Cada fragmento adopta un registro diferente y transforma la búsqueda de continuidad en el conflicto principal.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela metaficcional en la que el acto de leer constituye el conflicto narrativo. Italo Calvino construye comienzos de historias atribuidas a escritores ficticios y utiliza sus interrupciones para explorar distintas maneras de narrar y las expectativas de quien lee.",
+      "texto": "La imposibilidad de completar una lectura organiza la estructura de Si una noche de invierno un viajero. Italo Calvino encadena diez aperturas narrativas de autores imaginarios, con estilos que van del suspense a la alegoría. El protagonista intenta avanzar entre interrupciones y cambios de historia, mientras la novela examina las expectativas de quien lee.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Siruela tiene 272 páginas. Su encuadernación flexible facilita el transporte y permite volver físicamente a los distintos comienzos narrativos para observar sus conexiones y contrastes durante la lectura.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El vizconde demediado: 4 (Biblioteca Italo Calvino) comparte autor y colección editorial con esta novela. La particularidad de este volumen de Italo Calvino reside en convertir al lector en protagonista y organizar la narración mediante sucesivos comienzos de novelas interrumpidas.",
+      "texto": "Las ciudades invisibles comparte con Si una noche de invierno un viajero la pertenencia a la Biblioteca Italo Calvino y una propuesta literaria alejada de la narración convencional. Si una noche de invierno un viajero desarrolla diez inicios de novelas ficticias y convierte la lectura en su tema central. Las ciudades invisibles ofrece otra entrada a la obra del autor dentro de la misma colección.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419942357"
+        "isbn-9788419553065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff5ed5c31d2c0cec",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b2a13a9faf71ab8f",
+  "origen": "copilot-web"
 }

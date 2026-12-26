@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasmas sin Imagen 01, de Konoshimaruka, pertenece al cómic fantástico juvenil; el título lo identifica como el n.º 01. La referencia a los fantasmas sitúa su propuesta dentro de una temática sobrenatural, presentada en formato de novela gráfica.",
+      "texto": "El primer Fantasmas sin Imagen interesa a lectores juveniles de manga paranormal con humor y amistad escolar. Konoshimaruka presenta a Makoto, que atrae espíritus involuntariamente, y a Michiru, capaz de expulsarlos mediante fotografías. Sus habilidades complementarias dan origen a una relación entre personajes opuestos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Makoto desea una vida tranquila, pero su sensibilidad espiritual provoca encuentros constantes con seres sobrenaturales. Michiru pertenece al club de ocultismo y desconoce que su cámara puede exorcizar fantasmas. La unión de ambos transforma esas apariciones en aventuras donde la amistad y el humor acompañan el misterio.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fantasmas sin Imagen 01 tiene 200 páginas en tapa blanda. Editorial Ivrea publica esta edición de Konoshimaruka en castellano, con el ISBN 9791388450396 y fecha del 22 de septiembre de 2026.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Iruma-Kun, En el Instituto Demoniaco 19, de Osamu Nishi, comparte con Fantasmas sin Imagen 01 el interés por elementos sobrenaturales dentro del manga. El primero identifica un instituto demoníaco como escenario, mientras que la obra de Konoshimaruka utiliza los fantasmas como referencia central y se presenta como un cómic fantástico juvenil.",
+      "texto": "Blue exorcist también desarrolla enfrentamientos con seres sobrenaturales, pero sigue a un protagonista que se forma deliberadamente para combatirlos. Fantasmas sin Imagen utiliza un poder fotográfico descubierto por accidente y combina los exorcismos con humor escolar. Su conflicto parte de dos personajes con capacidades complementarias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388450389"
+        "isbn-9788467984729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1640ed0cf928a945",
+  "encargo": 2,
+  "fuente_hash": "20d8a1e69c3b9f70",
   "origen": "copilot-web"
 }

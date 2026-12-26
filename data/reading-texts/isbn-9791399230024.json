@@ -4,43 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "George Saunders usa a cuatro autores rusos para hablar de lectura, escritura y vida en Un baño en una laguna mientras llueve. Son 536 páginas de ensayo para lectores adultos interesados en cómo se lee y se escribe.",
+      "texto": "Un baño en una laguna mientras llueve enseña a analizar la construcción de relatos mediante clásicos rusos. Interesa a escritores y lectores que quieran comprender cómo funcionan las decisiones narrativas. George Saunders comenta textos de Chéjov, Turguénev, Tolstói y Gógol para estudiar la relación entre estructura, atención y respuesta del lector.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cuatro autores rusos sirven a George Saunders para tratar la lectura, la escritura y la vida en Un baño en una laguna mientras llueve. El subtítulo presenta ese recorrido como una clase impartida por esos autores y la colección indicada es Ensayo. Capitán Swing lo publica en castellano con 536 páginas.",
+      "texto": "Los siete ensayos de George Saunders utilizan relatos rusos para examinar cómo una historia orienta la atención y modifica las expectativas. El análisis combina aspectos técnicos de la escritura con preguntas sobre verdad, valores y experiencia humana. Su enfoque relaciona las decisiones del narrador con la interpretación que construye quien lee.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Capitán Swing Libros publica el ensayo de George Saunders en tapa blanda, con 536 páginas. La edición en castellano tiene fecha editorial del 5 de octubre de 2026. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vigilia (Biblioteca Formentor) es novela de George Saunders, mientras Un baño en una laguna mientras llueve es ensayo sobre cuatro autores rusos. Comparten autor, pero difieren en forma: ficción frente a lectura y escritura comentadas.",
+      "texto": "Vigilia y Un baño en una laguna mientras llueve permiten acercarse a George Saunders desde la creación y el análisis narrativo. Vigilia pertenece a su producción novelística; el ensayo estudia cuentos de Chéjov, Turguénev, Tolstói y Gógol. La diferencia está entre leer una ficción del autor y examinar las técnicas con las que otros escritores construyen sus relatos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788432251641"
@@ -49,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "943402c59dceb922",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b67016bc63bf95e5",
+  "origen": "copilot-web"
 }

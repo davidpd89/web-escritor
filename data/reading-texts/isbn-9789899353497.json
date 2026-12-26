@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Filipe Abranches firma ¡Selva! como cómic y novela gráfica de 68 páginas en Cartem Cómics. La extensión es breve para el formato gráfico, así que la decisión pasa por querer una obra corta y cerrada en ese número de páginas. También aparece vinculado a ensayo en la descripción editorial, un dato que lo separa de un álbum infantil.",
+      "texto": "Lectores de novela gráfica entre memoria y fantasía seguirán figuras posadas, cómics recordados y juegos infantiles. Filipe Abranches mezcla nostalgia y crítica cultural en 68 páginas en tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Realidad y fantasía oscilan alrededor de una viñeta perdida y recuerdos de infancia. Figuras posadas, cómics recordados y juegos infantiles sostienen la memoria y la nostalgia de Filipe Abranches.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Selva! se ofrece en tapa dura de Cartem Cómics, con 68 páginas en castellano. No hay tapa blanda ni Kindle entre los formatos disponibles, de modo que la compra se limita a ese volumen impreso. La combinación de tapa dura y solo 68 páginas define físicamente esta edición.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía americana (Clásicos), de Hermann e Yves H., también pertenece al terreno del cómic, aunque su título anuncia una trilogía. ¡Selva! se diferencia por presentarse como volumen único de 68 páginas de Filipe Abranches.",
+      "texto": "Isla es un cómic mudo de Mariana Ruiz Johnson y Lui Mort. ¡Selva! trabaja con narrativa de memoria y fantasía, figuras posadas y una viñeta perdida como detonante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388003219"
+        "isbn-9791399026566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a0675c10dcf079c",
+  "encargo": 2,
+  "fuente_hash": "fff26960dd649f39",
   "origen": "meta-web"
 }

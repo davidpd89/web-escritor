@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a adolescentes que disfrutan de la narrativa juvenil y a lectores que siguen las publicaciones de Míriam Tirado. Sus 232 páginas y su pertenencia a una colección para adolescentes lo alejan de los cuentos ilustrados destinados a las primeras lecturas infantiles.",
+      "texto": "Recomendado para niños y niñas de 9 a 12 años que siguen Me llamo Goa en su entrega 11 de 13. Con estudiantes internacionales de visita, Goa y sus amigos afrontan corazones rotos, crushes nuevos, inseguridades con sus cuerpos, emergencias familiares, discusiones con padres y la regla, con humor y sensibilidad de Míriam Tirado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un ejemplar de 232 páginas con una cubierta rígida, apropiada para conservar los volúmenes de la colección o entregarlos como regalo. La edición Kindle permite leer la obra en dispositivos compatibles, ajustar el tamaño de letra y continuar la lectura sin transportar el ejemplar físico.",
+      "modulo": "edad_y_formato",
+      "texto": "De 9 a 12 años consta en ficción literaria, con edad recomendada a partir de 9 años, 232 páginas e ilustraciones de Sheila de la Maza. Está en tapa dura y Kindle, traducido por Cristina Riera Carro, como entrega 11 de 13 para quien ya conoce a Goa y sus amigos.",
       "evidencias": [
-        "formatos_disponibles",
+        "genero_amazon",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "otros_papeles",
+        "formatos_disponibles",
+        "traduccion",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Me llamo Goa - Edición especial estuche (incluye Me llamo Goa, ¡Qué fuerte, Goa! y un poster exclusivo) (Libros para adolescentes) permite comenzar la misma serie de Míriam Tirado mediante sus entregas iniciales. Me llamo Goa 12 - ¡Eres única, Goa! comparte protagonista y público adolescente, aunque su título lo identifica como el n.º 12 de la colección.",
+      "texto": "Me llamo Goa 12 - ¡Eres única, Goa! sigue con trece años y cartelitos luminosos para adolescencia. Qué Drama, Goa vuelve a sexta entrega, antes de crushes e internacionales de esta undécima.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387994334",
-        "isbn-9791387994303"
+        "isbn-9791387994303",
+        "isbn-9786073878005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1702db5c53ba79a3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "182320cb3857b36a",
+  "origen": "meta-web"
 }

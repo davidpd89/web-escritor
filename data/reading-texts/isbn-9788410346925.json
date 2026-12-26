@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Principito. Edición original con las acuarelas del autor pertenece a la fantasía infantil y juvenil de Antoine de Saint-Exupéry. Su contenido combina el relato literario con las acuarelas del propio autor, un elemento expresamente integrado en esta edición de Duomo Ediciones.",
+      "texto": "Las acuarelas originales de Saint-Exupéry acompañan esta versión para lectores que valoran la relación entre texto e ilustración. El Principito contrapone las preocupaciones de los adultos con las preguntas de un niño procedente de un pequeño planeta. La amistad con el aviador del Sáhara articula una reflexión sobre los vínculos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Duomo Ediciones presenta El Principito. Edición original con las acuarelas del autor en tapa blanda, con 120 páginas en castellano. También figura en tapa dura y audiolibro, por lo que las opciones incluyen otra encuadernación y una versión sonora; la edición impresa identificada está fechada el 2025-01-13.",
+      "modulo": "esta_edicion",
+      "texto": "La nueva traducción y la reproducción en color de las acuarelas originales distinguen esta edición de El Principito. Los dibujos de Antoine de Saint-Exupéry acompañan escenas como los atardeceres del pequeño planeta y el encuentro con el piloto. Se mantiene el relato publicado originalmente en 1943.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El principito: Incluye las acuarelas del autor también conserva las ilustraciones originales y permite seguir la misma historia. El Principito de lujo con cantos pintados añade un formato mayor y acabados decorativos. La edición de Duomo presenta las acuarelas a color junto a una nueva traducción, sin incorporar esos elementos ornamentales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408317449",
+        "isbn-9788418797453",
+        "isbn-9788498386707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27dd27c4b06fe505",
+  "encargo": 2,
+  "fuente_hash": "f283f7e7b0cb8e27",
   "origen": "copilot-web"
 }

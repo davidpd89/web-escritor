@@ -4,35 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gabby Araya titula Good Rebels una historia pensada para público juvenil, con la rebeldía ya anunciada en inglés en la cubierta. Quien busca una lectura juvenil de 240 páginas encuentra aquí esa extensión y ese tono rebelde desde el título.",
+      "texto": "Se recomienda a lectoras y lectores a partir de 12 años que buscan romance juvenil con deporte. Gabby Araya sigue a Rona, aspirante a campeona nacional de skateboarding, tras un suceso trágico y un cambio de ciudad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial ofrece Good Rebels, de Gabby Araya, en tapa blanda impresa y en Kindle, sin audiolibro entre los formatos disponibles. La edición en papel suma 240 páginas en castellano, con ISBN 9786073876773 y fecha editorial del 17 de noviembre de 2026. La decisión es entre ese volumen juvenil de 240 páginas de Gabby Araya y la lectura en pantalla mediante Kindle, manteniendo en ambos casos el título en inglés, Good Rebels.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 12 años, con Rona a punto de terminar la secundaria y cambiar de colegio. Hay un suceso trágico, meses de confusión, culpa, malas decisiones y deseo de venganza. El romance con Dylan se presenta como apoyo para retomar el skateboarding y su identidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rona pasa de familia perfecta y buenas notas a meses de confusión tras derrumbarse su vida. Dylan la empuja a retomar el skateboarding mientras él se opone al destino trazado por su familia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Breathe Out (Silver Springs 1), de Alexandra Monet, comparte título en inglés con Good Rebels. Uno se identifica como Silver Springs 1 y el otro se presenta como Good Rebels, en 240 páginas de Gabby Araya.",
+      "texto": "Breathe Out (Silver Springs 1), de Alexandra Monet, abre la serie Silver Springs. Good Rebels se cierra en torno a Rona, Dylan, el cambio de colegio y la recuperación del skateboarding.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387924430"
@@ -41,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbeae6bd36ec0d7d",
+  "encargo": 2,
+  "fuente_hash": "73ce4bf361eed34e",
   "origen": "meta-web"
 }

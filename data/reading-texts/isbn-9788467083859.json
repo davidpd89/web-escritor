@@ -1,50 +1,33 @@
 {
   "id": "isbn-9788467083859",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Walt Whitman firma Hojas de hierba en una edición en castellano de Austral Editorial fechada el 2026-10-14. Sus 352 páginas se inscriben en poesía con el respaldo del catálogo de la editorial.",
+      "texto": "Amantes de la poesía fundacional estadounidense tienen una celebración vital de la vida en traducción de José Luis Chamosa González y Rosa Rabadán. Sus 352 páginas permiten leer la obra extensa en tapa dura, blanda o Kindle.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato de Hojas de hierba en el catálogo, en una edición de 352 páginas en castellano. El sello Austral Editorial registra esta ficha con ISBN 9788467083859 y fecha de publicación 2026-10-14, sin versión en tapa blanda, Kindle ni audiolibro. En el apartado de poesía de Walt Whitman, la decisión se reduce a elegir o no este volumen físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de canadá: 6 (Eidos), de Walt Whitman mantiene la voz del mismo autor respecto a Hojas de hierba, pero adopta el registro de diario y viaje. Antología poética (Austral Poesía), de Alfonsina Storni reúne otra selección de versos dentro del mismo sello con una trayectoria poética diferente.",
+      "texto": "Diario de canadá muestra a Walt Whitman en prosa diarística durante un viaje, frente al impulso poético de este libro. Obra selecta de Federico García Lorca ofrece otro canon poético en selección, con tradición y lengua distintas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788494425288",
-        "isbn-9788467058925"
+        "isbn-9788467036848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f72c45cae4b7db0a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4ccd9df92903f2d3",
+  "origen": "meta-web"
 }

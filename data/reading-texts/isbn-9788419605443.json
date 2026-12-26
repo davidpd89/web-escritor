@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los nadie, de Sergio Illescas, se sitúa entre el cómic y la novela gráfica con una dimensión política y social. Su clasificación editorial también lo vincula con la narrativa juvenil, las biografías y las memorias, por lo que interesa a lectores que buscan estos asuntos tratados mediante narración gráfica.",
+      "texto": "Los nadie interesa a lectores desde los 14 años de periodismo gráfico sobre migraciones y derechos humanos. Sergio Illescas reconstruye la tragedia del 24 de junio de 2022 en la frontera entre Nador y Melilla. Los testimonios de supervivientes y familiares permiten conocer las experiencias personales detrás de las víctimas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas de Los nadie se presentan en tapa blanda, en una edición de Andana Gráfica. El volumen está publicado en castellano y lleva el ISBN 9788419605443, correspondiente a esta presentación impresa de la obra de Sergio Illescas.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, Los nadie aborda una tragedia migratoria real con numerosas muertes en la frontera de Melilla. Los relatos incluyen persecuciones, extorsión, racismo y violencia contra personas desplazadas. El contenido puede resultar duro por los testimonios de supervivientes y familiares, así como por la descripción de víctimas enterradas sin identificar.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación parte de las muertes ocurridas en el paso fronterizo de El Barrio Chino entre Nador y Melilla. Las historias de Moustapha, Hanin, Anwar y Myasar permiten examinar las rutas migratorias, la extorsión y la violencia institucional. La narración gráfica combina investigación periodística y memoria personal para cuestionar la deshumanización de las víctimas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Palestina (Novela gráfica) comparte con Los nadie el empleo de la narración gráfica y su vinculación con cuestiones políticas. La obra de Joe Sacco identifica Palestina como su asunto central, mientras que el libro de Sergio Illescas se presenta bajo el título Los nadie y se relaciona también con la memoria biográfica y el ensayo.",
+      "texto": "Vidas con nombre y Los nadie utilizan el periodismo gráfico para recuperar experiencias humanas afectadas por conflictos políticos. Almudena Ariza y Fermín Solís documentan las consecuencias de la violencia en Gaza y Cisjordania; Sergio Illescas investiga las muertes en la frontera de Melilla. Ambas obras dan protagonismo a testimonios individuales frente a los relatos institucionales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411618458"
+        "isbn-9788419981400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1adf75631592615e",
+  "encargo": 2,
+  "fuente_hash": "d82ddf687ff0e64f",
   "origen": "copilot-web"
 }

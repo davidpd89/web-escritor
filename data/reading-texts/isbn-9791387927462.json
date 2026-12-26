@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic infantil que siguen a Ayu y quieren el tercer tomo de la serie Txikiberri, donde acaba en una celda por cazadores de brujas. Encaja con quien disfruta de fantasía y humor con 224 páginas; el encierro y el temor a la magia pueden inquietar a los más sensibles.",
+      "texto": "A partir de los 7 años, interesa a pequeños lectores que disfrutan de las aventuras mágicas con dilemas morales. La decisión de Ayu de ayudar a las brujas perseguidas permite conversar sobre los prejuicios y las consecuencias de juzgar a otras personas sin conocerlas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 224 páginas, es un tomo manejable para lectura en casa y para llevar a biblioteca o colegio.",
+      "modulo": "edad_y_formato",
+      "texto": "El tercer viaje de Ayu ofrece una aventura gráfica más extensa y madura que las anteriores. Sus 224 páginas en tapa blanda permiten avanzar por etapas, mientras que el encarcelamiento de la protagonista introduce situaciones de mayor tensión emocional.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se entiende mejor junto a La pequeña genia 1. La partida de shatranj (Txikiberri), de Álvaro Ortiz, que abre la serie, y a La pequeña genia y el monstruo del valle (Txikiberri), de Álvaro Ortiz. Los tres comparten protagonista, autor y mezcla de fantasía y humor, con 224 páginas en este tercer tomo. Este es más largo y reúne a más personajes que los anteriores.",
+      "texto": "La pequeña genia y el monstruo del valle presenta otra aventura en la que Ayu interviene para proteger a quienes necesitan ayuda. La amenaza de una criatura da paso en La pequeña genia y la noche de las brujas a un conflicto provocado por el miedo colectivo a la magia.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418909115",
         "isbn-9788419670427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62f8f41dec8f5424",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "09bdbca937da92cd",
+  "origen": "chatgpt-web"
 }

@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Mendoza firma una novela histórica de 560 páginas para lectores adultos de narrativa contemporánea. Quien busque una lectura breve o un relato infantil encontrará aquí una extensión y un planteamiento distintos.",
+      "texto": "El recorrido de Onofre Bouvila por la Barcelona de 1888 a 1929 interesa a lectores de ficción histórica y sátira picaresca. Eduardo Mendoza combina el crecimiento de la ciudad con el ascenso de un inmigrante pobre hacia los negocios y la delincuencia. La novela mezcla reconstrucción social, humor y episodios de imaginación desbordante.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Onofre Bouvila comienza su trayectoria barcelonesa repartiendo propaganda anarquista y vendiendo productos ambulantes. Su progresiva entrada en círculos financieros y criminales acompaña los cambios de la ciudad entre dos Exposiciones Universales. El relato utiliza la exageración y la picaresca para examinar las oportunidades y contradicciones del crecimiento urbano.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La ciudad de los prodigios: Prólogo de Sergio Vila-Sanjuán, de Eduardo Mendoza, es la edición en tapa dura de Austral Editorial publicada el 2022-05-18, con ISBN 9788432240669. El título destaca el prólogo de Sergio Vila-Sanjuán como rasgo de esta edición en castellano. Sus 560 páginas la sitúan como un volumen extenso de novela histórica para conservar en la estantería.",
+      "texto": "La ciudad de los prodigios incorpora en esta publicación un prólogo de Sergio Vila-Sanjuán. La edición de Austral presenta en tapa dura las 560 páginas de la novela de Eduardo Mendoza. El texto introductorio acompaña una narración que combina la transformación histórica de Barcelona con la trayectoria picaresca de Onofre Bouvila.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
         "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciudad de los prodigios (edición especial) (Biblioteca Breve), de Eduardo Mendoza, comparte título principal y autoría con esta edición. La intriga del funeral inconveniente (Biblioteca Breve), también de Eduardo Mendoza, ofrece en cambio otro título del mismo autor.",
+      "texto": "La ciudad de los prodigios en edición especial conserva la misma novela, pero añade una introducción de Eduardo Mendoza y acabados conmemorativos. La intriga del funeral inconveniente comparte la sátira barcelonesa, aunque sigue un caso del detective sin nombre. Esta publicación de La ciudad de los prodigios se distingue por el prólogo de Sergio Vila-Sanjuán.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432251344",
@@ -43,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba394b91554c8c61",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e28edc3530d1c961",
+  "origen": "copilot-web"
 }

@@ -1,40 +1,38 @@
 {
   "id": "isbn-9791387787868",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de romance que siguen a Holly Renee y buscan Cowboy Casual: 1 (Phoebe). El título lo identifica como el n.º 1, útil para quien quiere empezar serie por el principio; no encaja con quien evita series.",
+      "texto": "Para quien disfruta segunda oportunidad de 368 páginas tras diez años y compromiso roto. Blaire Monroe vuelve a granja de fresas de su abuela y reencuentra a cowboy de puerta de al lado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 368 páginas, ofrece una lectura continuada en papel, adecuada para quien prefiere libro físico para esta saga.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Amistad en frontera peligrosa con algo más estalla en pasión contenida durante una década de ausencia. Pueblo, pasado compartido y nula distancia fuerzan decidir si repetir historia que juraron evitar.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y colección con El destino del reino: 3 (Phoebe), de Holly Renee, pero Cowboy Casual: 1 (Phoebe) marca el inicio, con numeración distinta. Frente a Sangre y traición (Phoebe), de Holly Renee, mantiene el sello Phoebe y el romance, con diferente entrega dentro de la misma marca editorial.",
+      "texto": "Sangre y traición sustituye granja por dos príncipes, piel maldita y reino amenazado. La heredera proscrita continúa línea palaciega de Phoebe como segundo volumen, lejos de cowboy y fresas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387787561",
-        "isbn-9791387787936"
+        "isbn-9791387787936",
+        "isbn-9791387787554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64d91b99b34340b7",
+  "encargo": 2,
+  "fuente_hash": "898261d048f18bb0",
   "origen": "meta-web"
 }

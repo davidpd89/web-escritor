@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El robo más misterioso es el caso de Lobo y Cuervo, Agencia de detectives, S.L., y el título lo identifica como el n.º 2. Kate R. Thompson firma este misterio infantil de 136 páginas.",
+      "texto": "A partir de 8 años, la segunda investigación de Lobo y Cuervo interesa a lectores de misterios con componentes sobrenaturales. El detective licántropo y su ayudante deben impedir que un ladrón reúna cinco cristales cuyo poder conjunto convertiría al delincuente en una amenaza difícil de detener.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lobo y Cuervo: El robo más misterioso: 2 (Lobo y Cuervo, Agencia de detectives, S.L.), de Kate R. Thompson, se edita con Editorial Luis Vives (edelvives) solo en tapa blanda. Son 136 páginas en castellano de misterio infantil. No hay versión digital para este robo más misterioso.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 136 páginas en tapa blanda incorporan ilustraciones de Binny Talib y traducción de Raúl Sastre Letona. La aventura, recomendada desde los 8 años, permite seguir por etapas la búsqueda de los cristales y plantear posibles desenlaces antes de continuar con la investigación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lobo y Cuervo: El misterio más misterioso: 1 (Lobo y Cuervo, Agencia de detectives, S.L.), de Kate R. Thompson, es la entrega anterior de la misma agencia. Magic Animals 6. Misterio en el hotel del lago, de Susanna Isern, Carles Dalmau, sitúa el misterio en un hotel del lago.",
+      "texto": "Lobo y Cuervo: El misterio más misterioso presenta el caso anterior de los dos investigadores, relacionado con el asesinato del alcalde Alucard. El robo más misterioso cambia la naturaleza del delito e incorpora una amenaza fantástica vinculada al poder que adquiriría el ladrón al completar su colección de cristales.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788414073964",
-        "isbn-9788408286813"
+        "isbn-9788414073964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1a9707440e1aea4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1a37357c9e7cdfa8",
+  "origen": "chatgpt-web"
 }

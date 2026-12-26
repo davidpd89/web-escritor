@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes desean conocer la producción poética de Federico García Lorca en su conjunto tienen aquí una recopilación integral. El volumen de Galaxia Gutenberg pertenece a Obras Completas y reúne su poesía en 832 páginas.",
+      "texto": "Desde Libro de poemas hasta Sonetos del amor oscuro, el volumen permite al lector seguir la evolución lírica de Lorca. Sus 832 páginas reúnen la producción poética del escritor y facilitan una lectura de conjunto de sus diferentes etapas creativas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Antología poética (Contemporánea) comparte el contenido poético de Federico García Lorca, pero presenta una selección en lugar de una recopilación íntegra. Poeta en Nueva York- 2026: Primera edición del original con introducción y notas de Andrew A. Anderson (POESÍA) concentra la lectura y el estudio en un poemario concreto.",
+      "modulo": "encaje_documentado",
+      "texto": "El universo de los gitanos andaluces y la experiencia cosmopolita de Nueva York representan dos vertientes del imaginario lorquiano. La recopilación permite apreciar cómo se relacionan las expresiones culturales populares con los procedimientos literarios cultos y la elaboración de metáforas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poeta en Nueva York | Sonetos reúne parte de este legado lírico dentro de una colección distribuida en varios volúmenes. Poesía completa concentra en un único libro el recorrido poético desde las composiciones de 1921 hasta los sonetos fechados en 1936.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388236181",
-        "isbn-9788408216605"
+        "isbn-9788466397636",
+        "isbn-9788419466242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "624dad61d48e77ab",
+  "encargo": 2,
+  "fuente_hash": "431d3297b4eb0b37",
   "origen": "chatgpt-web"
 }

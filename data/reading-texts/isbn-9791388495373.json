@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las preguntas de sus excompañeros sobre Takeda tensan este sexto tomo de 192 páginas de Fumiya Hayashi. Atrae a lectores de drama romántico josei interesados en vínculos sin etiqueta.",
+      "texto": "Sexto tomo de romance adulto centrado en la indefinición entre Arita y Takeda. Las preguntas de antiguos compañeros universitarios empujan a poner nombre al vínculo. Conviene a lectores atraídos por los matices de pareja sin prisas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Prosigue el dilema afectivo de Más allá de las palabras, vol 5 con el regreso anticipado de Takeda al piso. Se aleja de Reviviendo mis días en la Academia de magia vol7 al prescindir de ambientación escolar fantástica.",
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto nace de la distancia entre lo que se siente y las etiquetas que exige el entorno. El regreso adelantado de Takeda al piso altera la rumia solitaria de Arita en 192 páginas. Edita Milky Way Ediciones en tapa blanda.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Más allá de las palabras, este tomo aprieta la presión externa sobre la pareja tras el contacto con su madre. Con Reviviendo mis días en la Academia de magia comparte el dilema de declararse, pero en un piso realista.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388055942",
         "isbn-9791388495243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e166b5c84627f44e",
+  "encargo": 2,
+  "fuente_hash": "628299865c2934b0",
   "origen": "gemini-web"
 }

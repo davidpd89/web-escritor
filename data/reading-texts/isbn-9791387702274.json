@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en conocer la vida de Andersen mediante la narrativa gráfica. Su enfoque biográfico lo diferencia de las recopilaciones de cuentos tradicionales y de los libros infantiles protagonizados por personajes ficticios.",
+      "texto": "Desde los 10 años, esta biografía en cómic permite conocer la vida de Hans Christian Andersen más allá de sus cuentos. Fran Nuño recorre su infancia en Odense, las dificultades para estudiar y el apoyo de sus mecenas. También presenta sus viajes europeos y su trayectoria como autor de La sirenita y El patito feo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece una encuadernación resistente para las lecturas infantiles repetidas y el uso compartido en familia. Sus 96 páginas permiten distribuir la lectura en sesiones breves y conservar el volumen en una biblioteca infantil.",
+      "modulo": "edad_y_formato",
+      "texto": "Andersen: una vida de cuentos tiene 96 páginas y abre la colección de cómic Tiralíneas, dirigida aquí a lectores desde los 10 años. Enrique Quevedo firma las ilustraciones de esta biografía del escritor danés. El formato permite seguir cronológicamente su infancia, su formación y sus encuentros con otros autores durante sus viajes por Europa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques el acercamiento a vidas reales mediante lecturas de carácter biográfico. Mientras aquel volumen recupera experiencias infantiles durante la Segunda Guerra Mundial, la obra de Fran Nuño se centra en la figura de Andersen y su relación con los cuentos.",
+      "texto": "Los niños de la Resistencia. Memorias vivas también utiliza el cómic para acercar hechos reales a lectores jóvenes, pero reconstruye experiencias infantiles durante la Segunda Guerra Mundial. Andersen: una vida de cuentos sigue la trayectoria de un escritor desde sus orígenes humildes. Ambas obras combinan narración gráfica y contexto histórico para presentar vidas documentadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388439148"
@@ -36,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3471ce576c38a370",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6ddf83fcf15752d7",
+  "origen": "copilot-web"
 }

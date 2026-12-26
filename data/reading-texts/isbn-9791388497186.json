@@ -4,51 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raúl Granado cuenta en poemas una historia de amor desde la ilusión hasta el final. Quien busca un poemario con principio y final, no poemas sueltos sin hilo, tiene esa estructura en Puñales (Poesía).",
+      "texto": "Desde los 16 años, conecta con quienes leen poemarios como un arco narrativo continuo sobre el enamoramiento y la ruptura. Raúl Granado traza en 122 páginas un itinerario con principio y cierre reconocible. Su brevedad favorece una lectura seguida.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja recomendada desde los 16 años encaja con un tratamiento directo del desengaño y la nostalgia afectiva. No plantea riesgos explícitos, aunque insiste en el desgaste de las relaciones.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ilusión, fases del amor y final se suceden como una historia con principio y cierre en los poemas de Raúl Granado. El recuerdo de haber sido felices sostiene ese arco, en lugar de poemas independientes sin continuidad.",
+      "texto": "Organiza los versos como fases sucesivas de un vínculo, desde el impulso inicial hasta el recuerdo de lo perdido. El conflicto reside en aceptar el final sin borrar la etapa compartida.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Raúl Granado ordena las fases de una historia de amor, desde la ilusión hasta el final, en 122 páginas en tapa blanda de Editorial Loto Azul. Puñales (Poesía) consta con fecha 2026-11-23 en castellano y sin Kindle ni audiolibro, por lo que ese arco con principio y cierre se lee en el poemario impreso. La editorial lo sitúa entre novela juvenil y poesía, un dato que ayuda a ubicar su extensión breve.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rizoma, de Noelia Vera, también presenta el corazón que aprende a crecer de nuevo, en clave de renacimiento. Puñales (Poesía) se diferencia por seguir las fases de una historia de amor con principio y final.",
+      "texto": "Con El Viaje Antes del Horizonte comparte el motivo del trayecto vital en verso, pero aquí el recorrido se ciñe al arco de una historia amorosa. Frente a Razos cambia la forma: aquel trabaja el paratexto experimental y este mantiene el poema como secuencia afectiva.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399291742"
+        "isbn-9788409955879",
+        "isbn-9791388353260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311231b59a88082e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8cda06279bc39dbe",
+  "origen": "gemini-web"
 }

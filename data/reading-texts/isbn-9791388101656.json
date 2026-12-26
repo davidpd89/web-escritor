@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue One Piece Academia nº 06: 6 (Manga Shonen) de Eiichiro Oda y busca humor en formato manga. La edición de Planeta Cómic lo sitúa en cómic y novela gráfica e infantil y juvenil, por lo que no encaja con quien evita el manga shonen en tapa blanda.",
+      "texto": "Desde los 8 años, el sexto tomo de One Piece Academia propone una comedia escolar para lectores infantiles de manga. Barbablanca y Crocodile protagonizan un enfrentamiento que moviliza a los alumnos más conflictivos del instituto. El cambio de escenario permite encontrar a personajes conocidos de One Piece en situaciones escolares exageradas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 176 páginas en castellano de Planeta Cómic, la edición de One Piece Academia nº 06: 6 (Manga Shonen) de Eiichiro Oda publicada el 2026-10-14. Es un tomo fino en tapa blanda que ocupa poco junto al resto y se lleva en mochila sin añadir peso para leer del tirón.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada a partir de 8 años. Incluye una gran pelea entre personajes del instituto y la participación de estudiantes descritos como alborotadores. El enfrentamiento se presenta dentro de una comedia escolar derivada de One Piece, por lo que la rivalidad y los combates forman parte del humor de la historia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El instituto se convierte en escenario de una confrontación entre Barbablanca y Crocodile a la que se incorporan otros alumnos conflictivos. Luffy queda implicado en una situación que reúne a personajes importantes del universo One Piece. La serie transforma sus rivalidades habituales en episodios de humor ambientados en la vida escolar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece Academia nº 05: 5 (Manga Shonen) es el volumen anterior de la misma serie de Eiichiro Oda y mantiene equipo creativo y formato. One Piece Academia nº 07: 7 (Manga Shonen) continúa la colección con nueva alumna, por lo que cambia el foco dentro de la misma etapa escolar.",
+      "texto": "One Piece Academia nº 05 también utiliza situaciones escolares para provocar enredos, pero parte de un problema cotidiano relacionado con la ropa deportiva de Luffy. El sexto tomo desarrolla una pelea multitudinaria. One Piece Academia nº 07 continúa el entorno estudiantil con la llegada de Uta como nueva alumna.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387919931",
@@ -43,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a56a598e674bb68",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "054908844eaceb39",
+  "origen": "copilot-web"
 }

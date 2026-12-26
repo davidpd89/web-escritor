@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "212 páginas de misterio firma Cormac Finch en El raíl roto. Quien busca una novela breve de misterio tiene aquí esa extensión y ese título como referencia.",
+      "texto": "Recomendado para lectores de novela negra ambientada en la Gran Depresión, en Melstone, Montana, en el invierno de 1934. Mary Vance aparece muerta por morfina en el Antlers Hotel y el sheriff da el caso por cerrado. El detective Thomas McHarrell llega de Los Ángeles por una deuda de sangre con su padre.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "212 páginas suma el impreso de El raíl roto, encuadernado en tapa blanda. Kindle es la alternativa digital de Ediciones Rubeo / José Antonio Quesada Montilla, sin audiolibro entre los formatos disponibles. La edición de Cormac Finch está en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Thomas McHarrell, detective de Los Ángeles, debe una deuda de sangre al padre de Mary desde Francia. Una pista tras un radiador destapa contrabando de morfina bajo los trenes nocturnos.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquitania: Edición limitada es thriller histórico de venganzas, incestos y batallas en un siglo. El raíl roto se concentra en un pueblo ferroviario de la Gran Depresión y una red de morfina.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b18abde938da0aa",
+  "encargo": 2,
+  "fuente_hash": "24a3b087ec5f1140",
   "origen": "meta-web"
 }

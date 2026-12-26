@@ -4,52 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infancia en Filipinas y crónica social de España vertebran Mi verdadera historia: Edición limitada a precio especial (Colección Especial), de Isabel Preysler. Interesa a lectores que buscan testimonio en primera persona sobre la vida pública y afectiva de la autora.",
+      "texto": "La trayectoria personal de Isabel Preysler interesa a lectores de memorias sobre figuras públicas españolas. La autora reconstruye su infancia en Filipinas, sus relaciones sentimentales y los episodios que marcaron su independencia. El relato está escrito en primera persona y busca revisar la imagen que se ha formado de ella.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta tirada de 336 páginas en castellano el 11 de noviembre de 2026 con ISBN 9788467084399. Pertenece a la Colección Especial y se presenta como edición limitada a precio especial.",
+      "texto": "Mi verdadera historia aparece en una edición limitada de tapa dura perteneciente a la colección especial de Booket. Las memorias conservan la voz autobiográfica de Isabel Preysler, que recorre su vida desde Filipinas hasta su presente. El contenido combina recuerdos familiares, relaciones amorosas y reflexiones sobre su exposición pública.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trayectoria personal, relaciones sentimentales y revisión de rumores articulan el recorrido de Isabel Preysler. El enfoque privilegia la réplica autobiográfica y el recuerdo de una etapa social concreta.",
+      "texto": "Isabel Preysler revisa las versiones públicas de su vida mediante recuerdos personales y una defensa de su autonomía. La infancia filipina, los grandes amores y su relación con la sociedad española articulan el recorrido. La narración contrapone la percepción externa de su figura con la interpretación que ella hace de sus decisiones.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Audiolibro son las dos opciones registradas para Mi verdadera historia: Edición limitada a precio especial (Colección Especial). La edición impresa de Booket alcanza las 336 páginas, frente a la escucha sin paginación física del audio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Siempre Así, a su manera (Memorias y biografías) comparte el tono memorialístico de figura pública, y Besos robados: Así amaron quienes dieron vida a los romances más inolvidables del cine revisita amores mediáticos. En lugar de una mirada coral o musical, Mi verdadera historia: Edición limitada a precio especial (Colección Especial) centra el relato en la propia voz de Isabel Preysler.",
+      "texto": "Siempre Así, a su manera y Mi verdadera historia recuperan trayectorias conocidas desde una perspectiva biográfica. Isabel Preysler centra sus memorias en la infancia, las relaciones personales y la independencia frente a su imagen pública. Besos robados también aborda la distancia entre la vida privada y el interés del público, pero lo hace a través de romances vinculados al cine.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370203733",
@@ -59,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "900f10381ce83de5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "79fddf7fcd194bae",
+  "origen": "copilot-web"
 }

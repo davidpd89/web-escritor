@@ -1,33 +1,31 @@
 {
   "id": "isbn-9791388119088",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las urgencias atendidas en atención primaria constituyen el tema de Urgencias en atencion primaria 2ª ED, de Susana Ubierna. El título identifica una segunda edición centrada en este ámbito sanitario, dentro de una publicación clasificada como material de formación.",
+      "texto": "Urgencias en atencion primaria resulta útil a médicos de familia que atienden situaciones urgentes fuera del hospital. Susana Ubierna presenta las actuaciones mediante esquemas breves y visuales, con ejemplos que abarcan desde un orzuelo hasta un infarto. Está pensado para consultar procedimientos clínicos con rapidez.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Marbán publica Urgencias en atencion primaria 2ª ED en tapa blanda, con 245 páginas en castellano. Esta segunda edición de la obra de Susana Ubierna lleva el ISBN 9791388119088 y tiene fecha de publicación del 2026-11-01.",
+      "modulo": "lecturas_afines",
+      "texto": "Urgencias en atencion primaria comparte con Mis Chuletas Médicas 2027 - Pro el empleo de esquemas y pautas para orientar decisiones clínicas. Este manual concentra sus indicaciones en situaciones urgentes fuera del hospital, desde un orzuelo hasta un infarto. Mis Chuletas Médicas 2027 - Pro amplía el campo a consultas habituales, diagnósticos y tratamientos de Atención Primaria.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388119095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83743b0c0e1d1f8c",
+  "encargo": 2,
+  "fuente_hash": "f70adda9a06877c0",
   "origen": "copilot-web"
 }

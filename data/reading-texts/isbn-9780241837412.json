@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 160 páginas en tapa blanda, esta guía visual sintetiza los puntos clave de Edimburgo para viajeros que quieren orientarse sin cargar con un tomo enciclopédico. Su extensión breve favorece visitas concentradas en la ciudad frente a obras de mayor amplitud.",
+      "texto": "Listados Top 10 de Edimburgo para lectores que planifican una visita corta. Royal Mile, Edinburgh Castle y pubs animados ordenan la selección. Museos, vistas, paseos y cosas que evitar caben en formato de bolsillo.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Comer, beber, comprar y alojarse se combinan con itinerarios fáciles de seguir. El enfoque es seleccionar diez opciones por tema, no recorrer cada barrio. Incluye mapa desplegable plastificado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Portugal (Guías Visuales): Inspírate, planifica, descubre, explora (Guías de viaje), de DK comparte el enfoque de planificación visual y el sello de DK. Edimburgo (Guías Visuales TOP 10): La guía que descubre lo mejor de cada ciudad (Guías de viaje), de DK reduce el alcance a una sola ciudad y a un formato más compacto de 160 páginas.",
+      "texto": "Portugal abarca Lisboa, Oporto, playa y gastronomía en guía visual amplia. Edimburgo reduce el destino a listados Top 10 de una ciudad. China suma Gran Muralla y Guerreros de Terracota en escala país.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9780241806821"
@@ -29,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e45c69ca6bb7652",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2cf8c3485dd80402",
+  "origen": "meta-web"
 }

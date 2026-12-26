@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reúne las lecturas de Empíreo para quienes buscan comenzar la serie y continuarla sin adquirir cada volumen por separado. El estuche contiene Alas de sangre, Alas de hierro y Alas de ónix, con una extensión conjunta de 2528 páginas.",
+      "texto": "Para coleccionistas de Empíreo que quieren saga seguida sin comprar entregas sueltas. Estuche premium en tapa dura reúne Alas de sangre, Alas de hierro y Alas de ónix, suma 2528 páginas y añade tres pósteres de Judit Mallol.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Estuche premium suma 2528 páginas de saga completa hasta Alas de ónix. Leer en orden evita buscar cada entrega, con pósteres como extra visual de Judit Mallol.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de Ónix. Edición especial limitada con cantos decorados: Serie Empíreo, 3 (Colección Especial) desarrolla la situación de Violet Sorrengail en el Colegio de Guerra Basgiath y corresponde a una de las novelas reunidas en el estuche. Su edición individual permite adquirir esa parte de la historia sin comprar el conjunto.",
+      "texto": "Alas de Hierro en cantos decorados aísla segunda entrega y continuación de Alas de sangre. Alas de ónix coleccionista enriquece tercera; Estuche premium Serie Empíreo junta las tres sin separarlas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331889"
+        "isbn-9788408326472",
+        "isbn-9786073950664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcde51e7dae8f1ce",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "42a4fd1aee655055",
+  "origen": "meta-web"
 }

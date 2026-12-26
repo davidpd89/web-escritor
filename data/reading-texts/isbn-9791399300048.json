@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kin vive bajo un control que alcanza decisiones, pensamientos, sueños y hasta preguntas, junto a Ana y el enigmático Jon. El título lo identifica como el n.º 1 de La saga de la luz, el arranque de la serie de Vanesa Roca Pallarès.",
+      "texto": "Para lectores de 9 a 12 años que buscan aventuras en sociedades imaginarias donde cuestionar las reglas tiene consecuencias. El viaje de Kin, Ana y Jon permite introducir preguntas sobre la libertad de pensamiento y la posibilidad de descubrir verdades que otros han ocultado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro olvidado: 1 (La saga de la luz) apareció en Cometas el 23 de noviembre de 2026 con 129 páginas en tapa blanda. Vanesa Roca Pallarès firma esa edición en castellano, ISBN 9791399300048, sin tapa dura ni Kindle.",
+      "modulo": "edad_y_formato",
+      "texto": "La apertura de La saga de la luz ocupa 129 páginas e incorpora ilustraciones de Albert Arrayás. La búsqueda de historias silenciadas durante generaciones ofrece una oportunidad para alternar la lectura autónoma con conversaciones sobre la curiosidad y el pensamiento independiente.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles",
+        "otros_papeles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La promesa de la esperanza: 2 (La saga de la luz) continúa con Kin, Ana y Jon tras descubrir que su mundo no era toda la verdad. Este volumen abre esa historia; aquel la prosigue como segunda entrega.",
+      "texto": "La promesa de la esperanza continúa el descubrimiento iniciado por Kin y sus compañeros en El libro olvidado. Conviene comenzar por este volumen para conocer la sociedad que condiciona sus vidas y comprender por qué las revelaciones del viaje modifican su percepción de la realidad.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399300055"
@@ -40,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19c9cc05f8535e75",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "131182e28cca8578",
+  "origen": "chatgpt-web"
 }

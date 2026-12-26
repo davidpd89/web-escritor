@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan humor en castellano firmado por Rafael Azcona y una lectura contenida de 272 páginas. No encaja con quien evita la comedia costumbrista o prefiere novelas extensas. Su inclusión en narrativa contemporánea marca el tono.",
+      "texto": "Interesa a lectores de Rafael Azcona que quieran novela de vacaciones con choque moral. Madrid, 1958: Miguel Alonso, delineante aragonés, acepta pasar dos meses en Ibiza pagados por el padre de su amigo Antonio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Antonio busca juergas y europeas liberadas; Miguel se cree moralmente superior y rehúsa sus jueguecitos. La aparición de Odette, francesita discreta y culta, sacude sus convicciones y le revela que no es el hombre que creía ser.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda se lee como edición de Pepitas de calabaza de 272 páginas, manejable para llevar y para anotar. En Kindle se lleva completo en el móvil y permite ajustar letra y buscar pasajes.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción), comparte autoría de Rafael Azcona y el registro humorístico breve. Frente a El pisito: 70 (Ficción), también de Rafael Azcona, Los europeos: 73 (Ficción) mantiene el mismo sello editorial y formato corto, con otro escenario y personajes.",
+      "texto": "El pisito sigue a Rodolfo y Petrita, catorce años de noviazgo sin casa que se adapte a sus posibles. Los europeos cambia la vivienda por Ibiza en 1958 y el problema económico por la superioridad moral de Miguel.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418998829",
         "isbn-9788418998904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27d292b2c277b0bb",
+  "encargo": 2,
+  "fuente_hash": "43a9f48bdde87f91",
   "origen": "meta-web"
 }

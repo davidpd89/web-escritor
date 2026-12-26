@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Óscar, abogado en una gran multinacional, protagoniza una trama policiaca de suspense. Quien busca sectas, conspiraciones globales y secretos familiares tiene ese cruce en La isla de la libélulas.",
+      "texto": "Óscar, abogado de multinacional, y una libélula roja a las siete de la mañana abren esta trama para lectores adultos. Un accidente lo empuja hacia la Barcelona de 1978, una gasolinera de la calle Muntaner y negocios familiares opacos.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 18 años. El accidente de coche, la atmósfera sucia y cruda, las sectas con intereses políticos y las conspiraciones globales marcan un contenido adulto y de suspense violento.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Óscar ve una libélula roja junto a la cristalera antes de sufrir un accidente de coche. Ese golpe lo devuelve a la Barcelona de 1978, a la calle Muntaner y a unos negocios familiares con otra cara.",
+      "texto": "Tiempo, memoria y secretos bajo lo cotidiano sostienen una investigación que va del presente a 1978. La percepción alterada por la libélula roja convive con una trama policiaca de incertidumbre y negocios que ocultaban otra cara.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "430 páginas en tapa blanda de Ediciones Algorfa sostienen La isla de la libélulas de César Drago. Óscar pasa de abogado en una gran multinacional a investigar la Barcelona de 1978 y la calle Muntaner.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La memoria del alma: 6 (Narrativa) también lleva a Blanca hacia secretos oscuros de su familia tras acudir a una vidente. Aquí el detonante es una libélula roja, un accidente y una gasolinera en la calle Muntaner.",
+      "texto": "La memoria del alma lleva a Blanca ante una vidente y hacia secretos familiares oscuros. Aquí el detonante es un accidente y una libélula roja, y el pasado de Óscar se cruza con sectas y conspiraciones de alcance global.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c10675e33641baf",
+  "encargo": 2,
+  "fuente_hash": "ad98205d9af5bb8f",
   "origen": "meta-web"
 }

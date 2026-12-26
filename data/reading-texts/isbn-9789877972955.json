@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los mitos egipcios contados en historias pequeñas. Quien busque una novela larga de aventuras encontrará aquí un planteamiento breve, de 64 páginas, centrado en esos mitos.",
+      "texto": "Entre los 7 y los 10 años, Pequeñas Historias de Grandes Mitos Egipcios acerca la mitología a quienes comienzan a leer solos. Cecilia Blanco reúne versiones de relatos tradicionales pensadas para las primeras lecturas. Las aventuras de sus personajes permiten conocer el imaginario mitológico egipcio mediante historias independientes.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura y tiene 64 páginas. Es un formato resistente para un libro infantil breve que se va a abrir muchas veces o a guardar junto a otros títulos de mitos.",
+      "modulo": "edad_y_formato",
+      "texto": "Los mitos egipcios se presentan en versiones adaptadas para lectores de 7 a 10 años. El volumen tiene 64 páginas y encuadernación en tapa dura. Su formato reúne varias historias tradicionales pensadas para las primeras etapas de lectura autónoma.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeñas Historias de Grandes Mitos Japoneses y Pequeñas Historias de Grandes Mitos Egipcios presentan relatos mitológicos preparados para lectores que empiezan a leer. Cecilia Blanco utiliza en ambos libros historias breves protagonizadas por personajes legendarios. La diferencia está en la tradición cultural: uno reúne mitos japoneses y el otro, egipcios.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789877972962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b7da264391df6bb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7cbfd746f0f8f962",
+  "origen": "copilot-web"
 }

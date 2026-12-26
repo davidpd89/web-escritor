@@ -4,30 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que siguen a Jaume Clotet Planas y aceptan una lectura de 312 páginas. No encaja con quien busca una obra contemporánea o empezar sin tener en cuenta que el título lo identifica como el n.º 3.",
+      "texto": "Lectores que cierran la trilogía de Bernat Balaguer llegan al traslado de una espada ancestral de París a Barcelona. La espada de Vilardella conecta una misión del siglo XIII con el presente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, de Ediciones Destino, un formato que protege mejor un volumen de 312 páginas pensado para conservar o regalar. Al no figurar tapa blanda, Kindle ni audiolibro, la lectura se hace en el ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Una exposición en Barcelona recibe un arma capaz de liberar a Satanás y decidir el futuro humano. Historia y fantasía se cruzan poniendo a prueba fe, coraje y memoria de Bernat Balaguer.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La calavera del apóstol (La hermandad del ángel caído, 2) (Novela) porque ambas obras son de Jaume Clotet Planas. Se diferencian en la numeración que muestran sus títulos: La espada del rey: 3 (Áncora & Delfín) frente al 2 de La hermandad del ángel caído.",
+      "texto": "La calavera del apóstol, segunda parte, investiga un robo en Sant Pere de Rodes con Bernat y Berta Bosch. La espada del rey cierra la trilogía centrando el peligro en Vilardella y su misión medieval.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423370597"
@@ -36,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "143b2587e2be88cc",
+  "encargo": 2,
+  "fuente_hash": "951fe1027226f37d",
   "origen": "meta-web"
 }

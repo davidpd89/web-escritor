@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a Benito Pérez Galdós en una novela histórica breve, de 192 páginas. No encaja con quien busque narrativa actual o una historia sin trasfondo histórico.",
+      "texto": "Se lo recomendaría a lectores que empiezan Episodios nacionales por su primera serie. Trafalgar, publicada en 1873, narra batalla naval de 1805 desde joven Gabriel de Araceli en 192 páginas.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para una novela de 192 páginas que se puede llevar y leer fuera de casa. También resulta práctico para subrayar o para una primera lectura de Benito Pérez Galdós sin cargar con un volumen grande.",
+      "modulo": "encaje_documentado",
+      "texto": "Entusiasmo juvenil templado por experiencia ante heroísmo, desorganización y derrota hispano-francesa. Historia colectiva filtrada por personaje que encarna aspiraciones y miserias del país, con ironía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Episodios Nacionales: La Guerra de la Independencia reúne estuche amplio hasta Arapiles; este volumen aísla Trafalgar inicial. Trafalgar: Episodios Nacionales, 1 ofrece misma novela en bolsillo de Biblioteca Pérez Galdós, cambia colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491819622",
+        "isbn-9788420693712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69000a0e7b751b7c",
+  "encargo": 2,
+  "fuente_hash": "f30811a02c89d9c0",
   "origen": "meta-web"
 }

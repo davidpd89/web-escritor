@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título Historia de amor inesperada Vol. 4 identifica este libro como el volumen 4 de la obra de PIBI. Se trata de una historia romántica presentada en formato de cómic o novela gráfica, por lo que combina una trama sentimental con narración visual.",
+      "texto": "Para lectores de la serie que llegan al cuarto volumen de cinco y siguen la relación en orden. En 256 páginas, el regreso a la empresa, el muro de Tae-jun y el accidente de Won-young mueven una reconciliación aún bloqueada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Historia de amor inesperada Vol. 4 se publica en tapa blanda, con 256 páginas. Tsubaki firma esta edición en castellano, fechada el 17 de septiembre de 2026 e identificada con el ISBN 9791388074912.",
+      "modulo": "encaje_documentado",
+      "texto": "Romance de empresa y distancia emocional: Won-young multiplica planes para coincidir con Tae-jun, todavía dolido. Cuando resulta herido ayudando al señor Park, la preocupación rompe la estrategia de ignorarlo y pone los sentimientos en primer plano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia de amor inesperada Vol. 5, de PIBI, continúa la misma historia romántica y presenta a Tae-jun y Won-young ante una nueva oportunidad para su relación. La diferencia es la numeración: Historia de amor inesperada Vol. 4 lleva el número 4 en el título, mientras que el volumen 5 identifica una entrega posterior centrada en la continuidad de ese vínculo sentimental.",
+      "texto": "Historia de amor inesperada Vol. 3 se centra en salir juntos mientras Won-young oculta que se acercó a propósito y prepara su confesión. El Vol. 4 cambia culpa y secreto por separación, planes en la empresa y un accidente que fuerza a Tae-jun a reaccionar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388441332"
+        "isbn-9791388074080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3799d6988f0351ba",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ffeb041160138a0d",
+  "origen": "meta-web"
 }

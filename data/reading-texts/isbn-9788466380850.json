@@ -4,37 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los relatos de Jorge Luis Borges son el centro de Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas). Sus 224 páginas reúnen una propuesta de narrativa literaria para adultos que buscan leer cuentos en lugar de seguir una única novela extensa.",
+      "texto": "Interesa a lectores que empiezan por el Borges más reconocido en dieciséis cuentos. La muerte y la brújula aporta lo policiaco y La lotería en Babilonia lo fantástico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las ruinas circulares, Tlön, Uqbar, Orbis Tertius y El Sur alternan irreal, imaginario y destino. Un laberinto creciente abarca pasado, porvenir y astros como imagen del conjunto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición conmemorativa de Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas) se publicó el 26 de marzo de 2025 bajo el sello Penguin Bolsillo. Reúne 224 páginas en castellano y tapa dura, mientras que el catálogo también recoge una edición de Cuentos completos (edición especial en tapa dura), que abarca todos los cuentos de Jorge Luis Borges.",
+      "texto": "Edición especial conmemorativa en tapa dura de Penguin Bolsillo, con 224 páginas. Ricardo Piglia y García Márquez aparecen citados para medir una influencia que cambió escribir y leer.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
         "edicion",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas) puede compararse con Cuentos completos (edición especial en tapa dura), también de Jorge Luis Borges. Ambos permiten acercarse a sus relatos, pero Cuentos completos reúne toda su producción cuentística, mientras que Ficciones es un título individual de 224 páginas.",
+      "texto": "Cuentos completos reúne todos los cuentos de Borges en 560 páginas de tapa dura. Ficciones selecciona dieciséis piezas fundacionales, de La lotería en Babilonia a El Sur.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466392297"
@@ -43,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08af4430bf66e042",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "81f669c4b6328963",
+  "origen": "meta-web"
 }

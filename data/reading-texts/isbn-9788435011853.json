@@ -4,30 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los relatos de Mercè Rodoreda y de la fantasía breve en castellano. Quien busque una novela larga o una lectura lineal encontrará aquí piezas cortas de 144 páginas.",
+      "texto": "Aficionados a relato breve leerán diecinueve viajes a pueblos y treinta y ocho flores inventadas. Humor, crudeza, grandezas y mezquindades conviven en 144 páginas depuradas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 144 páginas se conservan bien y se prestan al regalo. En Kindle se lleva entero en el móvil para lecturas cortas, y en audiolibro se escucha por relatos sin necesidad de seguir el texto.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos recopilaciones de 1980, escritas en Romanyà de la Selva y Ginebra, forman volumen. Fuerza inventiva, potencia lírica y simplicidad trabajada recrean pulsiones y condición humana.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La calle de las Camelias (Edhasa Literaria), también de Mercè Rodoreda, Viajes y flores (Edhasa Literaria) se presenta como relatos y no como novela. Comparten autora y editorial, pero la forma breve de este libro permite leer cada pieza por separado.",
+      "texto": "La calle de las Camelias culmina técnica realista iniciada en La Plaza del Diamante. Viajes y flores cambia novela realista por relatos imaginarios y piezas breves florales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788435011860"
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0783b5753eb1e4b5",
+  "encargo": 2,
+  "fuente_hash": "8abe49ddf98e12d7",
   "origen": "meta-web"
 }

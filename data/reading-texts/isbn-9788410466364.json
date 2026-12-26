@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores que disfrutan de las aventuras donde conviven elementos fantásticos y de ciencia ficción. El título lo identifica como el n.º 4 de Carl el Mazmorrero y sus 592 páginas responden mejor al interés por continuar una serie extensa que a la búsqueda de una novela breve e independiente.",
+      "texto": "Cuarta entrega de Carl el Mazmorrero, de siete, para lectores del LitRPG de Matt Dinniman ya en la mazmorra. En el quinto piso, una burbuja encierra cuatro castillos y quince días para capturarlos y abrir las escaleras.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 592 páginas en castellano y permite incorporar este volumen a una colección física de la serie. La versión Kindle facilita su lectura fuera de casa, reduce el espacio necesario para conservar las entregas y permite ajustar el tamaño de letra durante sesiones prolongadas.",
+      "modulo": "encaje_documentado",
+      "texto": "Una fortaleza voladora de gnomos guerreros, un castillo de arena, un submarino ruinoso y una cripta con trampas componen la prueba. Carl necesita a mazmorreros de bajo nivel aún vivos, y confiar en ellos es parte del riesgo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mascarada del carnicero (Carl el Mazmorrero 5) comparte autoría y serie con esta novela de Matt Dinniman, aunque su título la sitúa en una posición posterior. Carl el Mazmorrero (Character Limited Edition) ofrece otra referencia de la misma serie, diferenciada por su presentación como edición limitada.",
+      "texto": "La mascarada del carnicero continúa en el sexto piso, convertido en coto de caza para turistas. Carl el Mazmorrero abre la serie; este cuarto volumen se distingue por la misión cooperativa de los cuatro castillos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788419260734",
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5bdbb95203232ff",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0cebc9044c984530",
+  "origen": "meta-web"
 }

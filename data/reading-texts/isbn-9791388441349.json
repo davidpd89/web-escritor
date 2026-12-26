@@ -4,14 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mega-City Uno envía a sus criminales más antisociales al Sector 301, donde asesinan a la jefa Rohan. El Juez Dredd debe limpiar una comisaría corrupta en una saga con guion de John Wagner.",
+      "texto": "Seguidores del Juez Dredd que busquen una saga señalada tienen El Pozo, con guion de John Wagner y dibujo de Carlos Ezquerra y Colin MacNeil. Dredd recibe el encargo de reducir crímenes en el Sector 301 y convertir su comisaría corrupta en delegación ejemplar tras el asesinato de la jefa Rohan.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mega-City Uno vierte inadaptados y criminales antisociales en el Sector 301, una alcantarilla abierta. Su comisaría apesta a corrupción y Dredd debe convertirla en delegación ejemplar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juez dredd: Turno de Servicio vol. 1 comparte personaje y a Colin MacNeil entre sus autores. El Pozo se distingue por el Sector 301, la muerte de Rohan y la aparición de Galen DeMarco y Buell.",
+      "texto": "Juez dredd: Turno de Servicio vol. 1 trata vivienda, delincuencia, empleo y mutantes de la Tierra Maldita en Mega-City Uno. El Pozo concentra la crisis en el Sector 301 y su comisaría corrupta.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -23,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "883fd3c6c54f8c6f",
+  "encargo": 2,
+  "fuente_hash": "8115b3d42df8e860",
   "origen": "meta-web"
 }

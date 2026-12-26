@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Platino Clásicos Ilustrados reúne en esta presentación de Drácula el interés por la literatura clásica de terror y las colecciones ilustradas. El volumen publicado por Plutón Ediciones alcanza las 448 páginas.",
+      "texto": "Para quien valora clásicos ilustrados en tapa dura con cantos tintados. El vampiro abandona su castillo en Transilvania para sembrar terror en Inglaterra, en la novela aparecida en 1897.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Figura icónica de leyendas vampíricas cuyo impacto inspiró versiones e imitadores desde la novela de 1897. El conflicto es el desplazamiento del conde desde su castillo en Transilvania hasta Inglaterra, dejando muerte y miedo a su paso. Esta presentación ilustrada por Alexis Chan ayuda a seguir ese viaje como clásico visual, con cantos tintados y marcapáginas de hilo.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ilustraciones de Alexis Chan, formato de 13,5 por 18,5 cm, marcapáginas de hilo y cantos tintados distinguen este Platino Clásicos Ilustrados. Es objeto de estantería además de lectura del texto de Stoker.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La novela de Bram Stoker comparte autor y obra con Drácula: 65 (Piel de clásicos), aunque pertenece a otra colección editorial. Cuentos góticos (Álbumes ilustrados) comparte la vertiente gótica y la presentación vinculada a colecciones ilustradas, pero reúne textos de varios escritores.",
+      "texto": "Cuentos góticos junta contribuciones de Shelley, Christina Rossetti, Stoker y Poe en colección ilustrada. La guarida del gusano blanco lleva a Stoker a Derbyshire; este volumen se centra en ilustrar al conde y su viaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497945356",
-        "isbn-9788414073575"
+        "isbn-9788414073575",
+        "isbn-9788413938530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12380832d3ccd80b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cc92dabf668e3bd3",
+  "origen": "meta-web"
 }

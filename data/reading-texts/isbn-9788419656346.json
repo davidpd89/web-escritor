@@ -1,45 +1,37 @@
 {
   "id": "isbn-9788419656346",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hans Thörn Durefelt y Martina Thörn Durefelt firman Astrología para el alma, publicado por Kepler. Sus 216 páginas vinculan la astrología con el alma, no con un horóscopo por signos nombrado en el título.",
+      "texto": "Quien empieza con su carta astral, o ya sabe algo de astrología, puede seguir esta guía paso a paso. Hans Thörn Durefelt y Martina Thörn Durefelt ordenan signos, casas, planetas y aspectos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kepler ofrece Astrología para el alma en tapa blanda, Kindle y audiolibro. El impreso lleva el ISBN 9788419656346 y suma 216 páginas en castellano. Su fecha editorial es 2026-11-17.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los doce signos y las doce casas se leen junto a elementos, ángulos y planetas. Quirón y los nodos lunares desplazan la interpretación hacia heridas, propósito y temas recurrentes.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "isbn13",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los signos del Zodiaco y el amor, de Linda Goodman, limita su título a los signos y el amor. Astrología para el alma, de Hans Thörn Durefelt y Martina Thörn Durefelt, plantea la astrología desde el alma.",
+      "texto": "El manual del horóscopo chino trabaja con el animal que corresponde a cada persona. Astrología para el alma interpreta en cambio la carta astral completa, con casas espirituales y nodos lunares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416344499"
+        "isbn-9788410164567"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb51d372b215eb5a",
+  "encargo": 2,
+  "fuente_hash": "9e4c14f15ae46578",
   "origen": "meta-web"
 }

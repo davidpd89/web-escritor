@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1352 páginas convierten Cuentos completos: 337 (Voces / Literatura), de Stefan Zweig, en una recopilación para leer por piezas. Páginas de Espuma lo incluye en relatos, con el alcance que anuncia la palabra completos.",
+      "texto": "La narrativa breve completa de Stefan Zweig aparece reunida cronológicamente en este volumen de 1352 páginas. Interesa a lectores que quieren seguir la evolución de su escritura desde la Viena de finales del siglo XIX hasta las guerras mundiales. Los relatos exploran obsesiones, conflictos psicológicos y decisiones que alteran la vida de sus personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ordenación cronológica permite observar cómo cambian los relatos de Zweig a medida que se transforma el contexto europeo. Sus personajes afrontan deseos, obsesiones y contradicciones entre la razón y los impulsos. El volumen incluye Novela de ajedrez, Mendel, el de los libros, Amok y Sueños olvidados, junto con textos menos conocidos en español.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Ante Cuentos de Stefan Zweig, este volumen añade completos y alcanza 1352 páginas en Voces / Literatura. Amok, en cambio, se presenta con un solo título y no como recopilación completa de cuentos.",
+      "modulo": "esta_edicion",
+      "texto": "Alberto Gordo firma una nueva traducción de toda la narrativa breve de Stefan Zweig, reunida por primera vez en español en un único volumen ordenado cronológicamente. Páginas de Espuma publica esta recopilación en tapa dura y con 1352 páginas. Incluye tanto relatos conocidos como otros que habían tenido menor difusión en español.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Stefan Zweig reúne cuatro piezas breves, mientras que Cuentos completos presenta toda su narrativa corta en orden cronológico. Los ojos del hermano eterno. Amok concentra la lectura en dos relatos de ambientación oriental. Esta recopilación amplía el recorrido desde los primeros textos hasta obras como Novela de ajedrez y Mendel, el de los libros.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408320463",
-        "isbn-9781021186362"
+        "isbn-9788411485890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56114dd0e535bc07",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aac1e76fea0a1355",
+  "origen": "copilot-web"
 }

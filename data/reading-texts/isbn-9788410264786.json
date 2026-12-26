@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela gráfica que disfrutan de la ciencia ficción en viñetas. Anabel Colazo firma una historia contada con imagen y texto para quien prefiere ese formato. No encaja con quien busca una novela solo con texto o un cómic infantil.",
+      "texto": "Para lectores de novela gráfica ecológica en 140 páginas de Anabel Colazo. Noa reparte por caminos marcados en noche perpetua tras meteorito, hasta que mago lo desvía de itinerario.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato habitual para leer novela gráfica en casa o llevarla en la mochila. Sus 140 páginas permiten una lectura completa en una o dos sesiones. Quien busque tapa dura, edición digital o audiolibro no lo encontrará entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Meteorito sumió todo en oscuridad y gente vive noche perpetua sin pensar en sol sobre piel, preocupada por sobrevivir un día más. Noa reparte por itinerarios conocidos hasta que mago lo empuja a ruta imposible de vislumbrar, en alegoría ecológica sobre identidad y conexión en mundo en transformación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Encuentros cercanos (Anabel Colazo) comparte autora y terreno de ciencia ficción, por lo que sirve para seguir su forma de narrar en viñetas. El Cristal Imposible (La mansión en llamas) también es de Anabel Colazo y mantiene esa autoría, pero su título apunta a otro escenario y a otra historia. Quien ya conoce a la autora puede comparar cómo cambia el mundo en cada obra.",
+      "texto": "No mires atrás parte de Blanca que niega fantasmas y de un cadáver en playa, sin noche perpetua. Encuentros cercanos investiga El Cruce como enclave de misterio, frente a repartidor y mago en oscuridad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418809002",
         "isbn-9788416400799",
-        "isbn-9788494323270"
+        "isbn-9788410264816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9088c23fa8688937",
+  "encargo": 2,
+  "fuente_hash": "8e3faaa14ffe0810",
   "origen": "meta-web"
 }

@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La granja es el escenario de Susaeta - La granja (Caleidoscopio), título infantil de Susaeta Ediciones en castellano. Caleidoscopio nombra la colección que lo acoge y lo diferencia de Bienvenido a la granja. Su publicación es del 9 de septiembre de 2026.",
+      "texto": "La granja reúne desde los 6 años actividades de coloreado y pegatinas relacionadas con el entorno rural. Interesa a niños que quieren conocer escenas de la vida en una granja mientras trabajan sobre ilustraciones. El conjunto incorpora rotuladores y láminas para realizar distintas tareas manuales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta Ediciones edita Susaeta - La granja (Caleidoscopio) en tapa dura con 64 páginas y ISBN 9791370342722. El texto está en castellano. La lista de formatos no incluye tapa blanda, Kindle ni audiolibro.",
+      "modulo": "como_se_utiliza",
+      "texto": "El cuaderno permite colorear escenas de granja con los rotuladores incluidos y completarlas mediante pegatinas. Las láminas se utilizan como base para las actividades, que combinan observación y trabajo manual. El niño puede recorrer las distintas propuestas mientras se familiariza con elementos del entorno rural.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada empieza en los 6 años y el volumen contiene 64 páginas de actividades. Sus dimensiones de 23 × 29 cm ofrecen espacio para trabajar con rotuladores y pegatinas sobre escenas de granja. El formato reúne materiales de coloreado y ejercicios manuales dentro de una misma temática.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "isbn13",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Dragones (Caleidoscopio) comparte Caleidoscopio y cambia la granja por dragones. Bienvenido a la granja también sitúa su título en la granja, sin la referencia a Caleidoscopio.",
+      "texto": "Susaeta - Dragones utiliza el mismo formato Caleidoscopio que La granja, con láminas para colorear, pegatinas y rotuladores. La diferencia está en las escenas: criaturas fantásticas en Dragones y vida rural en La granja. En la granja incorpora otra forma de interacción con el entorno rural mediante una pizarra para dibujar y sonidos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342739",
-        "isbn-9791370341749",
-        "isbn-9791370344160"
+        "isbn-9791370344160",
+        "isbn-9791370343156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02baad88a3049695",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "80629c08f4c01820",
+  "origen": "copilot-web"
 }

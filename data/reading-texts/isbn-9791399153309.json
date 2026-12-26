@@ -1,47 +1,42 @@
 {
   "id": "isbn-9791399153309",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aves y su estudio constituyen el tema de Ornitología, de Giselle Clarkson. El libro pertenece al ámbito infantil y combina esa orientación con una materia de divulgación científica. Su contenido se identifica con la ornitología, la disciplina dedicada al estudio de los pájaros.",
+      "texto": "Desde 8 años, para niños que ven pájaros a diario y quieren saber qué están mirando. Doce aves reconocibles, de águilas y búhos a patos, cisnes y aves marinas, sirven de puerta de entrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento cuatro páginas en tapa dura cuadrada, guía de campo ilustrada por la propia Giselle Clarkson. Encaja desde 8 años por preguntas concretas: huesos huecos, criaturas en las plumas, forma de las patas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ornitología, de Giselle Clarkson, se presenta en tapa dura y tiene 104 páginas. Libros del Zorro Rojo publica esta edición infantil de divulgación científica en castellano. El volumen dedicado al estudio de las aves está identificado mediante el ISBN 9791399153309.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "¿Quién come a quién? (Aprender y descubrir), de Aleksandra Mizielinska y Daniel Mizielinski, comparte con Ornitología el interés por el mundo animal desde una perspectiva de aprendizaje. ¿Quién come a quién? plantea una pregunta sobre las relaciones alimentarias entre seres vivos, mientras que Giselle Clarkson centra Ornitología en el estudio de las aves. La diferencia está entre una relación ecológica y un grupo concreto de animales.",
+      "texto": "Las gallinas no vuelan se concentra en una sola ave y su descendencia sorprendente. Cómo construir un ser humano gira el juego hacia el cuerpo humano; Ornitología compara doce aves para leer cualquier pájaro que aparezca.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788494164552"
+        "isbn-9788419889669",
+        "isbn-9791399037067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9aa3b4dfbb0bde88",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e4942fd32be7be7a",
+  "origen": "meta-web"
 }

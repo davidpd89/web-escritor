@@ -4,51 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa romántica contemporánea y con quienes coleccionan las novelas de Alice Kellen. Por género y extensión, responde a una búsqueda distinta de la de quien prefiere relatos breves o ficción ajena a las relaciones amorosas.",
+      "texto": "Una edición especial de Nosotros en la luna reúne el romance epistolar de Rhys y Ginger en tapa dura con cantos decorados. Interesa a lectores que buscan una historia sobre la distancia y el autoconocimiento, además de una presentación de colección. El encuentro inicial en París da paso a una relación sostenida por mensajes y confidencias.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rhys y Ginger coinciden en París y continúan comunicándose pese a vivir en lugares distintos. Sus correos permiten compartir dudas y deseos mientras sus circunstancias personales evolucionan. La dificultad de mantener un vínculo sin proximidad física plantea un conflicto entre el afecto creciente, las expectativas individuales y el temor a sufrir.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial incorpora decoración en los bordes de las páginas y una encuadernación en tapa dura. Pertenece a Colección Especial de Booket y reúne 480 páginas en castellano.",
+      "texto": "Lanzada el 19 de noviembre de 2025, esta edición limitada de Nosotros en la luna se presenta en tapa dura y cuenta con 480 páginas. Sus cantos tintados aportan un acabado decorativo que la distingue de las presentaciones ordinarias. Conserva la historia de Rhys y Ginger, construida alrededor de su encuentro en París y su correspondencia posterior.",
       "evidencias": [
+        "fecha_publicacion",
+        "edicion",
+        "numero_paginas",
         "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta la novela completa en un volumen de 480 páginas con cantos decorados. La combinación de encuadernación rígida y acabado ornamental está orientada al regalo y a la conservación del ejemplar, más que a reducir su volumen durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mapa de los anhelos (edición especial con cantos tintados) (Planeta) comparte con esta novela la autoría de Alice Kellen y el tratamiento decorativo de los cantos. Son obras distintas de la misma escritora que permiten mantener una presentación ornamental común dentro de una colección personal.",
+      "texto": "El mapa de los anhelos comparte con Nosotros en la luna el interés por el amor y la búsqueda personal, aunque este último desarrolla su relación mediante correos electrónicos entre dos personas que viven separadas. El Club del Olvido también explora los vínculos afectivos, pero traslada el conflicto a un grupo de amigos cuyos secretos amenazan su convivencia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408268154",
+        "isbn-9788408318255",
         "isbn-9788408321521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bab0b0b01c3b93a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1ded5ee42705de9d",
+  "origen": "copilot-web"
 }

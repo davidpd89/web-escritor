@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de manga josei interesados por un relato gráfico vinculado a biografías y memorias. El título lo identifica como el n.º 01/05, inicio de una serie de cinco.",
+      "texto": "Para lectoras de manga josei autobiográfico, primera entrega de Akiko Higashimura en tercero de bachillerato. Akiko Hayashi presume convencidísima de dibujar bien hasta chocar con el profesor Hidaka.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 152 páginas de Planeta Cómic. Es un tomo breve en papel para empezar la serie y valorar su dibujo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Hidaka enseña pintura, lleva espada de bambú y la denigra en recuerdos dramáticos de aspirante a manga shojo. El choque entre orgullo juvenil y maestro severo abre la serie en 152 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lienzo en blanco nº 02/05: 2 (Manga Josei), de Akiko Higashimura, continúa esta misma serie. También comparte autoría con Princess Jellyfish nº 01/09: 1 (Manga Josei), pero aquí el título anuncia otro relato.",
+      "texto": "Lienzo en blanco nº 02/05 supera exámenes de Bellas Artes con Hidaka. La primera se queda en bachillerato y espada de bambú, frente a Lienzo en blanco nº 03/05 volviendo a Miyazaki.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387918750",
-        "isbn-9788411408578"
+        "isbn-9791387920555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f20fc3e4461be114",
+  "encargo": 2,
+  "fuente_hash": "5f4a47c27747ce47",
   "origen": "meta-web"
 }

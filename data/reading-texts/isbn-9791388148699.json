@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Supernova, de Alejandro Sánchez Granados, se sitúa en la narrativa contemporánea con elementos de fantasía. Su clasificación combina ambas vertientes, por lo que se orienta a lectores adultos interesados en una obra narrativa que reúne esos registros.",
+      "texto": "Para lectores de narrativa contemporánea, Alejandro Sánchez Granados sigue a Amanda, comerciante de souvenirs con tienda floja. Tras pensarlo en Día de los Muertos decide cerrar y trabajar para Glamorosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Supernova puede adquirirse en tapa blanda o Kindle. La edición impresa de Uno Editorial tiene 222 páginas en castellano y lleva el ISBN 9791388148699; Kindle ofrece la alternativa digital de la obra de Alejandro Sánchez Granados.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Ahora el viento es más oscuro, de Osiris Madera, y Supernova, de Alejandro Sánchez Granados, pertenecen al ámbito de la narrativa. La primera anuncia desde su título una referencia al viento y la oscuridad, mientras que Supernova introduce una referencia astronómica y combina narrativa contemporánea con fantasía.",
+      "modulo": "encaje_documentado",
+      "texto": "En el taller hace ropa variada, conoce compañeras nuevas y mantiene amigos de siempre que le desean suerte. El cambio laboral sostiene una historia breve de 222 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Paraíso de las Damas, de Émile Zola, lleva a Denise provinciana a París con sus hermanos. Supernova cambia souvenirs por taller Glamorosa, mientras Ese algo especial es romance juvenil de arriesgarse.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781105061615"
+        "isbn-9788408333227",
+        "isbn-9791388015526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d0cd771b7ccc5b1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2e5093cfede1b3b0",
+  "origen": "meta-web"
 }

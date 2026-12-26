@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que buscan misterio y thriller, con el título identificado como el n.º 01. Quien prefiera novela solo en texto encontrará aquí narración gráfica en 176 páginas.",
+      "texto": "Recomendado para lectores de western moderno en cómic, en el libro 1 de 2 de That Texas Blood. Joe Bob Coates duda de su eficacia como sheriff del condado de Ambrose tras una pelea por una cazuela.",
       "evidencias": [
-        "categorias",
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Randy Terrill vuelve de Los Ángeles tras la muerte misteriosa de su hermano y desata violencia con raíces de traición y sangre. Recopila los números 1 a 6 en 176 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "That Texas Blood nº 01: 1 (Thriller), de Chris Condon y Jacob Phillips, en tapa dura de Planeta Cómic conviene si se va a guardar el tomo junto a los siguientes números y se quiere ver cada página gráfica completa sin ampliar. Sus 176 páginas quedan mejor protegidas en la estantería y al prestarlo, aunque el ejemplar pesa más para llevarlo a diario. En Kindle encaja para leerlo en tableta o móvil fuera de casa y no cargar con el tomo, a cambio de perder presencia física y facilidad para hojear hacia atrás buscando una viñeta.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La continuación natural para comparar es That Texas Blood nº 02, de Chris Condon, Jacob Phillips, por compartir serie y autoría. Frente a ese segundo tomo, este volumen abre la numeración con el n.º 01 en el título.",
+      "texto": "That Texas Blood nº 02 retrocede a septiembre de 1981, con secta asesina, niño muerto y hermana desaparecida en un rancho. Son of Violence cambia Texas por escuela de Ginza y alerta sobre Ken Komatsubara.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103445"
+        "isbn-9791388103445",
+        "isbn-9791370520250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47a3a4fef9b3ab53",
+  "encargo": 2,
+  "fuente_hash": "0d559d24fba53b21",
   "origen": "meta-web"
 }

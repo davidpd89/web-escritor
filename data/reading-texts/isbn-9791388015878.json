@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos dispuestos a afrontar Anna Karénina (VINTAGE), de Lev Tolstói, en una edición de 608 páginas. Es una lectura larga para varias semanas, no un título breve para niños ni para quien busque terminar en dos tardes. Quien prefiera empezar por un texto corto del mismo autor debería mirar otra opción.",
+      "texto": "Coleccionistas de clásicos en tapa dura seguirán a Anna Karénina entre su esposo, su hijo y el conde Vronski. Levin aporta el contrapunto de trabajo, amor honesto y vida retirada en 608 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 608 páginas aguantan mejor la relectura, el préstamo y el paso del tiempo en la estantería. También funciona como regalo para un lector de Lev Tolstói, porque el ejemplar se presenta como objeto duradero. A cambio, pesa más para llevar a diario y se lee mejor apoyado en casa.",
-      "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con La muerte de Iván Ilich, de Lev Tolstói, por compartir autoría. Se diferencia en extensión y planteamiento, porque Anna Karénina (VINTAGE) es un volumen de 608 páginas frente a una historia centrada en Iván Ilich.",
+      "modulo": "encaje_documentado",
+      "texto": "Bailes con candelabros, viajes invernales y miradas sostenidas empujan a Anna entre deseo y normas sociales. Honor, reputación y amor chocan mientras Levin busca verdad lejos del ruido mundano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Dama de las Camelias sitúa una relación intensa en el París del siglo XIX con Marguerite como centro. El Paraíso de las Damas sigue a Denise, provinciana sin recursos que llega a París con sus dos hermanos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491056218"
+        "isbn-9791388015540",
+        "isbn-9791388015526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c2b142c71256262",
+  "encargo": 2,
+  "fuente_hash": "5ab7cd2ed2b0e6c5",
   "origen": "meta-web"
 }

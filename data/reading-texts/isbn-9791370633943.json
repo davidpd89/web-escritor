@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un personaje se transforma mientras se prepara para conocer a su alma gemela, en una novela romántica de 138 páginas de Manuel Díaz Gómez. Las señales del destino y los giros hacia el desenlace estructuran esa búsqueda amorosa.",
+      "texto": "Novela corta de 138 páginas para lectores de romance contemporáneo que prefieren tramas ligeras con giros de encuentro. Manuel Díaz Gómez plantea un recorrido centrado en la preparación interior ante el amor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sigue el cambio de uno de sus personajes mientras aprende a leer señales afectivas antes de un desenlace con vuelcos. El conflicto pesa más en la disposición personal que en un escenario complejo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todas las veces que se te acelera el corazón (Romántica), de Carmen Arteaga, también plantea un nuevo comienzo amoroso. Mientras nadie nos vea parte de una chica invisible, frente al personaje que aquí se prepara para un encuentro.",
+      "texto": "Con La teoría del andén comparte el motivo del cruce inesperado, pero aquí el acento recae en el trabajo previo sobre uno mismo. Frente a Todas las veces que se te acelera el corazón, reduce la extensión a un formato más compacto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419831958",
-        "isbn-9788412906974"
+        "isbn-9788409955091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f989ec98b3d2876e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f8b19cce9f538967",
+  "origen": "gemini-web"
 }

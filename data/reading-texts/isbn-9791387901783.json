@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Treinta y dos páginas en tapa dura estructuran Pequeña Biblioteca Disney. Mickey descubre los insectos, de Disney. Publicado por Libros Disney el 2026-09-09 y clasificado en Infantil y juvenil > Edad sin indicar, toma el descubrimiento de los insectos como eje narrativo.",
+      "texto": "Niños de 3 años que empiezan con cuentos cortos acompañan a Mickey y a sus sobrinos entre hormigas, mariposas y abejas. La fascinación de Mickey por los bichos convierte las curiosidades sobre insectos en el hilo de la lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 32 páginas y la edad indicada de 3 años lo sitúan en primeros pasos de lectura compartida. Forma parte de Pequeña Biblioteca Disney, colección de cuentos de Disney, Pixar y Marvel para los más pequeños.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte formato de colección breve con Pequeña Biblioteca Disney. Stitch es educado, de Disney, centrada en hábitos de conducta. En cambio, Pequeña Biblioteca Disney. Mickey descubre los insectos gira hacia la observación de insectos, distanciándose de la narrativa seriada de Agente Stitch 4. Doble desafío: Narrativa, de Disney.",
+      "texto": "Pequeña Biblioteca Disney. Stitch es educado comparte colección y propósito de primeros cuentos. Cambia el aprendizaje: modales con Stitch frente a descubrir insectos con Mickey, sus sobrinos, hormigas y abejas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901486",
-        "isbn-9791387901493"
+        "isbn-9791387901486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f857945e9916d22",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6cac169126bebe16",
+  "origen": "meta-web"
 }

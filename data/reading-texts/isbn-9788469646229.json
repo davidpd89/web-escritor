@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Momokis en la nieve está dirigido a la primera infancia, desde los 0 años, dentro de una colección de primeros diccionarios visuales. Su planteamiento se aleja de los libros infantiles destinados a lectores que ya buscan historias largas y autónomas.",
+      "texto": "Desde los 2 años, Los Momokis en la nieve introduce los juegos de invierno mediante personajes y escenas ilustradas. Los colores y las situaciones sencillas ayudan a reconocer elementos de la estación y ampliar vocabulario. El formato de cartón permite que los pequeños participen manipulando el libro durante la lectura compartida.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se puede utilizar como primer contacto con los libros visuales, pasando las páginas y observando su contenido junto a una persona adulta. Sus 28 páginas permiten repartir la exploración en sesiones breves, sin necesidad de completar el libro de una vez.",
+      "texto": "Cada escena puede observarse y comentarse en voz alta para identificar colores y elementos relacionados con la nieve. El adulto puede señalar detalles mientras el niño los nombra o los busca en la ilustración. La presentación en cartón facilita que los pequeños pasen las páginas y repitan la actividad de reconocimiento visual.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Los Momokis en la nieve reúne 28 páginas en un volumen físico destinado a la manipulación y la lectura compartida. Este formato permite colocarlo abierto durante la observación de las páginas y conservarlo en una biblioteca infantil.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 28 páginas de cartón están recomendadas desde los 2 años y presentan escenas breves sobre el invierno. El tamaño manejable permite que los niños hojeen el libro con ayuda o de forma progresivamente autónoma. Los colores y las expresiones de los Momokis apoyan la comprensión de situaciones sencillas y el aprendizaje de primeras palabras.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Momokis buscan casa pertenece al mismo entorno de primeros diccionarios visuales que Los Momokis en la nieve, y ambos llevan la firma de Claudia Rueda. La diferencia temática aparece en los títulos: uno se centra en la búsqueda de una casa y el otro sitúa a los personajes en la nieve.",
+      "texto": "Los Momokis buscan casa también utiliza ilustraciones expresivas y escenas cotidianas para trabajar el vocabulario infantil, pero se ocupa de la vivienda y sus espacios. Los Momokis en la nieve traslada el aprendizaje a los juegos invernales y el reconocimiento de colores. Ambos están pensados para primeras lecturas compartidas y permiten comentar las imágenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788469646212"
@@ -45,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cda38ae271cd6606",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d458a2a365138e51",
+  "origen": "copilot-web"
 }

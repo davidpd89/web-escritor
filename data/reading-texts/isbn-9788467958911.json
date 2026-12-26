@@ -4,27 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que ya siguen la serie, pues el título lo identifica como el n.º 4. Quien empiece desde cero o busque una historia autoconclusiva tendrá que tener en cuenta esa numeración.",
+      "texto": "Cuarta novela para quien sigue la historia original tras el manhwa oficial y la serie. La coalición coreano-japonesa parte a recuperar Jeju y se desmorona ante el rey de las hormigas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 304 páginas. Es la opción en papel para continuar la serie en la estantería junto a los volúmenes anteriores.",
+      "modulo": "encaje_documentado",
+      "texto": "Jeju y la hormiga reina marcan el plan de los cazadores coreanos, que tiemblan al ver que algo va mal. La Asociación de Cazadores de Japón revela intenciones mientras llega un salvador en el momento crítico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Solo leveling 05 novela: 5, también de CHUGONG y con el título identificado como el n.º 5. Ambos comparten autoría y serie; este volumen es el anterior en la numeración.",
+      "texto": "Solo leveling 05 novela continúa tras Jeju con Sung Jinwoo considerado héroe y un portal en Tokio. Solo leveling 04 novela se queda en la expedición a Jeju y el rey de las hormigas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467958928"
@@ -33,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9323fb24d25a811c",
+  "encargo": 2,
+  "fuente_hash": "ba6e8b11e8495b0f",
   "origen": "meta-web"
 }

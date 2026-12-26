@@ -4,37 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jake Fisher y Natalie sostienen el misterio para quien acepta una desaparición de seis años como motor. Quien no quiere una historia de amor convertida en mentira encontrará otro tono en otro libro.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Harlan Coben parte de una boda presenciada por Jake Fisher y de seis años de silencio sobre Natalie. El dato que cambia el caso es que ella no contrajo ese matrimonio y lleva desaparecida todo ese tiempo.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "400 páginas dan tres usos distintos: tapa blanda para seguir a Jake Fisher en papel, Kindle para llevar Seis años (Serie Negra) en el móvil y audiolibro para escucharlo en paseos o trayectos. Quien alterna lectura y escucha puede cambiar de soporte según el momento del día.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Alta tensión (Serie Negra) repite autor, Harlan Coben, y marco de serie negra. Seis años (Serie Negra) añade el caso concreto de Jake Fisher y Natalie, ausente en el título afín.",
+      "texto": "Jake Fisher protagoniza un thriller psicológico para lectores adultos interesados en desapariciones y secretos personales. Seis años después de presenciar la boda de Natalie con otro hombre, averigua que aquel matrimonio nunca se celebró y que ella lleva desaparecida desde entonces. Harlan Coben construye el misterio alrededor de esa contradicción y del tiempo que Jake ha pasado sin contactar con ella.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de Jake Fisher nace al comprobar que el recuerdo que condicionó sus últimos seis años se apoya en una mentira. Durante ese tiempo ha trabajado como profesor universitario y ha respetado su promesa de mantenerse alejado de Natalie. El descubrimiento de que ella lleva desaparecida desde entonces transforma una pérdida sentimental en un misterio potencialmente peligroso.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión y Seis años pertenecen a la Serie Negra y comparten la autoría de Harlan Coben, por lo que ofrecen dos lecturas de misterio dentro de la misma línea editorial. Seis años desarrolla un thriller psicológico sobre Jake Fisher y la desaparición de Natalie. Su conflicto parte de una boda aparentemente real que resulta ser falsa, mientras Alta tensión constituye otra obra independiente del autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788410989931"
@@ -43,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b9856975d2e6dc5",
-  "origen": "meta-web"
+  "fuente_hash": "6083fff310042cbe",
+  "origen": "copilot-web"
 }

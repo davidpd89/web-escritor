@@ -3,33 +3,43 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Eliva Press lo incluye en ciencia y concentra el trabajo en el diseño de un algoritmo para una aplicación de pequeña escala. El enfoque combina cálculo astronómico y lógica difusa para mover el sistema en dos ejes.",
+      "modulo": "para_quien",
+      "texto": "El diseño de controladores solares de dos ejes interesa a estudiantes e ingenieros de sistemas fotovoltaicos. Nestor Chimborazo, Paco Vasquez y William Hidalgo presentan un algoritmo que combina cálculos astronómicos y lógica difusa. Su evaluación se centra en reducir errores de orientación y consumo energético mediante microcontroladores económicos.",
       "evidencias": [
-        "editorial",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ]
     },
     {
-      "modulo": "para_quien",
-      "texto": "44 páginas en tapa blanda concentran el trabajo de Nestor Chimborazo, Paco Vasquez y William Hidalgo para Eliva Press, con publicación editorial del 7 de diciembre de 2026. La editorial lo incluye en ciencia y el título completo nombra un sistema de seguimiento solar de dos ejes de pequeña escala. Es, por extensión y por los tres firmantes, una pieza técnica breve en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "El estudio se presenta como una publicación técnica de 44 páginas dedicada a un único sistema de seguimiento fotovoltaico. Incluye el diseño de un controlador híbrido y resultados de simulación comparados con un PID convencional. Su alcance específico permite examinar el comportamiento del algoritmo ante sombras parciales, perturbaciones y limitaciones mecánicas.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los ángulos de acimut y elevación solar se calculan mediante un modelo astronómico corregido por información sensorial. La lógica difusa ajusta la orientación del panel ante sombras y alteraciones mecánicas. Las simulaciones comparan el sistema con un controlador PID y examinan tanto la precisión angular como la frecuencia de activación de los actuadores.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ABC de las Instalaciones de Interiores y Diseño de Algoritmo para Sistema de Seguimiento Solar comparten una orientación técnica hacia sistemas eléctricos. El primero explica fundamentos de diseño y cálculo de instalaciones interiores; el segundo estudia un controlador fotovoltaico de dos ejes mediante simulaciones. Su aplicación se concentra en seguidores solares de pequeña escala.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786124875410"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "bf90ea851483d7a9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d88d03fd11f71aa8",
+  "origen": "copilot-web"
 }

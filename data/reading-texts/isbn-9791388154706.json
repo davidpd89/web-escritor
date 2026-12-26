@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía clásica y su relación con la espiritualidad. La obra de Dante Alighieri responde a intereses literarios y religiosos, alejados de quienes buscan narrativa contemporánea de entretenimiento o una introducción práctica a la religión.",
+      "texto": "Purgatorio interesa a lectores de Dante Alighieri que quieran profundizar en una parte concreta de su poema. La edición bilingüe combina poesía y prosa, con traducción de Francisco J. Ramos. Incorpora además una banda sonora original y un texto dedicado a la relación entre pecado y redención.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial",
+        "traduccion",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 496 páginas en castellano. Su encuadernación favorece la conservación del volumen en una biblioteca personal y permite afrontar sucesivas relecturas sin el desgaste habitual de una cubierta flexible.",
+      "modulo": "encaje_documentado",
+      "texto": "El Purgatorio de Dante Alighieri sitúa la redención en el centro de una lectura religiosa y alegórica. La edición relaciona ese recorrido con una reflexión sobre el pecado y sus consecuencias espirituales. Su combinación de poesía y prosa permite abordar el texto desde la expresión literaria y el análisis de sus ideas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Francisco J. Ramos firma la traducción de esta versión bilingüe de Purgatorio. El volumen combina poesía y prosa e incorpora una banda sonora original junto con el texto La economía del pecado y la redención. Estos materiales amplían la lectura de Dante Alighieri mediante recursos musicales y una reflexión complementaria sobre su universo religioso.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La divina comedia permite situar esta lectura dentro de la obra de Dante Alighieri, mientras que Divina comedia liberada. Infierno comparte autor y colección editorial. La diferencia temática entre ambos volúmenes de esta colección reside en su atención al purgatorio y al infierno, respectivamente.",
+      "texto": "Divina comedia liberada. Infierno comparte con Purgatorio el proyecto editorial dedicado a Dante Alighieri y permite continuar el recorrido por las distintas partes del poema. La divina comedia, por su parte, reúne Infierno, Purgatorio y Paraíso en un solo volumen ilustrado por Gustave Doré. Purgatorio concentra la lectura en una sección y añade una presentación bilingüe con materiales propios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9791399290806",
-        "isbn-9788410025769"
+        "isbn-9788410025769",
+        "isbn-9791399290806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2c3699cf30209cb",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8aef7b0b9f453dd3",
+  "origen": "copilot-web"
 }

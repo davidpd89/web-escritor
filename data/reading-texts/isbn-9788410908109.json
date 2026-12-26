@@ -4,52 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer El sueño de una noche de verano: Edición con prólogo y notas en una edición breve de 130 páginas. Quien busque una novela o una obra sin aparato de prólogo y notas tendrá que ajustarse a este formato teatral editado.",
+      "texto": "El sueño de una noche de verano interesa a lectores de teatro clásico que disfrutan de comedias con magia y equívocos amorosos. William Shakespeare reúne enamorados, hadas y actores aficionados en un bosque donde los hechizos alteran las relaciones. Esta edición incorpora notas y un prólogo para acompañar la lectura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los conflictos sentimentales se complican cuando la magia interviene en las decisiones de los enamorados. Shakespeare combina las acciones de personajes humanos con las travesuras de las hadas y la presencia de un grupo de actores. La comedia utiliza los malentendidos para explorar el deseo y la inestabilidad de las relaciones amorosas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Letra Minúscula se distingue por llevar prólogo y notas y por figurar a nombre de William Shakespeare y Adela Cifuentes Ordóñez. Es en castellano, en tapa dura y consta de 130 páginas.",
+      "texto": "El sueño de una noche de verano incorpora una nueva traducción, un prólogo introductorio y notas explicativas. Estos materiales ayudan a seguir los enredos entre enamorados, hadas y actores sin perder las referencias del texto teatral. La edición de 130 páginas se presenta en tapa dura y está acreditada a William Shakespeare y Adela Cifuentes Ordóñez.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Editorial Letra Minúscula protege mejor sus 130 páginas si se va a consultar el prólogo y las notas en varias lecturas o se quiere regalar. En tapa blanda gana en transporte para leer la obra de William Shakespeare fuera de casa y anotarla con menos peso. La diferencia práctica no está en el contenido citado, sino en durabilidad frente a ligereza.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El sueño de una noche de verano, de William Shakespeare, pero esta ficha añade prólogo y notas en el título. Frente a Coriolano (Clásica), también de William Shakespeare, cambia la obra elegida y se mantiene la autoría compartida en el catálogo.",
+      "texto": "El cuento de invierno y El sueño de una noche de verano permiten acercarse al teatro de Shakespeare desde obras de fuerte imaginación poética. El cuento de invierno pertenece a su etapa de mayor esplendor expresivo; El sueño de una noche de verano desarrolla una comedia de enredos amorosos y hechizos. La segunda combina humor y fantasía mediante la intervención de las hadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408299820",
-        "isbn-9788467080117"
+        "isbn-9788467083866"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7293e540e7559504",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a272e3b1059d68b",
+  "origen": "copilot-web"
 }

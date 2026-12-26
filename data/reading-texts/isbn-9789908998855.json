@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres huellas y un lobo dan título al libro infantil de Snezhana Karmanova, situado también en familia y crianza. Sus 32 páginas se clasifican en animales y mascotas y en desarrollo personal y social, sin tramo de edad indicado en esa clasificación.",
+      "texto": "Pequeños de 3 a 8 años que escuchan cuentos antes de dormir oyen a mamá relatar la juventud del abuelo a Akika y Makuka. Perdió el autobús en invierno y cruzó un bosque nevado siguiendo huellas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Akika y Makuka reciben en 32 páginas una historia familiar ilustrada en acuarela por Ivanka Kostru. El paisaje invernal y las tres huellas sostienen una lectura breve para compartir en familia.",
+      "evidencias": [
         "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La primavera de Varia comparte autora, Snezhana Karmanova, y editorial, Snejana Bogaerts. Tres huellas de lobo tiene 32 páginas y clasificación de animales y mascotas, datos que lo separan en el catálogo.",
+      "texto": "La primavera de Varia alarga la aventura con mapa, gatitos y casa en un roble en un pueblo primaveral. Cuando las almohadas huelen a sueños gira sobre el origen de los sueños, sin autobús perdido ni bosque de nieve.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9789908998596",
         "isbn-9789908977188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecbc3fa49ca4fb3c",
+  "encargo": 2,
+  "fuente_hash": "e2b3a99f8419f6c7",
   "origen": "meta-web"
 }

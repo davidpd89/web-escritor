@@ -1,33 +1,38 @@
 {
   "id": "isbn-9786073875110",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo en castellano de 176 páginas sobre tiempo libre y salud, como Árbol / Tree, de Aya Koda, en tapa blanda de Lumen. No encaja con quien espera ficción narrativa, novela histórica o texto dramático, porque la edición se incluye en Ensayo y en Ocio y tiempo libre.",
+      "texto": "Lectores que llegaron a Aya Koda tras Perfect Days de Wim Wenders encuentran ensayos sobre árboles japoneses. Cerezos, glicinas, cipreses hinoki, pinos de Ezo y cedros sugi milenarios marcan sus viajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Belleza, pérdida, fugacidad y ciclos de la vida se miran a través de taladores, plagas y bosques con ceniza. El árbol funciona como espejo de lo amado y del legado que se deja.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dispone de tapa blanda, Kindle y audiolibro. La tapa blanda de 176 páginas vale para anotar; Kindle permite lectura en cualquier sitio y audiolibro para escuchar mientras se pasea.",
+      "modulo": "lecturas_afines",
+      "texto": "El tamaño de lo invisible busca historias ocultas de la naturaleza y de quienes la comprenden. En torno a los árboles ancestrales parte de ejemplares nacidos hace miles de años, frente a la memoria familiar de Aya Koda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433952318",
+        "isbn-9791388023644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edf32b309480521c",
+  "encargo": 2,
+  "fuente_hash": "9c57a6a2547aaabf",
   "origen": "meta-web"
 }

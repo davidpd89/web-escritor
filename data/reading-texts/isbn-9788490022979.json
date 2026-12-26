@@ -1,44 +1,49 @@
 {
   "id": "isbn-9788490022979",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía de Théophile Gautier reúne Esmaltes y camafeos para quienes buscan versos en castellano dentro de esta tradición. El título no indica número de serie y su registro en el catálogo corresponde a Poesía.",
+      "texto": "Interesa a lectores de poesía francesa del siglo XIX y de Charles Baudelaire. Théophile Gautier, reconocido maestro en la dedicatoria de Las flores del mal, pasa del Romanticismo al Parnasianismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trescientas ochenta y seis páginas compone la edición de Esmaltes y camafeos en Tapa blanda. Hiperión figura como editorial de esta entrega publicada el 2026-11-05, sin otras opciones.",
+      "modulo": "encaje_documentado",
+      "texto": "Cofre de joyas y manifiesto estético definen una orfebrería exigente e impecable. Los poemas escritos desde 1840 crecieron de 18 en 1852 a 55 en la edición definitiva de 1872.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Traducción de Jesús Munárriz en tapa blanda de Hiperión, primera publicación en nuestra lengua según la presentación. Son 386 páginas para un libro nunca antes publicado así pese a su peso en la lírica francesa.",
+      "evidencias": [
+        "traduccion",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El vampiro, de John William Polidori, Théophile Gautier: El vampiro, de John William Polidori, Théophile Gautier coincide con Esmaltes y camafeos en la firma de Théophile Gautier, aunque cambia el registro hacia la narrativa. Bajo la condición de forajido, de Francisco Castaño comparte el terreno poético con una voz distinta a la del autor francés.",
+      "texto": "El vampiro reúne relatos góticos de John Polidori y La muerta enamorada de Théophile Gautier. Esmaltes y camafeos cambia el relato gótico por poemas pulidos como joyas y manifiesto parnasiano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410908314",
-        "isbn-9788490022818"
+        "isbn-9788496374300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15f6a7a91a6c6977",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d7e130a5c3dd5214",
+  "origen": "meta-web"
 }

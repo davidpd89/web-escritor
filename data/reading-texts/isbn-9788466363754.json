@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología poética (Contemporánea | Narrativa), de Miguel Hernández, encaja con quien quiere recorrer la poesía del autor en un solo volumen de 432 páginas. No encaja con quien busque una novela o una lectura de argumento continuado.",
+      "texto": "Interesa a lectores que quieren recorrer a Miguel Hernández sin cargar la obra completa. La selección pasa por Perito en lunas, El rayo que no cesa, Viento del pueblo y El hombre acecha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 432 páginas se prestan a la lectura pausada y a volver sobre los poemas. En Kindle se lleva entero en el móvil y facilita buscar un poema concreto.",
+      "modulo": "encaje_documentado",
+      "texto": "Poemas famosos conviven con menos conocidos, póstumos de Cancionero y romancero de ausencias e incluso un inédito. Imagen de tu huella y El silbo vulnerado completan los poemarios publicados en vida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Libro de bolsillo de Penguin Bolsillo con 432 páginas e introducción de Daniel Aguirre Oteiza, catedrático de Harvard. Su lectura subraya valor histórico y memorístico desde nuestra posición cambiante.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Asuntos del cielo, de Miguel Hernández, esta Antología poética (Contemporánea | Narrativa) ofrece un recorrido más amplio, con 432 páginas frente a un volumen breve. Quien quiera empezar por una selección corta puede optar por Asuntos del cielo; quien quiera el conjunto, por la antología.",
+      "texto": "El rayo que no cesa se lee como libro unitario de amor, tierra y Elegía a Ramón Sijé. Antología poética cruza todos los poemarios en vida y suma póstumos e inédito.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412680058"
+        "isbn-9788467082104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee2dcb16ba652b66",
+  "encargo": 2,
+  "fuente_hash": "0ea869752aefa48f",
   "origen": "meta-web"
 }

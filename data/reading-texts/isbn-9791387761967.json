@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien lee novela romántica y quiere ponerse a prueba como fan encuentra aquí un libro interactivo de juego, no una novela. Lunwerg Editores lo presenta con el reto de demostrar que se es una verdadera fan.",
+      "texto": "Para lectoras de romantasy y romcom que quieren test, acertijos y crucigramas sobre tramas y tropos del romance. Citas para completar, frases verdaderas o falsas y dibujos para colorear ocupan los ratos de ocio. El recorrido va de clásicos mundiales a BookTok y Wattpad.",
       "evidencias": [
-        "titulo",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa blanda componen la edición de Lunwerg Editores de Loca por la novela romántica. Los formatos disponibles se limitan a esa tapa blanda para el libro interactivo.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de Crucigramas 20 también propone resolver retos por escrito, aunque con crucigramas y sin tema romántico. Loca por la novela romántica: Juega y demuestra que eres una verdadera fan (Libro interactivo) gira en cambio sobre la novela romántica y la condición de fan.",
+      "texto": "El enigma de tu pareja propone 60 juegos para dos, de lógica, cultura general, música, memoria y creatividad. Loca por la novela romántica concentra sus 144 páginas en tropos, citas y personajes del género romántico. Uno se juega en pareja; el otro, desafiando amigas lectoras.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789493361928"
+        "isbn-9788408330615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c5afe3a34213c16",
+  "encargo": 2,
+  "fuente_hash": "62937b22e208503a",
   "origen": "meta-web"
 }

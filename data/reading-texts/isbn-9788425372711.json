@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de fantasía interesados en recuerdos, un gato negro y una biblioteca, como anuncia Sanaka Hiiragi en el título. Sus 224 páginas dan una lectura breve y cerrada en extensión. No encajan con quien busque ciencia ficción dura o thriller.",
+      "texto": "Una biblioteca donde escribir la propia historia es la base de esta fantasía para lectores de ficción intimista y reconfortante. Sanaka Hiiragi presenta a Chisa, que ha perdido su relación sentimental, su empleo y su hogar. El encuentro con un gato negro la conduce a un lugar donde los recuerdos ayudan a afrontar las pérdidas.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, con 224 páginas de Sanaka Hiiragi para leer en papel. Su tamaño contenido lo hace cómodo para llevarlo en el bolso, prestarlo y terminarlo en pocos días. No hay Kindle para leerlo en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Chisa llega a una biblioteca misteriosa después de quedarse sin pareja, trabajo y vivienda. Para abandonar ese espacio debe poner por escrito su propia experiencia. La convivencia con otras personas que atraviesan situaciones difíciles convierte la escritura y la memoria en herramientas para reconstruir su identidad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El pequeño estudio de los recuerdos perdidos, de Sanaka Hiiragi, por autoría y por los recuerdos como eje en ambos títulos. Aquí aparecen el gato negro y la biblioteca, en 224 páginas de fantasía. La diferencia está en el escenario que anuncia cada título: estudio frente a biblioteca.",
+      "texto": "El pequeño estudio de los recuerdos perdidos también utiliza un espacio sobrenatural para revisar experiencias personales y ofrecer segundas oportunidades. El gato negro y la biblioteca de los recuerdos sitúa ese proceso en una biblioteca y lo vincula con la escritura autobiográfica. Su protagonista afronta pérdidas recientes mientras busca recuperar estabilidad.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425366079"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70b52451aebf6ab1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b649a7409dad7fdb",
+  "origen": "copilot-web"
 }

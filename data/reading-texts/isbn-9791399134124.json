@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diálogos naturales IV, de Ricardo Martinez Conde, se clasifica en poesía y ensayo, una combinación que marca su lectura. El título lo identifica como el n.º IV. Con 98 páginas, es una entrega breve dentro de esa serie de diálogos.",
+      "texto": "Para lectores de ensayo breve que disfrutan preguntas sin respuesta cerrada. Ricardo Martinez Conde plantea en 98 páginas qué guarda la luz y si quien duerme suscita duda en lo aludido por el sueño.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Diálogos naturales IV, de Ricardo Martinez Conde, sale en tapa blanda con 98 páginas en Editorial Zadar. Es una edición en castellano, clasificada en poesía y ensayo, con fecha editorial 2026-10-01. Los formatos disponibles se limitan a ese impreso, sin Kindle ni audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Luz y sueño se miran como diálogo natural entre quien pregunta y aquello que aparece. La duda no recae solo en quien duerme, también en lo que el sueño va a aludir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Silentium se presenta solo con título y firma de Oscar Sign, sin argumento añadido. Augusto Ferrán, Gustao Adolfo Bécquer y los dioses desterraados en el Moncayo sitúa nombres y lugar; Diálogos naturales IV pregunta por luz y sueño.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399217858",
+        "isbn-9791399338423"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a01fdf7144944d98",
+  "encargo": 2,
+  "fuente_hash": "df63bfa99cc3ecfe",
   "origen": "meta-web"
 }

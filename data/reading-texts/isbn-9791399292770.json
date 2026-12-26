@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Voceis Pyrenaei, de Roberto González de Cuenca, pertenece al ámbito de la poesía y se presenta bajo un título que contiene la referencia Pyrenaei. Su planteamiento corresponde al de una obra poética, con una extensión editorial de 72 páginas.",
+      "texto": "Interesa a lectores bilingües de poesía entre España y Francia, con juego formal pirenaico. Roberto González de Cuenca, filólogo y profesor de francés, escribe sonetos acrósticos en dos lenguas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos abuelas, dos damas y dos naciones se observan desde castaños en las entrañas de los Pirineos. Métrica de ambos lados, títulos en latín y choque de costumbres forman la dualidad. Son 72 páginas con romancillos y acertijo final.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grupo Dauro Cultural ofrece Voceis Pyrenaei en tapa blanda y en Kindle. La edición impresa de Roberto González de Cuenca tiene 72 páginas en castellano y está fechada el 24 de octubre de 2026; Kindle constituye la alternativa digital.",
+      "modulo": "esta_edicion",
+      "texto": "Edición bilingüe español-francés en tapa blanda y Kindle distingue este volumen de 72 páginas. Sonetos acrósticos etiquetados en latín conviven con romancillos y acertijo final para lectura atenta. Grupo Dauro Cultural publica la propuesta de Roberto González de Cuenca.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "edicion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminar sobre la tierra y otros intentos, de Blanca Ojeda, permite establecer una comparación temática con Voceis Pyrenaei, de Roberto González de Cuenca, a partir de sus referencias al espacio y al territorio. Blanca Ojeda introduce la acción de caminar sobre la tierra, mientras que Roberto González de Cuenca utiliza la denominación Pyrenaei en el título de su obra poética.",
+      "texto": "Antología Personal reúne poesía de Ángel Crespo preparada tras carta de Oreste Macrí en 1983. Voceis Pyrenaei cruza español y francés en sonetos acrósticos sobre Pirineos. Archipiélago sonoro presenta poemas sinfónicos de José María Vargas Vila.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399092509"
+        "isbn-9791399217889",
+        "isbn-9781021217394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d618bcd6c6c1bdde",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "49a7379b1e7690fc",
+  "origen": "meta-web"
 }

@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic contemporáneo dispuestos a un tomo largo, identificado en el título como el n.º 6. Sus 650 páginas lo alejan de quien busque una lectura breve o empezar por el primer volumen.",
+      "texto": "Cierre en tomo triple de 650 páginas para quien ha seguido a Takashi y las bandas niponas de los 80. El gran evento de la zoku le cuesta la libertad y lo encierra en un centro de menores.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, que aligera el manejo de un volumen de 650 páginas frente a una cubierta rígida. Es el único formato disponible recogido para esta edición de Norma Editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "Dentro convive con miembros de otros clanes y una tensión brutal sin escapatoria. La reflexión con otros reclusos sobre sus delitos desplaza la acción callejera hacia el futuro temido.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Tsutomu Takahashi, con Guitar shop rosie 02: 2, aunque el título indica otra serie y un tomo anterior en su numeración. Jumbo Max 04: 4 también es de Tsutomu Takahashi, así que la cercanía está en la autoría y no en continuar Detonation Island 06: 6.",
+      "texto": "Jumbo Max 07 sigue fabricación clandestina y persecución policial en presente. Neun 04 se va a un pacto para matar a Hitler; Detonation Island mira bajos fondos japoneses desde experiencia y encierro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467978469",
-        "isbn-9788467976816"
+        "isbn-9788467976847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8ca5471b3731c15",
+  "encargo": 2,
+  "fuente_hash": "56c0cd7162daad68",
   "origen": "meta-web"
 }

@@ -1,36 +1,30 @@
 {
   "id": "isbn-9788467982367",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yusuke Otori abre MAD con el volumen que el título identifica como el n.º 1, en castellano y editado por Norma Editorial. Quien siga la serie por orden empieza por estas 216 páginas antes de MAD 03: 3, donde John está preso en Jericó.",
+      "texto": "MAD 01 abre la serie de Yusuke Otori con una humanidad sometida por invasores extraterrestres. Es el punto de entrada para lectores de manga interesados en escenarios apocalípticos y supervivencia colectiva. John, que ha perdido la voluntad de combatir, acompaña a otros supervivientes hacia el lugar del que procede una señal desconocida.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "idioma",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "216 páginas en tapa blanda de Norma Editorial componen MAD 01: 1. No figura tapa dura ni Kindle entre los formatos consignados.",
+      "modulo": "encaje_documentado",
+      "texto": "La dominación alienígena ha dejado a John sin motivos para continuar luchando, pero una transmisión inexplicada moviliza a un grupo de humanos. El conflicto combina el agotamiento del protagonista con la necesidad colectiva de encontrar una salida. La expedición hacia el origen de la señal organiza el arranque de esta historia de supervivencia.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MAD 03: 3, también de Yusuke Otori, muestra a John preso en Jericó mientras su cuerpo se deforma y un escuadrón investiga a los alienígenas. Frente a ese tercer volumen, MAD 01: 1 es el arranque numerado de la serie.",
+      "texto": "MAD 03 continúa el conflicto iniciado en MAD 01, aunque sitúa a John en una fase distinta de su enfrentamiento con los alienígenas. En el primer volumen acompaña a supervivientes que investigan una señal; en el tercero está prisionero en Jericó y experimenta cambios físicos. Ambos mantienen la amenaza extraterrestre, pero el foco pasa de la búsqueda colectiva al cautiverio.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788467982381"
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34dd68e9b656a75b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72efb3ca303c5566",
+  "origen": "copilot-web"
 }

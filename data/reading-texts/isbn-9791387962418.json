@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años según su clasificación juvenil, este sexto tomo de Yura Urushibara continúa la batalla entre demonios y cazademonios. Conviene llegar con los tomos anteriores leídos, porque abre un nuevo arco con el escuadrón Kikoku.",
+      "texto": "Recomendado para lectores desde 16 años que siguen Tougen Anki hasta su sexto tomo y nuevo arco. Entra el escuadrón Kikoku, guerreros sin vinculación con el clan Oni.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años marcan una organización radical que persigue exterminar a todos los Momotarô. La batalla entre demonios y cazademonios se endurece con Kikoku fuera del clan Oni.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El escuadrón Kikoku entra en escena como grupo radical sin vinculación con el clan Oni. Su objetivo es exterminar a todos los Momotarô, en un volumen shōnen de acción y aventura de 376 páginas.",
+      "texto": "Un nuevo arco presenta a Kikoku como fuerza radical contra los Momotarô, al margen del clan Oni. El conflicto deja de ser solo demonios contra cazademonios y suma un tercer bando.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tougen Anki: La leyenda de la sangre maldita 5 (Shônen): La leyenda de la sangre maldita es el paso previo inmediato dentro de la misma serie de Yura Urushibara. Kagurabachi nº 07: 7 (Manga Shonen), de Takeru Hokazono, cambia el conflicto a Chihiro, la sangre y la venganza con la espada Tobimune.",
+      "texto": "Tougen Anki: La leyenda de la sangre maldita 5 es el tomo previo de batalla entre demonios y cazademonios. Dragon Ball Super nº 08 concentra guerreros de todos los universos en Torneo del Poder, escala distinta.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -30,12 +36,13 @@
       "enlaces": [
         "isbn-9788410305007",
         "isbn-9788410305113",
-        "isbn-9791388102233"
+        "isbn-9788413415796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16ce0e6412ac9a65",
+  "encargo": 2,
+  "fuente_hash": "3295d2b9311376a8",
   "origen": "meta-web"
 }

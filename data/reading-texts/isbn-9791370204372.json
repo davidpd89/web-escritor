@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Monterroso Checa reúne en 216 páginas un recorrido por la arqueología de Córdoba bajo el sello Almuzara, fechado el 2026-10-06. Interesa a quien busca un acercamiento histórico local y patrimonial sin recurrir a un tratado enciclopédico.",
+      "texto": "Historias de la arqueología de Córdoba interesa a lectores de patrimonio que quieran conocer la ciudad a través de sus excavaciones. Antonio Monterroso Checa recorre más de cuatro milenios, desde los asentamientos antiguos hasta la etapa andalusí. El libro combina investigación arqueológica y reflexiones sobre cómo se interpretan los restos materiales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Historias de la arqueología de Córdoba se ofrece en tapa blanda de Almuzara con 216 páginas y también en Kindle. La tapa blanda conserva la estructura de 216 páginas de la edición impresa, mientras que Kindle facilita la consulta en dispositivo electrónico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los hallazgos arqueológicos de Córdoba sirven para reconstruir etapas históricas y examinar las circunstancias de su descubrimiento. Antonio Monterroso Checa relaciona el pasado tartésico, la Corduba romana y la Qurtuba andalusí con experiencias de excavación. Su enfoque combina conocimiento científico y comentarios críticos sobre la interpretación del patrimonio.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía mitológica de Sevilla y Historias de la arqueología de Córdoba recuperan relatos históricos asociados a espacios urbanos andaluces. La primera recorre tradiciones y enigmas sevillanos desde sus orígenes tartésicos; la segunda parte de excavaciones y hallazgos materiales de Córdoba. Ambas relacionan el presente de una ciudad con sus capas históricas, pero utilizan fuentes de naturaleza diferente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419209627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8feb06cb21a4efce",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "38c4f12fadee1de0",
+  "origen": "copilot-web"
 }

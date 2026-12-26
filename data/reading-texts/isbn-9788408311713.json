@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que ya se mueven por el universo de Star Wars y quieren consultar un atlas galáctico, no seguir una aventura narrada capítulo a capítulo. Star Wars. Atlas galáctico. Edición actualizada, de Planeta Junior, tiene 96 páginas y se sitúa entre lo infantil y la ciencia ficción, así que funciona para hojear, buscar datos y volver a las partes que interesen. No encaja con quien espera un cuento para leer de corrido ni con quien busca una novela juvenil con trama continuada.",
+      "texto": "Desde los 7 años, Star Wars. Atlas galáctico interesa a lectores que quieren localizar planetas y escenarios de la saga. Sus mapas recorren Endor, Tatooine y Yavin 4, con información sobre batallas y personajes. La edición actualizada incorpora lugares vinculados a The Mandalorian, Andor y El ascenso de Skywalker.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Star Wars. Atlas galáctico. Edición actualizada viene en tapa dura, un acabado útil para un libro infantil de consulta que se abre muchas veces y no siempre por la misma página. Con 96 páginas, la cubierta rígida protege esquinas y lomo sin convertirlo en un volumen difícil de manejar sobre una mesa o en el suelo. Para compartirlo entre hermanos o consultarlo en clase resulta más resistente; para llevarlo doblado en una mochila pequeña, abulta más que una edición flexible.",
+      "modulo": "edad_y_formato",
+      "texto": "Star Wars. Atlas galáctico está recomendado desde los 7 años y reúne 96 páginas de mapas e ilustraciones. El formato de consulta permite recorrer distintos planetas y relacionarlos con acontecimientos de la saga. La edición ampliada incorpora siete mapas nuevos, entre ellos escenarios como Alderaan, Corellia y Exegol.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Star Wars. Enciclopedia júnior de personajes, de Star Wars, por ser también una obra de consulta para público joven. La diferencia es el foco: este es un atlas galáctico y el otro se centra en personajes.",
+      "texto": "Star Wars Enciclopedia de naves, cazas estelares y otros vehículos y Star Wars. Atlas galáctico permiten consultar elementos del mismo universo ficticio. La primera se concentra en vehículos y sus características. El atlas organiza la información por planetas y escenarios, con mapas de Endor, Tatooine y otros lugares relacionados con las historias de la saga.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408271055"
+        "isbn-9780241838068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17836d9da3bfd751",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f22a1fd065855f9a",
+  "origen": "copilot-web"
 }

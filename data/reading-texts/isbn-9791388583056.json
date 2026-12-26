@@ -1,44 +1,37 @@
 {
   "id": "isbn-9791388583056",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sue Hubbard presenta a la protagonista de Chica de blanco definida por el color blanco en el título. Son 368 páginas de novela histórica vinculada también al arte y diseño. Esa doble adscripción y esa extensión distinguen la propuesta de una novela histórica breve.",
+      "texto": "Interesa a lectores de biografías noveladas centradas en creadoras: Sue Hubbard recrea la trayectoria de Paula Modersohn-Becker. El relato subraya la fricción entre normas sociales y dedicación a la pintura.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "368 páginas componen Chica de blanco, de Sue Hubbard, en tapa blanda. Las afueras fecha esta edición en castellano el 2027-05-03. No aparecen Kindle ni tapa dura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula una vida breve en torno a la entrega artística, los afectos y el margen de independencia personal. Propone seguimiento biográfico con carga dramática antes que crónica documental.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La espía rusa comparte con Chica de blanco un título breve centrado en una mujer definida por un rasgo. Ana María López Expósito la define como espía rusa; Sue Hubbard, por el blanco. En un caso manda el oficio y el origen, y en el otro, el color que nombra el título.",
+      "texto": "Con El barro dorado comparte la atención a oficios y memoria material, pero aquí el núcleo es la pintura de vanguardia y no la cerámica. Frente a Lacombe Lucien, de atmósfera bélica y ambigua, el eje es la afirmación creadora.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412977356"
+        "isbn-9791388202391",
+        "isbn-9788433980113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "553defba35b64657",
-  "origen": "meta-web"
+  "fuente_hash": "78702a661155cad2",
+  "origen": "gemini-web"
 }

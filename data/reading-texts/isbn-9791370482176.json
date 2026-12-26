@@ -4,26 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al manga y al anime interesados en publicaciones de referencia dedicadas a Sailor Moon. Su orientación coleccionable responde a una búsqueda distinta de la de quienes quieren adquirir exclusivamente obras de ficción independientes.",
+      "texto": "El estudio de Sailor Moon interesa especialmente a seguidores del anime clásico y del género magical girl. Recorre las aventuras de Usagi Tsukino y sus compañeras desde una perspectiva que combina el análisis de personajes, los principales arcos narrativos y sus influencias culturales.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura favorece la conservación del volumen como pieza de colección. Sus 144 páginas y sus cubiertas rígidas permiten destinarlo tanto a la consulta habitual como a formar parte de una biblioteca dedicada al manganime.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El heroísmo femenino constituye uno de los ejes del análisis del universo creado por Naoko Takeuchi. La amistad, la afirmación de la propia identidad y los vínculos amorosos permiten examinar cómo la serie construye su mitología y representa la feminidad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jujutsu Kaisen | Colección Manganime ofrece otra perspectiva sobre la combinación de enfrentamientos y conflictos emocionales en el anime. Sailor Moon centra su análisis en las guerreras protagonistas, sus relaciones personales y la evolución del heroísmo dentro del género magical girl.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370482213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8100b9be40b93ca",
+  "encargo": 2,
+  "fuente_hash": "a923874d00c74008",
   "origen": "chatgpt-web"
 }

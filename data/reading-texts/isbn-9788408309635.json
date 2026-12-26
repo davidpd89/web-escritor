@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "104 páginas en tapa dura de Editorial Planeta forman el volumen más corto entre los afines citados de Paulo Coelho. Quien busque religión y espiritualidad en Biblioteca Paulo Coelho, con autoayuda y narrativa contemporánea asociadas, tiene aquí esa pieza breve.",
+      "texto": "Las preguntas de Henry Drummond en 1874 sobre el amor sirven a quien prefiere una reflexión corta a una novela de Coelho. En 104 páginas se revisa si hay que amar antes de ser amado y si amar admite varias formas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El amor se examina como deuda, reciprocidad y aprendizaje, a partir de selecciones de Drummond adaptadas por Coelho a nuestros tiempos. El enfoque es interrogativo: encadena preguntas sobre maneras de amar antes que cerrar una doctrina única.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maktub (Biblioteca Paulo Coelho) y Como el río que fluye (Biblioteca Paulo Coelho) comparten autor, Paulo Coelho, y colección con este libro de 104 páginas. El vencedor está solo (Biblioteca Paulo Coelho) mantiene esa misma colección en otro volumen del catálogo.",
+      "texto": "Maktub reúne historias y parábolas sobre la condición humana, con piezas breves frente a un solo asunto, el amor. Como el río que fluye mezcla historia personal y creación literaria, un terreno más autobiográfico que Drummond.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408289814",
-        "isbn-9788408325574",
-        "isbn-9788408325581"
+        "isbn-9788408325574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b0b49cfac83a4df",
+  "encargo": 2,
+  "fuente_hash": "ced564997a7cdeee",
   "origen": "meta-web"
 }

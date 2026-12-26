@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hueso prodigioso (Grandes Álbumes), de William Steig, es un álbum infantil de 40 páginas. Su extensión y la colección Grandes Álbumes marcan una lectura breve para público infantil.",
+      "texto": "Lectores desde 4 años que disfrutan animales y objetos parlantes acompañarán a Perlita de vuelta a casa. Un hueso que vivió con una bruja le habla en un prado y comparte peligros con ella.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El hueso prodigioso (Grandes Álbumes), de William Steig, se publica en tapa dura de Blackie Little. Son 40 páginas en castellano, acordes con su presentación como álbum infantil. No hay Kindle entre los formatos disponibles para esta edición.",
+      "modulo": "edad_y_formato",
+      "texto": "40 páginas en tapa dura forman un álbum breve para 4 años en adelante, traducido por Jorge de Cascante. William Steig concentra asombros y peligros en el camino de Perlita y el hueso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Barba Azul (Álbumes ilustrados), de Charles Perrault, comparte el formato de álbum ilustrado. El hueso prodigioso (Grandes Álbumes) se diferencia por la autoría de William Steig y por sus 40 páginas.",
+      "texto": "El Mago de Oz ofrece una historia perdurable de literatura infantil estadounidense en edición conmemorativa. El hueso prodigioso es un álbum de 40 páginas donde Perlita confía en un hueso parlante para llegar a casa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788414023372"
+        "isbn-9788491056928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50f9ab073bf58202",
+  "encargo": 2,
+  "fuente_hash": "3dd83a68f55102f8",
   "origen": "meta-web"
 }

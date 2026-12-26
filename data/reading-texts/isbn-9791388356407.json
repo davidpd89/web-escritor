@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abimael Flores López titula La huella del cimarrón: 631 un libro de poesía de 98 páginas en castellano. La huella y el cimarrón del título dan su imagen central, junto al número 631. Valparaíso Ediciones lo incluye en poesía, no en narrativa histórica.",
+      "texto": "Atrae a lectores de poesía histórica que buscan la voz de Gaspar Yanga en territorio veracruzano. Abimael Flores López construye un poemario de 98 páginas centrado en la ruptura de cadenas y la memoria omitida.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una relectura combativa del pasado colonial desde el testimonio y el grito antes que desde la crónica lineal. El conflicto nace del choque entre el desarraigo de Gabón y la dignidad de quien resiste.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Valparaíso Ediciones edita La huella del cimarrón: 631 únicamente en tapa blanda. La edición en castellano reúne 98 páginas, lleva el ISBN 9791388356407 y está fechada el 2026-11-03. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con La mudez de los lagartos la tensión entre herida, cuerpo e identidad, pero ancla el conflicto en la trata esclavista y no en el repliegue íntimo. A diferencia de Afuera de mi adentro, proyecta la voz hacia la historia colectiva.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399261721",
+        "isbn-9798982531001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4bd1f01c2976ebd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3f863a5fa729e1d2",
+  "origen": "gemini-web"
 }

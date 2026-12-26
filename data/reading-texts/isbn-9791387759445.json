@@ -1,36 +1,39 @@
 {
   "id": "isbn-9791387759445",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un planeta en común es el título científico de Jeronimo Torres Porras, clasificado en divulgación científica. Tundra fija la fecha editorial en el 2026-10-08. La extensión de 466 páginas marca una lectura larga dentro de esa clasificación.",
+      "texto": "La transformación humana del planeta es el punto de partida de una reflexión sobre la crisis ambiental. Interesa a lectores de divulgación científica que quieran relacionar sostenibilidad, naturaleza y calidad de vida. Jeronimo Torres Porras utiliza historias para cuestionar nuestra relación con los ecosistemas y defender el conocimiento científico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Un planeta en común, de Jeronimo Torres Porras, se registra en tapa blanda con Tundra. La extensión es de 466 páginas en castellano, con fecha editorial del 2026-10-08. El ISBN 9791387759445 no incluye Kindle ni audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La alteración de los ecosistemas por la actividad humana se examina como un problema que afecta tanto a otras especies como al bienestar de las personas. El autor propone considerar la ciencia y la conservación de la naturaleza como bases para afrontar la crisis ambiental. La exposición combina reflexión crítica con relatos que ilustran sus argumentos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cooperar para vivir mañana también plantea respuestas a una posible crisis ecológica, pero sitúa la empatía y la cooperación humana en el centro de su propuesta. Un planeta en común insiste en la naturaleza, la ciencia y la sostenibilidad. Ocho cerditos comparte el interés por los seres vivos, aunque desarrolla su recorrido desde la historia natural.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433878083",
+        "isbn-9788491999188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b27439a454c92b3f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2e5194a1f175c00e",
+  "origen": "copilot-web"
 }

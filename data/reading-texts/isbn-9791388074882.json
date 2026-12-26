@@ -1,37 +1,28 @@
 {
   "id": "isbn-9791388074882",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zarpa de acero 8 pertenece al ámbito del cómic de aventuras y ciencia ficción. Sus 168 páginas encajan con quienes prefieren narraciones gráficas frente a novelas en prosa. El título lo identifica con el número 8, un detalle relevante para lectores que quieran reconocer el volumen dentro de una colección.",
+      "texto": "Louis Crandell vuelve para quien sigue el cómic británico clásico de Tom Tully y Jesús Blasco. Retirado en una granja, debe desenterrar su zarpa cuando un ladrón parecido a él comete una serie de robos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Zarpa de acero 8 se publica en tapa dura, con 168 páginas en castellano y edición de Albion. La cubierta rígida favorece su conservación en una colección física, especialmente si se reúne con otros volúmenes. Es un formato orientado a la lectura y consulta en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Una descarga eléctrica en su mano artificial vuelve invisible a Crandell, y ese don marca su regreso. Las aventuras reunidas son las posteriores a Valiant, publicadas desde un año después de mediados de 1970 hasta finales de 1973.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Zarpa de acero 8 tiene una afinidad de autoría con Kelly ojo mágico Vol. 09, también firmado por Tom Tully. Ambos se sitúan en el entorno de las aventuras gráficas, aunque Kelly ojo mágico Vol. 09 presenta una trama con viajes temporales y desplazamientos planetarios. Zarpa de acero 8 se distingue por su propia colección y por sus 168 páginas en tapa dura.",
+      "texto": "Kelly ojo mágico Vol. 09 manda a Tim Kelly y al Doctor Diamond al planeta Lyrius en su máquina del tiempo. Zarpa de acero 8 se queda en la granja y los robos de un doble, con invisibilidad eléctrica frente al viaje temporal y la invasión espacial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388441202"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08f1c2b064f78db6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0ddfd58a5f740ab5",
+  "origen": "meta-web"
 }

@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños de 3 a 8 años siguen al Tigre Nariz cuando una mariposa azul lo aleja de casa y ya no sabe regresar. Tico, un suricato valiente, llama con él a todas las puertas del bosque buscando a su familia entre encuentros y sorpresas. Carolina Macedo convierte ese camino de vuelta en una historia de amistad y valentía compartida en 32 páginas.",
+      "texto": "Niños y niñas de 3 a 8 años siguen en El Tigre Nariz a un cachorro que se extravía tras una mariposa azul y pide ayuda a Tico, un suricato. El relato de 32 páginas gira en torno a recorrer el bosque buscando a su familia.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores",
+        "genero_amazon",
+        "titulo",
         "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "32 páginas en formato de 20.96 × 0.2 × 27.94 cm dan un álbum grande y fino, de 132 g. La edad recomendada es de 3 a 8 años, aunque Amazon lo sitúa en De 3 a 5 años dentro de Animales y mascotas. Carolina Macedo resuelve la pérdida y el regreso en una sola búsqueda por el bosque.",
+      "texto": "Indicada de 3 a 8 años, esta tapa blanda de 32 páginas y 132 g resulta manejable para lectura compartida en voz alta. Su formato de 20.96 × 27.94 cm favorece el seguimiento visual sin cansar a lectores iniciales.",
       "evidencias": [
-        "numero_paginas",
-        "medidas_y_peso",
         "edad_recomendada",
-        "genero_amazon",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Busca y encuentra Santos, planteado como búsqueda visual de escenas, El Tigre Nariz articula una pequeña travesía con un compañero de bosque. Tampoco propone el giro de El Dordo-Dordo sobre aquello que da miedo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388013461",
+        "isbn-9791399250954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "972be5c3d17f541c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

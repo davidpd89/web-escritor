@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca terror clásico en formato breve; puede quedarse corta para quienes prefieren novelas extensas o tramas ajenas a la tradición literaria. Esta edición de Editorial Atrament reúne 94 páginas en castellano con el tono oscuro y la firma de Robert Louis Stevenson.",
+      "texto": "El misterio que une a Henry Jekyll con Edward Hyde interesa a lectores de terror psicológico sobre la identidad y la maldad humana. El abogado Gabriel John Utterson investiga una relación que interpreta inicialmente como un posible chantaje. El contraste entre la conducta de ambos personajes sostiene una intriga sobre los aspectos ocultos de la personalidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el ejemplar de 94 páginas resulta ligero para llevar encima y leer de una sentada. En Kindle, la edición digital permite consultar el texto en el móvil o lector electrónico sin sumar peso.",
+      "modulo": "encaje_documentado",
+      "texto": "Gabriel John Utterson sospecha que Edward Hyde utiliza su comportamiento violento para obtener protección y dinero del doctor Henry Jekyll. Las diferencias entre ambos hombres parecen confirmar esa hipótesis, aunque su vínculo es más profundo. La novela transforma una investigación sobre chantaje en una exploración de la dualidad moral y la identidad personal.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El extraño caso del doctor Jekyll y el señor Hyde desarrolla el mismo misterio desde las sospechas del abogado Utterson sobre el vínculo entre el médico y Edward Hyde, cuya conducta violenta despierta inquietud. El Club de los Suicidas también construye una intriga alrededor de una realidad oculta, aunque introduce una sociedad secreta. El extraño caso del dr. Jekyll y mr. Hyde concentra su conflicto en la relación entre dos personalidades aparentemente opuestas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414073346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c81e9b7b3470fb4",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "774a7e617c464167",
+  "origen": "copilot-web"
 }

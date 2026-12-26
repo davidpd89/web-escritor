@@ -4,38 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ficción que buscan una historia de misterio de cierta extensión, con 512 páginas para desarrollar la intriga. Encaja menos con quienes prefieren lecturas breves o buscan una novela centrada principalmente en las relaciones románticas.",
+      "texto": "Amantes de thriller gallego con leyenda seguirán al inspector Mateo Romano veinte años después de 2003. Un hombre aparece asesinado a dentelladas en un valle donde aún resuena Romasanta y se habla de una bestia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 512 páginas en un formato físico compacto. Kindle evita transportar ese volumen de papel y permite adaptar el tamaño de la letra, especialmente durante sesiones prolongadas de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Bruma, silencios familiares e identidades ocultas conectan crímenes actuales con miedo ancestral a la bestia del bosque. La clave para detener al asesino podría estar en una vieja leyenda que aterroriza a niños.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La buena muerte y Un fuego azul (La Trama) comparten autoría con este libro de Pedro Feijoo y se sitúan en el terreno de la intriga. La primera destaca por los secretos vinculados a la Ribeira Sacra, mientras que la segunda pone el acento en los cambios de rumbo argumentales y la rapidez narrativa.",
+      "texto": "La buena muerte guarda historias no contadas en la Ribeira Sacra. Donde nacen las bestias baja a valle gallego con Romasanta, pequeño Manel y Mateo Romano ante asesinatos a dentelladas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466685344",
-        "isbn-9788466684156"
+        "isbn-9788466685344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e77ff382f9c4ee9a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "aea14ecc83c6b8cc",
+  "origen": "meta-web"
 }

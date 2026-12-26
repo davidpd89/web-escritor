@@ -4,40 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que lee cómic y novela gráfica con aventuras y humor, en un tomo de 200 páginas de Yuto Suzuki. El título Sakamoto days 14 muestra el número 14, así que quien empiece la serie debe decidir si entra en ese punto o busca antes entregas anteriores. No encaja con quien prefiera una historia cerrada en un solo volumen o evite el humor dentro de la aventura.",
+      "texto": "Como decimocuarta entrega, encaja con lectores que ya conocen las circunstancias familiares de Taro Sakamoto. La premisa combina enfrentamientos con antiguos rivales y las complicaciones de mantener un pequeño comercio mientras el protagonista respeta su compromiso de no matar.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en edición Tapa blanda (Bunko) · Ivrea, con 200 páginas. El papel permite seguir las viñetas a tamaño completo y coleccionar el tomo junto a otros de Yuto Suzuki.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sakamoto Days 25, de Yuto Suzuki, es la comparación directa porque comparte serie, autor y formato de tomo de cómic y novela gráfica. La diferencia está en el número del título: Sakamoto days 14 se sitúa antes que Sakamoto Days 25 dentro de la colección. Para quien colecciona, este volumen sirve para cubrir un tramo anterior; para quien sigue la serie al día, aquel marca una fase posterior.",
+      "texto": "Sakamoto Days 25 y Sakamoto days 26 pertenecen a etapas posteriores de la misma narración. Los tres volúmenes mantienen como punto de partida el abandono de la profesión criminal por motivos sentimentales, aunque su numeración corresponde a distintos momentos del recorrido narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388450747"
+        "isbn-9791388450747",
+        "isbn-9791388487873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14fcf2c54363018e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ac46acf9a0d8d99a",
+  "origen": "chatgpt-web"
 }

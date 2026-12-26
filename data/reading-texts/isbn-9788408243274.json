@@ -4,35 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bad Ash comienza con Saltan chispas, identificado en el título como el n.º 1 de Alina Not. Crossbooks lo sitúa en romance y novela juvenil, con 480 páginas. Es el arranque frente a entregas posteriores como Bad Ash 2. Sin miedo (Novela).",
+      "texto": "Bad Ash 1. Saltan chispas inicia una serie de seis entregas con un triángulo amoroso ambientado en el instituto. Interesa a lectores juveniles de romances donde una estrategia para conquistar a alguien termina alterando las relaciones entre amigos. Ashley Bennet quiere llamar la atención de Tyler Sparks, pero la intervención de Cameron Parker introduce intereses contradictorios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "480 páginas tiene Bad Ash 1. Saltan chispas (Ficción) en tapa blanda de Crossbooks. Ese formato impreso es el único registrado para esta edición de Alina Not. La fecha editorial indicada es 2026-03-11.",
+      "modulo": "encaje_documentado",
+      "texto": "El acuerdo entre Ashley Bennet y Cameron Parker sostiene un romance basado en las consecuencias de intentar manipular los sentimientos. Cameron pretende recuperar la amistad de Tyler alejándolo de su pareja, mientras Ashley espera conquistar al jugador de fútbol. Sus objetivos coinciden al principio, pero el plan deja de funcionar cuando aparecen emociones imprevistas.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack Bad Ash (trilogía): Incluye la trilogía formada por Bad Ash 1. Saltan chispas, Bad Ash 2. Sin miedo y Bad Ash 3. Respira: 16 (Novela) agrupa tres entregas. Bad Ash 1. Saltan chispas (Ficción) ofrece solo el arranque.",
+      "texto": "El Pack Bad Ash reúne Saltan chispas, Sin miedo y Respira, mientras Bad Ash 1. Saltan chispas permite comenzar la historia por separado. La primera novela se concentra en el acuerdo entre Ashley y Cameron para acercarse a Tyler; el estuche añade las consecuencias sentimentales de ese pacto y la evolución de los personajes durante las dos entregas siguientes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788408268543"
@@ -41,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8deeb298ecd07bc2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5eebdb86191a20be",
+  "origen": "copilot-web"
 }

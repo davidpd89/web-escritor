@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Principito llega a público infantil en Mi pequeño planeta, un libro de cartón de Equipo Todolibro con 10 páginas. Todolibro Ediciones lo publica en castellano dentro de la serie dedicada a ese personaje.",
+      "texto": "Niñas y niños desde 3 años conocerán al Principito en su pequeño planeta entre las estrellas. Limpia volcanes, arranca baobas y cuida de su rosa mientras abren solapas con sorpresas escondidas.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Levantar solapas organiza las 10 páginas de cartón de Mi pequeño planeta. Cada levantamiento deja ver una parte nueva vinculada a El Principito, en la edición de Todolibro Ediciones firmada por Equipo Todolibro.",
+      "texto": "Abrir solapas y descubrir sorpresas ordena las 10 páginas, una acción por escena del planeta. Volcanes, baobas y rosa se presentan como tareas del Principito que el pequeño destapa con la mano.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de cartón catalogado en tapa dura es la presentación de Todolibro Ediciones, con 10 páginas en castellano. Mi pequeño planeta no se ofrece en tapa blanda ni en formato digital.",
+      "modulo": "edad_y_formato",
+      "texto": "Formato de 17 × 17 cm y 10 páginas en tapa dura, pensado desde 3 años para mirar y tocar. La brevedad deja la historia en planeta, rosa y baobas, sin el viaje largo del relato conocido.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blancanieves y los siete enanitos (Levanta las solapas) también propone levantar para descubrir. La diferencia está en el personaje, El Principito frente a Blancanieves y los siete enanitos.",
+      "texto": "Blancanieves y los siete enanitos anima un cuento clásico con solapas y tapa acolchada. El Principito. Mi pequeño planeta usa las solapas para volcanes, baobas y rosa en un planeta entre estrellas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410697201"
@@ -48,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd179da4d6371a78",
+  "encargo": 2,
+  "fuente_hash": "43cd0e1c915cabd9",
   "origen": "meta-web"
 }

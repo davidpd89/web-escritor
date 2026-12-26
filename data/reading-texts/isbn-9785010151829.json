@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "G. N. Vólkov y otros presentan un manual de doctrina marxista-leninista en 428 páginas. Editorial Progreso lo clasifica en poder y política, con introducción crítica.",
+      "texto": "Resulta útil a quien estudia teoría política y busca un manual estructurado con cuestionarios al final de cada parte. G. N. Vólkov y otros recorren desde los orígenes doctrinales hasta la etapa soviética en 428 páginas, con un planteamiento docente y de época.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El Estado y la revolución: La doctrina marxista del Estado y las tareas del proletariado en la revolución. Con una introducción crítica, de V. I. Lenin, acota doctrina a Estado y revolución. Vólkov y otros ofrecen fundamentos generales en forma de manual.",
+      "modulo": "esta_edicion",
+      "texto": "Recupera en tapa blanda de Editorial Progreso el manual publicado en Moscú en 1983 con traducción de O. Grékova. Su rasgo distintivo es la introducción crítica de Dmitry Chasovennikov, que contextualiza el texto original.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "editorial",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la genealogía del marxismo-leninismo, la organización del Estado y los procesos revolucionarios descritos en la obra. El planteamiento es expositivo y didáctico en el cuerpo del manual, matizado por el marco crítico inicial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con El Estado y la revolución en el debate sobre el poder y la doctrina marxista, aunque este volumen ofrece un temario panorámico con preguntas de repaso en lugar de un texto programático breve. Frente a Crítica de la razón geopolítica, su eje es la historiografía doctrinal soviética.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9785010150310"
+        "isbn-9785010150310",
+        "isbn-9788433951175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "508560fad119ffcd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bafe64f7563dafa7",
+  "origen": "gemini-web"
 }

@@ -4,51 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida al público juvenil que busca historias donde se combinan el romance y el misterio. Quienes prefieran una narración de aventuras sin componente sentimental encontrarán aquí un enfoque distinto, ya que el romance forma parte de su clasificación temática.",
+      "texto": "Marfil abre la bilogía Enfrentados con un romance de suspense entre una joven y su guardaespaldas. Interesa a lectores juveniles que busquen una relación condicionada por amenazas y secretos familiares. Tras sufrir un secuestro en Central Park, Marfil Cortés queda bajo la protección de Sebastian Moore.",
       "evidencias": [
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad mínima recomendada para Marfil, una novela que combina atracción sentimental y peligro personal. La protagonista ha sufrido un secuestro y comienza a recibir amenazas de muerte. El conflicto incorpora miedo, vigilancia constante y una relación con su guardaespaldas marcada por las dificultades de mantener la distancia profesional.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La protección de Marfil Cortés después de su secuestro convierte a Sebastian Moore en una presencia constante en su vida. Las amenazas de muerte obligan a investigar quién pretende perjudicarla, mientras crece la atracción entre ambos. La novela relaciona el suspense familiar con un romance condicionado por el peligro y la relación profesional.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de Marfil se presenta como edición limitada de Black Friday y edición película, según su título comercial. Penguin Bolsillo la publica en castellano, en tapa blanda y con 448 páginas; el título la identifica como Enfrentados 1.",
+      "texto": "Marfil se presenta en una edición limitada de bolsillo vinculada a Black Friday y a la película de Enfrentados. Penguin Bolsillo publica esta versión del primer volumen de la bilogía de Mercedes Ron. La presentación especial identifica el libro dentro de la campaña editorial Black Friday y de la edición película.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo reúne las 448 páginas de Marfil en una edición física de bolsillo. Es una opción para quien prefiera leer en papel y transportar el libro, con una encuadernación flexible frente a la rigidez de una tapa dura.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "saga_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marfil (Enfrentados 1) (Montena) permite comparar otra edición de la misma obra de Mercedes Ron, mientras que Ébano (Enfrentados 2) (Montena) lleva en el título la siguiente numeración de Enfrentados. La diferencia principal es editorial en el primer caso y de título y numeración dentro de la serie en el segundo.",
+      "texto": "Ébano continúa la bilogía Enfrentados después de Marfil, que presenta el secuestro de la protagonista y su relación con Sebastian Moore. Ambas entregas desarrollan un romance vinculado al peligro y los secretos familiares. Marfil establece el conflicto inicial y la tensión entre protección y atracción que sostiene la historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791388222078",
         "isbn-9788417671723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1229e15e6ff60af8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0238ef2c0eed67ed",
+  "origen": "copilot-web"
 }

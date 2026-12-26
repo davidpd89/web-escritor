@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Largo pétalo de mar (Best Seller | Ficción), de Isabel Allende, se sitúa en la narrativa para adultos que combina inmigración e historia. Amazon la incluye entre las novelas literarias sobre inmigración y Penguin Bolsillo la identifica también como novela histórica. Esta combinación orienta la lectura hacia el desplazamiento de personas dentro de un marco histórico.",
+      "texto": "El exilio republicano español interesará a lectores de ficción histórica centrada en las consecuencias humanas de los conflictos políticos. Las vidas del médico Víctor Dalmau y la pianista Roser Bruguera permiten recorrer varias décadas de historia española y chilena.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La travesía del Winnipeg hacia Valparaíso abre una etapa de reconstrucción personal para dos refugiados que han perdido su hogar. Su posterior integración en Chile y el derrocamiento de Salvador Allende plantean un conflicto recurrente: la dificultad de encontrar un lugar al que pertenecer.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hija de la fortuna (Best Seller | Ficción) es una referencia cercana a Largo pétalo de mar (Best Seller | Ficción) por su pertenencia a la narrativa histórica de Isabel Allende. La diferencia comprobable está en su extensión: Largo pétalo de mar tiene 384 páginas, mientras que Hija de la fortuna se presenta como otra obra de ficción de la autora dentro del catálogo.",
+      "texto": "La casa de los espíritus, incluida en Estuche La casa de los espíritus | Mi nombre es Emilia del Valle, ofrece otra aproximación narrativa a un entorno reconocible como chileno. Largo pétalo de mar concreta esa ambientación histórica mediante el exilio republicano y la trayectoria de dos refugiados españoles.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466360685"
+        "isbn-9788466381161",
+        "isbn-9788466367912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "853458079ed4d1e6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a661e99a104b2055",
+  "origen": "chatgpt-web"
 }

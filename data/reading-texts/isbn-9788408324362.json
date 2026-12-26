@@ -4,54 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de 9 a 12 años a quienes les gusta comparar marcas, curiosidades y hazañas. Quien busque una novela con personajes y trama encontrará aquí un libro de consulta y hojeo.",
+      "texto": "Interesa a niños de 9 a 12 años que disfrutan hojeando récords de ciencia, deporte y entretenimiento. Reúne maravillas naturales, avances científicos y habilidades asombrosas en 256 páginas para consultar por saltos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Planeta Junior se presenta en tapa dura sin s/cub. (cartoné) y consta de 256 páginas. Es la edición especial de Guinness World Records 2027, con récords de todo el mundo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La edad recomendada es de 9 a 12 años. La edición de Planeta Junior en tapa dura sin s/cub. (cartoné) suma 256 páginas y aguanta la consulta repetida en casa o en el aula. Su contenido abarca maravillas naturales, ciencia, logros humanos, deporte y entretenimiento, así que se lee por fragmentos y no exige seguir un orden.",
+      "modulo": "esta_edicion",
+      "texto": "2027 marca esta entrega especial de Guinness World Records, con récords nuevos de todo el mundo. La tapa dura sin sobrecubierta protege un anuario pensado para volver a sus datos extraordinarios.",
       "evidencias": [
-        "edad_recomendada",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de Planeta Junior en tapa dura sin s/cub. (cartoné). Sus 256 páginas se prestan a hojear, comparar récords y volver a las secciones favoritas. Esa encuadernación lo hace cómodo para la consulta en casa, en el aula y como regalo.",
+      "modulo": "edad_y_formato",
+      "texto": "De 9 a 12 años resulta manejable por apartados breves sobre naturaleza, logros humanos y cultura. Sus 256 páginas en tapa dura admiten lectura salteada, no necesariamente de principio a fin.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guinness World Records 2027. Fútbol, de Guinness World Records, comparte colección y franja de edad, pero se centra en el fútbol masculino y femenino. Frente a ese título, Guinness World Records 2027, de Guinness World Records, abarca maravillas naturales, ciencia, logros humanos, deporte y entretenimiento.",
+      "texto": "Guinness World Records 2027. Fútbol estrecha el foco al fútbol masculino y femenino. Guinness World Records 2027 mantiene el anuario general, con ciencia, naturaleza y entretenimiento además de deporte.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -63,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "696ffa74d2ee9ef1",
+  "encargo": 2,
+  "fuente_hash": "255e79bfa9ff176a",
   "origen": "meta-web"
 }

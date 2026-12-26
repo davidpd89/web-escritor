@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juez dredd: Turno de Servicio vol. 1 se identifica en el título como vol. 1 y nombra un turno de servicio. Colin MacNeil, Simon Fraser y Patrick Goddard firman este cómic de Albion. La editorial lo incluye en misterio y thriller, ciencia ficción y cómic y novela gráfica.",
+      "texto": "La primera mitad de Tour of Duty interesa a seguidores del Juez Dredd y de la ciencia ficción política. Los disturbios provocados por la llegada de mutantes y la popularidad televisiva del Juez Dan Francisco introducen conflictos sociales e institucionales en Mega-City Uno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "264 páginas en tapa dura componen Juez dredd: Turno de Servicio vol. 1, de Colin MacNeil, Simon Fraser y Patrick Goddard. Albion lo publica en castellano el 2026-10-29 como único formato disponible. No suma tapa blanda ni Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "La hostilidad hacia los mutantes agrava los problemas de convivencia en una ciudad que ya afronta dificultades laborales y residenciales. Las divisiones internas de los Jueces y el ascenso mediático de Dan Francisco trasladan parte del conflicto al funcionamiento de las instituciones.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juez dredd: El Pozo, de Carlos Ezquerra, Colin MacNeil y Lee Sullivan, sitúa el Sector 301 como vertedero para inadaptados y renegados de Mega-City Uno. Juez dredd: Turno de Servicio vol. 1 se distingue por el turno de servicio y por llevar vol. 1 en el título.",
+      "texto": "Juez dredd: El Pozo presenta un sector de Mega-City Uno destinado a concentrar a personas marginadas. Juez dredd: Turno de Servicio vol. 1 amplía el conflicto de exclusión social mediante los disturbios contra los mutantes y las discrepancias que surgen dentro del cuerpo de Jueces.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388441349"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "536c6f7e8263c78f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3122c93cb685db0b",
+  "origen": "chatgpt-web"
 }

@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años sitúa Amazon esta Odisea (cómic) de Homero, de 64 páginas en Austral Editorial. Cómic y novela gráfica, clásicos y novela juvenil son las etiquetas que le asigna la editorial.",
+      "texto": "Jóvenes desde 12 años que prefieran a Ulises en viñetas tienen su vuelta a Ítaca en 64 páginas. Calipso, Nausícaa, cíclopes, Circe y sirenas se suceden antes de luchar contra los pretendientes de Penélope.",
       "evidencias": [
         "genero_amazon",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ítaca se alcanza tras la cólera de los dioses del Olimpo y una cadena de peligros gráficos. Un dosier final sitúa a Homero en su contexto histórico, artístico, literario, económico y social.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Leo solito la Odisea (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros) baja la edad a partir de 3 años frente a los 12 años de este cómic. La Odisea ilustrada (Novela gráfica) suma a Carmen Estrada y Miguel Brieva junto a Homero.",
+      "texto": "Leo solito la Odisea baja a lectores desde 3 años, con un planteamiento didáctico infantil. ODISEA Liberada mantiene el texto homérico ilustrado por Calpurnio, frente a esta adaptación gráfica breve.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788469646137",
-        "isbn-9788413411491",
-        "isbn-9788427255982"
+        "isbn-9788410323995",
+        "isbn-9789361905452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8800967904df7d6",
+  "encargo": 2,
+  "fuente_hash": "fe0e6c17d961ba0d",
   "origen": "meta-web"
 }

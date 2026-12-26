@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma y Sofía descubren los secretos de la sangre en 56 páginas de J. Somniatore, dentro de Descubro mi cuerpo, aprendo a cuidarme. Quien busque aprendizaje temprano y educación y consulta sobre el cuerpo para niños tiene aquí esa historia con dos protagonistas.",
+      "texto": "De 4 a 7 años, para familias que abordan dudas médicas cotidianas con un cuento. Pertenece a Descubro mi cuerpo, aprendo a cuidarme y explica la hemofilia A a través de Sofía y Emma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Combina relato ilustrado con cuatro láminas sobre sangre y coagulación, preguntas de diálogo y un juego final. Incorpora pautas para adultos sobre cómo actuar ante un raspón y cuándo acudir a consulta.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 4 a 7 años, en tapa blanda de 56 páginas y 177 g, con opción Kindle. Su formato de 20,32 × 25,4 cm y grosor de 0,36 cm encaja en lecturas compartidas en sofá o aula.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
         "numero_paginas",
-        "genero_amazon"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las llavecitas de Abril: Una historia de amistad para entender la diabetes tipo 1 (Descubro mi cuerpo, aprendo a cuidarme) comparte colección y autor, J. Somniatore, pero explica la diabetes tipo 1 mediante la amistad. La gran carrera roja: Emma y Sofía descubren los secretos de la sangre (Descubro mi cuerpo, aprendo a cuidarme) se centra en la sangre con Emma y Sofía.",
+      "texto": "Comparte propósito divulgativo y vínculo entre amigas con Las llavecitas de Abril, pero traslada la explicación de la diabetes tipo 1 a la hemofilia A y el viaje por la sangre. Se separa de Al otro lado de la UCI por su tono de cuento ilustrado y guía práctica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789930015896"
+        "isbn-9789930015896",
+        "isbn-9789930016053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd33e176e42e3155",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e543b495e2f55b92",
+  "origen": "gemini-web"
 }

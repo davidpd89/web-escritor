@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómic y novela gráfica de fantasía y ya conoce La mazmorra. Integral: 8, de Sfar Trondheim, David B, BOULET, LARCENET. No encaja con quien busca novela sin imágenes o empieza la serie sin haber leído entregas previas.",
+      "texto": "El octavo integral está orientado a seguidores de La mazmorra interesados en continuar la lectura de sus diferentes ciclos narrativos. Reúne historias de Crepúsculo y Monstruos dentro de una saga que utiliza la parodia para desarrollar su propio universo de fantasía heroica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El título lo identifica como el n.º 8 y solo consta en Tapa dura, con 256 páginas en tapa dura de Norma Editorial. La encuadernación en tapa dura facilita conservar juntas las historias de la integral y consultar el material en orden.",
+      "modulo": "encaje_documentado",
+      "texto": "La saga parte de la parodia de las convenciones de la fantasía heroica para construir un universo narrativo con distintos ciclos. Este volumen combina cinco álbumes pertenecientes a Crepúsculo y Monstruos, con aportaciones de varios dibujantes en la continuación del proyecto original.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cinco álbumes componen este integral de 256 páginas: dos pertenecen a Crepúsculo y los otros tres a Monstruos. La recopilación en tapa dura forma parte de la colección supervisada por sus creadores e incluye trabajos de Obion, Guy Delisle, Bertrand Gatignol y Aude Picault.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La mazmorra. Integral 1 (Nuevo pvp), de BOULET, Joann Sfar, Lewis Trondheim, Sfar Trondheim, comparte universo y autores pero este volumen avanza más tarde en la continuidad, el título lo identifica como el n.º 8. Respecto a Bolchoi Arena - 3: Revoluciones (NOVELA GRAFICA), de Aseyn, BOULET, coincide en autor BOULET y en cómic y novela gráfica, con otra saga y tono.",
+      "texto": "La mazmorra. Integral 7 precede a este volumen dentro de la recopilación de una saga que combina parodia y fantasía heroica. La octava entrega permite continuar la exploración de ese universo mediante cinco álbumes correspondientes a los ciclos Crepúsculo y Monstruos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788467984965",
-        "isbn-9788410287013"
+        "isbn-9788467979145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17368fe707417431",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8a44a5e5064e57ee",
+  "origen": "chatgpt-web"
 }

@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen Fantasía y Aventuras en libros de 128 páginas. El título lo identifica como el n.º 11, así que presupone familiaridad con entregas anteriores. Quien busque una historia única y cerrada en un solo volumen parte con desventaja.",
+      "texto": "Niños de 6 a 8 años en primeros lectores siguen la serie en su entrega 11 sin cambiar de formato conocido. Letra grande, capítulos breves y cómic ayudan a entrar al Laberinto Prohibido con Abi y los demás.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y en Kindle. La Tapa blanda resulta ligera para llevar un libro de 128 páginas en la mochila. El Kindle sirve cuando se quiere leer en pantalla y guardar varias entregas juntas.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de 128 páginas, también en Kindle, con ilustraciones a todo color y páginas en formato cómic. Capítulos breves, letra grande y lenguaje adaptado al nivel lector acompañan la entrada al Laberinto con Evalisto y Marisabia.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 10. La guarida de las águilas comparte autoría de Susanna Isern, Carles Dalmau y Nil López y precede en numeración a Magic Animals 11. El tesoro del laberinto. La diferencia está en el escenario anunciado por cada título, la guarida frente al laberinto.",
+      "texto": "Magic Animals 1. El poder del amuleto presenta la transformación en animal con poderes desde el inicio. El tesoro del laberinto ya da por conocido el valle de Blim y pone el enigma en un globo y un viajero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408303961"
+        "isbn-9788408271833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9df1d3fa51ceb636",
+  "encargo": 2,
+  "fuente_hash": "9727bf7a5f3da229",
   "origen": "meta-web"
 }

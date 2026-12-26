@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rox firma Acaba de decir si quiero cuando desperté, situado en poesía y con una frase de despertar y de decir sí quiero en el título. Son 132 páginas de Editorial Cuadranta para ese conjunto poético.",
+      "texto": "Busca a lectoras de poesía de desamor que prefieren duelo directo a consuelo rápido. Rox ordena quinientas noches en amor, odio que sigue siendo amor, ausencia y adiós no dicho. Son 132 páginas para leer como una espera que no se cierra.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Cuadranta publica Acaba de decir si quiero cuando desperté en tapa blanda, con 132 páginas en castellano. Rox no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Quinientas noches esperando un pellizco que despierte marcan el tono de llanto y capricho no correspondido. La edad indicada es a partir de 16 años, por intensidad amorosa y duelo. No hay beso salvador ni final de cuento que alivie la pesadilla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuatro partes convierten una ausencia en recorrido: amor que queda, odio mezclado, duelo y despedida imposible. La voz se reconoce niña que no tuvo lo que quería, sin disfrazar el llanto. Es poesía confesional, breve y acumulativa, no antología de temas variados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El dolor de decir adiós comparte con Acaba de decir si quiero cuando desperté el decir como gesto central del título. Rox lo orienta a decir sí quiero al despertar, frente al dolor de decir adiós del otro libro.",
+      "texto": "Lo que nunca te dije comparte poesía emocional de gran público con Manu Erena. Nos quedarán más atardeceres sigue esa línea de amor y pérdida en edición limitada. Aquí la estructura en cuatro partes ata cada poema a una fase del adiós.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798279257607"
+        "isbn-9788466686068",
+        "isbn-9788410381599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f0b0d6fe4495f85",
+  "encargo": 2,
+  "fuente_hash": "e145f0f5b93c4ada",
   "origen": "meta-web"
 }

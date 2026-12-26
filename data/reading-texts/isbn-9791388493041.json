@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pack encaja con lectores infantiles interesados en aventuras fantásticas protagonizadas por un equipo de jóvenes mensajeros. Los desplazamientos internacionales y la presencia de un robot y una organización secreta lo alejan de las narraciones estrictamente realistas.",
+      "texto": "Se recomienda a niños desde 7 años que quieran seguir a Milo e Iris en entregas por todo el mundo. El negocio del abuelo esconde a los Magic Messengers, con Ariel y un robot peculiar en el equipo.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El pack en tapa blanda ofrece 256 páginas de lectura y puede utilizarse como regalo o para ampliar la biblioteca infantil. Su extensión permite organizar la lectura durante varios días, conservando el conjunto en formato físico.",
+      "modulo": "edad_y_formato",
+      "texto": "Siete años en adelante y 256 páginas reúnen en pack las aventuras de Milo e Iris. La lectura se alarga en un solo volumen sin cambiar de edad recomendada ni de ilustradora, Paula Cheshire.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Messengers, 1. Un paquete con trampa: Libro 1 (Narrativa) y Magic Messengers, 2. Prohibido abrir antes de medianoche: Libro 2 (Narrativa) presentan la misma propuesta de mensajería fantástica y comparten autoría. Frente a la adquisición de títulos individuales, este producto se presenta como un pack.",
+      "texto": "Magic Messengers, 1. Un paquete con trampa es el primer tomo suelto de Milo e Iris como mensajeros mágicos. El pack suma 256 páginas para seguir sus entregas mundiales sin comprar los libros por separado.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388493003",
-        "isbn-9791388493027"
+        "isbn-9791388493003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ed2adb72c4acb38",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ebc711fc01f1c067",
+  "origen": "meta-web"
 }

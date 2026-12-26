@@ -4,45 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una saga familiar extensa ambientada en California. No encaja con quien prefiera brevedad: son 688 páginas y el recorrido de los Hamilton y los Trask abarca desde el conflicto de Secesión hasta la época de la primera contienda mundial.",
+      "texto": "Indicada para quienes afrontan novelas de largo aliento sobre sagas familiares y culpa heredada. John Steinbeck recorre en seiscientas ochenta y ocho páginas tres generaciones, entre el conflicto civil estadounidense y el siglo posterior.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela de resonancias bíblicas con los Hamilton y los Trask como ejes familiares. Adam intenta educar a Cal y Aron, presentados como nuevos Caín y Abel, mientras Cathy Ames entra en la trayectoria de Cal.",
+      "texto": "Cruza el asentamiento de los Hamilton con la pugna entre Cal y Aron bajo la sombra de Cathy Ames. El drama gira en torno al rechazo paterno y la condena moral en California, en seiscientas ochenta y ocho páginas. Editada por Maxi-tusquets en tapa blanda y Kindle, sostiene un arco generacional de largo aliento.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en libro de bolsillo de 688 páginas. El formato de bolsillo ayuda a transportar un volumen muy extenso, aunque su grosor lo hace más cómodo para leer apoyado que de pie.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Los hechos del rey Arturo y sus nobles caballeros (Narrativas Históricas), de John Steinbeck, por compartir autoría. Al este del Edén. (Edición con cartel de serie): La novela en la que se basa la serie de Netflix sigue a familias en California; el otro título se sitúa en torno a Arturo y Merlín.",
+      "texto": "Comparte con La casa de los espíritus el fresco generacional, con anclaje en el realismo agrario del valle de Salinas. Frente a Los hechos del rey Arturo y sus nobles caballeros, abandona la alegoría medieval.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435040235"
+        "isbn-9788435040235",
+        "isbn-9788401042751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "daee8dd36cd75f4a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "57fb5bd962cc6144",
+  "origen": "gemini-web"
 }

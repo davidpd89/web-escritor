@@ -1,43 +1,32 @@
 {
   "id": "isbn-9789493482524",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una propuesta breve de ocio y aficiones para colorear momentos acogedores, con 83 páginas manejables. No encaja con quien quiere novela con argumento o un libro extenso para varias tardes.",
+      "texto": "De 7 a 9 años, los lectores aficionados a colorear encontrarán en Cozy Moments escenas y personajes de aspecto entrañable. Isabelle Nicolle presenta ilustraciones de ambientes tranquilos que pueden completarse con lápices o rotuladores. La actividad se centra en experimentar con los colores y dedicar tiempo a cada imagen, sin necesidad de seguir una narración.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 83 páginas ligeras para llevar a cualquier mesa y usar con rotuladores o lápices. Ese formato de tapa blanda facilita abrirlo por completo y apoyarlo mientras se pinta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autora y enfoque de ocio tranquilo con Cozy Autumn, de Isabelle Nicolle, ambos en tapa blanda y con pocas páginas. Frente a otros títulos de ocio del catálogo, Cozy Moments mantiene la misma línea de Isabelle Nicolle centrada en escenas acogedoras en lugar de temas como equitación o rugby.",
+      "texto": "Cozy Autumn comparte con Cozy Moments la propuesta de colorear ambientes acogedores, pero concentra su temática en el otoño. Mi rincón cozy también utiliza ilustraciones de carácter tranquilo y cotidiano. El cuaderno de Isabelle Nicolle reúne escenas de diferentes momentos agradables sin limitar la actividad a una estación o un lugar concreto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789493482531"
+        "isbn-9789493482531",
+        "isbn-9791388389177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d9c85e6b1542d55",
-  "origen": "meta-web"
+  "fuente_hash": "9ab2a2b3e1221a5f",
+  "origen": "copilot-web"
 }

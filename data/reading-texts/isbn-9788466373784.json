@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan herramientas de desarrollo personal y gestión económica, ya que el libro se clasifica en Desarrollo personal y Economía y empresa. Su formato de tapa blanda permite una lectura cómoda en cualquier momento. No es adecuado para niños ni para quien prefiera ficción o narrativa de entretenimiento.",
+      "texto": "El estuche El monje que vendió su Ferrari interesa a lectores que quieren recorrer conjuntamente las enseñanzas de Robin Sharma. Sus siete libros siguen el universo de Julian Mantle y desarrollan cuestiones de propósito, liderazgo y equilibrio interior. La colección combina fábulas, reflexiones diarias y herramientas prácticas.",
       "evidencias": [
-        "categorias",
-        "formato_edicion",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El estuche reúne siete obras de Robin Sharma, encabezadas por El monje que vendió su Ferrari y sus continuaciones sobre Julian Mantle. Incluye también Las 8 claves del liderazgo, reflexiones para cada día y enseñanzas sobre las decisiones personales. La colección permite combinar relatos de transformación, ejercicios espirituales y pautas para desarrollar hábitos y liderazgo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a «El camino a tu mejor versión: Edición estuche con: La riqueza que el dinero no puede comprar | El líder que no tenía cargo | El club de las 5 de la ... que vendió su Ferrari (Best Seller | Ficción)», de Robin Sharma y a «El líder que no tenía cargo (edición especial limitada Black Friday): Una fábula moderna sobre el liderazgo en la empresa y en la vida (Campaña | Black Friday)», de Robin Sharma, pues comparten autor y enfoque de crecimiento personal. La diferencia es que el título actual reúne la colección completa en un único estuche, mientras los comparados son obras aisladas centradas en liderazgo o versiones de ficción.",
+      "texto": "El líder que no tenía cargo y el estuche El monje que vendió su Ferrari comparten enseñanzas de Robin Sharma sobre liderazgo y desarrollo personal. El primero concentra su propuesta en una fábula sobre influencia profesional; el estuche reúne siete obras que amplían el recorrido hacia el propósito, la paz interior y la sabiduría cotidiana. La colección permite seguir distintas etapas del universo de Julian Mantle.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788466382267",
-        "isbn-9788466373807"
+        "isbn-9788466373807",
+        "isbn-9788425360572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d779896f8785723",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "encargo": 2,
+  "fuente_hash": "a1645bb18abc41c1",
+  "origen": "copilot-web"
 }

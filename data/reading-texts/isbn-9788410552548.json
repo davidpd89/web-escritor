@@ -1,44 +1,48 @@
 {
   "id": "isbn-9788410552548",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores de infantil que buscan una primera aproximación al cuerpo humano en 36 páginas de Ediciones SM firmadas por Muriel Zürcher. Quien necesite un manual extenso para secundaria encontrará esta edición en tapa dura demasiado breve.",
+      "texto": "De 3 a 5 años, peques curiosos por huesos, músculos y piel levantan 30 solapas con pop-ups. Muriel Zürcher recorre sistemas digestivo, respiratorio y circulatorio, cerebro, oído y vista.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "autores",
-        "formato_edicion",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura dentro de los formatos que recoge la ficha. Con 36 páginas, la edición en tapa dura de Ediciones SM resiste mejor el uso infantil y el préstamo entre hermanos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se abren 30 solapas y pop-ups por sistemas digestivo, respiratorio y circulatorio, cerebro, oído, vista, huesos, músculos y piel. Índice y prueba final comprueban células, cromosomas, ADN, crecimiento y cuánto dura el embarazo.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura de 36 páginas, 23.5 × 1.7 × 23.7 cm, para 3 a 5 años con acompañamiento adulto. Lleva 30 solapas, pop-ups y temas como ADN o embarazo, así que funciona mejor compartido que como libro de cuna autónomo.",
+      "evidencias": [
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, porque este último pertenece a una serie con personaje guía y la obra de Muriel Zürcher figura como título independiente. Con Aprende ciencia con Mon. Las estaciones (Aprende con Mon) comparte planteamiento de iniciación, pero cambia el tema del cuerpo a las estaciones.",
+      "texto": "El cuerpo humano, de Susaeta Ediciones, arranca preguntando si los huesos se regeneran cuando se rompen. Descubre el cuerpo humano abre 30 solapas y pop-ups sobre sistemas, cerebro, células, ADN, crecimiento y embarazo, con prueba final.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408294825",
-        "isbn-9788408295709"
+        "isbn-9791370346195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1b03d6239f6742c",
+  "encargo": 2,
+  "fuente_hash": "77c7915334f81944",
   "origen": "meta-web"
 }

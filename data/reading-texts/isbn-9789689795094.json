@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guadalupe Rueda y José Ortega firman un texto de economía de 178 páginas publicado por WAS Editorial. Quien busca un negocio rentable que trabaje sin su presencia constante encuentra aquí ese planteamiento concreto.",
+      "texto": "El modelo FER interesa a propietarios de pequeñas empresas que dependen demasiado de su propia presencia para funcionar. Guadalupe Rueda y José Ortega explican cómo organizar flujo, estructura y rentabilidad para reducir esa dependencia. La historia de Carlos, empresario de instalaciones eléctricas, sirve para mostrar los problemas de una gestión centrada en el dueño.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Mentalidad Millonaria: Descubre los secretos y hábitos de los ricos con técnicas probadas para alcanzar la libertad financiera, forjar un éxito duradero, manifestar dinero y atraer la prosperidad. pone el acento en hábitos y libertad financiera. Aquí el eje es construir un negocio rentable que trabaje sin ti, no manifestar dinero.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9781835123515"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Rentabilidad y libertad del dueño son las dos metas que nombra Máquina de hacer dinero. El negocio que trabaje sin ti es el mecanismo buscado, dentro de la clasificación editorial en economía.",
+      "texto": "La empresa de instalaciones eléctricas de Carlos ejemplifica un negocio que factura, pero cuya continuidad depende de su propietario. El método FER organiza la revisión empresarial alrededor del flujo, la estructura y la rentabilidad. Los autores combinan ese caso con experiencias de otros empresarios para explicar cómo construir operaciones más autónomas y sostenibles.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El negocio que vuelve a vender y Máquina de hacer dinero comparten el objetivo de reducir la dependencia empresarial de las ventas o del trabajo diario del propietario. Pablo Maza desarrolla 15 modelos de suscripción para generar ingresos recurrentes. Guadalupe Rueda y José Ortega proponen el modelo FER, centrado en flujo, estructura y rentabilidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399347708"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "7acf49081cf14d35",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "997ee21fb6b3f2c9",
+  "origen": "copilot-web"
 }

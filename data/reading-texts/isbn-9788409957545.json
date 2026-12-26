@@ -4,47 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viajeros interesados en vincular elección de destino con autoconocimiento y eneagrama siguen en Jerónimo Fernández Lázaro 126 páginas de reflexión y anécdotas. El recorrido parte de más de veinticinco años en turismo y un código QR con el cuestionario Viajegrama.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Junto a Turismo de terror, examina el fenómeno viajero más allá del folleto convencional, aunque aquí el foco es la introspección personal y no la denuncia postpandémica. En comparación con Allí donde fueres..., prescinde de protocolos culturales concretos para centrarse en motivaciones internas.",
+      "texto": "Interesa a viajeros que eligen destino y vuelven con una sensación distinta a la esperada. Jerónimo Fernández Lázaro cruza historias reales, anécdotas de turismo y reflexiones del eneagrama para mirar la maleta invisible.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788425372759",
-        "isbn-9788408324331"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Zuazola prologa las 126 páginas de Jerónimo Fernández Lázaro, publicadas el 22 de diciembre de 2026 por Jeronimo Emiliano Fernández Lazaro. Incorpora un código QR para acceder al cuestionario del Viajegrama sobre motivaciones y preferencias, y consta en tapa blanda y Kindle. El 2026-12-25 figuraba en el nº 308 en Literatura de viaje.",
+      "texto": "Esta edición en tapa blanda lleva prólogo de Xavier Zuazola y suma el Viajegrama con código QR. El cuestionario permite explorar motivaciones y preferencias antes de decidir el próximo viaje.",
       "evidencias": [
         "otros_papeles",
-        "numero_paginas",
-        "autores",
-        "fecha_publicacion",
-        "editorial",
         "sinopsis_editorial",
         "formatos_disponibles",
-        "mas_vendidos_amazon"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Turismo de terror recorre América en diez crónicas sobre la cara oscura del turismo postpandémico. Aquí el foco no es el destino dañado, sino la personalidad de quien viaja y lo que busca sin decirlo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425372759"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: «2026-12-25» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "73dcb1eba97f5464",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8b8c1bd7ac28440d",
+  "origen": "meta-web"
 }

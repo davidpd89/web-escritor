@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne Jacobs firma 528 páginas de novela histórica para quien sigue sagas familiares extensas. El título lo identifica como el n.º 5, dato a tener en cuenta si se busca empezar por el principio.",
+      "texto": "La quinta entrega de Café del Ángel atraerá a seguidores de las sagas familiares que abarcan varias décadas. En el Wiesbaden de 1965, la prosperidad económica del establecimiento convive con diferencias generacionales, dificultades matrimoniales y el deseo de Hilde de recuperar cierta independencia.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "528 páginas de Anne Jacobs se aligeran en Kindle frente a llevar la tapa blanda en bolso a diario. Penguin Bolsillo ofrece ese ejemplar físico para quien colecciona Café del Ángel en estantería. El título lo identifica como el n.º 5, dato útil al colocarlo junto a entregas anteriores.",
+      "modulo": "encaje_documentado",
+      "texto": "La contratación del camarero italiano Giuseppe altera el equilibrio entre quienes dirigen el negocio familiar. Las discrepancias sobre su incorporación y los problemas sentimentales de Willi acompañan la decisión de Hilde y Svetlana de viajar a Italia para alejarse temporalmente de sus responsabilidades.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Café del Ángel. Un tiempo nuevo (Café del Ángel 1): Un tiempo nuevo (Best Seller | Ficción), de Anne Jacobs, comparte serie y autoría. El Café del Ángel. Una época dorada (Café del Ángel 5) (Best Seller | Ficción) se sitúa más adelante por su numeración.",
+      "texto": "El Café del Ángel. Un tiempo nuevo presenta los comienzos de la saga durante la reconstrucción alemana posterior a la guerra. El Café del Ángel. Años turbulentos continúa esa trayectoria familiar, que en Una época dorada alcanza una etapa de prosperidad acompañada de nuevas inquietudes personales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
+        "isbn-9788401025464",
         "isbn-9788466368124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "510682a8e5387aaf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7708b23ff2d986f1",
+  "origen": "chatgpt-web"
 }

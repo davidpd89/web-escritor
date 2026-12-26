@@ -1,48 +1,37 @@
 {
   "id": "isbn-9788410141339",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Invisibles: 87, de Natalia Déleva, pertenece a la narrativa contemporánea. La obra se presenta como ficción literaria en castellano y su título incorpora el número 87, que forma parte de la identificación del volumen.",
+      "texto": "La infancia de Lea en un orfanato búlgaro interesa a lectores de narrativa fragmentaria sobre identidad, trauma y exclusión. Natalia Déleva combina sus recuerdos reales e imaginados con historias de otras personas marginadas. La novela utiliza una voz íntima para relacionar experiencias individuales con problemas sociales más amplios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Invisibles: 87 tiene una edición en tapa blanda de 192 páginas, publicada por Narrativa. El libro de Natalia Déleva está escrito en castellano, lleva el ISBN 9788410141339 y tiene como fecha de publicación el 23 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Lea intenta reconstruir una familia y un hogar que nunca llegó a conocer. Sus recuerdos, algunos inventados, se alternan con relatos y notas sobre personas excluidas de la sociedad. La novela conecta el trauma personal con cuestiones de abuso, migración, discapacidad y discriminación mediante una estructura fragmentaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las palabras de la noche (Narrativa), de Natalia Ginzburg, permite situar Invisibles: 87 junto a otra obra de narrativa literaria. Ambas pertenecen al ámbito narrativo, pero Natalia Déleva presenta un título centrado en la invisibilidad, mientras que Natalia Ginzburg introduce las palabras y la noche como referencias de su obra.",
+      "texto": "El Libro Vacío también presenta una existencia marcada por pobreza, soledad y sufrimiento, pero sigue una trayectoria que incluye la formación de una familia. Invisibles parte de una infancia sin vínculos familiares conocidos y utiliza recuerdos fragmentados para reconstruir una identidad. Su perspectiva incorpora además otras experiencias de marginación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426432711"
+        "isbn-9798182832267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd34a0d1bf657cb2",
+  "encargo": 2,
+  "fuente_hash": "264cb681d18dfc0a",
   "origen": "copilot-web"
 }

@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles que empiezan a familiarizarse con el cómic y disfrutan de las aventuras relacionadas con el espionaje y la curiosidad. La narración mediante viñetas ofrece una alternativa a los libros infantiles escritos íntegramente en prosa, especialmente para quienes prefieren combinar imágenes y texto.",
+      "texto": "Primeros lectores desde 7 años tienen cuarto cómic de Junie B. Jones, de 160 páginas. Espiar a la Seño y llegada de nuevo hermano mezclan celos, imaginación y lío gordo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 160 páginas de cómic en castellano, con una encuadernación flexible que facilita su transporte. El soporte impreso permite seguir la distribución de las viñetas, retroceder entre páginas para recuperar detalles de la historia y conservar el ejemplar junto a otros títulos de la colección.",
+      "modulo": "edad_y_formato",
+      "texto": "Cómic visual de 160 páginas para lectores desde 7 años, con color y viñetas como apoyo al texto. La historia de espionaje escolar y nuevo hermano se reparte en escenas breves y diálogos.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, protagonista y formato de cómic infantil con Junie B. Jones y el autobús apestoso (Junie B. Jones [el cómic]) (Mi primer cómic). Ambos títulos presentan aventuras distintas: el espionaje y la curiosidad centran el primero, mientras que el segundo gira alrededor de un autobús.",
+      "texto": "Junie B. Jones se hace la chulita (Junie B. Jones [el cómic]) (Mi primer cómic) la pone ante día de profesiones y fanfarronada. Junie B. Jones espía un poquitín la convierte en espía cotilla de la Seño.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448872649"
+        "isbn-9788448873806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78ec785cada03911",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "58d87beb214ed5d7",
+  "origen": "meta-web"
 }

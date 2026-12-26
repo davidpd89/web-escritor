@@ -4,53 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de narrativa romántica contemporánea que buscan una novela de extensión amplia. Sus 480 páginas encajan menos con quienes prefieren relatos breves o buscan una historia perteneciente a otro género literario.",
+      "texto": "El encuentro de Rhys y Ginger en París interesa a lectores adultos de romance sobre relaciones a distancia. Ella vive en Londres y atraviesa una etapa de incertidumbre personal, mientras él evita establecerse en un lugar. Los correos electrónicos mantienen su vínculo y convierten el paso del tiempo en una prueba sentimental.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una noche compartida en París inicia una relación entre dos personas con maneras diferentes de afrontar la vida. Rhys y Ginger continúan comunicándose mediante mensajes donde expresan dudas y confidencias. La distancia física y los cambios personales ponen a prueba la posibilidad de transformar esa amistad en una relación duradera.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Pertenece a una colección especial de tirada limitada en formato de bolsillo. Booket publica esta edición en julio de 2026, con 480 páginas en castellano y encuadernación en tapa blanda.",
+      "texto": "Booket presenta Nosotros en la luna en una edición limitada de bolsillo perteneciente a su Colección Especial. El volumen contiene 480 páginas y conserva la historia de Rhys y Ginger, centrada en una relación mantenida entre París y Londres. Es una presentación individual de la novela, también incluida en un pack con El mapa de los anhelos.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite llevar la novela durante desplazamientos y vacaciones. Sus 480 páginas reúnen una lectura extensa en un formato pensado para ocupar menos espacio que una edición convencional de mayor tamaño.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde todo brilla (Novela) comparte autoría con esta novela de Alice Kellen. El mapa de los anhelos (edición especial con cantos tintados) (Planeta) ofrece otra opción de la misma escritora para quienes buscan ediciones especiales, aunque esta obra se presenta específicamente en formato de bolsillo.",
+      "texto": "El mapa de los anhelos también combina sentimientos y búsqueda de identidad, pero utiliza el duelo y un juego de instrucciones como punto de partida. Nosotros en la luna desarrolla una relación sostenida por correos electrónicos. El pack que reúne ambas obras permite leer las dos novelas independientes de Alice Kellen.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "titulo",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408283850",
-        "isbn-9788408268154",
         "isbn-9788408321521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1777e9a832304959",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "766328c8205fe531",
+  "origen": "copilot-web"
 }

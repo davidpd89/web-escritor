@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rufus decide fabricar pasta de dientes en casa porque la de la tienda le parece cara, y Kate le ayuda a probar fórmulas. Con 144 páginas, la historia sigue el paso de experimento casero a venta a los vecinos y los retos que eso plantea a su amistad.",
+      "texto": "Lectores desde 10 años siguen a Rufus, enviado por la señora Mayflower a comprar pasta de dientes. Al verla cara, prueba fórmulas con Kate para fabricar dentífrico bueno y a precio razonable.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Rufus y Kate venden a vecinos en 144 páginas en tapa dura, con traducción de Montse Triviño. La extensión permite pasar de probar fórmulas a retos que ponen a prueba valores y amistad.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mientras todo cambia presenta a Maya, de doce años, en una ficción infantil contemporánea. El millonario de la pasta de dientes: 15 (El jardín invisible) pone en cambio a Rufus y Kate ante un pequeño negocio de dentífrico, con vecinos como clientes y decisiones sobre valores.",
+      "texto": "Mientras todo cambia sigue a Maya, de doce años, ante una edad que le gusta para quedarse. Enzo Brown: loco por el basket 5 vuelve del campamento de baloncesto, sin dentífrico casero ni vecinos compradores.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409961009"
+        "isbn-9788409961009",
+        "isbn-9791387994563"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab0090a273894a0c",
+  "encargo": 2,
+  "fuente_hash": "deb97f4392708e6b",
   "origen": "meta-web"
 }

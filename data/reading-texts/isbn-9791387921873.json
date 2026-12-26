@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan cómic de terror de Varios autores. El título lo identifica como el n.º 17/27, así que no es la opción para quien quiera empezar una serie desde el primer volumen.",
+      "texto": "Seguidores de Eerie que coleccionan la serie en tapa dura tienen aquí los números 81 a 85 reunidos. Incluye el debut de TORRE, el viajero temporal, en una aventura de Bill DuBay y Luis Bermejo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 296 páginas quedan mejor protegidas para conservar y releer el volumen. En Kindle, el mismo contenido se lleva en el móvil o en un lector electrónico sin cargar el ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Sangre, sobresaltos y relatos en blanco y negro conviven con fantasía y ciencia ficción en esta antología. El Primo Eerie presenta historias de Jim Starlin, José Ortiz, Carmine Infantino y Esteban Maroto, entre otros.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Frank Frazetta firma portadas a color y Paul Gulacy aporta una rara portada de Torre nunca antes vista. Se suman columnas de correo, textos, páginas de aficionados y un nuevo preámbulo de Denis Kitchen.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Creepy nº 09/29: 9 (Terror), de Varios autores, por compartir autoría colectiva y terror en formato de serie numerada. Se diferencia en la cabecera, Eerie frente a Creepy, y en el número que indica cada título.",
+      "texto": "Creepy nº 11/29 comparte la recopilación de terror clásico en historietas y el tren hacia la montaña del terror como imagen de serie. Eerie nº 10/27, en cambio, se presenta como miedo en estado clásico, mientras este volumen reúne los números 81 a 85, presenta a TORRE y suma portadas de Frank Frazetta.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406116"
+        "isbn-9788411406130",
+        "isbn-9788411406413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95ac96862f62de27",
+  "encargo": 2,
+  "fuente_hash": "4869bd23b4a7a3f1",
   "origen": "meta-web"
 }

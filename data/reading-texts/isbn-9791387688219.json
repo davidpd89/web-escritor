@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nazareth Castellanos ocupa 280 páginas en tapa dura de Ediciones Siruela con El puente donde habitan las mariposas: Biosofía de la respiración: 160 (El Ojo del Tiempo). La editorial lo incluye en ciencia, psicología y ensayo. La fecha indicada es 2026-10-01 y solo consta formato en tapa dura.",
+      "texto": "La relación entre respiración y plasticidad cerebral interesa a lectores de neurociencia aplicada al conocimiento personal. Nazareth Castellanos combina explicaciones anatómicas, experiencias propias y técnicas respiratorias para explorar la capacidad de modificar determinados procesos neuronales.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La filosofía de Martin Heidegger proporciona un marco para examinar cómo se construye la identidad humana. La autora relaciona las influencias familiares y sociales sobre el desarrollo cerebral con la posibilidad de intervenir conscientemente en la configuración de nuestra experiencia interior.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El puente donde habitan las mariposas: Biosofía de la respiración (Best Seller | No Ficción) repite título y autora, Nazareth Castellanos, sin el 160 (El Ojo del Tiempo) de esta versión. El espejo del cerebro: 178 (El Ojo del Tiempo) se anuncia como edición revisada y ampliada sobre otro asunto de Castellanos.",
+      "texto": "Un regalo de los dioses y El puente donde habitan las mariposas relacionan la neurociencia con experiencias humanas cotidianas. El primero estudia la lectura desde una perspectiva cerebral; el segundo examina los mecanismos neuronales asociados a la respiración y su relación con el bienestar psicológico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388289088",
         "isbn-9788466393317",
-        "isbn-9791388289361"
+        "isbn-9788466381871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58ee9a18abae5844",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dec8c863f02d08c2",
+  "origen": "chatgpt-web"
 }

@@ -4,48 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rector no tiene quien le escriba, de Francisco Piniella, encaja con lectores de narrativa contemporánea y novela juvenil que busquen una extensión breve de 156 páginas. El título toma el eco sintáctico de un clásico sin figurar como continuación declarada.",
+      "texto": "El rector no tiene quien le escriba interesa a lectores desde los 16 años de sátiras sobre poder académico y ambición personal. Francisco Piniella presenta a Manuel Ceballos, un rector incapaz de aceptar el final de su mandato. La pandemia altera sus planes y convierte la pérdida de autoridad en una reflexión sobre la soledad y el amor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores desde los 16 años encontrarán una novela centrada en conflictos de poder dentro de la universidad. Las maniobras para impedir unas elecciones, la pandemia de COVID y el deterioro emocional del protagonista introducen cuestiones adultas. La tensión procede de la ambición, la fragilidad personal y las consecuencias de perder el reconocimiento profesional.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero CoolBooks lanza El rector no tiene quien le escriba en la variante Tapa blanda · Platero CoolBooks, con ISBN 9791388290251 y fecha 2026-10-01. Agrupa 156 páginas en castellano para Narrativa contemporánea, sin constar edición en tapa dura, Kindle ni audiolibro. Sirve como referencia directa cuando se necesita comprobar el ISBN exacto de esta tirada.",
+      "modulo": "encaje_documentado",
+      "texto": "Manuel Ceballos afronta el final de su etapa como rector convencido de que nadie puede sustituirlo. Sus intentos de interferir en unas elecciones universitarias coinciden con la irrupción de la pandemia. El conflicto contrapone la necesidad de conservar el poder con el descubrimiento tardío de una carencia afectiva que se acentúa durante su estancia en otra universidad.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El buscon (Serie roja(+14)), de Francisco de Quevedo, comparte el guiño a la tradición literaria en español, aunque aquí la extensión es de 156 páginas. Frente a Aunque caminen por el valle de la muerte, de Álvaro Colomer, se mantiene en un registro breve de narrativa contemporánea.",
+      "texto": "CARTAS MARCADAS y El rector no tiene quien le escriba utilizan la pandemia como contexto de crisis personal. En CARTAS MARCADAS, una periodista valenciana afronta la enfermedad y unas cartas comprometedoras; en la novela de Francisco Piniella, un rector intenta conservar su poder universitario. Ambas relacionan circunstancias excepcionales con conflictos íntimos anteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788420470269",
-        "isbn-9788439732150"
+        "isbn-9788412984477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ffdc1744654a796",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "89223fe28e17fad8",
+  "origen": "copilot-web"
 }

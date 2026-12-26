@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia breve de 32 páginas de superhéroes para primeros lectores. Pequeña Biblioteca Disney. Iron Man construye un robot, de Marvel, está incluida por la editorial en Aventuras e Infantil y juvenil. Queda corta para quien quiere novela extensa o relato fuera de Marvel.",
+      "texto": "Un robot por construir contrarreloj para Halloween atrae a peques desde los 3 años. Iron Man encuentra unas instrucciones, decide seguirlas y puede sufrir algún contratiempo en Pequeña Biblioteca Disney.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas de Pequeña Biblioteca Disney. Iron Man construye un robot resisten mejor el uso infantil y el transporte en mochila. Es el único entre los formatos disponibles, pensado para lectura rápida y para compartir.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, 32 páginas en tapa dura dan un cuento único y breve sobre construir un robot. La duda de si habrá contratiempo sostiene la lectura hasta Halloween.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Pequeña Biblioteca Disney. Spider-Man va a la granja, ambos son de Marvel en tapa dura de 32 páginas de Libros Disney. Pequeña Biblioteca Disney. Iron Man construye un robot se centra en Iron Man construyendo un robot, mientras el otro traslada a Spider-Man a la granja.",
+      "texto": "Pequeña Biblioteca Disney. Spider-Man va a la granja comparte colección de primeros pasos, pero cambia robot por rescate rural. Spider-Man. Cuentos de 3 minutos para ir a dormir reúne varios relatos breves nocturnos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362468"
+        "isbn-9788410362468",
+        "isbn-9788410362512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7123cccd06a806cc",
+  "encargo": 2,
+  "fuente_hash": "1bcdb0b353d860e8",
   "origen": "meta-web"
 }

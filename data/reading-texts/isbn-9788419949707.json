@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte a lápiz de Andrés Guinaldo, dentro de Comics europeos, es el contenido que anuncia el título. Quien dibuja cómic o sigue la obra de Andrés Guinaldo tiene aquí su trabajo a lápiz reunido.",
+      "texto": "Libro de arte de 96 páginas para dibujantes y aficionados al cómic interesados en el trabajo a lápiz. Andrés Guinaldo reúne bocetos y páginas ligadas a Blade Runner, Capitán América y Doctor Extraño.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "The pencil art OF Andrés Guinaldo (Comics europeos) se presenta en tapa dura con 96 páginas en Tengu Ediciones, desde el 23 de noviembre de 2026. Su ISBN 9788419949707 corresponde a esa encuadernación rígida en castellano, sin tapa blanda ni Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Muestra anatomía, composición y narrativa gráfica desde el trazo previo sin pasar a color. Su enfoque es documental y técnico sobre el oficio del ilustrador.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blade runner 2019 integral: 1 cuenta una historia en Los Ángeles del futuro con dibujo de Andrés Guinaldo entre sus autores. The pencil art OF Andrés Guinaldo (Comics europeos) reúne su arte a lápiz, no una narración.",
+      "texto": "Blade runner 2019 integral: 1 ofrece historia secuencial terminada en un mundo distópico, mientras aquí predomina el archivo de bocetos. Star Wars. Los diseños reúne planos técnicos de franquicia, frente al estudio de lápiz de Guinaldo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467986167"
+        "isbn-9788467986167",
+        "isbn-9780241838075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d4f9312dcdc5078",
-  "origen": "meta-web"
+  "fuente_hash": "35f937d8c0487847",
+  "origen": "gemini-web"
 }

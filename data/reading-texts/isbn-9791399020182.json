@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fune, de Beatriz Berrocal, pertenece a la literatura infantil. La publicación está incluida también en el ámbito de familia y crianza, por lo que se sitúa entre las lecturas destinadas al público infantil y su entorno familiar.",
+      "texto": "De 9 a 12 años, tiene especial interés para pequeños lectores que disfrutan del humor con situaciones macabras. Fune ha crecido en una funeraria y su familiaridad con los muertos permite tratar el miedo desde una perspectiva cómica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El fune se publica en tapa blanda, con 102 páginas. Alexia Editorial presenta esta edición de Beatriz Berrocal en castellano, con fecha editorial del 2026-11-24 e ISBN 9791399020182.",
+      "modulo": "edad_y_formato",
+      "texto": "El desafío nocturno entre Fune y Ramirotes da pie a una aventura de 102 páginas, asequible para lectores infantiles que ya leen de manera autónoma. La rivalidad entre los niños permite conversar sobre la diferencia entre demostrar valentía y actuar por presión ajena.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astérix. El reino de Nubia comparte con El fune el humor nacido de situaciones disparatadas. El álbum ilustrado recurre a una poción que transforma a los galos en niños, mientras que la historia de Fune encuentra sus enredos en un coche funerario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788469646571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2157ad2d9425ef3c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "fd7e094faebdeb60",
+  "origen": "chatgpt-web"
 }

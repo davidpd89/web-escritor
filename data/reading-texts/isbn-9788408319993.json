@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes que buscan una novela romántica de ambientación contemporánea. Encaja menos con quienes prefieren historias en las que el misterio, la fantasía o la aventura constituyen el interés principal.",
+      "texto": "Alice y Harry, amigos desde niños en un pueblo de Alberta, descubren que su relación cambia después de separarse. La novela está recomendada desde los 16 años y se dirige a lectores de romance juvenil entre amigos. Un viaje y varios días compartiendo casa les obligan a reconsiderar sentimientos que daban por conocidos.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad recomendada para este romance sobre una amistad que evoluciona. La separación temporal de Alice y Harry, sus dudas sentimentales y el temor a alterar una relación de muchos años sostienen la tensión. El contenido descrito se centra en emociones y convivencia, sin mencionar situaciones de violencia.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda permite leer sus 352 páginas sin depender de dispositivos electrónicos. Kindle resulta funcional para quienes alternan la lectura entre el móvil y el lector electrónico o necesitan modificar el tamaño de letra.",
+      "modulo": "encaje_documentado",
+      "texto": "Alice interpreta el amor a través de sus lecturas románticas, mientras Harry encuentra estabilidad en las montañas y sus amistades. Después de crecer juntos en Alberta, una separación inesperada altera su relación. Cuando vuelven a compartir vivienda, ambos deben decidir qué significan los sentimientos que antes consideraban parte de su amistad.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Melodía de medianoche (Matchstories Romántica Contemporánea) comparte autora y orientación romántica contemporánea con El cielo que nos une (Novela). Ambas obras pertenecen a la producción narrativa de María Vaquero, aunque El cielo que nos une (Novela) se dirige específicamente al público juvenil.",
+      "texto": "Aquello que dejamos atrás también combina relaciones sentimentales y cambios personales, pero reúne cuatro protagonistas durante una feria navideña en Islandia. El cielo que nos une concentra el conflicto en dos amigos de infancia que empiezan a verse de otra manera. Melodía de medianoche comparte la convivencia temporal, aunque sus protagonistas se conocen después de experiencias difíciles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788408326984",
         "isbn-9788408318354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5654eff716a9186",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "72810a63016ad7bc",
+  "origen": "copilot-web"
 }

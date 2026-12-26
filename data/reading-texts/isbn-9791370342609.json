@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 96 páginas y firma de Lucía Mora, Susaeta - Las aventuras de Tom Sawyer (Nuevos clásicos juveniles) encaja con lectores infantiles que buscan una lectura breve de aventuras. Su extensión contenida resulta manejable frente a ediciones extensas de clásicos.",
+      "texto": "Para mayores de 10 años aficionados a las travesuras y las historias de amistad, Tom Sawyer ofrece una aventura de ambiente rural. Las peripecias que comparte con Huckleberry Finn acercan al público infantil una forma de entretenimiento ligada a la curiosidad y la imaginación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de Susaeta Ediciones es el único formato recogido para Susaeta - Las aventuras de Tom Sawyer (Nuevos clásicos juveniles), con 96 páginas en castellano. Publicada en octubre de 2026, no presenta alternativas digitales ni de bolsillo en esta ficha.",
+      "modulo": "edad_y_formato",
+      "texto": "Las ilustraciones de Livia Tarquín acompañan una narración cuyo original apareció en 1876. La presentación en tapa dura y las 96 páginas permiten acercarse a este clásico literario mediante un volumen de extensión manejable para lectores infantiles.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Susaeta - Colmillo Blanco (Nuevos clásicos juveniles), de Olga M. Yuste: Susaeta - Colmillo Blanco (Nuevos clásicos juveniles), de Olga M., este título comparte la colección Nuevos clásicos juveniles de Susaeta Ediciones. El contraste radica en el foco: aquí pesa el nombre de Tom Sawyer y en el otro la presencia de Colmillo Blanco.",
+      "texto": "Colmillo Blanco y Las aventuras de Tom Sawyer pertenecen a la colección Nuevos clásicos juveniles y presentan protagonistas jóvenes que descubren su entorno. Las travesuras infantiles junto al Misisipi contrastan con la lucha por sobrevivir en la naturaleza del animal protagonista de Colmillo Blanco.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370342647"
@@ -40,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61bdf1ebf504ead3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "93af3ed4bd1925e7",
+  "origen": "chatgpt-web"
 }

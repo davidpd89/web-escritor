@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras y el misterio con Enola Holmes como protagonista. El título lo identifica como el n.º 3, así que quien empiece la serie por aquí se encontrará con una trama que continúa la saga.",
+      "texto": "Peques desde 9 años siguen tercer Enola Holmes buscando a doctor Watson desaparecido sin rastro. Ni Sherlock halla pista, así que Enola se implica y actúa rápido en 208 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "208 páginas en tapa blanda o Kindle para 9 a 12 años dan misterio sostenido, traducido por Ángela Esteller García. Desaparición de Watson exige seguir pistas con Enola frente a Sherlock.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "genero_amazon",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 208 páginas en la edición de Molino. La tapa blanda sirve para la lectura en papel y el regalo, mientras el Kindle permite llevar el libro en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte protagonista y serie con Las aventuras de Enola Holmes 1 - El caso del marqués desaparecido (Ficción juvenil), de Nancy Springer, que abre la historia. Frente a ese primer volumen, Las aventuras de Enola Holmes 3 - El caso de los extraños ramos de flores (Ficción juvenil) presenta un caso distinto, el de los extraños ramos de flores.",
+      "texto": "Las aventuras de Enola Holmes 5 - El caso del pictograma secuestra a casera de Enola. El caso de los extraños ramos de flores desaparece a Watson y deja a Sherlock sin pista para hallar su paradero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427214613"
+        "isbn-9788427260566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb6d7c4d95bb9659",
+  "encargo": 2,
+  "fuente_hash": "9f9f74b95fefed37",
   "origen": "meta-web"
 }

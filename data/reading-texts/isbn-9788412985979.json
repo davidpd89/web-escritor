@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 18 dentro de Quasar, con La era de la eficiencia: 18 (Quasar) escrita por Víctor Martínez Vila y publicada por Premium Editorial. Sus 232 páginas se inscriben en ciencia ficción con cruce hacia ensayo, filosofía y novela juvenil.",
+      "texto": "A partir de 16 años, lectores de distopía humanista entran en una sociedad de trabajo garantizado y producción optimizada. En la sala cultural Ilión, Noel obedece algoritmos y Amalia protege su música.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Premium Editorial publica La era de la eficiencia: 18 (Quasar) solo en tapa blanda, con 232 páginas y fecha del 14 de septiembre de 2026. No dispone de edición Kindle ni audiolibro, por lo que la lectura se limita a ese volumen impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años el conflicto es vocación frente a métricas, sin violencia gráfica señalada. León practica desobediencia lúdica mientras una revolución olvidada prende en amnesia colectiva.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Oficinas, talleres clandestinos y espacios culturales resisten en una ciudad que no sueña. La pregunta de los viernes en Ilión es para qué sirve una vida optimizada sin propósito.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Anfitrión cero: 17 (Quasar), de Antonio Arteaga, esta entrega de Víctor Martínez Vila avanza al puesto 18 de la misma colección con un giro hacia la eficiencia. En contraste con Clima futuro: Antología de ficción climática (Pluma futura), mantiene una autoría única en lugar de un conjunto coral de relatos.",
+      "texto": "La máquina del tiempo viaja a otro tiempo con un científico y su invento. La era de la eficiencia se queda en un presente utópico de algoritmos, oficinas y pequeñas insurrecciones.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412985993",
-        "isbn-9788412382877"
+        "isbn-9788491052395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a0afbd954d55598",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6eeb1082f261b2a1",
+  "origen": "meta-web"
 }

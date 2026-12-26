@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los desheradados de la tierra protagonizan, desde el subtítulo, la novela histórica de Amable Pillado. Piedras y barro: Los desheradados de la tierra suma 672 páginas, una extensión para lectura continuada.",
+      "texto": "Piedras y barro sitúa una historia de resistencia campesina en el Bierzo del siglo XVIII. Interesa a lectores de novela histórica que busquen conflictos sociales narrados desde una familia sin tierras propias. Los Robledo afrontan cosechas inciertas y abusos de poder, mientras Sebastián comienza a cuestionar el destino impuesto a su comunidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "672 páginas en tapa blanda tiene Piedras y barro: Los desheradados de la tierra, de Amable Pillado. El Club de la Niebla lo publica en castellano con fecha editorial 2026-10-05. Kindle y audiolibro no figuran como formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La familia Robledo trabaja tierras ajenas en una aldea del Bierzo, donde las privaciones se transmiten entre generaciones. La adversidad obliga a Sebastián a enfrentarse a quienes controlan los recursos y a abandonar su entorno. La novela relaciona la supervivencia familiar con el conflicto entre obediencia, dignidad y resistencia al poder establecido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza en París y Piedras y barro presentan personajes sometidos a circunstancias históricas que alteran sus vidas. La primera comienza en el París de junio de 1940; la segunda retrocede al Bierzo del siglo XVIII y sigue a una familia campesina. Piedras y barro concentra el conflicto en la propiedad de la tierra, las privaciones y la resistencia social.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399311907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9107b02c32e38291",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "296c5f9c9e2780ba",
+  "origen": "copilot-web"
 }

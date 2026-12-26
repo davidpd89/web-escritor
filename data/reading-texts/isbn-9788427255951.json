@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años, el título lo identifica como el n.º 21 de Greg Heffley. Su carpesano con datos sobre matones de secundaria cae en manos ajenas y pone en riesgo que descubran quién lo escribió.",
+      "texto": "A partir de 7 años, recomendado para seguidores de Diario de Greg en su entrega 21 de 21. Greg Heffley pierde una carpeta con datos sobre matones y estrategias de evasión del instituto.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Molino marca a partir de 7 años para 224 páginas en tapa dura, con Greg Heffley ya en los pasillos del instituto. El conflicto gira en torno a su carpesano sobre matones de secundaria, las estrategias de evasión y el riesgo de que descubran su autoría.",
+      "texto": "Desde los 7 años, las 224 páginas mantienen el formato de diario humorístico de la serie. La carpeta caída en manos ajenas da un conflicto único de pasillos, matones y posible KO.",
       "evidencias": [
-        "editorial",
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tres vías figuran para Diario de Greg 21 - Montando un pollo: tapa dura, Kindle y audiolibro. El impreso de Molino suma 224 páginas; las otras dos opciones cambian el soporte de esa misma entrega.",
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Greg 16 - El número 1 cambia matones y carpeta por Greg Heffley enfrentado a los deportes. El Más Gallina anuncia complicaciones, sin el carpesano de evasión de esta entrega 21.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788427216907",
+        "isbn-9788427225152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c7041cea066150f",
+  "encargo": 2,
+  "fuente_hash": "c45d861dd65c8bf0",
   "origen": "meta-web"
 }

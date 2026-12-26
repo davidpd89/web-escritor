@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren La guerra de los mundos (cómic), de Herbert George Wells, como clásico de ciencia ficción en 64 páginas con dibujo. No encaja con quien busque la novela completa en solo texto o una lectura adulta extensa.",
+      "texto": "Desde los 12 años, este cómic de 64 páginas acerca la invasión marciana de Wells en formato breve. Un hombre intenta sobrevivir al caos mientras los extraterrestres muestran su potencia destructora a finales del siglo XIX.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La guerra de los mundos (cómic), de Herbert George Wells, consta en tapa blanda de Austral Editorial y en Kindle, con 64 páginas. En papel se lee como un cómic juvenil breve y se lleva en la mochila; en Kindle ocupa poco al viajar, aunque el dibujo queda limitado al tamaño de la pantalla del dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "Marcianos más inteligentes que los humanos, aunque también mortales, invaden la Tierra en una batalla devastadora. La historia se sigue desde la fragilidad de quien trata de salir vivo en medio de la conquista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Grandes novelas: La máquina del tiempo, La isla del doctor Moreau, El hombre invisible, La guerra de los mundos (Clásicos de la literatura) reúne varias novelas de Herbert George Wells. La guerra de los mundos (cómic) se diferencia porque es una versión en cómic de 64 páginas.",
+      "texto": "Grandes novelas ofrece la invasión en prosa y junto a otras tres novelas de Wells, con mucha más extensión. El hombre invisible cambia los marcianos por un científico oculto y un peligro más personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370310257"
+        "isbn-9791370310257",
+        "isbn-9788491055419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ca6877a1adccf12",
+  "encargo": 2,
+  "fuente_hash": "3d1febc692df406d",
   "origen": "meta-web"
 }

@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manuscrito guardado en el British Museum de Londres fija el cierre en Madrid el 6 de abril de 1610. Ese dato sitúa bien a quien busca teatro bíblico de registro grave, con lirismo y tres actos.",
+      "texto": "Ester en tono grave y elevado interesa a quien lee teatro bíblico de Lope de Vega. El manuscrito conservado en el British Museum de Londres fecha el final en Madrid, 6 de abril de 1610.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La materia bíblica se manipula levemente para equilibrar la intriga durante tres actos. El lirismo y la grandeza épica pesan más que la comicidad de otras comedias del autor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Tres actos equilibran una intriga bíblica modificada levemente respecto a su fuente. Lirismo y grandeza épica marcan el enfoque, con Ester como centro de la dramatización.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Historia de Tobías: 406 (Teatro) comparte fuente bíblica y forma dramática, aunque se presenta como tragicomedia histórico-legendaria. La Hermosa Ester se anuncia en tono grave, con lirismo y equilibrio entre tres actos.",
+      "texto": "Historia de Tobías también es tragicomedia histórico-legendaria de Lope de Vega, con un patriarca como centro de la intriga. La Dama Boba sustituye la gravedad y el lirismo de Ester por Finea, rica que se niega a madurar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498161847"
+        "isbn-9788498161847",
+        "isbn-9788496428508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4324099e258d0ba",
+  "encargo": 2,
+  "fuente_hash": "59d20b40599a2663",
   "origen": "meta-web"
 }

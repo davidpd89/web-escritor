@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 56 páginas, Detrás de mi cristal ofrece a Ane Harri un espacio breve dentro de narrativa contemporánea. Encaja con quien busca una lectura corta en castellano editada por Talón de Aquiles.",
+      "texto": "La reconstrucción personal tras una ruptura matrimonial interesará a lectores de relatos confesionales sobre dependencia afectiva. La narradora revisa sus intentos de encontrar seguridad en otras personas y reconoce el papel que desempeñaron sus amistades durante los momentos más difíciles.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Talón de Aquiles publica Detrás de mi cristal en tapa blanda con 56 páginas y texto en castellano, bajo el ISBN 9791388536816 y fecha del 2026-11-01. Su paginación reducida lo deja en una sola sesión impresa, ya que no constan variantes en tapa dura, audio ni lectura digital. La ficha lo vincula a narrativa contemporánea como única encuadernación disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "La primera persona acerca al lector a una experiencia de pérdida emocional contada desde la culpa, el miedo y el deseo. El humor negro introduce un contrapunto en un relato donde superar una separación implica cuestionar la necesidad de complacer constantemente a los demás.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El silencio detrás del ghosting, de Rosa María Cuellar Gutierrez y Guillermo Cruz González comparte la cercanía con los silencios y las distancias cotidianas, aunque toma como eje un fenómeno relacional concreto. Antes de saber volver (Una habitación propia), de Isabel María Barredo Clavijo se integra en la colección Una habitación propia, mientras esta entrega figura fuera de esa serie.",
+      "texto": "Bailando lo quitao comparte la reconstrucción de una mujer después de una experiencia emocional dolorosa. Detrás de mi cristal adopta un registro confesional que concede especial importancia a la dependencia afectiva, la culpa y las dificultades para recuperar la autonomía.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388519260",
-        "isbn-9791388349867"
+        "isbn-9788408314318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "019c5f4a94aea75f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "aff3885983e4befe",
+  "origen": "chatgpt-web"
 }

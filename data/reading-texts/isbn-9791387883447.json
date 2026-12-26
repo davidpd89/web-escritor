@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos y poemas se alternan en este volumen de Jordi Sierra i Fabra, Antonio García Teijeiro y Marta Antelo Alemany. Pertenece a Maquinista y reúne poesía, relatos e infantil en 120 páginas.",
+      "texto": "De 8 a 12 años, resulta adecuado para lectores de cuentos que quieran descubrir también la poesía. Las narraciones de Jordi Sierra i Fabra dialogan con los versos de Antonio García Teijeiro mediante una estructura que permite recorrer el libro sin necesidad de seguir un orden establecido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "120 páginas en tapa blanda componen la edición de Andana Editorial fechada el 18 de septiembre de 2026. Cuentos y poemas para un año cualquiera: 32 (Maquinista) consta solo en ese formato y en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "Marta Antelo aporta las ilustraciones a esta nueva colaboración entre Jordi Sierra i Fabra y Antonio García Teijeiro. El volumen retoma el planteamiento de Cuentos y poemas para un mes cualquiera y amplía su marco temporal hasta abarcar un año completo mediante el diálogo entre prosa y verso.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 120 páginas ilustradas en tapa blanda están orientadas principalmente a lectores de 8 a 12 años. La alternancia de cuentos y poemas permite organizar sesiones breves de lectura autónoma o compartida, escoger composiciones por separado y descubrir las relaciones entre ambas formas literarias.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "21 Relatos contra el acoso escolar: 276 (Gran Angular) comparte la forma de relatos y la presencia de Jordi Sierra i Fabra. Cuentos y poemas para un año cualquiera: 32 (Maquinista) se diferencia por combinar cuentos y poemas sin centrarse en el acoso escolar.",
+      "texto": "21 Relatos contra el acoso escolar reúne narraciones alrededor de un problema concreto de convivencia. Cuentos y poemas para un año cualquiera también permite distribuir la lectura en piezas independientes, pero incorpora composiciones poéticas y organiza el diálogo literario alrededor del transcurso de un año.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491074564"
@@ -39,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb0fc3816317c82c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ebfbf42d5f2dff03",
+  "origen": "chatgpt-web"
 }

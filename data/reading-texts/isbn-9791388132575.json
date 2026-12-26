@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores infantiles y familias que buscan una lectura corta centrada en el acompañamiento del padre, y menos indicado para quien busque narrativa compleja o ficción dirigida a público adulto. Con firma de Susannah Shane y sello de Nubeocho, se apoya en el juego compartido y en ilustraciones con brillos. No responde al interés de quienes prefieren sagas largas o tramas de conflicto intenso.",
+      "texto": "Para niños desde los 3 años interesados en cuentos sobre padres e hijos, este álbum muestra el afecto a través del juego y la enseñanza. La relación paterna aparece vinculada a los primeros logros, la protección y las experiencias compartidas. Pertenece a Mi familia y yo y cuenta con ilustraciones de Britta Teckentrup.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "otros_papeles",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Mi papá y yo ofrece 32 páginas adecuadas para manipular en voz alta y conservar como obsequio. No hay alternativas de tapa blanda, e-reader ni audiolibro registradas entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Los juegos y aprendizajes compartidos con el padre ocupan las 32 páginas de este álbum recomendado desde los 3 años. Las ilustraciones de Britta Teckentrup incorporan efectos de brillo en las escenas familiares. La lectura permite identificar gestos de protección, escucha y acompañamiento que forman parte de la relación entre padres e hijos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se empareja con Mi mamá y yo, de Susannah Shane, por compartir autoría, brevedad y el tratamiento cercano de los vínculos familiares. La diferencia para quien lee está en el eje afectivo: pasa de la experiencia materna descrita en ese volumen a la presencia del padre.",
+      "texto": "Mi mamá y yo comparte el enfoque afectivo y las ilustraciones de Britta Teckentrup. Ambos libros representan relaciones familiares mediante escenas de convivencia y acompañamiento. Mi papá y yo presta especial atención a lo que los padres enseñan, a las actividades compartidas y al reconocimiento de los logros infantiles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ],
       "enlaces": [
         "isbn-9791388132551"
@@ -39,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1d0d368e825278e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6ce4faa0184e7e51",
+  "origen": "copilot-web"
 }

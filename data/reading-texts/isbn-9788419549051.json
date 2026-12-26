@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que sigue cómic de fantasía de Carlo Zen en tomos breves de 160 páginas. El título lo identifica como el núm. 17, así que presupone haber avanzado en la serie o querer completar la colección. No encaja con quien empiece desde cero y busque el primer tomo.",
+      "texto": "El tomo 17 se dirige a seguidores de la saga interesados en las implicaciones políticas de sus campañas militares. La narración alterna la incursión de Degurechaff en territorio enemigo con las discusiones institucionales que mantienen las autoridades de Albion y del Imperio.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de ECC Ediciones hace transportables sus 160 páginas y permite alinearlo con los tomos vecinos. Al ser flexible, se hojea con facilidad y ocupa poco en la mochila. Para coleccionarlo en orden, su grosor contenido ayuda a mantener la fila uniforme.",
+      "modulo": "encaje_documentado",
+      "texto": "La acción militar en el frente del Rin se desarrolla al mismo tiempo que dos reuniones institucionales celebradas en países diferentes. Esta estructura paralela relaciona los acontecimientos del campo de batalla con las decisiones políticas y estratégicas capaces de modificar el curso del conflicto.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Diario de guerra - Saga of Tanya the evil núm. 18, del mismo autor, Carlo Zen. Se diferencian por el número que marca cada título dentro de la serie.",
+      "texto": "Diario de guerra: Saga of Tanya the evil núm. 22 recupera la alternancia entre deliberaciones militares y acontecimientos protagonizados por Degurechaff. El tomo 17 incorpora además un debate parlamentario en Albion, mientras que la entrega posterior concentra las discrepancias dentro del propio mando imperial.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419760098",
-        "isbn-9788417549176",
-        "isbn-9788418742972",
+        "isbn-9791370520472",
+        "isbn-9791387885724",
         "isbn-9788419733603",
-        "isbn-9788410134522"
+        "isbn-9788418742972"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "389397bba2f46fe4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "93ee24dca17bba73",
+  "origen": "chatgpt-web"
 }

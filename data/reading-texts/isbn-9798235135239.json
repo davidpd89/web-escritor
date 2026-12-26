@@ -1,33 +1,36 @@
 {
   "id": "isbn-9798235135239",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resistencia Sensible, firmado por Ever Daniel, se dirige a quien busca un ensayo breve vinculado a la psicología. Suma 210 páginas en la edición de Ever Daniel Martinez, con publicación fechada el 2026-10-15.",
+      "texto": "Para educadores, líderes y familias que quieren exigir sin normalizar desgaste ni silencio. Ever Daniel Martínez mira a Paraguay y América Latina: familia, educación, trabajo e instituciones donde se soporta de más.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Resistencia Sensible figura en el catálogo solo en tapa blanda, con 210 páginas y edición de Ever Daniel Martinez. No hay alternativa digital ni en tapa dura asociada al ISBN 9798235135239.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuidarse sin dejar de exigirse, poner límites y ejercer autoridad con humanidad se plantean contra la cultura del aguante. Combina reflexión, evidencia, relatos y herramientas para acompañar sin sobreproteger.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desarrollo personal, el nuevo estándar trabaja hábitos, patrones, motivación y disciplina individual. Resistencia Sensible desplaza el foco a comunidades, liderazgo y límites frente a desgaste, silencio y violencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9783697103155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcfc7f40023da5db",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ba371180db1dcc08",
+  "origen": "meta-web"
 }

@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thich Nhat Hanh firma Monje, el (Nueva biblioteca THICH NHAT HANH) dentro de su biblioteca de espiritualidad. Con 144 páginas, se lee como una obra breve centrada en la figura del monje que nombra el título.",
+      "texto": "Quien busca un relato zen sobre compasión sigue a Kinh Tam en la versión de Thich Nhat Hanh. Tras matrimonio pactado y falsa acusación de intentar matar a su marido, vive como monje cuando a las mujeres se les cerraban los monasterios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa blanda forman la edición en castellano de Neko Books fechada el 2026-05-06. El ISBN 9788410427471 corresponde a ese único formato, sin Kindle ni audiolibro. La referencia Nueva biblioteca THICH NHAT HANH queda así ligada al ejemplar impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Calumnias y pruebas dolorosas ponen a prueba su serenidad y transforman a quienes la rodean. El antiguo folclore vietnamita se convierte en enseñanza sobre comprensión profunda en tiempos de división y violencia.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reencarnación explica la muerte como continuación de acciones y palabras. El monje narra en cambio la travesía de Kinh Tam, mientras El milagro de mindfulness practica atención plena lavando platos o pelando una naranja.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411214766",
+        "isbn-9788410427457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa3261272149bc4e",
+  "encargo": 2,
+  "fuente_hash": "06c0114210c889bd",
   "origen": "meta-web"
 }

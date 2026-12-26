@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien quiera ampliar sus lecturas de Jane Austen más allá de Orgullo y prejuicio tiene aquí otra novela perteneciente a su narrativa romántica. Se publica como volumen independiente, sin necesidad de adquirir un estuche con varias obras.",
+      "texto": "La oposición entre Elinor y Marianne interesa a lectores de clásicos románticos con crítica de las normas sociales. Jane Austen presenta dos formas de responder a las restricciones impuestas a las mujeres: la prudencia y la expresión emocional. La novela examina los riesgos de ambas actitudes en una sociedad que vincula el futuro femenino al matrimonio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos pintados constituyen el rasgo ornamental de esta edición especial de Penguin Clásicos. La novela de Jane Austen ocupa 376 páginas en castellano, encuadernadas en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Elinor y Marianne representan respuestas diferentes ante las expectativas matrimoniales de su entorno. Una recurre al autocontrol y la otra concede prioridad a los sentimientos, pero ninguna queda libre de dificultades. La novela utiliza ese contraste para cuestionar la hipocresía social y las limitaciones de elección de las mujeres.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio: Edición especial con cantos tintados ofrece otra novela de Jane Austen con un tratamiento decorativo semejante de los cantos. Lata Jane Austen (contiene: Orgullo y prejuicio | Emma | Sentido y sensibilidad) incorpora ambas novelas y añade Emma, mientras que este volumen contiene una sola obra.",
+      "modulo": "esta_edicion",
+      "texto": "Sentido y sensibilidad se presenta en una edición especial de tapa dura con cantos pintados y traducción de Ana María Rodríguez. Incorpora una cronología detallada y recupera la introducción de Tony Tanner, especialista en Jane Austen y antiguo catedrático de la Universidad de Cambridge. El volumen tiene 376 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Orgullo y prejuicio comparte con Sentido y sensibilidad el análisis irónico de las restricciones matrimoniales de la sociedad inglesa. Orgullo y prejuicio desarrolla el conflicto mediante las primeras impresiones y los prejuicios entre sus protagonistas; Sentido y sensibilidad contrapone la prudencia de Elinor y la emotividad de Marianne. Ambas examinan cómo las normas sociales influyen en las decisiones afectivas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057345",
-        "isbn-9791370093068",
-        "isbn-9788491058229"
+        "isbn-9788491055174"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "416e4aa9d2842e30",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6a588a718069fc55",
+  "origen": "copilot-web"
 }

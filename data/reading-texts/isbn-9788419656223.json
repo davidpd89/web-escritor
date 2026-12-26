@@ -3,41 +3,30 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Ana Amelia De La Lastra San Román titula su libro Donde muere el miedo. Kepler lo publica con 192 páginas, entre biografías y memorias, desarrollo personal y religión y espiritualidad.",
+      "modulo": "contenido_y_uso",
+      "texto": "Cada etapa de transformación trae ejercicios prácticos y meditaciones para trabajar en solitario. El uso es procesual: leer un viaje, practicar lo propuesto y revisar heridas antes de seguir con la muerte simbólica del ego.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Kepler presenta Donde muere el miedo en tapa blanda. La edición suma 192 páginas en castellano.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrévete a vivir: Un viaje espiritual para renacer sin miedo (Primera persona) nombra el miedo y el renacer espiritual. Donde muere el miedo condensa ese asunto en la desaparición del miedo.",
+      "texto": "Atrévete a vivir explora origen del dolor y creencias sin apoyarse en una planta concreta. Donde muere el miedo ordena el proceso en ocho viajes de yagé, con práctica al final de cada etapa.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788403527140"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "37d579aafba9940a",
+  "encargo": 2,
+  "fuente_hash": "2c0c243a883b3875",
   "origen": "meta-web"
 }

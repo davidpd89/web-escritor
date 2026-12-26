@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen el romance y el humor de Maison ikkoku n? 06/10 (Manga Seinen), de Rumiko Takahashi, en tomos de 352 páginas. No encaja con quien evita el manga romántico o prefiere novela sin dibujo.",
+      "texto": "El lector recomendado sigue Maison Ikkoku y llega a su tomo 6 de 10. Godai estudia para repetir exámenes de ingreso mientras Kyôko Otonashi administra la pensión y acogen a Nozomu Nikaidô, estudiante de 18 años.",
       "evidencias": [
+        "saga_amazon",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 352 páginas de Maison ikkoku n? 06/10 (Manga Seinen) permiten pasar páginas con rapidez y guardar el tomo junto al resto de la serie. Al estar recogido solo en tapa blanda, es la forma de mantener la colección uniforme en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Vivir en un edificio ruinoso con inquilinos excéntricos y ruidosos dificulta las metas de Godai y alimenta el romance con Kyôko. Nikaidô, víctima de las bromas del Sr. Yotsuya, decide vengarse del misterioso embaucador.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Maison Ikkoku nº 05/10: 5 (Manga Seinen), de Rumiko Takahashi, comparte autora y serie, aunque aquel es el tomo 5 y Maison ikkoku n? 06/10 (Manga Seinen) es el 06/10. Con Lamu nº 09/17: 9 (Manga Shonen), de Rumiko Takahashi, coincide en autora, pero cambia el tono: uno es comedia romántica cotidiana y el otro se mueve en enredos más disparatados.",
+      "texto": "Lamu nº 09/17 continúa enredos amorosos y situaciones disparatadas con una extraterrestre. Maison Ikkoku se queda en una pensión concreta, con exámenes, administradora y vecinos que sabotean la convivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103933",
-        "isbn-9791387919245"
+        "isbn-9791388103933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79b8e5ba5d49dfa1",
+  "encargo": 2,
+  "fuente_hash": "977a7cb9c51c1294",
   "origen": "meta-web"
 }

@@ -4,31 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juanca Romero Hasmen subtitula Codex Yuso como El libro que rompe el tiempo. Cursiva Books lo incluye en ciencia ficción, narrativa contemporánea y novela histórica, una combinación que define su propuesta.",
+      "texto": "Codex Yuso interesa a lectores de misterio histórico con viajes temporales y conflictos sobre la alteración del pasado. Fray Mateo, antropólogo vinculado al monasterio de Yuso, entra en contacto con un libro capaz de mostrarle acontecimientos decisivos. Su incapacidad para intervenir se enfrenta a la voluntad de otra persona de modificar la historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un libro desconocido del monasterio de Yuso obliga a Fray Mateo a presenciar muertes y traiciones que marcaron el pasado sin poder evitarlas. Alguien cercano decide romper esa limitación e intervenir directamente en los acontecimientos históricos. La vigilancia del Vaticano y de una organización secreta convierte el conflicto temporal en una disputa sobre las consecuencias de cambiar lo ocurrido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "322 páginas en tapa blanda o lectura en Kindle son las dos opciones de Codex Yuso. Cursiva Books no recoge audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Silentii: Los Hermanos del Silencio, de Diego Rucci, pone el acento en un grupo nombrado en el subtítulo. Codex Yuso: El libro que rompe el tiempo, de Juanca Romero Hasmen, pone el acento en un libro y en el tiempo.",
+      "texto": "Silentii y Codex Yuso comparten una intriga relacionada con sociedades secretas y la manipulación de la historia. Diego Rucci presenta a un ingeniero y una criptóloga que descubren una intervención clandestina prolongada desde el Renacimiento. Juanca Romero Hasmen sitúa el conflicto en un monasterio, donde un libro permite contemplar el pasado y plantea la posibilidad de modificarlo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9786319180534"
@@ -37,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb1605a6da7f6c35",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "749183605014f997",
+  "origen": "copilot-web"
 }

@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere tener El Principito en edición ilustrada y animada por MinaLima y disfruta de las acuarelas y objetos. No encaja con quien busque solo texto de bolsillo sin ilustraciones.",
+      "texto": "Las ilustraciones y los ocho mecanismos de MinaLima convierten esta versión de El Principito en una lectura para niños que disfrutan explorando las páginas. El texto de Antoine de Saint-Exupéry se conserva íntegro. Las intervenciones visuales acompañan los viajes entre planetas y los encuentros con la rosa y el zorro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El Principito (edición ilustrada y animada por MinaLima) (Biblioteca Saint-Exupéry), de Antoine de Saint-Exupéry, se distingue por la ilustración y animación de MinaLima dentro de la colección Biblioteca Saint-Exupéry. Consta de 192 páginas en tapa dura de Salamandra, frente a otras ediciones que presentan solo las acuarelas del autor o formato pop-up.",
+      "texto": "MinaLima aporta ilustraciones propias y ocho elementos interactivos a esta edición de El Principito. Los mecanismos permiten intervenir en escenas como el crecimiento de la rosa, el recuento de atardeceres o el recorrido por el desierto. El texto original permanece completo, de modo que la interacción complementa la narración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 192 páginas aguantan mejor la relectura y el regalo y muestran la parte ilustrada y animada. En Kindle, el mismo texto se lleva entero en el móvil para lectura rápida.",
+      "modulo": "lecturas_afines",
+      "texto": "El Principito Pop-up también incorpora elementos desplegables y mantiene íntegro el relato. La versión de MinaLima se distingue por sus ocho mecanismos y por una interpretación gráfica propia. El Principito de lujo con cantos pintados conserva las acuarelas de Antoine de Saint-Exupéry y centra sus diferencias en el formato y los acabados.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498386707",
+        "isbn-9788418797453",
+        "isbn-9788408317449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "306cfda52f0bde8c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7bfe4c1ddf0094d6",
+  "origen": "copilot-web"
 }

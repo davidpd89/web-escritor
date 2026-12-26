@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1, por lo que sirve como puerta de entrada a la serie para lectores de fantasía juvenil. Ilona Andrews firma esta entrega inicial con el reclamo de una tirada especial.",
+      "texto": "Interesa a fans de isekai, portales y fantasía oscura con protagonistas que conocen el mundo al que caen. Maggie despierta desnuda y muerta de frío en Kair Toren, ciudad de la saga que releía compulsivamente. Su ventaja es saber ambiciones y destinos, además de descubrirse inmortal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Editorial Hidra presenta En este reino soy inmortal (EDICIÓN ESPECIAL LIMITADA): 1 como una tirada limitada con 532 páginas. La fecha de publicación registrada es 26 de octubre de 2026.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Hidra concentra En este reino soy inmortal (EDICIÓN ESPECIAL LIMITADA): 1 en una tirada en tapa dura de 532 páginas, sin edición en tapa blanda, Kindle ni audiolibro. El lanzamiento fechado el 26 de octubre de 2026 vincula el volumen a una presentación especial de Ilona Andrews. Para quien priorice el formato digital o la escucha, este catálogo no ofrece alternativa distinta a la encuadernación rígida.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "16 años marca el umbral para seguir a Maggie entre guerreros, magia y caos en Rellas. Muchos intentan matarla aunque sea inmortal, y las conspiraciones de príncipes, duques y villanos no le dan tregua. El horizonte es una guerra apocalíptica que ella ya sabe que se aproxima.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Conocer el argumento convierte a Maggie en jugadora con información privilegiada dentro de Kair Toren. Cada príncipe, duque o villano trae ambiciones y destinos que ella reconoce de sus relecturas. Salvar Rellas exige moverse contra un final anunciado sin perder esa ventaja.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Sobrecubierta y cantos decorados acompañan la tapa dura de esta primera edición especial limitada. Son 532 páginas para el inicio de la serie de Ilona Andrews, anunciado hasta fin de existencias. El formato busca coleccionistas de fantasía juvenil además de lectores de la historia.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El bribón y la luna cierra una bilogía de fantasía gótica con secretos y deseos intensos. En este reino soy inmortal abre serie metiendo a una lectora compulsiva dentro de Kair Toren.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387711573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06f82c2e812eedac",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6f1d3361a124d686",
+  "origen": "meta-web"
 }

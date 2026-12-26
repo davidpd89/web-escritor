@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren empezar One Piece desde el principio y seguir las aventuras de Eiichiro Oda en formato manga. Quien ya vaya al día con la serie o busque una novela en prosa no encontrará aquí su lectura, porque este volumen reúne el inicio de la historia.",
+      "texto": "A partir de 10 años, esta edición 3 en 1 permite comenzar One Piece con un volumen de 592 páginas y un llavero. Resulta adecuada para nuevos lectores de aventuras piratas. Presenta la amistad de Luffy con Shanks, el descubrimiento de sus poderes elásticos y el incidente que impulsa su decisión de hacerse a la mar.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 592 páginas que reúnen tres entregas en un solo volumen. Ese formato facilita empezar la serie sin comprar los tomos por separado y llevarla para leer en ratos largos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 10 años. La historia incluye el secuestro de Luffy, su caída al mar, el ataque de una criatura marina y la pérdida de un brazo durante su rescate. Estos episodios introducen peligro físico y lesiones graves dentro de una aventura fantástica dirigida a lectores infantiles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Luffy admira al pirata Shanks y desea seguir sus pasos. Después de consumir una fruta demoníaca, adquiere elasticidad corporal, pero pierde la capacidad de nadar. Un enfrentamiento con bandoleros termina con su rescate y el sacrificio de Shanks. Años después, Luffy inicia su viaje para encontrar el tesoro One Piece.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 113 (Manga Shonen), de Eiichiro Oda, pertenece a la misma serie y a la misma autoría, pero recoge un tramo muy posterior y no sirve para empezar. One Piece Academia nº 05: 5 (Manga Shonen), de Eiichiro Oda, comparte el universo y el autor, aunque es una serie derivada con otro planteamiento.",
+      "texto": "One Piece nº 113 continúa el viaje de Luffy hacia su objetivo de convertirse en rey de los piratas, mientras One Piece nº 01 (3 en 1) presenta su amistad con Shanks, el origen de sus poderes y su primera partida al mar. One Piece nº 16 (3 en 1) corresponde a una etapa posterior, centrada en nuevos misterios y el viaje hacia la Isla Gyojin.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388100215",
-        "isbn-9791387919931"
+        "isbn-9791388102523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56e5ac5437bddc10",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2a62483c268d0e61",
+  "origen": "copilot-web"
 }

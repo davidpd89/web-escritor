@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El unicornio Arconio acompaña a Rosa y al gato Rosalino en este cuento para dormir. David Valcárcel Crespo lo presenta con el título identificado como el n.º 12 de Rosa y el gato Rosalino.",
+      "texto": "Los pequeños de 2 a 4 años que disfrutan con los unicornios tienen aquí un cuento para preparar la hora de dormir. Arconio intenta descansar de pie para imitar a los caballos adultos, una situación que permite hablar de las necesidades propias de los más pequeños.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Valcar Ediciones reúne 28 páginas en tapa blanda para el unicornio Arconio. Kindle completa los formatos disponibles, sin tapa dura.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los sonidos del galope, los saltos entre las nubes y los relinchos permiten participar activamente en la aventura. La repetición de los intentos fallidos de Arconio por quedarse dormido ofrece ocasiones para anticipar lo que sucederá y conversar sobre la postura de descanso.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El recorrido por un cielo estrellado y el prado de nubes aparece en ilustraciones panorámicas distribuidas en dobles páginas. Sus 28 páginas en color incluyen detalles visuales, como las nubes con siluetas de criaturas de otros cuentos, que pueden buscarse durante la lectura acompañada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, la dragona Ramona y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 11 cambia el unicornio Arconio por la dragona Ramona. Los dos comparten a Rosa, al gato Rosalino y la fórmula de cuento para dormir, con números 11 y 12.",
+      "texto": "Rosa, el troll Pol y el gato Rosalino ofrece otra historia destinada a establecer el hábito de leer antes de acostarse. Rosa, el unicornio Arconio y el gato Rosalino añade una cuestión concreta a esa rutina: encontrar una postura cómoda para conciliar el sueño.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399320022"
+        "isbn-9791399320015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0cda68fc9c686af",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0b7034c4fcdbbd76",
+  "origen": "chatgpt-web"
 }

@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narrativa 1 sitúa este diario de Cube Kid al inicio de la línea principal de Minecraft. Diario de un aldeano pringao: Narrativa 1. Una aventura de Minecraft. Tiene 312 páginas, la extensión mayor entre los volúmenes citados en sus afines.",
+      "texto": "De 7 a 10 años, el primer Diario de un aldeano pringao introduce a lectores de Minecraft en una historia de aprendizaje y monstruos. Su protagonista, de 12 años, quiere convertirse en guerrero pese a que su comunidad espera que siga un oficio tradicional. La selección de estudiantes para recibir entrenamiento convierte ese deseo en un objetivo concreto.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "312 páginas en tapa dura es la edición impresa de Planeta Junior. Kindle aparece como segunda opción para el mismo título.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 7 y los 10 años, esta novela de 312 páginas ofrece una aventura extensa ambientada en Minecraft. La edición en tapa dura sigue a un aldeano que intenta acceder a una formación especial para combatir monstruos. Su longitud permite desarrollar la vida de la comunidad y el proceso de selección de futuros guerreros.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Pequeño diario de un aldeano pringao 1: Narrativa comparte el arranque numerado, pero pertenece a la línea Pequeño diario. Este volumen se presenta como Narrativa 1 dentro del diario principal de Cube Kid.",
+      "texto": "Minecraft. Diario de un aldeano pringao. Aventurero retoma a Pánfilo en una etapa posterior, cuando debe viajar a la capital para entrenarse. Minecraft. Diario de un aldeano pringao. Héroe continúa su evolución con desafíos dentro del Gremio de Aventureros. El primer Diario de un aldeano pringao presenta el origen de su aspiración a convertirse en guerrero.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408269687"
+        "isbn-9788408283621",
+        "isbn-9788408305125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49c3950de442467f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c5a45ed45a457fe4",
+  "origen": "copilot-web"
 }

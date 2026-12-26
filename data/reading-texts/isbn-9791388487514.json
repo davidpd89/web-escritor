@@ -1,50 +1,38 @@
 {
   "id": "isbn-9791388487514",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como Sanda 12, de Paru Itagaki, así que presupone los volúmenes anteriores de Sanda. Editorial Ivrea lo cataloga en cómic y novela gráfica, fantasía, juvenil y ciencia ficción. Sus 200 páginas corresponden a ese tomo numerado.",
+      "texto": "El volumen 12 de Sanda se dirige a seguidores del manga que combina conflictos escolares con misterios sobrenaturales. La premisa de la serie enfrenta las inquietudes sentimentales de un adolescente con la existencia de un supuesto linaje maldito que una compañera pretende despertar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Paru Itagaki llega al volumen Sanda 12 en Editorial Ivrea, en castellano y con 200 páginas en tapa blanda. El tomo se cataloga en cómic y novela gráfica, fantasía, juvenil y ciencia ficción, con fecha editorial 2026-10-28. No aparecen tapa dura ni Kindle para este número de la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre Sanda y Fuyumura parte de interpretaciones incompatibles sobre un encuentro violento. Mientras él intenta comprender sus sentimientos, ella atribuye al muchacho una identidad oculta cuya manifestación depende de un ritual. Esta premisa introduce el misterio sobrenatural en la convivencia escolar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dan da dan 19, de Yukinobu Tatsu, también es un volumen numerado de cómic juvenil. Frente a ese tomo 19, Paru Itagaki llega aquí al 12 de Sanda, con 200 páginas en Editorial Ivrea. Ambos exigen seguir una serie ya avanzada, pero con autor y numeración distintos.",
+      "texto": "Dan da dan 22 comparte la combinación de enfrentamientos físicos y fenómenos que alteran la naturaleza de los personajes. En ese volumen aparecen cuerpos separados de sus cabezas, mientras la premisa de Sanda gira alrededor de una identidad heredada que permanece oculta.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467981483"
+        "isbn-9788467984439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e76c22803a404fa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9239271ade935aa5",
+  "origen": "chatgpt-web"
 }

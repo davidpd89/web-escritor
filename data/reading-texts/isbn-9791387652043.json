@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Universo Andy Weir (edición estuche con: El marciano | Proyecto Hail Mary | Artemisa) (Best Seller | Ficción), de Andy Weir, encaja con quien quiere reunir en un estuche tres novelas de ciencia ficción del mismo autor. El título identifica el contenido: El marciano, Proyecto Hail Mary y Artemisa. Quien busque una sola novela suelta no encontrará aquí ese formato.",
+      "texto": "Tres novelas espaciales de Andy Weir reunidas en un estuche permiten leer conflictos de supervivencia, exploración y conspiración. Interesa a lectores de ciencia ficción que buscan historias independientes con problemas técnicos y humor. El conjunto abarca el aislamiento de Mark Watney en Marte, la misión de Ryland Grace y los delitos de Jazz Bashara en la Luna.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Universo Andy Weir se presenta como edición estuche, pensada para conservar juntas las tres novelas. En Kindle se lleva el contenido en el móvil sin cargar con el estuche. La elección depende de si se prefiere el conjunto en papel o la lectura digital.",
+      "modulo": "encaje_documentado",
+      "texto": "El marciano plantea la supervivencia de un astronauta abandonado en Marte, mientras Proyecto Hail Mary desarrolla una misión para evitar una amenaza de extinción. Artemisa traslada el conflicto a una ciudad lunar donde el contrabando conduce a una conspiración. Las tres novelas utilizan escenarios espaciales distintos y combinan dificultades científicas con decisiones personales de riesgo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El marciano (Best Seller | Ficción), de Andy Weir, Universo Andy Weir lo incluye dentro de un estuche junto a otras dos novelas. Frente a Proyecto Hail Mary (Best Seller | Ficción), de Andy Weir, se diferencia por ser el conjunto y no la novela suelta. Quien ya tenga una de las novelas puede valorar si le compensa el estuche completo.",
+      "texto": "El marciano presenta por separado la supervivencia de Mark Watney en Marte, mientras Proyecto Hail Mary desarrolla una misión interestelar protagonizada por Ryland Grace. Universo Andy Weir reúne ambas novelas y añade Artemisa, cuya historia transcurre en una ciudad lunar. El estuche permite recorrer tres conflictos diferentes sin tratarlos como entregas de una misma saga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388147470",
         "isbn-9788413143781",
-        "isbn-9791388147272",
-        "isbn-9788413148465",
-        "isbn-9788410466876"
+        "isbn-9788413148465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d27fc0f78931676",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c2bca9bb9e6d9e68",
+  "origen": "copilot-web"
 }

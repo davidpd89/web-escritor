@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran ciencia ficción en cómic y novela gráfica, en 224 páginas vinculadas a George Orwell. Quien prefiera solo texto continuo encontrará un formato distinto.",
+      "texto": "Recomiendo esta versión gráfica a lectoras de novela gráfica distópica en tapa dura que quieren ver ese mundo dibujado. Fido Nesti da rostros, cuerpos y paisajes a Londres controlado por la Policía del Pensamiento, con Winston reescribiendo historia según versión oficial del Partido.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Penguin Bolsillo protege las 224 páginas de esta novela gráfica vinculada a George Orwell y le da presencia para conservarla, releerla y regalarla. En Kindle se lleva en pantalla sin cargar el volumen, útil en transporte o de viaje. Si importa ver las páginas en papel y guardar el ejemplar, conviene la tapa dura; si importa la movilidad, la pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Winston Smith reescribe historia según versión oficial del Partido hasta replantearse la verdad. Viñetas reelaboran engranaje perverso y ciudad lúgubre con aval de The Orwell Foundation.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 1984 (novela gráfica): Basado en la obra de George Orwell porque ambos títulos anuncian esa misma base y formato gráfico. También se acerca a Rebelión en la granja (la novela gráfica) (Best Seller | Ficción), aunque allí cambia la obra de George Orwell adaptada.",
+      "texto": "1984 (novela gráfica) basa otra versión gráfica en el clásico, con Jean-Christophe Derrien y Rémi Torregrossa. Rebelión en la granja (la novela gráfica) adapta oficialmente la fábula animal.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411615327",
         "isbn-9788466346351",
         "isbn-9791388454004"
       ]
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26aaffd22278220a",
+  "encargo": 2,
+  "fuente_hash": "5035946ed11fba21",
   "origen": "meta-web"
 }

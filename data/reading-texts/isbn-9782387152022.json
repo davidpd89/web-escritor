@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Milan, la otra guia (L' altra guida), de Margherita Devalle, se dirige a quien prepara una visita a Milan. Su planteamiento de otra guía marca una selección distinta de la guía general de la ciudad.",
+      "texto": "Ciento veintiocho páginas en tapa blanda pensadas para viajeros que buscan escenas locales más allá de los circuitos habituales. Margherita Devalle recoge cenas en pisos antiguos y bailes en bocciofila en italiano, con el enfoque de la guía.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas ocupa Milan, la otra guia (L' altra guida), de Margherita Devalle, editada por Jonglez en castellano. Su encuadernación es en tapa blanda, con fecha de publicación 2027-02-15. Kindle y audiolibro no figuran entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen reúne encuentros vecinales y costumbres de barrio con un tono de crónica participativa. Su enfoque privilegia la sociabilidad de sobremesa sobre el inventario monumental.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bélgica y Luxemburgo 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) cubre dos países en una guía de país. Milan, la otra guia (L' altra guida) se concentra en cambio en una sola ciudad, Milan.",
+      "texto": "Con 50 viajes en bicicleta por españa comparte el gusto por rutas alternativas, pero cambia el desplazamiento en bici por estancias urbanas de convivencia. En Bélgica y Luxemburgo 6 manda la planificación multirregional, no el detalle de un barrio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788409893836",
         "isbn-9788408323273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6da2bb5c74271283",
-  "origen": "meta-web"
+  "fuente_hash": "b0d4f1eb942df32e",
+  "origen": "gemini-web",
+  "encargo": 2
 }

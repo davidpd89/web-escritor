@@ -4,22 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Xi Meng dirige su guía a chicos adolescentes en 208 páginas de Social Editorial incluidas en familia y crianza. El título en castellano y Guide for Teen Boys in Spanish delimitan ese público.",
+      "texto": "Pensada para chicos desde 9 años que entran en la pubertad y para familias que buscan abrir conversación. Xi Meng adopta un tono directo, sin sermones, sobre cambios físicos, ánimo y redes.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Organiza 12 capítulos con retos al cierre, un plan de treinta días, glosario, índice temático y orientación sobre ayudas. Sirve tanto para consulta solitaria como para apoyar diálogos con recuadros dirigidos a adultos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía de Crecimiento Para Chicas Adolescentes: Guide For Teen Girls in Spanish, de Xi Meng, encabeza sus afines. La diferencia documentada está en Chicos Adolescentes frente a Chicas Adolescentes, con 208 páginas en esta ficha.",
+      "texto": "Con Guía de Crecimiento para Chicas Adolescentes comparte estructura, autoría y propósito divulgativo ante la pubertad. Se separa en el destinatario y los ejemplos: enfoca las dudas y vivencias propias de chicos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9780557495221"
@@ -28,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf1b6139aaa7e23b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8061b25d9edaef8a",
+  "origen": "gemini-web"
 }

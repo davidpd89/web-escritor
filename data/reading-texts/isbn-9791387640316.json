@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con una trama de fantasía centrada en la memoria familiar, la novela de Lee Onhwa apunta a lectores adultos atraídos por enigmas alrededor de una pastelería heredada. Sus dos horas de apertura nocturna y el trato con espíritus plantean un misterio doméstico antes que una pesquisa policial.",
+      "texto": "Fantasía acogedora para adultos que buscan misterio suave, dulces tradicionales y duelos familiares en 240 páginas. Sigue a Yeon-hwa al mantener abierta la pastelería Hwawoldang entre las diez y las doce de la noche.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La misteriosa pastelería de medianoche mezcla elementos fantásticos y de intriga en torno a Hwawoldang, donde Yeon-hwa elabora dulces tradicionales para ánimas que intentan cerrar sus cuentas antes del ciclo siguiente. Un gato negro acompaña la indagación sobre el legado de su abuela.",
+      "texto": "Convierte cada dulce en llave para cerrar asuntos pendientes de clientes espectrales antes de su reencarnación. El gato negro y la cocina ayudan a destapar la historia de su abuela.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra publica este título en tapa blanda con solapas y 240 páginas, además de contar con ediciones en Kindle y audiolibro. Quienes prefieran seguir la trama en movimiento disponen de audio y lectura digital, mientras el volumen impreso reúne la extensión breve de la obra.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el tránsito entre planos y secretos heredados con Compartimento 17, pero cambia el viaje en tren por un mostrador nocturno. Frente a Dragonhall, rebaja el suspenso criminal en favor del cuidado íntimo.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789992036945",
+        "isbn-9788409951635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fed8a49b7ea9c17d",
+  "encargo": 2,
+  "fuente_hash": "1f4ae655620d44cc",
   "origen": "gemini-web"
 }

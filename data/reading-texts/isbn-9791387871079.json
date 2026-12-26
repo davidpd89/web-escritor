@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes siguen la narrativa de misterio de Mikel Santiago tienen aquí una entrega de la Trilogía de Illumbe. La serie reúne novelas del autor entre las que también figura El mentiroso.",
+      "texto": "Cierre de trilogía para lectores de El mentiroso y En plena noche que buscan resolver Illumbe. Nerea Arruti, agente de la Ertzaintza solitaria y con fantasmas propios, investiga amor prohibido, muerte supuestamente accidental y mansión ante el Cantábrico.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo",
-        "genero_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Secreto que quizá no puede enterrarse para siempre mueve una investigación donde todos ocultan algo en la mansión. El personaje llamado el Cuervo aparece como sombra y Arruti resulta ser mucho más que agente encargada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La campaña Black Friday de Penguin Bolsillo incluye una tirada limitada de esta entrega de la Trilogía de Illumbe. El volumen reúne 480 páginas en castellano y se publica en formato de bolsillo.",
+      "texto": "Edición limitada de Black Friday en libro de bolsillo de Penguin Bolsillo, con 480 páginas, a la venta el 1 de octubre de 2026. También hay tapa blanda, Kindle y audiolibro para seguir el cierre de la trilogía.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mentiroso (Trilogía de Illumbe 1) (edición especial firmada por el autor) (Campaña | Libros firmados) pertenece a la misma serie de misterio. La numeración que figura en ambos títulos permite distinguir la primera entrega de la tercera.",
+      "texto": "El mentiroso abre la trilogía de Illumbe y conviene leerlo antes para conocer el punto de partida. La chica del lago pide revisar el pasado para hallar la verdad, sin Nerea Arruti ni Cuervo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410381544"
+        "isbn-9788410381544",
+        "isbn-9791387871963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa8b2d357977c93f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cb6df0bbe8c5a8af",
+  "origen": "meta-web"
 }

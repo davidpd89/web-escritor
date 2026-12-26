@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los gatos de la felicidad vuelven con Mari Matsuzawa en un volumen que el título identifica como el n.º 3. Pika Ediciones lo incluye en cómic e infantil, dentro de Shojo - Fukuneko.",
+      "texto": "Desde los 8 años, la tercera entrega de Fukuneko interesa a pequeños lectores de manga con criaturas protectoras. La incorporación de nuevos personajes felinos amplía las aventuras y permite conocer los problemas que también deben afrontar estos seres sobrenaturales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pika Ediciones encuaderna en tapa dura sus 192 páginas. Fukuneko. Los gatos de la felicidad, 3 (Shojo - Fukuneko) carece de alternativa en tapa blanda o Kindle entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "El penúltimo tomo reúne 192 páginas en tapa dura y está destinado a lectores desde los 8 años. Su condición de manga de estética kawaii combina la narración visual con historias sobre seres fantásticos que ayudan a los humanos mientras afrontan dificultades propias.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fukuneko. Los gatos de la felicidad, 4 (Shojo - Fukuneko), de Mari Matsuzawa, continúa directamente esta serie de gatos. Este volumen, identificado como el n.º 3, se lee antes que ese cuarto tomo de la misma autora.",
+      "texto": "Fukuneko. Los gatos de la felicidad, 2 y Fukuneko. Los gatos de la felicidad, 4 enmarcan esta tercera entrega. El segundo mantiene la premisa de las divinidades felinas protectoras, el tercero amplía el reparto y sus conflictos personales, y el cuarto se aproxima a resolver la desaparición de los padres.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9791043306778",
         "isbn-9791043306792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52917b3d895093de",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7f8e11d2484db1c2",
+  "origen": "chatgpt-web"
 }

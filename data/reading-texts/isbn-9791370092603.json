@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El idiota (13/20) responde al interés por las novelas clásicas de Fiódor Dostoyevski en castellano. Las 1000 páginas del volumen publicado por Alianza Editorial lo sitúan entre las lecturas extensas del autor.",
+      "texto": "La inocencia del príncipe Myshkin frente a las convenciones sociales sostiene una novela extensa para lectores de ficción psicológica. El protagonista regresa a Rusia después de recibir tratamiento para la epilepsia en un sanatorio. Sus buenas intenciones chocan con las relaciones de quienes lo rodean y desencadenan consecuencias que no consigue controlar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Myshkin viaja hacia San Petersburgo después de abandonar un sanatorio suizo donde ha recibido tratamiento para la epilepsia. Su conducta bondadosa contrasta con los intereses y contradicciones de la sociedad rusa. La novela examina cómo una persona que intenta actuar correctamente puede provocar conflictos y sufrimiento sin comprender del todo sus consecuencias.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa de Fiódor Dostoyevski, El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski) ofrece otra aproximación a los clásicos literarios. Su argumento se concentra en la dependencia del juego y tiene un componente autobiográfico vinculado a la experiencia del escritor con la ruleta.",
+      "texto": "El jugador también muestra a un protagonista cuyas decisiones terminan perjudicando sus relaciones, pero lo hace mediante la adicción a la ruleta. El idiota plantea un conflicto distinto: la bondad de Myshkin produce consecuencias trágicas en su entorno. El doble examina otra forma de conflicto interior mediante el enfrentamiento de un hombre con su propia imagen.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416827855",
-        "isbn-9791370093723"
+        "isbn-9788491058571",
+        "isbn-9788491057048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "251e79dab2ae41a2",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6b65bd67ce1e5600",
+  "origen": "copilot-web"
 }

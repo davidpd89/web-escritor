@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comedia sin título: seguida de \"El sueño de la vida\" de Alberto Conejero (Letras Hispánicas) une en 144 páginas la Comedia sin título de Federico García Lorca con El sueño de la vida de Alberto Conejero. Esa continuidad entre ambos textos define la edición de Ediciones Cátedra para quien busca leerlos seguidos.",
+      "texto": "Interesa a lectores de teatro experimental que desean conocer los proyectos dramáticos del último Lorca. La publicación reúne el acto conservado de Comedia sin título y la continuación escrita por Alberto Conejero, permitiendo examinar cómo un dramaturgo contemporáneo dialoga con una obra inconclusa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La voluntad de renovar las convenciones escénicas sostiene el proyecto de drama social que Lorca desarrolló entre 1935 y 1936. El estudio introductorio examina esa intención transformadora, mientras la intervención de Conejero propone una posible prolongación del planteamiento dramático original.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El público: 272 (Letras Hispánicas) comparte colección y autor, pero presenta El público sin la continuación de Alberto Conejero. Bodas de sangre: 231 (Letras Hispánicas) ofrece otra pieza de Federico García Lorca en Letras Hispánicas, frente a este emparejamiento de Comedia sin título y El sueño de la vida.",
+      "texto": "La bola negra y otras obras inacabadas permite explorar diferentes proyectos teatrales que quedaron sin concluir. Comedia sin título concentra la atención en una pieza concreta y añade una singular perspectiva creativa mediante los actos posteriores elaborados por Alberto Conejero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788437606729",
-        "isbn-9788437605609",
-        "isbn-9788419237767"
+        "isbn-9791388599255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "505bc2950dd1b985",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5a7c8faaeee915e4",
+  "origen": "chatgpt-web"
 }

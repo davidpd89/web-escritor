@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica que buscan una obra de Frank Miller centrada en Elektra. Sus 80 páginas lo hacen más breve que un volumen extenso de serie.",
+      "texto": "Volumen único para lectores del Hombre Sin Miedo centrados en Elektra y en segundas oportunidades imposibles. Frank Miller pregunta qué pasaría si ella regresara tras morir. Quien la amó tendría que decidir si repite errores o los remedia.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 80 páginas. La cubierta rígida protege mejor las páginas al guardarlo o regalarlo.",
+      "modulo": "encaje_documentado",
+      "texto": "Amor, locura y abismo vuelven cuando Elektra, dada por muerta, podría reaparecer. La historia se plantea como definitiva para un personaje clave del Diablo Guardián. El motor es íntimo: destino y culpa, más que un villano nuevo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cartoné de 80 páginas interiores en color, con cubiertas, en tapa dura. Recoge la traducción de la Marvel Graphic Novel Elektra Lives Again publicada en USA por Marvel Comics. Su brevedad lo hace pieza cerrada, no arco largo de serie regular.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sin City 07. Ida y vuelta al infierno (Cartoné), de Frank Miller, comparte autoría y lectura gráfica. Se diferencia por el personaje y el universo que nombra cada título: Elektra frente a Sin City.",
+      "texto": "Batman. Año uno reconstruye orígenes con David Mazzucchelli en los números 404 a 407. Sin City 07. Ida y vuelta al infierno sigue a Wallace, artista con principios, en un rescate. Aquí el intento de salvar ya fracasó y queda la pregunta por el regreso.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467966428",
-        "isbn-9788467966435"
+        "isbn-9791370584801",
+        "isbn-9788467966428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef19d91da01c62d4",
+  "encargo": 2,
+  "fuente_hash": "1ed6dc7fc1a559a1",
   "origen": "meta-web"
 }

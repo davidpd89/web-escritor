@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciclo de cine Japonés: Otros grandes cineastas se ocupa de otros grandes cineastas japoneses. Jesús Cortés lo escribe en 152 páginas, adscrito a ensayo y arte y diseño. Confluencias lo publica en castellano.",
+      "texto": "Los aficionados al cine japonés que conocen a sus directores más reconocidos pueden ampliar aquí sus referencias. Jesús Cortés reúne cineastas y obras que han recibido menor atención, con un recorrido que comienza en el cine mudo y alcanza etapas posteriores de esta cinematografía.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Confluencias lo edita en tapa blanda de 152 páginas como formato único. No consta versión Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El reconocimiento desigual de los cineastas japoneses constituye el punto de partida de esta compilación. Jesús Cortés reivindica autores escasamente difundidos mediante una selección basada en su criterio personal, procurando representar la variedad de la producción cinematográfica japonesa.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más grande que la vida VOL. II: Escritos sobre cine 2000-2025 comparte el interés por conocer la cinematografía a través de sus directores. Diego Moldes reúne escritos sobre figuras como Hitchcock y Villeneuve, mientras que Jesús Cortés concentra su selección en cineastas japoneses poco difundidos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399268935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c71643c514882ee3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1cad52bd6c2da152",
+  "origen": "chatgpt-web"
 }

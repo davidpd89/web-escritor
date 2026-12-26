@@ -3,29 +3,35 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda, Kindle y audiolibro son los tres formatos disponibles de Penguin Random House Grupo Editorial. La edición impresa suma 152 páginas.",
+      "modulo": "para_quien",
+      "texto": "Los aficionados al humor negro mexicano encontrarán cuentos que convierten la muerte en materia de sátira. Fernando Bonilla aprovecha su experiencia escénica para explorar situaciones macabras mediante enredos, equívocos y problemas administrativos que alcanzan incluso a los difuntos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El tzompantli prehispánico inspira una colección donde las fronteras entre los vivos y los muertos resultan permeables. Los relatos trasladan al inframundo problemas reconocibles de la existencia cotidiana y examinan las distintas maneras en que el lenguaje mexicano incorpora la muerte.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos) también anuncia relatos, combinados con viñetas. Fernando Bonilla presenta los suyos bajo la imagen del tzompantli cotidiano y con título en español e inglés.",
+      "texto": "Cuentos de hadas para adultos y Tzompantli nuestro de cada día recurren al humor para alterar las convenciones de las narraciones tradicionales. Jean Qui Rit subvierte las historias protagonizadas por príncipes, hadas y seres mitológicos, mientras Fernando Bonilla traslada los problemas burocráticos al mundo de los difuntos desde la tradición mexicana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388205798"
+        "isbn-9788411367561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7560d8c064498609",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a2bded7daaa43ddb",
+  "origen": "chatgpt-web"
 }

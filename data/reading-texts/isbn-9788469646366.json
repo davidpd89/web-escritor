@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, Ñac-ñac, el monstruo comelibros combina álbum y peluche en la colección Cubilete. Emma Yarlett firma una propuesta infantil de 20 páginas centrada en un monstruo que come libros.",
+      "texto": "A partir de 3 años, fans de Ñac-ñac que quieren cuento y muñeco en la misma caja. Emma Yarlett presenta un monstruo glotón que solo devora cuentos y muerde páginas al escapar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ñac-ñac, el monstruo comelibros. Libro y peluche, de Emma Yarlett, se vende como conjunto de libro y peluche en tapa blanda con Editorial Bruño. El álbum tiene 20 páginas en castellano, dentro de ÁLBUMES y Cubilete, a partir de 3 años. No consta otro formato para este conjunto.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se abre el álbum con humor, minilibros y páginas troqueladas mientras el peluche acompaña la lectura. Traducción de Virtudes Tardón Sanchez para despertar amor por los libros en los más pequeños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Set de 20 páginas en caja de 25.5 × 11.5 × 29 cm, pensado como regalo para primeros lectores. La edad indicada es a partir de 3 años, con álbum y peluche juntos.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junie B. Jones y el monstruo bajo la cama (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones), de Barbara Park, también pone un monstruo en el centro. La diferencia es la edad: ese título parte de 6 años y Ñac-ñac, el monstruo comelibros parte de 3 años.",
+      "texto": "Necesito tanto tanto hacer caca busca risa rimada y pedos desde los 3 años. Ñac-ñac, el monstruo comelibros convierte la risa en miedo juguetón a que se coma tus cuentos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788421698495"
+        "isbn-9791387948191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87ff6bef29ca22d0",
+  "encargo": 2,
+  "fuente_hash": "516214d0b2b8e400",
   "origen": "meta-web"
 }

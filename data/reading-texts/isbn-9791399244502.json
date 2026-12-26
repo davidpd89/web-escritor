@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valencia, de Michelle Tea, cuenta la experiencia de Michelle en la escena queer de San Francisco durante los años noventa. La narración incorpora sexo, drogas, relaciones inestables y precariedad laboral, junto con la búsqueda de una identidad propia. Es una lectura adulta centrada en la juventud, el deseo y la pertenencia a una comunidad.",
+      "texto": "Crónica de iniciación en el San Francisco de los noventa para lectores de autoficción cruda: Michelle Tea retrata a una joven llegada desde Tucson en 272 páginas. Las afueras edita este título en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La vida nocturna de San Francisco organiza buena parte de la experiencia narrada en Valencia: bares, actuaciones con micrófono abierto, amistades y relaciones sentimentales cambiantes. Michelle llega desde Tucson tras una ruptura y busca desarrollar su escritura mientras participa en una comunidad queer. Michelle Tea combina esa trayectoria personal con el retrato de una ciudad y una época.",
-      "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las afueras edita Valencia, de Michelle Tea, en tapa blanda y castellano. El volumen tiene 272 páginas, lleva el ISBN 9791399244502 y su fecha de publicación es el 16 de noviembre de 2026. La edición corresponde a una narración ambientada en el San Francisco de los años noventa.",
+      "modulo": "encaje_documentado",
+      "texto": "Bares baratos, micros abiertos y precariedad marcan la búsqueda de identidad tras una ruptura. El conflicto oscila entre el vértigo del deseo y la construcción de una red afectiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Clara del Pas, la reina del helado, centrada en el ascenso social de una mujer, aquí manda la noche contracultural y el pulso confesional. Tampoco busca el enigma metafísico de La identidad del alma, sino crónica de calle.",
+      "evidencias": [
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433952295",
+        "isbn-9783982943626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3033f365c9fbd2c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "31ba1341ff82042a",
+  "origen": "gemini-web"
 }

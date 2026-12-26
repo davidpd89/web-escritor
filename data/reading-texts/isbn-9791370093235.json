@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noche, noche, noche repite la misma palabra tres veces en el título de Diana Obando. Alianza Editorial clasifica la obra en narrativa contemporánea, con fecha editorial del 2026-10-15. Su extensión de 128 páginas la deja en el tramo breve dentro de esa clasificación.",
+      "texto": "Lectores de novela breve y extraña entran en una meseta de frío y niebla con Sara y Tomás. Ella cuida el vergel y una casa que apenas resiste la lluvia; él se consume domesticando una semilla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Noche, noche, noche, de Diana Obando, tiene presentación en tapa blanda con Alianza Editorial. La fecha editorial es el 2026-10-15, el texto está en castellano y la extensión es de 128 páginas. El ISBN 9791370093235 no registra Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Un remedio improvisado abre sueños lúcidos que arrastran a Tomás hacia su padre y su abuelo. Vladimir, que trabaja la tierra, también es alcanzado, y vigilia y sueño dejan de separarse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No descendáis busca conservar la voz de Ágata en grabaciones, cartas y relatos tras su muerte. Noche, noche, noche busca a los muertos en sueños que invaden a Sara, Tomás y Vladimir en el páramo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416195640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a0701849f7ddd73",
+  "encargo": 2,
+  "fuente_hash": "96fb83a163b386ea",
   "origen": "meta-web"
 }

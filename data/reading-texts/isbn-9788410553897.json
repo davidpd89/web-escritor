@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788410553897",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elegir la propia evolución es la propuesta infantil de Jules Howard, clasificada también en Divulgación científica. Con 112 páginas, plantea a niñas y niños una lectura de ciencia articulada por esa elección que anuncia el título.",
+      "texto": "De 6 a 12 años, para peques que deciden destino de animales en vez de solo leerlo. Tiburón, caracol o ser humano desafían muerte en carrera de millones de años llamada evolución.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa dura forman la única edición de Ediciones SM de Elige tu propia evolución. No hay tapa blanda, Kindle ni audiolibro entre los formatos, así que la propuesta de Jules Howard se presenta en ese volumen rígido.",
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura de 112 páginas, 22.7 × 1.8 × 27.3 cm, para 6 a 12 años en mesa compartida. Cada página presenta animal y siguiente paso evolutivo: sobrevivir o extinguirse según elección.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curiosidades de los dinosaurios en 5 minutos viaja a cuando dominaban la Tierra en datos breves. Elige tu propia evolución abarca historia de la vida y deja decidir supervivencia o extinción.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387708399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcbeb8c8c4836412",
+  "encargo": 2,
+  "fuente_hash": "2f538f5349902970",
   "origen": "meta-web"
 }

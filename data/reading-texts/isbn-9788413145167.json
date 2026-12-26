@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mirada del lobo (Saga Prehistórica 4) (Best Seller | Ficción), de Antonio Pérez Henares, encaja con lectores de Novela histórica que buscan una entrega corta de 224 páginas. No encaja con quien evita continuaciones de saga.",
+      "texto": "El cuarto y último libro de Saga Prehistórica interesa a lectores que siguen la evolución de las relaciones entre humanos y animales. Antonio Pérez Henares recrea el encuentro entre el lobo y las comunidades humanas primitivas. La narración se centra en el nacimiento de un vínculo de confianza y cooperación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. Con 224 páginas la tapa blanda es ligera y rápida; en Kindle ocupa poco y se lee seguido sin cargar peso.",
+      "modulo": "encaje_documentado",
+      "texto": "La mirada del lobo sitúa su conflicto en el acercamiento entre dos especies que acabarían estableciendo una relación duradera. La historia recrea el origen del vínculo entre humanos y perros desde una perspectiva narrativa. La lealtad y la amistad sustituyen a los grandes enfrentamientos como centro de esta entrega final.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El último cazador (Saga Prehistórica 3) (Best Seller | Ficción), del mismo Antonio Pérez Henares, ambos pertenecen a Saga Prehistórica, siendo este el n.º 4. Con Hijo De La Garza (B4P) comparte autor y género histórico, pero La mirada del lobo (Saga Prehistórica 4) (Best Seller | Ficción) es más breve.",
+      "texto": "El último cazador es la entrega anterior de Saga Prehistórica y aborda el enfrentamiento entre cazadores y comunidades agrícolas. La mirada del lobo continúa el recorrido por la prehistoria, pero cambia el conflicto entre grupos humanos por el acercamiento entre personas y lobos. Su interés se desplaza hacia la cooperación entre especies.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788413145150",
-        "isbn-9788415139188"
+        "isbn-9788413145150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "317afb9b939d4d03",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c6d74bcab110c5a7",
+  "origen": "copilot-web"
 }

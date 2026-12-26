@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere empezar una serie de cómic de fantasía de Carlo Zen. El título lo identifica como el núm. 01 y además como Segunda edición, dato útil frente a tomos posteriores.",
+      "texto": "El primer tomo constituye el punto de entrada para aficionados al manga seinen de reencarnación y fantasía militar. Su protagonista conserva la mentalidad de un adulto dentro del cuerpo de una niña y utiliza su carrera como oficial para intentar garantizar su propia supervivencia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de ECC Ediciones, sus 168 páginas se hojean con facilidad para empezar la colección sin un tomo pesado. El título indica Segunda edición, un dato a revisar si se busca una impresión concreta del núm. 01. Su formato flexible se lleva bien en la mochila y se coloca junto a los números siguientes.",
+      "modulo": "encaje_documentado",
+      "texto": "La reencarnación de un trabajador japonés en un universo donde existen combatientes con poderes mágicos establece el conflicto inicial. Tanya intenta escapar de los peligros de la guerra mediante el ascenso profesional, mientras mantiene su enfrentamiento con la entidad responsable de su nueva existencia.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta segunda edición de ECC Ediciones, publicada el 27 de abril de 2023, presenta el primer volumen en tapa blanda y 168 páginas. Corresponde a la adaptación manga seinen de la novela ligera de Carlo Zen, cuya serialización japonesa comenzó en 2016.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Diario de guerra - Saga of Tanya the evil núm. 02, también de Carlo Zen. La diferencia es el orden de lectura que indican los títulos, núm. 01 aquí y núm. 02 en el otro.",
+      "texto": "Diario de guerra - Saga of Tanya the evil núm. 02 continúa la búsqueda de seguridad profesional que motiva las decisiones iniciales de Tanya. El primer volumen explica su reencarnación y su incorporación al ejército; el segundo aborda su situación militar después de sobrevivir a la batalla del norte.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410134522",
+        "isbn-9788419811837",
         "isbn-9788417549176",
-        "isbn-9788418742972",
-        "isbn-9788419549051",
-        "isbn-9788419733603",
-        "isbn-9788410134522"
+        "isbn-9788419733603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2ede24b77b95ba0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8219eaa033a4dff4",
+  "origen": "chatgpt-web"
 }

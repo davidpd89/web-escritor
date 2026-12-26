@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aurelio León Montero pone a Eyeris frente a la distorsión en una historia clasificada en fantasía, aventuras e infantil. Eyeris y la distorsión alcanza 128 páginas, extensión de novela infantil breve. El conflicto se anuncia ya en el título, sin colección numerada.",
+      "texto": "De 5 a 12 años es la franja indicada para esta aventura de un mundo que empieza a distorsionarse. Valentía, amistad y trabajo en equipo son las respuestas que propone Aurelio León Montero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda publica Ediquid para Eyeris y la distorsión. La edición en castellano tiene fecha editorial 9 de octubre de 2026. Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "128 páginas en tapa blanda o Kindle dan una lectura breve para el tramo alto de esa edad recomendada. Para los 5 años convendrá acompañamiento, porque la extensión ya no es la de un álbum corto.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 8. Una trampa carnívora forma parte de una serie numerada de animales. Academia Unicornio. El templo secreto: Narrativa 1 sitúa la aventura en una academia, frente a la distorsión que enfrenta Eyeris.",
+      "texto": "El valle de la bruja (Leyendas de los Dos Reinos) (SERIE NARANJA(+10)) se anuncia para más de 10 años, con bruja y reinos como reclamo. Eyeris y la distorsión baja la edad a partir de 5 y pone el acento en valentía, amistad y trabajo en equipo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408294047",
-        "isbn-9788408314707"
+        "isbn-9788491225881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc6bed11c4e651d8",
+  "encargo": 2,
+  "fuente_hash": "83317aa54b538b19",
   "origen": "meta-web"
 }

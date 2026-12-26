@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nag Hammadi y un dios apócrifo enterrado sitúan la lectura de Antón Grimaldo entre novela histórica y religión y espiritualidad. Grupo Editorial Segura lo publica en 174 páginas, una extensión breve para ese cruce de historia y creencia.",
+      "texto": "Se recomienda a lectores de novela histórica sobre primeros cristianos de Egipto. Yusuf rompe una vasija en Alto Egipto en 1945 y Butros aprende a leer uno de sus libros en El Cairo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Yusuf, camellero que no sabe leer, rompe vasija buscando tierra y espera oro, mientras su madre quema hojas en horno. Butros, diácono copto, lleva un libro a El Cairo, aprende a leerlo y traduce de noche durante treinta años perdiendo coro, túnica y paz conyugal.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Grupo Editorial Segura publica 174 páginas en tapa blanda sobre vasija sellada dieciséis siglos. Bomba atómica, cólera, guerras y reyes caídos se yuxtaponen a traducción clandestina en museo.",
+      "evidencias": [
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El falso dios de los cielos y el origen del mundo, también de Antón Grimaldo, comparte la pregunta por un dios creador distinto. Este volumen traslada esa inquietud a Nag Hammadi, mientras el otro la formula desde el origen del mundo.",
+      "texto": "Jesús de Nazaret y los buenos cristianos explica visión cátara de un mundo no hecho por el Padre. El demiurgo pregunta si fabricante de materia es Dios verdadero, frente a Yusuf y Butros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798237750577"
+        "isbn-9798237027730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2cd8b890c04c8ff",
+  "encargo": 2,
+  "fuente_hash": "19bd7f20ec1bc49f",
   "origen": "meta-web"
 }

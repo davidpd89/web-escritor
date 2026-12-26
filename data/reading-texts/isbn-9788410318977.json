@@ -4,34 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué haces con una idea? (Libros ilustrados) se dirige al público infantil y aborda las ideas desde una perspectiva de autoayuda. Por su planteamiento ilustrado y sus 48 páginas, se diferencia de los libros juveniles de narrativa extensa y de los manuales de desarrollo personal para adultos.",
+      "texto": "Desde los 4 años, ¿Qué haces con una idea? ayuda a conversar sobre la creatividad y el miedo a expresar pensamientos diferentes. Kobi Yamada cuenta la experiencia de un niño que aprende a confiar en una ocurrencia poco habitual. La historia permite trabajar la autoestima y la importancia de dedicar atención a las iniciativas propias.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Qué haces con una idea? (Libros ilustrados) está disponible en tapa dura, con 48 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca infantil y manejarlo durante lecturas compartidas, sin necesidad de dividir la lectura en sesiones largas.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 48 páginas de ¿Qué haces con una idea? corresponden a un álbum ilustrado recomendado a partir de 4 años. Su planteamiento parte de una situación sencilla: un niño tiene una idea que le parece extraña y debe decidir qué hacer con ella. La combinación de relato e ilustraciones permite compartir la lectura y conversar después sobre la confianza personal.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La valentía de soñar: Cree en ti para llegar más lejos (Álbumes ilustrados) comparte con ¿Qué haces con una idea? (Libros ilustrados) la autoría de Kobi Yamada y el formato de libro ilustrado. El primero plantea la confianza personal desde su propio título, mientras que el segundo centra su propuesta en las ideas y cuenta con 48 páginas.",
+      "texto": "La valentía de soñar también relaciona la confianza personal con la capacidad de imaginar posibilidades futuras. ¿Qué haces con una idea? concentra esa cuestión en el momento de aceptar una ocurrencia que parece extraña o difícil. Ambos álbumes permiten hablar de iniciativa y autoestima, pero este último desarrolla el conflicto alrededor de una idea concreta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388136467"
@@ -40,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e190d379ef231ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "62fba0cdf7ff879b",
+  "origen": "copilot-web",
+  "encargo": 2
 }

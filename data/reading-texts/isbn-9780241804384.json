@@ -4,34 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trescientas veinte páginas en tapa dura dedica DK a la evolución de las motocicletas, pensadas para aficionados a la ingeniería, el diseño industrial y la ilustración técnica. No es un manual de conducción ni una guía de compra de segunda mano.",
+      "texto": "Más de 1000 máquinas, de Ace a Zundapp, para lectores aficionados al motociclismo. Prototipos, scooters, scrambler, cruisers y eléctricas recorren la historia. Fabricantes, diseñadores e ingenieros tienen apartado propio.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Contexto cultural e impacto social acompañan marcas y modelos célebres. La motocicleta aparece como transporte asequible, curiosidad y símbolo de rebelión. Modelos recientes e innovaciones actualizan el recorrido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mapas: Historia anotada de la cartografía (Mapa a mapa) (Enciclopedia visual), de DK comparte el formato enciclopédico ilustrado del sello, aunque cambia el objeto de estudio de los vehículos a la representación geográfica. Respecto a Star Wars Enciclopedia de naves, cazas estelares y otros vehículos, de DK, este volumen se ciñe a máquinas reales y a su historia tecnológica.",
+      "texto": "Star Wars Enciclopedia de naves detalla vehículos ficticios emblemáticos. El libro de la motocicleta documenta máquinas reales y fabricantes históricos. Dibujos adorables paso a paso cambia historia visual por tutoriales.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "editorial",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241838068",
-        "isbn-9780241804582"
+        "isbn-9780241821305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1db88363a9c1acf",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0b81ffb23e7833e0",
+  "origen": "meta-web"
 }

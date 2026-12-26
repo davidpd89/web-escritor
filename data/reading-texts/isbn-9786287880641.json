@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las noches todas / All the Nights, escrita por Tomás González, encaja con lectores que buscan una ficción contenida de 224 páginas. El título plantea un marco temporal nocturno propio de la obra.",
+      "texto": "Conviene a quien busca prosa pausada sobre el retiro: Esteban deja la ciudad a los sesenta y siete años para levantar un jardín. En lugar de paz aislada, el campo le devuelve lluvias, vecinos difíciles y noches en vela que desarman cualquier consuelo sencillo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De extensión media con 224 páginas, Las noches todas / All the Nights solo cuenta con edición en tapa blanda en la ficha de Alfaguara. Quien busque edición electrónica o audiolibro no los verá listados junto al ISBN 9786287880641. La referencia editorial completa es «Tapa blanda · Alfaguara» en castellano, prevista para el 2027-04-06.",
+      "modulo": "encaje_documentado",
+      "texto": "La retirada doméstica choca con lo indómito de árboles, piedras y animales que no responden a un plan ornamental. El conflicto no es externo ni rápido, sino el roce constante entre el deseo de silencio y la fugacidad de lo vivo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El sabor de los juncos comparte el traslado desde la ciudad a un entorno rural, pero allí manda un proyecto familiar de restaurante y aquí pesa la soledad de una casa. En El tiempo debido el motor es un reconocimiento amoroso entre dos jóvenes, lejos de esta intemperie tardía.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388234712",
+        "isbn-9791387596903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5646d30e20b4513",
+  "fuente_hash": "2ccfb7e32964eff3",
   "origen": "gemini-web"
 }

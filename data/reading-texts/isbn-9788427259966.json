@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 3 dentro de la obra de Enid Blyton, Arbol muy muy lejano 3. Habitantes del (Inolvidables). Su registro en Molino reúne fantasía y aventuras pensadas para lectura infantil.",
+      "texto": "9 años y cierre de trilogía: lectores que ya subieron al árbol con Joe, Beth y Frannie. Connie, escéptica ante la magia, se pierde sola en el País de los Prodigios y obliga a organizar su búsqueda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Doscientas cincuenta y seis páginas vertebran Arbol muy muy lejano 3. Habitantes del (Inolvidables) en la edición de tapa blanda de Molino. Apareció el 2026-10-02 en castellano como única opción listada.",
+      "modulo": "edad_y_formato",
+      "texto": "256 páginas en tapa blanda o Kindle sitúan el tomo para lectura autónoma de 9 a 12 años. El tamaño de 13,7 × 20,2 cm es manejable para llevarlo y releer visitas a mundos cambiantes.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "genero_amazon",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Arbol muy muy lejano 2. Arbol magico, el (Inolvidables), de Enid Blyton, continúa la misma línea de la autora en el tramo anterior de la serie. En contraste con Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, no se apoya en el formato de novela gráfica.",
+      "texto": "Arbol muy muy lejano 2 continúa la aventura en los mundos del árbol, en el tomo anterior de la trilogía. La bibliotecaria nocturna nº 01 cambia la novela por cómic infantil lleno de magia y libros.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427259898",
-        "isbn-9788427223516"
+        "isbn-9788411613392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d1e73ef9ecb3ec9",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9fffe69c61703de6",
+  "origen": "meta-web"
 }

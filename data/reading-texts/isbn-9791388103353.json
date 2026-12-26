@@ -4,16 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, Vero afronta exámenes, ansiedad y la presión de no decepcionar. Suneia lo cuenta en 136 páginas de manga juvenil, con Tatiana al otro lado de un teléfono de juguete.",
+      "texto": "Adolescentes desde los 14 años interesados en ansiedad y exámenes son el público de Vero. Su imagen de alumna perfecta se resquebraja cuando un teléfono de juguete la conecta con Tatiana, su examiga.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años es la referencia para una historia de ansiedad, burla cruel y presión por no decepcionar. Vero revive fantasías infantiles ridiculizadas por su mejor amiga y entra en un mundo paralelo de miedos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un teléfono imaginario de la infancia vuelve a sonar y responde Tatiana, la examiga de Vero. Ese contacto abre un mundo paralelo donde Vero debe enfrentarse a sus miedos.",
+      "texto": "Un número imaginario marcado en un teléfono de juguete recibe respuesta de Tatiana. Desde ahí, Vero pasa de la temporada de exámenes a un mundo paralelo donde afronta sus mayores miedos.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -21,18 +28,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga: Awaken: 1 (Universo Planeta Manga) comparte colección y arranque numerado, con Jun frente al clan del fuego. Llamadas perdidas cambia la lucha de clanes por exámenes, ansiedad y una amistad rota con Tatiana.",
+      "texto": "Cabezones del universo se sitúa en Reternia, junto al Castillo de Greyscol. El amante de la flor del ciruelo sigue a un monje en un paraíso terrenal, lejos de los exámenes, la ansiedad y Tatiana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388102639"
+        "isbn-9791388441271",
+        "isbn-9791399268201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3ff900134ad32a9",
+  "encargo": 2,
+  "fuente_hash": "ad25f614f2239945",
   "origen": "meta-web"
 }

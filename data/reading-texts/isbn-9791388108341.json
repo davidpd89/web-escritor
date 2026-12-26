@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos romances paranormales de Ali Hazelwood ocupan 408 páginas en Faeris, con fecha editorial 2026-10-08 e ISBN 9791388108341. La editorial los adscribe a fantasía, romance y novela juvenil, Amazon los sitúa en Juvenil desde 12 años y los afines los relacionan con Alfa y Novia (Romantasy).",
+      "texto": "Dos romances paranormales independientes reúnen una intriga académica y una relación imposible entre inmortal y humano. La obra está recomendada desde los 14 años, aunque sus conflictos incluyen secuestro y amenazas mortales. Interesa a lectores de romance sobrenatural que busquen historias con secretos, atracción y decisiones de riesgo.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "genero_amazon",
-        "afines_catalogo"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Mortal & Inmortal tiene una recomendación editorial desde los 14 años. Una de las historias incluye el secuestro de Veronica Mercer por un profesor que necesita sus habilidades para falsificar un manuscrito. La otra presenta una persecución mortal y una relación sentimental atravesada por el peligro. Son contenidos que conviene considerar por su violencia y desigualdad de poder.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Veronica Mercer utiliza sus conocimientos artísticos para falsificar obras hasta que Viktor Ashworth la obliga a trabajar en un manuscrito misterioso. La segunda historia sigue a Lilit de Nineveh, una inmortal que rompe sus propias normas al enamorarse del médico Roman Martin. Ambas relacionan la atracción sentimental con secretos y amenazas que ponen a prueba la confianza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alfa mantiene a Ali Hazelwood en fantasía y romance, frente a los dos romances paranormales reunidos aquí. Jaque mate al amor (Novela romántica) cambia lo paranormal por romance juvenil.",
+      "texto": "Novia también desarrolla un romance paranormal condicionado por las relaciones entre especies sobrenaturales, pero se centra en una alianza entre vampira y licántropo. Mortal & Inmortal ofrece dos conflictos distintos: una falsificación académica con un profesor enigmático y el vínculo entre una inmortal y un médico humano. Saciar a la bestia comparte la atracción entre personajes de naturaleza diferente.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419988799",
-        "isbn-9791387739225"
+        "isbn-9791388108365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b59e4cd064ba84f9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c023d68e5caf4eb7",
+  "origen": "copilot-web"
 }

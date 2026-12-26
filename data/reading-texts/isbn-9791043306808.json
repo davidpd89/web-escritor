@@ -3,44 +3,42 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Gate of nightmares 1 (Shônen - Gate of nightmares), de Yoshinorin Matsuoka y Hiro Mashima, abre la serie por su numeración en el título. Es cómic de fantasía y aventuras, con 192 páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 10 años, lo que puede inquietar son las pesadillas transformadas en monstruos reales y las desapariciones que investigan Emma y Azel. El tomo tiene 192 páginas, traducción de Ruben Suárez y continuación inmediata en un segundo y último volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gate of nightmares 1 (Shônen - Gate of nightmares) solo está en tapa blanda, en la edición de Pika Ediciones con 192 páginas en castellano. Es el volumen inicial por el título, de Yoshinorin Matsuoka y Hiro Mashima, con ISBN 9791043306808 y fecha 2026-09-10. No hay Kindle ni audiolibro para empezar la serie en otro soporte.",
+      "modulo": "encaje_documentado",
+      "texto": "Aquí dormir no separa del peligro: los sueños se mezclan con la realidad y las pesadillas toman cuerpo de monstruos. Emma y Azel se unen para investigar desapariciones, de modo que la aventura juvenil avanza como caso por resolver y no solo como combates sueltos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gate of nightmares 2 (Shônen - Gate of nightmares), de Yoshinorin Matsuoka y Hiro Mashima, continúa la numeración del primer volumen. Fairy tail 100 years Quest 18, de Hiro Mashima, comparte autor, pero pertenece a Fairy tail.",
+      "texto": "Fairy tail 100 years Quest 18 exige venir de una saga larga de Hiro Mashima y ya va por el tomo dieciocho. Gate of nightmares 1, en cambio, empieza una historia de Emma y Azel que se completa en dos volúmenes, con pesadillas hechas monstruos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788467980172",
-        "isbn-9791043306815"
+        "isbn-9788467980172"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "4fc4fedd8f3e3133",
+  "encargo": 2,
+  "fuente_hash": "729cffd03a041ef3",
   "origen": "meta-web"
 }

@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que empiezan a leer y sienten curiosidad por las historias de investigación. Sus 38 páginas permiten practicar la lectura con una aventura de extensión reducida, frente a los misterios más largos destinados a lectores experimentados.",
+      "texto": "De 4 a 7 años, está pensado para pequeños lectores preparados para practicar palabras que contienen UE. Corresponde al nivel 8 del método de aprendizaje y convierte la desaparición del contenido de un nido en una investigación que invita a participar activamente en la lectura.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las intervenciones infantiles aparecen en mayúsculas de gran tamaño, mientras el adulto se ocupa del resto de la narración. A lo largo de 38 páginas, el cuento combina el seguimiento de las huellas con ejercicios lectores, preguntas de comprensión y vocabulario de repaso.",
+      "evidencias": [
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite que el niño manipule su propio ejemplar durante el aprendizaje lector. Con 38 páginas, resulta manejable para alternar la lectura autónoma con sesiones de lectura acompañada en casa.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y propósito de aprendizaje lector con El caso del sombrero de don Bruno: Aprende a leer con el Superequipo de investigadores: 1. Mientras aquel título plantea una investigación relacionada con un sombrero, este centra la atención en unas huellas redondas y el título lo identifica como el n.º 2.",
+      "texto": "El caso del sombrero de don Bruno precede a esta investigación dentro de la colección y comparte la distribución de la lectura entre adultos y niños. El caso de las huellas redondas incorpora un nuevo reto lingüístico, centrado en palabras que contienen la combinación vocálica UE.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399337006"
@@ -35,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d77c226435c24ea",
+  "encargo": 2,
+  "fuente_hash": "f2dd4f02e90c8b83",
   "origen": "chatgpt-web"
 }

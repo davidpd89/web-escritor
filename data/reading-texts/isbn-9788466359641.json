@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte firma en Una historia de España (Best Seller | Ficción) un recorrido histórico de 256 páginas pensado para lectores adultos que buscan un enfoque de ensayo y memoria. Publicada por Penguin Bolsillo el 5 de mayo de 2022, su extensión contenida de libro de bolsillo facilita una lectura directa sin el despliegue de un tratado enciclopédico.",
+      "texto": "La historia de España contada con ironía y opiniones personales atraerá a lectores interesados en una interpretación poco académica del pasado. Arturo Pérez-Reverte recorre los principales acontecimientos desde los orígenes históricos hasta el final de la Transición. Su mirada combina referencias culturales, experiencia personal y una crítica frecuente de las contradicciones españolas.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Una historia de España reúne 91 capítulos y un epílogo en una edición de bolsillo de 256 páginas. La estructura permite seguir el recorrido histórico mediante episodios relativamente breves, desde los primeros periodos hasta la Transición. El formato facilita una lectura fragmentada de las reflexiones y comentarios de Arturo Pérez-Reverte.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los acontecimientos que conforman la historia española se interpretan desde una perspectiva deliberadamente subjetiva. Pérez-Reverte utiliza el sarcasmo y las paradojas para examinar comportamientos colectivos, conflictos y decisiones políticas. El recorrido concluye con la Transición y mantiene una visión crítica de las dificultades históricas del país.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte: Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, aquí no hay un episodio bélico único narrado como ficción sino un panorama histórico y ensayístico. Con Los barcos se pierden en tierra: Textos y artículos sobre barcos, mares y marinos (1994-2011) (Best Seller | Ficción), de Arturo Pérez-Reverte: Los barcos se pierden en tierra: Textos y artículos sobre barcos, mares y marinos (1994-2011) (Best Seller | Ficción), de Arturo Pérez-Reverte comparte la voz de no ficción, aunque el enfoque se amplía al conjunto de la historia española.",
+      "texto": "Los barcos se pierden en tierra comparte con Una historia de España la voz irónica y personal de Arturo Pérez-Reverte. El primero reúne recuerdos y artículos relacionados con la navegación, mientras que Una historia de España aplica esa mirada crítica a los acontecimientos nacionales. Ambos combinan observaciones personales y comentarios culturales, pero sus asuntos y estructuras son diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466360104",
-        "isbn-9788490626603"
+        "isbn-9788466360104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a6c6ce1b6a3e197",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f014a176eaa1217e",
+  "origen": "copilot-web"
 }

@@ -4,50 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El callejón Susto (Libros con elementos para jugar) está pensado para el público infantil que disfruta explorando libros mediante el juego. Su formato de cartón y sus 26 páginas lo alejan de las narraciones juveniles extensas y lo sitúan entre las propuestas de lectura y manipulación para los más pequeños.",
+      "texto": "Desde los 3 años, encaja con pequeños que disfrutan descubriendo personajes escondidos y jugando con escenarios desplegables. Los comercios de una calle decorada para Halloween permiten conocer fantasmas, animales disfrazados y murciélagos dentro de situaciones cotidianas.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El callejón Susto (Libros con elementos para jugar) combina la lectura infantil con una propuesta de juego, tal como indica el nombre de su colección. Sus 26 páginas de cartón permiten recorrer el libro físicamente y detenerse en sus elementos lúdicos durante una lectura compartida.",
+      "texto": "Las puertas y ventanas se levantan para descubrir las actividades de los personajes dentro de los establecimientos. Al extender el libro se obtiene un escenario de juego que también puede utilizarse como mural, mientras el reverso presenta un recorrido vecinal de truco o trato.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El callejón Susto (Libros con elementos para jugar) se presenta como un libro de cartón de 26 páginas, incluido entre los formatos de tapa dura. Esta edición de Timun Mas Infantil mantiene el componente físico de la lectura y resulta adecuada para explorar sus páginas durante el juego.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 26 páginas en tapa dura incorporan solapas, ilustraciones de colores y textos breves destinados a pequeños desde los 3 años. El diseño desplegable permite alternar la lectura acompañada con la exploración de los comercios y el aprendizaje de palabras relacionadas con el barrio.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Da miedo o no da miedo? (Enciclomini) comparte autoría y temática infantil con El callejón Susto (Libros con elementos para jugar). El primero aborda las distintas percepciones del miedo mediante ilustraciones, mientras que el segundo pertenece a una colección centrada en el juego y la manipulación de sus páginas.",
+      "texto": "La calle Navidad. Libro desplegable utiliza igualmente un escenario urbano asociado a una celebración del calendario infantil. El callejón Susto cambia la ambientación navideña por los disfraces y criaturas de Halloween, incorporando un recorrido de truco o trato en su estructura de acordeón.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9780241847633"
+        "isbn-9788408243090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a998d55fb64327a",
+  "encargo": 2,
+  "fuente_hash": "3f6e05162e61cfb2",
   "origen": "chatgpt-web"
 }

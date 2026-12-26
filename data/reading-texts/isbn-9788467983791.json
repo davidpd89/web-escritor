@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles aficionados a los cómics de fantasía publicados en entregas numeradas. El título lo identifica como el n.º 8, por lo que encaja menos con quienes buscan comenzar una colección desde su primera entrega.",
+      "texto": "Octavo de nueve, para lectores de acción y espíritus que ya conocen a Nue y esperan su choque con Raisei. Se reencuentran tras 60 años y cruzan espadas en 192 páginas, primera obra de Kota Kawae publicada en España.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Raisei ha sellado un contrato con Kasha, Gobernadora de Dimensiones, una de los hyô, y eso cambia las reglas del duelo. La guerra se vuelve caótica porque el reencuentro personal se mezcla con un poder capaz de mover dimensiones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 192 páginas facilita la lectura del cómic en papel y su incorporación a una colección física. La cubierta flexible también permite transportarlo durante los desplazamientos cotidianos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Nue's exorcist 09: 9 comparte autoría y colección con Nue's exorcist 08: 8, ambos de Kota Kawae. Sus títulos los identifican como el n.º 9 y el n.º 8 respectivamente, una diferencia relevante para quienes organizan la lectura siguiendo la numeración de los tomos.",
+      "texto": "Nue's exorcist 09 baja a un baño, temas románticos y el anuncio de Tsujita sobre Gakurô. Kagurabachi n? 06 intensifica espadas encantadas y conspiración; aquí el arma clave es un contrato dimensional.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467983807"
+        "isbn-9788467983807",
+        "isbn-9791388101014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cfe9bd70c31ccfd",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "7ce9d983d91223ca",
+  "origen": "meta-web"
 }

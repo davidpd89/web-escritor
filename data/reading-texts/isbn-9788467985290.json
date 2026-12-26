@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Virginie Ollagnier, Miguel Bonnefoy y Ricard Efa y buscan un álbum de 160 páginas con ambientación de época y elementos fantásticos. No encaja con quien busca un manual o una novela solo textual, porque es un álbum en tapa dura de Norma Editorial.",
+      "texto": "Tres generaciones de fabricantes de ron protagonizan esta novela gráfica para lectores de sagas familiares y realismo mágico. La familia Bracamonte vive en el Caribe venezolano desde finales del siglo XIX hasta la crisis bursátil de 1929. Virginie Ollagnier y Ricard Efa adaptan la novela de Miguel Bonnefoy, relacionando los cambios de fortuna familiar con su contexto histórico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 160 páginas que se sostienen bien como álbum ilustrado y para regalo. Norma Editorial lo publica en tapa dura en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La familia Bracamonte construye su trayectoria alrededor de la producción de ron en el Caribe venezolano. La narración sigue tres generaciones y sus cambios de fortuna durante un periodo que culmina con el crac de 1929. El realismo mágico acompaña una historia de continuidad familiar y transformaciones económicas, trasladada al cómic por Virginie Ollagnier y Ricard Efa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El grimorio perdido también introduce elementos fantásticos en una narración marcada por estructuras sociales y relaciones de poder, pero sigue a Lydia Polk dentro de una academia. Azúcar negro desarrolla una saga familiar ambientada en el Caribe venezolano y vinculada a la industria del ron. Ambas combinan elementos fantásticos con conflictos sociales, aunque una utiliza la aventura individual y la otra una perspectiva generacional.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387595524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb23d6fab3c64c88",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8fbe516bd7661531",
+  "origen": "copilot-web"
 }

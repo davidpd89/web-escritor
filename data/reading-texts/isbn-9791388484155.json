@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que buscan una historia de terror y misterio en formato gráfico. Quien prefiera novela sin imágenes o relatos sin elementos de miedo no encontrará aquí ese tipo de lectura.",
+      "texto": "Lectores de terror en cómic vuelven a la Ópera de París con Christine Daaé y una voz en las sombras. Tyler Boss y Martin Simmonds reúnen los núms. 1-4 USA de Phantom of the Opera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta las 112 páginas con el dibujo como parte central de la lectura. Ese formato facilita pasar las páginas, detenerse en las viñetas y prestar el ejemplar o guardarlo en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Crímenes violentos sacuden la carrera de Christine mientras el espectáculo debe continuar. Un viejo amigo investiga los ataques y nadie, ni la voz que susurra, es lo que parece.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Drácula (Edición Z deluxe) comparte dibujante, Martin Simmonds, y el monstruo clásico contado en cómic. Que lugar esta mas lejos de aquí? 03 (Terror) comparte autor, Tyler Boss, pero se mueve en otro reparto y otro conflicto, mientras Monstruos de Universal: El fantasma de la ópera parte del fantasma de la ópera.",
+      "texto": "Drácula comparte a Martin Simmonds y un monstruo clásico revisitado en cómic. Hay algo matando niños se traslada a Archer's Peak y a niños secuestrados; aquí el peligro habita la Ópera de París.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387953898",
-        "isbn-9791387919894"
+        "isbn-9791387953898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ff679b85bc90aa1",
+  "encargo": 2,
+  "fuente_hash": "5344b5671311b865",
   "origen": "meta-web"
 }

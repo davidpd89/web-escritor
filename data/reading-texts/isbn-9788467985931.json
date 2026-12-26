@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía romántica y disfrutan siguiendo obras publicadas en varios volúmenes. El título lo identifica como el n.º 4, por lo que se aleja de las preferencias de quienes buscan comenzar una serie desde su primera entrega.",
+      "texto": "El cuarto volumen de La Mancha que nos queda interesa a quienes siguen la relación entre Gu Mang y Mo Xi. La cooperación entre ambos adquiere especial importancia cuando sobrevivir a una amenaza sobrenatural exige afrontar sentimientos y heridas que permanecían abiertos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 500 páginas en castellano. Por su extensión, permite abordar la lectura en varias sesiones y conservar el volumen físico junto a las demás entregas.",
+      "modulo": "encaje_documentado",
+      "texto": "La historia de la reina murciélago introduce una dimensión de dolor y resentimiento que atraviesa distintas épocas. Su misterio convive con una investigación sobre antiguas traiciones políticas, cuyas consecuencias alcanzan a las estructuras de poder del imperio Zhonghua.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Mancha que nos queda 04: 4 comparte autoría con La Mancha que nos queda 03: 3 y El husky y su gato blanco shizun 04: 4. La primera pertenece a la misma secuencia de títulos, mientras que la segunda permite explorar otra obra de Rou Bao Bu Chi Rou sin continuar esa numeración.",
+      "texto": "El husky y su gato blanco shizun comparte el peso de los vínculos afectivos sometidos a circunstancias sobrenaturales. La búsqueda de Chu Wanning en el inframundo gira alrededor de la pérdida, mientras que Gu Mang y Mo Xi deben colaborar para superar una amenaza mágica.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467973266",
-        "isbn-9788467973365"
+        "isbn-9788467973273",
+        "isbn-9788467973266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db06f1f27e5680fd",
+  "encargo": 2,
+  "fuente_hash": "0d800272f7982d71",
   "origen": "chatgpt-web"
 }

@@ -4,47 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Saciar a la bestia - libro 1 figura como el primer volumen de la serie, según indica su propio título. Tamara Molina publica esta obra bajo el sello Faeris desde el 2026-10-22. El catálogo asocia el título a fantasía, romantasy y romance, con una extensión de 432 páginas.",
+      "texto": "Libro 1 de romance paranormal oscuro para lectoras de vampiros y humana atraída por monstruos. Tamara Molina pone a Rina atendiendo llamadas de vampiros hasta que Velkan irrumpe. Son 432 páginas en tapa dura, blanda, Kindle y audiolibro.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Faeris reúne 432 páginas en castellano para Saciar a la bestia - libro 1. El catálogo registra además disponibilidad en Tapa dura, Kindle y Audiolibro. Quien busque el ISBN 9791388108365 encuentra aquí la referencia de la edición impresa publicada en 2026-10-22.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Velkan acumula centenares de crímenes y arrastra a Rina hacia muerte asegurada. La edad indicada es a partir de 14 años, con romance sexy, oscuro y cruel. Atracción hacia la oscuridad y lado cruel propio pueden incomodar.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Odio a criaturas que arrebataron a su madre choca con herencia de atracción por monstruos. Un robo convierte a Rina en herramienta de Velkan para encontrar ladrones. Saciar a la bestia exige despertar otra, según la premisa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde no puedas encontrarme (Novela) comparte autora con Saciar a la bestia - libro 1, Tamara Molina, aunque en el catálogo no figura como entrega numerada de esta serie. Alfa, de Ali Hazelwood, y El susurro de las estrellas, de Cristin Williams, aparecen como referentes cercanos en el catálogo sin compartir el sello Faeris.",
+      "texto": "Mortal & Inmortal reúne dos romances paranormales de Ali Hazelwood en un volumen. Cuando te atrevas a sentir sigue a una protagonista sin sentido vital, sin vampiros. Saciar a la bestia abre serie con crimen, robo y monstruo cruel.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326915",
-        "isbn-9788419988799",
-        "isbn-9788419988836"
+        "isbn-9791388108341",
+        "isbn-9791387739614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54727ef06177b563",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "49bd144162883bc5",
+  "origen": "meta-web"
 }

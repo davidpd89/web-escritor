@@ -1,34 +1,38 @@
 {
   "id": "isbn-9788433949097",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emmanuel Carrère publica Koljós (Panorama de narrativas) dentro de la narrativa contemporánea de Editorial Anagrama. Con 448 páginas, es una lectura extensa para quien sigue la obra de Carrère en esa colección concreta.",
+      "texto": "Quien sigue a Emmanuel Carrère en su vena familiar encuentra aquí a su madre, Hélène Carrère d’Encausse. Su funeral de Estado y su muerte en 2023 abren la revisión de archivos, cartas y fotografías reunidos por su padre.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Koljós (Panorama de narrativas), de Emmanuel Carrère, llega en tapa blanda de Editorial Anagrama dentro de Panorama de narrativas. El volumen en castellano alcanza 448 páginas de narrativa contemporánea, con fecha de publicación del 18 de febrero de 2026, y esa es la única versión entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La genealogía va de Tiflis a París y de la Rusia prerrevolucionaria a la Ucrania actual. Los Zurabishvili exiliados de Georgia, el abuelo Georges y el padre Louis rodean la figura severa e impenetrable de Hélène.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El adversario reconstruye la impostura criminal de Jean-Claude Romand como novela de hechos reales. Koljós vuelve en cambio sobre la propia familia de Carrère, con Premio Médicis y Premio Grand Continent en 2025 y el primer puesto en Biográfico y autoficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788433950482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "238a1d1de7d63a59",
+  "encargo": 2,
+  "fuente_hash": "fccb090e4845564d",
   "origen": "meta-web"
 }

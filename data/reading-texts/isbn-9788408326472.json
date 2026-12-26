@@ -4,31 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La combinación de fantasía, aventuras y romance de Rebecca Yarros corresponde a lectores interesados en estos tres componentes narrativos. Amazon incluye este volumen entre las lecturas juveniles desde los 12 años.",
+      "texto": "Segundo de Empíreo, para quien sigue a Violet Sorrengail tras Trilla en Basgiath. Rebecca Yarros la pone ante entrenamiento brutal y vicecomandante que exige traicionar al hombre que ama.",
       "evidencias": [
-        "autores",
+        "titulo",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, 896 páginas con pruebas imposibles, dolor de jinetes y muerte en primer año. Secreto entre muros y fuego de dragón elevan tensión para lectores jóvenes sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sobrevivir no basta cuando Violet conoce secreto del Colegio de Guerra Basgiath. Demostrar debilidad o traicionar a Xaden Riorson plantea elección, mientras humanidad se pierde en segundo año.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica el segundo volumen de Empíreo dentro de su Colección Especial, con fecha de lanzamiento del 30 de septiembre de 2026. Su principal particularidad son los cantos decorados, que se incorporan a una presentación de bolsillo en tapa blanda. Las 896 páginas en castellano corresponden a un único volumen, identificado con el ISBN 9788408326472, que permite distinguir esta tirada limitada de las demás ediciones de la obra.",
+      "texto": "Booket ofrece edición especial limitada con cantos decorados en libro de bolsillo, no tapa dura de coleccionista. Traducción de Víctor Ruiz Aldana acompaña segundo de Empíreo en 896 páginas, continuación de Alas de sangre con Violet y Xaden Riorson.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
+        "traduccion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de ónix deja a Violet tras casi dieciocho meses en Basgiath, sin tiempo para entrenar. Alas de Hierro se queda en segundo año, vicecomandante y secreto que fuego de dragón no salva.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bcc209b50b40825",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "30d4dafa64dd56ec",
+  "origen": "meta-web"
 }

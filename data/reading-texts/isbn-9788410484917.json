@@ -4,31 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Irene Pascual Aguiló publica Haikus Encontrados en Rapitbook SL, con 220 páginas. La editorial lo incluye en arte y diseño y poesía, una combinación que marca su doble adscripción.",
+      "texto": "Atrae a lectores de poesía breve que disfrutan del cruce entre verso y recorte editorial. Irene Pascual Aguiló compone 220 páginas a partir de frases extraídas de revistas tras un trance vital.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El juego nace de reubicar palabras impresas por terceros en composiciones de tres versos sin rima. Más de cien collages a color sostienen una lectura pausada, pieza por pieza, sobre pérdida y deseo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Presenta prólogo de Raquel Aguiló en esta publicación de Rapitbook fechada el 11 de diciembre de 2026. Reúne 220 páginas con medidas de 12.7 × 1.27 × 20.32 cm y 222 g, disponible en tapa blanda y Kindle. Organiza más de cien collages a color a razón de uno por página.",
+      "evidencias": [
+        "otros_papeles",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo más frágil: 238 (Otros títulos), de Teresa Garbí, aparece como lectura cercana en el catálogo. Haikus Encontrados se distingue por nombrar el haiku y por reunir 220 páginas de Irene Pascual Aguiló.",
+      "texto": "Comparte la vocación lírica de El rayo que no cesa, pero cambia la métrica clásica por el ensamblaje tipográfico de recortes. Frente a Campos de Castilla, prescinde del paisaje castellano para trabajar el objeto impreso.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387939656"
+        "isbn-9791387761905",
+        "isbn-9788419466761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c2d50ab5062ceba",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dfeaaeda63640262",
+  "origen": "gemini-web"
 }

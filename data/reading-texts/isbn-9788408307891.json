@@ -4,35 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren reunir Últimos días en Berlín, Victoria y La sospecha de Sofía en un estuche. Quien solo busque una novela suelta encontrará un conjunto de 1784 páginas.",
+      "texto": "Berlín une tres novelas autónomas de Paloma Sánchez-Garnica dirigidas a lectores de ficción histórica sobre el siglo XX. El estuche permite recorrer el ascenso nazi, las consecuencias de la guerra y los conflictos de espionaje posteriores. Cada historia presenta protagonistas diferentes, por lo que las obras pueden leerse sin seguir una secuencia argumental obligatoria.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, con 1784 páginas en total. Es un formato para conservar en casa y regalar, no para llevarlo a diario en la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación reúne tres formas de afrontar la presión política sobre la vida privada. Yuri Santacruz intenta sobrevivir al nazismo, Victoria debe proteger a su familia durante la posguerra y Sofía queda atrapada en una búsqueda de identidad vinculada al espionaje. El escenario berlinés conecta historias separadas por épocas y conflictos personales distintos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de Victoria: Premio Planeta 2024 (Autores Españoles e Iberoamericanos) porque este estuche suma también Últimos días en Berlín y La sospecha de Sofía. Ambos comparten autora, Paloma Sánchez-Garnica.",
+      "texto": "El Estuche Trilogía Berlín contiene las mismas tres novelas de Paloma Sánchez-Garnica y comparte su estructura de historias independientes. Últimos días en Berlín permite concentrarse en el ascenso del nazismo y el exilio de Yuri Santacruz sin incorporar las otras dos obras. Esta recopilación añade Victoria y La sospecha de Sofía, que trasladan la atención a la posguerra y al espionaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408327509",
         "isbn-9788408295853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "853eedfa6d199a55",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "773e0235dfb701fa",
+  "origen": "copilot-web"
 }

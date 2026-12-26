@@ -3,44 +3,42 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "672 páginas de Ildefonso Falcones componen esta novela histórica para lectura adulta. La editorial la sitúa en narrativa contemporánea, novela histórica y religión y espiritualidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Palafrenero, estibador, soldado y cambista: cada oficio lo acerca a nobleza y riqueza. La envidia urde una conjura y la Inquisición convierte el éxito en peligro, entre lealtad, peste y segregación.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados, tapa dura y 672 páginas definen esta presentación de Penguin Bolsillo fechada el 2025-11-20. Recoge en castellano la novela de Ildefonso Falcones que la editorial sitúa en narrativa contemporánea, novela histórica y religión y espiritualidad. Consta en Tapa dura, Kindle y Audiolibro, y su catálogo afín la coloca junto a Saga La Catedral del Mar (Best Seller | Ficción).",
+      "texto": "Edición especial en tapa dura con cantos pintados, 672 páginas, también en Kindle. Es objeto de colección para el fenómeno de novela histórica, frente a bolsillos de campaña.",
       "evidencias": [
         "titulo",
         "edicion",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "autores",
         "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Saga La Catedral del Mar (Best Seller | Ficción), este volumen presenta un solo título frente al conjunto de la saga. También se separa de En el amor y en la guerra (edición limitada) (La catedral del mar 3) (Campaña | Ahora por menos), presentado como tercera entrega.",
+      "texto": "Saga La Catedral del Mar continúa con herederos y tercera entrega en un solo estuche. El pintor de almas cambia siglo XIV por Barcelona de 1901, catedral por taller de cerámica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466390637",
-        "isbn-9788466394222"
+        "isbn-9788466393102"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "ff7f4ab321d35a72",
+  "encargo": 2,
+  "fuente_hash": "371b82d196ec87b0",
   "origen": "meta-web"
 }

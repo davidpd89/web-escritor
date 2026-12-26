@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Escuela del Circo 01 - ¿Qué está pasando aquí?, de Max Olivetti, está dirigido a niños y niñas desde los 6 años que empiezan a leer historias de misterio y humor. Sus 40 páginas, la letra de imprenta y las solapas acompañan una lectura infantil; el conflicto gira en torno a una amenaza contra el circo.",
+      "texto": "Para niños desde los 5 años que empiezan a leer solos, ¿Qué está pasando aquí? abre una colección de misterio circense. Los alumnos del Circo Poltroni reciben una amenaza de la Señora Enigma y deben averiguar quién pretende acabar con su escuela. Las solapas y la letra de imprenta acompañan una historia breve que combina humor, intriga y personajes infantiles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura incorpora solapas que permiten explorar elementos del libro mientras se avanza por la historia. La edición utiliza letra de imprenta y reserva un premio para el final, por lo que combina la lectura del relato con elementos de participación y descubrimiento.",
+      "texto": "Las solapas de ¿Qué está pasando aquí? permiten explorar el libro mientras se sigue la investigación sobre la Señora Enigma. La letra de imprenta acompaña las escenas de los alumnos del Circo Poltroni y facilita reconocer las palabras. Al terminar la historia se obtiene un premio, y la compra permite participar en un sorteo anual para una conexión del autor con la clase.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 40 páginas en un volumen físico con solapas, pensado para manipular durante la lectura. Es el formato disponible de esta edición de Editorial el Pirata, publicada en castellano, y permite conservar el libro como parte de la colección.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La Escuela del Circo 02 - El misterio de la señora Enigma, también de Max Olivetti, comparte el escenario circense y la continuidad de la colección. Este primer título plantea el conflicto alrededor de una amenaza contra el circo, mientras que el segundo lleva el misterio al personaje de la Señora Enigma.",
+      "modulo": "edad_y_formato",
+      "texto": "¿Qué está pasando aquí? ofrece 40 páginas de misterio con solapas para lectores a partir de 5 años. La letra de imprenta y las ilustraciones de Joan Subirana Queralt acompañan la investigación de los alumnos del Circo Poltroni. Su extensión permite alternar la lectura compartida con los primeros intentos de seguir una historia de forma autónoma.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Escuela del Circo 02 - El misterio de la señora Enigma continúa la colección iniciada con ¿Qué está pasando aquí? Ambas entregas utilizan solapas y comparten el entorno del Circo Poltroni. La primera presenta la amenaza contra la escuela y plantea las preguntas sobre su responsable, mientras la segunda retoma a la Señora Enigma como figura central del misterio.",
+      "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -48,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb3bd612db0620fe",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "95afb5beab6d361a",
+  "origen": "copilot-web"
 }

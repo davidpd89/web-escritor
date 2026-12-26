@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic de Osamu Tezuka que quieran empezar Oda a Kirihito por su primera entrega. El título lo identifica como el n.º 01, así que funciona como punto de entrada a la obra. No encaja con quien busque un tomo autoconclusivo o una lectura infantil.",
+      "texto": "Para lectores de seinen a partir de 14 años que empiezan Oda a Kirihito por el primer tomo. El doctor Kirihito Osanai viaja a Inugamisawa, en Shikoku, a investigar la enfermedad de Monmo.",
       "evidencias": [
+        "genero_amazon",
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura de Planeta Cómic. Sus 408 páginas piden una lectura tranquila en casa y el formato resiste mejor la relectura y la estantería. Es la opción para quien colecciona la Biblioteca Tezuka en tapa dura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, el contenido duro está en apetito por carne cruda, atrofia degenerativa y crecimiento capilar hasta adoptar aspecto de perro. El riesgo de contagio para Kirihito es elevado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El debate médico enfrenta virus frente a mal endémico tras un caso aislado en el hospital universitario M de Tokio. La investigación se desplaza a una aldea remota con casos quizá no documentados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Oda a Kirihito nº 02: 2 (Manga: Biblioteca Tezuka), este volumen abre la obra en el n.º 01, por lo que se lee antes. Comparte autor y colección con Bomba! Tezuka (Manga: Biblioteca Tezuka), pero aquí la lectura empieza una historia distinta dentro de la misma biblioteca.",
+      "texto": "Oda a Kirihito nº 02 cierra la bilogía con Kirihito ya contagiado y respuestas sobre Monmô. Bomba! Tezuka se anuncia como exploración de la mente humana, sin epidemia ni aldea de Inugamisawa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388102424",
-        "isbn-9791388100765"
+        "isbn-9791388100765",
+        "isbn-9791388102424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a1546f93d040d18",
+  "encargo": 2,
+  "fuente_hash": "8474ea2bda2d7721",
   "origen": "meta-web"
 }

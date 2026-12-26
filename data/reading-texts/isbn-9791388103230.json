@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siete años después de Emblem of Roto, Aros ha perdido hasta sus recuerdos y la magia ha desaparecido. Quien conoce esa etapa anterior entra aquí en una era de incertidumbre y nuevas amenazas.",
+      "texto": "Primero de dos, con 416 páginas, para lectores desde los 11 años que entran en una secuela siete años después. Aros ha perdido vida anterior y recuerdos justo cuando la magia desaparece del mundo.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 11 años, con pérdida, incertidumbre y equilibrio del mundo desmoronándose. No se describen escenas crudas; el peso está en preguntas sin respuesta y amenazas nuevas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "416 páginas de manga shōnen de acción y aventura sobre el equilibrio del mundo que se desmorona. El misterio de la desaparición de la magia se liga al destino de Aros y del reino.",
+      "texto": "La paz se vuelve incertidumbre porque antiguas certezas dejan de tener sentido sin magia. Aros viaja entre desafíos, encuentros y secretos, y el misterio puede ligarse a su destino y al futuro del reino.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest Emblem of Roto II nº 02: 2 (Manga Shonen) sigue a Aros con sus aliados en busca de respuestas sobre su pasado. Dragon Quest The Adventure of Dai nº 06/25: Los discípulos de Aván I: 6 (Manga Shonen) pertenece a otra línea de Dragon Quest, la de Dai.",
+      "texto": "Dragon Quest Emblem of Roto II nº 02 sigue a Aros con aliados buscando su pasado. Dragon Quest The Adventure of Dai nº 06/25 vuelve a discípulos de Aván; este arranca tras perder magia y memoria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388545146",
@@ -34,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7c6be05f272ed8f",
+  "encargo": 2,
+  "fuente_hash": "a630d6250a2198bd",
   "origen": "meta-web"
 }

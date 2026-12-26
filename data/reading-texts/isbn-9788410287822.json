@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias del futuro (Spirou & Fantasio) es una aventura gráfica juvenil vinculada a Spirou & Fantasio. Olivier Schwartz, Sophie Guerrive y Benjamin Abitan firman esta obra para lectores jóvenes interesados en seguir las aventuras de estos personajes mediante cómic.",
+      "texto": "A partir de 12 años, para lectores de Spirou & Fantasio que quieran los números 56 y 57 en un integral. Olivier Schwartz, Sophie Guerrive y Benjamin Abitan cuentan una sola historia bajo el agua, en la ciudad subterránea de Korallion.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Memorias del futuro (Spirou & Fantasio) se publica en tapa dura, con 128 páginas. Nuevo Nueve Editores presenta esta edición en castellano, identificada con el ISBN 9788410287822, correspondiente al volumen de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 12 años, con desaparición de los protagonistas y vida bajo el agua como punto de partida. El tono combina gran aventura con reflexión sobre nuestra sociedad, sin que consten escenas especialmente delicadas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Korallion ya apareció en Spirou y los Hombres Burbuja, de Franquin, y aquí sirve de puente con el pasado. La muerte de Spirou y Memorias del futuro forman un renacimiento de la serie cuando Dupuis Publishing se acerca a su centenario.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Lincoln, integral 1 (Novela Gráfica) comparte con Memorias del futuro (Spirou & Fantasio) la narración de aventuras mediante lenguaje gráfico. La obra de Olivier Jouvray se presenta como un integral identificado con el número 1, mientras la de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan pertenece a Spirou & Fantasio y tiene una orientación juvenil.",
+      "texto": "Casacas azules: Historias cortas reúne a 19 autores interpretando al sargento Chesterfield y al cabo Blutch por el álbum 60. Este integral, en cambio, sigue una única historia de Spirou y Fantasio en Korallion, mientras Flash Gordon. ¡Fuga del Planeta Muerte! parte de la destrucción de Mongo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410287617"
+        "isbn-9788410031319",
+        "isbn-9791388003868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e44533f1ac664361",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9eb5a62c977327c5",
+  "origen": "meta-web"
 }

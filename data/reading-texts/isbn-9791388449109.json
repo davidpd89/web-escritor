@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía y su relación con el arte. Su extensión de 100 páginas permite alternar sesiones breves de lectura con relecturas, frente a quienes buscan una novela de desarrollo argumental.",
+      "texto": "Interesa a lectores de poesía sobre memoria, exilio y deterioro de lo cercano. Diego Gómez Pickering entrelaza lo íntimo y lo público en 100 páginas de testimonio y pregunta. Identidad, pérdida y frontera dialogan con historia y memoria colectiva en tono reconocible.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ruinas visibles e invisibles del tiempo ordenan una meditación sobre conservar y perder. Identidad, frontera y desarraigo personal dialogan con historia y memoria colectiva. Cada poema funciona como búsqueda, no solo descripción.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar con facilidad sus 100 páginas durante la lectura. El soporte impreso también facilita el subrayado y la anotación de pasajes para futuras relecturas.",
+      "modulo": "lecturas_afines",
+      "texto": "37 compone una cartografía emocional con micropoema, prosa poética y canción. El estado que guardan las cosas medita deterioro, exilio y frontera en tono cercano. Haikus Encontrados hace poesía con tijeras, en procedimiento distinto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410484917",
+        "isbn-9791399166828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18244febb652e05f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "7823db4c8137df40",
+  "origen": "meta-web"
 }

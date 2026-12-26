@@ -4,54 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reuniendo a más de 100 autores/as en 64 capítulos, este volumen de investigación sociológica se dirige a lectores interesados en la evolución demográfica y cultural de los hogares en España. Resulta adecuado para quienes buscan análisis académicos y no una ficción, pese a que la ficha lo encuadre como novela.",
+      "texto": "El lector recomendado investiga sociología de la familia en España. Más de 100 autores firman 64 capítulos y tres epílogos en 676 páginas, impulsados por el Comité de Investigación de Sociología de la Familia de la FES.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda del Centro de Investigaciones Sociológicas, organizada en cinco bloques temáticos. Su rasgo es reunir investigación dispersa y maestros de la disciplina en epílogos, más que firmar una sola tesis de autor único.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cinco bloques articulan el estudio de la familia en el siglo XXI, arrancando con el cambio y la variedad de los hogares en España. El enfoque prioriza el examen histórico, demográfico y cultural frente al comentario impresionista.",
+      "texto": "El primer bloque analiza transformación y diversificación de modelos familiares, con evolución histórica, demográfica y cultural. El conjunto busca dar luz a tendencias, encrucijadas y retos para familias del siglo XXI.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a El cuidado fragmentado: Familias, espacios, desigualdades sociales y políticas públicas (Serie General Universitaria), de Varios autores, comparte la atención a las dinámicas familiares, pero aquí el corpus se apoya en 64 capítulos y un marco de sociología histórica más amplio. Se aparta de Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI, de Varios autores por centrarse en la estructura del hogar y no en la identidad territorial.",
+      "texto": "El cuidado fragmentado mira familias, espacios, desigualdades y políticas públicas desde cuidados ensamblados con dificultad. Este volumen amplía a modelos familiares en España en 64 capítulos y cinco bloques temáticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370201562",
         "isbn-9791387639327"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Centro de Investigaciones Sociologicas publica esta edición en tapa blanda con fecha del 2026-11-18. Su arquitectura editorial se articula en 64 capítulos repartidos en cinco bloques temáticos y tres epílogos.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "formato_edicion",
-        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "13c9e70bff120ef1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "c7640455054a8259",
+  "origen": "meta-web"
 }

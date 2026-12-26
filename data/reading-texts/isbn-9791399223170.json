@@ -1,36 +1,39 @@
 {
   "id": "isbn-9791399223170",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esther Cabrales titula Devocional un libro breve de poesía de 64 páginas en castellano. La palabra del título marca el tono devocional frente a un poemario sin esa indicación. Editorial Páramo lo incluye en poesía, con una extensión claramente corta.",
+      "texto": "Conviene a quien busca poesía breve y contenida sobre el deseo que no se posee; son 64 páginas de tono íntimo. Esther Cabrales trabaja la espera y el silencio sin convertir el poema en confidencia fácil.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura de rito y desgaste más que una narración amorosa con desenlace. Cada poema insiste en la huella que deja la ausencia en el cuerpo y en la memoria.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Páramo publica Devocional solo en tapa blanda, con ISBN 9791399223170. La edición en castellano tiene 64 páginas y fecha 2026-11-03. Tapa dura, Kindle y audiolibro no están entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Pensamientos estériles por interrogar el deseo, el cuerpo y lo difícil de nombrar, pero evita el tránsito hacia la violencia de crecer. Frente a Miro santos y veo bestias, prescinde de una arquitectura en cinco movimientos para centrarse en la insistencia.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "isbn13",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399291780",
+        "isbn-9788433951403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb96f48cd0bb1464",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2d0665adf203774c",
+  "origen": "gemini-web"
 }

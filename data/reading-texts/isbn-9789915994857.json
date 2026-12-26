@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Éxodo nombra la entrega inicial de El Vacío, firmada por Andrés Sarmiento y clasificada en ciencia ficción. Ediciones Glasgow la publica en castellano con 246 páginas y fecha editorial del 8 de diciembre de 2026.",
+      "texto": "Primer libro de Éxodo para lectores de ciencia ficción posapocalíptica y colonización. Andrés Sarmiento deja a Theo y Joanne reparando la última nave cuatro años después de la guerra.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "genero_amazon",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Protocolo Éxodo fracasa cuando la guerra destruye casi todas las naves. Terremotos, tormentas de polvo, escasez y tensiones internas amenazan la única salida de los supervivientes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez, comparte vecindad en el catálogo de ciencia ficción. La diferencia visible está en la autoría y en que El Vacío: Libro 1 (Éxodo) se presenta numerado como Libro 1.",
+      "texto": "Flash Gordon. ¡Fuga del Planeta Muerte! parte de Mongo destruido para salvar la Tierra. Amara Hayes es adorada en un futuro cercano, mientras Theo y Joanne intentan abandonar un planeta moribundo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388529177"
+        "isbn-9788409953585",
+        "isbn-9791388003868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28e6acc3662aaaec",
+  "encargo": 2,
+  "fuente_hash": "281984cad769f8de",
   "origen": "meta-web"
 }

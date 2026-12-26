@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Marín titula Cuando nos maten mañana: 230 una novela incluida en narrativa contemporánea y novela juvenil. La amenaza de muerte anunciada para mañana marca el conflicto desde el título.",
+      "texto": "Desde los 16 años, esta novela interesa a lectores de misterio histórico ambientado en los días previos a la Guerra Civil. Rafael Marín sitúa a El Amargo, un antiguo torero convertido en cobrador de deudas, en el Madrid de García Lorca y La Barraca. La búsqueda de una joven desaparecida conduce hasta el espectáculo de Celia Gámez, donde un asesinato esconde una pista decisiva.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 16 años, la novela presenta extorsiones, un asesinato y enfrentamientos entre fascistas y anarquistas. El Amargo trabaja cobrando deudas y protegiendo a quienes le pagan, en un Madrid próximo al estallido de la Guerra Civil. La violencia política y los ambientes criminales forman parte del conflicto, junto con la desaparición de una muchacha.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reino de Cordelia edita Cuando nos maten mañana: 230, de Rafael Marín, solo en tapa blanda. El libro tiene 264 páginas en castellano y lleva el 230 en el título. No aparece en Kindle ni en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "El Amargo abandona sus actividades como cobrador cuando un cirujano le pide encontrar a su hija. La investigación comienza en La Barraca, continúa entre artistas madrileños y desemboca en un asesinato relacionado con el cuerpo de baile de Celia Gámez. La novela utiliza una pesquisa criminal para recorrer la tensión social y cultural de los días anteriores a la Guerra Civil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conspiración en Londres, de Felipe Pigna, localiza su intriga en Londres ya desde el título. Cuando nos maten mañana: 230, de Rafael Marín, publicado por Reino de Cordelia en 264 páginas, pone el peso en el plazo de mañana y en la amenaza colectiva de que nos maten. Ambos anuncian peligro en clave histórica y de misterio, pero uno se ancla en una ciudad y el otro en una fecha inminente.",
+      "texto": "Ojos que no ven también sitúa un crimen en el contexto del comienzo de la Guerra Civil, aunque su investigación parte de una vidente asesinada en Buenos Aires. La librería del callejón comparte el Madrid marcado por el conflicto político, pero transcurre en 1940 y desarrolla una trama de espionaje. Cuando nos maten mañana retrocede a los días previos a la guerra y combina desaparición, teatro y asesinato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408329688"
+        "isbn-9791388019920",
+        "isbn-9788410943551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33e5b933f1b4db18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d40368132305762b",
+  "origen": "copilot-web"
 }

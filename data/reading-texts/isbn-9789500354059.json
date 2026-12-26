@@ -3,34 +3,32 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Una lectura de conjunto de la producción poética de Federico García Lorca es el objetivo de Poesía completa - Federico García Lorca. El volumen publicado por Editorial Losada reúne 837 páginas en castellano y responde al interés por consultar su poesía de manera integral.",
+      "modulo": "encaje_documentado",
+      "texto": "La perspectiva conmemorativa de la publicación invita a recuperar el legado poético de Federico García Lorca. Su planteamiento como recopilación completa favorece una lectura de conjunto, con la posibilidad de regresar a distintas composiciones y establecer relaciones entre ellas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poema del cante jondo: Edición con prólogo y notas permite concentrar la lectura de Federico García Lorca en un título poético concreto, acompañado de material explicativo. Mi primer libro de poemas (LITERATURA INFANTIL - Sopa de Libros) comparte el acercamiento a su poesía, pero incorpora textos de Juan Ramón Jiménez y Rafael Alberti para un público infantil.",
+      "texto": "Poema del cante jondo: Edición con prólogo y notas permite concentrar la atención en un poemario concreto mediante materiales explicativos. Poesía completa ofrece un recorrido de mayor amplitud, adecuado para situar las composiciones individuales dentro del conjunto de la producción lírica.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410903425",
-        "isbn-9788420777634"
+        "isbn-9788410903425"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: «la presentación editorial» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "ead71d8e794e6d75",
+  "encargo": 2,
+  "fuente_hash": "537206b3f5a4c5f1",
   "origen": "chatgpt-web"
 }

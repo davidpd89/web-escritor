@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los juegos de búsqueda visual de Zootrópolis. ¿Dónde están Judy y Nick? (¿Dónde está?), firmado por Disney, encajan con infancia sin edad mínima fijada que busque una propuesta breve de 48 páginas. A diferencia de una narración seguida, el planteamiento gira en torno a localizar a ambos personajes dentro de la clasificación infantil y de actividades de Libros Disney.",
+      "texto": "Niños desde los 5 años aficionados a buscar y encontrar rastrean a Judy Hopps y Nick Wilde. Catorce escenas ilustradas de Madrigueras y la metrópolis animal esconden personajes y objetos especiales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Cada escena se recorre con la vista hasta dar con Judy, Nick y los objetos escondidos. La colección ¿Dónde está? trabaja atención, concentración, percepción visual y agilidad mental en 14 ilustraciones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte dinámica de rastreo visual con Princesas. ¿Dónde están las Princesas? Jardines secretos (¿Dónde está?), de Disney, y con Toy Story. ¿Dónde están los juguetes? (¿Dónde está?), de Disney, al centrarse en localizar figuras en escena. Frente a esas propuestas, Zootrópolis. ¿Dónde están Judy y Nick? (¿Dónde está?) acota la búsqueda a la pareja protagonista de Zootrópolis en 48 páginas.",
+      "texto": "Toy Story. ¿Dónde están los juguetes? (¿Dónde está?) esconde a Woody y Buzz entre juguetes. Aquí la búsqueda se traslada a Zootrópolis, con Judy Hopps y Nick Wilde por Madrigueras y otras zonas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901202",
         "isbn-9791387901578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecb9a5552c8a827c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "48725fe10e251d32",
+  "origen": "meta-web"
 }

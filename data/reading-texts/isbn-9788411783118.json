@@ -1,32 +1,47 @@
 {
   "id": "isbn-9788411783118",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El relato autobiográfico de Michael Jackson se dirige a lectores interesados en el recorrido vital y artístico del cantante dentro de la colección Trayectos. Sus 360 páginas abordan la trayectoria desde una perspectiva personal, vinculada en el catálogo a la memoria y a las artes.",
+      "texto": "Michael Jackson cuenta su trayectoria musical en primera persona, desde los Jackson 5 hasta Bad. Estas memorias interesan a lectores que quieran conocer cómo entendía su trabajo artístico y qué influencias reconocía. El relato, escrito en 1988, aborda también la preparación de sus composiciones y coreografías, además de su evolución profesional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alba Editorial comercializa Moonwalk (Trayectos) exclusivamente en Tapa blanda, con 360 páginas en castellano. El catálogo no recoge alternativa en formato digital ni audiolibro para esta impresión registrada el 2026-10-28.",
+      "modulo": "esta_edicion",
+      "texto": "El nuevo prólogo de Berry Gordy, fundador de Motown, acompaña esta publicación de Moonwalk en Alba Editorial. El texto autobiográfico procede de 1988, cuando Michael Jackson aceptó escribir sus memorias por iniciativa de Jacqueline Kennedy Onassis. Esta presentación permite leer su testimonio original junto a una introducción posterior a la muerte del cantante.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los comienzos de Michael Jackson con los Jackson 5 y su evolución hasta los álbumes Off the Wall y Bad articulan el recorrido autobiográfico. El cantante explica cómo preparaba sus canciones y coreografías, cuáles eran sus preferencias musicales y qué influencias marcaron su trabajo. La narración conserva su perspectiva de 1988, cuando escribió estas memorias por iniciativa de Jacqueline Kennedy Onassis.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ramoncín: No apartes la vista de la carretera también se acerca a la trayectoria de un músico, pero Gabriel Abril utiliza el seguimiento de una gira como punto de partida. Moonwalk ofrece el relato autobiográfico de Michael Jackson y abarca desde sus comienzos hasta varios de sus álbumes principales. La diferencia está entre observar una carrera desde fuera y escuchar cómo la explica su protagonista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bce64c776c4add3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d695a19f2cdae48c",
+  "origen": "copilot-web"
 }

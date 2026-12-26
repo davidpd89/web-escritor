@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo esto te daré: Premio Planeta 2016 (Crimen y misterio), de Dolores Redondo, combina narrativa literaria con misterio criminal. Amazon lo sitúa específicamente en procedimientos policíacos y thriller violento, y el catálogo lo relaciona con Esperando al diluvio (Crimen y misterio), otra obra de la autora vinculada al mismo ámbito narrativo.",
+      "texto": "Interesa a lectores de misterio familiar ambientado en Galicia, con Manuel investigando la muerte de su marido Álvaro. En la Ribeira Sacra chocan los Muñiz de Dávila, un guardia civil jubilado y un sacerdote amigo de la infancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un accidente cerrado demasiado rápido convierte el duelo de Manuel en reconstrucción de una vida secreta que creía conocer. La lógica policial convive con creencias y costumbres arraigadas, mientras Nogueira y Lucas ayudan a cuestionar la impunidad familiar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los privilegios del ángel (Novela) permite comparar dos orientaciones de la narrativa de Dolores Redondo. Todo esto te daré: Premio Planeta 2016 (Crimen y misterio) aparece asociado a los procedimientos policíacos y al thriller violento; Los privilegios del ángel se clasifica en narrativa contemporánea relacionada con el duelo y la pérdida.",
+      "texto": "Esperando al diluvio pone el foco en un asesino en serie salvaje, frente al secreto de los Muñiz de Dávila y una muerte enmascarada. Las que no duermen NASH también desentierra secretos en los Valles Tranquilos, otro territorio cerrado a revelar verdades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423369515"
+        "isbn-9788423369492",
+        "isbn-9788423371273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f019d46c653b8a7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cb4a05e9f5cfdf20",
+  "origen": "meta-web"
 }

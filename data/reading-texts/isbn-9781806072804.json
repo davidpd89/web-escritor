@@ -4,53 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cascanueces (Libros pop-up) está dirigido al público infantil que disfruta de los cuentos clásicos con elementos fantásticos y desplegables. Su presentación en 10 páginas lo diferencia de las versiones extensas del relato y de los libros concebidos únicamente para la lectura de texto.",
+      "texto": "Entre los 3 y los 7 años, gustará a niños que disfrutan de los cuentos clásicos con escenarios mágicos. El viaje de Clara al País de los Dulces reúne personajes fantásticos y situaciones que despiertan la curiosidad por explorar las ilustraciones.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las escenas de Clara y el Príncipe Cascanueces adquieren profundidad mediante ilustraciones desplegables. La versión publicada por Ediciones Usborne cuenta con traducción de Margarita Kukhtina y una presentación en tapa dura que integra los mecanismos de papel en el relato.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro se utiliza pasando sus páginas y abriendo los elementos desplegables propios del formato pop-up. Sus 10 páginas permiten recorrerlo en sesiones breves, prestando atención tanto al relato clásico como a su presentación visual.",
+      "texto": "Cada escena invita a detener la narración para levantar solapas y observar los detalles que aparecen al abrirlas. La exploración de las distintas capas de papel convierte el seguimiento del cuento en una actividad compartida entre el pequeño lector y quien le lee la historia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "edicion"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Usborne se presenta como libro de cartón en tapa dura, con 10 páginas en castellano. Es un formato físico pensado para manipular las páginas y observar los desplegables, una experiencia distinta de la lectura de un texto convencional.",
+      "modulo": "edad_y_formato",
+      "texto": "El viaje de Clara y el Príncipe Cascanueces se desarrolla en 10 páginas con escenas desplegables y solapas. Recomendado entre los 3 y los 7 años, su gran formato facilita la observación de las ilustraciones y permite combinar la narración oral con la exploración visual.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acurrúcate a mi lado (Cuentos para peques) y El cascanueces (Libros pop-up) comparten la autoría de Rosie Dickins y su vinculación con la lectura infantil. El primero se presenta como cuento para pequeños, mientras que el segundo adapta un clásico fantástico mediante una edición desplegable de 10 páginas.",
+      "texto": "El componente visual y los personajes fantásticos emparentan este cuento con Hadas. Ambos permiten participar en la experiencia del libro mediante la manipulación de materiales, aunque Hadas propone decorar escenas con láminas metalizadas y El cascanueces utiliza elementos desplegables para narrar una historia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781836066385"
+        "isbn-9781806074891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "309d8d4707564356",
+  "encargo": 2,
+  "fuente_hash": "1fc6d525e000a176",
   "origen": "chatgpt-web"
 }

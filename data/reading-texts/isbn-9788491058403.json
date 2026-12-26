@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estuche encaja con lectores interesados en la narrativa romántica clásica y en reunir las obras de Emily Brontë y Charlotte Brontë. Su extensión de 1112 páginas resulta menos adecuada para quienes buscan una lectura breve o prefieren adquirir una sola novela.",
+      "texto": "Cumbres borrascosas y Jane Eyre reunidas interesan a lectores de clásicos románticos con conflictos morales y sociales. Emily Brontë desarrolla una relación marcada por la obsesión y la venganza entre Catherine y Heathcliff. Charlotte Brontë presenta a una institutriz que debe decidir entre su amor por Rochester y la defensa de su independencia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos relaciones amorosas sometidas a presiones diferentes articulan este estuche. En Cumbres borrascosas, Catherine y Heathcliff mantienen un vínculo destructivo en los páramos de Yorkshire. Jane Eyre enfrenta un secreto que amenaza su relación con Edward Rochester y debe decidir qué lugar ocupan sus sentimientos frente a su dignidad personal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Reúne Cumbres borrascosas y Jane Eyre en un estuche de Penguin Clásicos con cantos tintados. La presentación en tapa dura y las 1112 páginas del conjunto distinguen esta edición de los volúmenes individuales.",
+      "texto": "Los cantos tintados distinguen esta presentación conjunta de Cumbres borrascosas y Jane Eyre en tapa dura. Penguin Clásicos reúne las novelas de Emily Brontë y Charlotte Brontë en un estuche de 1112 páginas. La edición permite conservar ambos textos como conjunto, manteniendo sus historias independientes sobre pasión, identidad y normas sociales.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura con cantos tintados responde a un uso de colección, conservación o regalo. Las 1112 páginas corresponden al conjunto de las novelas, por lo que su adquisición permite reunir ambas obras en una misma edición.",
-      "evidencias": [
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres borrascosas (Penguin Clásicos) permite adquirir por separado la novela de Emily Brontë incluida en el estuche. La diferencia principal es que el conjunto incorpora también Jane Eyre, de Charlotte Brontë, y presenta las obras con cantos tintados.",
+      "texto": "Cumbres borrascosas ofrece por separado la historia de Catherine y Heathcliff, centrada en una relación obsesiva y sus consecuencias. El estuche Hermanas Brontë incorpora además Jane Eyre, donde el conflicto amoroso se relaciona con la independencia y las decisiones de su protagonista. La lectura conjunta permite comparar dos formas de representar la pasión y las restricciones sociales.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370311360",
-        "isbn-9788491057819",
-        "isbn-9788491056645",
-        "isbn-9788466391139",
-        "isbn-9788491055280"
+        "isbn-9788466246217",
+        "isbn-9788419688132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "440de033031f17cb",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b5510c3bc046c098",
+  "origen": "copilot-web"
 }

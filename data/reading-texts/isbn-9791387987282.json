@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Castillo del Corazón: 7 (¡Preparados, listos...ya!) lleva las firmas de Annemarie van den Brink y Marja Baseler. El título lo identifica como el n.º 7, la editorial lo incluye en infantil y su extensión es de 48 páginas.",
+      "texto": "Entre los 5 y los 12 años, interesa a niños curiosos por saber cómo funciona su corazón y por qué cambia su latido. La visita al Castillo del Corazón convierte las preguntas sobre la circulación sanguínea y las sensaciones físicas en una exploración guiada por personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hércules lo saca en tapa dura con 48 páginas en castellano. No constan Kindle ni audiolibro entre los formatos disponibles de El Castillo del Corazón: 7 (¡Preparados, listos...ya!).",
+      "modulo": "edad_y_formato",
+      "texto": "El recorrido de Mila y Amor cuenta con ilustraciones de Tjarko van der Pol y se desarrolla en 48 páginas de gran formato. Su extensión permite plantear una lectura compartida con los pequeños y detenerse en las preguntas sobre los cuidados necesarios para mantener el corazón sano.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
-        "idioma",
+        "medidas_y_peso",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende ciencia con Mon. El cuerpo humano comparte el propósito de acercar la anatomía a los niños mediante personajes que acompañan el aprendizaje. El Castillo del Corazón concentra las explicaciones en un órgano concreto, sus funciones, el movimiento de la sangre y su relación con las emociones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "944ced361b62886d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7ae5c4ec0bd62d54",
+  "origen": "chatgpt-web"
 }

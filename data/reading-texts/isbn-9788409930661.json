@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La inspectora Zepter protagoniza una historia fechada en 1963 y vinculada a los últimos días de Hitler, según el título de F.R. Itoiz. Mezcla investigación e historia en 244 páginas.",
+      "texto": "Apto para seguidores de intrigas históricas que mezclan expedientes de la Segunda Guerra Mundial con pesquisas actuales. F.R. Itoiz desarrolla en 244 páginas el caso de la inspectora Nathalie Zepter en Polonia.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fernando Román Itoiz edita 244 páginas en tapa blanda, con alternativa en Kindle. Ambos formatos corresponden a La inspectora Zepter. 1963: Los últimos días de Hitler.",
+      "modulo": "encaje_documentado",
+      "texto": "Un hallazgo en una fábrica antigua desencadena un rastreo entre 2025 y los últimos días del conflicto bélico. El motor narrativo se apoya en rutas clandestinas, encubrimientos y la hipótesis de una huida.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin el pulso cortesano de Los diarios de la boticaria (la novela original) 3, este thriller apuesta por servicios secretos, archivos europeos y enigmas heredados. Mantiene el atractivo del misterio prolongado, pero cambia el escenario por la conspiración bélica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388347016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b00362bcc1679989",
-  "origen": "meta-web"
+  "fuente_hash": "fc991f30b5da3082",
+  "origen": "gemini-web"
 }

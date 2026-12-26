@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público juvenil que disfruta de las aventuras fantásticas narradas en viñetas. El título lo identifica como el n.º 19, una característica relevante para quienes siguen la colección y menos adecuada para quienes buscan iniciarse en ella.",
+      "texto": "Tomo 19 de 21, a partir de 16 años, para seguidores de Servamp ante batalla inminente contra Tsubaki. Tanaka Strike incendia mansión Arisuin en Tokio, Mikuni se enfrenta a Tsurugi al acecho y Envidia entra en fase turbulenta.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, heridos multiplicados y demonio de Ildio devorando a Niccolo marcan dureza. Combate encarnizado contra Jeje y conspiración de Envidia no suavizan terror.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas de esta edición en tapa blanda permiten incorporar el volumen a una colección física sin recurrir a una encuadernación rígida. Es un formato que facilita transportar el cómic y leerlo fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Niccolo, Misono y Lawless intentan frustrar complot de Mikuni mientras mansión arde. Batalla contra Tsubaki ya inminente convierte cada frente en cuenta atrás.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Servamp 18 y Servamp núm. 20 son volúmenes de la misma colección firmados por Tanaka Strike. Comparten autoría con Servamp núm. 19, pero sus respectivas numeraciones identifican entregas distintas y permiten establecer su orden de lectura.",
+      "texto": "Servamp 18 entra en mundo mental de Kuro desde Londres y mira recuerdos vampíricos. Servamp núm. 20 alza batalla final bajo luna roja y reencarnación del conde; este 19 se queda en mansión Arisuin, Tsurugi y demonio devorador.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abf6bd9617703501",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6137644dc5c5906b",
+  "origen": "meta-web"
 }

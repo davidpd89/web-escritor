@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción en novela gráfica y con quienes conocen a Ray Bradbury por su narrativa. Quien busque solo texto en prosa encontrará aquí una versión gráfica de 160 páginas.",
+      "texto": "Los lectores juveniles desde los 12 años interesados en distopías sobre censura tienen aquí una adaptación gráfica de Ray Bradbury. Tim Hamilton convierte el conflicto de Fahrenheit 451 en una narración mediante viñetas. La prohibición de leer y la imposición de una felicidad colectiva permiten reflexionar sobre la libertad intelectual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 160 páginas de la novela gráfica de Ray Bradbury quedan protegidas para releer viñetas y colocarla en la estantería. En Kindle se lleva en el móvil o en un lector electrónico, con las páginas reducidas a esa pantalla. El papel encaja mejor si se quiere apreciar cada página completa sin ampliar.",
+      "modulo": "encaje_documentado",
+      "texto": "Montag pertenece a un cuerpo de bomberos encargado de destruir libros en una sociedad que considera peligrosa la lectura. Tim Hamilton traslada esa inversión de las funciones habituales a una narración visual. La historia utiliza la obligación de ser feliz y la prohibición del pensamiento independiente para construir su crítica del control social.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell comparte el formato gráfico y cambia de autor de referencia. Otras crónicas marcianas, de Ray Bradbury, mantiene la autoría pero no anuncia novela gráfica en el título.",
+      "texto": "Otras crónicas marcianas comparte la ciencia ficción de Ray Bradbury, pero reúne relatos sobre Marte en lugar de desarrollar una distopía sobre la censura. Fahrenheit 451, en la adaptación de Víctor Santos, también utiliza el lenguaje de la novela gráfica, aunque ofrece otra interpretación visual de la misma historia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399205572",
-        "isbn-9788411615327"
+        "isbn-9788411404273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de326146d5b3bd06",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "97ff54c3dc7389b5",
+  "origen": "copilot-web"
 }

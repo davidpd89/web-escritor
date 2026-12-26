@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Homer aparece como autor de La Odisea en la edición de Pages Planet Publishing, fechada el 2024-08-20. El volumen en castellano suma 386 páginas. Esa presentación concreta se distingue de estuches o ediciones portátiles que aparecen entre sus libros afines.",
+      "texto": "Quien se acerque por primera vez a Ulises tiene un regreso a Ítaca contado entre cíclopes, sirenas y Circe. Heroísmo, astucia, lealtad y anhelo de hogar ordenan una epopeya de 386 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Troya caída marca el inicio de un retorno lleno de desafíos sobrenaturales y humanos. Cada peripeacia pone a prueba la astucia de Ulises antes de llegar a su hogar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ODISEA Liberada (edición portátil) se anuncia como edición portátil y atribuye la obra a Homero. Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne Ilíada y Odisea en un estuche, frente a este volumen solo de La Odisea.",
+      "texto": "Odisea (13/20) ofrece versión en prosa de Carlos García Gual, con más énfasis en la fragilidad del héroe. Pack Homero añade la Ilíada en bolsillo, si se busca el conjunto homérico y no solo Ulises.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410323995",
-        "isbn-9788408322610"
+        "isbn-9788491058144",
+        "isbn-9791370092795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4906d2a9bb23f3c0",
+  "encargo": 2,
+  "fuente_hash": "d1f1b77a946ee0e6",
   "origen": "meta-web"
 }

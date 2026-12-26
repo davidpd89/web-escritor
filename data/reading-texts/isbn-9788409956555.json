@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción interesados en las posibilidades de una realidad alternativa, con la evolución y el conflicto como motivos anunciados en el título. Sus 400 páginas responden a la búsqueda de una lectura de recorrido amplio, frente a quienes prefieren relatos breves o aproximaciones históricas de no ficción.",
+      "texto": "Adultos atraídos por el cruce de engranajes victorianos y alteración biológica. En 400 páginas, Nacho B. Martín sitúa en 1879 a Emily Scott Watson y Tesia Marguerita Komorowski frente al dilema de militarizar sus hallazgos.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de UCRONÍA: Evolución y conflicto contiene 400 páginas en castellano y permite abordar la obra mediante sesiones prolongadas de lectura en papel. El formato Kindle evita transportar ese volumen físico y permite ajustar la letra o retomar la lectura desde distintos dispositivos compatibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Una ucronía centrada en el laboratorio y en el choque entre dos bloques europeos donde la tensión militar amenaza con arrastrar a todos. El conflicto gira en torno a la lealtad científica y la libertad personal.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con Artemisa, la especulación no se apoya en una colonia lunar ni en el humor de supervivencia rápida. Comparte el gusto por los sistemas técnicos, pero ancla la intriga en el siglo XIX y en la intimidad de dos investigadoras.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388147470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b88e60a7bee08250",
-  "origen": "chatgpt-web"
+  "fuente_hash": "556f382e49b5f0ce",
+  "origen": "gemini-web"
 }

@@ -1,42 +1,48 @@
 {
   "id": "isbn-9791387745660",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía de Jaime Siles en libros breves y prefiere avanzar poema a poema, con pausas, en lugar de consumirlo como una novela. Himnos tardíos: 1320 tiene 100 páginas, así que permite una primera lectura completa y relecturas parciales sin compromiso largo. No encaja con quien busca personajes, trama continuada o explicaciones en prosa sobre cada texto.",
+      "texto": "Himnos tardíos interesa a lectores de poesía que busquen una reflexión sobre la pérdida y la dificultad de existir. Jaime Siles combina una expresión más clara con preguntas sobre el lenguaje y la identidad. El poemario desarrolla una voz elegíaca que convierte el dolor en materia de análisis y marca un cambio dentro de su trayectoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Visor Libros es en tapa blanda, práctica para llevar Himnos tardíos: 1320 encima y abrirlo en lecturas cortas. Con 100 páginas, el volumen queda ligero y la cubierta flexible ayuda a marcar páginas o volver a un poema concreto. Si se busca un objeto rígido para regalo o conservación, este acabado es más funcional que ceremonial.",
+      "modulo": "encaje_documentado",
+      "texto": "La experiencia de perder y despedirse organiza Himnos tardíos alrededor de una conciencia que examina su propia existencia. Jaime Siles utiliza la poesía para explorar el sufrimiento y los límites del lenguaje. La combinación de elegía y reflexión sobre la escritura permite leer los poemas como una investigación del yo ante su fragilidad.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Himnos tardíos se publica en Visor Libros como un volumen de 100 páginas en tapa blanda. El poemario obtuvo el I Premio Internacional de Poesía Generación del 27. La edición reúne esta etapa de Jaime Siles, caracterizada por un cambio hacia una expresión elegíaca y una reflexión más directa sobre la existencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más útil es Colvmnae: 1319, de Jaime Siles, porque comparte autoría y numeración cercana, 1319 frente a 1320. Eso permite leer ambos como piezas próximas dentro de una misma trayectoria poética y decidir si interesa seguir al autor en serie. Se diferencian por el título y por el planteamiento que anuncia cada uno, himnos tardíos en este caso.",
+      "texto": "Me he fumado la vida y Himnos tardíos reúnen poesía vinculada a la experiencia personal y a la renovación del lenguaje. La antología de Ángel Guinda permite recorrer una trayectoria lírica amplia; Himnos tardíos concentra una etapa de Jaime Siles marcada por la pérdida y la reflexión existencial. El segundo concede especial importancia a la relación entre dolor y escritura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387745493"
+        "isbn-9791387745356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e30064d9be573557",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ecfdbbe6041dca2d",
+  "origen": "copilot-web"
 }

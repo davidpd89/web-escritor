@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los restos del naufragio: 12 (SEISDOBLE), de Nieves Abarca, pertenece al ámbito del misterio y la narrativa juvenil según su descripción editorial. El título lo identifica con el número 12 de SEISDOBLE, una referencia relevante para quienes siguen los libros de esta colección.",
+      "texto": "Interesa a seguidores de la detective Sonia Ruiz y de misterios con arte robado. Llega a Coruña en su Mini para cuidar un pastor alemán mientras Olga juega al bridge en Zaragoza. Pulpo, albariño y pimientos de Padrón quedan interrumpidos por un Lugrís desaparecido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Menoscuarto Ediciones presenta Los restos del naufragio: 12 (SEISDOBLE) en tapa blanda y con una extensión de 176 páginas. Esta edición en castellano, publicada el 26 de octubre de 2026, reúne la obra de Nieves Abarca en un volumen de la colección SEISDOBLE.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "14 años sitúa una investigación con agresión a Ramón de Barbeitos y un cadáver flotando en el puerto. Activistas climáticos irrumpen en el Kiosco Alfonso y una tormenta deja el edificio a oscuras. Secretos, falsas pistas e intereses ocultos sostienen el tono turbio.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un Lugrís imposible de vender, propiedad familiar de Ramón de Barbeitos, desaparece durante una exposición sobre Picasso y las vanguardias. Sonia Ruiz debe recuperarlo con el pastor alemán como compañero inesperado de pesquisas. La pregunta es quién robaría una obra así y qué secretos esconde.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El coleccionista: 11 (SeisDoble), de Rafa Melero Rojo, y Los restos del naufragio: 12 (SEISDOBLE), de Nieves Abarca, comparten colección y aparecen identificados con números consecutivos. El primero lleva el número 11 y el segundo el 12; son obras de autores distintos, por lo que esa numeración permite situarlas dentro de SeisDoble sin atribuirles una continuidad argumental.",
+      "texto": "El coleccionista trae también de vuelta a la detective Sonia Ruiz en la misma colección. Un cadáver en la librería esconde el cuerpo entre estanterías de misterio, lejos del puerto coruñés.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419964410"
+        "isbn-9788419964410",
+        "isbn-9791387788315"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12da96aa5c31120d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5f22c755d5e9d300",
+  "origen": "meta-web"
 }

@@ -4,28 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dani y Evan y un secreto de dinosaurios abren la serie; el título lo identifica como el n.º 1. Con 144 páginas, no es lectura para quien busque una novela adulta ni para niños que aún no leen solos textos largos.",
+      "texto": "El inicio de Las aventuras de Dani y Evan está pensado para lectores infantiles aficionados a las criaturas prehistóricas. Una excavación junto al profesor Bizcoché introduce un escenario poblado por dinosaurios, donde la exploración se convierte en una aventura con dificultades para regresar a casa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las aventuras de Dani y Evan. El secreto de los dinosaurios tiene 144 páginas en Tapa dura de Editorial Planeta, cubierta que resiste mochila, suelo y aperturas repetidas de un lector infantil. Solo figura ese formato, cómodo para regalar, dejar en la estantería y que el niño lo coja solo sin doblar la portada ni arrugar las esquinas en cada relectura.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Dani y Evan 16. Fuga de dinosaurios (Jóvenes influencers) continúa con los mismos protagonistas y dinosaurios. Este volumen es el que el título marca como n.º 1, el punto de entrada a la serie.",
+      "texto": "Las aventuras de Dani y Evan 16. Fuga de dinosaurios recupera el contacto de los protagonistas con criaturas prehistóricas desde una situación diferente. En El secreto de los dinosaurios descubren un santuario desconocido, mientras la aventura posterior gira alrededor de tres animales que escapan al exterior.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408326304"
@@ -34,6 +26,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57c23e55180e7a21",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "da7a6f0512596122",
+  "origen": "chatgpt-web"
 }

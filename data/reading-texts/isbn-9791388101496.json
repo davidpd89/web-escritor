@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Spawn: Sam y Twitch nº 01: 1 (Superhéroes) de Todd McFarlane, Jon Goff y Szymon Kudranski que buscan misterio y thriller en cómic y novela gráfica de superhéroes; el título lo identifica como el n.º 01. No encaja si no lee historias de detectives en universo Spawn ni cómic de superhéroes.",
+      "texto": "Los aficionados al cómic policíaco encontrarán una nueva serie protagonizada por los detectives del universo Spawn. La investigación de varios asesinatos combina la búsqueda de conexiones entre las víctimas con el deterioro de la confianza entre los dos protagonistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 216 páginas en edición de Planeta Cómic. La tapa dura de 216 páginas protege mejor el dibujo y aguanta el uso como primer tomo de serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 14 años, este cómic contiene situaciones de violencia criminal y peligro personal. La presencia de un asesino en serie, las sucesivas muertes y la persecución de los investigadores pueden resultar inquietantes para lectores sensibles a estas situaciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una petición de ayuda del detective Jim Tressel desencadena una investigación que termina amenazando a los propios policías. El suspense nace tanto de la aparición de nuevas víctimas como de las dudas profesionales de Twitch y su creciente distanciamiento de Sam.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El tomo reúne los números 1 a 8 de Sam and Twitch: Case Files en 216 páginas y encuadernación de tapa dura. Incluye los guiones desarrollados por Todd McFarlane junto a Jon Goff, dibujos de Szymon Kudranski y material complementario con una galería de portadas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo y autor principal con Spawn: Dominio Infernal: 1 (Superhéroes) y Spawn Gunslinger nº 07: 7 (Superhéroes), ambos de Todd McFarlane, por lo que mantiene el personaje y el tono. Frente a Spawn: Medieval Spawn: 1 (Superhéroes), que traslada a Spawn a otro tiempo, este nº 01 se centra en Sam y Twitch como investigación.",
+      "texto": "Spawn Enemigo del estado y Spawn: Sam y Twitch permiten explorar personajes del mismo universo desde perspectivas diferentes. El primero ofrece una entrega independiente centrada en el antihéroe, mientras el segundo desplaza el protagonismo hacia una pareja de detectives y sus investigaciones criminales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387919429",
-        "isbn-9791387780524",
-        "isbn-9791388100673"
+        "isbn-9788491464549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d873e0ee41122774",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5c8df976e4c352e5",
+  "origen": "chatgpt-web"
 }

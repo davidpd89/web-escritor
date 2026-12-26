@@ -4,33 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Molino publica esta Odisea de Homero en 456 páginas, como edición coleccionista. La editorial la incluye también en novela juvenil.",
+      "texto": "Quien lee desde los 12 años clásicos ilustrados tiene aquí la Odisea coleccionista de Molino. Ulises vuelve a Ítaca entre dioses, criaturas y mares, con ilustraciones de John Flaxman.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El retorno de Ulises incluye dioses caprichosos, criaturas imposibles y peligro constante en el mar. Para lectores jóvenes, el ensayo de W. E. Gladstone ayuda a situar valores del mundo heroico griego.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La epopeya combina aventura de regreso y formación del imaginario heroico occidental. El complemento ensayístico desplaza parte de la lectura hacia carácter, civilización y raíces del estoicismo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La edición coleccionista en tapa dura incluye ilustraciones de John Flaxman y ensayo de W. E. Gladstone. Traducción de Juan Rabasseda Gascón y Teófilo de Lozoya en 456 páginas de gran formato.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Odisea (13/20) ofrece la Odisea de Homero sin el carácter coleccionista de esta edición de Molino. Estuche Ilíada & Odisea. Edición limitada con cantos decorados añade la Ilíada en un estuche.",
+      "texto": "Pack Homero junta Ilíada y Odisea en bolsillo conmemorativo, pensado para tener ambos poemas fundacionales en formato manejable. Esta Odisea coleccionista, desde los 12 años y en tapa dura, apuesta por ilustraciones de John Flaxman, ensayo de W. E. Gladstone y traducción de Juan Rabasseda Gascón y Teófilo de Lozoya.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9791370092795",
-        "isbn-9788408322610"
+        "isbn-9788491058144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8054bc066be27cc0",
+  "encargo": 2,
+  "fuente_hash": "224e56336d123046",
   "origen": "meta-web"
 }

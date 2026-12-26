@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos aficionados al manga de fantasía y a las historias publicadas por entregas. El título lo identifica como el n.º 8, por lo que resulta menos adecuado para quienes buscan iniciarse en una serie o prefieren la narrativa exclusivamente textual.",
+      "texto": "Para lectores de Dead Mount Death Play que llegan al octavo tomo entre dos mundos paralelos. Polka recibe a Civil, visitante envuelto en aura potente que lidera a los Hijos bastardos de Sabaramond. Su presencia revive recuerdos de muertes y locura.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Distrito Manga permite incorporar este volumen a una colección física. Sus 232 páginas ofrecen una extensión manejable para transportarlo y leerlo fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La marca editorial es 16 años, en seinen y terror. Muertes, locura y maldad inocente se anuncian sin suavizar. El payaso baila frenético mientras el Solitario revela al Insecto.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reencarnación y fantasía oscura se conectan otra vez en Shinjuku. Civil trae el otro mundo a la puerta de Polka y reactiva su pasado. Cada pieza, payaso, Solitario e Insecto, vuelve a encajar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dead Mount Death Play 9 (Seinen) comparte autores y universo narrativo con este volumen de manga fantástico. Sus títulos identifican entregas consecutivas de la misma serie, por lo que la diferencia reside en el orden de lectura.",
+      "texto": "Dead Mount Death Play 9 (Seinen) convierte Polka contra Civil en guerra sobre Shinjuku. Este octavo prepara ese choque con la llegada de Civil y la identidad del Insecto. Uno siembra; el siguiente detona.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37888dcaf44d7dde",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5f5feb76e08a0f59",
+  "origen": "meta-web"
 }

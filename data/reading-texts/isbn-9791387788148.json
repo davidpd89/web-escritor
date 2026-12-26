@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario (HISTORIAS INOLVIDABLES) presenta a Anne Frank dentro de esa colección de Newton Compton Editores. Quien quiere el diario sin el añadido de cuentos de otros volúmenes tiene aquí esa presentación concreta.",
+      "texto": "Lectores adultos que buscan el diario en 384 páginas tienen aquí el encierro de Anne, de trece años, en Ámsterdam. Vivió con otra familia judía soportando hambre, aburrimiento, tensión y miedo constante a ser descubiertos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Newton Compton Editores ofrece tapa blanda y Kindle para Diario (HISTORIAS INOLVIDABLES). La edición impresa suma 384 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Fortaleza y vulnerabilidad se alternan en reflexiones introspectivas y pasajes con humor hasta la detención de la familia. Otto fue el único superviviente tras los campos, y la esperanza de Anne se mantiene pese a parecer inalcanzable.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diarios de la casa de atrás / Cuentos: Cuentos / Stories (Contemporánea | Narrativa) añade cuentos al diario, a diferencia de Diario (HISTORIAS INOLVIDABLES). Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa) se anuncia como edición escolar.",
+      "texto": "Diarios de la casa de atrás reproduce los diarios tal como quedaron en el cuaderno y añade cuentos escritos entonces. El diario de Anne Frank en novela gráfica traslada el testimonio a adaptación gráfica, no a texto íntegro.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466378567",
-        "isbn-9788466380713"
+        "isbn-9788466378895",
+        "isbn-9788466358460",
+        "isbn-9788410206984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6d3823ceab44916",
+  "encargo": 2,
+  "fuente_hash": "f827b01efd6d756a",
   "origen": "meta-web"
 }

@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jason, rana robot, guía a lectores infantiles entre fósiles para conocer al Tyrannosaurus rex. El recorrido toca su alimentación, su entorno en el Cretácico tardío y cómo la tecnología ayuda a estudiar restos fósiles.",
+      "texto": "Niñas y niños de 6 a 12 años fascinados por dinosaurios acompañarán a Jason, rana robot con IA, a yacimientos fósiles. Aprenden cómo era el Tyrannosaurus rex, qué comía y cómo sobrevivía en el Cretácico tardío.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y seis páginas en tapa dura o blanda sirven de 6 a 12 años con definiciones, datos curiosos y preguntas. Hábitat, comportamiento y ciclo de vida se cierran con actividad interactiva sobre fósiles y tecnología.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Jason y el Tyrannosaurus rex se ofrecen en tapa dura y en tapa blanda de E-robotic Press, las dos opciones impresas disponibles. El libro de Dr M K Pour y O K Pour suma 36 páginas en castellano, con ISBN 9798905941535.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares lleva al mismo robot a los osos polares. Aquí el aprendizaje gira sobre hábitats, comportamiento y ciclo de vida del Tyrannosaurus rex.",
+      "texto": "El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares observa animales vivos y hielo marino. Con el Tyrannosaurus rex Jason estudia fósiles, entorno del Cretácico tardío y cómo la tecnología ayuda a científicos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9798905941399"
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6a633c036efc701",
+  "encargo": 2,
+  "fuente_hash": "ca0698a9cd6bf1e5",
   "origen": "meta-web"
 }

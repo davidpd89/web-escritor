@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía que disfrutan de los enfrentamientos entre fuerzas sobrenaturales y los misterios sobre la identidad de los protagonistas. Al cerrar una saga, encaja menos con quienes buscan una historia independiente o quieren iniciarse en este universo narrativo.",
+      "texto": "Conviene a lectores de 11 a 18 años que llegan al séptimo y último volumen, de 608 páginas. Arturo Adragón lidera Ejército Negro con aliados en batalla épica por destino de Arquimia.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Lucha épica contra fuerzas de la oscuridad y revelaciones sobre pasado marcan contenido delicado entre 11 y 18 años. Sus 608 páginas y condición de desenlace piden conocer entregas anteriores de la saga.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía juvenil que combina un conflicto bélico con la búsqueda de respuestas personales. La acción alterna entre Arquimia y el mundo real, donde las revelaciones sobre la Fundación afectan a la identidad de Arturo Adragón. Este volumen cierra la saga.",
+      "texto": "Desenlace cruza guerra contra fuerzas de la oscuridad en Arquimia con secretos de la Fundación en mundo real. Revelaciones sobre pasado e identidad de Arturo pueden cambiar todo lo que creía saber de sí mismo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 608 páginas, una extensión que permite distribuir la lectura en varias sesiones. El ejemplar físico también puede incorporarse a una colección de los volúmenes anteriores de la saga.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con El ejército negro 2: 2. Alexia, del mismo Santiago García-Clairac y perteneciente a la misma saga de fantasía. Mientras aquel título identifica una entrega anterior, este volumen concentra la resolución del conflicto de Arquimia y las incógnitas sobre el protagonista.",
+      "texto": "El ejército negro 2: 2. Alexia mantiene sueños desconcertantes y amenaza onírica creciente, todavía sin desenlace. Allí Fundación Adragón corre peligro y traiciones pueden quebrar ánimo de Arturo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399072839"
@@ -44,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "121f948747f934a9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "027e9c700179667c",
+  "origen": "meta-web"
 }

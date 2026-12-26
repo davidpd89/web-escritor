@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ensayo de Rafael Núñez Huesca sobre historia y actualidad política, con 296 páginas. La nación sin autoestima: 7 (Sapientia Cordis) encaja con lectores interesados en el debate sobre la identidad colectiva y su trayectoria.",
+      "texto": "El debate sobre la percepción que los españoles tienen de su propio país interesará a lectores de ensayo político e identitario. Rafael Núñez Huesca relaciona el desconocimiento de la historia nacional con el deterioro de la autoestima colectiva y propone recuperar el sentimiento de pertenencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De 296 páginas en tapa blanda es la única edición registrada para La nación sin autoestima: 7 (Sapientia Cordis), sin alternativa en e-book ni audiolibro. CEU Ediciones publica este ejemplar en castellano, identificado como el número 7 de Sapientia Cordis, con fecha 2026-10-28. La ficha recoge una encuadernación de tapa blanda bajo el ISBN 9791387860745.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La endofobia constituye el concepto alrededor del cual se desarrolla la interpretación del autor sobre los problemas españoles. Su argumentación vincula acontecimientos como la pérdida de la América hispana y el Desastre del 98 con una propuesta de reconciliación basada en el conocimiento y la estima del país.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patria digna aborda también la cuestión de qué elementos definen una nación, poniendo el acento en una concepción del país que trasciende a sus élites. La nación sin autoestima desarrolla una tesis distinta, centrada en el rechazo de la propia identidad nacional y sus posibles consecuencias colectivas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388147968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4f1ed446cb4db09",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "48340c0e9fefb03b",
+  "origen": "chatgpt-web"
 }

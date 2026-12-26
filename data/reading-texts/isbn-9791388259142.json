@@ -4,39 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una biblioteca de Nueva York abre a medianoche para invitados que contemplan libros valiosos y uno muere en las zonas prohibidas. Quien busca thriller de grupo atrapado, mentiras y culpable entre los presentes tiene ese encierro en La biblioteca de los crímenes (THRILLER).",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Desapariciones misteriosas y accidentes inexplicables marcan los pasillos antes de la visita exclusiva. Tras la muerte brutal de un invitado, el resto debe descubrir al culpable antes de otro ataque.",
+      "texto": "Aficionados al misterio de grupo cerrado tienen una biblioteca neoyorquina abierta a medianoche. Unos invitados recorren zonas prohibidas para ver libros valiosos y uno muere brutalmente antes de poder salir.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La biblioteca de los crímenes (THRILLER), de Ande Pliego, llega en tapa dura de Newton Compton Editores con 416 páginas en castellano y también en Kindle, fechada el 2026-11-16. La visita a medianoche a la biblioteca de Nueva York, con un invitado muerto en zonas prohibidas, puede leerse en volumen rígido o pantalla. Los formatos disponibles son tapa dura y Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Las desapariciones y accidentes previos convierten el edificio en parte de la amenaza. Atrapados entre mentiras, los invitados deben identificar al culpable antes de otro ataque, sin escapatoria posible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) sitúa una broma a Gerry Wade en Chimneys, mansión de la campiña inglesa. Ande Pliego traslada el grupo cerrado a una biblioteca de Nueva York abierta a medianoche.",
+      "texto": "El misterio de las siete esferas reúne a amigos en Chimneys, una mansión de la campiña inglesa, en torno a una broma a Gerry Wade. Aquí el encierro es una biblioteca de Nueva York y el peligro empieza con una muerte durante la visita.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -46,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44579ea17bcdab33",
+  "encargo": 2,
+  "fuente_hash": "6cfabdb2c58fafcb",
   "origen": "meta-web"
 }

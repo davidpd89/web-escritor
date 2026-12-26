@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Helena Glory llega a la fábrica de Rossum’s Universal Robots con intención de liberar a unos robots que no se divierten, no aspiran a nada y salen baratísimos. Karel Capek plantea en clave teatral, entre humor y tragedia, qué haría la humanidad sin necesidad de trabajar.",
+      "texto": "Conviene a lectores de teatro filosófico interesados en el origen literario del robot. Publicada en 1920 por Karel Capek, esta tragedia de 136 páginas sitúa el debate en una fábrica de trabajadores artificiales.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Publicada en 1920, legó al mundo la palabra «robot» y se clasifica en Teatro > Géneros teatrales > Tragedia. Los robots de Rossum no necesitan divertirse, carecen de aspiraciones y salen baratísimos.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "José Luis Amores Baena traduce de nuevo el texto y recupera escenas omitidas en versiones españolas muy difundidas. La cubierta retoma el motivo checo de 1920 y el volumen tiene 136 páginas.",
-      "evidencias": [
-        "traduccion",
-        "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una sátira trágica sobre la promesa de abundancia sin esfuerzo. La llegada de Helena Glory a la planta de Rossum desata un choque entre utopía industrial y consecuencias imprevistas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Aporta una nueva traducción de José Luis Amores Baena que repone fragmentos omitidos en versiones españolas habituales. Además, retoma en cubierta el motivo gráfico checo de 1920 en tapa blanda.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La fábrica de Absoluto, de Karel Capek, también parte de un invento con efectos imprevistos, una máquina de energía ilimitada. R. U. R.: Robots Universales Rossum lo lleva al teatro y a la fábrica de robots para el trabajo.",
+      "texto": "Dialoga con La fábrica de Absoluto por su desconfianza ante los inventos que alteran el alma colectiva, aunque allí manda la novela y aquí el diálogo dramático. Frente a La vuelta al mundo en 80 dias, prescinde del viaje de aventura para encerrar el conflicto en una empresa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399246308"
+        "isbn-9791399246308",
+        "isbn-9788491424307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb3679dc68231413",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "accd34588683e98d",
+  "origen": "gemini-web"
 }

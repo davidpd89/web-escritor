@@ -4,42 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desembrujos 24h arranca, según el título, con Una oferta muy golosa: 1, de Pablo C. Reyna. Editorial Juventud lo incluye en cómic y novela gráfica, fantasía e infantil, con 144 páginas.",
+      "texto": "Primer volumen de Desembrujos 24h, Una oferta muy golosa está pensado para lectores infantiles autónomos que prefieren aventuras gráficas con humor fantástico. Manuela y Rulf aceptan reformar en un día la casa de caramelo de Hansel y Gretel. Los problemas surgen cuando descubren que está encantada y que sus propietarios esperan resultados inmediatos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa blanda componen el tomo de Pablo C. Reyna en Editorial Juventud, fechado el 1 de marzo de 2026. Una oferta muy golosa: 1 no figura en tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Superpatata: El origen de Superpatata (Mamut 6+) comparte el terreno del cómic infantil, pero presenta el origen de Superpatata. Una oferta muy golosa: 1 se sitúa en Desembrujos 24h y en la fantasía.",
+      "texto": "La bibliotecaria nocturna y Una oferta muy golosa combinan el formato de cómic infantil con situaciones mágicas. La primera propone una aventura vinculada a libros y elementos fantásticos. La segunda convierte la casa de Hansel y Gretel en un encargo de reformas lleno de criaturas insólitas, problemas económicos y humor disparatado.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788415051251"
+        "isbn-9788411613392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e52798093f5cffd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c72ce577881d256",
+  "origen": "copilot-web"
 }

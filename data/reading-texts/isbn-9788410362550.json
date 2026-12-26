@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sesenta y cuatro páginas de viñetas estructuran Spider-Man. Equipos titánicos: Mi primer cómic 3, obra de Disney editada por Libros Disney el 2026-07-22 en tapa dura. Su ruta Infantil y juvenil > Edad sin indicar > Cómic y novela gráfica lo sitúa como un cómic de aventuras pensado para el público infantil.",
+      "texto": "Niños de 6 a 7 años que empiezan a leer solos encuentran seis aventuras de Spider-Man en equipo. Se une a otros superhéroes contra supervillanos, con historias fáciles de seguir y vocabulario adecuado para su edad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 64 páginas se reparten en seis aventuras, un formato de cómic breve para lectores de 6 a 7 años. Mi primer cómic busca autonomía lectora sin exigir seguir una sola historia larga de principio a fin.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a Toy Story 5. La novela gráfica, de Disney por el soporte de historieta infantil, y a Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), de Disney como puerta de entrada al medio. Se separa de Spider-Man. Equipos titánicos: Mi primer cómic 3 el planteamiento de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, organizado como recopilación de cuentos.",
+      "texto": "Agente Stitch. Tras los ladrones del sol lleva a Stitch y su equipo de detectives hasta Islandia. Spider-Man cambia la investigación por combates en equipo contra supervillanos, pensado además para primeros lectores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487704",
-        "isbn-9788419487889",
-        "isbn-9791387902285",
-        "isbn-9791387901516"
+        "isbn-9791387902650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b32b700e62d9b01",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8e142d8a32fbe5d3",
+  "origen": "meta-web"
 }

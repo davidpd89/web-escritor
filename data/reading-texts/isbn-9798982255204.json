@@ -4,27 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en los desplazamientos a otros países y las aventuras protagonizadas por niños. Sus 42 páginas responden mejor a quienes buscan una historia breve que a lectores acostumbrados a novelas extensas.",
+      "texto": "De 6 a 12 años, interesará a niños que sienten curiosidad por las diferencias culturales entre países. Durante su primera aventura europea, Felipe descubre particularidades del inglés británico y llega a un hotel situado al otro lado del río IJ, acompañado por su inseparable elefante de peluche.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 42 páginas conforman una edición de extensión reducida. Puede utilizarse para sesiones cortas de lectura en casa o llevarse en el equipaje infantil durante un desplazamiento.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 42 páginas se distribuyen en cinco capítulos acompañados de ilustraciones en color. El mapa permite localizar las etapas del itinerario, mientras la guía de pronunciación ayuda a familiarizarse con los nombres extranjeros durante la lectura autónoma o compartida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y personajes con Felipe y Macio el Elefante Exploran Holanda: Molinos, Tulipanes y Canales - Una Aventura de Viaje para Leer en Voz Alta, para Niños que Exploran los Países Bajos: 2 (Las Aventuras de Felipe y Macio). Este libro se centra en el primer desplazamiento europeo de los protagonistas, mientras que el otro aborda su estancia en Holanda.",
+      "texto": "Felipe y Macio el Elefante Exploran Holanda retoma las experiencias familiares de los protagonistas una vez instalados en su destino. La primera entrega relata el recorrido desde Arizona hasta Ámsterdam, mientras la siguiente descubre las particularidades culturales y paisajísticas de Holanda.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3626d993210dacd",
+  "encargo": 2,
+  "fuente_hash": "65bedd736aa3760f",
   "origen": "chatgpt-web"
 }

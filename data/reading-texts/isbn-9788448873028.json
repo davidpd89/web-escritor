@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un cangrejo que viene a cenar da título a este cuento de 32 páginas de Steve Smallman en La ovejita que vino a cenar. Beascoa lo publica en castellano el 4 de junio de 2026, dentro de Infantil y juvenil.",
+      "texto": "Desde los 4 años, El cangrejo que vino a cenar propone una historia sobre amistad durante unas vacaciones junto al mar. Interesa a niños que disfruten de animales con comportamientos inesperados. Estofado, Lobo y Tortilla conocen a un cangrejo que causa problemas, aunque sus acciones podrían responder al deseo de encontrar compañía.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El cangrejo que vino a cenar está recomendado desde los 4 años y tiene 32 páginas. La historia transcurre durante una estancia de Estofado, Lobo y Tortilla en una cabaña junto a la playa. El encuentro con un cangrejo problemático permite abordar la amistad y la interpretación de las conductas ajenas mediante una aventura infantil.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mono que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) también suma un animal nuevo, un monito travieso ante el lobo, Estofado y Tortilla. La ovejita y la casa encantada (La ovejita que vino a cenar. Libro de cartón con mecanismos) (Pequeñas manitas) se diferencia por el cartón con mecanismos frente a estas 32 páginas.",
+      "texto": "El mono que vino a cenar y El cangrejo que vino a cenar presentan animales nuevos que alteran la convivencia de Estofado, Lobo y Tortilla. El primero incorpora un monito travieso que provoca miedo; el segundo sitúa el encuentro con un cangrejo durante unas vacaciones en la playa. Ambos utilizan situaciones inesperadas para tratar la amistad y la aceptación.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448873059",
         "isbn-9788448874056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5acfdd1e362dd102",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1a432220ab7839d3",
+  "origen": "copilot-web"
 }

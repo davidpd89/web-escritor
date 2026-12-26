@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieren reunir en un solo libro cuentos de Blancanieves, Cenicienta, Aurora, Ariel y Bella. La colección suma también a Pocahontas, Mulán, Tiana, Rapunzel y Mérida, con coraje, sueños y fantasía como ejes. No encaja con quien busque personajes nuevos o una única aventura larga.",
+      "texto": "Niñas desde los 3 años que coleccionan princesas tienen aquí diez cuentos en edición de lujo. Están Blancanieves, Cenicienta, Aurora, Ariel, Bella, Pocahontas, Mulán, Tiana, Rapunzel y Mérida.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 304 páginas forman una edición de lujo para conservar y regalar. En Kindle, los diez cuentos viajan en un dispositivo ligero para leer fuera de casa. El papel conviene si se va a hojear entre varios; el digital, si prima el espacio.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, 304 páginas en tapa dura y 1810 g lo hacen libro de fondo, mejor apoyado que en manos pequeñas. Diez cuentos permiten elegir entre Blancanieves, Ariel, Mulán, Tiana o Mérida según la noche.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Disney. Princesas. Cuentos de 3 minutos para ir a dormir en las protagonistas y en el formato de cuentos. Se diferencia en la extensión, con 304 páginas y diez historias frente a lecturas de tres minutos. Princesas. Unicorn Wish 1 también ofrece tres cuentos con magia y amistad, pero no reúne a las diez princesas citadas aquí.",
+      "texto": "Princesas. Unicorn Wish 1 trae tres cuentos de magia, aventuras y amistad con unicornios. Princesas. Obras maestras sube a diez clásicos en edición de lujo, de Blancanieves y Cenicienta a Pocahontas, Rapunzel y Mérida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901967",
-        "isbn-9791387901530"
+        "isbn-9791387901967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8de7195a8ffd7b2f",
+  "encargo": 2,
+  "fuente_hash": "eb93b61eeb6e16bf",
   "origen": "meta-web"
 }

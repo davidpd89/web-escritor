@@ -4,26 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Asunción Bastida, en Barcelona y en la alta costura. Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.), de Laura María Ballarín Bescós, une biografía, historia y arte y diseño. No encaja con quien busque una novela o una historia general de la moda sin un personaje central.",
+      "texto": "Interesados en moda española y en Barcelona como ciudad-taller recuperarán a Asunción Bastida. Fue la única mujer entre la Alta Costura del país desde 1926 hasta los años setenta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 144 páginas. La tapa dura protege mejor un volumen de arte y diseño y lo hace adecuado para regalo y para conservar. Sus 144 páginas permiten una lectura completa sin un libro pesado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Algodón, lino, pantalones y bikini muestran su apertura de la moda femenina a la modernidad. Diseñadora y empresaria, creó su revista y la primera boutique de España.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biografía de la guerra sigue a un joven marino movilizado por la República en 1937. Asunción Bastida reconstruye en cambio un legado de alta costura ligado a una exposición en el Disseny Hub Barcelona.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788400115098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85b54c3f29852ce8",
+  "encargo": 2,
+  "fuente_hash": "a4c4b8a182a083fa",
   "origen": "meta-web"
 }

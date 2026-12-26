@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil y juvenil que busca aventuras en el circo, con una novela de 208 páginas en castellano. No encaja con quien quiere arte y diseño como manual técnico, aunque la editorial la incluye ahí. Es lectura lineal de largo medio.",
+      "texto": "El mundo del circo organiza esta novela de aventuras infantiles de James Otis Kaler. Toby Tyler abandona su pueblo atraído por los artistas, los animales y la vida itinerante de una compañía. La historia combina humor y amistad con las consecuencias de una decisión tomada por el deseo de conocer una forma de vida diferente.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Nipho Publicaciones & Comunicación S.l. Con 208 páginas, resulta cómodo para llevar y para leer por capítulos. Es el formato recogido.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cornelia Circus 2 - La fiesta sorpresa: Aventuras y volteretas a la luz de las estrellas (Circo Mágico) comparte el entorno de circo y la etiqueta de aventuras, con otra autoría y otra serie. Cornelia Circus 3 - La troupe secreta (Circo Mágico) mantiene ese mismo mundo circense, pero es otro número de la colección Circo Mágico.",
+      "texto": "Cornelia Circus comparte la ambientación circense, pero pertenece a una serie de primeras lecturas centrada en una troupe. Toby Tyler desarrolla una aventura más extensa sobre un niño que decide incorporarse a una compañía ambulante. La narración de James Otis Kaler combina el descubrimiento del espectáculo con las experiencias personales del protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419688408",
-        "isbn-9788419688712"
+        "isbn-9788419688712",
+        "isbn-9788419688408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24aea78324c0f2b0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "41b9c9a1217bc557",
+  "origen": "copilot-web"
 }

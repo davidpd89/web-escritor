@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Versos infantiles en clave sobrenatural pensados para quienes buscan poesía breve con humor fuera de lo común. Bruno Francés Giménez y Noedibujao firman Poesías k-nallitas. Revoltillos infantiles casi sobrenaturales: 0 (Suricatos Poems) dentro de una propuesta que combina poesía y lectura infantil.",
+      "texto": "De 10 a 16 años, resulta recomendable para lectores que disfrutan de poemas breves con humor travieso. Bruno Francés Giménez convierte los deberes, los mocos, las duchas y otros asuntos domésticos en pequeñas provocaciones. El tono desenfadado permite acercarse a la poesía sin solemnidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ochenta y ocho páginas en rústica reúne Babidi-bú en la única edición disponible de Poesías k-nallitas. Revoltillos infantiles casi sobrenaturales: 0 (Suricatos Poems). La publicación fechada el 2026-09-21 con ISBN 9791388310676 se ofrece exclusivamente en tapa blanda.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 88 páginas en tapa blanda encajan con la franja recomendada de 10 a 16 años. La organización en poemas sobre situaciones reconocibles permite leer piezas por separado. El humor relacionado con la escuela y las costumbres infantiles facilita tanto la lectura individual como la compartida.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poema al pedo también utiliza la poesía para provocar risa mediante asuntos poco solemnes, aunque presenta un texto clásico acompañado de ilustraciones. Poesías k-nallitas reúne composiciones sobre travesuras infantiles y situaciones domésticas. Cuentos y poemas para un año cualquiera ofrece una combinación de formas literarias, frente al carácter exclusivamente poético de este libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387883447",
+        "isbn-9788418488764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1459dff565f5eb9b",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "763a034b789252d8",
+  "origen": "copilot-web"
 }

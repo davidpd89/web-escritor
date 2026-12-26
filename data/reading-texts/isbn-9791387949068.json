@@ -4,46 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de Reap & Sow, con Eda Shaw organizando pactos para el Sr. Night en Blackbridge. La alianza con Kit'rath para rescatar a sus hermanos marca el arranque juvenil.",
+      "texto": "Primer tomo juvenil de romantasy interesa a lectores de pactos demoníacos y conexión mortal-demonio. Charlotte B. Plumb sitúa en Blackbridge a Eda Shaw, al servicio del Sr. Night, necesitando aliado Kit'rath.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "edad_recomendada"
+        "autores",
+        "titulo",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Juvenil figura como edad recomendada para Reap & Sow (Reap & Sow 1). Vender el cuerpo o vender el alma, pactos por años de vida y demonios como el Sr. Night forman el contenido sensible.",
+      "texto": "Juvenil desde 12 años según clasificación, con vender cuerpo o alma como opciones de pobres en Blackbridge. Pactos ilícitos, años de vida intercambiados, arresto de hermanos y precio alto pueden resultar delicados.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Blackbridge obliga a los pobres a vender su cuerpo o su alma, y Eda Shaw alimenta ese negocio para el Sr. Night. Cuando un pacto sale mal y arrestan a sus hermanos, Eda busca a Kit'rath, demonio temido por el Sr. Night, mientras surge una conexión entre mortal y demonio.",
+      "texto": "Eda Shaw y hermanos organizan pactos para desesperados que cambian años por deseos profundos. Pacto fallido y arresto familiar obligan a buscar a Kit'rath, demonio temido por Sr. Night, contrarreloj por ciudad.",
       "evidencias": [
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "432 páginas de Charlotte B. Plumb salen en tapa dura, Kindle y audiolibro. Alfaguara firma la tapa dura en castellano; Kindle y audiolibro quedan como alternativas sin esa encuadernación.",
-      "evidencias": [
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Edición LEGACY Muerte a la oscuridad- Black Bird Academy: Black Bird Academy: 1, de Stella Tack, pone a Leaf Young poseída por un demonio en una academia contra demonios. Reap & Sow (Reap & Sow 1) traslada el pacto demoníaco a Blackbridge y a la familia de Eda Shaw.",
+      "texto": "Edición LEGACY Muerte a la oscuridad- Black Bird Academy encierra a Leaf Young poseída por demonio que debe proteger humanidad. Reap & Sow pone a Eda Shaw negociando pactos para Sr. Night y aliándose con Kit'rath.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410399518"
@@ -52,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e01b5495cf4ea9c1",
+  "encargo": 2,
+  "fuente_hash": "8cc444ead5d25d02",
   "origen": "meta-web"
 }

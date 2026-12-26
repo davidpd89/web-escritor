@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles aficionados al manga deportivo y, especialmente, al voleibol. El título lo identifica como el n.º 41/45, de modo que encaja menos con quienes buscan una primera toma de contacto con la colección o una novela escrita en prosa.",
+      "texto": "Interesa a lectores juveniles de Haikyû!! en el tomo 41 de 45, cerca del final y con 14 años como edad recomendada. Llega el último set del segundo partido de la tercera jornada contra Kamomedai, en 184 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 184 páginas en tapa blanda permiten mantener una colección física de extensión manejable por tomo. Este formato facilita consultar las viñetas en papel, volver a secuencias concretas y conservar el ejemplar junto a las demás entregas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 14 años como edad recomendada, el conflicto es deportivo: bloqueo inquebrantable y cuerpo diminuto de Hinata buscando muro. No se señalan escenas delicadas fuera de la presión del set.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Karasuno arrebató el segundo set, pero Kamomedai mantiene su bloqueo inquebrantable gracias a su espíritu tenaz. Hinata, con su diminuto cuerpo, sigue buscando una forma de superar el muro tras tanto luchar y competir.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Haikyû!! nº 40/45 (Manga Shonen) comparte autoría, colección y público, con una numeración inmediatamente anterior. El arte de Haikyû!! ofrece una experiencia diferente dentro de la obra de Haruichi Furudate: reúne ilustraciones del manga de voleibol en lugar de presentarse como otro tomo numerado.",
+      "texto": "Haikyû!! nº 44 anuncia un reencuentro esperado ya en la V.League, fuera del instituto. El tomo 41 aún decide en la cancha escolar, en el último set del segundo partido de la tercera jornada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387919542",
-        "isbn-9788411617765"
+        "isbn-9791388103667"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b6205508acc6fe7",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1ce4411021477bde",
+  "origen": "meta-web"
 }

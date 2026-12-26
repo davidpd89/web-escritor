@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La huella y el linaje se cruzan en el título de Cristina Romero, La Huella Del Linaje. Sus 196 páginas en castellano, fechadas editorialmente el 2026-11-22, apuntan a lo que deja una estirpe o una herencia familiar. Es una extensión breve para seguir ese hilo sin una saga de varios volúmenes.",
+      "texto": "La Habana de 1860 abre una saga familiar para quien sigue vínculos entre generaciones. Cristina Romero enlaza decisiones repetidas, recuerdos y formas de amar heredadas, con una mirada interior sobre lo recibido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "196 páginas en tapa blanda edita Edelma Cristina Romero Aguirre para La Huella Del Linaje, de Cristina Romero. Está en castellano y su fecha editorial es 2026-11-22. Kindle y audiolibro no aparecen entre sus formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Varias generaciones quedan unidas por hilos que nadie comprende del todo al principio. La lectura avanza entre épocas distintas y pregunta cuánto de cada persona procede de quienes la precedieron y cuánto puede transformarse.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los restos de la espesura también recorre más de un siglo familiar, aunque se centra en Rodrigo Yáñez como último de su estirpe. Aquí el arranque en La Habana de 1860 y la herencia emocional reparten el peso entre varias generaciones.",
+      "evidencias": [
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388008085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6eb0dad9a75621eb",
+  "fuente_hash": "23efa4184cddebe5",
   "origen": "meta-web"
 }

@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La culpa de todo la tiene Gordon Lish: 1 (Prisma), de Pablo Escudero Abenza, se clasifica como una obra de relatos. Su planteamiento corresponde a lectores adultos interesados en narrativa breve contemporánea, dentro de un volumen identificado con la colección Prisma.",
+      "texto": "Para lectores de relatos ácidos, diez historias de Pablo Escudero Abenza sobre precariedad, deseo y poder. Familia y pareja entran sin permiso ni consuelo en voz directa y mala leche.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hacen reír cuando no deberían, señalan donde nadie quiere mirar y hallan infecciones en gotita de sangre. Lucidez incómoda dice cosas terribles sin levantar la voz ni ponerse solemne.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La culpa de todo la tiene Gordon Lish: 1 (Prisma) se presenta en tapa blanda, con 144 páginas en castellano. Editorial Luz de Fondo publica este volumen de Pablo Escudero Abenza, identificado con el ISBN 9791399222142.",
+      "modulo": "lecturas_afines",
+      "texto": "Caperucita se come al lobo reúne cuentos de Pilar Quintana que no dejan indiferente. Gordon Lish disecciona precariedad y poder en diez historias, mientras La locura de amar la vida avanza por elipsis y máscaras.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399109122",
+        "isbn-9786287880610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4e311cd1ce3a430",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "48f7cc19e8d5ee90",
+  "origen": "meta-web"
 }

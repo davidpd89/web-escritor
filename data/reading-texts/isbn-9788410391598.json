@@ -1,49 +1,36 @@
 {
   "id": "isbn-9788410391598",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jardín de algún día deja su jardín para algún día en el título de Ashley Poston, con 384 páginas. Titania lo clasifica en romance y fecha la publicación el 2026-08-25. Está en castellano y supera en extensión a A siete años de ti en páginas recogidas aquí.",
+      "texto": "El jardín de algún día interesa a lectores de romance con magia discreta, secretos familiares y escenarios botánicos. Sophie Drear llega a Lilymoor House para restaurar sus jardines y descubre una puerta cambiante que conduce hasta un hombre atrapado. Sus relaciones con los habitantes de la finca complican una tarea que parecía temporal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Titania presenta El jardín de algún día, de Ashley Poston, en tapa blanda de 384 páginas. La fecha recogida es 2026-08-25 y el texto está en castellano, dentro de romance según la clasificación editorial. No figura Kindle ni audiolibro entre los formatos disponibles, así que la lectura queda en ese volumen impreso extenso.",
+      "modulo": "encaje_documentado",
+      "texto": "La recuperación de los jardines de Lilymoor House se complica cuando Sophie descubre un espacio oculto que desafía las reglas habituales. Las plantas parecen resistirse a sus cuidados y la propietaria mantiene planes inciertos para el futuro de la finca. El conflicto combina un misterio mágico con relaciones sentimentales y responsabilidades compartidas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A siete años de ti, de Ashley Poston, mide siete años frente al algún día de El jardín de algún día. El sonido del amor (Titania fresh), de Ashley Poston, desplaza el jardín al sonido del amor.",
+      "texto": "A siete años de ti y El jardín de algún día utilizan lugares extraordinarios para alterar la vida sentimental de sus protagonistas. Clementine encuentra una conexión temporal en el apartamento de su tía; Sophie descubre un jardín secreto con un hombre atrapado. La segunda añade la restauración de una finca y los vínculos con una comunidad que necesita ayuda.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410391154",
-        "isbn-9788410391246"
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea79ea40b253ae2e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a0942148b6d34ab6",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Clarice Lispector y busca narrativa contemporánea en formato breve. La pasión según G. H.: 1 (Biblioteca Clarice Lispector) consta de 156 páginas y pide una lectura atenta; no encaja con quien espera misterio al uso o una trama de acción continua.",
+      "texto": "A partir de 18 años, quien busca una novela introspectiva de Clarice Lispector entra en el ático de G. H. en Río de Janeiro. Una experiencia trivial le provoca náuseas y abre una revisión de emociones, temores y angustias desde la infancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con sus 156 páginas, La pasión según G. H.: 1 (Biblioteca Clarice Lispector) resulta manejable para llevar y para anotar.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación es a partir de 18 años por la intensidad de la repulsión, la angustia y el examen existencial de G. H. No manda la acción externa, sino el torrente íntimo que la obliga a mirar sus miedos más profundos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una escultora aficionada, bien relacionada en Río de Janeiro, queda sola ante un suceso que desborda lo cotidiano. La lectura avanza como reflexión encadenada: cada pensamiento remueve su vida anterior y la empuja a superar un límite interior.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Agua viva (Contemporánea | Narrativa), del mismo catálogo y también de Clarice Lispector, comparte autora y filiación en narrativa contemporánea pero cambia de título y de proyecto dentro de la Biblioteca. Con La hora de la estrella (Contemporánea | Narrativa) coincide en autora y editorial implícita, mientras que La pasión según G. H.: 1 (Biblioteca Clarice Lispector) mantiene su propio recorte de 156 páginas.",
+      "texto": "La hora de la estrella también condensa una existencia en pocas páginas, pero sigue a Macabea y su miseria anónima. Agua viva comparte la búsqueda interior, aunque adopta forma de epístola; aquí manda el encierro de G. H. y su crisis.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410415829",
         "isbn-9788466381703",
-        "isbn-9788466381697",
-        "isbn-9788410415829"
+        "isbn-9788466381697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34d44fcf016b727e",
+  "encargo": 2,
+  "fuente_hash": "c99207effe330a3f",
   "origen": "meta-web"
 }

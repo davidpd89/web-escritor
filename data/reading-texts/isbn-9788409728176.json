@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marc Ripol y May Borraz firman El Delta del Ebro, incluido en tiempo libre y viajes. Quien busca un destino concreto, el Delta del Ebro, encuentra aquí un título centrado solo en ese lugar.",
+      "texto": "Viajeros tranquilos que preparan una visita sin prisas al Delta del Ebro. Marc Ripol y May Borraz proponen caminar, pedalear entre arrozales, remar en kayak por lagunas y observar aves junto al Mediterráneo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Historia, geología, futuro del Delta, Parque Natural, pueblos, playas, museos, gastronomía y alojamiento forman la guía. El enfoque es personal y responsable, de autores que conocen el destino y escriben sin algoritmos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Calipso L&z publica El Delta del Ebro en tapa blanda con 159 páginas. Es el único formato disponible para esta edición en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "Mar Rojo para submarinistas es otra guía de Marc Ripol y May Borraz, orientada al buceo y no a arrozales y lagunas. Córcega de cerca también busca naturaleza, pero en una isla y con formato Lonely Planet.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409825790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed4e948a08b57dc1",
+  "fuente_hash": "6eb7190bc7cd4894",
   "origen": "meta-web"
 }

@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga shonen que siguen casos cerrados con investigación, por su encuadre en misterio y thriller. No encaja con quien evita el formato cómic o busca novela sin imágenes, porque Detective Conan II nº 111 (Manga Shonen) es una entrega en tapa blanda de 184 páginas.",
+      "texto": "A partir de 9 años, para seguidores de Conan que ya siguen a la Organización y a Rum. El tomo 111 cruza a Camel del FBI con un asesinato en unos baños termales.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "formato_edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas de Planeta Cómic resultan ligeras para llevar en mochila y leer por capítulos. Es el único formato recogido, coherente con una serie que se colecciona número a número.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 9 años, aunque el caso incluye un asesinato en unos baños termales. También aparecen personas vinculadas a la Organización reunidas en el lugar de los hechos, con Rum bajo la apariencia de Kanenori Wakita.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina trama larga y caso concreto: los Detectives infantiles coinciden con Camel mientras Ran, Sonoko, Sera y Conan meriendan en un hotel. Chihaya encuentra el asesinato en los baños termales y recuerda a dos personas ligadas a la Organización.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Detective conan (Nueva edición) n? 53 (Manga Shonen), de Gosho Aoyama, Detective Conan II nº 111 (Manga Shonen) mantiene autor y género pero el título lo identifica como el n.º 111 de una línea distinta. Frente a Detective Conan: The Complete Color Works (30.º Aniversario) (Manga Shonen), de Gosho Aoyama, la diferencia está en el tipo de volumen: uno es entrega narrativa, el otro es recopilación de ilustraciones.",
+      "texto": "Detective Conan nº 22 mira a cintas dejadas por Akemi y al asesinato del señor Dejima, mucho antes de Rum. Detective Conan (Nueva Edición) nº 52 se presenta solo como otro misterio por resolver.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101229",
+        "isbn-9788491531142",
         "isbn-9791388103247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "103d1ded2945b5de",
+  "encargo": 2,
+  "fuente_hash": "db8af3797c78391f",
   "origen": "meta-web"
 }

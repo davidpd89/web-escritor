@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rei gana el Shinjin mientras Hina sufre acoso en el instituto y trata de enfrentarse al abuso. Chica Umino sitúa este Núm. 07 en cómic, novela gráfica y novela juvenil.",
+      "texto": "Se recomienda a lectores desde 14 años que siguen El León de marzo hasta el tomo 7. Rei gana el título Shinjin mientras se siente impotente ante el acoso escolar que sufre Hina.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 14 años, acorde con acoso escolar sostenido en el instituto. Hina se arma de valor frente al abuso y Rei se pregunta qué es la auténtica bondad.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hina hace frente al abuso y Rei se siente impotente por no ayudarla lo suficiente. La pregunta por la auténtica bondad ordena ese cruce de pensamientos entre ambos.",
+      "texto": "El triunfo de Rei en Shinjin contrasta con no saber ayudar a Hina fuera del tablero. Pensamientos de ambos se entrecruzan y la historia gira hacia una bondad que no basta con desear.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El León de marzo Núm. 06: 6 precede en numeración a este volumen de Chica Umino. El león de marzo núm. 03: 3 queda más atrás en la misma serie, con Rei y Hina como eje continuado.",
+      "texto": "El león de marzo núm 03 y El león de marzo núm 05 son pasos previos de la misma serie de Chica Umino. Este tomo 7 exige ese recorrido para pesar título Shinjin y acoso a Hina.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791387885359",
-        "isbn-9791370520083"
+        "isbn-9791387885472",
+        "isbn-9791387885861",
+        "isbn-9791387885731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3d60f1a2b3a9840",
+  "encargo": 2,
+  "fuente_hash": "fb3c8752762d9d68",
   "origen": "meta-web"
 }

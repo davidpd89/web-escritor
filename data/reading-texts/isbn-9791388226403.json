@@ -1,48 +1,37 @@
 {
   "id": "isbn-9791388226403",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ventisca, de Mariluz Santalla Soto, se clasifica como Fantasía, Juvenil y Aventuras, con publicación de Con M de Mujer Editorial el 2026-11-01. Sus 114 páginas la convierten en una novela juvenil breve de fantasía y aventuras.",
+      "texto": "Las leyendas de Galicia atraerán a jóvenes aficionados a las aventuras fantásticas vinculadas con tradiciones locales. El encuentro entre un elfo estelar y un adolescente humano da pie a un recorrido temporal acompañado por cinco criaturas legendarias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con M de Mujer Editorial publica Ventisca en tapa blanda, con 114 páginas en castellano. Mariluz Santalla Soto firma esa única encuadernación de fantasía juvenil, sin tapa dura, Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Un elfo estelar y un adolescente humano atraviesan distintas épocas para adentrarse en el pasado mitológico de Galicia. La presencia de cinco seres legendarios vinculados a los elementos introduce una dimensión fantástica en un recorrido marcado por los peligros y las alianzas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Lamento de la Sirena también anuncia un elemento fantástico en el título, una sirena. Ventisca pone en primer plano un fenómeno, la ventisca, en una novela juvenil de 114 páginas.",
+      "texto": "Gate of nightmares 1 comparte el protagonismo de una pareja de jóvenes aventureros en contacto con criaturas sobrenaturales. Su mundo convierte las pesadillas en monstruos, mientras Ventisca relaciona los elementos fantásticos con desplazamientos temporales y tradiciones mitológicas de Galicia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412633207"
+        "isbn-9791043306808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3da9a615f592fee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1dcb135b3ceb460a",
+  "origen": "chatgpt-web"
 }

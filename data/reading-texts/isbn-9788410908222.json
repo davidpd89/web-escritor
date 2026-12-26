@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pieza que faltaba (La Trilogía de Mondello) resulta adecuada para lectores que siguen vínculos afectivos en relatos breves de Francesco Mollura. Suma 168 páginas editadas el 2026-10-05 por Editorial Letra Minúscula en castellano.",
+      "texto": "Se lo recomendaría a lectores de romance LGBTQ+ de primer amor veraniego. Primera entrega de La Trilogía de Mondello sitúa a Federico, de diecisiete años, en Palermo en verano de 1997 entre Valeria y Flaminia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo reúne Tapa dura, Tapa blanda y Kindle para esta entrega de 168 páginas. La ficha de referencia corresponde a la edición en tapa blanda de Editorial Letra Minúscula, mientras que Tapa dura y Kindle cubren el resto de opciones listadas.",
+      "modulo": "encaje_documentado",
+      "texto": "Planes de Derecho y Londres chocan con atracción inesperada, silencios y secretos de amistad. Casa junto al mar, jazmín y noches cálidas guardan identidad que se descubre y recuerdo que persiste.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que amanezca sigue a Eider estudiando Física en extranjero con beca; aquí verano siciliano cambia futuro trazado. Los recuerdos que fuimos compara amor y amistad con flores, frente a despertar concreto de 1997.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399233438",
+        "isbn-9788408333319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72b7c079ab2e5594",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "c30d76871170265e",
+  "origen": "meta-web"
 }

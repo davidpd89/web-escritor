@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El caso de las japonesas muertas (Best Seller), de Antonio Mercero, encaja con lectores adultos que siguen casos con investigación y misterio. Quien prefiera historias sin delito o lecturas infantiles encontrará otra propuesta en este catálogo.",
+      "texto": "El caso de las japonesas muertas interesa a lectores que siguen la serie policial de Sofía Luna y buscan su segunda investigación. La inspectora afronta asesinatos de turistas japonesas en Madrid bajo una intensa presión mediática. El caso se complica con la desaparición de la hija del embajador de Japón y un homicidio cometido por su padre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas se leen bien en sesiones largas y se transportan sin dificultad. Es la presentación recogida para este título y funciona tanto para leer en casa como fuera.",
+      "modulo": "encaje_documentado",
+      "texto": "La selección de víctimas japonesas en el centro turístico de Madrid establece el patrón criminal de El caso de las japonesas muertas. La investigación conduce a Sofía Luna hacia los viajes organizados y un grupo de personas asexuales. La incorporación de una traductora y los problemas familiares de la inspectora amplían las líneas de conflicto.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El caso de las japonesas muertas se presenta en una edición de bolsillo de 360 páginas publicada por Debolsillo. Corresponde al segundo volumen de la serie Sofía Luna, integrada por dos novelas. Esta presentación permite continuar la historia de la inspectora después de El final del hombre.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El final del hombre (Best Seller), de Antonio Mercero, comparte autor y clima de misterio, aunque plantea otro caso. Está lloviendo y te quiero (Novela), de Antonio Mercero, se aparta del caso criminal y se mueve hacia la novela con más peso de la vida familiar.",
+      "texto": "El final del hombre y El caso de las japonesas muertas comparten a Sofía Luna como protagonista de investigaciones criminales. El primero aborda el asesinato de Jon Senovilla y los prejuicios que afronta la inspectora. El segundo incorpora víctimas japonesas, una desaparición vinculada a la embajada y un conflicto familiar que afecta directamente a Sofía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466357418",
-        "isbn-9788408309826",
-        "isbn-9788408326724"
+        "isbn-9788408309826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a43638a2cab685c1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b1547ce3a0573abb",
+  "origen": "copilot-web"
 }

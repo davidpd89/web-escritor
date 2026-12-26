@@ -1,39 +1,38 @@
 {
   "id": "isbn-9788410558311",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El belén, de María Martín Schcolnik, es una obra infantil centrada en una representación vinculada a la tradición religiosa. Su clasificación combina literatura infantil y espiritualidad, por lo que se relaciona con las primeras lecturas sobre el belén y su significado dentro de esa tradición.",
+      "texto": "De 3 a 5 años, El belén interesa a familias que quieren explicar el nacimiento de Jesús mediante una actividad manual. La caja reúne un cuento ilustrado y un escenario para representar la escena navideña. Las más de 30 figuras de cartón permiten que los niños participen en el montaje mientras conocen esta tradición cristiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El belén se publica en tapa dura, con 32 páginas en castellano. Ediciones SM presenta esta obra infantil de María Martín Schcolnik, fechada el 15 de octubre de 2026 e identificada con el ISBN 9788410558311.",
+      "modulo": "como_se_utiliza",
+      "texto": "El belén se utiliza leyendo primero la historia ilustrada del nacimiento de Jesús y montando después el escenario incluido en la caja. Los niños pueden colocar y distribuir más de 30 figuras de cartón para completar la representación. El libro incorpora además un código QR que permite escuchar una canción relacionada con la Navidad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 3 y los 5 años, El belén combina un libro ilustrado de 32 páginas con piezas de cartón para una actividad de montaje. La presentación en caja permite reunir el escenario y las figuras que acompañan la narración. Su propuesta alterna la escucha o lectura acompañada con la manipulación de elementos navideños.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - La Natividad (Mi primera Navidad), de Susaeta Ediciones, comparte con El belén, de María Martín Schcolnik, la temática religiosa vinculada al nacimiento y la Navidad. La primera identifica expresamente la Natividad y su pertenencia a Mi primera Navidad; El belén concentra su título en la representación tradicional del nacimiento.",
+      "texto": "La Natividad y El belén acercan el nacimiento de Jesús a los niños mediante elementos visuales manipulables. El primero utiliza páginas desplegables para representar la llegada de los pastores al recién nacido. El segundo incorpora un escenario independiente y figuras de cartón para construir la escena, además de una canción navideña accesible mediante QR.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410849488"
@@ -42,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4283621076d31703",
+  "encargo": 2,
+  "fuente_hash": "db3ec56b9ab19d27",
   "origen": "copilot-web"
 }

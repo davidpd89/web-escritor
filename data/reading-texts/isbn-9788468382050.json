@@ -4,19 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A Gata le irritan fiestas, estornudos, ruido y polvo; prefiere siestas, meriendas y enigmas. En 64 páginas de lectura fácil ayuda a Erizo, su amigo, a localizar un libro extraviado.",
+      "texto": "Niños de 3 años en adelante que empiezan a leer y disfrutan con animales gruñones tienen aquí a Gata. Le molestan el polvo, las fiestas y los estornudos, pero le encantan los enigmas y ayudar a Erizo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Gata y Erizo protagonizan 64 páginas pensadas para primeros lectores desde los 3 años. La lectura fácil y el tono divertido sostienen el caso del libro que Erizo no encuentra.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pandilla Paloma 3 - El misterio del ladrón de nidos, de Andrew McDonald, Ben Wood, reparte el misterio entre Rock, Rizos, Piruetas, Mensa y GranPapada. Una gata enfadada y el libro desaparecido concentra el enigma en Gata y Erizo y abre su serie como volumen 1.",
+      "texto": "Pandilla Paloma y el misterio del ladrón de nidos comparte pandilla animal y caso por resolver. Aquí el enigma es más breve y doméstico, centrado en Gata, Erizo y un libro extraviado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788448873547"
@@ -25,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe84f54a8dee991d",
+  "encargo": 2,
+  "fuente_hash": "a7672182f634174c",
   "origen": "meta-web"
 }

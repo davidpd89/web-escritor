@@ -4,57 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen la vida en redes y quieren una novela romántica sobre la imagen pública y la verdad personal. No encaja con quien busque una historia alejada del mundo de los seguidores, las marcas y los eventos.",
+      "texto": "Desde los 16 años, A cinco segundos de ti interesa a lectores de romance juvenil sobre identidad y presión social. Sandra Miró presenta a Gala Esteve, una figura pública cuya imagen depende de seguidores, marcas y acontecimientos sociales. La distancia entre esa apariencia y una experiencia dolorosa que mantiene oculta sostiene el conflicto emocional.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "edad_recomendada"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La editorial lo recomienda a partir de 16 años. La protagonista mantiene una imagen cuidada en redes mientras guarda un dolor que no ha compartido. La lectura aborda la presión por parecer perfecta.",
+      "texto": "A cinco segundos de ti está recomendado a partir de 16 años y aborda la presión por mantener una imagen pública perfecta. La protagonista oculta una herida personal mientras sostiene su presencia en redes y compromisos sociales. El conflicto puede resultar sensible para lectores afectados por la comparación constante o las exigencias de aceptación digital.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "A cinco segundos de ti, de Sandra Miró, propone una novela juvenil y romántica sobre una joven que ha construido una vida impecable en redes. El conflicto es la distancia entre esa imagen y lo que no se atreve a contar.",
+      "texto": "La identidad pública de Gala Esteve entra en conflicto con una experiencia íntima que nunca ha contado. Su entorno de marcas, eventos y seguidores exige una apariencia de éxito permanente. La novela plantea la tensión entre conservar esa imagen y reconocer una vulnerabilidad personal, con las redes sociales como parte del problema.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción en tapa blanda es la edición de Ediciones Martínez Roca en rústica con solapas, con 456 páginas para una lectura larga centrada en Gala Esteve y su vida en redes. Las solapas ayudan a que la cubierta aguante el préstamo y el transporte en bolso o mochila. En Kindle, esas mismas 456 páginas se llevan enteras en el móvil, lo que facilita retomar la lectura en ratos cortos entre clases o en el transporte.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Solo déjate llevar (Novela), de Sandra Miró, que une una banda de rock con un recorrido por la Ruta 66 y un amor que crece a escondidas, aquí el escenario es la vida de una creadora de contenido. Frente a Tú eres mi persona (Novela), de Sandra Miró, comparte autora y tono juvenil, pero el centro es la fama en redes y el dolor oculto de la protagonista.",
+      "texto": "Solo déjate llevar comparte con A cinco segundos de ti el interés de Sandra Miró por personajes jóvenes que afrontan decisiones personales y relaciones afectivas. La primera desarrolla un romance durante una gira musical por la Ruta 66; A cinco segundos de ti se concentra en la identidad pública de Gala Esteve y la presión de las redes sociales.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326960",
-        "isbn-9788408320142"
+        "isbn-9788408326960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79bdef1cc12c23fe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2c1cbdc61441a987",
+  "origen": "copilot-web"
 }

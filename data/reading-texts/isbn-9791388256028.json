@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388256028",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sandra Castaño Cruz titula Alas este libro de la colección Trampantojo, con solo 40 páginas. Esa extensión corresponde a una lectura infantil breve, no a una novela por capítulos.",
+      "texto": "Niños de 2 a 6 años imaginan qué pasaría si a todo el mundo y a todas las cosas les saliesen alas. Sandra Castaño Cruz firma texto e ilustración en 40 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Thule edita Alas (Trampantojo) en tapa dura de 40 páginas. Es el único formato indicado para esta edición de Sandra Castaño Cruz.",
+      "modulo": "edad_y_formato",
+      "texto": "De 2 a 6 años, 40 páginas en tapa dura dan álbum de pregunta y juego visual sobre alas. La idea se repite y varía: personas, cosas y un mundo distinto.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Greg 6: ¡Atrapados en la nieve! es diario humorístico de Jeff Kinney para lectores que ya leen capítulos seguidos. Alas, en cambio, es álbum de 40 páginas para 2 a 6 años, centrado en una sola pregunta: qué pasaría si todo tuviera alas. El salto entre ambos es de edad y de autonomía lectora.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
+        "edad_recomendada",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788427203204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed87746836d513ae",
+  "encargo": 2,
+  "fuente_hash": "a35753062bc48719",
   "origen": "meta-web"
 }

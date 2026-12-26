@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Homero aparece como autor de una Odisea incluida por la editorial en viajes y poesía. Sus 448 páginas en castellano la sitúan como lectura del poema épico, no como novela contemporánea.",
+      "texto": "Quien lee solo la Odisea en edición cuidada tiene aquí el regreso de Odiseo a Ítaca tras Troya. En 448 páginas traducidas por Luis Segalá, hexámetros, cuentos populares, regresiones y digresiones sostienen un viaje de historias enlazadas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Frente a la cólera de Aquiles avanzando verso a verso en la Ilíada, aquí el regreso se demora en cuentos populares y leyendas integradas. Las digresiones buscan gozo narrativo sin mermar la cohesión de los episodios que llevan a Odiseo a Ítaca.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Homero llega con cantos decorados en Austral Editorial, en una presentación limitada de 448 páginas en libro de bolsillo. Su fecha editorial es 2026-06-03 y la editorial lo incluye en viajes y poesía. Frente al Estuche Ilíada & Odisea. Edición limitada con cantos decorados, esta ficha contiene solo Odisea.",
+      "texto": "Cantos decorados y acabados de lujo definen esta Odisea limitada de 448 páginas en tapa blanda. Luis Segalá firma la traducción de un volumen de Austral Editorial pensado para conservar en biblioteca, no como bolsillo de viaje.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "traduccion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne ambos poemas, mientras esta ficha contiene solo Odisea. Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) también junta los dos títulos de Homero.",
+      "texto": "Estuche Ilíada & Odisea añade la guerra completa y la cólera de Aquiles junto al regreso de Odiseo, también con cantos decorados. Esta Odisea limitada recorta el conjunto a un poema de 448 páginas, con traducción de Luis Segalá y acabado para biblioteca.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788408322610",
-        "isbn-9788427255982",
-        "isbn-9788491058144"
+        "isbn-9788491058137",
+        "isbn-9788408322610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "305f666d0ff3278d",
+  "encargo": 2,
+  "fuente_hash": "6ac44acc2aec78cb",
   "origen": "meta-web"
 }

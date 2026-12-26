@@ -1,33 +1,39 @@
 {
   "id": "isbn-9780998026688",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Galápagos y el Pacífico Oriental sitúan estas historias para público juvenil en 324 páginas. Anónimo firma un conjunto de cuentos de música, travesuras y supervivencia reunidos bajo Historias de Iguanaville.",
+      "texto": "A quien busca historias de isla con música y humor seco, Historias de Iguanaville abre esta serie. Gringo Juan tira de estudios improvisados con cinta adhesiva y funerales con mazos cuando falla la luz. Una banda nacida sin plan sostiene el ánimo colectivo entre apagones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Historia De La Santisima Virgen Maria Madre De Dios..., también de Anónimo, este volumen cambia el asunto religioso por cuentos situados en Galápagos. Ambos comparten firma anónima, pero aquí mandan la música, las travesuras y la supervivencia en el Pacífico Oriental.",
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto gira en torno a mantener canciones vivas en un enclave volcánico del Pacífico donde escasean los caminos. Entre lavadoras rebeldes, monjes tramposos y sirenas torpes, el relato mezcla memoria de viaje y sátira costumbrista. Cada episodio mide la resistencia de un grupo frente al aislamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Las mil y una noches, aquí no manda el suspenso diario para aplazar una condena, sino el mosaico coral de una comunidad costera. Ambos comparten el gusto por el relato encadenado y la ocurrencia oral. Con Los Mil y un Dias coincide en el cruce de tradiciones, aunque este volumen ancla la gracia en el Pacífico contemporáneo.",
+      "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021253262"
+        "isbn-9791387752842",
+        "isbn-9781021230836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "172d7d627e85f965",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "015ce09d78848279",
+  "origen": "gemini-web"
 }

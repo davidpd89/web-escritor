@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en cómo la tecnología ha cambiado los libros, la lectura y el trabajo editorial. Sus 120 páginas combinan reflexión cultural y experiencia profesional, por lo que encaja menos con quien busque una novela o instrucciones prácticas para utilizar herramientas digitales.",
+      "texto": "Los profesionales del sector editorial y los lectores interesados en la cultura digital son sus principales destinatarios. El ensayo combina experiencias personales de edición con el análisis de tres décadas de transformaciones tecnológicas y presta especial atención a la participación de las mujeres en ese proceso.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Ediciones Siruela, con 120 páginas en castellano. Su extensión permite leer el ensayo en varias sesiones breves y volver a los apartados sobre cultura digital y transformación editorial sin manejar un volumen especialmente largo. El formato físico también permite subrayar y consultar pasajes durante la lectura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los debates sobre cultura digital a partir de hitos vitales y profesionales de la autora. Propone dos fenómenos para entender el presente: la lectura total y el Aleph digital, con recapitulación de su trayectoria en la industria editorial.",
+      "texto": "La lectura total y el Aleph digital articulan una reflexión sobre las posibilidades que ofrece la cultura conectada. El recorrido concede especial atención a la contribución femenina en la evolución editorial y relaciona las transformaciones colectivas con la trayectoria personal de la autora.",
       "evidencias": [
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unamuno y El aleph digital examinan las transformaciones culturales desde perspectivas distintas. María Zambrano interpreta las preocupaciones de una época mediante el pensamiento del escritor vasco, mientras que El aleph digital estudia cómo las innovaciones tecnológicas modifican la experiencia lectora y el trabajo editorial.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388289224"
+      ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: habla de las fuentes en vez de informar: la fuente",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "4988fd3fba442303",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c28427bf8edc4c9f",
+  "origen": "chatgpt-web"
 }

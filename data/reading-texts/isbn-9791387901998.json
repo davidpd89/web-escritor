@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a partir de 3 años dentro de la franja infantil de 3 a 5 años, presenta una aventura sencilla protagonizada por Stitch y sus amigos durante su primera acampada. La trama gira en torno a un misterioso monstruo en la selva tropical, en un tono ligero apto para prelectores.",
+      "texto": "Pequeños desde 3 años que conocen a Stitch lo acompañan en su primera acampada con amigos. El misterio es un monstruo de la selva tropical cuya verdad deben averiguar.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Sus 10 páginas en libro de cartón permiten una lectura breve y manejable para llevar fuera de casa. Permite seguir con rapidez la acampada de Stitch y sus amigos mientras descubren qué hay detrás del supuesto monstruo de la selva tropical.",
+      "texto": "El cuento para llevar se lee donde y cuando se quiera, en una sentada breve siguiendo la primera acampada de Stitch y sus amigos. La lectura avanza hacia una sola pregunta: qué hay detrás del monstruo de la selva tropical.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Los 3 años encajan con solo 10 páginas en tapa dura y una aventura única de acampada. Esa extensión mínima concentra a Stitch, sus amigos y el monstruo de la selva en un relato rápido de contar, cerrar y volver a empezar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Mantiene la misma propuesta portátil de lectura rápida que Vaiana. Mi libro para llevar, aunque sustituye el entorno de Vaiana por una acampada de Stitch en la selva tropical. Si se busca una colección más extensa del personaje, 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos reúne varias historias en lugar de un único relato de 10 páginas.",
+      "texto": "Vaiana. Mi libro para llevar cambia la acampada de Stitch por otra protagonista de Disney, con el mismo formato breve para llevar. Stitch. Stitch va al colegio lleva al personaje a clase en libros de cartón pequeños.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901981",
-        "isbn-9791387901516"
+        "isbn-9791387901981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9d34536efcd1625",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e8b5bfb0e1ca8f11",
+  "origen": "meta-web"
 }

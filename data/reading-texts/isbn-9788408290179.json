@@ -4,35 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien ya conoce a Geronimo Stilton y prefiere chistes a aventura seguida. Muchos más chistes morrocotudos: 3 (Geronimo Stilton) tiene 312 páginas y la editorial lo incluye en infantil; no es un libro de cocina ni de memorias.",
+      "texto": "Se recomienda a lectores infantiles que ya agotaron entregas anteriores de chistes. Tercer volumen suma 312 páginas en tapa blanda y plantea reto de leer sin reírse ni un poco. Redacción de El Eco del Roedor, incapaz de parar de reír, funciona como prueba cómica.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Muchos más chistes morrocotudos: 3 (Geronimo Stilton) de Geronimo Stilton solo está en tapa blanda, con 312 páginas en castellano, de Destino Infantil & Juvenil. La tapa blanda aligera un volumen de 312 páginas y sigue siendo transportable. Al ser recopilación, funciona mejor hojeando y eligiendo bloques.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Más chistes morrocotudos: 2 (Geronimo Stilton) es del mismo autor, Geronimo Stilton, y también entra en humor e infantil. Ambos son recopilaciones de chistes del mismo autor, con Muchos más chistes morrocotudos: 3 (Geronimo Stilton) como tercera entrega y Más chistes morrocotudos: 2 como segunda.",
+      "texto": "Más chistes morrocotudos: 2 pregunta si ya se leyeron todos los chistes de Geronimo Stilton. Muchos más chistes morrocotudos: 3 traslada la prueba a la redacción de El Eco del Roedor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408273448"
@@ -41,6 +27,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee587d642b18e13",
+  "encargo": 2,
+  "fuente_hash": "836a1e78e83cd662",
   "origen": "meta-web"
 }

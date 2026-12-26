@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el mismo techo, Atrapados y Bajo cero se reúnen en un solo volumen romántico de Ali Hazelwood. Quien busca varias historias en 448 páginas encuentra aquí esos tres títulos agrupados por Tubolsillo.",
+      "texto": "Tres novelas cortas de Ali Hazelwood reúnen romances entre profesionales enfrentados en entornos científicos. Interesan a lectores adultos que disfruten de la rivalidad sentimental y las situaciones de convivencia obligada. Las protagonistas son ingenieras que afrontan conflictos amorosos en una vivienda compartida, un ascensor y una estación del Ártico.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una ingeniera medioambiental debe convivir con un abogado de una petrolera; otra queda encerrada en un ascensor de Nueva York con su rival. La tercera, especialista aeroespacial de la NASA, necesita que su adversario la rescate tras sufrir un accidente en el Ártico. Las tres historias convierten la confrontación profesional en proximidad sentimental.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caída libre (Novela romántica) se presenta como una novela única de Ali Hazelwood, no como reunión de tres piezas. Jaque mate al amor (Novela romántica) también figura como título independiente frente a la estructura triple de Del odio al amor.",
+      "texto": "La teoría del amor también utiliza la rivalidad entre profesionales científicos como origen del conflicto romántico, pero desarrolla una sola relación entre físicos. Del odio al amor reúne tres historias independientes con situaciones de convivencia, encierro y rescate. Jaque mate al amor traslada la competencia sentimental al ajedrez y a un torneo.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387739386",
-        "isbn-9791387739225"
+        "isbn-9791387739225",
+        "isbn-9788419822192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d24435694cb1b5b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "be43ec3c64fdd5d9",
+  "origen": "copilot-web"
 }

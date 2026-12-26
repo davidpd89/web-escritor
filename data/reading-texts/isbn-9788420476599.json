@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Le dedico mi silencio (Hispánica) es narrativa contemporánea de Mario Vargas Llosa, publicada en 2023. Sus 312 páginas piden una lectura de novela, no de pieza breve.",
+      "texto": "La alternancia entre ficción y ensayo encaja con lectores interesados en las relaciones entre cultura e identidad nacional. La búsqueda de información sobre el guitarrista Lalo Molfino permite recorrer la tradición musical peruana y examinar su capacidad para favorecer la convivencia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "312 páginas en tapa blanda componen la versión de Alfaguara de Le dedico mi silencio (Hispánica). No aparece Kindle entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El descubrimiento de un guitarrista desconocido lleva a Toño Azpilcueta a emprender una investigación que acaba convirtiéndose en una obsesión intelectual. Su proyecto de escritura plantea la posibilidad de que la música criolla contribuya a superar las divisiones sociales y raciales del Perú.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciudad y los perros, de Mario Vargas Llosa, comparte autoría con Le dedico mi silencio (Hispánica) y remite a un espacio urbano en el título. Los cachorros (Láurea) cambia de colección, de Hispánica a Láurea.",
+      "texto": "Los cachorros aborda la presión que ejerce la sociedad sobre el desarrollo individual, una preocupación presente también en Le dedico mi silencio. Frente a aquella historia de formación, esta novela combina la investigación sobre un músico con la aspiración de construir una comunidad menos dividida mediante el arte.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387975685",
-        "isbn-9788418052095"
+        "isbn-9791387975685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa3de1d02ac1f8a6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "87b81f2e978c50c1",
+  "origen": "chatgpt-web"
 }

@@ -4,53 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía y a quienes buscan conocer la faceta literaria de Lana Del Rey. También responde al interés por las ediciones con acabados ornamentales, mientras que su género se distancia de las biografías musicales y las novelas convencionales.",
+      "texto": "Los seguidores de Lana Del Rey y los lectores de poesía personal encontrarán una faceta literaria de la cantante. La combinación de más de treinta poemas, fotografías realizadas por ella misma y composiciones manuscritas permite acercarse a su universo creativo desde distintos lenguajes artísticos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La expresión poética se combina con materiales visuales que conservan la intervención directa de la autora. Las fotografías y los manuscritos acompañan una colección de carácter personal en la que la escritura adquiere también una dimensión gráfica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados constituyen el rasgo distintivo de esta edición especial publicada por Libros Cúpula. El volumen presenta la obra poética de Lana Del Rey en castellano, con encuadernación en tapa dura y una extensión de 160 páginas.",
+      "texto": "La edición especial publicada por Libros Cúpula el 30 de septiembre de 2026 presenta encuadernación en tapa dura y cantos tintados. Sus 160 páginas incorporan la traducción de Elvira Sastre, fotografías originales y reproducciones de textos escritos a mano por Lana Del Rey.",
       "evidencias": [
         "titulo",
         "editorial",
-        "autores",
-        "categorias",
-        "idioma",
-        "formato_edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 160 páginas incorpora cantos tintados, un acabado que forma parte del atractivo material del ejemplar. Su encuadernación responde tanto al uso como libro de lectura poética como a la conservación de una edición especial o su entrega como regalo.",
-      "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La creación poética constituye un punto de encuentro con Apuntes Para Un Incendio de Los Ojos, de Gabriel Ventura. La obra de Lana Del Rey combina la autoría poética con una presentación editorial específica: tapa dura y cantos tintados, características que también intervienen en la elección del ejemplar físico.",
+      "texto": "Fuego y raíz comparte la combinación de escritura, fotografías y materiales manuscritos vinculados a una artista musical. El volumen de Gata Cattana recopila sus letras de canciones, mientras que Violet hace el puente sobre la hierba presenta composiciones concebidas como poemas.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788433949875"
+        "isbn-9788403524996"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a49a166c10d0730e",
+  "encargo": 2,
+  "fuente_hash": "02f5254543b6de64",
   "origen": "chatgpt-web"
 }

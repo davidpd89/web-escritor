@@ -4,37 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que conoce a Spider-Man y quiere verlo en una granja, en un libro breve de 32 páginas. No es para quien busque una aventura larga ni una lectura pensada para adultos.",
+      "texto": "Atrae a niños desde los 3 años en primeros pasos lectores que prefieren animales a villanos. Spider-Man busca vacas perdidas, patitos escapados, un gallo alto y una oveja atrapada.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, un formato resistente para un libro infantil de 32 páginas que se hojea a menudo. Sirve para leerlo en casa y guardarlo en una pequeña biblioteca infantil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Pequeña Biblioteca Disney. Iron Man construye un robot, de Marvel, por compartir colección y autoría. Se diferencia en el protagonista y el escenario del título: Spider-Man en la granja frente a Iron Man construyendo un robot.",
+      "texto": "Pequeña Biblioteca Disney. Iron Man construye un robot comparte colección de primeros pasos, pero sigue unas instrucciones para fabricar algo. Spider-Man. Cuentos de 3 minutos para ir a dormir reúne relatos nocturnos; este rescata vacas, patitos, un gallo y una oveja en la granja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362574"
+        "isbn-9788410362574",
+        "isbn-9788410362512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fad070bcd7f6a9d4",
+  "encargo": 2,
+  "fuente_hash": "0681884fe7dbecc9",
   "origen": "meta-web"
 }

@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El impostor (Best Seller | Ficción), de Javier Cercas, ofrece una lectura de ficción para adultos vinculada con la historia y la narrativa contemporánea. Sus 456 páginas permiten identificar una novela de extensión considerable dentro de la producción del autor. El interés principal para el lector está en esa combinación de ficción e historia, sin una ambientación militar señalada para esta obra.",
+      "texto": "La investigación de una impostura histórica interesa a lectores de narrativa documental y reflexión moral. Javier Cercas examina cómo Enric Marco consiguió reconocimiento público fingiendo haber sobrevivido a los campos nazis. El relato combina biografía, crónica y ensayo para estudiar las mentiras personales y la necesidad de reconocimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Enric Marco presidió una asociación de supervivientes de la deportación nazi hasta que se descubrió su engaño en 2005. Cercas reconstruye su trayectoria y cuestiona los mecanismos que hicieron creíble aquella identidad inventada. La investigación se convierte también en una reflexión sobre la memoria colectiva, la ficción y el autoengaño.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Soldados de Salamina (Best Seller | Ficción) es una referencia cercana a El impostor (Best Seller | Ficción) por su autor, Javier Cercas, y su relación editorial con la historia. Sin embargo, Soldados de Salamina (Best Seller | Ficción) pertenece específicamente a la novela histórica militar, mientras que El impostor (Best Seller | Ficción) se presenta como novela sin esa delimitación temática.",
+      "texto": "Soldados de Salamina también parte de una investigación sobre el pasado español, pero intenta esclarecer por qué un soldado perdonó la vida a un prisionero durante la Guerra Civil. El impostor estudia una identidad falsa construida alrededor de la deportación nazi. Ambas obras combinan reconstrucción histórica y preguntas sobre la verdad de los relatos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -30,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc6a0728133ca204",
+  "encargo": 2,
+  "fuente_hash": "d42d6518acaee6bd",
   "origen": "copilot-web"
 }

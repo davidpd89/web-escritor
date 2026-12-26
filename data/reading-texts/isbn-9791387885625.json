@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen series de cómic con misterio y aventuras. No encaja con quien busque empezar la historia desde el principio, porque el título lo identifica como el n.º 14.",
+      "texto": "Para quien sigue la serie por el palacio interior y sus casos médicos. El número 14 pone el foco en Xiaolan, el bebé de Gyokuyou y la llamada al padre adoptivo de Maomao.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Devir en castellano, el formato habitual para seguir una colección de cómic. Sus 184 páginas corresponden a un tomo de extensión media dentro de la serie. Como el título lo identifica como el n.º 14, conviene tener los tomos anteriores a mano para seguir la historia.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Está indicado a partir de 13 años. Conviene saber que aparecen un embarazo con el bebé de nalgas, el alboroto de un fantasma en el Palacio Adamantino y un malestar en el centro de aprendizaje.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mezcla vida cortesana y observación sanitaria en escenas concretas: un postre helado para salvar a Xiaolan, un embarazo de riesgo y una visita al centro de aprendizaje. El encuentro inesperado final deja el misterio abierto hacia el siguiente tomo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de la boticaria núm. 15, de Hyuganatsu, continúa la misma serie y el mismo personaje central. Los diarios de la boticaria núm. 14, de Hyuganatsu, se diferencia por ser el tomo anterior, con su propio tramo de la historia.",
+      "texto": "Tras Los diarios de la boticaria 13, con caza y arma de fuego, este tomo vuelve a un caso de palacio. Los diarios de la boticaria núm. 15 saca a Maomao hacia la aldea de Shisui y un festival.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791387885298",
         "isbn-9791387885823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bdbad7d06fffb84",
+  "encargo": 2,
+  "fuente_hash": "7fca481429ee569d",
   "origen": "meta-web"
 }

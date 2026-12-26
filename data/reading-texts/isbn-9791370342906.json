@@ -4,40 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colores del bosque (Cintas de colores) aprende colores dentro del bosque, en 12 páginas con cintas que los refuerzan. Cada color se nombra vinculado a ese entorno, no en una lista abstracta de colores. Sirve para quien quiere asociar color y escenario natural en un álbum breve de cartón.",
+      "texto": "Los colores asociados al bosque se presentan a los niños pequeños mediante cintas que aparecen al avanzar las páginas. El mecanismo permite relacionar cada nuevo color con un elemento visual del libro. Sus páginas de cartón ofrecen una actividad breve de observación y reconocimiento cromático.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Señalar la cinta, nombrar su color y buscar ese mismo color en la página del bosque ordena la actividad. Las cintas de colores acompañan las 12 páginas y dan un apoyo táctil y visual a cada nombre. Al repetir el recorrido, se puede pedir que se encuentre la cinta del color que se diga.",
+      "texto": "Al pasar cada página aparece una cinta correspondiente a un nuevo color del bosque. El niño puede observarla, identificar su tonalidad y relacionarla con lo que muestra el libro. La secuencia permite repasar los colores volviendo a las páginas anteriores y comparando las cintas que van apareciendo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cintas de colores y páginas de cartón definen la edición en tapa dura de Susaeta Ediciones, fechada el 2026-04-14. Colores del bosque tiene 12 páginas en castellano y no consta en tapa blanda. Tampoco hay versión digital, porque las cintas forman parte del objeto físico que se manipula.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colores de la granja (Cintas de colores) comparte cintas y aprendizaje de colores, pero traslada la escena a la granja. Colores del mar (Cintas de colores) lleva esos colores al mar.",
+      "texto": "Colores de la granja utiliza las mismas cintas para enseñar tonalidades vinculadas al entorno rural. Colores del mar mantiene el mecanismo de aparición progresiva, pero cambia el escenario por el ámbito marino. Colores del bosque organiza el reconocimiento cromático alrededor de elementos forestales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370342890",
@@ -47,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cd894394775d17b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b7504099f9dcce06",
+  "origen": "copilot-web"
 }

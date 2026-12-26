@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de Spondylus - Libro 1: La Bruma de los Tiempos, firmado por José Antonio Fenoll Martín-Cobos Fenoll Martín-Cobos. Combina fantasía y aventuras en una entrega inicial publicada el 2026-11-19. Quien busque un arranque de serie en castellano con este enfoque tiene aquí el punto de partida.",
+      "texto": "Lectores adultos de thriller histórico y fantasía que empiezan una saga por su primer libro. Una sociedad secreta llamada Spondylus custodia desde hace milenios un manuscrito sobre el origen humano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única opción registrada para Spondylus - Libro 1: La Bruma de los Tiempos, con 238 páginas. La edición de Jose Antonio Fenoll Martín-cobos reúne el texto en castellano bajo el ISBN 9788409953479.",
+      "modulo": "encaje_documentado",
+      "texto": "Seres ancestrales fundaron Spondylus y dejaron huella en momentos clave sin exponerse a la ciencia oficial. La narración salta de un pasado remoto a nuestros días entre mitología, enigmas y sentimientos humanos.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto del volcán también esconde criaturas extraordinarias y un viaje que revela un secreto, en Lanzarote y en clave contemporánea. Dragon Quest Emblem of Roto II es manga de búsqueda y recuerdos, no novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388238246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64b7f8eda315ad7d",
-  "origen": "gemini-web"
+  "fuente_hash": "3ae189a8ddbaf44e",
+  "origen": "meta-web"
 }

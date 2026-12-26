@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que lee cuentos breves, con una gotera en una madriguera como punto de partida del título. Sus 32 páginas quedan cortas para quien ya lee novelas infantiles por capítulos.",
+      "texto": "Interesa a niños desde 3 años que disfrutan investigaciones vecinales con animales y humor. Cristina Oleby sigue a Topillo, cuya cena se interrumpe por una gotera en su madriguera.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hay una gotera en la madriguera (Miau) consta en tapa dura y en Kindle, con 32 páginas de cuento infantil. En tapa dura aguanta mejor el uso repetido en casa, las manos pequeñas y el paso de un lector a otro; en Kindle se lleva en una pantalla fuera de casa si ya se lee en digital. Para regalar o para biblioteca infantil, la cubierta rígida protege más el álbum breve.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 3 años y 32 páginas en tapa dura o Kindle dejan subida piso a piso hasta Lirón y demás vecinos. Cada madriguera tiene gotera mayor, así que la pregunta se repite con variación. Ilustra Tamara Anegón.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con ¡Socorro!, de Cristina Oleby, Lucía Serrano, por compartir a Cristina Oleby en la autoría. Hay una gotera en la madriguera (Miau) se diferencia por el problema doméstico que anuncia su título.",
+      "texto": "¡Socorro! pone a un cangrejo a buscar descanso para sus tenazas en un arrecife oceánico. Hay una gotera en la madriguera investiga agua que crece de piso en piso bajo tierra. Ambos usan animales pequeños ante un problema cotidiano.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387614485"
@@ -36,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5fcdaa614611a26",
+  "encargo": 2,
+  "fuente_hash": "ff1b08681c4401aa",
   "origen": "meta-web"
 }

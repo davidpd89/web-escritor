@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LAOZI aparece como autor de El libro del tao liberado, publicado por Clásicos Liberados en 312 páginas. El tao y el adjetivo liberado definen la presentación: un clásico de pensamiento en volumen extenso. Quien busque una edición breve debe contar con esas 312 páginas.",
+      "texto": "Interesa a lectores del Tao que quieren objeto artístico ilustrado, no solo texto clásico. Calpurnio lo ilustró en los últimos meses de su vida y Manel Ollé lo tradujo del chino en 312 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Clásicos Liberados publica El libro del tao liberado en tapa dura, con 312 páginas. LAOZI queda así en un volumen rígido y extenso, sin tapa blanda, Kindle o audiolibro entre los formatos disponibles. El nombre Clásicos Liberados refuerza la identificación de esta presentación.",
+      "modulo": "esta_edicion",
+      "texto": "Clásicos Liberados lo da en tapa dura totalmente ilustrado por Calpurnio, con infografía de Alberto Lucas sobre era axial. Suma ensayo de Alessandro Macarrone y antología con San Juan de la Cruz o Richard Feynman.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Duda, sabiduría oriental, mística occidental y física cuántica conviven sin solemnidad ni dogmas. La colección devuelve el clásico limpio y vivo, como legado artístico y revelación final de Calpurnio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro del Tao, de Lao-Tse, comparte el núcleo del título con El libro del tao liberado, de LAOZI. La diferencia para decidir está en liberado y en Clásicos Liberados, que identifican esta presentación de 312 páginas en tapa dura. Frente a Lao-Tse, aquí la firma recogida es LAOZI.",
+      "texto": "Tao Te Ching se centra en poder, liderazgo y armonía con la naturaleza, sin ilustraciones de Calpurnio. El libro del Tao destaca lo suave frente a lo inflexible, sin ensayo cuántico ni infografía axial.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057901"
+        "isbn-9788491057901",
+        "isbn-9791370199005",
+        "isbn-9788467084498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60d0195200118b54",
+  "encargo": 2,
+  "fuente_hash": "1771edb08b37edcd",
   "origen": "meta-web"
 }

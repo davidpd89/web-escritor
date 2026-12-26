@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien juega a Dungeons & Dragons y quiere consultar Dungeons & Dragons. Compendio de monstruos & criaturas (D&D Ilustrados) de Jim Zub. No encaja con quien espera una novela al uso, porque es un compendio ilustrado incluido en aventuras, fantasía y relatos.",
+      "texto": "Las criaturas de Dungeons & Dragons se presentan aquí para jóvenes aficionados al juego de rol y a la creación de mundos fantásticos. Jim Zub reúne perfiles ilustrados de monstruos y encuentros que sirven para conocer el universo del juego. También puede utilizarse como fuente de ideas para inventar aventuras propias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 256 páginas aguantan la consulta repetida y el uso en mesa de Dungeons & Dragons. Compendio de monstruos & criaturas (D&D Ilustrados). Es el formato recogido para este título.",
+      "modulo": "esta_edicion",
+      "texto": "Este compendio reúne materiales procedentes de los seis primeros libros de Guía del Joven Aventurero e incorpora contenido nuevo. La selección incluye ilustraciones, perfiles de criaturas y comentarios especializados. La traducción castellana es de Jaume Muñoz Cunill y el volumen agrupa los materiales en 256 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Los perfiles de monstruos de Dungeons & Dragons permiten consultar criaturas antes de imaginar encuentros o construir escenarios. Las ilustraciones ayudan a visualizar seres que habitan cavernas, bosques y montañas. El material funciona como referencia para preparar historias de fantasía y familiarizarse con el repertorio del juego de rol.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Predator: blanco, negro y sangre, de Joe Kelly, Raffaele Ienco, Alvaro Lopez, Brian Level, Jim Zub, comparte autoría de Jim Zub y el enfoque en criaturas de universo fantástico. Se diferencia en que Predator: blanco, negro y sangre pertenece a otro universo y no es un compendio de referencia de Dungeons & Dragons.",
+      "texto": "Predator: blanco, negro y sangre también reúne criaturas amenazantes y situaciones de peligro, pero desarrolla sus encuentros mediante relatos de cómic. El compendio de Dungeons & Dragons presenta monstruos como material de consulta ilustrado. Su finalidad incluye proporcionar elementos para construir aventuras, no solo leer historias terminadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370581664"
@@ -35,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71cc03d1570db9e9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "acc38642f4725442",
+  "origen": "copilot-web"
 }

@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómics de humor centrados en música y vida cotidiana y ya conoce a Aki Hamazi. No encaja con quien no disfruta del formato cómic y novela gráfica ni de las historias episódicas en tapa blanda.",
+      "texto": "Este segundo tomo interesa a lectores que desean continuar explorando la vida cotidiana de Kikuri Hiroi. Su faceta de intérprete musical contrasta con una existencia marcada por las deudas, las dificultades domésticas y el consumo excesivo de alcohol.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De momento solo está en Tapa blanda. Con sus 200 páginas resulta manejable para llevar, coleccionar junto al volumen anterior y leer sin aparato.",
+      "modulo": "encaje_documentado",
+      "texto": "La seguridad que Kikuri demuestra sobre el escenario convive con una considerable desorganización fuera de él. La narración encuentra su materia humorística en las contradicciones entre la dedicación profesional de la protagonista, sus problemas económicos y sus hábitos de consumo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Bcchi The Rock! Las Borracheras de Kikuri Hiroi 01, de Aki Hamazi comparte autor y universo, pero el título lo identifica como el n.º 02 y continúa la trama. Frente a Bocchi The Rock 01, de Aki Hamazi mantiene el humor y el dibujo, aunque este spin-off se centra en Kikuri Hiroi.",
+      "texto": "Bcchi The Rock! Las Borracheras de Kikuri Hiroi 01 introduce la transformación personal de una joven cuya habilidad musical le permite superar parte de su aislamiento. El segundo tomo continúa la serie dedicada a esta intérprete, cuyo desempeño artístico convive con dificultades económicas y personales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388355004",
-        "isbn-9788410213517"
+        "isbn-9791388355004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c8c823d76f472de",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ce095683443564d9",
+  "origen": "chatgpt-web"
 }

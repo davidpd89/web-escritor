@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joan Miró y Daniel Pennac firman este título de la COLECCIÓN INFANTIL, pensado para público infantil interesado en arte y diseño. Sus 40 páginas concentran la propuesta en un formato breve.",
+      "texto": "Familias que miran arte con niños encontrarán a un padre y su hija inventando una historia desde cuadros de Joan Miró. Una granja con animales, una luna azul y un cielo inmenso alimentan confesiones, poesía y creatividad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Daniel Pennac narra doce obras seleccionadas de Miró en un álbum en tapa dura de 40 páginas, traducido por Pablo Martín Sánchez. La gracia está en el cruce: Pennac ilustrado por Miró y Miró contado por Pennac.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "traduccion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Duomo Ediciones publica La vuelta al cielo (COLECCIÓN INFANTIL) en tapa dura, con 40 páginas en castellano. Joan Miró y Daniel Pennac firman un volumen breve de arte y diseño, y ese es el único formato disponible recogido.",
+      "modulo": "lecturas_afines",
+      "texto": "Cómo dibujar cualquier cosa para niños, de Christopher Hart, enseña a dibujar 365 motivos paso a paso desde los 5 años. La vuelta al cielo no da ejercicios: propone mirar doce Miró y convertirlos en relato entre padre e hija.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788498748239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a2d8e78caf8c09f",
+  "encargo": 2,
+  "fuente_hash": "01dc76bc69095efd",
   "origen": "meta-web"
 }

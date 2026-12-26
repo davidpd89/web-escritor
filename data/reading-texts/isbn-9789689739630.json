@@ -1,47 +1,38 @@
 {
   "id": "isbn-9789689739630",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enigma de amor se presenta como una obra poética de María Carmín. Su título vincula el amor con la idea de enigma, una combinación que orienta la lectura hacia ese asunto desde el propio nombre del libro. WAS Editorial publica el volumen, que tiene 138 páginas.",
+      "texto": "Lectoras de poemas de amor en varios idiomas encuentran versos convertidos al inglés, francés e italiano. María Carmín comparte lecciones de no tener siempre razón y de amar sin misma reacción, con Te extraño y Te quiero mucho.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vida arcana e incierta se afronta viviendo sin miedo a experimentar y luchar por sueños. Conexión con otro idioma acompaña misterio de palabra amor en poemario breve de 138 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Enigma de amor puede elegirse en tapa blanda o Kindle. La edición impresa de WAS Editorial tiene 138 páginas, está escrita en castellano y lleva la firma de María Carmín. Kindle constituye la alternativa digital de esta publicación poética.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Tú me quieres alba: POESÍA DE MUJERES HISPANOHABLANTES (SXVI – SXX) comparte con Enigma de amor el vínculo entre poesía y relaciones afectivas sugerido por sus títulos. La primera reúne voces de mujeres hispanohablantes de distintos periodos, mientras que Enigma de amor está firmado por María Carmín. La distinción principal está entre una recopilación de autoras y una obra de autoría individual.",
+      "texto": "Cuando habla mi corazón mira cielo nocturno oscuro iluminado por luna en imagen única. La piel soñando trata dormir y despertar entre sueños, deseo y pérdida, sin versiones en tres idiomas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798275148275"
+        "isbn-9791387999254",
+        "isbn-9789564242118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2eccfdb2d9dc12d6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3cc97859421443c7",
+  "origen": "meta-web"
 }

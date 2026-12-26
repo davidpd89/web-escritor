@@ -4,52 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La señora Dalloway. Edición limitada con cantos decorados (EDICIÓN CON CANTOS TINTADOS) se orienta a lectores adultos interesados en la narrativa clásica de Virginia Woolf. Esta publicación de Austral Editorial combina la obra literaria con una presentación física identificada expresamente como edición limitada.",
+      "texto": "Los monólogos interiores hacen de esta novela una lectura adecuada para adultos interesados en la complejidad psicológica de los personajes. Clarissa Dalloway reconsidera sus elecciones sentimentales y familiares mientras prepara una fiesta, dentro de un retrato de la condición femenina en la sociedad londinense.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una celebración prevista para una noche de junio de 1923 desencadena una revisión íntima de las decisiones tomadas por Clarissa. Los recuerdos de Peter Walsh y las expectativas del próximo encuentro con antiguas amistades permiten entrelazar distintos momentos de su existencia dentro de una sola jornada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos decorados y tintados son el rasgo distintivo de La señora Dalloway. Edición limitada con cantos decorados (EDICIÓN CON CANTOS TINTADOS). Austral Editorial identifica expresamente esta publicación de Virginia Woolf como una edición limitada, diferenciada por el acabado de los bordes de sus páginas.",
+      "texto": "Los motivos florales y la decoración de los cantos caracterizan esta edición limitada de Austral Editorial. La novela se presenta en tapa dura, con 240 páginas que recogen la narración introspectiva de una jornada en la vida de Clarissa Dalloway.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 240 páginas de La señora Dalloway. Edición limitada con cantos decorados (EDICIÓN CON CANTOS TINTADOS) se presentan en tapa dura. Austral Editorial publicó esta versión en castellano el 2026-02-04, con una encuadernación que acompaña su presentación especial.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orlando (Contemporánea | Narrativa) comparte con La señora Dalloway. Edición limitada con cantos decorados (EDICIÓN CON CANTOS TINTADOS) la autoría de Virginia Woolf y su vinculación con la narrativa literaria. Orlando aparece identificado dentro de Contemporánea | Narrativa, mientras que Austral Editorial distingue La señora Dalloway mediante una edición limitada con cantos tintados.",
+      "texto": "Al faro comparte la utilización de una situación cotidiana como punto de partida narrativo, en su caso una posible excursión familiar. La señora Dalloway sitúa esa experiencia en un entorno urbano y desarrolla los recuerdos y las inquietudes de sus personajes alrededor de los preparativos de una fiesta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788490623831"
+        "isbn-9781836472568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cee7dfd9e68044a5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8dcb47c5906dcf58",
+  "origen": "chatgpt-web"
 }

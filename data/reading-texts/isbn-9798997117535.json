@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doña Stella pone nombre propio a una narrativa contemporánea de 400 páginas firmada por Juan Carlos Mazuera. La inclusión editorial en familia y crianza orienta la búsqueda hacia historias centradas en vínculos familiares, no hacia un manual de crianza.",
+      "texto": "Quienes prefieren sagas familiares centradas en la figura materna y la memoria íntima. Juan Carlos Mazuera reconstruye en 400 páginas la vida de Doña Stella entre mudanzas y escasez.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La casa de san Fernando comparte autor, Juan Carlos Mazuera, y el anclaje en un nombre propio como eje del título. Frente a ese otro título suyo, Doña Stella se distingue por poner a una persona, Stella, en el centro nominal de sus 400 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Retoma el hilo de El niño que juró salir del agujero para centrar el relato en la madre que sostuvo a cinco hijos. El conflicto se despliega entre mudanzas, hambre y afecto en Piendamó sin suavizar las carencias. Funciona como retrato íntimo antes que como crónica de época.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga directamente con La casa de san Fernando al retomar el universo de Juan Carlos Mazuera, pero enfoca el retrato en una sola matriarca más que en el coro de la casona. Frente a Clara del Pas, la reina del helado, cambia el ascenso social por la resistencia cotidiana.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798997117528"
+        "isbn-9798997117528",
+        "isbn-9788433952295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "853308b9df59dccf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a152042e035a3b3b",
+  "origen": "gemini-web"
 }

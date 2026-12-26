@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brian K. Vaughan y Niko Henrichon firman Espectadores (Thriller), una novela gráfica de 344 páginas. Planeta Cómic la clasifica en cómic y novela gráfica.",
+      "texto": "Para lectores de novela gráfica adulta que aceptan sexo y violencia mirados de frente. Brian K. Vaughan y Niko Henrichon cruzan romance sobrenatural y posible fin del mundo en Nueva York.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dentro de cientos de años, una mirona muerta en nuestro presente y un pistolero del pasado remoto vagan como fantasmas. Su encuentro coincide con el posible final del mundo de los vivos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "344 páginas en tapa blanda es la edición impresa de Planeta Cómic. Espectadores (Thriller) también consta en Kindle.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los leones de Bagdad (DC Pocket), de Brian K. Vaughan, comparte autor con Espectadores (Thriller). Saga Integral nº 01: 1 (Ciencia ficción), de Brian K. Vaughan y Fiona Staples, se anuncia como ciencia ficción, frente al thriller que indica el título de Espectadores (Thriller).",
+      "texto": "Los leones de Bagdad comparte a Niko Henrichon y sitúa la violencia tras el bombardeo del zoológico de Bagdad en primavera de 2003. Saga nº 01, de Brian K. Vaughan con Fiona Staples, abre en cambio una serie de ciencia ficción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
         "isbn-9788410134317",
-        "isbn-9788413411446"
+        "isbn-9788468478876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d62b6569ce7ac917",
+  "encargo": 2,
+  "fuente_hash": "0a25763a77ae20f6",
   "origen": "meta-web"
 }

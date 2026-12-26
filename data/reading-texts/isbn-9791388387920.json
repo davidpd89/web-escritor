@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroshima (Historia), de John Hersey, reconstruye las consecuencias humanas del bombardeo atómico del 6 de agosto de 1945 mediante seis testimonios de supervivientes. Es una crónica periodística de historia contemporánea centrada en experiencias individuales. Entre las personas entrevistadas figuran Toshiko Sasaki, Hatsuyo Nakamura y el reverendo Kiyoshi Tanimoto.",
+      "texto": "Crónica periodística de 192 páginas para lectores que buscan la huella humana del ataque nuclear de agosto de 1945 a través de seis testimonios. John Hersey reúne a supervivientes como Toshiko Sasaki o el doctor Masakazu Fuji en una edición de Debate en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El reportaje que John Hersey escribió para The New Yorker en 1946 se presenta en esta versión de Hiroshima (Historia) como un volumen independiente. Debate lo publica en castellano el 25 de febrero de 2027, con 192 páginas y encuadernación en tapa blanda. Su origen periodístico permite distinguir el texto de una investigación histórica concebida originalmente como libro.",
+      "texto": "Edición en tapa blanda de Debate que recupera el reportaje surgido del encargo de The New Yorker en el verano de 1945. Reunió seis testimonios de supervivientes de Hiroshima y se publicó en libro poco después de agotar la revista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "edicion",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Los efectos inmediatos de la bomba atómica sobre la población de Hiroshima se presentan a través de seis supervivientes con circunstancias diferentes. John Hersey entrevistó a profesionales sanitarios, religiosos y civiles, entre ellos el médico Masakazu Fuji y la viuda Hatsuyo Nakamura. La reconstrucción privilegia las experiencias personales frente a una explicación exclusivamente militar del ataque.",
+      "texto": "Las consecuencias cotidianas tras la bomba atómica articulan este texto a partir de seis trayectorias individuales, entre ellas la de Hatsuyo Nakamura y el reverendo Kiyoshi Tanimoto. Prioriza el seguimiento de personas concretas sobre el parte militar o diplomático.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hiroshima comparte vocación documental con Guerra civil, aunque cambia la campaña militar de la antigüedad por el impacto civil de un arma atómica. Frente a De Europa y América: 1955-1960 / From Europe and America: 1955-1960, concentra el reportaje en un único episodio y un puñado de vidas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789585863729",
+        "isbn-9791387896669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "caf0a5b44584d9d5",
-  "origen": "copilot-web"
+  "origen": "gemini-web",
+  "encargo": 2
 }

@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De hortensias y humo, de Elena Azcondo, es una obra poética para lectores adultos. Su título reúne dos imágenes concretas, las hortensias y el humo, dentro de una publicación de 70 páginas clasificada como poesía.",
+      "texto": "Para lectores de poesía cotidiana, Elena Azcondo ordena, suelta y entiende desde principio descolocado. Silencio se hace voz en verso entre conversaciones diarias, gestos y sueños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De hortensias y humo se publica en tapa blanda, con 70 páginas en castellano. Grupo Editorial Trav presenta esta edición de Elena Azcondo, identificada con el ISBN 9791399092547 y fechada el 22 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Ordenar, soltar, entender y quedarse con lo esencial convierte el silencio en voz y verso, entre conversaciones diarias, gestos y sueños. Es protesta y agradecimiento a la vez, con banda sonora de infancia y juventud marcando música y ritmo de los poemas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de 70 páginas en Grupo Editorial Trav, un poemario breve para leer de una sentada y volver a los detalles. Lo terrenal y lo etéreo, lo sublime y lo cotidiano, familia y ensueño se conjugan en fondo y forma.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Despedidas, de Ulyses Villanueva, entiende poesía como territorio de soledad y afectos. De hortensias y humo busca en cambio amabilidad cotidiana, frente a meditación sobre estar vivos en Algo referente al alma.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387604639",
+        "isbn-9791388122132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3393512178120b99",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "09b393b06bbebfe4",
+  "origen": "meta-web"
 }

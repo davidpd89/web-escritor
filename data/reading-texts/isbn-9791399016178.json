@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación literaria entre Federico García Lorca y Góngora centra una lectura destinada a quienes desean profundizar en la reflexión sobre poesía. El volumen pertenece a Bolsilibros Clásicos y concentra este asunto en 86 páginas.",
+      "texto": "Quienes estudian a Góngora encontrarán una aproximación a su lenguaje poético desde la perspectiva de Federico García Lorca. La conferencia pronunciada en el Ateneo de Granada ayuda a comprender la admiración que despertaba su escritura entre los integrantes de la generación del 27.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La imagen poética y la construcción de metáforas constituyen el centro del análisis gongorino. Lorca examina estos recursos expresivos en un momento de renovación literaria, cuando los poetas de su entorno compartían la búsqueda de una expresión poética depurada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juego y teoría del duende (Flamenco y cultura popular) comparte el interés por la reflexión literaria y artística, aunque incorpora el ámbito del flamenco. Prosa literaria completa (Obras Completas) ofrece una recopilación más amplia de los textos en prosa de Federico García Lorca, frente al estudio centrado en Góngora.",
+      "texto": "Juego y teoría del duende comparte el origen oral de estos textos y el interés por la reflexión estética de Lorca. Su edición crítica permite estudiar la elaboración de aquella conferencia, mientras La soledad insegura concentra la atención en los procedimientos poéticos de Góngora.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388019654",
         "isbn-9791388127267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8b2d3d3197d4027",
+  "encargo": 2,
+  "fuente_hash": "d8416d2c51d12a5d",
   "origen": "chatgpt-web"
 }

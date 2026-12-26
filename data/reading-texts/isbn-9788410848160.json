@@ -1,46 +1,47 @@
 {
   "id": "isbn-9788410848160",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Truco o trato, de Hannah Campling, es un título infantil de solo 24 páginas. Esa extensión lo sitúa en lecturas muy breves para público infantil, lejos de una novela juvenil por capítulos.",
+      "texto": "Desde los 4 años, gustará a pequeños lectores que disfrutan preparando la celebración de Halloween. La combinación de un cuento y propuestas creativas permite alternar momentos de lectura con actividades relacionadas con esta festividad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Truco o trato, de Hannah Campling, se publica en castellano en tapa blanda de Susaeta Ediciones, con fecha 2026-10-21. Sus 24 páginas quedan solo en papel, sin tapa dura, Kindle ni audiolibro.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las pinturas y pegatinas incluidas sirven para realizar las propuestas creativas junto con las manualidades del conjunto. La caja permite conservar los materiales y volver a utilizarlos durante futuras celebraciones de Halloween.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "idioma",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El conjunto festivo incorpora material impreso de 24 páginas y recursos para realizar actividades manuales. Su planteamiento permite que los niños a partir de 4 años participen mediante tareas breves, alternando la atención al cuento con la manipulación de materiales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 cuentos cortos reúne muchos relatos, mientras Truco o trato concentra su propuesta en 24 páginas y un solo título. Bajo el mar, por su parte, se describe con láminas de animales del mar y marco magnético, un planteamiento de actividad distinto.",
+      "texto": "Mandalas en piedra y Truco o trato comparten el interés por la expresión creativa mediante manualidades. El primero concentra sus propuestas en la elaboración de mandalas, mientras que Truco o trato combina diferentes actividades plásticas con un cuento ambientado en la celebración de Halloween.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370343132",
-        "isbn-9791370343163"
+        "isbn-9791370345907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b32f6e0fb19867d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a0b4254cd04169c9",
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Danza es el asunto único del libro de Elena Macías y Deli Sánchez, resuelto en 75 páginas. Esa brevedad lo separa de un tratado extenso de arte y diseño y lo acerca a una aproximación corta a la disciplina. Editora Regional de Extremadura lo publica en castellano.",
+      "texto": "La historia de la danza se acerca a niños interesados en el baile mediante conversaciones imaginarias con sus artistas. Iria conduce los encuentros y plantea cuestiones sobre la formación, las emociones y el trabajo creativo de bailarines y coreógrafos. Las ilustraciones de Elena Macías acompañan las explicaciones y muestran diferentes personalidades del mundo de la danza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editora Regional de Extremadura edita 75 páginas en tapa blanda. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Esta publicación de 75 páginas combina entrevistas ficticias con ilustraciones realizadas por Elena Macías. La protagonista, Iria, sirve de enlace entre los lectores infantiles y distintas figuras de la danza. El texto y las imágenes proceden de dos creadoras nacidas en Mérida y formadas en baile, una experiencia que orienta la representación del trabajo artístico.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El aprendizaje de la danza se presenta desde las experiencias personales y los procesos creativos de sus intérpretes. Las entrevistas imaginadas permiten preguntar por los comienzos profesionales, la preparación y las decisiones coreográficas. Iria introduce esas cuestiones desde la curiosidad infantil, mientras los dibujos aportan una interpretación visual de los artistas y sus formas de expresión.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo vivir una vida con arte también acerca los procesos creativos al lector, pero propone reflexiones y actividades artísticas para la vida cotidiana. Un viaje por la danza se concentra en bailarines y coreógrafos mediante entrevistas imaginarias adaptadas al público infantil. Ambos relacionan creación y experiencia personal, aunque el segundo utiliza una protagonista y dibujos para explicar una disciplina escénica concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388324239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aac5268153bf8f3a",
-  "origen": "meta-web"
+  "fuente_hash": "7b48b2120fd0152b",
+  "origen": "copilot-web"
 }

@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por la escritura original de Jane Austen y sus equivalencias en castellano define el público de este volumen. Su presentación bilingüe permite alternar ambos idiomas durante la lectura de un clásico literario.",
+      "texto": "Sanditon permite leer un fragmento narrativo de Jane Austen en inglés y español dentro del mismo volumen. Interesa a lectores que estudian inglés mediante literatura y quieren contrastar ambas lenguas sin cambiar de libro. La organización incluye un prólogo y doce capítulos, por lo que se trata de una obra fragmentaria y no de una novela completa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El componente humorístico sitúa este fragmento de Jane Austen dentro de la narrativa clásica con elementos de comedia. El contenido literario se distribuye en 12 capítulos precedidos por un prólogo.",
+      "texto": "El carácter fragmentario de Sanditon condiciona la lectura: el volumen reúne un prólogo y doce capítulos, sin presentar una novela terminada. Su disposición bilingüe permite examinar el texto inglés junto a su versión española. El interés está en acceder al material narrativo conservado y observar cómo se expresa en las dos lenguas.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La presentación bilingüe de Rosetta Edu dispone el texto inglés y su traducción española en paralelo, lo que permite contrastar directamente las expresiones y construcciones de Jane Austen con su equivalente traducido. El volumen tiene 160 páginas, el doble que Sanditon: Nueva traducción al español: 84 (Clasicos en espanol), del mismo sello. Ambos recogen el fragmento novelístico, pero esta presentación incorpora las dos versiones lingüísticas.",
+      "texto": "Rosetta Edu presenta Sanditon como texto paralelo en inglés y español dentro de su colección Ediciones Bilingues. El volumen incorpora un prólogo y doce capítulos del fragmento narrativo. Su rasgo distintivo es la posibilidad de consultar ambas versiones lingüísticas en una misma publicación de 160 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sanditon: Nueva traducción al español: 84 (Clasicos en espanol) reproduce el mismo fragmento novelístico con su prólogo y su división en capítulos. La diferencia práctica entre ambos volúmenes es que aquel presenta la traducción castellana, mientras que este incorpora también el texto inglés.",
+      "texto": "Sanditon: Nueva traducción al español recoge el mismo fragmento de doce capítulos, pero se presenta como una versión española. Los Watson también es una narración inacabada de Jane Austen y permite acercarse a su proceso creativo. Esta edición de Sanditon añade la lectura paralela en inglés y español como diferencia principal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781836472674"
+        "isbn-9781836472674",
+        "isbn-9791387752224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a6a3589d6cc01ee",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "9386a386c650cd64",
+  "origen": "copilot-web"
 }

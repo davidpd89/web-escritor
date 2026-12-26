@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor que pasa (Novela) se clasifica como novela histórica de Care Santos en Booket. Sus 432 páginas lo sitúan fuera de la narrativa juvenil que marcan otros títulos afines de la autora.",
+      "texto": "Gustará a lectores adultos de crónica familiar que parten de cartas halladas tras morir la madre. Antonio y Claudina, familias andaluza y barcelonesa, atraviesan España de los cincuenta y sesenta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuatro vías constan para El amor que pasa (Novela) de Care Santos: tapa dura, tapa blanda, Kindle y audiolibro. El libro de bolsillo de Booket citado suma 432 páginas en castellano y lleva ISBN 9788423369942, con fecha editorial del 13 de mayo de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Caja con cartas tras morir la madre abre indagación íntima y literaria sobre Antonio y Claudina, familias andaluza y barcelonesa. España de los años cincuenta y sesenta, país en transformación, enmarca amor que parecía imposible. De qué nos enamoramos, qué precio pagamos y qué heredamos guían 432 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "edicion",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "isbn13"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lunes se refugia en habitación y silencio juvenil tras una traición reciente. El amor que pasa abre caja de cartas de décadas y reconstruye amor de los padres en época de transformación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ab1217e02dce884",
+  "encargo": 2,
+  "fuente_hash": "bd9a3952fedc3a0c",
   "origen": "meta-web"
 }

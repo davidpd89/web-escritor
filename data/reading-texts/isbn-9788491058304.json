@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en conocer varias novelas románticas de Jane Austen pueden comenzar por las obras reunidas en este estuche. La selección comprende Orgullo y prejuicio y Sentido y sensibilidad, sin limitar la compra a una única novela.",
+      "texto": "Las dos novelas del estuche interesan a lectores de Jane Austen que buscan romances clásicos con crítica social. Orgullo y prejuicio enfrenta el deseo de Lizzy de casarse por amor con las ambiciones matrimoniales de su madre. Sentido y sensibilidad contrapone las reacciones de Elinor y Marianne ante la pérdida familiar y las decepciones sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Orgullo y prejuicio examina cómo la fortuna y la posición social condicionan las posibilidades matrimoniales de las hermanas Bennet. Sentido y sensibilidad presenta a las Dashwood después de perder a su padre y contrapone prudencia e impulsividad. La lectura conjunta permite comparar dos conflictos donde las expectativas sociales interfieren en las decisiones afectivas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La decoración de los cantos identifica este estuche de Penguin Clásicos dentro de su campaña de ediciones especiales. Orgullo y prejuicio y Sentido y sensibilidad se comercializan juntos, con encuadernación en tapa dura y textos en castellano.",
+      "texto": "El estuche reúne Orgullo y prejuicio y Sentido y sensibilidad en una presentación de tapa dura de Penguin Clásicos. Pertenece a la campaña de ediciones con cantos tintados y permite conservar ambas novelas en un mismo conjunto. La selección concentra dos historias de Jane Austen sobre matrimonio, diferencias económicas y autonomía sentimental.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Austen (edición estuche con: Orgullo y prejuicio | Sentido y sensibilidad) (edición icónica): Ediciones icónicas contiene las mismas novelas en otra presentación editorial. Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen) amplía esa selección mediante la incorporación de Emma.",
+      "texto": "Lata Jane Austen reúne las dos novelas de este estuche y añade Emma, ampliando el recorrido por las protagonistas de la autora. Sentido y sensibilidad ofrece por separado la historia de las hermanas Dashwood. El estuche de dos obras permite comparar directamente el conflicto entre Lizzy y Darcy con las distintas actitudes sentimentales de Elinor y Marianne.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057345",
-        "isbn-9788491058311",
-        "isbn-9788408305200",
-        "isbn-9791370093068"
+        "isbn-9788491058229",
+        "isbn-9788427256750",
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ce287db8160b65d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "455044d36585e207",
+  "origen": "copilot-web"
 }

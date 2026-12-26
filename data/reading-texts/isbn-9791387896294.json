@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metafísica, de Aristóteles, corresponde a una lectura de filosofía clásica centrada en la disciplina que da título a la obra. Gredos publica el tratado en castellano, en una edición de 728 páginas que permite identificar su extensión antes de elegirlo.",
+      "texto": "Lectores avanzados de filosofía primera tienen 728 páginas en catorce libros de escritos independientes. Aristóteles aborda temas diversos sin sistema perfectamente acabado, con finalidad educativa original.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Metafísica figura en tapa dura, tapa blanda, Kindle y audiolibro. La edición de Gredos tiene 728 páginas en tapa dura; las otras presentaciones ofrecen alternativas de encuadernación, lectura digital y escucha para esta obra de Aristóteles.",
+      "modulo": "esta_edicion",
+      "texto": "Nueva edición actualizada en tapa dura Gredos, de 728 páginas, con introducción completísima de Carlos Megino. Ayuda a entrar en filósofo de Estagira y en ciencia más allá de física.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "edicion",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Filosofía primera construida desde escritos independientes de finalidad educativa, reunidos en catorce libros. El enfoque no ofrece un sistema perfectamente acabado: aborda diferentes temas y su concepción integral da lugar a la ciencia más allá de la física.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acerca del alma: 027 y Metafísica pertenecen a la obra filosófica de Aristóteles, pero sus títulos delimitan objetos de estudio diferentes. Acerca del alma: 027 dirige la atención hacia el alma, mientras Metafísica se presenta como un tratado de la disciplina filosófica que le da nombre.",
+      "texto": "Ética a Nicómaco busca en 320 páginas cómo vivir para la felicidad plena con naturaleza, costumbre y razón. Metafísica busca en 728 páginas y catorce libros los principios de la filosofía primera, desde escritos independientes de origen educativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788424939397"
+        "isbn-9791387896652",
+        "isbn-9788491058113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64569686f89f6805",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f67ec26ad09498f6",
+  "origen": "meta-web"
 }

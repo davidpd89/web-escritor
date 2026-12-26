@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes de tercero o cuarto del Grado en Matemáticas son el nivel que Celso Martínez Carracedo presupone para seguir 241 páginas de demostraciones con rigor y detalle. Con esa base, el libro se presenta casi autocontenido y añade esquemas, figuras y un diagrama inicial de relaciones entre capítulos. Ese diagrama permite estudio selectivo o agrupar contenidos en unidades didácticas y seminarios.",
+      "texto": "Para estudiantes de tercero o cuarto del Grado en Matemáticas que buscan demostraciones rigurosas. Celso Martínez Carracedo lo plantea casi autocontenido en ese nivel, con esquemas y figuras.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "genero_amazon"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Resultados nacidos entre los siglos XIX y XX conectan Álgebra y Geometría con Topología y Ecuaciones diferenciales. La cuadratura del círculo comparte espacio con el teorema de separación de Jordan-Brouwer.",
+      "texto": "Reúne resultados entre siglos XIX y XX de álgebra, geometría, topologías y ecuaciones diferenciales. Destacan cuadratura del círculo y separación de Jordan-Brouwer, con diagrama inicial de relaciones.",
       "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teoría de la probabilidad introduce azar e incertidumbre como primer mapa matemático. Algunos TEOREMAS Grandes pide nivel de tercero o cuarto de Grado y demuestra con detalle cuadratura del círculo y separación de Jordan-Brouwer entre álgebra, geometría y topologías.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9783696729998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa3acd972d7a68c6",
+  "encargo": 2,
+  "fuente_hash": "8607bb07a8e16e07",
   "origen": "meta-web"
 }

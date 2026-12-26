@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sara prefiere jugar sola en el colegio y en el parque, y ese punto de partida orienta La aventura de hacer amigos (LA MIRADA DE DANIEL) hacia la infancia que empieza a compartir juegos. Sus 36 páginas y el apoyo de su maestra mantienen el conflicto en experiencias cercanas y cotidianas.",
+      "texto": "De 6 a 9 años, este cuento interesa a niños que disfrutan jugando solos y están aprendiendo a relacionarse. Sara prefiere inventar sus propias historias, aunque sus compañeros la invitan a participar en el colegio y el parque. La intervención de su maestra permite tratar la amistad sin presentar el juego individual como un problema.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Azucena Batalloso Solís construye el avance de Sara paso a paso, desde inventar aventuras en solitario hasta participar con sus compañeros. Leerlo permite seguir ese cambio en escenas del colegio y del parque, con la maestra como ayuda dentro del relato.",
+      "texto": "Las experiencias de Sara en el colegio y el parque sirven para conversar sobre las distintas formas de jugar y relacionarse. La lectura compartida permite preguntar por qué rechaza inicialmente las invitaciones y qué cambia cuando participa con otros niños. La ayuda de su maestra introduce el papel del acompañamiento adulto en las relaciones infantiles.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El ingrediente secreto se presenta como ayuda para que un hijo entienda lo que siente, con un recurso sencillo y mágico. La aventura de hacer amigos (LA MIRADA DE DANIEL) trabaja otra cuestión social concreta: pasar de jugar sola a compartir juegos con compañeros.",
+      "modulo": "edad_y_formato",
+      "texto": "La historia de Sara ocupa 36 páginas y está recomendada entre los 6 y los 9 años. Su extensión permite leerla acompañados o utilizarla para iniciar conversaciones sobre las amistades escolares. Las ilustraciones de Alex Criado complementan una narración centrada en el paso del juego solitario a las experiencias compartidas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Azuri y La aventura de hacer amigos presentan protagonistas que experimentan dificultades para relacionarse con quienes los rodean. El cuervo Azuri siente que no pertenece a su familia ni a su grupo, mientras Sara disfruta de la soledad y aprende gradualmente a compartir juegos. El ingrediente secreto también se ocupa de las emociones infantiles, desde una propuesta para comprenderlas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788409876471"
@@ -34,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec6e60af2d549a1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fd04e0aa2680ff28",
+  "origen": "copilot-web"
 }

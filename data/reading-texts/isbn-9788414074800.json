@@ -1,47 +1,42 @@
 {
   "id": "isbn-9788414074800",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alison Ritchie firma Doce gatos celebran la Navidad, un libro de 32 páginas editado por Patas el 2026-10-15. Combina motivo festivo y felinos en castellano para público infantil.",
+      "texto": "Desde los 3 años, Doce gatos celebran la Navidad interesa a niños que disfrutan de cuentos festivos protagonizados por animales. Los gatos buscan regalos, juegan entre los adornos y cantan villancicos mientras surgen pequeños contratiempos. La historia utiliza esos imprevistos para mostrar una celebración doméstica alejada de los planes iniciales.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato recogido para Doce gatos celebran la Navidad, bajo la edición Tapa dura · Patas e ISBN 9788414074800. Aporta 32 páginas en castellano con fecha editorial 2026-10-15, sin opción paralela en rústica ni e-book.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, Doce gatos celebran la Navidad reúne 32 páginas ilustradas por Marisa Morea. El formato de 25 × 28,5 cm acompaña escenas de gatos jugando con regalos y adornos navideños. La traducción de Raúl Vacas Polo presenta una historia breve centrada en las sorpresas que alteran una celebración familiar.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "edicion",
-        "isbn13",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diez gatos aburridos (colección O), de Txabi Arnal Gil: Diez gatos aburridos (colección O), de Txabi Arnal Gil. coincide en el protagonismo felino y el conteo, pero sin el marco navideño. Capibara y un día patas arriba, de Carla Gracia Mercadé: Capibara y un día patas arriba, de Carla Gracia Mercadé. gira en torno a un animal en clave lúdica, aunque cambia la especie y el eje festivo.",
+      "texto": "Mis regalos de Navidad y Doce gatos celebran la Navidad acercan las fiestas a los niños mediante historias ilustradas. El primero añade un puzle de 48 piezas a su cuento navideño. El segundo desarrolla una narración protagonizada por gatos que buscan regalos, cantan y juegan, con los contratiempos de la celebración como principal recurso humorístico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788424677800",
-        "isbn-9788498718058"
+        "isbn-9791370344085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9194b77653063b0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7dae077ca3435bb2",
+  "origen": "copilot-web"
 }

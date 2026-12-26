@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se inicia en fantasía con historias breves y quiere empezar una serie de Peques de Mónica Cencerrado. No encaja con quien busque una novela larga para adultos, porque Vera Vamp 1 - Amigas con colmillos (Peques) tiene 128 páginas y Molino la incluye en infantil.",
+      "texto": "De 7 a 9 años, Vera Vamp 1 inicia una serie sobre hacer amigos cuando se llega a un colegio nuevo. La protagonista es una pequeña vampira que intenta adaptarse a Tenebrisa sin revelar su naturaleza. La historia utiliza los colmillos y su murciélago para tratar una preocupación cercana a esa edad: sentirse diferente y encontrar un lugar entre los demás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 128 páginas de Vera Vamp 1 - Amigas con colmillos (Peques) se abren con facilidad y resisten el uso en el cole. Al ser el único formato disponible, es el que sirve para leer, llevar y prestar.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 128 páginas de esta primera aventura están pensadas para niños de 7 a 9 años que empiezan a leer de manera independiente. El texto sencillo y las numerosas ilustraciones de Mónica Cencerrado facilitan seguir la llegada de Vera a su nuevo entorno. Las manualidades incorporadas permiten alternar la lectura con actividades compartidas en familia.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma serie con Vera Vamp 2 - ¡Socorro, es luna llena! (Peques) de Mónica Cencerrado; ambos comparten autora, sello y extensión, pero el segundo desplaza la acción a la luna llena. Respecto a Vera Vamp 3 - Jaleo en el museo (Peques), el primero presenta a las protagonistas y su amistad, mientras el tercero las lleva a un museo.",
+      "texto": "Vera Vamp 2 continúa las aventuras de Vera en Tenebrisa, pero cambia el primer día de colegio por una fiesta de pijamas amenazada por la luna llena. La bruja Ring Ring #5 también introduce personajes mágicos y secretos en una lectura infantil, aunque su misterio gira alrededor del origen de las brujas. En Vera Vamp 1, el conflicto se centra en hacer amigas mientras se oculta una identidad vampírica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788427255937",
-        "isbn-9788427258976"
+        "isbn-9788427255937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7329f2e95cb11ca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "81ad96fd331ac65c",
+  "origen": "copilot-web"
 }

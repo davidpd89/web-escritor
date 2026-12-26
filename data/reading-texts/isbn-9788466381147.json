@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star protagoniza la entrega de Lucinda Riley dentro de Las Siete Hermanas, con 592 páginas publicadas por Debolsillo. La editorial la adscribe a narrativa contemporánea, familia y crianza y romance, y los títulos afines la sitúan junto a las entregas de Tiggy, Maia y CeCe.",
+      "texto": "Quienes siguen Las Siete Hermanas encontrarán en su tercera entrega una historia sobre la independencia afectiva. La novela se recomienda a lectores de ficción histórica interesados en las relaciones entre hermanas y en los condicionamientos familiares que limitan las decisiones personales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La dificultad de Star para separarse emocionalmente de CeCe condiciona la investigación sobre su procedencia. En paralelo, Flora MacNichol afronta las exigencias de su familia dentro de la sociedad eduardiana, donde sus deseos sentimentales entran en conflicto con las obligaciones sociales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Debolsillo firma la versión del 2025-05-08, en castellano, con 592 páginas e ISBN 9788466381147. Star queda como protagonista de Lucinda Riley frente a Tiggy y CeCe en entregas afines de Las Siete Hermanas.",
+      "texto": "El sello Debolsillo presenta la tercera historia de Las Siete Hermanas en una edición limitada de verano. Las 592 páginas reúnen la investigación de Star y el recorrido histórico de Flora MacNichol en un formato compacto pensado para la lectura en bolsillo.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
+        "titulo",
+        "saga_amazon",
         "numero_paginas",
-        "isbn13",
-        "sinopsis_editorial",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hermana perla (edición limitada) (Las Siete Hermanas): La historia de CeCe (Campaña | Ahora por menos) pasa de Star a CeCe. Las siete hermanas (Las Siete Hermanas 1) (edición especial con cantos pintados): La historia de Maia (Campaña | Edición con cantos tintados) remite al arranque con Maia.",
+      "texto": "Las siete hermanas introduce el marco mitológico que conecta las historias de la colección. La hermana sombra concreta ese planteamiento en la búsqueda de autonomía de Star y su relación con CeCe, quien adquiere el protagonismo en la siguiente entrega, La hermana perla.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466381178",
+        "isbn-9788466396486",
         "isbn-9788466387828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d3ef58be907dd5e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bcb8302d5fbc1e2c",
+  "origen": "chatgpt-web"
 }

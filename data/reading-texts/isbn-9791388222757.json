@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de la serie de Maddie Frost, centrada en el diario de Ada tras quedarse sin su amiga Riley en un campamento de verano. La editorial vincula la obra a humor, cómic y novela gráfica e infantil y juvenil.",
+      "texto": "De 7 a 12 años, Ada, ¡vaya liada! interesa a lectores de diarios humorísticos sobre amistades y situaciones embarazosas. Ada llega a un campamento de verano sin Riley, su mejor amiga, y debe relacionarse con desconocidos. Su manera impulsiva de actuar convierte la convivencia en una sucesión de equivocaciones que ella misma cuenta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena edita este volumen de 240 páginas en castellano con tapa dura y también figura en Kindle. La encuadernación rígida acompaña la edición física, mientras que Kindle ofrece versión electrónica.",
+      "modulo": "edad_y_formato",
+      "texto": "Ada, ¡vaya liada! está recomendado de 7 a 12 años y presenta 240 páginas en formato de diario. La edición en tapa dura recoge las experiencias de Ada durante un campamento de verano al que acude sin su mejor amiga. La traducción de Mariola Cortés-Cros mantiene una narración en primera persona centrada en la convivencia y el humor.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Besties 3: Batalla de bromas (Novela gráfica), de Kayla Miller, Jeffrey Canino, Sarah K. Turner, comparte el registro de novela gráfica sobre amistades y bromas, aunque aquí el detonante es un campamento sin Riley. Por su parte, Malvhadas 2. Muerte por sapo (Mi primer cómic), de Huw Aaron, desplaza el conflicto hacia un entorno de fantasía con hadas.",
+      "texto": "Besties 3 también utiliza las bromas y la amistad como origen de situaciones cómicas, aunque sigue a dos amigos unidos por el skate. Anatol Lapifia comparte el humor basado en enredos y decisiones precipitadas. Ada, ¡vaya liada! sitúa esas dificultades en un campamento donde la protagonista debe desenvolverse sin Riley.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388136474",
-        "isbn-9788448874971"
+        "isbn-9791388136474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc7fe531aeac94b2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6adddb02c3c6f044",
+  "origen": "copilot-web"
 }

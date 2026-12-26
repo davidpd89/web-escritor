@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Confesiones de una máscara: Edición especial con cantos tintados pertenece a la narrativa contemporánea de Yukio Mishima y se presenta como una edición especial de Alianza Editorial. Su clasificación literaria sitúa la obra entre las lecturas de narrativa para adultos.",
+      "texto": "Para lectores de novela íntima sobre identidad y deseo contenido. Yukio Mishima sigue a un joven que se observa, se esconde y fabrica una versión habitable de sí mismo. Vergüenza, distancia emocional e ironía sostienen esa tensión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Novela de conflicto interior, no de peripecias externas. El centro es fingir una intimidad mientras el deseo busca salida y teme exposición. Lucidez y contención marcan el modo de mirar esa fractura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados son el rasgo distintivo de Confesiones de una máscara: Edición especial con cantos tintados. Alianza Editorial publica esta presentación de Yukio Mishima en tapa dura, con 220 páginas en castellano y fecha del 22 de octubre de 2026.",
+      "texto": "Edición especial en tapa dura con cantos tintados. La traducción directa del japonés es de Rumi Sato y Carlos Rubio. Alianza Editorial la publica en 220 páginas, también en Kindle.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "autores",
         "edicion",
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Confesiones de una máscara: Edición especial con cantos tintados se comercializa como un volumen impreso de Alianza Editorial. La encuadernación es de tapa dura y el contenido ocupa 220 páginas en castellano, correspondientes al ISBN 9791370093297.",
+      "modulo": "lecturas_afines",
+      "texto": "El bosque en floración y otros relatos dispersa el deseo entre varias historias y épocas. Aquí una sola conciencia concentra represión y máscara. Crimen y castigo comparte edición con cantos tintados, pero su alma en ruinas va por otro conflicto.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092924",
+        "isbn-9791370093303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9083f51b18f6eb82",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "13518d565b9207f7",
+  "origen": "meta-web"
 }

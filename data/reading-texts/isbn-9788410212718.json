@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iván Capilla Bertos reúne 162 páginas en Genealogía de los cobardes, editado por La Consentida Editorial el 2026-09-14. La presentación editorial sitúa el volumen en castellano entre el ensayo y la narrativa contemporánea.",
+      "texto": "Interesa a lectores de novela sobre masculinidad, bullying y padres ausentes o idealizados. Iván Capilla Bertos usa distintas voces para hombres que heredan daño sin que nadie les enseñe a quererse.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "idioma"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Genealogía de los cobardes dispone solo de Tapa blanda en el catálogo, con 162 páginas bajo La Consentida Editorial. La edición en castellano figura con fecha 2026-09-14 e ISBN 9788410212718.",
+      "modulo": "encaje_documentado",
+      "texto": "Silencio, broma o golpe es la ley no escrita entre hombres que la novela abre y observa. Deseo de gustar, violencia heredada y privilegio se cruzan al romper la cadena familiar.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regreso a Trieste pregunta por lealtades y hogar tras heridas de guerra de los Balcanes. Genealogía de los cobardes busca hogar interior masculino entre bullying, padre ausente y privilegio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388111075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "661ca33c1c0cc1c8",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f6a103b13003da9f",
+  "origen": "meta-web"
 }

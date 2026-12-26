@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El marciano (Best Seller | Ficción), de Andy Weir, encaja con quien disfruta de la ciencia ficción de aventuras y de los problemas por resolver. Sus 408 páginas ofrecen una novela con desarrollo amplio. Quien busque fantasía o relato corto no encontrará aquí esa propuesta.",
+      "texto": "El aislamiento de Mark Watney en Marte plantea una historia para lectores de ciencia ficción basada en soluciones técnicas. Una tormenta obliga a sus compañeros a evacuar y lo deja sin comunicación con la Tierra. Sus conocimientos de botánica y su capacidad para improvisar resultan decisivos mientras intenta sobrevivir hasta un posible rescate.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El marciano se lee con comodidad y sus 408 páginas lo hacen fácil de llevar. En Kindle se lleva entero en el móvil, y en audiolibro permite seguir la historia sin leer en pantalla. La elección depende de si se prefiere papel, lectura digital o escucha.",
+      "modulo": "encaje_documentado",
+      "texto": "Mark Watney sobrevive a una tormenta que obliga a su tripulación a abandonar Marte creyéndolo muerto. Sin contacto con la Tierra y con un rescate demasiado lejano, necesita aprovechar los recursos disponibles. La novela desarrolla una sucesión de problemas científicos y logísticos, acompañados por el humor del protagonista y su intento de comunicarse con la NASA.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Proyecto Hail Mary (Best Seller | Ficción), de Andy Weir, El marciano comparte autor y género, por lo que el lector reconocerá la misma forma de plantear la supervivencia. Se diferencia por ser una novela independiente y no la historia de Proyecto Hail Mary. Quien siga a Andy Weir puede comparar ambas sin cambiar de autor.",
+      "texto": "Proyecto Hail Mary también combina aislamiento espacial y resolución científica, pero sitúa al protagonista en una misión interestelar contra una amenaza de extinción. El marciano limita el conflicto a la supervivencia de Mark Watney en Marte. Artemisa presenta otra perspectiva de la vida fuera de la Tierra mediante una ciudad lunar y una conspiración criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147272",
         "isbn-9788413148465",
-        "isbn-9788410466876",
-        "isbn-9791387871185",
-        "isbn-9791388147494"
+        "isbn-9791388147470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de52761ecee53d29",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cee8913cea4abc7b",
+  "origen": "copilot-web"
 }

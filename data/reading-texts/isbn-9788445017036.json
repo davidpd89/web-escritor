@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas de Tolkien reúne correspondencia de Tolkien y la editorial lo sitúa en biografías y memorias. Con 864 páginas, es un volumen para leer al autor fuera de sus relatos, dentro de la Biblioteca Tolkien. Minotauro lo fecha el 2026-06-10, como tomo de consulta y lectura prolongada.",
+      "texto": "Interesa a lectores de Tolkien que quieren su voz en cartas a editores, familia, amigos y seguidores. Recorren su vida adulta y la composición de El hobbit y El Señor de los Anillos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "864 páginas en tapa dura hacen de Cartas de Tolkien el tomo más grueso entre estos volúmenes de Minotauro citados aquí. La edición en castellano es de 2026-06-10 y no trae una alternativa en tapa blanda o Kindle. El peso práctico está en esa extensión, propia de una correspondencia reunida.",
+      "modulo": "esta_edicion",
+      "texto": "Más de 150 cartas descartadas en 1981 se restauran desde mecanuscritos y notas del editor Humphrey Carpenter. La edición revisada y expandida, en tapa dura y 864 páginas, traduce Mónica Sanz Rodríguez.",
       "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Narrador, académico, católico, padre, amigo y observador aparecen en la correspondencia seleccionada con ayuda de Christopher Tolkien. También hay resumen del argumento completo de El Señor de los Anillos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) comparte el formato epistolar, pero las cartas se vinculan a Papá Noel y la edición se anuncia de lujo. Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) cambia la correspondencia por cuentos.",
+      "texto": "La Comunidad del Anillo. Ilustrado por Alan Lee ofrece la novela en edición revisada e ilustrada. Cartas de J.R.R. Tolkien muestra en cambio cómo se componían las obras y cómo reaccionaba su autor.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445008911",
-        "isbn-9788445019467"
+        "isbn-9788445017319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e1e1f804c15dd17",
+  "encargo": 2,
+  "fuente_hash": "829454859010b6ec",
   "origen": "meta-web"
 }

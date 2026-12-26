@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieran acercarse a las leyendas de Bécquer en una edición ilustrada por Teresa Guzmán. Quien busque una novela larga o evite los relatos de terror encontrará poco ajuste en sus 74 páginas.",
+      "texto": "Desde 14 años, para lectores que entran en Bécquer mejor con imagen que con edición escolar. Diez leyendas se acompañan de treinta ilustraciones, tres por relato, como inicio, nudo y desenlace visual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero que deja ver las ilustraciones de Teresa Guzmán sin convertir el libro en un volumen pesado. Sus 74 páginas lo hacen fácil de terminar en pocas sesiones y de llevar en la mochila.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicado a partir de 14 años. Aparecen amores idealizados, pasiones imposibles, sacrilegios, música y superstición, con misterio sostenido más que susto gráfico; conviene a quien tolera lo sobrenatural romántico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lectura lenta de relatos breves donde cada ilustración detiene un instante y abre lo imposible. El conjunto, escrito entre 1860 y 1864, se presenta en el 190 aniversario del nacimiento de Gustavo Adolfo Bécquer.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Horrores invisibles: 13 (centellas), de Gertrude Barrows, estas Leyendas de Bécquer parten de textos clásicos y de una autora, María Teresa Guzmán Ruiz, que los presenta ilustrados para lectores juveniles. Con Kwaidan: Historias y estudios de cosas extrañas (ZONA ESTE), de Lafcadio Hearn, comparte el gusto por lo extraño, aunque aquí el marco es la tradición española.",
+      "texto": "Kwaidan acerca historias extrañas de literatura japonesa, un extrañamiento distinto al becqueriano. El libro rojo explora lo fantástico entre humor y lo macabro; estas leyendas se quedan en amor imposible, sacrilegio y superstición con apoyo visual constante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419550187",
-        "isbn-9789877901351"
+        "isbn-9788417231644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7b3e3e7c2219cc4",
+  "encargo": 2,
+  "fuente_hash": "9ab28832c3f661dd",
   "origen": "meta-web"
 }

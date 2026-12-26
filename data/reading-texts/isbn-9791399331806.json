@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pirlantesas, de Nannette Robles, pertenece a la fantasía infantil. Sus 40 páginas en castellano presentan una obra breve dentro de este ámbito, publicada por Modo Nannette y dirigida al público infantil interesado en historias fantásticas.",
+      "texto": "De 6 a 8 años, Pirlantesas interesa a niños que disfrutan de los juegos de palabras y los misterios imaginativos. Alma intenta comprender una palabra formada por once letras desconocidas y cuenta con sus compañeros de clase. El relato relaciona creatividad, movimiento y confianza en las propias ideas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pirlantesas se presenta en tapa blanda, con 40 páginas en castellano. Modo Nannette publica esta edición de Nannette Robles, identificada con el ISBN 9791399331806 y fechada el 2026-11-24.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 6 y los 8 años, este álbum ilustrado de 40 páginas permite abordar distintas maneras de pensar y aprender. La búsqueda del significado de Pirlantesas combina letras, imaginación y movimiento corporal. Su extensión breve facilita trabajar la historia en familia o en el aula.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Bosque Feliz: Buenas Calificaciones comparte con Pirlantesas el interés por las dificultades infantiles relacionadas con el aprendizaje. El primero utiliza un bosque mágico para abordar la tristeza ante las notas escolares; Pirlantesas plantea un enigma lingüístico que invita a confiar en formas personales de pensar y crear.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798183041507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eabfd6b76212e0e7",
+  "fuente_hash": "1a3e118ed746e46c",
   "origen": "copilot-web"
 }

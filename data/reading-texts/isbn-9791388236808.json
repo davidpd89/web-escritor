@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El monólogo de un marido tras el suicidio de su esposa define la forma narrativa de La sumisa- 2026, de Dostoyevski F. M. La lectura se centra en la culpa, las contradicciones emocionales y la reconstrucción de una relación desde la perspectiva de quien intenta justificar su conducta.",
+      "texto": "Quien busca al Dostoievski tardío en formato breve tiene aquí un relato de 1876. El marido habla solo tras el suicidio de su esposa y se contradice mientras intenta ordenar lo ocurrido, justo cuando el autor trabajaba en Los hermanos Karamázov.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La sumisa- 2026 desarrolla un relato psicológico construido como un discurso interior posterior a una muerte. El marido recuerda episodios de su matrimonio, alterna acusaciones con explicaciones defensivas y modifica progresivamente su interpretación de lo sucedido, mientras su razonamiento revela contradicciones.",
+      "texto": "Un hombre recorre su casa con el cuerpo de su mujer sobre la mesa y reconstruye la historia en voz alta. La lectura avanza entre justificaciones, acusaciones y desvíos, hasta que esos recuerdos cambian el tono inicial del desorden.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La sumisa- 2026 recupera la traducción castellana de Juan Luis Abollado de un relato publicado originalmente en 1876. Galaxia Gutenberg presenta esta versión de Dostoyevski F. M. con fecha editorial de 2026-10-14 e ISBN 9791388236808.",
+      "texto": "Galaxia Gutenberg recupera en castellano la traducción de Juan Luis Abollado para este relato publicado en 1876. Son 112 páginas en tapa blanda, una extensión que permite leer de una sentada el monólogo completo del marido.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias del subsuelo comparte el narrador que se examina y se contradice, aunque allí la confesión es filosófica y sin un cadáver presente. El eterno marido también gira en torno a un matrimonio, pero con un rival y una trama más externa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430628742",
+        "isbn-9791399119725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65270512d8aef294",
-  "origen": "copilot-web"
+  "fuente_hash": "bb58c5eb812c9a8e",
+  "origen": "meta-web"
 }

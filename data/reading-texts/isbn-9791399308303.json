@@ -1,34 +1,42 @@
 {
   "id": "isbn-9791399308303",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dramaturgia de Jean Giraudoux en 180 páginas, Ondina reúne el cruce entre fantasía, romance y teatro que figura en su ficha. Resulta adecuada para quien lea textos escénicos con base mitológica o fantástica.",
+      "texto": "Para quien busca teatro de Jean Giraudoux con espíritus y divinidades acuáticas como materia. Ondina se ofrece en 180 páginas en tapa blanda, para leer la pieza y su imaginario del agua.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ápeiron Ediciones publica Ondina en tapa blanda de 180 páginas en castellano, con fecha del 15 de octubre de 2026. No dispone de alternativas en Kindle ni audiolibro en esta ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "Lectura teatral apoyada en creencias sobre espíritus acuáticos en todos los tiempos y lugares. El interés está en cómo Giraudoux pone ese fondo mítico en escena, no en una novela de fantasía al uso.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los pechos privilegiados trae teatro de Juan Ruiz de Alarcón y Mendoza, de tradición clásica española. Ondina cambia ese marco por Giraudoux y divinidades acuáticas, en pieza breve de 180 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411261685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ff362cf0b6132e2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "69f5314b9d0787a4",
+  "origen": "meta-web"
 }

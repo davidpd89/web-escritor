@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La memoria y el verano son los motivos que articulan De la mala memoria y el verano, de Nelson Simon. Su clasificación como poesía, con una vinculación editorial a los relatos, la sitúa entre las lecturas para adultos interesados en la expresión literaria de los recuerdos.",
+      "texto": "Lectores de poesía cubana en verso breve tienen diario poético de 98 páginas. Nelson Simon cuestiona identidad, insularidad y lo trascendente desde instantes y sucesos registrados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Síntesis, verso conciso y sugerente huyen de estridente, superfluo y grandilocuente. Exotismo fino y sensualidad recorren poemario donde trascendente supera anécdota en diálogo con lectores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De la mala memoria y el verano se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Dos Orillas tiene 98 páginas en castellano y lleva el ISBN 9780998843742; Kindle constituye la alternativa electrónica de la obra de Nelson Simon.",
+      "modulo": "esta_edicion",
+      "texto": "Edición de Editorial Dos Orillas en tapa blanda y Kindle presenta poemario breve de 98 páginas, estructurado como diario poético. Nelson Simon consta con obra traducida a inglés, portugués e italiano y libros con varias ediciones dentro y fuera de Cuba.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "«La sangre dulce» y otros poemas: I premio de poesía sobre patrimonio azucarero «Memoria de la caña» comparte con De la mala memoria y el verano el interés poético por la memoria. Gerardo Martín Rodríguez vincula sus poemas al patrimonio azucarero y a la caña, mientras Nelson Simon relaciona el recuerdo con el verano desde una obra clasificada como poesía.",
+      "texto": "A la sombra de los muchachos en flor pregunta qué se deja atrás al abandonar isla. Amarus - Quimeras viaja entre memoria, desarraigo e identidad desde poeta peruano Lawrence Carrasco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399305326"
+        "isbn-9780998843704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0759ac089da55970",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "81138337c6b20c99",
+  "origen": "meta-web"
 }

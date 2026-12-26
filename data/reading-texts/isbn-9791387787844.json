@@ -1,47 +1,39 @@
 {
   "id": "isbn-9791387787844",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Condéname (Phoebe), de Sara Cate, lleva Phoebe entre paréntesis y se clasifica como romance en Ediciones Pàmies. Son 338 páginas, una extensión media dentro de esa línea de títulos con Phoebe. Quien busca otro volumen de Sara Cate con esa misma marca tiene aquí el dato de autoría y de sello para situarlo.",
+      "texto": "Condéname abre Salacious Legacy con un romance erótico entre un padre viudo y la cuidadora de su hija. Interesa a lectores de relaciones marcadas por el duelo, la diferencia de poder laboral y las prácticas fetichistas. Jack St. Claire dirige un club en París y encuentra en Camille Aubert una presencia que altera su aislamiento emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "338 páginas en tapa blanda forman Condéname (Phoebe), de Sara Cate, en Ediciones Pàmies. La edición es en castellano y su fecha de publicación es 2026. Ni Kindle ni audiolibro acompañan a esta encuadernación entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Jack St. Claire afronta la pérdida de su pareja mientras dirige un club fetichista y cría solo a su hija. Camille Aubert llega a su casa por una confusión relacionada con una carta de amor y termina contratada como niñera. La atracción entre ambos cruza los límites laborales y enfrenta el deseo con un duelo que Jack todavía no ha resuelto.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Convénceme (Phoebe), de Sara Cate, es el título más cercano por autora y por la mención a Phoebe. Aprender a ganar (Phoebe), de Elsie Silver, conserva la marca Phoebe y cambia el conflicto sugerido por el título hacia ganar.",
+      "texto": "La regla de tres continúa Salacious Legacy con una relación entre tres adultos, mientras Condéname desarrolla el vínculo entre Jack y Camille alrededor del duelo y las prácticas fetichistas. Convénceme también pertenece al romance de Sara Cate y plantea un conflicto relacionado con la percepción equivocada de una mujer. Condéname añade una relación laboral y responsabilidades familiares.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791387787578",
-        "isbn-9791387787837"
+        "isbn-9791388504341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "941977462402115d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2af9a4b50296164b",
+  "origen": "copilot-web"
 }

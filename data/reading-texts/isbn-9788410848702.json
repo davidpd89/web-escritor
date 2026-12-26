@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan explorando libros desplegables y sienten curiosidad por Papá Noel. Su extensión de 10 páginas y su propuesta visual encajan menos con quienes buscan una narración navideña larga para leer de manera independiente.",
+      "texto": "Niños desde 4 años que preguntan cómo prepara Papá Noel la noche de Navidad tienen un pop-up para descubrirlo abriendo páginas. Eva María Gey es autora e ilustradora de las 10 páginas en tapa dura. Es libro de mirar y desplegar en diciembre, más que cuento para leer de corrido.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La denominación Pop-Up identifica una propuesta de lectura basada en elementos desplegables que se descubren al abrir las páginas. El niño puede explorar las formas que aparecen mientras un adulto le ayuda a manipular el libro con cuidado.",
+      "texto": "Se usa abriendo páginas pop-up y descubriendo escenas desplegadas, más para mirar y tocar que para leer seguido. Conviene acompañar el despliegue para cuidar el cartón en manos pequeñas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una base rígida para apoyar el libro mientras se abren sus desplegables. Con 10 páginas, esta edición permite realizar una actividad navideña breve en familia, procurando no forzar los elementos de papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Susaeta - Los Reyes Magos (Pop-Up de Navidad) comparte con este libro la autoría de Eva María Gey, la ambientación festiva y el formato desplegable. La diferencia está en la figura navideña que protagoniza cada propuesta, lo que permite elegir según la tradición que interese al niño.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 4 años, 10 páginas pop-up en 25 por 25 centímetros y 520 gramos dan un álbum navideño grande y manipulable. El tamaño pide mesa o regazo compartido y cuidado al desplegar cada escena. La brevedad encaja con atención corta y relecturas de temporada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Los Reyes Magos (Pop-Up de Navidad) cuenta la historia de los Reyes con ilustraciones a todo color. Susaeta - Papá Noel pregunta en cambio cómo se prepara la noche de Navidad, también en pop-up.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410848696"
@@ -44,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dd516e805671ce5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8c2db437c8cc4b62",
+  "origen": "meta-web"
 }

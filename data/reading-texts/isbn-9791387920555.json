@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de manga josei interesados en historias de carácter biográfico narradas mediante viñetas. La numeración del título sitúa este volumen en una entrega intermedia, por lo que encaja menos con quienes buscan iniciarse en la colección o leer una obra independiente.",
+      "texto": "Para lectoras desde 14 años, tercera entrega autobiográfica de Akiko Higashimura, autora de Tokyo Girls. Tras graduarse en Bellas Artes regresa a Miyazaki sin haber buscado trabajo.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 152 páginas de manga en castellano. El soporte impreso permite seguir la distribución de las viñetas sobre la página y conservar este volumen junto a las demás entregas de la colección.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Reencuentro con el profesor Hidaka marca recuerdos de soñar con dibujar manga shōjo. Traducción de Karla Fuji en 152 páginas entre universidad terminada y futuro profesional incierto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lienzo en blanco nº 02/05: 2 (Manga Josei) pertenece a la misma colección y comparte la autoría de Akiko Higashimura, aunque su título indica una entrega anterior. Princess Jellyfish nº 01/09: 1 (Manga Josei) comparte autora y modalidad de manga, pero constituye el volumen inicial de otra serie.",
+      "texto": "Lienzo en blanco nº 02/05 entra en Bellas Artes tras exámenes con Hidaka. La tercera vuelve a Miyazaki sin empleo, mientras Lienzo en blanco n? 04/05 ya cumple sueño de dibujante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387918750",
-        "isbn-9788411408578"
+        "isbn-9791388100994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9971fc6e532d3c16",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c70f3d73cbe55efc",
+  "origen": "meta-web"
 }

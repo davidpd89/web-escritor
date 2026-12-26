@@ -4,37 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en el manga de ciencia ficción, los enfrentamientos entre combatientes y las habilidades especiales. Es menos apropiado para quienes buscan una historia autoconclusiva, ya que continúa los acontecimientos de una serie.",
+      "texto": "El quinto tomo de World Trigger está recomendado desde los 14 años para lectores que siguen combates de ciencia ficción. La invasión de Border introduce enemigos humanoides con cuernos y armas especiales. Shinoda debe enfrentarse a Enedora, mientras Osamu intenta llegar al cuartel general con Chika, transformada en un cubo.",
       "evidencias": [
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 14 años, World Trigger presenta enfrentamientos armados durante una invasión de la base de Border. Enedora utiliza un black trigger contra sus defensores, mientras Chika ha sufrido una transformación corporal que la deja convertida en cubo. La amenaza constante y los combates contra enemigos humanoides pueden inquietar a lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El quinto tomo propone una lectura de acción y ciencia ficción centrada en enfrentamientos simultáneos. Mientras se desarrolla un combate dentro de una base, otro personaje intenta alcanzar el cuartel general transportando a una compañera transformada en cubo.",
+      "texto": "La base de Border afronta el ataque de Enedora, un neighbor equipado con un black trigger que supera a numerosos defensores. Shinoda interviene utilizando sus habilidades con triggers comunes, mientras Osamu trata de poner a salvo a Chika. El volumen alterna un combate de gran dificultad con una misión de traslado bajo amenaza enemiga.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 376 páginas de manga en castellano. Su extensión permite repartir la lectura en varias sesiones y el formato físico facilita conservar el volumen junto a las demás entregas de la serie.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "World Trigger 6 (Shônen), también de Daisuke Ashihara, continúa la misma serie y mantiene el componente competitivo de los enfrentamientos. World Trigger 5 (Shônen) desarrolla una amenaza dentro de la base, mientras que el siguiente tomo introduce la competición por alcanzar el rango A.",
+      "texto": "World Trigger 6 continúa la serie con el comienzo de la lucha por alcanzar el rango A, mientras el quinto tomo se concentra en la invasión de Border. Dragon Ball Z Anime Androides comparte los enfrentamientos contra adversarios de fuerza extraordinaria. World Trigger desarrolla esos combates mediante triggers y operaciones defensivas frente a los neighbors.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -44,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "248262141816c5dc",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "bc67bfac5858bab7",
+  "origen": "copilot-web"
 }

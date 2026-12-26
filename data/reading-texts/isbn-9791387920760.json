@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del manga romántico y quieren empezar una serie nueva de Hiromi Takashima. No encaja con quien busque una novela sin dibujos, porque esta obra se lee en viñetas.",
+      "texto": "El primer tomo de Kase y Yamada interesa a lectores desde los 12 años que siguen romances juveniles sobre parejas ya formadas. La etapa universitaria separa las rutinas de las protagonistas: Yamada estudia Horticultura y Kase se dedica al entrenamiento deportivo. La dificultad para coincidir convierte la organización del tiempo compartido en el principal conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 178 páginas se leen en una sentada y se guardan junto a los siguientes tomos. El título lo identifica como el n.º 01, así que es un buen punto de entrada a la serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La universidad marca esta etapa de Kase y Yamada, recomendada desde los 12 años. El contenido gira alrededor de una relación sentimental entre dos chicas que disponen de poco tiempo para verse. Los compromisos académicos y un contratiempo relacionado con el cumpleaños de Kase generan tensión afectiva, sin violencia ni sexualidad explícita descritas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Yamada y Kase afrontan una nueva etapa de su relación con horarios universitarios distintos. La formación en Horticultura y los entrenamientos deportivos reducen sus encuentros, por lo que la celebración de un cumpleaños adquiere especial importancia. El conflicto nace de las dificultades para mantener la cercanía cuando las obligaciones individuales empiezan a ocupar más espacio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kase y Yamada nº 02: 2 (Manga Yuri) continúa la relación de las protagonistas con más escenas de ternura y complicidad, así que conviene leer este primer tomo antes. Kase y la flor de cerezo nº 05/05: 5 (Manga Yuri) comparte autora y ambiente romántico, pero pertenece a otra serie de Hiromi Takashima.",
+      "texto": "Kase y la flor de cerezo nº 05 cierra la etapa escolar de las protagonistas, marcada por los exámenes y la incertidumbre sobre su futuro juntas. Kase y Yamada nº 02 continúa la relación mediante actividades compartidas durante el verano. Este primer volumen introduce la universidad y los problemas de tiempo que surgen al estudiar en centros diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387918354",
         "isbn-9791388102417"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9029544b4062afa1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eb0b1f2431f98d8c",
+  "origen": "copilot-web"
 }

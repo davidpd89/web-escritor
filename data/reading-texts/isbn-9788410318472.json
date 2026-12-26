@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otros: Todos somos el otro de alguien, de Kobi Yamada, es un álbum de 48 páginas incluido en infantil y juvenil. Quien busca novela con capítulos largos sin ilustración encontrará un formato distinto.",
+      "texto": "De 4 a 8 años, este álbum resulta adecuado para niños que empiezan a reconocer diferencias entre personas y grupos. Kobi Yamada presenta a dos pequeños que observan a sus vecinos desde el otro lado de un seto. Sus preguntas permiten hablar de prejuicios, semejanzas y convivencia sin recurrir a explicaciones abstractas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Otros: Todos somos el otro de alguien, de Kobi Yamada, se ofrece en Tapa dura según la edición Tapa dura · Penguin Kids de Penguin Kids, con 48 páginas en castellano. La tapa dura protege el álbum de 48 páginas en estantería y en lectura compartida y ayuda a conservar las ilustraciones en uso con manos pequeñas.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 48 páginas ilustradas permiten desarrollar una historia breve para lectores de 4 a 8 años. Charles Santoso firma las ilustraciones y el libro está disponible en tapa dura. La conversación entre los dos niños ofrece situaciones concretas para comentar el miedo a lo desconocido y la aceptación de otras personas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "otros_papeles",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría con La valentía de soñar: Cree en ti para llegar más lejos (Álbumes ilustrados), de Kobi Yamada, Charles Santoso, que parte de los sueños, mientras este título se centra en la alteridad. Con ¿Qué haces con una idea? (Libros ilustrados), de Kobi Yamada, comparte la autoría de Kobi Yamada y el formato álbum breve.",
+      "texto": "¿Qué haces con una idea? también propone un álbum infantil construido alrededor de una pregunta, aunque se centra en la relación con las propias ideas. Otros utiliza las dudas de dos niños sobre sus vecinos para examinar los prejuicios. La valentía de soñar comparte el interés por las posibilidades personales, pero dirige la reflexión hacia los sueños y la confianza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388136467",
-        "isbn-9788410318977"
+        "isbn-9788410318977",
+        "isbn-9791388136467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79c429020f558fae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e22b95f03bb695ab",
+  "origen": "copilot-web"
 }

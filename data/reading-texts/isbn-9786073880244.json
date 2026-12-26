@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elena Chávez firma en La cara oculta de Sheinbaum / The Hidden Face of the President un trabajo vinculado al poder y la política, pensado para quienes siguen el debate sobre la presidencia. Quienes busquen un tratado teórico extenso o un relato de ficción encontrarán aquí un enfoque pegado a la coyuntura institucional.",
+      "texto": "Interesa a lectores de política mexicana que siguen la trayectoria de Claudia Sheinbaum junto a Andrés Manuel López Obrador hasta Palacio Nacional. Elena Chávez, autora de El rey del cash, usa testimonios, documentos y conversaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Segundos pisos del Periférico, cajas vacías de 2006, Las Adelitas, alcaldía de Tlalpan y jefatura de gobierno se revisan como episodios de poder y opacidad. El alegato apunta a concentración, discurso manipulado y contrapesos debilitados.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 216 páginas en castellano, la edición impresa de Penguin Random House Grupo Editorial llega en tapa blanda y convive con versiones en Kindle y audiolibro. El formato digital y el audio amplían el acceso a este título con fecha de publicación del 2027-03-16 frente al volumen físico.",
+      "modulo": "lecturas_afines",
+      "texto": "El estado capturado, de Mauricio Merino, busca erradicar corrupción sistémica en México desde el sistema. El Poder de Los Brutos, de Diego Fonseca, trata autoritarios y tecnofascistas que erosionan democracias desde dentro.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786077136439",
+        "isbn-9786075697796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b8363a75f5b7bc8",
-  "origen": "gemini-web"
+  "fuente_hash": "490b8d5de1f2ac82",
+  "origen": "meta-web",
+  "encargo": 2
 }

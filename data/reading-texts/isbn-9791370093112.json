@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan iniciarse en los clásicos de Fiódor Dostoyevski tienen en Apuntes del subsuelo (Urgentes) una lectura de 192 páginas. Alianza Editorial incorpora este volumen a su catálogo de narrativa literaria en castellano.",
+      "texto": "La voz contradictoria de un hombre aislado en San Petersburgo sostiene Apuntes del subsuelo, publicado originalmente en 1864. Interesa a lectores de ficción filosófica centrada en el autoengaño y la conducta irracional. El protagonista desea atención y soledad al mismo tiempo, mientras cuestiona la idea de que las personas actúan siempre según su propio interés.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El hombre del subsuelo desarrolla un monólogo lleno de contradicciones sobre la razón, la libertad y su relación con los demás. Rechaza las explicaciones racionales de la conducta y defiende incluso decisiones que pueden perjudicarlo. Dostoievski utiliza esa voz para examinar el resentimiento, la necesidad de reconocimiento y la tendencia a actuar contra el propio bienestar.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski) comparte con Apuntes del subsuelo (Urgentes) su proximidad a la narrativa de carácter biográfico. En El jugador, esa vertiente se concreta en la adicción a la ruleta y en las experiencias personales de Fiódor Dostoyevski con el juego.",
+      "texto": "Memorias del subsuelo presenta la misma obra en otra edición y describe a un antiguo funcionario que discute con interlocutores imaginarios. El doble también explora una identidad enfrentada consigo misma, pero mediante la aparición de otro yo. Apuntes del subsuelo concentra el conflicto en un monólogo que cuestiona la razón y exhibe contradicciones personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416827855",
-        "isbn-9791370093723"
+        "isbn-9788491058571",
+        "isbn-9786316925763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a218eb8261f72730",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "37b911ef151e75fc",
+  "origen": "copilot-web"
 }

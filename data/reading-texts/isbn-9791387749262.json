@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791387749262",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "I. V. Marie firma Finales decadentes, novela de fantasía publicada por Umbriel. Sus 480 páginas marcan una lectura larga dentro de ese género, con los finales decadentes como reclamo del título.",
+      "texto": "Tras el Decenio, seguidores de la Academia Blackwood encontrarán seis antiguos alumnos ante secretos y mentiras. Traducción de Leire García-Pascual Cuartango y 480 páginas prolongan la guerra por el más allá.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fantasía de academia donde héroe y villano pueden salir del mismo grupo de seis antiguos alumnos. Parejas marcadas por traición, elección y salvación sostienen el destino de almas e institución.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Umbriel edita Finales decadentes en tapa dura, con 480 páginas. No figura en tapa blanda, Kindle ni audiolibro entre los formatos de I. V. Marie.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El trono de las pesadillas, de Kerri Maniscalco, comparte el imaginario de tronos y pesadillas propio de la fantasía oscura. Finales decadentes, de I. V. Marie, se presenta en 480 páginas en tapa dura de Umbriel.",
+      "texto": "Aurora (La Academia, 2) comparte academia y romance de corazón jurado cerrado; aquí el conflicto es salvar el más allá. Las mareas del destino pone a Amora Montara como reina tras rebelión y sacrificio.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387749255"
+        "isbn-9788424668976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e56b4c341cc17b5",
+  "encargo": 2,
+  "fuente_hash": "a2fbdb77a4b42ace",
   "origen": "meta-web"
 }

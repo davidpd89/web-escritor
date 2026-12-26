@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic de fantasía y aventuras que ya siguen Servamp, pues el título lo identifica como el n.º 18. No encaja como inicio para quien no conozca la serie ni para quien busque narrativa solo en texto.",
+      "texto": "Tomo 18, para seguidores de Servamp que buscan verdad sobre vampiros antes de recta final. Tanaka Strike lleva a Mahiru al mundo mental de Kuro en Londres, hasta recuerdos de niño que reía cuando aún no era Kuro.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combate encarnizado con demonio de Kuro abre memoria, origen vampírico y verdad oculta para Mahiru en Londres. En Tokio, Misono y compañía luchan contra Envidia para proteger lo que cada uno debe, en paralelo íntimo y bélico.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, adecuada para leer y conservar junto a los demás tomos. Con 192 páginas, esta edición de Devir se maneja bien pese a ser más extensa que un tomo breve.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Quien siga la serie lo comparará con Servamp núm. 19 y Servamp núm. 20, ambos de Tanaka Strike y posteriores a este tomo que el título identifica como el 18. Frente a ellos, Servamp 18 es el paso previo en la lectura continuada, con 192 páginas en la edición de Devir.",
+      "texto": "Servamp núm. 19 quema mansión Arisuin, multiplica heridos contra Jeje y devora a Niccolo. Servamp núm. 20 prepara reencarnación del conde bajo luna roja; Servamp 18 mira atrás, a risa infantil, Londres y verdad de Kuro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9410a842c505d10b",
+  "encargo": 2,
+  "fuente_hash": "cbba851e4d416a65",
   "origen": "meta-web"
 }

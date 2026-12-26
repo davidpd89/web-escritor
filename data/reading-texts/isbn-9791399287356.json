@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aventuras y reconstrucción histórica sostienen El niño que pudo reinar, obra de Manuel Fuentes Arbués. Quien busque una narración extensa de época encontrará aquí un punto de partida directo.",
+      "texto": "Aficionados a novela histórica medieval pueden seguir a Jaume, huérfano de seis años tras morir Pedro II de Aragón en Muret. Queda confinado en Monzón bajo tutela templaria mientras enemigos ambicionan la corona.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuatrocientas cincuenta y cuatro páginas componen la edición en tapa blanda de El niño que pudo reinar, publicada por Angels Fortune Editions. Es el único formato listado en el catálogo para este título, fechado el 13 de noviembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Muros de piedra, amenazas y el joven Joan Serra forjan al futuro Jaume I el Conquistador. Lealtades, supervivencia y coraje sostienen los años en que aún no puede reclamar su trono.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La embajada a samarcanda comparte historia medieval, con Ruy González de Clavijo viajando en 1403 a la corte de Tamerlán. La estocada de Nevers cambia Monzón y templarios por espadas bajo el castillo de Caylus.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788435055871",
+        "isbn-9791370201210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ab3868ab9436143",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "642bf1f6d3f34fc1",
+  "origen": "meta-web"
 }

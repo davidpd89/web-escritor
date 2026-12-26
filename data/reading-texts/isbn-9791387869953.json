@@ -4,28 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "100 acertijos nuevos anuncia G. T. Karber para agudizar la lógica y desenmascarar al asesino. Es una entrega de Murdle en Voces de hoy, pensada para resolver crímenes por deducción.",
+      "texto": "La cuarta entrega de Murdle interesa a quienes buscan nuevos desafíos de razonamiento dentro de una investigación detectivesca. Sus 100 acertijos incorporan conspiraciones relacionadas con la agencia SPY y la inteligencia artificial MORIARTY, además de mapas, ilustraciones y códigos.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "392 páginas en tapa blanda publica Temas de Hoy para los 100 acertijos de G. T. Karber. No hay Kindle ni audiolibro, así que desenmascarar al asesino se hace sobre el volumen impreso en Voces de hoy.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murdle: La universidad del crimen: Gradúate con honores y conviértete en el gran experto en deducción (Voces de hoy), de G. T. Karber, plantea graduarse como experto en deducción. Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy) se define por la cantidad de acertijos.",
+      "texto": "Murdle: La universidad del crimen: Gradúate con honores y conviértete en el gran experto en deducción (Voces de hoy) reúne 50 casos en un entorno universitario. Muchos más crímenes por resolver amplía el número de acertijos e incorpora investigaciones sobre agencias secretas, localizaciones ocultas e inteligencia artificial.",
       "evidencias": [
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387869939"
@@ -34,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f48e06f7621c08b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "10b67b590123d534",
+  "origen": "chatgpt-web"
 }

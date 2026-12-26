@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valencia dibujada desde su arquitectura ordena Valencia a trazos: expresión poligráfica arquitectónica. El volumen se dirige a quien mira la ciudad mediante el trazo y la representación gráfica de sus edificios.",
+      "texto": "Interesa a quien busca arquitectura vinculada a la vida cotidiana valenciana, con un mural concebido para el pasillo de radiología de La Fe. El volumen suma 80 páginas y recoge el trabajo de Juan Serra Lluch junto a su coautora.",
       "evidencias": [
-        "titulo"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Valencia se recorre a trazos mediante su arquitectura en las 80 páginas de Valencia a trazos: expresión poligráfica arquitectónica. Juan Serra Lluch firma el volumen junto a Torres Barchino, publicado por Universitat Politècnica de València.",
+      "texto": "El diseño de un corredor sanitario sirve aquí para tratar la memoria urbana, la espera en consulta y el vínculo entre el recinto y la calle. El texto acompaña a quien circula o aguarda turno sin detenerse en la técnica pura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "80 páginas en tapa blanda forman Valencia a trazos: expresión poligráfica arquitectónica, de Universitat Politècnica de València. Es el único formato citado para este recorrido gráfico por la arquitectura de Valencia.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El colegio de Montesión de Palma el interés por edificios cargados de historia local, aunque este volumen se centra en un encargo mural contemporáneo. Frente a El Oeste sin fronteras, abandona el imaginario audiovisual para fijarse en el espacio urbano.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388352058",
+        "isbn-9788491926238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffb1a96d478836bd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c0e8c10dd2475b5",
+  "origen": "gemini-web"
 }

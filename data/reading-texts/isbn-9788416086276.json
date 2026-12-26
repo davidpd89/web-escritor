@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucky Luke. El hilo que canta, de René Goscinny, encaja con lectores que buscan aventuras en cómic y novela gráfica con humor, desde la tradición franco-belga. No encaja con quien espera novela larga o relato sin dibujo, porque es historieta de 48 páginas. El formato breve y visual lo hace accesible para lectura en rato corto.",
+      "texto": "A partir de los 8 años, los lectores aficionados al cómic del Oeste encontrarán una aventura alrededor del telégrafo. Lucky Luke participa en una competición entre dos ciudades cuyos equipos deben superar sabotajes y enfrentamientos para completar una línea de comunicación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Lucky Luke. El hilo que canta mantiene sus 48 páginas con cubierta rígida de Ediciones Kraken que protege mejor el dibujo y el color en estantería y regalo. Es el único soporte listado, pensado para pasar páginas y volver a viñetas. El cartoné aguanta mejor la relectura que otras encuadernaciones para este tipo de álbum.",
+      "modulo": "edad_y_formato",
+      "texto": "El álbum reúne 48 páginas ilustradas por Morris y está recomendado desde los 8 años. Su presentación en tapa dura contiene una aventura protagonizada por Lucky Luke en la que la construcción del telégrafo proporciona el contexto histórico de la acción.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "edad_recomendada",
+        "otros_papeles",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Astérix y los normandos. Edición especial, de René Goscinny, Lucky Luke. El hilo que canta comparte autor y humor de aventuras, pero cambia de universo y protagonista. Frente a Lucky luke 1 Jesse James: Jesse James, de René Goscinny, coincide en serie y tono, aunque cada álbum plantea un episodio independiente con otros personajes.",
+      "texto": "Cañón apache y El hilo que canta presentan misiones de Lucky Luke relacionadas con enfrentamientos colectivos en el Oeste. En la primera aventura debe intervenir entre militares y apaches, mientras la segunda sitúa al vaquero en una competición por completar una línea telegráfica.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788469646472",
-        "isbn-9791399214031"
+        "isbn-9791399214048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b002dd8b28e9381f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3aabfc96fa2768cb",
+  "origen": "chatgpt-web"
 }

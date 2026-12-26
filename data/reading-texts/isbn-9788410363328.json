@@ -1,47 +1,38 @@
 {
   "id": "isbn-9788410363328",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Victorias lentas lleva el 78 de Diverso y la firma de Juan Álvarez Iglesias. Difácil lo clasifica en poesía y lo publica en castellano con 72 páginas. Esa extensión breve define un poemario concentrado frente a volúmenes poéticos más largos.",
+      "texto": "Amantes de poesía amorosa clásica y sensual encuentran a Juan Álvarez Iglesias entre eros mítico y erotismo actual. Lorenzo Roal y Juan Andrés García Román subrayan su asalto al castillo del clasicismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Besos, mordidas, añoranza y despecho arden junto a héroes literarios y tradición. Una tundra de olivos y un pecho tatuado muestran el salto de la imagen escultórica al cuerpo amado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa blanda componen Victorias lentas: 78 (Diverso). Difácil limita los formatos disponibles a esa tapa blanda en castellano. La edición de Juan Álvarez Iglesias tiene fecha editorial 2026-10-22.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Anatomía de un adiós, de Ruth Iglesias Villafáñez, comparte el terreno poético de Victorias lentas. El título de Ruth Iglesias Villafáñez apunta a una despedida; el de Juan Álvarez Iglesias, a victorias calificadas como lentas.",
+      "texto": "Sonetos del amor oscuro - Diván del Tamarit reúne a Federico García Lorca entre 1931 y 1936. Victorias lentas dialoga con ese clasicismo desde un erotismo rítmico y descarnado de hoy.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412878820"
+        "isbn-9788419124234",
+        "isbn-9791388282409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f92b9b5eed033d9c",
+  "encargo": 2,
+  "fuente_hash": "c7a036c0a7fd7f22",
   "origen": "meta-web"
 }

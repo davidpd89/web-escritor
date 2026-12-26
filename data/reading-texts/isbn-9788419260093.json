@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de La Saga de los Heechee: Pórtico, de Frederik Pohl, para empezar la saga por este volumen. Nova lo incluye en ciencia ficción y aventuras, en castellano y con 344 páginas.",
+      "texto": "Primera entrega de La Saga de los Heechee para lectores de clásicos espaciales de riesgo. Frederik Pohl, en novela de 1977, abre base de civilización extraterrestre desaparecida. Son 344 páginas en tapa blanda, bolsillo y Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nova publica Pórtico (La Saga de los Heechee 1) en tapa blanda con 344 páginas. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Meteorito ahuecado con naves Heechee permite saltar a otras galaxias sin entender controles. Riquezas posibles conviven con no regresar o quedar atrapado en supernova. La fiebre del oro intergaláctica convierte exploración en apuesta mortal.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La plaga de Midas y otras distopías contra el capitalismo: 133, de Frederik Pohl, agrupa varias distopías. Pórtico (La Saga de los Heechee 1) se presenta como inicio de La Saga de los Heechee.",
+      "texto": "La plaga de Midas reúne relatos distópicos contra capitalismo con edición de Julián Díez. Rama II continúa serie de Arthur C. Clarke tras novela muy vendida de género. Pórtico inicia saga propia con naves ajenas y destinos inciertos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498891744"
+        "isbn-9788413146331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8b8c65af59a518d",
+  "encargo": 2,
+  "fuente_hash": "a5b98d4af8e44307",
   "origen": "meta-web"
 }

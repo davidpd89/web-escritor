@@ -1,45 +1,36 @@
 {
   "id": "isbn-9789893817841",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Pol titula Epifanía una obra de narrativa contemporánea de 388 páginas publicada por Ibera. No hay subtítulo, número de serie ni nombre de protagonista en la cubierta que anticipen el escenario. La extensión de 388 páginas lo sitúa como novela larga frente a relatos breves.",
+      "texto": "Cuidadores de una madre con alzhéimer reconocerán los fármacos, las citas médicas y las tardes inacabables que vuelven opresiva la rutina. El narrador, culpable cuando siente enfado o agotamiento, cuenta a sus hijos quién fue su abuela antes de ser dependiente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "388 páginas en tapa blanda conviven con la opción Kindle en Ibera. Esas dos presentaciones cubren Epifanía de Jorge Pol, sin audiolibro disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "La madre se desvanece sin morir y la rutina se vuelve opresiva entre tardes inacabables. El conflicto es recordarla como persona excepcional antes de que quede solo como dependiente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Impalpable también es un título breve de una palabra dentro de la narrativa cercana a Epifanía. La autoría cambia: Impalpable es de João Paulo Mendes Gonçalves y Epifanía, de Jorge Pol con 388 páginas.",
+      "texto": "La viuda de José Saramago acompaña a Maria Leonor cuando, muerto su marido, debe administrar su hacienda. Epifanía se sitúa antes de la muerte: una madre con alzhéimer se desvanece y su hijo intenta que los nietos recuerden su vida excepcional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789893809686"
+        "isbn-9788466359863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15c63fc8e236cba8",
+  "encargo": 2,
+  "fuente_hash": "418861bbed514572",
   "origen": "meta-web"
 }

@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores de cómic infantil que quieran seguir el conflicto entre los juguetes clásicos y la tecnología, Toy Story 5. La novela gráfica reúne a Jessie, Buzz y Woody frente a la tableta Lilypad. Con 48 páginas, trata el reto de ayudar a Bonnie a hacer una amistad real.",
+      "texto": "Niños desde los 6 años que siguen a Jessie, Buzz y Woody conocen a Lilypad, la tableta de Bonnie. Jessie teme perder su utilidad y busca una amistad verdadera para Bonnie colaborando con la tecnología.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Libros Disney publica Toy Story 5. La novela gráfica en formato cómic con nuevas ilustraciones de acuarela, en una edición de 48 páginas en castellano. Esta entrega en tapa dura figura con fecha editorial 2026-12-02.",
+      "texto": "Acuarelas nuevas ilustran Toy Story 5 contado en viñetas, en formato cómic. El tomo tiene 48 páginas en tapa dura y también está en Kindle, con Jessie frente a Lilypad, la tableta de Bonnie, como eje.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Seis años encaja con un cómic de 48 páginas para leer seguido o por escenas. La tapa dura y el Kindle comparten las acuarelas nuevas y el choque entre juguetes y Lilypad en casa de Bonnie.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), que adapta la historia para iniciar la lectura en mayúsculas, Toy Story 5. La novela gráfica apuesta por un cómic de 48 páginas ilustrado en acuarela. También se distingue de Spider-Man. Equipos titánicos: Mi primer cómic 3 en su enfoque sobre la convivencia entre juguetes y dispositivos digitales.",
+      "texto": "Aprendo a leer con cómics Disney - Toy Story 5 usa letra mayúscula para primeros lectores. Spider-Man. Equipos titánicos también es primer cómic, pero cambia a Bonnie y Lilypad por Spider-Man.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -43,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b240a0b3eb15ec39",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "79317aec95a93698",
+  "origen": "meta-web"
 }

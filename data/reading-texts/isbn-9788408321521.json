@@ -4,56 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alice Kellen firma El mapa de los anhelos (edición especial con cantos tintados), romance de 496 páginas de Editorial Planeta. Su extensión y su edición especial lo distinguen dentro de la obra romántica de Alice Kellen.",
+      "texto": "La búsqueda de Grace Peterson interesa a lectores adultos de romance contemporáneo sobre duelo y reconstrucción personal. Después de perder a su hermana, recibe un juego que la obliga a salir de su rutina en Nebraska. El encuentro con Will Tucker introduce una relación marcada por secretos y decisiones sobre su futuro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Grace ha organizado su identidad alrededor de la posibilidad de salvar a su hermana, pero su muerte elimina ese propósito. El mapa de los anhelos le propone seguir instrucciones que comienzan con la búsqueda de Will Tucker. La historia utiliza ese recorrido para relacionar el duelo con los deseos personales que había dejado de lado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados definen El mapa de los anhelos (edición especial con cantos tintados) frente a una edición corriente. Editorial Planeta la presenta en tapa dura, con 496 páginas y publicación en 2026.",
+      "texto": "El estreno de la serie de Netflix basada en El mapa de los anhelos motiva esta edición especial de Editorial Planeta. El volumen incorpora cantos decorados y detalles interiores en lila, con una presentación en tapa dura. Las 496 páginas conservan la historia de Grace Peterson y Will Tucker, centrada en el duelo y la búsqueda de identidad.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "edicion",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "9788408321521 identifica la edición en castellano de El mapa de los anhelos (edición especial con cantos tintados), de Alice Kellen, con fecha 2026-06-25. Editorial Planeta la registra únicamente en tapa dura, sin versión Kindle ni audiolibro asociada a ese ISBN.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sigue lloviendo, de Alice Kellen, comparte autoría romántica con El mapa de los anhelos (edición especial con cantos tintados). Este volumen se diferencia por sus cantos tintados, su tapa dura y sus 496 páginas.",
+      "texto": "Hasta que nos quedemos sin estrellas también presenta personajes que deben reconstruir sus motivaciones personales después de una pérdida de interés por su vida anterior. El mapa de los anhelos sitúa esa búsqueda en el duelo de Grace y un juego de instrucciones. Todo lo que nunca fuimos comparte la importancia de una pérdida familiar en el desarrollo sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408307976"
+        "isbn-9788408326632",
+        "isbn-9788408321187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3140ec0e1e0db968",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5643aa56b9a8c0cb",
+  "origen": "copilot-web"
 }

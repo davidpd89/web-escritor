@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de misterio que disfrutan siguiendo a un mismo inspector a lo largo de varias novelas. El título lo identifica como el n.º 3 de la saga, una circunstancia relevante para quienes prefieren comenzar las series policiales desde su primera entrega.",
+      "texto": "Tercera de Saga Inspector Ander Crespo para lectores de euskal noir en Bilbao. Ander y Gardeazabal investigan hombre brutalmente asesinado en domicilio y persecución hasta mina Malaespera.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Suma de Letras reúne 408 páginas en castellano y permite incorporar el volumen a una colección física de la saga. Kindle facilita la lectura durante desplazamientos y permite continuar una novela de esta extensión sin cargar con el ejemplar ni depender de una iluminación externa si el dispositivo dispone de luz propia.",
+      "modulo": "encaje_documentado",
+      "texto": "Miren Zarandona y Alday reabren desaparición de Begoña Linaza, vista en 1987 y reaparecida en Residencia de La Misericordia. Caso nuevo y mitología vasca redefinida cruzan secretos enterrados.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Solsticio de invierno (Saga Inspector Ander Crespo 1) (Best Seller | Ficción) y Oscuridad sin sombras (Saga Inspector Ander Crespo 2) (Best Seller | Ficción) pertenecen a la misma serie de Unai Goikoetxea. Sus títulos los identifican como los volúmenes iniciales, mientras que MalaEspera (Saga Inspector Ander Crespo 3) ocupa el n.º 3 según su título. Esta numeración permite establecer el orden de lectura de la saga.",
+      "texto": "Solsticio de invierno abre saga con asesino en serie H9 sembrando cadáveres en Bilbao. MalaEspera suma madre desaparecida desde 1987 y mina desconocida como destino de persecución.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466393591",
         "isbn-9788466393607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87fd6764ff171bf0",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8bf9f75a0ad88039",
+  "origen": "meta-web"
 }

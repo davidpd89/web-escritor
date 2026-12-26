@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee romance actual en castellano y busca Tres citas con Carter: Tres mujeres. Tres citas. Un hombre que no aparece (Best Seller | Ficción) de Beth O'Leary. No encaja con quien quiere historia o manual técnico, porque la editorial la encuadra en narrativa contemporánea, romance.",
+      "texto": "Dirigido a lectores de romance sobre formas distintas de amar. Beth O'Leary parte de tres mujeres y tres citas con un hombre que no aparece. Son 416 páginas en tapa blanda y Kindle.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 416 páginas, funciona como libro de bolsillo para lectura continuada. En Kindle, esas mismas 416 páginas se llevan en el móvil dentro de los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Historia de amor construida desde ausencias repetidas. El título ordena el conflicto: tres citas y un hombre que no aparece. La emoción viene de contrastar expectativas amorosas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Bajo el muérdago (Best Seller | Ficción), ambos son de Beth O'Leary en Best Seller | Ficción y romance contemporáneo. Tres citas con Carter plantea tres citas que no se materializan; Bajo el muérdago cambia de situación y mantiene el mismo sello de autora y colección.",
+      "texto": "Bajo el muérdago junta a rivales para salvar un hotel en diciembre. Tres citas con Carter separa a tres mujeres ante la misma ausencia. En tus zapatos cruza amor y cambio de vida entre abuela y nieta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466394444",
-        "isbn-9788466379595"
+        "isbn-9788466359054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "867bbb87459f6a81",
+  "encargo": 2,
+  "fuente_hash": "cd1047966e9bc935",
   "origen": "meta-web"
 }

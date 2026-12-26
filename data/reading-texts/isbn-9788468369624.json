@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "VERDAD (nueva edición): 2 (BIBLIOTECA CARE SANTOS) es narrativa juvenil de Care Santos. El título la identifica con el número 2 de BIBLIOTECA CARE SANTOS y señala expresamente que se trata de una nueva edición, dos datos útiles para reconocerla dentro de las publicaciones de la autora.",
+      "texto": "Pensado para lectores juveniles desde 12 años que siguen Mentira en Verdad, segundo libro. Eric sale del correccional tras cuatro años y debe estudiar, trabajar y alejarse de su barrio.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "VERDAD (nueva edición): 2 (BIBLIOTECA CARE SANTOS) reúne 256 páginas en tapa blanda. Edebé publicó esta edición en castellano en 2024, con ISBN 9788468369624. El volumen se identifica expresamente como nueva edición dentro de BIBLIOTECA CARE SANTOS.",
+      "modulo": "encaje_documentado",
+      "texto": "Prejuicios sociales, entorno que empuja a delinquir y amor de Xenia como posible fuerza forman la reinserción. Continuar estudios y encontrar trabajo son pruebas concretas, no solo encierro pasado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lunes. Saga laberinto: 1 encierra a una chica en silencio de su habitación, en saga distinta. Verdad saca a Eric a sociedad cargada de prejuicios y pone a prueba estudios, trabajo y amor de Xenia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b074397a74d4a6e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d1fc3382f546b219",
+  "origen": "meta-web"
 }

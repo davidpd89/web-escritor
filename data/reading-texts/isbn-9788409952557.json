@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores que disfrutan de historias donde la fantasía comparte espacio con el romance y la ciencia ficción. Encaja menos con quienes prefieren una narración estrictamente realista o buscan ficción especulativa sin componente romántico.",
+      "texto": "Isabella Moreno Miyamoto cruza una puerta hacia Sophixia tras graduarse y sentirse infravalorada. La novela atrae a quien busca fantasía romántica de empezar de nuevo lejos de una madre tóxica.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El padre asesinado y un empleo sin reconocimiento empujan a Isabella a buscar otro mundo. Sophixia le ofrece ser querida y desarrollar un potencial que en casa quedaba asfixiado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 268 páginas de Crónicas de Sophixia en un formato manejable para la lectura cotidiana. Su extensión permite repartir la narración entre varias sesiones y llevar el ejemplar durante los desplazamientos.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Paradoja, de L.E. Coleman, ofrece un punto de comparación por su referencia a un concepto asociado a la ficción especulativa. Crónicas de Sophixia combina expresamente la ciencia ficción con elementos fantásticos y románticos, una mezcla que define su perfil de lectura.",
+      "texto": "Paradoja y La Gran Guerra comparten autor, L.E. Coleman, en el catálogo afín. Crónicas de Sophixia se distingue por su puerta a un mundo mágico y por el conflicto familiar de Isabella Moreno Miyamoto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9781949545555",
         "isbn-9781949545487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bae508834e02008",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb4713f1550469e1",
+  "origen": "meta-web"
 }

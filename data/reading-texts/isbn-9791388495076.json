@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan historias románticas contadas mediante viñetas y con presencia del humor. El título lo identifica como el n.º 8, un dato relevante para quienes prefieren comenzar una colección desde su primer volumen en lugar de incorporarse a una numeración avanzada.",
+      "texto": "Quienes esperen el desenlace en el volumen 8 verán a Suzuki hallar en casa de Tani una guía de otra universidad. Teme estar condicionando su decisión mientras Taira escucha a Azuma y la pone taquicárdica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 224 páginas en castellano y permite incorporar el volumen a una colección física de cómics. Su encuadernación flexible facilita el transporte, mientras que el soporte impreso permite apreciar la composición de las viñetas sin depender del tamaño de una pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Exámenes de otros años en una estantería destapan intenciones universitarias que no cuadran con lo dicho. En paralelo, Taira corrige su error sobre Azuma y esa atención nueva acelera el romance secundario.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "TÚ y yo somos polos opuestos, vol. 7 comparte autoría y colección con este volumen, aunque ocupa una posición anterior en la numeración. Rompiendo el hielo 09: 9 también pertenece a Kocha Agasawa y permite explorar otra serie del mismo autor sin continuar la colección de TÚ y yo somos polos opuestos, vol 8.",
+      "texto": "TÚ y yo somos polos opuestos, vol. 7 celebra cumpleaños de Suzuki en el Hanami con inquietud por clases y exámenes. El volumen 8 cierra con guía académica escondida, decisión condicionada y Azuma taquicárdica ante Taira.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467980417",
         "isbn-9791388055836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c36381f8d01c791d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "82147a91d0fb3cec",
+  "origen": "meta-web"
 }

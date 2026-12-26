@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Platero CoolBooks publica La periferia del olvido, de Jesús Coria, como libro de poesía de 172 páginas. El título cruza periferia y olvido, dos términos que marcan el eje que anuncia esta colección de Jesús Coria frente a un poemario centrado en un lugar concreto.",
+      "texto": "La periferia del olvido interesa a lectores de poesía elegíaca donde las ciudades conservan recuerdos personales. Jesús Coria convierte Turín en el centro de un recorrido que alcanza Zamora, Palencia y las orillas del Elba. Los paisajes urbanos se mezclan con referencias a Pavese, Cernuda y Petrarca para explorar la ausencia y la persistencia del amor.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "172 páginas tiene la tapa blanda de Platero CoolBooks. No consta otro formato entre los disponibles para La periferia del olvido.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 15 años, La periferia del olvido aborda la pérdida afectiva y la melancolía mediante imágenes de ciudades, ríos y paisajes nocturnos. Las voces de quienes han desaparecido permanecen en los recuerdos del poeta. La carga emocional procede del duelo y la ausencia, tratados mediante referencias literarias y mitológicas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Turín funciona como eje de una geografía emocional que también incluye Zamora, Palencia, el Mediterráneo y el Elba. Jesús Coria relaciona esos lugares con recuerdos amorosos, pérdidas y figuras de la tradición literaria. La poesía transforma espacios reconocibles en escenarios de memoria, donde la melancolía convive con la posibilidad de recuperar esperanza.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De puño, letra y corazón, de Ana Montes, comparte el tono íntimo que sugiere su título. La periferia del olvido desplaza ese foco hacia el olvido y su periferia, en la formulación de Jesús Coria.",
+      "texto": "Mi soledad comparte con La periferia del olvido la exploración poética del amor, la memoria y las pérdidas personales. Jesús Coria añade una geografía concreta, desde Turín hasta las orillas del Elba, y referencias a escritores como Pavese y Cernuda. Navigatio Vitae también utiliza la idea del recorrido vital, aunque plantea la existencia mediante la metáfora de una navegación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388290657"
+        "isbn-9791388486531",
+        "isbn-9791388290640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3845ceab07a2a153",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "982f485620233fda",
+  "origen": "copilot-web"
 }

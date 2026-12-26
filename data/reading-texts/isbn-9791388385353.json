@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una historia breve de 90 páginas en Fantasía y Aventuras firmada por Juan María Ngomo Eyuí. Encaja con lectores de Arte y diseño y juvenil que quieren un relato corto; no encaja con quien busca una novela extensa o un manual técnico.",
+      "texto": "Interesa a lectores desde 12 años, jóvenes y adultos, de astucia, aventura y amistad fantástica. Juan María Ngomo Eyuí basa cuento en La hija de Kedza de Ziliyang en 90 páginas. Barón Ya Búk-lu comparte pasión literaria y misterio.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda en Mandala Ediciones. Con 90 páginas, resulta fácil de transportar y de terminar en una tarde, sin versión Kindle ni audiolibro en los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de 12 años aunque se dirige a todos los públicos. Misterio, suspense y límites de lo conocido acompañan sagacidad y valentía. Experiencias cotidianas y emociones humanas se miran con reflexión.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Personajes entrañables y escenarios fantásticos fomentan imaginación y creatividad lectora. Artimaña, ingenio y amistad mueven historia intrigante y reflexiva. Trovador urbano conecta ficción con historias propias del lector.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mujer, empoderamiento y poder en la música de Guinea Ecuatorial, de Juan María Ngomo Eyuí, comparte autor con La hija del Nkúkúm. Uno es un estudio sobre música, el otro un relato de Fantasía y Aventuras; difieren en tema y tono, pero mantienen la misma voz autoral.",
+      "texto": "La Ciudad de las Bestias abre Memorias del Águila y del Jaguar con Alexander Cold. Doble vida de superestrellas junta a Abril, Luna, Irene y Cloe en instituto. La hija del Nkúkúm adapta La hija de Kedza con astucia fantástica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387507374"
+        "isbn-9788466359603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c014b51786d1b3dc",
+  "encargo": 2,
+  "fuente_hash": "db01df43d92577d4",
   "origen": "meta-web"
 }

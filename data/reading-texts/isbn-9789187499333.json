@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estocolmo y un tren fantasma dan título a la novela de suspense de Jorge Martin González Reymond. Son 106 páginas que Letranovel incluye también en ciencia ficción, misterio y aventuras.",
+      "texto": "Lectores de misterio y ciencia ficción breve entrarán en la leyenda del Silverpilen en Estocolmo. Artin Zálëz mezcla amistad, miedo, esperanza y supervivencia cuando lo cotidiano se vuelve inexplicable.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
-        "autores",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un tren plateado de leyenda urbana cuestiona si algunas historias fueron inventadas. La edición revisada, con ilustraciones en color, muestra escenarios de la capital sueca en 106 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cartografía del alma: Una vida a través de sus versos, de Jorge Martin González Reymond, comparte autoría. El tren fantasma de Estocolmo se clasifica en Misterio y thriller > Suspense y ocupa 106 páginas.",
+      "texto": "Cartografía del alma reúne versos como memorias no propuestas de Jorge Martin González Reymond. El tren fantasma de Estocolmo cambia poesía autobiográfica por suspense ferroviario y realidad que deja de obedecer leyes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789187499296"
@@ -30,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17ee94bf0df02722",
+  "encargo": 2,
+  "fuente_hash": "e1494101a3c42b4f",
   "origen": "meta-web"
 }

@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "M tiene siete años y acompaña a D, vendedor viajero de productos Kramp, por carreteras y ferreterías del sur de Chile. María José Ferrada cuenta ese aprendizaje paralelo en 128 páginas, con humor y con grietas familiares que aparecen en ruta.",
+      "texto": "Lectores de novela breve sobre infancia y padre pueden acompañar a M, de siete años, por el sur de Chile. Su padre D vende clavos, serruchos y martillos Kramp desde el día de la llegada a la Luna.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "M se salta clases para ser ayudante de D entre carreteras, ferreterías y pueblos perdidos. El catálogo le da un orden secreto hasta que aparecen secretos, ausencias y violencia de adultos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial fecha Kramp el 28 de enero de 2027, en castellano y con 128 páginas. María José Ferrada llega a esta publicación con una novela ya traducida a quince idiomas, centrada en M, D y los productos de ferretería que ordenan sus viajes por el sur de Chile.",
+      "texto": "Alianza Editorial lo ofrece en tapa blanda de 128 páginas, también en Kindle y audiolibro. Kramp, historia breve de M y su padre D entre ferreterías del sur de Chile, está traducida a quince idiomas.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El baile diminuto (Poesía Ilustrada) mira insectos en poemas ilustrados; Kramp sigue a M y D entre clavos, serruchos y pueblos perdidos. Comparten autora, pero una obra ordena la naturaleza en verso y la otra ordena el mundo mediante un catálogo de ferretería.",
+      "texto": "El baile diminuto mira insectos en poesía ilustrada para infancia. Kramp pasa a la prosa adulta de M y D, vendedores viajeros entre ferreterías del sur de Chile y grietas familiares.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a926fdaee4d9b2d3",
+  "encargo": 2,
+  "fuente_hash": "743b149f331a6eb9",
   "origen": "meta-web"
 }

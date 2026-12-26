@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Case, vaquero del ciberespacio castigado con una toxina en su sistema nervioso, centra esta novela ciberpunk de William Gibson. Es el número 1 de 3 en la saga Neuromante, dato clave para empezar por orden.",
+      "texto": "Neuromante abre una trilogía de ciencia ficción ciberpunk centrada en el delito informático y sus consecuencias físicas. Interesa a lectores de futuros tecnológicos donde el cuerpo y las redes electrónicas están estrechamente relacionados. Case, antiguo especialista en intrusiones digitales, pierde su capacidad de trabajar tras sufrir un castigo químico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
         "saga_amazon",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Robar información y traspasar defensas electrónicas era el oficio de Case antes de traicionar a la gente equivocada. La ingeniería genética y el ciberpunk enmarcan ese talento extinguido micrón a micrón.",
+      "texto": "Case vive de acceder ilegalmente a sistemas electrónicos y apropiarse de información protegida. Una traición provoca que sus enemigos dañen su sistema nervioso mediante una sustancia tóxica, privándolo de su principal habilidad. La novela plantea un mundo donde el talento profesional depende de la conexión entre tecnología y organismo humano.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -22,32 +21,32 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Minotauro reúne Neuromante (Edición especial) en castellano el 2027-01-27, con 392 páginas. William Gibson abre aquí la trilogía, y Case sigue siendo el eje que distingue esta presentación de una entrega posterior.",
+      "texto": "Neuromante aparece en una edición especial de Minotauro con encuadernación de tapa dura sin sobrecubierta. El volumen contiene 392 páginas y corresponde al inicio de una trilogía. Esta presentación se distingue por su formato físico de cartoné, mientras que la obra también cuenta con alternativas en tapa blanda y Kindle.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
         "saga_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984 (edición especial limitada con cantos tintados) plantea control mediante la Policía del Pensamiento en Londres, frente al robo de información de Case. El problema de los tres cuerpos (Trilogía de los Tres Cuerpos 1) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) también abre trilogía, pero desde Cixin Liu y no desde el ciberespacio de William Gibson.",
+      "texto": "El problema de los tres cuerpos comparte con Neuromante su pertenencia a la ciencia ficción y el comienzo de una trilogía, aunque sus datos disponibles no permiten precisar una semejanza argumental. Incredible science fiction reúne historietas del género en lugar de desarrollar una novela continua. Neuromante sigue a Case y sitúa el conflicto en el acceso clandestino a redes electrónicas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "saga_amazon",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788413148144",
-        "isbn-9788491058298"
+        "isbn-9788413148144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f06c5356c3ee35a2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c5df8fbb6f6c342c",
+  "origen": "copilot-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan comenzar Vuelo y gloria tienen aquí una novela romántica de ambientación contemporánea cuyo título la identifica como el n.º 1. La clasificación juvenil de la obra contempla lectores desde los 12 años.",
+      "texto": "Primero de Vuelo y gloria, para lectoras de romance deportivo new adult. Rebecca Yarros pone a Ember Howard ante visita de soldados que anuncia que su padre no volverá.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, duelo por padre, familia que puede desmoronarse y secreto de Josh Walker marcan delicadeza. Atracción con estrella del hockey convive con dolor que Ember intenta soportar sola.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Josh irrumpe cuando Ember busca fuerzas para sostener familia tras muerte paterna. Mirada y roce borran dolor, pero secreto descubierto puede romper su mundo y corazón.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Más alto que el deseo (Vuelo y gloria 2) (Best Seller | Ficción) pertenece a la misma serie, aunque su numeración corresponde a la siguiente entrega. Más Intenso Que El Placer / Beyond What Is Given (Flight & Glory Book 3) (Vuelo Y Gloria) figura como el tercer volumen de esa secuencia.",
+      "texto": "Más alto que el deseo continúa serie new adult en segunda entrega. Estuche premium Serie Empíreo reúne Alas de sangre, Alas de hierro y Alas de ónix; Más fuerte que el peligro se queda en hockey, duelo y secreto.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387871710",
-        "isbn-9786073869584"
+        "isbn-9788408319108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "035029069bf72e2b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "83b0043236b504eb",
+  "origen": "meta-web"
 }

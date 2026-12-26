@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En susurros continúa Cómo llamarte amor y el título lo identifica como el n.º 2 de Alina Not. Booket lo clasifica en romance, novela juvenil y narrativa contemporánea. Son 544 páginas para seguir la serie tras A gritos.",
+      "texto": "En susurros cierra la bilogía Cómo llamarte amor y continúa la relación de Haley y Jayden tras un curso difícil. Interesa a lectores juveniles que ya conocen el pasado de ambos y buscan un desenlace centrado en la confianza y la recuperación emocional. El nuevo año académico los obliga a reconsiderar los límites de una amistad que se ha vuelto esencial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "544 páginas suma Cómo llamarte amor 2. En susurros (Novela) en libro de bolsillo de Booket. Tapa blanda es el formato registrado para esta segunda entrega. Su fecha editorial es 2024-09-04.",
+      "modulo": "encaje_documentado",
+      "texto": "Haley y Jayden afrontan el comienzo de otro curso universitario con una amistad que les ha permitido superar parte de sus dificultades. Sus experiencias amorosas anteriores condicionan la manera de relacionarse y el temor a perder el apoyo mutuo. La novela plantea si una relación puede transformarse sin reproducir las heridas del pasado.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo llamarte amor 1. A gritos: Edición limitada a precio especial (Colección Especial) precede a En susurros en la numeración. Pack Cómo llamarte amor (Novela) reúne la serie frente a esta entrega suelta.",
+      "texto": "Cómo llamarte amor 1. A gritos presenta el comienzo de la relación entre Haley y Jayden, mientras Cómo llamarte amor 2. En susurros retoma sus consecuencias tras un curso difícil. La primera entrega gira alrededor de una atracción problemática en la universidad; la segunda se centra en la amistad que han construido, el miedo a perderla y la posibilidad de volver a enamorarse.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408292388",
         "isbn-9788408327004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be3dceb6f2a9e697",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9acc6d08ac2a0218",
+  "origen": "copilot-web"
 }

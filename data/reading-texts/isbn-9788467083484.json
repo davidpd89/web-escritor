@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carme Chaparro firma Venganza dentro de Crimen y misterio, con misterio médico y duelo entre sus rutas. Son 576 páginas de Booket para seguir una novela extensa de ese registro.",
+      "texto": "Venganza cierra la trilogía Delito y está pensada para lectores de thriller criminal con crítica social. La muerte del empresario Carlos Manso desencadena una investigación que alcanza al periodismo, la justicia y las élites españolas. Santi Munárriz vuelve como forense en una narración coral que alterna escenarios profesionales y conflictos personales.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de Carlos Manso sirve para investigar una trama de abusos, secretos y encubrimientos vinculada al poder mediático español. Carme Chaparro distribuye la narración entre periodistas, jueces, forenses y personas próximas al magnate. El conflicto combina la resolución del caso con una denuncia del funcionamiento de las instituciones y sus relaciones de poder.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Serie Delito (Delito + Castigo + Venganza) (Crimen y misterio) reúne este título con Delito y Castigo, mientras que aquí Venganza va por separado. No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) comparte autora y secretos del pasado de un policía, en una edición distinta.",
+      "texto": "Delito abre la misma trilogía con la caída simultánea de diez personas desde un hotel de Madrid. Venganza desplaza el foco hacia la muerte de un magnate de la comunicación y sus ramificaciones políticas y judiciales. El estuche de la serie Delito reúne ambos títulos junto con Castigo, de modo que permite seguir los tres casos en una misma colección.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083545",
-        "isbn-9791388147593"
+        "isbn-9788467085235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f94987355fe2b653",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d3f755c8b137a83",
+  "origen": "copilot-web"
 }

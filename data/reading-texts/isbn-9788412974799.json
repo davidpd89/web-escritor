@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 1945 arranca el itinerario crítico de Maurice Nadeau a través de libros y autores. Son 574 páginas de ensayo para seguir esa trayectoria literaria con detalle, no una panorámica breve.",
+      "texto": "Lectores de literatura contemporánea seguirán a Maurice Nadeau, compañero surrealista y colaborador de Combat con Albert Camus y Pascal Pia. Creó Les Lettres Nouvelles y La Quinzaine littéraire y descubrió a Genet, Borges, Leiris, Gombrowicz y Perec.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "574 páginas en tapa blanda reúne ¡Servidor!: Un itinerario crítico a través de libros y autores desde 1945 (Ensayo) en Ediciones del Subsuelo. Maurice Nadeau no consta en tapa dura, Kindle ni audiolibro, así que ese itinerario desde 1945 solo se ofrece impreso en blanda.",
+      "modulo": "esta_edicion",
+      "texto": "Traducción de Laura Claravall Serra reúne artículos y prólogos seleccionados de trayectoria periodística en 574 páginas. Itinerario desde 1945 ordena medio siglo de admiración, sorpresas y encuentros en tapa blanda.",
       "evidencias": [
+        "traduccion",
         "numero_paginas",
-        "edicion",
         "titulo",
-        "editorial",
-        "autores",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Furia de Céline, acusaciones de Sartre, ánimos de Léautaud, tormentos de Genet, lucha de Gide y desesperación de Beckett se releen hoy. Independencia, libertad y enseñar a leer guían mirada imparcial y apasionada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El crítico sin estatua: Servidumbre y grandeza de la vida literaria (Ensayo) nombra la vida literaria en el subtítulo, mientras ¡Servidor! ordena un itinerario a través de libros y autores desde 1945. Christopher Domínguez Michael firma aquel y Maurice Nadeau este, en 574 páginas.",
+      "texto": "El hombre rebelde traza pensamiento rebelde en Edad Moderna con Albert Camus como faro moral. ¡Servidor! recorre críticos, revistas y autores desde 1945 con Nadeau descubriendo a Genet, Borges y Perec.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388127236"
+        "isbn-9788466356169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "489be1f7295a9e76",
+  "encargo": 2,
+  "fuente_hash": "96045d04f3a7e72a",
   "origen": "meta-web"
 }

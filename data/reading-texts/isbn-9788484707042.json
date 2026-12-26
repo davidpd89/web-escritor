@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álbum ilustrado infantil con componente de aventuras, Cata lla surica la suricata la bota del gigante extraterrestre (Álbumes ilustrados) de Mireia Aleu reúne 82 páginas en castellano. Responde a quienes buscan un relato breve con presencia visual marcada y giro extraterrestre.",
+      "texto": "De 6 a 12 años, interesa a primeros lectores de capítulos con Cata, suricata rosa que vive en copa de árbol, come huevos fritos y duerme con pijama de leopardo. Expedición por desierto devuelve vehículo-bota a gigante extraterrestre con Luci y Cri.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Corimbo ofrece Cata lla surica la suricata la bota del gigante extraterrestre (Álbumes ilustrados) en Tapa dura, con 82 páginas publicadas el 28 de octubre de 2026. No figuran alternativas digitales ni en rústica.",
+      "modulo": "edad_y_formato",
+      "texto": "De 6 a 12 años, 82 páginas en tapa dura híbridas de novela gráfica y álbum, dentro de colección de 6 títulos, encajan por capítulos. Humor absurdo, sarcasmo y preguntas sobre horizonte acompañan a tribu del T en desierto.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Cata la suricata. Un viaje misterioso. Vol.2: UN VIAJE MISTERIOSO (Álbumes ilustrados), de Mireia Aleu: Cata la suricata. comparte personaje y autoría, pero aquí el foco recae en el episodio de la bota del gigante extraterrestre. Respecto a La Maga Blue 1. Descubre la Magia, de Mireia Aleu: La Maga Blue 1., conserva la misma firma en el catálogo con un giro temático distinto.",
+      "texto": "Cata la suricata. ¡Esta soy yo! Vol.1 presenta a Cata rosa como inicio de colección. La bota del gigante extraterrestre la lleva con Luci y Cri por desierto hasta descubrir que gigante es humano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484707028",
-        "isbn-9791388217234"
+        "isbn-9788484707004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "759c7a02473ab5a9",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8e4dc6d8475b2eff",
+  "origen": "meta-web"
 }

@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ali Hazelwood firma una novela romántica de 624 páginas en Tubolsillo, fechada el 2026-05-04. La editorial la incluye en romance y Amazon la sitúa en Romántica y erótica, con afines como Del odio al amor: Bajo el mismo techo. Atrapados. Bajo cero (Novela romántica) y Novia (Romantasy).",
+      "texto": "La relación entre Scarlett Vandermeer y Lukas Blomqvist combina deporte universitario, deseo sexual y presión competitiva. Interesa a lectores adultos de romance contemporáneo con escenas eróticas y protagonistas que intentan separar sus objetivos profesionales de sus sentimientos. La preparación olímpica añade tensión a su acuerdo inicial.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Scarlett intenta recuperar su nivel en salto de trampolín mientras estudia en Stanford y prepara su futuro en Medicina. Lukas, campeón de natación, mantiene una disciplina deportiva estricta. Un secreto los acerca y ambos acuerdan una relación sexual sin compromiso, pero la proximidad de los Juegos Olímpicos complica el equilibrio entre competición y sentimientos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Del odio al amor: Bajo el mismo techo. Atrapados. Bajo cero (Novela romántica) reúne tres piezas de Ali Hazelwood, frente a esta novela romántica única de 624 páginas. Alfa cambia el romance contemporáneo por fantasía.",
+      "texto": "Jaque mate al amor también sitúa una relación sentimental en un entorno competitivo, pero utiliza el ajedrez y las dificultades económicas de su protagonista. Caída libre desarrolla el vínculo entre dos deportistas universitarios mediante un acuerdo sexual y la presión de los Juegos Olímpicos. Del odio al amor comparte la atracción entre personajes enfrentados, organizada en tres relatos breves.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387739454",
-        "isbn-9788419988799"
+        "isbn-9791387739225",
+        "isbn-9791387739454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0acdffc5dab9696",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d1904283284007a2",
+  "origen": "copilot-web"
 }

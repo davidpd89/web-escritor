@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Takojiro recibe burlas en su escuela submarina por ser diferente a sus compañeros. Un cangrejo ermitaño le propone llevar un diario, recurso con el que Fumitake Koga trata la autoestima y la diferencia entre pensar y sentir.",
+      "texto": "Diario de Takojiro, único pulpo en Escuela Secundaria del Fondo del Mar, interesa a lectores desde 9 años que se sienten fuera de lugar. Cangrejo ermitaño propone escribir para nombrar sentimientos y ordenar pensamientos. Fábula y crecimiento personal ocupan 272 páginas.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Neko Books publica En noches solitarias, escribe: La aventura de entenderte a ti mismo (GRANDES ÉXITOS DE ASIA) en tapa blanda. Kindle y audiolibro acompañan a un impreso de 272 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Marcado desde 9 años, trae 272 páginas en tapa blanda, Kindle y audiolibro para historia con herramientas personales. Autoestima, pensamientos frente a emociones y no controlar todo piden lectura acompañada si hay burlas. Traducción de Víctor Illera Kanaya firma edición.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrévete a no gustar + Atrévete a ser feliz (Edición ómnibus) (Autoayuda y superación) reúne dos títulos con Fumitake Koga entre sus autores. En noches solitarias, escribe: La aventura de entenderte a ti mismo (GRANDES ÉXITOS DE ASIA) traslada ese crecimiento personal a la historia de Takojiro.",
+      "texto": "Atrévete a no gustar + Atrévete a ser feliz reúne dos éxitos de psicología positiva en ómnibus para adultos según afín. En noches solitarias, escribe convierte aceptación en fábula de pulpo, diario y cangrejo ermitaño. Ensayo de autoayuda frente a historia para sentirse solo o triste.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -36,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d6202482b2cdaf9",
+  "encargo": 2,
+  "fuente_hash": "d17d11ca8984368c",
   "origen": "meta-web"
 }

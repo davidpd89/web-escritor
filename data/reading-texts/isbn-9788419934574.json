@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La enología y la viticultura son las materias centrales de La gran aventura del vino (Enología, Viticultura), de Carlos Delgado González. Su enfoque interesa a lectores adultos que buscan conocimientos sobre el vino desde la perspectiva de su elaboración y del cultivo de la vid.",
+      "texto": "Aficionados y profesionales del vino encuentran un recorrido completo de Carlos Delgado González. Historia, viticultura, enología, cata, comercialización y servicio se explican en lenguaje sencillo pese a su complejidad técnica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 336 páginas de La gran aventura del vino (Enología, Viticultura) se presentan en tapa blanda. Ediciones Mundi-prensa publica esta edición en castellano, identificada con el ISBN 9788419934574, correspondiente al volumen de Carlos Delgado González.",
+      "modulo": "contenido_y_uso",
+      "texto": "El volumen sirve para saber beber y saber contarlo, con análisis sensorial incluido. José HidagoTogores lo prologa y subraya que recoge lo que un buen aficionado debería conocer sobre elaboración e historia.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los supervinos 2019 guía la compra en el supermercado con referencias concretas y lenguaje asequible. La gran aventura del vino amplía el foco a historia y técnica, mientras Atlas mundial del café hace un recorrido parecido pero sobre café.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417302214",
+        "isbn-9791387934064",
+        "isbn-9788419043559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "075bd7a43deae841",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "82e647403e5005ff",
+  "origen": "meta-web"
 }

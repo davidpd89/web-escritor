@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "480 páginas de Ali Hazelwood en Faeris, adscritas a fantasía, romance, aventuras y novela juvenil. Amazon la coloca en Juvenil desde 12 años, en Fantasía y ciencia ficción y en Romántica.",
+      "texto": "Alfa continúa el universo de Novia con una nueva pareja formada por Serena Paris y Koen Alexander. Interesa a lectores de romance paranormal que quieran seguir los conflictos entre humanos, vampiros y licántropos. La historia combina una atracción desigual con persecuciones políticas y secretos del pasado de la protagonista.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "genero_amazon"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Serena es la primera híbrida conocida entre humana y licántropo, una condición que la convierte en objetivo de distintas facciones. Koen, dirigente de una manada, decide protegerla aunque ella no corresponda a sus sentimientos. La persecución enfrenta sus decisiones personales con las tensiones políticas entre especies y las amenazas relacionadas con el pasado de Serena.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novia (Romantasy) comparte fantasía y romance con Ali Hazelwood, mientras que Mortal & Inmortal: Dos romances paranormales reúne dos piezas paranormales. Caída libre (Novela romántica) deja la fantasía por el romance.",
+      "texto": "Novia presenta una alianza entre una vampira y un licántropo que evoluciona hacia el romance dentro del mismo universo sobrenatural. Alfa cambia el conflicto hacia una híbrida perseguida y un jefe de manada decidido a protegerla. Mortal & Inmortal también relaciona amor y diferencias entre especies, pero reúne dos historias independientes con protagonistas distintos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388108341",
-        "isbn-9791387739058",
-        "isbn-9791387739386"
+        "isbn-9791388108341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47f29584695a9ea7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6033c3a39551b183",
+  "origen": "copilot-web"
 }

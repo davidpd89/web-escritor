@@ -4,39 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que leen cuentos breves de aventuras, en un libro de 32 páginas sobre un pequeño ajolote. No encaja con lectores que ya buscan capítulos largos o texto sin apoyo visual.",
+      "texto": "Los cuentos sobre animales que necesitan ayuda pueden atraer a pequeños lectores familiarizados con Dora y Botas. En esta ocasión, ambos deben acompañar a una cría de ajolote hasta su hogar, superando las dificultades provocadas por el carácter juguetón del animal.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, en la edición de Planeta Junior, un formato pensado para un cuento infantil de 32 páginas que se abrirá muchas veces. La cubierta rígida protege mejor las esquinas cuando lo manipulan niños pequeños o se comparte en casa y en el aula. Para regalar Dora. El pequeño ajolote: Cuento, esa resistencia pesa más que la ligereza de una tapa blanda.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Dora. Los colores perdidos: Cuento en personaje, formato de cuento y autoría de Dora. Se diferencia de Dora. Somos un equipo. Libro con 10 sonidos porque aquí el centro es el pequeño ajolote y no un libro con sonidos.",
+      "texto": "Dora. Somos un equipo. Libro con 10 sonidos y Dora. El pequeño ajolote permiten seguir las aventuras de Dora desde modalidades de lectura diferentes. La primera incorpora una experiencia auditiva, mientras la segunda desarrolla un cuento sobre el cuidado de un animal extraviado y la resolución de dificultades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408307242",
         "isbn-9788408312826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fdbd6b1d0a5778e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f633919789e66b37",
+  "origen": "chatgpt-web"
 }

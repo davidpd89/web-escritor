@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Día de mareas (Panorama de narrativas), de Maylis de Kerangal, se sitúa entre el misterio y la narrativa contemporánea. Editorial Anagrama publica esta obra de 208 páginas dentro de Panorama de narrativas, con una clasificación que combina intriga y ficción contemporánea.",
+      "texto": "Día de mareas utiliza una muerte misteriosa para construir una novela sobre la memoria personal y la identidad de una ciudad. Interesa a lectores de narrativa literaria que valoren la descripción sensorial y la introspección. Una dobladora residente en París regresa a Le Havre cuando la policía encuentra su teléfono entre las pertenencias de un desconocido fallecido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Día de mareas (Panorama de narrativas) cuenta con una edición de 208 páginas en tapa blanda. Editorial Anagrama publica este volumen en castellano, dentro de Panorama de narrativas, con fecha editorial del 2026-10-07 e ISBN 9788433951137.",
+      "modulo": "encaje_documentado",
+      "texto": "El hallazgo de un cadáver en una playa de Le Havre inicia una investigación que devuelve a la narradora a los lugares de su juventud. La incertidumbre sobre el muerto se mezcla con el recuerdo de un amor interrumpido y con las huellas de la Segunda Guerra Mundial en la ciudad. La intriga funciona como entrada a una exploración íntima del pasado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen Incorporeo plantea una investigación sobre unos sucesos ocurridos en los bosques de Rouen, mientras Día de mareas comienza con un cadáver encontrado en Le Havre. Ambas sitúan el misterio en Francia, pero la novela de Maylis de Kerangal desplaza la atención hacia los recuerdos de la narradora y la transformación histórica de una ciudad portuaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781737532675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93a393b15d3cea24",
+  "encargo": 2,
+  "fuente_hash": "8d27e11f7b231b56",
   "origen": "copilot-web"
 }

@@ -4,29 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen a Guillermo Lorenzo y buscan ensayo breve en castellano. Encaja con quien disfruta de la colección Subversiva de Pez de Plata; no encaja con quien busque novela o un manual extenso.",
+      "texto": "Lectores coleccionistas de vinilos tienen aquí ensayo filosófico y pasional sobre tiendas de discos en resistencia. Guillermo Lorenzo va de la tienda de su ciudad a cruzar el Atlántico con maleta de vinilos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 150 páginas. Ese tamaño se guarda y transporta sin bulto y funciona para subrayado y lectura seguida.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Supervivencia frente a CD, gasolineras con música en caja y streaming convierte tiendas en refugio, sostenibilidad y memoria. Referencias musicales y literarias, respeto e ironía analizan pasado, presente y futuro del sector.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sintaxis de los lenguajes privados, de Guillermo Lorenzo comparte autor y enfoque sobre el lenguaje. Cloruro de polivinilo: 1 (Subversiva) se presenta como primer volumen de una serie, mientras el otro recopila palabras y frases sobrevenidas; ambos son de Guillermo Lorenzo.",
+      "texto": "Sintaxis de los lenguajes privados también es de Guillermo Lorenzo, pero registra palabras y frases que le sobrevinieron. Frente a tiendas y vinilos, allí el material es lenguaje íntimo anotado en momentos distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388299209"
@@ -35,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82bd7f8d6e25d779",
+  "encargo": 2,
+  "fuente_hash": "80eece360c30003f",
   "origen": "meta-web"
 }

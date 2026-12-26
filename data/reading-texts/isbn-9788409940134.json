@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rincón de las luciérnagas arranca con la luciérnaga y la lechuza de Rosa Gracia Campillo, antes de la mariquita del segundo volumen. Son 24 páginas infantiles sobre animales y desarrollo personal y social, publicadas el 23 de noviembre de 2026.",
+      "texto": "Familias con niños de 3 a 8 años que inician El rincón de las luciérnagas hallan un cuento nocturno breve. Rosa Gracia Campillo abre la saga con el encuentro entre una luciérnaga extraviada y una lechuza blanca.",
       "evidencias": [
-        "saga_amazon",
-        "titulo",
         "autores",
-        "afines_catalogo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Cierra con notas sobre el origen del relato, datos divulgativos sobre luciérnagas y lechuzas y una dinámica de búsqueda visual en las láminas. Permite prolongar la lectura compartida observando detalles ocultos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 24 páginas en rústica —21.59 × 0.15 × 21.59 cm y 100 g—, encaja en la recomendación de 3 a 8 años como cuento corto. Es el primer título de dos entregas publicadas por Rosa Gracia Campillo.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "genero_amazon",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "saga_amazon",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Luciérnaga y la Mariquita (El rincón de las luciérnagas) continúa la serie con una mariquita entre flores de manzano. Este título es el número 1 de 2 y presenta antes a la luciérnaga con la lechuza.",
+      "texto": "La Luciérnaga y la Mariquita (El rincón de las luciérnagas) retoma al personaje en una mañana primaveral junto a un manzano, cambiando el clima de extravío nocturno de este arranque. Ambos comparten protagonista, pero aquí domina el contraste entre oscuridad forestal y cautela.",
       "evidencias": [
-        "afines_catalogo",
         "saga_amazon",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409940158"
@@ -31,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f74750e0d0f6b29",
-  "origen": "meta-web"
+  "fuente_hash": "a6c62e9c927e5787",
+  "origen": "gemini-web"
 }

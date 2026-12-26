@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791388156694",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía breve en castellano firmada por Alfonso Vila Francés, pensada para quien busca un poemario de lectura directa. Su extensión de 112 páginas y su publicación fechada el 2026-10-20 por Westindies definen una entrega compacta dentro del catálogo.",
+      "texto": "Lectores de poesía confesional acompañan a Alfonso Vila Francés entre Tiermes y Zaragoza, Saul Leiter y Blas de Otero. Mascletá bajo la lluvia y muertos de Ucrania en la cocina marcan su inventario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Westindies publica Parada técnica en Tapa blanda con 112 páginas, bajo la edición identificada como Tapa blanda · Westindies. Es la única opción disponible en el catálogo para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Un alto en el arcén con motor caliente ordena lugares donde durmió joven y rebelde o no murió. Los poemas confiesan fracaso, piden días despacio y que no suene el teléfono.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte espacio poético con El don de la tristeza: 1307, de Alfonso Brezmes y con Vida callada (La Cruz del Sur), de Esperanza López Parada. A diferencia de estos títulos con numeración o subtítulo de colección, Parada técnica reúne sus 112 páginas bajo el sello Westindies.",
+      "texto": "Aire claro captura brillo de un encuentro y peso de una despedida en una tarde cualquiera. El niño y la niña reúne poemas de Lara Otero Romero de varios años, frente a un viaje detenido para hacer inventario.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387745370",
-        "isbn-9791388054624"
+        "isbn-9791388449161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d65f7f6f23607ddd",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5ea15d6dd6f37565",
+  "origen": "meta-web"
 }

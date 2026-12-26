@@ -1,32 +1,40 @@
 {
   "id": "isbn-9791370482244",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Pequeños Tesoros de la Literatura. Contiene 3 libros: Una habitación propia. La leyenda de Sleepy Hollow. Ardor en la sangre reúne tres títulos clásicos en un mismo conjunto. La selección permite acceder a Una habitación propia, La leyenda de Sleepy Hollow y Ardor en la sangre dentro de una publicación de RBA Coleccionables España clasificada en narrativa contemporánea y novela histórica.",
+      "texto": "Tres clásicos breves ofrecen al lector una introducción a formas literarias muy distintas dentro de un mismo conjunto. Virginia Woolf aporta la reflexión ensayística, Washington Irving representa la tradición del relato sobrenatural e Irène Némirovsky incorpora una narración de carácter intimista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pack Pequeños Tesoros de la Literatura. Contiene 3 libros: Una habitación propia. La leyenda de Sleepy Hollow. Ardor en la sangre presenta 416 páginas en tapa dura. RBA Coleccionables publicó esta edición en castellano el 2026-05-20. Su ISBN 9791370482244 identifica el conjunto formado por Una habitación propia, La leyenda de Sleepy Hollow y Ardor en la sangre.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La autonomía intelectual de las mujeres, el miedo asociado al folclore y la persistencia de los secretos personales articulan las tres obras. Sus escenarios abarcan las conferencias de Cambridge, una comunidad ficticia del valle del río Hudson y una localidad francesa de comienzos de los años treinta.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección Mundo Manganime: Akira ofrece una vía distinta de acercamiento a las obras culturales mediante un volumen dedicado a una serie concreta. El pack Pequeños Tesoros de la Literatura reúne directamente tres textos literarios originales, entre ellos un ensayo sobre la creación artística y un relato sobrenatural.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370078188",
+        "isbn-9791370482145",
+        "isbn-9791370482138",
+        "isbn-9791370078171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00ed8fa7f3837f0e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f06d1812ba7346e1",
+  "origen": "chatgpt-web"
 }

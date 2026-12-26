@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breves fragmentos de eternidad (Textos y Pretextos), de Juan Jiménez García, se sitúa entre el ensayo y los relatos. Su clasificación editorial combina ambas formas de escritura, mientras que el título identifica una obra articulada alrededor de fragmentos y de la idea de eternidad.",
+      "texto": "Un club de lectura de Pre-Textos y la figura de Manuel ordenan textos escritos antes de cada encuentro. Interesa a quien lee sobre libros y vida compartida, con la generosidad del editor como hilo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Breves fragmentos de eternidad (Textos y Pretextos) tiene 216 páginas y se publica en tapa blanda. Editorial Pre-Textos presenta esta edición de Juan Jiménez García en castellano, con fecha del 16 de septiembre de 2026 e ISBN 9791388054440.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada título del club recibe un texto previo para aclarar ideas antes de hablarlo. El enfoque no es reseñar novedades, sino reunir una experiencia de lectura donde editar y conversar pesan tanto.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escritores norteamericanos analiza a Faulkner, Hemingway, Fitzgerald o Capote desde Ricardo Piglia, crítica de autores concretos. Un cuarto propio es ensayo sobre la condición de la mujer, un asunto único frente a este club variado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426430984",
+        "isbn-9788433952028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87161c01bd612caa",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2c5284d9b2afb5b0",
+  "origen": "meta-web"
 }

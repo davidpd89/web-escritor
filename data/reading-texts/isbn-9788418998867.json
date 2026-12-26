@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Azcona y el niño Vicente ocupan 128 páginas de humor y narrativa contemporánea. Quien busque una novela larga o un tono dramático encontrará aquí un volumen corto y humorístico.",
+      "texto": "Vicente encarna al niño desquiciante producido por el nacionalcatolicismo en España. Conviene a quien quiera conocer el primer libro publicado por Rafael Azcona y al personaje contrarrestado por su hermana Pepita.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pepita, díscola, sirve de contrapeso a la personalidad de Vicente. La lectura se plantea como fábula sin animales sobre unos rasgos infantiles reconocibles, con un personaje que pasó al imaginario del país.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rafael Azcona concentra El repelente niño Vicente: 67 (Ficción) en 128 páginas, un volumen ligero en tapa blanda para terminarlo en pocas sesiones, prestarlo y llevarlo en la mochila sin que abulte. Pepitas de calabaza no ofrece Kindle entre los formatos disponibles, así que no hay ajuste de letra ni lectura en el móvil; todo pasa por el ejemplar impreso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El pisito: 70 (Ficción) también es de Rafael Azcona dentro de la misma serie numerada. El repelente niño Vicente: 67 (Ficción) lleva el 67 en el título, frente al 70 de El pisito: 70 (Ficción).",
+      "texto": "Cuando el toro se llama Felipe lleva el disparate a Don René, desesperado y a punto de abandonarlo todo, en vez de quedarse en Vicente y su hermana. El pisito convierte la sátira en el plan de Rodolfo y Petrita para conseguir un alquiler tras catorce años de noviazgo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418998904"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5957c01cfb90209e",
+  "encargo": 2,
+  "fuente_hash": "d15ed2da967eb0c4",
   "origen": "meta-web"
 }

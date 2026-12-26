@@ -4,22 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes es el destinatario declarado en esta edición adaptada de El lazarillo de Tormes, de 144 páginas. Alfaguara la incluye en aventuras, clásicos, infantil, dentro de Ficción literaria y Lugares y culturas.",
+      "texto": "De 7 a 12 años, primer contacto con picaresca llega mediante Lázaro, niño humilde que sirve a distintos amos. Ingenio y astucia ayudan a superar dificultades en adaptación sencilla con glosario de términos de época.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento cuarenta y cuatro páginas adaptadas, con glosario de términos de época, para 7 a 12 años. Lenguaje sencillo mantiene esencia de trama y belleza verbal en tapa blanda, Kindle y audiolibro.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Vida Del Lazarillo De Tormes, Y Sus Fortunas Y Adversidades comparte Lazarillo De Tormes, pero su título añade Sus Fortunas Y Adversidades y no menciona a los jóvenes. Las mil y una noches (Panorama) presenta a una joven que narra un cuento cada noche al sultán Shahriar, frente a las 144 páginas para jóvenes de Alfaguara.",
+      "texto": "Las mil y una noches deja desenlace en suspenso cada noche ante sultán Shahriar. La Vida del Lazarillo de Tormes, y sus Fortunas y Adversidades ofrece texto picaresco sin adaptación juvenil.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752842",
@@ -29,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07dd691cb224a0e8",
+  "encargo": 2,
+  "fuente_hash": "746faa72a10b1922",
   "origen": "meta-web"
 }

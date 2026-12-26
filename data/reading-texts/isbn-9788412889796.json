@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dolores Medio pone al funcionario público en el centro de una obra que Amarillo Editora incluye en ensayo y narrativa contemporánea. Quien busque narrativa contemporánea con esa figura laboral como reclamo tiene 296 páginas en castellano, con fecha 2026-10-26.",
+      "texto": "Interesa a lectores de novela social sobre vivienda, sueldo y clase media en los años cincuenta. Dolores Medio sigue a Pablo Marín, funcionario de Correos, y a Teresa en habitación realquilada.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amarillo Editora publica Funcionario público en castellano, con 296 páginas en tapa blanda y fecha 2026-10-26. Dolores Medio queda en ese único volumen impreso, ISBN 9788412889796, sin versión Kindle ni tapa dura entre los formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Una subida salarial esperada sostiene el sueño de casa propia y familia para Pablo y Teresa. Los detalles cotidianos muestran mediocridad y frustración de una generación en 296 páginas. El paralelismo con jóvenes actuales que buscan hogar atraviesa la lectura.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "autores",
-        "isbn13"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias del Kronen dio nombre a una generación y cambió la narrativa española de José Ángel Mañas. Funcionario público mira a la clase media de los cincuenta desde una habitación con derecho a cocina. El jugador trata la adicción a la ruleta de Dostoyevski.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466379052",
+        "isbn-9791370093723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78bfb5f44400b5b1",
+  "encargo": 2,
+  "fuente_hash": "489e93a78f7a54d4",
   "origen": "meta-web"
 }

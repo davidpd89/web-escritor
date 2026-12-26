@@ -4,48 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca Alice Kellen incluye Todo lo que nunca fuimos, identificado en el título como Deja que ocurra, 1, con 352 páginas. Booket lo fecha el 2026-06-17 en castellano, como primera entrega del romance antes de su continuación.",
+      "texto": "El comienzo de Deja que ocurra interesa a lectores de romance contemporáneo sobre duelo y sentimientos ocultos. Leah deja de pintar después de perder a sus padres y se traslada temporalmente a casa de Axel, amigo de su hermano. La convivencia complica la ayuda que él pretende ofrecer porque ella lleva tiempo enamorada de él.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket anuncia Todo lo que nunca fuimos para el 2026-06-17 como libro de bolsillo en castellano, dentro de Biblioteca Alice Kellen. Alice Kellen suma 352 páginas en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Leah atraviesa una etapa de bloqueo emocional después del accidente que causó la muerte de sus padres. Axel acepta alojarla durante unos meses con la intención de ayudarla a recuperar su vida anterior. El afecto que ella mantiene en secreto transforma esa convivencia en una relación donde el apoyo y la atracción pueden entrar en conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo lo que somos juntos (Deja que ocurra, 2) (Biblioteca Alice Kellen), de Alice Kellen, continúa al n.º 1 en la misma biblioteca. Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos, de Alice Kellen, los reúne en un volumen.",
+      "texto": "El mapa de los anhelos también relaciona una pérdida familiar con la reconstrucción de la identidad, pero utiliza un juego de instrucciones para impulsar el cambio. Todo lo que nunca fuimos desarrolla esa recuperación mediante la convivencia entre Leah y Axel. El estuche Deja que ocurra reúne esta primera entrega y su continuación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408321521",
+        "isbn-9788408231196",
         "isbn-9788408320258",
-        "isbn-9788408323310",
         "isbn-9788408317074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "310e8a93eb9c69fe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7a1b91e837c3468c",
+  "origen": "copilot-web"
 }

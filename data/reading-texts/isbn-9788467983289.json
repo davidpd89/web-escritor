@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las historias románticas contadas mediante el cómic y la novela gráfica. Sus 444 páginas encajan menos con quienes buscan una lectura breve o prefieren el romance narrado exclusivamente en prosa.",
+      "texto": "Lectores de romance contemporáneo empiezan Antídoto con Cheng Ke echado de casa por su hermano menor. Vagando sin rumbo, se pelea con Jiang Yuduo, líder de una banda callejera.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Antidoto 01 ED. Especial: 1 proporciona una cubierta rígida para sus 444 páginas. Es un formato orientado a la conservación en biblioteca personal, la relectura y el regalo, aunque resulta menos manejable durante los desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Para Cheng Ke, Jiang Yuduo es un macarra insufrible; para Jiang Yuduo, Cheng Ke no sabe ni encender un calentador. La convivencia forzada se convierte en vínculo que cuestiona lo que creen saber.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Dos puntos de libro a color, un póster de la cubierta y una hoja de pegatinas chibis acompañan la edición especial. Suma tres postales a color y material exclusivo creado solo para esta llegada de Antídoto a España.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antidoto 02: 2 comparte autoría con Antidoto 01 ED. Especial: 1 y aborda la atracción entre hombres. La diferencia entre ambos títulos está en su numeración: el primero se identifica como el segundo volumen y la edición especial como el primero.",
+      "texto": "Antidoto 02: 2 pregunta qué clase de hombres gustan a Cheng Ke tras descubrirlo Jiang Yuduo. Este primer volumen plantea la pelea inicial y la convivencia forzada entre señorito y líder callejero.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46040ea3f904211b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b7bc860c5f63cb49",
+  "origen": "meta-web"
 }

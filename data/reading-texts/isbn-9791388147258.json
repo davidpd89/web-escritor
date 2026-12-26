@@ -4,56 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "RuNyx firma Enigma (edición limitada · Black Friday): Una historia de amor oscuro (Campaña | Black Friday), clasificada en Romance y Misterio y thriller. Penguin Bolsillo lo ofrece como libro de bolsillo de 496 páginas, una extensión larga para quien busca romance oscuro en esa presentación limitada.",
+      "texto": "Lectoras adultas de romance oscuro universitario siguen a Salem Salazar en la Universidad Mortimer. Llega por la muerte de su hermana y su vocación forense revela más muertes inexplicables en el campus.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una sociedad secreta y fuerzas mortales mueven los hilos de Mortimer mientras Salem intenta pasar desapercibida. Cazimir van der Waal también busca respuestas sobre una tragedia y ambos quedan en la mira, obligados a colaborar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo distingue Enigma como edición limitada · Black Friday dentro de Campaña | Black Friday. Es un libro de bolsillo en castellano de RuNyx, con 496 páginas y fecha editorial 2026-10-01.",
+      "texto": "Penguin Bolsillo lo ofrece en bolsillo con traducción de Jesús Cañadas y 496 páginas, también en tapa dura y otros formatos. La presentación menciona cantos tintados, guardas ilustradas e ilustraciones interiores.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "edicion",
-        "idioma",
-        "autores",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "496 páginas reúne el libro de bolsillo de Penguin Bolsillo para Enigma (edición limitada · Black Friday). Solo consta tapa blanda; no aparece Kindle ni audiolibro entre los formatos de RuNyx.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
         "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El emperador (Dark Verse 3) (Best Seller | Ficción) comparte autoría de RuNyx y el universo Dark Verse indicado en el título. Enigma se presenta como historia de amor oscuro en edición limitada · Black Friday, sin numeración Dark Verse en su título.",
+      "texto": "El emperador es tercera parte de Dark Verse, mafia romance de RuNyx tras El cazador y La tormenta. Cuando caiga la nieve es comedia romántica navideña de rivales; Enigma se encierra en Mortimer y sus fantasmas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791388147234",
         "isbn-9791387652579"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7889ec70d4af9ae3",
+  "encargo": 2,
+  "fuente_hash": "2f8ca158a8d01d3a",
   "origen": "meta-web"
 }

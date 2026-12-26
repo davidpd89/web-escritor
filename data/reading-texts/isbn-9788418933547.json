@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mendel, el de los libros (Clásicos ilustrados) suma 64 páginas en Editorial Alma, con Stefan Zweig como autor, entre clásicos y narrativa contemporánea. Es la opción más corta de este grupo de Clásicos ilustrados y consta solo en tapa dura. Carta de una desconocida (Clásicos ilustrados) y Novela de ajedrez (Clásicos ilustrados) prolongan la colección.",
+      "texto": "Jakob Mendel, librero ambulante en los cafés de Viena, protagoniza una historia sobre los libros y la destrucción de una forma de vida. Interesa a lectores de ficción breve sobre memoria cultural y consecuencias de la guerra. Su conocimiento bibliográfico contrasta con la violencia que irrumpe en su existencia durante 1914.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "autores",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La capacidad de Jakob Mendel para recordar títulos, autores y ediciones sostiene su actividad como librero en los cafés vieneses. El comienzo de la Gran Guerra interrumpe esa existencia y conduce a su internamiento en un campo de concentración. El relato examina cómo la violencia histórica destruye una relación personal con los libros y transforma el regreso a la ciudad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mendel, el de los libros: 1 (Clásicos Libres) ofrece la misma obra de Stefan Zweig en Clásicos Libres, frente a los Clásicos ilustrados de Editorial Alma. Amok (Clásicos) cambia de pieza y de colección. Carta de una desconocida (Clásicos ilustrados) conserva Clásicos ilustrados con otra obra breve.",
+      "texto": "Novela de ajedrez también relaciona una capacidad intelectual excepcional con la violencia histórica, pero utiliza una partida como eje narrativo. Mendel, el de los libros centra ese conflicto en la memoria bibliográfica de un librero afectado por la Gran Guerra. Mendel, el de los libros: 1 ofrece otra edición de la misma narración.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418933554",
-        "isbn-9791370195779",
-        "isbn-9791387833510"
+        "isbn-9788418933523",
+        "isbn-9791370195779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed594d44f9828a2c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fe970076aa1241e6",
+  "origen": "copilot-web"
 }

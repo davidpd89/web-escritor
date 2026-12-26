@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zobreviviendo en Mijaz encaja con lectores que buscan relatos breves de terror y humor escritos de forma colectiva por Rocío Clavero Calderón, Julio Conejo Aguilar y Ana Cristina Salazar Yuste. Con 118 páginas, se lee en poco tiempo y resulta poco adecuado para quien prefiera una novela extensa de un solo autor o tramas sin mezcla de tono humorístico.",
+      "texto": "Lectores de apocalipsis zombi breve y con humor seguirán a tres amigos en una hermosa mañana de invierno. Vecinos y amigos se transforman en zombis y ellos luchan por salvar la vida y dejar constancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El principio del fin llega sin sospecha en invierno y convierte lo cotidiano en supervivencia. Salvarse y registrar lo sucedido son los dos motores de un libro de 118 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro se encuentra en tapa blanda en la edición de Veiga Ediciones en castellano. Al tener 118 páginas, este formato ligero facilita llevarlo en el bolso o la mochila para leer en trayectos cortos y resulta práctico para una lectura casual.",
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Rowley: Historias Supergeniales de Miedo 2 es el segundo libro de historias de miedo de Rowley Jefferson. Zobreviviendo en Mijaz pone a tres amigos ante vecinos zombis en invierno, entre huida y crónica de lo sucedido.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798890989802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8733068fced5bab0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9f5b43e6794d00d5",
+  "origen": "meta-web"
 }

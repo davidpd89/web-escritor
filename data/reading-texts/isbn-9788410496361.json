@@ -1,34 +1,38 @@
 {
   "id": "isbn-9788410496361",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vertiente ensayística de Javier Marías constituye el interés principal de Mano de sombra (Hispánica). Alfaguara publica este volumen de 336 páginas dentro de la producción de no ficción del escritor.",
+      "texto": "Interesa a lectores de artículo de opinión que evita lo previsible y lo consabido de época. Javier Marías, novelista hasta cuando opina, reflexiona como si contara en 336 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dentro de Hispánica, Mano de sombra (Hispánica) comparte autor con Así que pasen treinta años (Hispánica) y Aquí me paro (Hispánica). Su identidad editorial es específicamente ensayística, una distinción útil al recorrer la producción literaria de Javier Marías.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Evocativo, indignado, bromista, melancólico, grave, irónico y desengañado se suceden ante saña española. Cotidiano atento a alrededor convierte pensamiento en intriga parecida a historia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miramientos acota mirada a retratos fotográficos de escritores en español y autorretrato farsante. Mano de sombra abre a actualidad cotidiana y estados de ánimo cambiantes sin tema único.",
+      "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387975449",
-        "isbn-9791387846039"
+        "isbn-9788420476186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b70fd04e3a363e05",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2b10f532b2975cd1",
+  "origen": "meta-web"
 }

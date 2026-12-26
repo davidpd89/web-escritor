@@ -1,48 +1,39 @@
 {
   "id": "isbn-9788466685696",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El novio ideal (Ediciones B), de Irene Morales, es una novela romántica cuyo título sitúa las expectativas sobre la pareja en primer plano. Sus 448 páginas ofrecen una extensión considerable para una historia de romance, dirigida a lectores interesados en relaciones sentimentales y en la idea de la pareja ideal.",
+      "texto": "Lectoras de rom-com oscura acompañan a Julia cuando ve a Tirso meter algo parecido a un cadáver en el maletero. Tirso era bueno y atractivo; husmear para salir de dudas la expone a peligro mortal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones B ofrece El novio ideal (Ediciones B) en tapa blanda y Kindle. La edición impresa en castellano tiene 448 páginas, mientras que Kindle permite acceder al texto en formato digital. Ambos formatos corresponden a la novela romántica de Irene Morales.",
+      "modulo": "encaje_documentado",
+      "texto": "Julia oculta su investigación a Tirso y puede acabar en una yincana de asesinatos. El riesgo mayor es descubrir a un Tirso menos ideal y mucho más magnético que el novio conocido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, comparte con El novio ideal (Ediciones B) el interés por las relaciones románticas y las expectativas sentimentales. El título de Laura Alonso concreta su propuesta en 25 citas y un café, mientras que Irene Morales centra la referencia de su novela en la figura del novio ideal, dentro de una obra de 448 páginas.",
+      "texto": "De rodillas continúa la línea de A oscuras con motorista misterioso y comedia romántica picante. Secretos y pasiones prohibidas en Grimstone pone atracción fatal en pueblo pequeño; aquí la sospecha entra en la pareja.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399120578"
+        "isbn-9791387871802",
+        "isbn-9791388259289",
+        "isbn-9791387871796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "764b60359415e7f7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "094bf3bee2a460f3",
+  "origen": "meta-web"
 }

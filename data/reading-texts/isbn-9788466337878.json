@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados a la tragedia teatral tienen en Bodas de sangre (Contemporánea | Narrativa) una lectura centrada en este género dramático. La publicación de Penguin Bolsillo incorpora la obra de Federico García Lorca a su catálogo de clásicos.",
+      "texto": "Una tragedia inspirada en un acontecimiento real de Almería en 1928 atraerá a lectores interesados en el origen de los conflictos teatrales. La combinación de prosa, verso y elementos procedentes del mito permite apreciar cómo Lorca transforma un episodio violento en materia dramática.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El enfrentamiento entre la pasión amorosa, el miedo y los deseos de venganza sostiene la tensión de la tragedia. La publicación incorpora además los bocetos de José Caballero para una representación en Barcelona, proporcionando una perspectiva complementaria sobre la dimensión escénica de la obra.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bodas de sangre: 231 (Letras Hispánicas) contiene la misma tragedia dentro de una colección editorial diferente. El público. El sueño de la vida (El libro de bolsillo - Bibliotecas de autor - Biblioteca García Lorca) amplía la lectura del repertorio dramático mediante un volumen que reúne dos títulos.",
+      "texto": "La casa de Bernarda Alba aborda también las consecuencias trágicas de unas relaciones personales sometidas a fuertes condicionamientos. Su conflicto nace del luto impuesto a las hijas de una viuda, mientras Bodas de sangre desarrolla las pasiones humanas a partir de un acontecimiento violento.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788437605609",
-        "isbn-9788491045618"
+        "isbn-9791370093549",
+        "isbn-9788466337854",
+        "isbn-9788437605609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9da0a03c730ba5e7",
+  "encargo": 2,
+  "fuente_hash": "bd449da3931edcf0",
   "origen": "chatgpt-web"
 }

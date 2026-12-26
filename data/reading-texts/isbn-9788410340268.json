@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tania James escribe El botín como novela histórica con aventuras, en castellano y con fecha editorial 2026-09-10. Las 352 páginas marcan una extensión media para ese cruce entre época pasada y acción.",
+      "texto": "Interesa a lectores de novela histórica del siglo XVIII entre India, Inglaterra y Francia. Tania James sigue a Abbas, tallador de madera de diecisiete años reclutado por Tipu Sultan para construir tigre autómata gigante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Relojero francés Lucien Du Leze y Jehanne acompañan formación de Abbas antes de ataque británico a Mysore. Tigre confiscado como botín en campiña inglesa convierte búsqueda en atraco, amor y legado colonial de sesenta y cinco años.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra edita El botín en tapa blanda con 352 páginas. No constan Kindle, audiolibro ni tapa dura, así que la elección se reduce a esa edición impresa en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "Bernardo de Gálvez. En el nombre de América sigue a militar malagueño mientras colonias británicas luchan por independencia a finales del XVIII. El botín mira saqueo desde artesano indio que debe recuperar tigre de madera exhibido en Inglaterra.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370203511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c508611f7ac90fa",
+  "encargo": 2,
+  "fuente_hash": "6e11cbc9ab65438c",
   "origen": "meta-web"
 }

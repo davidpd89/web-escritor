@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ciencia ficción que prefieren obras de extensión moderada, pues esta edición tiene 240 páginas. Por su planteamiento de género, se aleja de las preferencias de quienes buscan exclusivamente narrativa realista o historias románticas.",
+      "texto": "La Tierra inundada de J. G. Ballard interesa a lectores de ciencia ficción climática con conflictos psicológicos. El avance de un ecosistema tropical obliga a los supervivientes a refugiarse en las plantas superiores de edificios sumergidos. La experiencia de Kerans combina amenazas naturales con una relación cada vez más ambigua con el entorno.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 240 páginas, la tapa blanda ofrece un volumen de extensión moderada para leer en papel y conservar junto a otros libros de la misma colección. Kindle permite ajustar la tipografía, leer desde el móvil y guardar fragmentos destacados sin marcar físicamente el ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "El calentamiento global ha convertido grandes extensiones terrestres en lagunas y pantanos habitados por especies difíciles de combatir. Kerans debe sobrevivir entre restos urbanos mientras la naturaleza recupera espacios ocupados por los humanos. La novela combina ese escenario de transformación ecológica con rivalidades y tensiones interiores entre los supervivientes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Super-Cannes comparte autoría con esta obra y permite explorar otra vertiente de la narrativa de J. G. Ballard. Frente al escenario de inundación que anuncia el título de esta novela de ciencia ficción, Super-Cannes aborda un experimento relacionado con el poder y la brutalidad.",
+      "texto": "La isla de cemento también presenta un entorno que impide escapar, aunque concentra el aislamiento en una infraestructura urbana de Londres. El mundo sumergido amplía la amenaza hasta convertirla en una transformación planetaria. Super-Cannes comparte la atención de Ballard a los conflictos humanos, pero los vincula con un experimento de poder y brutalidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788445021668",
         "isbn-9788445021798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a6bcc067c1e4470",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "414a0713f361ea2c",
+  "origen": "copilot-web"
 }

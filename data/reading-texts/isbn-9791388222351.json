@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Halloween marca este especial de Julia y Los Mortimort - Especial Halloween, de Raquel Díaz Reguera. Son 192 páginas de fantasía infantil en Montena, fuera de la numeración principal que sugiere el título.",
+      "texto": "La fiesta de Halloween en la mansión Mortimort protagoniza esta aventura para lectores desde los 7 años. Interesa a quienes conocen a Julia y disfrutan de sus historias familiares con monstruos y misterios. La desaparición de Dorita Tomb y la prohibición de cruzar una verja introducen el conflicto durante la celebración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena ofrece tapa dura y Kindle para Julia y Los Mortimort - Especial Halloween. El impreso suma 192 páginas en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "El especial de Halloween incorpora una historia ambientada en la mansión Mortimort durante una celebración nocturna. Incluye un Expediente Confidencial que Julia pide leer antes de comenzar, por si pierde la memoria mediante un hechizo. Esta publicación de Montena reúne la aventura en 192 páginas y se presenta en tapa dura.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "titulo",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 192 páginas están recomendadas desde los 7 años y desarrollan una aventura de Halloween con personajes sobrenaturales. El relato incluye una fiesta en el cementerio, recetas antiguas y una zona prohibida junto a los cipreses. El Expediente Confidencial añade una lectura previa relacionada con la identidad de Julia.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Julia y Los Mortimort 8 - La profecía del Dragón azul comparte serie y autora, Raquel Díaz Reguera, con este especial. Aquel se ordena por la profecía del Dragón azul; este se ordena por Halloween. La diferencia práctica es seguir la numeración o acudir al volumen temático.",
+      "texto": "Julia y Los Mortimort - Caja con los libros 1 y 2 presenta a la familia y sus primeras aventuras, mientras el especial de Halloween desarrolla una celebración con misterio propio. Julia y Los Mortimort 10 continúa el universo de la serie en una entrega posterior. El especial concentra su conflicto en las normas de la fiesta y la desaparición de Dorita Tomb.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388322914",
-        "isbn-9791388222115"
+        "isbn-9791388222115",
+        "isbn-9791387809362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1d7bfc386e155c4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b90b925570382056",
+  "origen": "copilot-web"
 }

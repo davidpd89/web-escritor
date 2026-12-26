@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ai Yazawa firma este volumen de Nana con llavero, identificado por su título como el inicio de una serie de siete. Quien empieza Nana y quiere además el llavero citado en el título encuentra aquí esa presentación en castellano.",
+      "texto": "El comienzo de Nana interesa a lectores de manga romántico centrado en las decisiones personales de sus protagonistas. Las dos jóvenes que comparten nombre permiten desarrollar historias sentimentales diferenciadas, vinculadas a la búsqueda de un camino propio.",
       "evidencias": [
-        "autores",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "552 páginas en tapa blanda componen la edición de Planeta Cómic en castellano. El llavero forma parte del propio título de este volumen de Nana.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de edad comienza a los 12 años. La premisa introduce cuestiones relacionadas con el enamoramiento, la búsqueda de independencia y las decisiones que afectan a la felicidad personal, dentro de una historia protagonizada por dos jóvenes.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La presencia de dos protagonistas llamadas Nana establece una estructura basada en experiencias sentimentales diferentes. El conflicto inicial relaciona las aspiraciones amorosas con la voluntad de tomar decisiones propias y construir una trayectoria vital independiente.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 01/07: 1 (Manga Shojo) comparte el arranque de Nana y a Ai Yazawa con este volumen con llavero. Nana nº 02/07: 2 (Manga Shojo) ya se identifica como segundo, mientras este se anuncia con llavero y 552 páginas. Esa extensión y el llavero lo distinguen del tomo inicial sin ese añadido en el título.",
+      "texto": "Nana nº 02/07: 2 (Manga Shojo) continúa las experiencias amorosas de las dos protagonistas y desarrolla el descubrimiento de una relación secreta. El primer volumen establece sus respectivas historias personales, mientras que la segunda entrega introduce nuevas complicaciones sentimentales.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411618250",
         "isbn-9788411619011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab6fee910737a5e7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d0042153b7e2bfb5",
+  "origen": "chatgpt-web"
 }

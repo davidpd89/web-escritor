@@ -4,34 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la fantasía breve en castellano y quiere continuar con Paul Cornell tras el primer volumen. No encaja con quien busca ensayo o biografía, porque es ficción de 190 páginas encuadrada en fantasía.",
+      "texto": "Lectores de 16 años en adelante que siguen a las brujas de Lychford vuelven en diciembre. Lizzie estrena Navidad como reverenda de St. Martin’s y un niño pequeño se le aparece en la iglesia.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Duermevela Ediciones, sus 190 páginas se llevan fácil y permiten lectura en trayectos. Al ser el único formato disponible, es la opción directa para completar la colección física.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años marcados encajan con un posible fantasma y una batalla difícil para el trío de brujas. La presión de la congregación sobre Lizzie y las fronteras entre mundos dan el tono inquietante.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Primera Navidad tras casi abrirse el paso a otro mundo: ese respiro se rompe con la aparición infantil. Fantasma, visión u otra cosa, el misterio se lee en un pueblo inglés breve y cerrado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las brujas de Lychford (Fantasía Breve), de Paul Cornell, el título lo identifica como el n.º 2 de la misma serie y mantiene autoría de Paul Cornell. Comparte tono y ámbito de fantasía, pero este volumen avanza la trama con 190 páginas centradas en el niño perdido, según indica su título.",
+      "texto": "Las brujas de Lychford presenta al trío frente a una cadena de supermercados que quiere abrir en el pueblo. Aquí el peligro llega en Navidad y dentro de la iglesia, no por una sucursal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399190267"
@@ -40,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8817bc605a9e353",
+  "encargo": 2,
+  "fuente_hash": "c15c4e1014b22218",
   "origen": "meta-web"
 }

@@ -1,46 +1,39 @@
 {
   "id": "isbn-9791387745455",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canto nuevo: 1315, de Gabriele D'Annunzio, es una obra poética para lectores adultos interesados en la expresión lírica. El título incorpora el número 1315 y su publicación corresponde al catálogo de poesía de Visor Libros.",
+      "texto": "La poesía italiana posterior a la unificación interesa aquí a lectores de lírica clásica y estudiosos de Gabriele D'Annunzio. Su segundo poemario, escrito a los diecinueve años, combina experiencias amorosas con una visión mitificada de su tierra natal. Reúne sonetos, odas, elegías y canciones de sintaxis elaborada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Canto nuevo: 1315 se presenta en tapa blanda, con una extensión de 238 páginas. Visor Libros publica esta edición en castellano de Gabriele D'Annunzio, identificada con el ISBN 9791387745455.",
+      "modulo": "encaje_documentado",
+      "texto": "El amor juvenil y la exaltación del paisaje natal articulan una poesía que recupera divinidades y mitos antiguos. Gabriele D'Annunzio combina recursos de la tradición florentina del trecento con construcciones inspiradas en la poesía latina. La variedad de formas métricas acompaña una expresión deliberadamente compleja.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canto a mi tierra comparte con Canto nuevo: 1315 la forma poética y la presencia del canto en el título. Juan Pérez García vincula expresamente su obra a la tierra, mientras Gabriele D'Annunzio utiliza la idea de un canto nuevo, sin delimitarlo a ese motivo territorial.",
+      "texto": "La escala de Mohs también vincula la poesía con una identidad artística marcada por su contexto cultural, aunque incorpora una perspectiva feminista contemporánea. Canto nuevo pertenece a la Italia posterior al Risorgimento y utiliza formas tradicionales para expresar amor, paisaje y mitología. Su lenguaje responde a modelos literarios clásicos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388532344"
+        "isbn-9791387871826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d1dc5bc83b25037",
+  "encargo": 2,
+  "fuente_hash": "4b5673a60040a09b",
   "origen": "copilot-web"
 }

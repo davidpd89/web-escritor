@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clara vuelve a Zarzilla de las Alcahuetas por Navidad tras marcharse a la universidad y vivir en Madrid. Las decisiones del lector orientan su historia de amor, con cinco posibles finales ilustrados a color.",
+      "texto": "Todas las navidades posibles propone desde los 14 años un romance juvenil en el que el lector decide cómo termina la historia. Clara regresa a Zarzilla de las Alcahuetas durante las fiestas con dudas sobre su carrera y sus relaciones. La novela interesa a quienes disfrutan de las historias de segundas oportunidades con caminos narrativos alternativos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años y el libro tiene 336 páginas. El conflicto incluye frustración universitaria, distanciamiento familiar, relaciones sentimentales pendientes y dificultades para reconocer decisiones equivocadas. Clara debe afrontar la posibilidad de abandonar sus estudios y revisar vínculos personales durante su regreso navideño.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Clara a Zarzilla de las Alcahuetas enfrenta su vida universitaria en Madrid con las relaciones que dejó atrás. Un beso pendiente de aclarar y la reaparición de alguien de su pasado abren distintas posibilidades románticas. La estructura permite elegir decisiones que conducen a cinco desenlaces ilustrados, de modo que el lector interviene en el resultado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fandom Books publica 336 páginas en tapa blanda y también Kindle, sin audiolibro. Los cinco posibles finales ilustrados a color se anuncian como parte del libro de Michelle Durán. Ese componente ilustrado es el dato a valorar entre el impreso de Romántica y la versión digital.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "autores",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Romeos y Julietos (Romántica), también de Michelle Durán, comparte autora y colección Romántica. Todas las navidades posibles: Esta historia de amor la eliges tú (Romántica) se diferencia por sus decisiones y sus cinco finales ilustrados a color.",
+      "texto": "Romeos y Julietos y Todas las navidades posibles combinan romance juvenil con decisiones personales que afectan a relaciones anteriores. En Romeos y Julietos, la rivalidad entre familias se traslada a unas elecciones estudiantiles y complica los sentimientos del protagonista. En Todas las navidades posibles, Clara regresa a su pueblo por Navidad y el lector puede elegir entre cinco desenlaces sentimentales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -37,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "247360ede81d2826",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ad65b1a9023f6922",
+  "origen": "copilot-web"
 }

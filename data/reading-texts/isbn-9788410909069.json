@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Extensión de 682 páginas sitúa a ¿Que usted quiere qué? de Josep Monge en un recorrido largo de romance y narrativa contemporánea. Encaja con quien busca un desarrollo amplio antes que una novela breve.",
+      "texto": "Se recomienda a lectores de novela contemporánea extensa sobre destino y libertad. Josep Monge sigue a un protagonista que cuestiona dinero, expectativas y exigencias del sistema. Son 682 páginas de contradicciones y emociones.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La pregunta inicial opone destino escrito y dueños de la propia vida. Poder económico, agotamiento emocional y búsqueda de sentido empujan al límite personal. La realidad no siempre coincide con su apariencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la única edición disponible de ¿Que usted quiere qué?, con 682 páginas publicadas por Editorial Letra Minúscula. El catálogo no registra versión en tapa dura ni en e-reader.",
+      "modulo": "lecturas_afines",
+      "texto": "Destino o casualidad parte de personas que sueñan con cambiar de vida. ¿Que usted quiere qué? convierte ese cambio en cuestionamiento del sistema, dinero y expectativas. El acento pasa del sueño a libertad personal y agotamiento.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388225314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bee9739167c19ef",
-  "origen": "gemini-web"
+  "fuente_hash": "04b0e55433920829",
+  "origen": "meta-web"
 }

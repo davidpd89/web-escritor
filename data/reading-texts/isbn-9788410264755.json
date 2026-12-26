@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere empezar con Ana Oncina por el título que lo identifica como el n.º 1, con romance y humor en 132 páginas. No encaja con quien busca solo texto sin viñetas.",
+      "texto": "Nuevos lectores de Ana Oncina empiezan por el primer volumen de tres, cuando croqueta y empanadilla se enamoran y deciden vivir juntos. La convivencia no se anuncia fácil en 132 páginas.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en Ediciones la Cúpula, manejable para sus 132 páginas. Croqueta y Empanadilla 1 se lleva en un bolso y se presta sin problema. Quien prefiera pantalla tendrá que leerlo en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "El punto de partida es predestinación amorosa entre una croqueta y una empanadilla. Irse a vivir juntos convierte el flechazo en prueba cotidiana, con tono tierno y divertido.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Croqueta y Empanadilla 2, también de Ana Oncina, por serie y autoría. Se diferencia porque Croqueta y Empanadilla 1 es el volumen que el título identifica como el n.º 1.",
+      "texto": "Croqueta y Empanadilla 2 sigue con media naranja y tareas rutinarias hechas más llevaderas. Croqueta y Empanadilla 3 llega al tercer volumen, ya en su mejor momento según la presentación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788410264519",
+        "isbn-9788410264830",
         "isbn-9788418809118",
-        "isbn-9788410264519"
+        "isbn-9788418809262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c1300ff4e1ddb76",
+  "encargo": 2,
+  "fuente_hash": "969def940d53e39f",
   "origen": "meta-web"
 }

@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No te entretengas en el bosque: Relatos para salirse del sendero, de Varios autores, encaja con quien busca relatos breves para leer por partes. Con 210 páginas en tapa blanda no encaja con quien quiere una sola novela larga de trama continua.",
+      "texto": "El lector recomendado busca relecturas del cuento de la nieta obediente sin suavizar violencia. Trece historias parten del mito que Perrault recogió y los Grimm reinterpretaron después, con tradición, naturaleza y papel de la mujer en 210 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No te entretengas en el bosque: Relatos para salirse del sendero está disponible en Tapa blanda, con 210 páginas de Letra Volada. Ese formato permite abrir y cerrar cada relato sin depender de batería ni de aplicación.",
+      "modulo": "encaje_documentado",
+      "texto": "La nieta obediente renace sin ocultar tensión y muerte, en un mundo con demasiados lobos. Cada relato rompe el marco del cuento y deja a las caperucitas decidir seguir el sendero o salirse en busca de final propio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos victorianos de fantasmas para Navidad recopila por primera vez trece cuentos de la tradición victoriana. No te entretengas en el bosque también suma trece historias, pero reescribe un solo mito antiguo, el de la nieta obediente, desde violencia, tradición y mujer.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445022955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bc3f28f849160c1",
+  "encargo": 2,
+  "fuente_hash": "44d2bfd055ba0330",
   "origen": "meta-web"
 }

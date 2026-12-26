@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de fantasía que disfrutan cuando las aventuras comparten espacio con el componente romántico. Sus 512 páginas y su pertenencia a una saga encajan menos con quienes buscan una lectura breve o prefieren historias sentimentales de ambientación realista.",
+      "texto": "Primera entrega de Saga Fénix & Dragón, de tres, para lectoras de dragones e imperios malditos. Eda, bibliotecaria de un pueblo pequeño, es reclutada con su hermano cuando el barco de Pramvera llega a Valdemar.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada cuatro años Pramvera exige cinco mortales, y Eda pasa de leer sobre demonios y bestias a pisar ese territorio. Dalton Basilius gobierna con su dragón mientras seres antiguos aguardan a sus jinetes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se distingue por pertenecer a la campaña Black Friday de Penguin Bolsillo y presentarse como una edición limitada en formato de bolsillo. Contiene 512 páginas en castellano y el título lo identifica como el n.º 1 de la saga.",
+      "texto": "Penguin Bolsillo lo ofrece en bolsillo, con ilustración de Aline Castrejón Hernández y 512 páginas. La serie continúa con Imperio en llamas e Imperio en ruinas, ya señalados como disponibles en librerías.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
+        "otros_papeles",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo favorece el transporte de una novela que alcanza las 512 páginas. Aunque requiere más espacio que una lectura breve, su presentación permite llevarla en una mochila y distribuir la lectura entre desplazamientos y sesiones en casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Los hilos del imperio (Saga Fénix & Dragón 3.5) (Ediciones B), que comparte autora y saga. La diferencia para quien comienza la colección está en la numeración: el título de esta edición la identifica como el n.º 1, mientras que el otro volumen lleva la numeración 3.5.",
+      "texto": "Los hilos del imperio es novela independiente de la misma saga y mira al origen del conflicto en Pramvera. Una corona de huesos dorados también pone realeza y romance paranormal, sin barco que reclute mortales.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466684583"
+        "isbn-9788466684583",
+        "isbn-9791388002106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ad98d133ecc0d44",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "73a97ebed1cc9292",
+  "origen": "meta-web"
 }

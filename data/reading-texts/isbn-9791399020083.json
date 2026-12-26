@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de economía interesados en distinguir hechos y falacias, como plantea el título de Thomas Sowell. No encaja con quien busca ficción o un manual de empresa paso a paso, porque Hechos económicos y falacias se presenta como ensayo de economía en 328 páginas.",
+      "texto": "Interesa a lectores sin formación económica que quieran examinar críticamente afirmaciones habituales del debate público. Thomas Sowell estudia ideas difundidas por representantes políticos y medios informativos sobre cuestiones que afectan a la vivienda, los ingresos y las diferencias sociales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y consultar en papel un ensayo de 328 páginas. En Kindle, Hechos económicos y falacias se lee en el móvil o en un lector electrónico y se transporta sin el peso del ejemplar impreso.",
+      "modulo": "esta_edicion",
+      "texto": "La versión revisada y ampliada publicada por Valor Editions de España reúne el análisis de las falacias económicas en 328 páginas. Está disponible en formato impreso y digital, y mantiene una exposición concebida para personas que se acercan por primera vez a estas cuestiones.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las diferencias de ingresos entre hombres y mujeres, los problemas urbanos y las desigualdades entre países forman parte del examen económico. El autor también cuestiona determinadas creencias relacionadas con el ámbito académico y las diferencias raciales, tomando las ideas extendidas socialmente como objeto de análisis.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es Economía básica: Un manual de economía escrito desde el sentido común (Deusto), también de Thomas Sowell, aunque aquel se presenta como manual y este como hechos y falacias. También se relaciona con Falacias de la Justicia Social: El Idealismo de la Agenda Social Frente a la Realidad de Los Hechos / Social Justice Fallacies, de Thomas Sowell, del que se diferencia por centrarse en lo económico según su título.",
+      "texto": "Economía básica proporciona una introducción general al funcionamiento de la economía, mientras que Hechos económicos y falacias aplica una perspectiva crítica a afirmaciones concretas del debate social. Ambos volúmenes permiten acercarse a cuestiones económicas sin partir de una formación especializada.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423440627",
-        "isbn-9786076393048"
+        "isbn-9788423440627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf2db23aa110aa5e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6fddab31dcbac57f",
+  "origen": "chatgpt-web"
 }

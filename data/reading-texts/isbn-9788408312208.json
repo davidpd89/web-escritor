@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 13 de Minecraft. Diario de un aldeano pringao. Cómic, con Los abismos del Warden como episodio. Cube Kid lo firma para público infantil en un cómic de aventuras de 48 páginas.",
+      "texto": "Desde los 6 años, el cómic 13 de Aldeano cómics continúa la búsqueda de Pánfilo y Bagel en Minecraft. Blurp y Biscote atraviesan un portal temporal mientras escapan de los seguidores de la Entidad.303. La aventura llega al Deep Dark, donde el Warden convierte cualquier ruido en una amenaza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Junior ofrece Los abismos del Warden en tapa dura y en Kindle. La versión impresa suma 48 páginas, así que el cómic se lee en una entrega corta.",
+      "modulo": "edad_y_formato",
+      "texto": "Para niños desde los 6 años, las 48 páginas ofrecen una aventura de Minecraft en viñetas y tapa dura. Los dibujos de Jez y el color de Odone acompañan el recorrido por el Deep Dark, un escenario donde los protagonistas deben evitar hacer ruido. La extensión breve facilita seguir una secuencia de persecución y peligro sobrenatural.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Diario de un aldeano pringao. Cómic 12: A la caza de la bruja precede en numeración a este episodio del Warden. Ambos son cómics de Cube Kid, pero aquí el conflicto anunciado es el de los abismos del Warden.",
+      "texto": "Minecraft. Diario de un aldeano pringao. Cómic 12 continúa las peripecias de Pánfilo y Bagel atrapados en el pasado, mientras que el cómic 13 sigue a quienes intentan encontrarlos. Minecraft. Diario de un aldeano pringao. Cómic 11 desarrolla el rescate de Cielín y la amenaza de la Entidad.303. Los abismos del Warden introduce el peligro del silencio en el Deep Dark.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408312185"
+        "isbn-9788408312185",
+        "isbn-9788408308997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81429f69779ce558",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2edbe92247502125",
+  "origen": "copilot-web"
 }

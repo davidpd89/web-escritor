@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El 2 del título marca esta entrega de 86 -eighty six- de Asato Asato en Sekai Editorial, fechada el 2027-02-26. Quien sigue la serie juvenil de ciencia ficción debe situarla después del primer volumen y no como inicio.",
+      "texto": "El segundo volumen continúa tras la despedida de Lena, con Shin y su unidad acogidos en la Federación de Giad. Quien siguió el primero los ve alistarse de nuevo y sumar a Frederica Rosenfort frente a la Legión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La paz breve en Giad se rompe cuando Shin y sus compañeros vuelven voluntariamente al frente. El conflicto combina la gran ofensiva de la Legión con el rechazo que reciben a sus espaldas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "86 -eighty six- Vol. 1 precede a este segundo volumen dentro de la misma serie de Asato Asato en Sekai Editorial. Ambos comparten título y autoría, y la numeración marca el orden de lectura entre uno y otro.",
+      "texto": "86 -eighty six- Vol. 1 es el paso previo a la llegada a Giad y a la despedida de Lena. El heredero de cenizas se sitúa en una galaxia distante, en Yekar, lejos del frente contra la Legión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399179637"
+        "isbn-9791399179637",
+        "isbn-9788409939855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4209a649b8a52ab3",
-  "origen": "meta-web"
+  "fuente_hash": "32355c46f89a392a",
+  "origen": "meta-web",
+  "encargo": 2
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren reunir una trilogía de narrativa contemporánea en 788 páginas. Quien busque una lectura suelta y breve encontrará aquí un conjunto amplio de Care Santos.",
+      "texto": "Estuche limitado con Mentira, Verdad y Miedo reúne trilogía completa para lectoras juveniles de segundas oportunidades. Xenia, aspirante a Medicina, se enamora de voz de Internet con foto y nombre falsos y recibe paquete desde cárcel.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El estuche en tapa blanda sirve para guardar juntos los volúmenes y regalar el conjunto, con 788 páginas en total. Para leer fuera de casa conviene sacar un tomo cada vez y dejar el resto protegido.",
+      "modulo": "encaje_documentado",
+      "texto": "Eric sale de correccional tras cuatro años y afronta prejuicios, estudios, trabajo y barrio en Verdad. Miedo y celos que destruyen por dentro alcanzan a Eric, Xenia y Hugo en cierre.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición limitada especial 500 000 ejemplares vendidos reúne por primera vez tres libros en 788 páginas. Estuche en tapa blanda evita comprar Mentira, Verdad y Miedo por separado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "VERDAD en nueva edición aísla salida de Eric de correccional tras cuatro años, segunda parte suelta. MIEDO en nueva edición centra cambio vital y miedo, tercera parte sin estuche completo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468369624",
+        "isbn-9788468369631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4961fa60e46f1892",
+  "encargo": 2,
+  "fuente_hash": "2d91acf415299fe3",
   "origen": "meta-web"
 }

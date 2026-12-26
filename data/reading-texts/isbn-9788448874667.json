@@ -4,32 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que empiezan a familiarizarse con el cómic y disfrutan de las historias fantásticas. Sus 64 páginas encajan con quienes prefieren lecturas breves frente a novelas infantiles de mayor extensión.",
+      "texto": "La séptima entrega de Superpatata interesa a niños que siguen las rivalidades entre el héroe y sus antiguos enemigos. El doctor Malévolo decide escapar de prisión cuando la nueva directora prohíbe cultivar plantas. Su venganza desencadena otra aventura autoconclusiva, presentada en viñetas breves y con material extra.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda resulta manejable para la lectura infantil gracias a sus 64 páginas. Su extensión permite llevar el cómic en la mochila y leerlo durante trayectos o ratos libres.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte protagonista y autoría con Superpatata 6 - Supersuperpatata (nueva edición) (Mi primer cómic), mientras que En busca de la piedra limosa (Félix y Calcita 3): Mi primer cómic pertenece a otra serie de Artur Laperla. Los títulos comparten su orientación hacia la iniciación al cómic, pero ofrecen personajes y aventuras diferentes.",
+      "texto": "Superpatata 6 - Supersuperpatata y La revancha del doctor Malévolo comparten el humor de superhéroes y los peligros provocados por personajes extravagantes. En el sexto volumen, un rayo de crecimiento produce moscas gigantes; en el séptimo, la prohibición de cuidar plantas impulsa una fuga carcelaria. La amenaza pasa del accidente científico a una venganza deliberada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448856809",
         "isbn-9788448874643",
         "isbn-9788415051251"
       ]
@@ -37,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "131ff40501781bc5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "51882cc5df79a118",
+  "origen": "copilot-web"
 }

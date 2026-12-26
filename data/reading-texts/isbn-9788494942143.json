@@ -1,33 +1,30 @@
 {
   "id": "isbn-9788494942143",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apokalupsis se orienta a lectores adultos interesados en el arte y su relación con la espiritualidad. Su ámbito temático resulta más próximo a los intereses artísticos y religiosos que a la búsqueda de una novela de entretenimiento.",
+      "texto": "La interpretación pictórica del Apocalipsis de Mariano Carabias interesa a estudiosos del arte religioso y del simbolismo visual. Apokalupsis documenta un proyecto desarrollado durante veinte años mediante pinturas acrílicas. El catálogo explica cómo los septenarios bíblicos organizaron las composiciones y cómo evolucionó el tratamiento de las escenas de sufrimiento y esperanza.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 300 páginas de Apokalupsis se presentan en tapa dura, una encuadernación apropiada para conservar el volumen y consultarlo repetidamente. Su cubierta rígida también favorece la presentación del ejemplar como regalo frente a la comodidad de transporte.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El lenguaje simbólico del Apocalipsis constituye el punto de partida de las pinturas reunidas en Apokalupsis. Mariano Carabias utiliza colores y composiciones poco convencionales para representar visiones proféticas. Su reflexión conecta las dificultades técnicas del proceso creativo con la estructura narrativa del texto bíblico y su propia experiencia vital.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Apokalupsis comparte el interés por el arte y la espiritualidad con Educar la mirada ante lo sagrado: Historia, arte y experiencia en torno a la Catedral de Murcia. Mientras la obra de Mariano Carabias pertenece al ámbito artístico y religioso, el otro título delimita su estudio mediante un edificio concreto y su contexto histórico.",
+      "texto": "Educar la mirada ante lo sagrado y Apokalupsis relacionan la creación artística con la interpretación de contenidos religiosos. Pedro García Casas estudia la Catedral de Murcia desde su historia y su dimensión patrimonial. Mariano Carabias se concentra en una obra pictórica contemporánea inspirada en el Apocalipsis y explica las decisiones simbólicas y técnicas de su elaboración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370476014"
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7f00b4e3ec81cb6",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3843be0a3ff5c0af",
+  "origen": "copilot-web"
 }

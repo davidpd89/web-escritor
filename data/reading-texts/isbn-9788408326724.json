@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica que sigan a Antonio Mercero y busquen una novela larga, de 512 páginas, situada entre historia, narrativa contemporánea y familia y crianza. No encaja con quien espera relato breve o ensayo; aquí hay desarrollo extenso de personajes.",
+      "texto": "Está lloviendo y te quiero interesa a lectores de sagas familiares que recorren varias generaciones de la historia española. Un reloj fabricado por el bisabuelo de Paula desencadena una investigación sobre su familia en el País Vasco. La novela enlaza recuerdos personales con conflictos políticos desde la Guerra Civil hasta el presente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura sus 512 páginas resisten mejor el uso continuado y el préstamo; en Tapa blanda pesa menos para leer fuera de casa. En Kindle ocupa un archivo y se lleva en el móvil, y en Audiolibro permite avanzar sin pasar páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "El mensaje escondido en un antiguo reloj de pared pone en marcha la investigación familiar de Paula. La reacción de su madre al recibir el objeto revela la existencia de un pasado que permanece oculto. Está lloviendo y te quiero utiliza ese misterio doméstico para reconstruir cuatro generaciones atravesadas por el hambre, el amor y los cambios políticos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El caso de las japonesas muertas (Best Seller), de Antonio Mercero, comparte autoría pero cambia de estantería: uno está en Novela histórica y el otro en crimen y misterio de la misma serie. Frente a El final del hombre (Best Seller), de Antonio Mercero, la diferencia es de enfoque y saga, aunque ambos llevan la firma de Antonio Mercero y edición en castellano.",
+      "texto": "El final del hombre y Está lloviendo y te quiero incorporan investigaciones relacionadas con conflictos personales y secretos ocultos. En el primero, Sofía Luna examina un asesinato mientras afronta dificultades familiares. Antonio Mercero traslada el misterio de la segunda novela a un reloj heredado que permite reconstruir la historia de varias generaciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788466357401",
         "isbn-9788466357418",
         "isbn-9788408309826"
       ]
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb00998deea78549",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b8404f262d5fa616",
+  "origen": "copilot-web"
 }

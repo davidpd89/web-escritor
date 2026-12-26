@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una niña triste por malas calificaciones entra en un bosque mágico y conoce al señor Árbol en El Bosque Feliz: Buenas Calificaciones: 1, de James Malloy. Son 24 páginas ilustradas sobre esforzarse en la escuela y escuchar a los padres.",
+      "texto": "De 4 a 8 años, para familias y aulas que necesitan tratar notas bajas y esfuerzo escolar. James Malloy lleva a una niña a conversar con el señor Árbol tras un revés en clase. Sirve como apoyo breve para asumir decisiones y constancia sin moralinas extensas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Los protectores del bosque de Sofía: 0 (La mirada de Daniel) también usa un bosque mágico, pero con cuatro jóvenes y sus fortalezas. El Bosque Feliz: Buenas Calificaciones: 1 se centra en una niña, el señor Árbol y las calificaciones escolares.",
+      "modulo": "edad_y_formato",
+      "texto": "De 4 a 8 años, en tapa blanda de 24 páginas, 95 g y formato de 20,32 × 0,15 × 27,64 cm bajo el sello Good Stories. Su lomo de 0,15 cm apenas ofrece resistencia para manos pequeñas. Es un cuento de una sola pasada, lejos de los volúmenes por capítulos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El cuentacuentos: Blancanieves comparte el bosque como escenario de maravilla, pero aquí el encuentro sirve para asumir responsabilidades de aula. Frente a Los protectores del bosque de Sofía, reduce la escala a un canto y diálogo sobre hábitos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788491459552",
         "isbn-9791388537325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ac8760f127ee095",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ddf6ecfe378be5ed",
+  "origen": "gemini-web"
 }

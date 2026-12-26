@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Miguel Morales Reyes aborda La Segunda Guerra Mundial. Un diario distinto desde el formato de diario que anuncia el subtítulo. Ybernia lo incluye en historia y lo extiende hasta 544 páginas.",
+      "texto": "Lectores de historia que quieren seguir la Segunda Guerra Mundial día a día en 544 páginas. José Miguel Morales Reyes combina lo ya estudiado con lo que contaba la prensa española de la época.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "544 páginas componen La Segunda Guerra Mundial. Un diario distinto, de José Miguel Morales Reyes, en tapa blanda. Ybernia le asigna el ISBN 9791399244373, con fecha editorial de 2026-11-19 y texto en castellano. La ficha de edición lo resume como Tapa blanda · Ybernia. La lista de formatos disponibles no incluye Kindle ni audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Atrocidades bélicas y contra población civil, con atención al Holocausto, conviven con vida en España. Precios, sueldos, política, economía, deporte y estrenos de cine sitúan el conflicto en lo cotidiano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "isbn13",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El clamor del pueblo en armas también mira prensa y propaganda, pero en la Guerra Civil española. El caso Matesa se sitúa en 1969, con fraude y lucha de poder bajo Franco, lejos del diario bélico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370206994",
+        "isbn-9791370331795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ab416bccb9f5212",
+  "fuente_hash": "d397b8e5feae3472",
   "origen": "meta-web"
 }

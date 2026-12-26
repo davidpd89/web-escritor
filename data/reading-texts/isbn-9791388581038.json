@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791388581038",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Texto dramático de Antonio Onetti editado por Uvedebe en 130 páginas, con fecha de publicación 2026-10-20. Yo, Mesalina centra su propuesta en una figura histórica nombrada en primera persona.",
+      "texto": "Lectores de teatro histórico feminista revisan a Valeria Mesalina, tercera esposa de Claudio, junto a Livia y Cleopatra. Antonio Onetti devuelve complejidad a una mujer reducida a sexualidad insaciable.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La ficha de Yo, Mesalina registra Tapa blanda · Uvedebe como único formato disponible, con 130 páginas. No aparecen ediciones digitales ni en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Enemigos convertidos en víctimas de celos y alianzas leídas como amantes deforman su influencia política. Rescatarla no la absuelve ni la vuelve símbolo intachable: recupera contradicciones y capacidad de actuar.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aparece vinculada en el catálogo a El tábano, de Juan Manuel Brun y a El mosso, de Luis Miguel González Cruz. Frente a compilaciones corales como Dramaturgia contemporánea para títeres y teatro de objetos 4: 287, de Carolina África, Daniel Scarpitto, Andrea Albernaz Bianchi, Ezequiel Kaufmann Payero, Agustina Ferrer, Guille Menés, Antonio Oliveira, Yo, Mesalina concentra sus 130 páginas en un solo título.",
+      "texto": "25 de noviembre o el comportamiento de las Mariposas recupera a Patria, Minerva y María Teresa Mirabal frente a Trujillo. Peligrar en los remedios es drama de honor de Rojas Zorrilla, frente a Mesalina narrada por hombres.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410060777",
-        "isbn-9791387644918",
-        "isbn-9791388581014"
+        "isbn-9791370844110",
+        "isbn-9791388282782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "707c193ee80e1e6f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d364b57be5e556b3",
+  "origen": "meta-web"
 }

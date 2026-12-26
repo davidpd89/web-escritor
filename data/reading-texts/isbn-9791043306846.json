@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kazuki Satô firma un cómic de fantasía y aventuras de 192 páginas, con Beryl en el título de la serie Shônen - Beryl. Quien busque narrativa sin viñetas o empiece sin conocer entregas anteriores tendrá otro punto de partida.",
+      "texto": "Tercer volumen de 4, desde 12 años, para quien sigue a Beryl tras perder su espada. Balder, antiguo discípulo convertido en herrero, le forja una formidable que acepta con humildad.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "afines_catalogo"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De campesino cuarentón a espadachín legendario, 3 (Shônen - Beryl), de Kazuki Satô, suma 192 páginas de cómic y novela gráfica en tapa dura, formato que protege el tomo para guardarlo con la serie. En papel se sigue la página gráfica completa sin zoom ni desplazamiento, a cambio de cargar un volumen rígido.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 12 años, con esgrima, una espada forjada por Balder y una ladrona que busca a Beryl en la ciudad. El peligro viene de armas, persecución y reputación de maestro, en clave de manga shônen.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Beryl ha perdido su espada y depende de Balder, antiguo discípulo ahora herrero, que forja una formidable para su maestro. Mientras acepta el arma con humildad, una ladrona que lo busca llega a la ciudad; Kazuki Satô lo cuenta en traducción de Pol Roca Murillo.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De campesino cuarentón a espadachín legendario, 4 (Shônen - Beryl), de Kazuki Satô, continúa con Beryl tras las peripecias anteriores. Este tomo, cuyo título lo identifica como el n.º 3, se sitúa antes de ese respiro en una taberna de la capital.",
+      "texto": "De campesino cuarentón a espadachín legendario, 2 lo instala en la ciudad formando a los mejores espadachines del reino. Este tercer tomo lo deja sin espada y pendiente de Balder y de una ladrona.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791043306853"
+        "isbn-9791043306839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebeceedd0495af4f",
+  "encargo": 2,
+  "fuente_hash": "8d7cb1764859ff36",
   "origen": "meta-web"
 }

@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil y juvenil que buscan fantasía y aventuras en cómic y novela gráfica. Max Marea 2 - El faro del pirata Capicaries (Ficción Kids), de José Carlos Andrés, tiene 64 páginas y se lee en una sentada; no encaja con quien evite las segundas partes.",
+      "texto": "De 7 a 9 años, seguidores de Max Marea llegan al segundo y último libro de la serie. Una ola trae el aviso de que robaron la luz del faro de Isla Perdida y los barcos pueden chocar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Coco, Petra Pecas, Maya y Gota se mueven en 64 páginas de cómic con letra mayúscula. El formato visual y ágil se indica de 7 a 9 años para leer solos la aventura del faro.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el único de los formatos disponibles, sus 64 páginas resisten mejor el uso continuado y el préstamo entre lectores. Al ser una edición de Molino, conserva el formato rígido pensado para la colección Ficción Kids.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Max Marea 1 - El tesoro del capitán Alpidespiste (Ficción Kids), de José Carlos Andrés, comparte autor y colección Ficción Kids y el título lo identifica como el n.º 2 frente al n.º 1. Con El fantasma de las bragas rotas (Libro de cartón) (NUBEOCHO), del mismo autor, difiere en formato, al ser uno novela gráfica de aventuras y el otro libro de cartón.",
+      "texto": "Max Marea 1 empieza con un mapa del tesoro y la construcción de un BARCOVIÓN. Un vampiro peligrozo es álbum de cartón de monstruos, frente a la tripulación que decide planes a piedra, papel o tijera.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427255906",
-        "isbn-9791388132858"
+        "isbn-9791388434624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6c31f98503a34dc",
+  "encargo": 2,
+  "fuente_hash": "1c4d41a4b336608b",
   "origen": "meta-web"
 }

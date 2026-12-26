@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a la primera infancia, desde los 0 años, y a quienes buscan libros visuales para compartir con niños pequeños. Su pertenencia a una colección de primeros diccionarios visuales lo diferencia de las novelas infantiles con capítulos y lectura prolongada.",
+      "texto": "Desde los 2 años, Los Momokis buscan casa permite aprender palabras relacionadas con el hogar mediante escenas ilustradas. Los personajes desean una vivienda con jardín, manzano, biblioteca y bañera. El relato facilita hablar sobre habitaciones, objetos y rutinas mientras los niños imaginan cómo sería su propia casa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse como lectura compartida, observando las páginas y hablando sobre los elementos visuales relacionados con la búsqueda de una casa. Su encuadre entre los primeros diccionarios visuales permite trabajar la identificación y denominación de imágenes, sin exigir una lectura autónoma.",
+      "texto": "Las escenas permiten señalar objetos domésticos y nombrarlos durante una lectura en voz alta. El adulto puede preguntar por el jardín, los libros o la bañera que buscan los Momokis y relacionarlos con elementos conocidos por el niño. Los colores y las expresiones de los personajes sirven para mantener la atención y ampliar el vocabulario.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite consultar físicamente sus 40 páginas y compartirlas durante la lectura con niños pequeños. La edición Kindle ofrece el mismo título en formato digital, para llevarlo en un dispositivo compatible sin transportar el volumen impreso.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 40 páginas ilustradas están recomendadas desde los 2 años y se presentan en tapa dura. La historia utiliza escenas sencillas para introducir vocabulario sobre la vivienda y sus espacios. Su extensión permite detenerse en cada imagen, comentar los objetos y repetir palabras durante la lectura compartida.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Momokis en la nieve (Castellano - A PARTIR DE 0 AÑOS - IMAGINARIOS (PRIMEROS DICCIONARIOS VISUALES) - Mis primeros...) comparte con este libro la autoría de Claudia Rueda y la orientación hacia la primera infancia. La diferencia temática está en el título: uno sitúa a los Momokis en la nieve y el otro plantea su búsqueda de casa.",
+      "texto": "Los Momokis en la nieve también utiliza personajes expresivos y escenas sencillas para estimular el lenguaje de los más pequeños, pero se concentra en juegos invernales y colores. Los Momokis buscan casa introduce vocabulario doméstico mediante la elección de una vivienda. Ambos pueden leerse en voz alta desde edades tempranas y trabajan conceptos cotidianos con ilustraciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788469646229"
@@ -45,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fe063609793e965",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3e8df0d1083b7cd3",
+  "origen": "copilot-web"
 }

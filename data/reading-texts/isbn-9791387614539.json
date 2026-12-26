@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía para sobrevivir al apocalipsis plantea una situación extrema desde el humor infantil. Cameron Hardy, Coby Coonradt y Victoria Stebleva firman una obra para niños interesados en propuestas humorísticas construidas alrededor de la idea de sobrevivir a un apocalipsis.",
+      "texto": "Desde los 8 años, puede interesar a pequeños aficionados a los extraterrestres y las amenazas sobrenaturales. Cam y Coby presentan situaciones imaginarias en las que resulta necesario improvisar refugios, esquivar peligros y colaborar con otros supervivientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 56 páginas de Guía para sobrevivir al apocalipsis se presentan en tapa dura. Editorial Flamboyant publica esta edición en castellano, identificada con el ISBN 9791387614539, correspondiente al volumen de Cameron Hardy, Coby Coonradt y Victoria Stebleva.",
+      "modulo": "edad_y_formato",
+      "texto": "La preparación de refugios y las estrategias contra invasiones se distribuyen en una guía de 56 páginas. Su extensión y formato de tapa dura permiten consultar por separado los consejos de supervivencia ficticia, adaptados a lectores a partir de 8 años.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "autores"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alerta: ¡Nos llevan al bosque! coincide en convertir situaciones potencialmente amenazantes en entretenimiento infantil. La excursión escolar constituye allí el escenario de una aventura humorística, mientras Cam y Coby organizan sus explicaciones alrededor de catástrofes imaginarias y estrategias para sobrevivir.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399324914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b2e4c35fc040ca0",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ba4e2d86a1158a02",
+  "origen": "chatgpt-web"
 }

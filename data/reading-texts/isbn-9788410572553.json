@@ -1,33 +1,27 @@
 {
   "id": "isbn-9788410572553",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Call of Duty. La guerra en primera persona: XXIII (Videojuegos legendarios) se centra en la representación de la guerra en primera persona dentro de Call of Duty. Su temática interesa a lectores que estudian los videojuegos bélicos y esta forma de presentar el combate. El título lo identifica como el n.º XXIII de Videojuegos legendarios.",
+      "texto": "La evolución de Call of Duty interesa especialmente a aficionados a los videojuegos bélicos y las partidas multijugador. El libro explica cómo la franquicia pasó de representar escenarios de la Segunda Guerra Mundial a incorporar enfrentamientos ambientados en conflictos modernos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Call of Duty. La guerra en primera persona: XXIII (Videojuegos legendarios) se publica en tapa dura, con una extensión de 152 páginas. La edición de RBA Coleccionables está escrita en castellano y tiene fecha editorial de junio de 2026. Su identificación XXIII corresponde al título de este volumen de Videojuegos legendarios.",
+      "modulo": "contenido_y_uso",
+      "texto": "Modern Warfare y Black Ops sirven como referencias para estudiar los cambios gráficos y jugables experimentados por la franquicia. El análisis incorpora también su repercusión cultural y la importancia adquirida por las modalidades de juego compartido a través de internet.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "DOOM. El pionero del shooter en primera persona: XXVI (Videojuegos legendarios) es una comparación directa para Call of Duty. La guerra en primera persona: XXIII (Videojuegos legendarios). Ambos títulos destacan la perspectiva en primera persona, pero DOOM pone el acento en su condición de pionero del shooter, mientras que Call of Duty se centra en la guerra.",
+      "texto": "DOOM. El pionero del shooter en primera persona permite acercarse a los antecedentes del género que caracteriza a Call of Duty. Este último volumen estudia su desarrollo dentro de la ambientación militar y concede especial relevancia al crecimiento del multijugador en línea.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410572584"
@@ -36,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2308a9047148f50d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "119d4fcd021c4281",
+  "origen": "chatgpt-web"
 }

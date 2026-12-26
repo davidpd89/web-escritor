@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien siga a Masacre en Marvel tiene aquí un tomo recopilatorio de 304 páginas con New Mutants 30 junto a Deadpool 1-10. Alyssa Wong encabeza la autoría de una historia donde Masacre busca acreditar su peso como mercenario.",
+      "texto": "Seguidores de tebeos de superhéroes que buscan un recopilatorio de grapa con humor gamberro. El tomo reúne episodios de New Mutants y Deadpool, en tapa dura de 304 páginas, con el mercenario empeñado en escalar puestos en Krakoa.",
       "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una comedia de acción cruzada con la etapa mutante de Krakoa, donde el protagonista intenta reivindicarse ante el resto de la comunidad. Funciona como bloque unitario de episodios más que como novela cerrada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marvel premiere. Destino de x 03: preludio al dia del juicio recopila X-Men 10-12 y material de FCBD 2022 Judgment Day. Masacre: al servicio de krakoa (marvel now! deluxe) se centra en Masacre y reúne Deadpool 1-10 con New Mutants 30.",
+      "texto": "Con Marvel premiere. Destino de x 03 comparte el marco mutante de editorial y el cruce de series, pero cambia el tono cínico del mercenario por un preludio coral. Frente a Superagente 327, abandona la parodia europea clásica para centrarse en la continuidad de Marvel.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370582210"
+        "isbn-9791370582210",
+        "isbn-9788410031586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa3b8f22517a7edc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a8668e95c6079a6d",
+  "origen": "gemini-web"
 }

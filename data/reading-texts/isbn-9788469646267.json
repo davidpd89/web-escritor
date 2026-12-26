@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado a partir de 3 años, el título lo identifica como el n.º 4 de Hermanas Kawai, una propuesta didáctica breve de Roser Macià para primeros lectores. El escenario de Valle Cuento sitúa la lectura en un registro mágico y accesible para acompañar en voz alta.",
+      "texto": "A partir de 3 años, se recomienda a primeros lectores de fantasía que siguen Hermanas Kawai en su cuarto libro. Dalia alegre, Lila rebelde y Nube introvertida llegan a Valle Cuento, donde Pinocho, Cenicienta y siete enanitos duermen hechizados en 48 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Lectura se cierra con actividades finales que incluyen aprender a dibujar mascotas kawaii. Amistad, trabajo en equipo y solidaridad acompañan búsqueda junto a Bella Durmiente en Bosque Encantado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado para primeros lectores desde 3 años, en tapa blanda y Kindle con 48 páginas. Ilustraciones de Alba Alcaide llenan aventura breve de Pinocho, Cenicienta y siete enanitos dormidos.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Bruño comercializa Hermanas Kawai, 4. Hechizo en Valle Cuento (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - HERMANAS KAWAI) en tapa blanda con 48 páginas. Es el único soporte recogido en el catálogo para esta entrega.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Hermanas Kawai, 5. Cumpleaños en Isla Dulce (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - HERMANAS KAWAI), de Roser Macià, mantiene el mismo elenco y enfoque lúdico para prelectores, pero desplaza el escenario hacia una celebración isleña. En cambio, Leo solito la Odisea (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros), de Laura Vila, Homero, adapta un clásico épico en vez de construir una aventura original de tres hermanas.",
+      "texto": "Hermanas Kawai, 5 traslada aventura a cumpleaños en Isla Dulce con mismo libro mágico. Hermanas Kawai, 6 plantea misterio en Laberinto Encantado, posterior a hechizo en Valle Cuento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469646960",
-        "isbn-9788469646137"
+        "isbn-9788469646977",
+        "isbn-9788469646960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad0dd2deb6514420",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a281faeffce0ff42",
+  "origen": "meta-web"
 }

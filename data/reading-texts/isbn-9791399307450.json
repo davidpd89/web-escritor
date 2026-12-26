@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan de los cuentos navideños con personajes recurrentes y animales. Sus 28 páginas permiten una lectura compartida breve, frente a las narraciones extensas que pueden buscar los lectores infantiles más avanzados.",
+      "texto": "Durante la Navidad, es una lectura apropiada para niños de 2 a 4 años que empiezan a conocer la tradición de los Reyes Magos. El deseo de Rosa de ayudar a una estrella que ha perdido su brillo introduce la generosidad desde una aventura vinculada a las celebraciones familiares.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un cuento de 28 páginas que puede incorporarse a las lecturas familiares de Navidad. Kindle permite llevarlo en un dispositivo electrónico y recurrir a él durante las vacaciones o los desplazamientos.",
+      "modulo": "como_se_utiliza",
+      "texto": "La canción dedicada a Bella permite que los pequeños intervengan mientras escuchan el cuento. También se pueden identificar los sabores de los alimentos navideños, imitar los sonidos de los camellos y conversar sobre la posibilidad de pedir un regalo para otra persona.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las escenas nevadas, el árbol iluminado y la llegada de los Reyes aparecen en composiciones ilustradas que ocupan dobles páginas. El volumen contiene 28 páginas de papel y tiene cubierta flexible, por lo que está pensado para disfrutarlo en compañía de un adulto.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte protagonistas y autor con Rosa, el erizo Tizo y el gato Rosalino: Un cuento de otoño de Rosa y Rosalino: 8 (Rosa y el gato Rosalino). La diferencia está en la ambientación estacional: uno gira alrededor de la Navidad y el otro del otoño.",
+      "texto": "Rosa, el erizo Tizo y el gato Rosalino ofrece otra aventura infantil vinculada al calendario de las estaciones, situada esta vez en otoño. El cuento de Bella se distingue por incorporar costumbres navideñas, alimentos festivos y una petición desinteresada en la carta a los Reyes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399307481"
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7688e5f18f43ba0b",
+  "encargo": 2,
+  "fuente_hash": "485f0ad724650084",
   "origen": "chatgpt-web"
 }

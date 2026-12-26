@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciudad continúa la Trilogía Medieval como segundo volumen de Luis Zueco, en 512 páginas de Penguin Bolsillo. Histórica con Misterio y thriller es su ubicación en Amazon, fechada el 2026-10-01.",
+      "texto": "Segunda entrega medieval para lectores de thriller histórico ambientado en Albarracín en 1284. Murallas, gremios y muertes inexplicables convierten la ciudad cerrada de noche en escenario de suspense.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Black Friday nombra esta edición limitada de La ciudad en Penguin Bolsillo, dentro de Campaña | Black Friday. Sus 512 páginas corresponden al segundo volumen que marca Trilogía Medieval 2.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Al oscurecer circulan rumores sobre muertes, secretos gremiales y una mujer peligrosa encerrada en mazmorras. Cuando las puertas se cierran, nadie puede escapar y la vida cotidiana medieval se vuelve trampa.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición limitada Black Friday en bolsillo, 512 páginas, con alternativas en tapa dura, tapa blanda y audiolibro. Es la versión de campaña de la Trilogía Medieval de Luis Zueco.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "saga_amazon",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El escalón 33 (edición limitada) (Campaña | Ahora por menos) arranca en Madrid en 2012, fuera de la Trilogía Medieval de La ciudad. El nombre de la rosa (edición especial) (Best Seller | Ediciones Conmemorativas) cambia a Umberto Eco y a edición especial conmemorativa.",
+      "texto": "Tierra sin rey se abre a Pedro el Católico, Languedoc y batallas como Muret. Aquitania atraviesa un siglo de venganzas e incestos; La ciudad encierra el misterio en una noche y unas murallas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147531",
-        "isbn-9788466387743"
+        "isbn-9791387871345",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9133295e52494c69",
+  "encargo": 2,
+  "fuente_hash": "2d5b6a1bbb65c7e9",
   "origen": "meta-web"
 }

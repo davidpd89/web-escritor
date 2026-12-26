@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque intriga de enigma y narrativa contemporánea en tapa dura encuentra en El problema final (edición limitada) (Best Seller | Ficción) una propuesta de 328 páginas. Arturo Pérez-Reverte sostiene el interés desde la etiqueta de misterio sin exigir el volumen de un tomo enciclopédico. Quienes prefieran sagas de larga duración o crónicas históricas extensas notarán un planteamiento más contenido.",
+      "texto": "Un asesinato aparentemente imposible en una isla griega aislada por un temporal sostiene este misterio detectivesco. Interesa a lectores adultos de enigmas de habitación cerrada y deducción lógica. Hopalong Basil, antiguo intérprete cinematográfico de Sherlock Holmes, debe investigar una muerte entre nueve huéspedes que no pueden abandonar el lugar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En junio de 1960, nueve personas quedan incomunicadas en Utakos cuando Edith Mander aparece muerta cerca de la playa. Hopalong Basil sospecha que el supuesto suicidio encubre un crimen y utiliza los métodos deductivos que aprendió interpretando a Sherlock Holmes. La investigación enfrenta las convenciones de la ficción policial con las dificultades de resolver un caso real.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Publicada por Debolsillo el 2 de enero de 2025, esta edición limitada en tapa dura reúne 328 páginas bajo el ISBN 9788466355278. El título El problema final (edición limitada) (Best Seller | Ficción) asocia la obra de Arturo Pérez-Reverte a la línea de misterio y narrativa contemporánea del catálogo. Se distingue de ediciones de bolsillo posteriores por su encuadernación rígida y su tirada numerada o acotada en el sello.",
+      "texto": "El problema final se presenta en una edición limitada de Debolsillo, con encuadernación en tapa dura y 328 páginas. Conserva el misterio ambientado en Utakos en junio de 1960, construido alrededor de un grupo de sospechosos incomunicados. La historia utiliza la figura de un actor que interpretó a Sherlock Holmes para desarrollar el enigma detectivesco.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "isbn13",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La Reina del Sur (Best Seller | Ficción), de Arturo Pérez-Reverte, centrada en el narcotráfico y el recorrido criminal a gran escala, aquí pesa la construcción de misterio en formato de 328 páginas. Con La tabla de Flandes (Best Seller | Ficción), de Arturo Pérez-Reverte, comparte el juego de deducción literaria, aunque la ficha lo sitúa en una entrega independiente de Debolsillo.",
+      "texto": "La tabla de Flandes también relaciona un enigma antiguo con una investigación contemporánea y utiliza la interpretación de pistas como motor narrativo. El problema final concentra el misterio en una isla incomunicada y en un grupo reducido de sospechosos. Su investigador es un actor que debe trasladar a la realidad las técnicas deductivas de un personaje ficticio.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788490626597",
         "isbn-9788466357869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d74ee8b9654c8f02",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "adfead001391ee1f",
+  "origen": "copilot-web"
 }

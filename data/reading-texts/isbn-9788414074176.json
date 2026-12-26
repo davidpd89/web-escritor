@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un enigma anónimo, de Estela Bescós, combina el misterio anunciado en su título con una clasificación temática que incluye romance y narrativa juvenil. La obra se sitúa en el cruce entre el componente romántico y la intriga, dentro de una propuesta de ficción para lectores jóvenes.",
+      "texto": "Misterio juvenil desde 14 años para lectoras de editoriales, pseudónimos y pueblo irlandés. Estela Bescós manda a Aster de Londres a Fáinne tras A. R. Chester, autora de cozy mysteries. Mona Foley, bibliotecaria, investiga asesinato en 358 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Asesinato de una extraña tras visitar biblioteca introduce muerte en clave juvenil. La edad indicada es a partir de 14 años, con aspiraciones laborales frustradas. El tono de cozy mysteries convive con misterio de identidad oculta.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Shh! publica Un enigma anónimo en tapa blanda, con 358 páginas en castellano. Esta edición de Estela Bescós, fechada el 22 de octubre de 2026, reúne la novela en un volumen impreso de esa extensión.",
+      "modulo": "encaje_documentado",
+      "texto": "Ascender a editora sénior en Teaclue Press se esfuma cuando la autora anuncia fin de saga. Pistas en libros guían a Aster hasta Fáinne para convencerla. En paralelo, Mona desentraña asesinato ligado a su biblioteca.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover), de Emma Colt, comparte con Un enigma anónimo, de Estela Bescós, la combinación de intriga y romance. Emma Colt introduce una cuenta atrás y páginas selladas como rasgos identificativos; Estela Bescós plantea desde el título un enigma relacionado con el anonimato.",
+      "texto": "Las termas mezcla romance, amistad y folclore en pueblo misterioso, en coming of age. Heist. Cazar o ser cazado anuncia caza y giros en serie DARKS de Ariana Godoy. Un enigma anónimo se queda en edición, pseudónimo y bibliotecaria.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427255876"
+        "isbn-9791387906177",
+        "isbn-9791387871734"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0baa8dfc5efea6c1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4b52eccac3adf27c",
+  "origen": "meta-web"
 }

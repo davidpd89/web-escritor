@@ -1,47 +1,41 @@
 {
   "id": "isbn-9791399318500",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infantil es la adscripción editorial de La noche de los sustos, de Servando Martínez Huici, con 34 páginas en castellano. Esa extensión breve y el asunto anunciado en el título, una noche de sustos, lo sitúan como lectura corta para niños. Lirula lo publica en tapa blanda.",
+      "texto": "Interesa a familias con niños de 3 a 9 años que leen Halloween en voz alta sin susto duro. Chispa, Trasto y Pizca bajan del Polo Norte y encuentran momias, brujas, esqueletos y un gato negro. Disfraces, caramelos y bizcocho de calabaza convierten el miedo en risa compartida.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lirula presenta en castellano, con fecha editorial 2026-10-30, las 34 páginas en tapa blanda de La noche de los sustos. Es el libro infantil de Servando Martínez Huici identificado por el ISBN 9791399318500. No se citan Kindle ni audiolibro, así que la única presentación disponible es ese impreso breve de 34 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "3 a 9 años abarca escucha compartida y lectura más autónoma en solo 34 páginas. Disfraces, maquillaje, caramelos y bizcocho de calabaza suavizan momias, brujas y esqueletos. Servando Martínez Huici lo plantea para decir el miedo y reírse de él.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Candela y el cocinero de sueños (Las aventuras de Candela), de Reyes Maria Martínez Hernández, también es lectura infantil con protagonista nombrada. La noche de los sustos pone el foco en la noche y los sustos, sin anunciar serie en el título.",
+      "texto": "Sam la gigante: La noche de los fiambres vivientes presenta a Sam, a quien los monstruos caen mejor que la gente. Aquí tres elfos del Polo Norte descubren Halloween y pasan del miedo a la risa. Busca y asusta. ¡Con actividades! propone buscar más de 40 elementos terroríficos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410860230"
+        "isbn-9788413714882",
+        "isbn-9788448874780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44935da9814a54da",
+  "encargo": 2,
+  "fuente_hash": "5f854e2944e146e9",
   "origen": "meta-web"
 }

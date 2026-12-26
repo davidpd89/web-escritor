@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La narrativa breve de Stephen King tiene en Cadena perpetua (Best Seller | Ficción) un volumen para lectores interesados en el misterio sin la extensión habitual de una novela larga. Sus 136 páginas reúnen una lectura situada también dentro de la narrativa literaria.",
+      "texto": "Conviene a lectores que quieren novela corta independiente de 136 páginas sobre encarcelamiento injusto. Andy Dufresne, condenado a dos cadenas perpetuas, busca venganza definitiva.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Suspense y misterio se concentran en fuga peculiar y elenco de Castle Rock. Publicada en 1982 y adaptada al cine en 1994, funciona como libro independiente sin conocer otras historias.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cadena perpetua (Best Seller | Ficción) y Misery (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) se aproximan desde el suspense. Cadena perpetua pertenece a la narrativa breve de Stephen King, mientras Misery presenta un conflicto centrado en la dependencia entre personajes.",
+      "texto": "No tengas miedo (Best Seller | Ficción) despliega varios hilos con Holly Gibney y amenaza de catorce muertes. La Milla Verde (edición especial limitada Verano) mira condenados a silla eléctrica en penitenciaría, sin fuga peculiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395540"
+        "isbn-9788466389914",
+        "isbn-9788466391313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bda76272725d0ee",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0330c38b47fc6df9",
+  "origen": "meta-web"
 }

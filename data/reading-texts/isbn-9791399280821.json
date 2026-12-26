@@ -4,30 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ferrocarril, las relaciones de poder y el conflicto social articulan esta novela breve de Richard Parra para lectores adultos de ficción latinoamericana. La pasión de Enrique Lynch concentra esos asuntos en una narración de 80 páginas. Su extensión permite trabajarla en clubes de lectura interesados en las tensiones sociales y sus consecuencias.",
+      "texto": "A partir de 14 años, lectores de narrativa breve y clubes de lectura hallarán aquí una pieza densa. Richard Parra articula ferrocarril, poder y conflicto social en 80 páginas. Publica Demipage en tapa blanda.",
       "evidencias": [
         "titulo",
+        "edad_recomendada",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada a partir de 14 años por su tratamiento de tensiones sociales y estructuras de poder sin concesiones. Su extensión de 80 páginas concentra el choque en un espacio breve. Edita Demipage.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ficción cruza infraestructura ferroviaria y disputa de clases en una edición independiente. El conflicto se apoya en la fricción política más que en el despliegue largo. Pesa 200 g en tapa blanda.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Actos humanos y La pasión de Enrique Lynch pertenecen a la narrativa literaria contemporánea, aunque sus puntos de partida son distintos. La obra de Richard Parra se centra en el ferrocarril, el poder y las tensiones sociales de su ficción latinoamericana. Actos humanos ofrece otra referencia de narrativa contemporánea para lectores interesados en comparar enfoques literarios.",
+      "texto": "Frente a A orillas del mar, reduce el alcance a un formato breve con foco más explícito en el ferrocarril y el poder. Con Al final de las voces comparte ambición literaria en extensión contenida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392617"
+        "isbn-9788419132826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "583b6616a4dae9d6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "92c121373ea5d044",
+  "origen": "gemini-web"
 }

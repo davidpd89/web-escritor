@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maxime Truc y Locass firman ODR en Moztros Producciones con 648 páginas, una extensión muy superior a un tomo breve de cómic. La fecha registrada, 2027-01-28, y ese grosor definen una lectura larga en un solo volumen titulado ODR.",
+      "texto": "Siglo IX en tierras frías del norte de Germania: un guerrero escandinavo retirado de conquistas protagoniza ODR. Maxime Truc y Locass lo sacan del aislamiento por una tragedia en la aldea vecina.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Moztros Producciones fecha el 2027-01-28 las 648 páginas en tapa blanda y en castellano de Maxime Truc y Locass. ODR no consta en tapa dura, Kindle ni audiolibro. El dato decisivo es el grosor: 648 páginas reunidas en ese único tomo impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Una joven de la aldea vecina y una tragedia despiertan fantasmas del guerrero retirado. La tranquilidad del bosque cede ante estruendo y furia cuando vuelve a las batallas sangrientas que había dejado.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aguilas de Roma 03 sitúa a dos hermanos de sangre en Germania. ODR también mira a Germania, pero en el siglo IX y con un escandinavo retirado cuya aldea vecina sufre una tragedia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467984941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81fbafc2915a534c",
+  "fuente_hash": "5bde3e2f18f9332b",
   "origen": "meta-web"
 }

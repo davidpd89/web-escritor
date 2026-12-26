@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en la narrativa contemporánea contada mediante viñetas. El título lo identifica como el n.º 01, por lo que responde a quienes buscan comenzar una colección, frente a quienes prefieren novelas en prosa.",
+      "texto": "Primero de tres, a partir de 14 años, para lectores de manga escolar con sueño espacial. Alice Asahida, popular en secundaria y floja con idioma, conoce a Inuboshi, niño prodigio solitario.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 208 páginas en castellano. Su encuadernación flexible resulta práctica para llevar el cómic durante los desplazamientos y conservarlo junto a otros volúmenes de la colección.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, problemas en clase por idioma y comparación escolar centran delicadeza adolescente de Alice Asahida. Meta de primera astronauta comandante japonesa exige confianza, estudio y apoyo de Inuboshi, niño prodigio solitario, en 208 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Inuboshi ve potencial donde Alice solo acumula tropiezos con idioma y clase, pese a popularidad en secundaria. Impulso hacia astronauta comandante convierte monería en punto de partida insuficiente: talento debe aparecer ante meta ambiciosa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alice desde el espacio núm. 02: 2 y Alice desde el espacio Núm. 03: 3 comparten la autoría de Kiko Urino y pertenecen a la misma colección. Se diferencian por la numeración de sus títulos, que permite distinguir el orden de lectura de los volúmenes.",
+      "texto": "Alice desde el espacio núm. 02 pregunta por despertar de Alice en taller. Alice desde el espacio Núm. 03 habla de cambiar futuro; este primer tomo presenta encuentro con Inuboshi y meta japonesa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51616c156991c0ab",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "9c3c810fae07bb7a",
+  "origen": "meta-web"
 }

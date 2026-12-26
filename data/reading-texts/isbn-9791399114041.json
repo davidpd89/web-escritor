@@ -1,42 +1,40 @@
 {
   "id": "isbn-9791399114041",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de Maynard centra el terror en una casa identificada por el nombre Maynard, sin otro lugar en el título. Herman Raucher firma el libro y Panico Books lo incluye en terror, en castellano. Quien busque terror ligado a una vivienda concreta tiene aquí ese punto de partida nominal.",
+      "texto": "Lectores de gótico invernal siguen a Austin Fletcher, vuelto de Vietnam, a norte de Maine nevado. Herman Raucher lo instala en casa heredada de Maynard caído en combate, 296 páginas. Bruno Álvarez Herrero traduce árbol de bruja ahorcada sin sombra.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "296 páginas tiene la tapa blanda de Panico Books y además hay Kindle. La elección queda entre ese volumen impreso de La casa de Maynard y su versión Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Casa abastecida y aislada resiste ser habitada entre ruidos, supersticiones y sensación de déjà vu. Recuerdos de contienda se mezclan con paisaje nevado interminable. Real e imaginado se distinguen cada vez peor con humor ocasional.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "4 dormitorios con piscina, de Inés Galiano, también pone una vivienda en el título, como La casa de Maynard. Una se define por 4 dormitorios con piscina y la otra por el nombre Maynard, sin estancias enumeradas.",
+      "texto": "Cuentos victorianos de fantasmas para Navidad recopila trece cuentos victorianos por primera vez. EL PROYECTO concibe casa para desaparecer en paisaje. Maynard hereda casa invernal junto a árbol sin sombra.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412958409"
+        "isbn-9791388125652",
+        "isbn-9788445022955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9892878d336e8a8d",
+  "encargo": 2,
+  "fuente_hash": "cf0203f5b494460f",
   "origen": "meta-web"
 }

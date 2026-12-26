@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que ya siguen la serie de Rumiko Takahashi y quieren avanzar en su trama de fantasía. No encaja con quien busque empezar desde cero, porque el título lo identifica como el n.º 23/30 y presupone el recorrido anterior.",
+      "texto": "El lector recomendado sigue Inuyasha cerca de la recta final, en el tomo 23 de 30. Acorralan a Môryômaru, armadura que protege el corazón de Naraku, pero lo dejan escapar y Sesshômaru queda herido tras batallar contra él.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Planeta Cómic. Con 352 páginas, es un tomo más grueso que otros de la serie, cómodo para sesiones largas de lectura en casa y para mantener la colección uniforme.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 9 años, con batalla feroz, un herido y el fragmento que mantiene con vida a Kohaku en juego. A Inu-yasha le duele pensar que Kikyô pretende usar ese fragmento para derrotar a Naraku, en 352 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto combina persecución de Môryômaru y dilema moral sobre Kohaku y Kikyô. La aparición de Tôtôsai ante Sesshômaru herido abre otra línea mientras el grupo pierde la ocasión de cerrar el cerco a Naraku.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Inuyasha nº 22/30 (Manga Shonen), de Rumiko Takahashi, el tomo inmediatamente anterior de la misma serie y con la misma autora. Frente a Inuyasha nº 25/30 (Manga Shonen), de Rumiko Takahashi, este tomo queda antes en la secuencia, mientras que aquel sitúa a Kagome ante una misión para salvar a Kikyo y a los protagonistas atrapados en un mar de hilos de araña venenosos.",
+      "texto": "Inuyasha nº 25/30 atrapa a Inuyasha, Kagome y Kikyo en hilos de araña venenosos y deja a Kagome sola ante una misión para salvar a Kikyo. El 23 se mueve antes, entre Môryômaru que escapa y el fragmento que mantiene vivo a Kohaku.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919849",
         "isbn-9791388102226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18cbb0d2b6163938",
+  "encargo": 2,
+  "fuente_hash": "2f9c5e2136f0547a",
   "origen": "meta-web"
 }

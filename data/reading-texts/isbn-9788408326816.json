@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan clásicos de la literatura de terror en castellano tienen en Drácula una obra de Bram Stoker publicada por Austral Editorial. Sus 576 páginas corresponden a una presentación en tapa blanda de la novela.",
+      "texto": "Para lectores del gótico que quieren la novela de 1897 en traducción de Juan Antonio Molina Foix. Bram Stoker condensa vida, muerte y sexualidad en el vampiro que vive de sangre ajena.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "edicion",
-        "idioma"
+        "traduccion",
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mito de entrega no deseada pero irresistible, entre luz y tinieblas, bien y mal. La leyenda popular se ordena en una figura que prolonga su existencia a costa de sus víctimas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La narrativa de terror de Bram Stoker comparte espacio literario con Cuentos de terror, de Edgar Allan Poe. Drácula ofrece una historia de extensión novelística, mientras que el volumen de Edgar Allan Poe reúne narraciones breves del mismo género.",
+      "texto": "Cuentos de terror reúne relatos breves de Edgar Allan Poe, susto en piezas cortas. Cuentos góticos mezcla a Mary Shelley, Emily Brontë, Bécquer y Stoker; Drácula sostiene un solo mito a lo largo de novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083927"
+        "isbn-9788467083927",
+        "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b69df5ee8d010c07",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "52e01a05b84cb8aa",
+  "origen": "meta-web"
 }

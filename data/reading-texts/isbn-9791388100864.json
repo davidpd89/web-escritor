@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieran empezar un manga shonen desde el primer número, pues el título lo identifica como el n.º 01. No encaja con quien busque una historia cerrada, porque abre una serie que continúa en números posteriores.",
+      "texto": "El primer Kagurabachi presenta a Chihiro antes de que una tragedia transforme su vida. Es el punto de entrada a la historia para lectores desde los 9 años. La relación con su padre, el aprendizaje de herrería y el posterior deseo de venganza establecen el conflicto que impulsa la serie.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato adecuado para sus 216 páginas y para leer las viñetas con comodidad. Esta edición incluye además un llavero, lo que la distingue de los números que se venden sin ese complemento.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La muerte y el odio irrumpen en la vida de Chihiro después de una etapa familiar tranquila. La recomendación editorial comienza en los 9 años, pero el origen de su venganza contiene violencia y sufrimiento emocional. La pérdida de su vida anterior puede resultar especialmente delicada para lectores sensibles a las tragedias familiares.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Chihiro aprende el oficio de herrero junto a su padre, cuya personalidad contrasta con su carácter reservado. La ruptura violenta de esa convivencia da origen a una historia de venganza. El volumen funciona como presentación del protagonista y de las circunstancias que explican sus decisiones posteriores.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Kagurabachi nº 04: 4 (Manga Shonen), de Takeru Hokazono, este volumen es el punto de entrada a la serie, mientras que aquel exige conocer lo anterior. Respecto a Kagurabachi n? 06 (Manga Shonen), de Takeru Hokazono, la diferencia está en el orden: el n.º 01 presenta la historia y el n.º 06 la continúa.",
+      "texto": "Kagurabachi nº 06 desarrolla una conspiración relacionada con espadas encantadas y enfrenta a Chihiro con nuevos adversarios. El primer volumen, en cambio, se concentra en su pasado familiar y el origen de su venganza. Kagurabachi nº 07 muestra una etapa posterior, con enfrentamientos más sangrientos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388101014",
-        "isbn-9791387919450"
+        "isbn-9791388102233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f31d958dd3662f3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6c5e806c229a4069",
+  "origen": "copilot-web"
 }

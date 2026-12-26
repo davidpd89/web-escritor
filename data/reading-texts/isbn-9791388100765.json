@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen Biblioteca Tezuka y buscan el segundo tomo de Oda a Kirihito nº 02: 2 de Osamu Tezuka. No encaja con quien quiere un tomo autoconclusivo, porque el título lo identifica como el n.º 02.",
+      "texto": "Para lectores de seinen a partir de 14 años que cierran la bilogía de Kirihito tras su contagio. Son 432 páginas en tapa dura con respuestas sobre el origen de la enfermedad de Monmô y la investigación del doctor Urabe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 432 páginas aguantan mejor la relectura y conservan el lomo dentro de Biblioteca Tezuka. Es el formato disponible de Planeta Cómic para esta edición en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, con una epidemia monstruosa y transformación física que pone a prueba la humanidad de Kirihito. También hay una investigación arriesgada y poco ortodoxa para desenmascarar responsables.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kirihito actúa como nexo de diversas historias mientras su cuerpo cambia. Las tesis del equipo médico se confirman o se desmienten y Urabe lucha por salvar a su amigo con temperamento desequilibrado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oda a Kirihito nº 01: 1 (Manga: Biblioteca Tezuka) es el tomo anterior del mismo título y autor, con idéntica colección y editorial; el n.º 02 continúa directamente. Frente a Bomba! Tezuka (Manga: Biblioteca Tezuka), que también es de Osamu Tezuka en tapa dura, este mantiene la línea de misterio y thriller del caso Kirihito, mientras Bomba explora otra historia del mismo autor.",
+      "texto": "Oda a Kirihito nº 01 abre el caso con un paciente aislado y el viaje de Kirihito a investigar otros casos. Astro Boy nº 04/07 cambia epidemia y transformación por aventuras de un robot en un tomo recopilatorio mucho más grueso.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388102424",
-        "isbn-9791387920494"
+        "isbn-9791387920494",
+        "isbn-9788491468059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87874833c666903f",
+  "encargo": 2,
+  "fuente_hash": "7ef69fda10cf3e57",
   "origen": "meta-web"
 }

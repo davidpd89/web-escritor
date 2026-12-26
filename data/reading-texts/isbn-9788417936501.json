@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieren aventuras con fondo histórico sin enfrentarse a un tomo largo: Nao Victoria. La Primera Vuelta al Mundo (EL HALCÓN MILENARIO), de Antonio Puente Mayor, suma 150 páginas. El título pone el viaje y la vuelta al mundo en el centro, así que funciona para quien busca acción marítima e historia. No encaja con quien prefiera una novela adulta extensa ni con quien busque cuentos muy breves para primeros lectores.",
+      "texto": "Para lectores infantiles y juveniles que quieren protagonizar una expedición tomando decisiones. Este libro-juego de 150 páginas parte de Sevilla en agosto de 1519, con cinco embarcaciones rumbo a las Islas de las Especias y Juan de Zubileta aspirando a navegante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee en primera persona tomando decisiones ante tormentas y peligros de gesta de Magallanes y Elcano. Cada elección condiciona éxito o fracaso, así que recorrido puede cambiar según respuestas del lector protagonista.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Gunis Media, un formato ligero para un libro infantil de 150 páginas que se puede llevar en la mochila o leer fuera de casa. Al no haber tapa dura ni Kindle, la elección se reduce a si se quiere el ejemplar físico para manos pequeñas y relecturas. Para regalo conviene tener en cuenta que la cubierta blanda se marca más que una rígida al guardarlo entre otros libros.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La Pandilla Morada y La cápsula Del Tiempo (Literatura infantil), también de Antonio Puente Mayor. Frente a ese título, Nao Victoria. La Primera Vuelta al Mundo (EL HALCÓN MILENARIO) se centra en la vuelta al mundo que anuncia su título.",
+      "texto": "La Pandilla Morada y La cápsula Del Tiempo pone a niños a resolver viaje temporal en Sevilla cofrade. Nao Victoria. La Primera Vuelta al Mundo pone a lector en piel de navegante y decide rumbo de expedición.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788415943976"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "177eba9dede1e783",
+  "encargo": 2,
+  "fuente_hash": "e902a1a045a7a124",
   "origen": "meta-web"
 }

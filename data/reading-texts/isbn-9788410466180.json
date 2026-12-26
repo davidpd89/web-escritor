@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brandon Sanderson y Janci Patterson firman Infortunio (Trilogía de la Brecha 1), cuyo título lo identifica como el n.º 1 de la Trilogía de la Brecha. Quien empieza esa trilogía tiene aquí su primera entrega anunciada.",
+      "texto": "El inicio de la Trilogía de la Brecha está recomendado desde los 12 años para lectores de aventuras espaciales y misiones de supervivencia. Brandon Sanderson y Janci Patterson siguen al Escuadrón Cielo después de una guerra contra alienígenas. Una misión diplomática acaba convirtiéndose en una lucha por escapar de un planeta hostil.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nova ofrece Infortunio (Trilogía de la Brecha 1) en tapa blanda, Kindle y audiolibro. El volumen impreso suma 448 páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 12 años, aunque sus 448 páginas exigen cierta continuidad lectora. La historia incluye una misión militar, ataques, amenazas de muerte y situaciones de desconfianza. La tensión procede del aislamiento en un planeta peligroso y de la incertidumbre sobre las intenciones de sus habitantes.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras el final de una guerra, Arturo Méndez dirige una escolta destinada a contactar con humanos aislados en otro planeta. El ataque inicial transforma la misión diplomática en una investigación sobre el asentamiento y sus secretos. El escuadrón debe encontrar aliados fiables para sobrevivir y regresar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El camino de los reyes (El Archivo de las Tormentas 1) también abre una serie de Brandon Sanderson. Infortunio (Trilogía de la Brecha 1) suma además la firma de Janci Patterson y pertenece a la Trilogía de la Brecha.",
+      "texto": "Canciones de los muertos también enfrenta a su protagonista a una decisión de vida o muerte, pero parte de la historia de un músico londinense. Infortunio traslada el peligro a una expedición espacial y desarrolla un conflicto colectivo de supervivencia. Los fuegos de Diciembre comparte la dimensión épica, aunque presenta una historia independiente del Cosmere.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466657662"
+        "isbn-9788410466715",
+        "isbn-9788410466555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dd42e7181f6816c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9231f42b75a65aea",
+  "origen": "copilot-web"
 }

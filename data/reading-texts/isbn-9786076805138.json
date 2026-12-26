@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Cepeda Juárez firma El peso de la firma, clasificado editorialmente en misterio y aventuras, no en poesía ni relatos. Son 276 páginas en castellano, publicadas el 8 de diciembre de 2026 por Cepeda Juárez, Fernando, una extensión que lo separa de sus antologías breves del recuerdo.",
+      "texto": "Thriller financiero y tecnológico para lectores de culpa, memoria y documentos que siguen moviéndose. Fernando Cepeda Juárez esconde a Adrián y Valeria en Samaná, entre mar, cooperativa de pescadores y nombres falsos. Un papel rompe un año de silencio y los devuelve hacia Panamá y firmas antiguas.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un papel revela que alguien conoce el alias de Adrián y dónde vive con Valeria tras un año de silencio. La búsqueda vuelve a Panamá y a una estructura financiera que sobrevivió a sus creadores, con firmas manipuladas y otras auténticas. Leonel Valdez quiere recuperar el imperio familiar y La Sombra juega su propia partida.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología del recuerdo: Rima y prosa, de Fernando Cepeda Juárez, comparte autor, pero se anuncia como antología en rima y prosa. El peso de la firma, en cambio, se sitúa en misterio y aventuras y alcanza 276 páginas.",
+      "texto": "La deuda de origen trata verdades enterradas durante generaciones. Cuando cierro los ojos gira sobre actos al despertar, mientras aquí una firma antigua obliga a responder por lo autorizado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786076805534",
-        "isbn-9786076803820"
+        "isbn-9786076806524",
+        "isbn-9786076806685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c851dce7408d8b1",
+  "encargo": 2,
+  "fuente_hash": "a88724de3fa69d2e",
   "origen": "meta-web"
 }

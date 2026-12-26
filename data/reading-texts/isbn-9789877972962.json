@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los mitos japoneses de Cecilia Blanco llegan como relatos para público infantil, no como una única aventura continuada. El volumen bilingüe en el título, Pequeñas Historias de Grandes Mitos Japoneses / Little Stories of Great Japanese Myths, suma 64 páginas. Esa medida permite cerrar una historia en cada sesión de lectura compartida o autónoma.",
+      "texto": "Para lectores de 7 a 10 años, los mitos japoneses de Cecilia Blanco ofrecen una introducción narrativa a esa tradición. Las historias están adaptadas a las primeras lecturas y presentan aventuras de personajes legendarios. El volumen reúne distintos relatos en lugar de desarrollar una única trama continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Guadal S.a. publica Pequeñas Historias de Grandes Mitos Japoneses / Little Stories of Great Japanese Myths en tapa dura. El volumen tiene 64 páginas y no consta otra opción entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Pequeñas Historias de Grandes Mitos Japoneses reúne relatos tradicionales en 64 páginas de tapa dura. Está recomendado para edades de 7 a 10 años y utiliza versiones adaptadas a lectores que comienzan a desenvolverse con textos narrativos. Cada historia permite acercarse a un episodio del imaginario mitológico japonés.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pequeñas Historias de Grandes Mitos Egipcios / Little Stories of Great Egyptian Myths repite a Cecilia Blanco y la misma fórmula de historias breves, cambiando el adjetivo que acompaña a los mitos. La vuelta al mundo en 25 mitos, de Diana Uribe, reúne en cambio mitos de una vuelta al mundo.",
+      "texto": "Pequeñas Historias de Grandes Mitos Egipcios y Pequeñas Historias de Grandes Mitos Japoneses utilizan el mismo planteamiento: adaptar mitos antiguos para niños que empiezan a leer. La diferencia está en las tradiciones representadas, egipcia y japonesa respectivamente. Ambos reúnen aventuras de personajes legendarios en volúmenes breves.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789877972955"
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74bbaad1fa47b432",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7fa3e63d8714e1af",
+  "origen": "copilot-web"
 }

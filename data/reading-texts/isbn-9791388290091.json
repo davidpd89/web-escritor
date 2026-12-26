@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Esperón firma No llegará sola, incluida en ciencia ficción y novela juvenil según la descripción editorial. Sus 370 páginas la alejan de una lectura juvenil breve y la acercan a una novela de recorrido largo. Platero CoolBooks la publica en castellano.",
+      "texto": "Desde los 15 años, la investigación sobre memoria y conciencia interesa a lectores de ciencia ficción con conflictos éticos y familiares. Jorge Esperón presenta a Álex Rodríguez, un neurocientífico que intenta afrontar la enfermedad terminal de su padre mediante avances experimentales. La novela combina ambición científica, ansiedad y deterioro de las relaciones personales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No llegará sola, de Jorge Esperón, se ofrece únicamente en tapa blanda de Platero CoolBooks. El volumen suma 370 páginas, por lo que la decisión no es entre soportes, sino sobre ese ejemplar impreso concreto. No aparece Kindle entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 15 años, No llegará sola trata una enfermedad terminal, ansiedad persistente y conflictos familiares intensos. La obsesión de Álex Rodríguez por obtener reconocimiento paterno afecta a su matrimonio y a la relación con su hijo. El contenido plantea decisiones científicas moralmente difíciles y el desgaste psicológico de una persona sometida a presión emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Álex Rodríguez investiga la posibilidad de modificar mecanismos profundos de la memoria y la conciencia mientras su padre afronta una enfermedad mortal. Su necesidad de demostrar que merece afecto impulsa decisiones que comprometen su equilibrio emocional y familiar. El conflicto utiliza la especulación neurocientífica para examinar los límites del sacrificio personal y la responsabilidad ética.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El legado de Ilión, de Michi Villalba Grao, comparte el espacio de la ficción especulativa juvenil del catálogo. No llegará sola se diferencia por la firma de Jorge Esperón y sus 370 páginas.",
+      "texto": "Disolución también combina ciencia especulativa y tensión de thriller, aunque se presenta como un tecnothriller. El Sanatorio desarrolla el misterio desde una institución aislada donde un incendio desencadena una investigación. No llegará sola sitúa el peligro en los avances sobre memoria y conciencia, vinculándolos a una enfermedad terminal y al deterioro de una familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388391378"
+        "isbn-9788445021941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72b761629984677c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b3910ddacc6d7752",
+  "origen": "copilot-web"
 }

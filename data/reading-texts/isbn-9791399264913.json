@@ -4,51 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer cómo Miguel de Unamuno presentaba y comentaba sus propios libros. La selección de prólogos y epílogos responde a una lectura reflexiva sobre su producción literaria, distinta de la búsqueda de una novela o una colección de cuentos.",
+      "texto": "Interesa a lectores de Miguel de Unamuno que quieren entrar por sus páginas periféricas. Prólogos y epílogos a veintitrés títulos entre 1899 y 1935 sirven como introducción a su escritura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Nota Al Margen reúne textos preliminares y finales escritos por Miguel de Unamuno para sus propios libros entre 1899 y 1935. Publicada en 2026, consta de 292 páginas en tapa blanda y pertenece a la colección Paz Piedad Perdón.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 292 páginas de prólogos y epílogos de Miguel de Unamuno. La naturaleza de estos textos permite alternar la lectura continuada del volumen con la consulta puntual de los comentarios del escritor sobre sus propias obras.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Sobre el fascismo: Textos escogidos (ENSAYO) y Cuentos de Miguel de Unamuno (Austral Cuentos) permiten acercarse al mismo escritor desde perspectivas diferentes. El primero reúne textos de temática política y el segundo ofrece narrativa breve, mientras que este volumen recoge los comentarios literarios del autor sobre sus propias obras.",
+      "modulo": "esta_edicion",
+      "texto": "Lucas Martí Domken y José Luis Gallero redactan un volumen conjunto que osa unamunar al propio Unamuno. Reúne textos periféricos descritos como totum revolutum, con historia familiar, patria y universal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Feminista sin estereotipo que dice matria en lugar de patria y gran lector dirigido a otro lector aparecen aquí. Problema español y treinta años de vida civil y espiritual se recuentan.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sobre el fascismo reúne por primera vez escritos unamunianos contra esa ideología desde los años veinte. Abel Sánchez y Niebla son obras suyas en otras colecciones, frente a prólogos donde se comenta a sí mismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399203028",
-        "isbn-9788408320739"
+        "isbn-9788420683522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e9a1a0ef6dd90c4",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3275a70b1ebf2b12",
+  "origen": "meta-web"
 }

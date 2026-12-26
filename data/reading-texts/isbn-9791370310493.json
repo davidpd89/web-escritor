@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, figura tanto en ficción literaria juvenil desde los 12 años como en romántica histórica. RBA Libros lo incorpora a su colección Clásicos románticos y lo clasifica también dentro de la novela histórica. Esta edición reúne 304 páginas.",
+      "texto": "La búsqueda de independencia de William Crimsworth interesa a lectores de clásicos románticos ambientados en el mundo educativo. El protagonista llega a Bruselas para trabajar como profesor de inglés y se encuentra dividido entre dos mujeres. Su necesidad de ganarse la vida sin apoyos condiciona tanto sus decisiones profesionales como las sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "William Crimsworth debe sostenerse económicamente por sus propios medios y encuentra trabajo en un internado femenino de Bruselas. Allí se enfrenta a una elección sentimental entre mujeres de temperamentos distintos. La novela combina formación personal, independencia laboral y relaciones amorosas, con un protagonista que intenta mantenerse fiel a sus principios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre: 13 (Club Victoria) permite continuar con Charlotte Brontë después de El profesor (Clásicos románticos). Ambos títulos comparten autora, pero pertenecen a presentaciones editoriales distintas: El profesor aparece en Clásicos románticos de RBA Libros, mientras que Jane Eyre: 13 figura en Club Victoria.",
+      "texto": "Jane Eyre comparte el interés por personajes que buscan independencia mediante el trabajo docente, aunque presenta una protagonista femenina y una mansión llena de secretos. El profesor sitúa el conflicto en Bruselas y desarrolla una elección entre dos relaciones sentimentales. Estuche Hermanas Brontë reúne otras historias donde el amor entra en tensión con las normas sociales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419688132",
+        "isbn-9788491058403",
+        "isbn-9788427259782",
         "isbn-9791399083491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2208490f082c067",
+  "encargo": 2,
+  "fuente_hash": "4d6b0b4ac924c9e2",
   "origen": "copilot-web"
 }

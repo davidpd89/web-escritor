@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que ya siguen a Lobo y quieren revivir sus aventuras con un peluche en casa. Reúne tres historias conocidas del personaje, así que resulta menos adecuado para quien busque un cuento único o una primera lectura sin juguete.",
+      "texto": "Niños de 3 a 5 años reviven aventuras de Lobo con cofre de tres historias y peluche. Lallemand Orianne y Éléonore Thuillier reúnen cabeza en la Luna, océano y sueños. Héroe favorito se manipula mientras se cuentan clásicos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 3 a 5 años, cofre combina tres historias conocidas y peluche para horas de juego. Luna, océano y sueños se suceden como grandes clásicos de catálogo. Formato tapa blanda acompaña objeto para abrazar.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mis primeros números imantados de Lobo ¡120 imanes! (Lobo/Llop) comparte protagonista y autoría con este cofre, pero cambia la lectura por el juego con imanes. El cofre apuesta por tres cuentos y un peluche; el otro, por practicar números manipulando piezas.",
+      "texto": "El Lobo que viajaba en el tiempo descubre épocas pasadas viajando con Lobo. Mis primeros números imantados manipula números con 120 imanes y cálculos. Cofre reúne tres cuentos y peluche sin imanes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791039576949"
+        "isbn-9791039583350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2b3bd4323b34d21",
+  "encargo": 2,
+  "fuente_hash": "45c87d6534534b39",
   "origen": "meta-web"
 }

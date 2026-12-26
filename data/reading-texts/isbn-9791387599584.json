@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un recorrido en Vespa por el corazón de Europa constituye el asunto de Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia). José Suárez Arias-Cachero vincula el viaje con el Danubio y lo presenta dentro de Literatura de Cordelia. El libro pertenece al ámbito de la literatura de viajes.",
+      "texto": "El recorrido del Danubio en Vespa interesará a lectores de crónicas viajeras con contenido histórico y cultural. A partir de los 14 años, puede leerse como una experiencia de exploración pausada que combina el cambio de etapa vital del autor con preguntas sobre la identidad europea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 352 páginas de Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia) se presentan en tapa dura. Reino de Cordelia publica esta edición en castellano de José Suárez Arias-Cachero. El volumen lleva el ISBN 9791387599584 y el título lo identifica como el n.º 232 de Literatura de Cordelia.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El viaje de tres mil kilómetros sirve de hilo conductor para examinar las contradicciones históricas de Europa. Las referencias a Joseph Roth, Claudio Magris y Patrick Leigh Fermor acompañan una reflexión sobre la libertad, la memoria del continente y las incertidumbres de su futuro.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El río de la luz comparte el planteamiento de un recorrido geográfico convertido en materia literaria. Javier Reverte dirige su atención a los paisajes septentrionales de Alaska y Canadá, mientras Azul, amarillo, Danubio utiliza el curso del río europeo para reflexionar sobre la identidad de un continente.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466375627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b185ddb32395720",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8211b7cc857c9b6b",
+  "origen": "chatgpt-web"
 }

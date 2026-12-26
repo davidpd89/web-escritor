@@ -1,44 +1,39 @@
 {
   "id": "isbn-9791370117382",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "IVA de 2026 articula Vademecum | IVA: Vademecum práctico IVA 2026, obra de Departamento de Documentación Iberley editada por Colex. Sirve como repertorio de consulta para resolver dudas de aplicación práctica del impuesto en el ejercicio de 2026. Su volumen responde a búsquedas puntuales más que a una lectura lineal.",
+      "texto": "El IVA aplicable en España durante 2026 se desarrolla en un volumen de consulta para asesores fiscales y contables. El vademécum estudia operaciones interiores, intercambios intracomunitarios y comercio con terceros países. Sus casos prácticos y el anexo de tipos permiten revisar tratamientos tributarios y cuestiones relacionadas con el fraude.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ochocientas cincuenta y cuatro páginas reúne la edición en tapa blanda de Colex, la única disponible para este ISBN en castellano. El grosor del tomo refleja la amplitud del repertorio fiscal sin contar con ediciones digitales ni de audio. Mantiene el formato rústico habitual de la colección jurídica.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las obligaciones del IVA se organizan según el ámbito de las operaciones y su tratamiento fiscal. El estudio distingue transacciones interiores, adquisiciones intracomunitarias, importaciones y exportaciones, e incorpora situaciones de fraude. Los ejercicios y el anexo de tipos convierten la explicación normativa en una herramienta para resolver supuestos de aplicación durante 2026.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Casos prácticos de IVA en operaciones intracomunitarias e internacionales: Enfoque práctico del tratamiento fiscal del IVA en operaciones ... Contiene más de 200 supuestos (monografico), de Departamento de Documentación Iberley, funciona como obra general del impuesto en lugar de centrarse en operaciones transfronterizas y supuestos resueltos. Con Vademecum | PROTECCIÓN DE DATOS: Vademecum práctico de protección de datos, comparte la vocación de vademécum, pero cambia por completo la materia regulatoria.",
+      "texto": "Los regímenes especiales del IVA estudia específicamente las reglas del título IX de la LIVA y los criterios de la DGT aplicables en 2026. Vademecum práctico IVA 2026 ofrece una cobertura más extensa del impuesto, desde operaciones interiores hasta importaciones y exportaciones. Ambos incorporan casos prácticos, pero el primero profundiza en regímenes particulares y el segundo reúne las principales materias del tributo.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791370650247",
-        "isbn-9791370117764"
+        "isbn-9791370117863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0050da037c3a8dca",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f2f6711cd576fa61",
+  "origen": "copilot-web"
 }

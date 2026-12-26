@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan narrativa romántica contemporánea de Rebecca Yarros encuentran aquí una novela clasificada para público juvenil desde los 12 años. Su extensión alcanza las 456 páginas en la publicación de Penguin Bolsillo.",
+      "texto": "Segundo de Vuelo y gloria, para lectoras de romance con riesgo físico. Rebecca Yarros sigue a Paisley Donovan, veinte años y problema de corazón, decidida a completar lista antes de morir.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, muerte de hermana y problema de corazón compartido pesan en Paisley Donovan, de veinte años. Casi se ahoga completando lista antes de morir, Jagger Bateman la saca del océano y padres la tratan como cristal.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jagger estudia en academia de vuelo exigente y es rival del novio de Paisley, hija del general. Arriesgarse por chico que acelera corazón palpa territorio peligroso de estrellarse.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de Vuelo y gloria, Más fuerte que el peligro (Vuelo y gloria 1) (Best Seller | Ficción) lleva la numeración anterior. Más Intenso Que El Placer / Beyond What Is Given (Flight & Glory Book 3) (Vuelo Y Gloria) corresponde, por su denominación, al volumen posterior de la misma serie.",
+      "texto": "Más fuerte que el peligro abre serie con Ember, hockey y padre muerto. Más intenso que el placer cierra trilogía new adult; Más alto que el deseo une lista vital, océano y academia de vuelo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387871703",
-        "isbn-9786073869584"
+        "isbn-9791387871741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96c08dd2485b9521",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8fca7966211dc936",
+  "origen": "meta-web"
 }

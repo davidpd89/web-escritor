@@ -4,45 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cascanueces da título al libro infantil de fantasía de Olga M. Yuste. Susaeta Ediciones lo presenta en 72 páginas dentro de fantasía e infantil y juvenil. La fecha editorial registrada es 19 de junio de 2026.",
+      "texto": "Niños desde 10 años que ven ballet en Navidad conocen El cascanueces estrenado en 1892 con niños y niñas. Batuta, bailarines y músicos abren la función en 72 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "fecha_publicacion",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 10 años, 72 páginas en tapa dura ilustradas por Toni Rodríguez adaptan el cuento de hadas navideño. Formato más pequeño que otros clásicos juveniles, para leer antes de ver el ballet.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "72 páginas y tapa dura definen Susaeta - El cascanueces en Susaeta Ediciones. Está en castellano, con publicación editorial de 19 de junio de 2026. El único formato registrado es tapa dura.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La Bella y la Bestia comparte con Susaeta - El cascanueces la autoría de Olga M. Yuste y la fantasía infantil. Se distinguen por los nombres del título: Bella y la Bestia frente a El cascanueces.",
+      "texto": "Susaeta - Canción de Navidad (Nuevos clásicos juveniles) trae a Dickens, pobreza infantil e Inglaterra victoriana en 96 páginas. El cascanueces cambia ese relato por ballet estrenado en 1892, con batuta, bailarines y músicos en 72 páginas. Comparten Navidad y edad, pero uno se lee como cuento moral y el otro como función.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788467729733"
+        "isbn-9791370342555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38d20d9cd0cf2b87",
+  "encargo": 2,
+  "fuente_hash": "fcdf6f96c1046497",
   "origen": "meta-web"
 }

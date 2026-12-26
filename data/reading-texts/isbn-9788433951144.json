@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué soy, un ciervo? (Panorama de narrativas), de Polly Barton, se sitúa en la narrativa contemporánea con 272 páginas. La pregunta del título marca una voz centrada en la identidad y la extrañeza cotidiana. Resulta afín a quienes siguen la colección Panorama de narrativas.",
+      "texto": "Para lectores de identidad, deseo y vergüenza contados con karaoke. Polly Barton abre con niña británica de doce años, camisón dorado y cepillo micrófono, cantando a capela como Céline Dion.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En Fráncfort, localizadora de videojuegos traduce del japonés y trata de traducirse a sí misma. Paraguas devuelto en tranvía desata obsesión de un año aliviada en sesiones de karaoke.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Anagrama lo publica en tapa blanda, traducido por Rita Da Costa. Debut de Polly Barton en 272 páginas, entre Whitney Houston y The Cure, euforia pop y soledad contemporánea.",
+      "evidencias": [
+        "edicion",
+        "traduccion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Doscientas setenta y dos páginas reúne la edición de Editorial Anagrama en tapa blanda, fechada el 2026-09-30. El catálogo recoge también disponibilidad en Kindle para este título. La referencia impresa corresponde al ISBN 9788433951144 en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "98 segundos sin sombra presenta a Genoveva con dieciséis años. Colegio mayor explora amistad e inocencia perdida; ¿Qué soy, un ciervo? sigue obsesión adulta y traducción de sí misma en Fráncfort.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781917260503",
+        "isbn-9788401022661"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b8dd0f822675167",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1059d0913a04ad1a",
+  "origen": "meta-web"
 }

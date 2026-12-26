@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fútbol como atlas guía Susaeta - Gran atlas de fútbol (Deportes de élite), de Manuela Román, para público infantil. Su planteamiento es de consulta visual sobre el deporte, dentro de Deportes de élite.",
+      "texto": "Para niños desde 8 años que miran el fútbol más allá de su equipo y de un solo país. Recorre continentes con ligas históricas, selecciones, canchas improvisadas, derbis, camisetas, récords y el avance del fútbol femenino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Manuela Román firma Susaeta - Gran atlas de fútbol (Deportes de élite) en una edición de Susaeta Ediciones fechada el 19 de mayo de 2026. Son 96 páginas en tapa dura y en castellano, con ISBN 9791370341190. Kindle y audiolibro quedan fuera de sus formatos registrados.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 8 años, con 96 páginas en tapa dura y un tamaño de 26,4 por 34 centímetros que pesa 1190 gramos. Ese formato de atlas deja sitio a mapas, datos e historias, ilustrados por Livia Tarquín, para hojear por continentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "isbn13",
-        "idioma"
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los récords del fútbol contados por los Futbolísimos, de Varios autores, también pone el fútbol en el centro. Susaeta - Gran atlas de fútbol (Deportes de élite) se diferencia porque Manuela Román lo plantea como atlas y no como récords contados por los Futbolísimos.",
+      "texto": "Los 50 mejores jugadores de fútbol ordena el deporte por nombres propios y un siglo de talento. El magnífico libro de las hormigas conserva el álbum ilustrado, pero cambia estadios por colonias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410558762"
+        "isbn-9788410849297"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: empieza con una fórmula gastada («La edición de»): abre con el dato propio de este libro",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "df6a6d02b5190afe",
+  "encargo": 2,
+  "fuente_hash": "0c1c66f53f210829",
   "origen": "meta-web"
 }

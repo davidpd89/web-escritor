@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inglés y español en texto paralelo permiten leer a Henry James en ambas lenguas en esta entrega de Ediciones Bilingues. Rosetta Edu la sitúa en clásicos y terror y la extiende a 320 páginas, más del doble que la nueva traducción sola.",
+      "texto": "Quien lee en inglés y español puede seguir a la institutriz de Bly en ambas lenguas. Flora y Miles, la torre y la ventana concentran una historia de fantasmas cuya explicación nunca se cierra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La mansión inglesa y el tutor que no quiere noticias dejan a la joven sin contraste externo. Así, cada figura vista alimenta dos lecturas: aparición real o producto de su imaginación.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El texto paralelo bilingüe inglés y español lleva la extensión a 320 páginas. La versión española es la nueva traducción de Guillermo Tirelli, cuidada en los puntos ambiguos del original.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otra vuelta de tuerca: Nueva traducción al español: 15 (Clasicos en espanol) presenta solo la nueva traducción al español de Henry James. La edición bilingüe suma texto paralelo y llega a 320 páginas.",
+      "texto": "Otra vuelta de tuerca ofrece la misma trama solo en español, en una edición más breve. Las bostonianas mantiene a Henry James, pero abandona Bly y el enigma fantasmal de Flora y Miles.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781836472858"
+        "isbn-9781836472858",
+        "isbn-9788491050490"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9a4ad84208f6299",
+  "encargo": 2,
+  "fuente_hash": "203dc315031961bf",
   "origen": "meta-web"
 }

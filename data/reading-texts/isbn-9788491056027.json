@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Eyre (edición icónica): Ediciones icónicas reúne la novela de Charlotte Brontë dentro de una colección de clásicos literarios. Penguin Clásicos la clasifica entre la narrativa contemporánea y el romance, por lo que se sitúa en la ficción para adultos. Esta versión en castellano tiene 600 páginas.",
+      "texto": "La independencia de Jane frente a una relación amorosa complicada interesa a lectores de romance clásico y psicología de personajes. La protagonista supera una infancia de privaciones y trabaja como institutriz de Adèle. Su vínculo con Edward Rochester se ve alterado por un secreto que enfrenta sus sentimientos con sus convicciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos ofrece otra edición de la misma novela de Charlotte Brontë, centrada en el amor, la independencia y la superación. Jane Eyre (edición icónica): Ediciones icónicas se diferencia por su pertenencia a Ediciones icónicas de Penguin Clásicos y su presentación en libro de bolsillo de 600 páginas.",
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Toni Hill y el estudio introductorio de Stevie Davies distinguen esta edición icónica de Jane Eyre. Davies, novelista e historiadora, aporta un contexto crítico para la lectura de la obra. El volumen pertenece a Penguin Clásicos y presenta la novela en formato de bolsillo de 600 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "edicion",
-        "numero_paginas",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jane Eyre, de Club Victoria, desarrolla la infancia de la protagonista bajo el maltrato de la señora Reed y su posterior trabajo como institutriz. La edición icónica conserva ese conflicto entre autonomía y amor, pero incorpora una traducción de Toni Hill y un estudio introductorio de Stevie Davies. El profesor aborda también la independencia personal mediante un personaje masculino que trabaja como docente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399083491",
-        "isbn-9791370483005"
+        "isbn-9791370310493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de161209923583a0",
+  "encargo": 2,
+  "fuente_hash": "42ebd6dcb290a6af",
   "origen": "copilot-web"
 }

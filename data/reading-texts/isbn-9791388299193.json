@@ -1,47 +1,37 @@
 {
   "id": "isbn-9791388299193",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Red: 29 (Aura) coloca a Cristina Gutiérrez Valencia en el número 29 de Aura, con poesía en castellano y 92 páginas. Quien sigue esa colección de Eolas Ediciones encuentra aquí un volumen individual, no una antología de varios autores. La fecha editorial es 2026-09-21.",
+      "texto": "Lectores de poesía española exigente, atentos a la forma, tienen 92 páginas de Cristina Gutiérrez Valencia. Alejandro Basteiro presenta un poemario de deseo y palabras llevados al límite con torsiones gozosas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Eolas Ediciones edita Red: 29 (Aura) en tapa blanda, en castellano, con 92 páginas. El 29 del título identifica su lugar en Aura dentro de esa misma edición en papel. La publicación editorial indicada es 2026-09-21.",
+      "modulo": "encaje_documentado",
+      "texto": "Siglo de Oro y Suprematismo conviven con ciclismo de élite y distopía cotidiana en un entramado verbal intenso. La huella de Javier García Rodríguez, su maestro, se reconoce junto a una voz ya soberana.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antimateria: 30 (Aura), de Natalia Carbajosa Palmero, comparte con Red: 29 (Aura) la colección Aura y la numeración consecutiva. A la deriva (Eria), de Bartolomé Ferrando, se sitúa en cambio en Eria, otra colección de poesía.",
+      "texto": "La madeja de ariadna comparte poemario sobre vínculos frágiles, tiempo, memoria y certezas que se desgastan. Red cambia esa fragilidad por hipertrofia del deseo, referencias clásicas y deporte de élite.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387753757",
-        "isbn-9791388299292"
+        "isbn-9791388290084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3e88c2e68adb546",
+  "encargo": 2,
+  "fuente_hash": "2caf595b2fc46775",
   "origen": "meta-web"
 }

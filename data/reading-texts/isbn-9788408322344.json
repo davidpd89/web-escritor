@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Huang abre Twisted con Twisted Love, incluida por Booket en narrativa contemporánea y romance. Sus 400 páginas corresponden al primer volumen indicado en el título.",
+      "texto": "Twisted Love abre la serie con un romance adulto entre dos personajes marcados por experiencias traumáticas. Alex Volkov arrastra una tragedia personal y debe cuidar de Ava Chen, hermana de su mejor amigo. La relación desarrolla una atracción conflictiva que amenaza con sacar a la luz secretos de ambos.",
       "evidencias": [
-        "autores",
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 17 años, Twisted Love aborda traumas de infancia, pesadillas y una relación de intensa atracción sexual. Alex vive condicionado por una tragedia anterior, mientras Ava conserva recuerdos dolorosos que afectan a su manera de relacionarse. Los secretos personales y la dependencia emocional forman parte de la tensión romántica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alex Volkov ha organizado su vida alrededor de las consecuencias de una tragedia y evita las relaciones sentimentales. Su responsabilidad hacia Ava Chen altera ese equilibrio, mientras ella intenta superar las pesadillas de su infancia. La historia utiliza la cercanía obligada y los secretos personales para desarrollar una relación que pone en peligro sus vínculos previos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Twisted Games (Serie Twisted, 2) (Novela) continúa Twisted tras este arranque de Ana Huang. The Striker (Dioses del juego, 1): Edición limitada a precio especial (Colección Especial) también abre serie, pero en Dioses del juego.",
+      "texto": "Twisted Games continúa la serie con un romance prohibido entre una princesa y su guardaespaldas, condicionado por las obligaciones de la monarquía. Twisted Love comienza con una relación cercana al entorno familiar, entre Alex y la hermana de su mejor amigo. Ambos presentan atracciones difíciles de aceptar, pero el primero se centra en secretos personales y traumas infantiles.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408322351",
-        "isbn-9788408319986"
+        "isbn-9788408322351"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d064331d5abebd0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cdd0f2fffe0b684e",
+  "origen": "copilot-web"
 }

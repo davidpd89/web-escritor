@@ -4,57 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer el texto íntegro de Miguel de Cervantes y a quienes desean releer la novela desde una perspectiva literaria. Sus 896 páginas y el prólogo de carácter académico encajan menos con quienes buscan una lectura breve.",
+      "texto": "Adecuado para quien quiere abordar El ingenioso hidalgo don Quijote de la Mancha con aparato de referencia. Recupera el texto fijado por Francisco Rodríguez Marín en tapa dura con cantos tintados.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura íntegra de un clásico de aventuras, acompañada de una aproximación crítica a su significado literario. El prólogo examina la relación entre la novela, la tradición literaria y las cuestiones que siguen presentes en la sociedad contemporánea.",
+      "texto": "La salida a los caminos de un hidalgo movido por los libros de caballerías sostiene una sátira de doble fondo. El humor convive con el choque constante entre idealismo y realidad.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen recupera la edición preparada por Francisco Rodríguez Marín e incorpora un prólogo inédito firmado por Jesús G. Maestro. Sus 896 páginas conservan el texto original y se presentan en tapa dura con los cantos tintados.",
+      "texto": "Se apoya en la fijación de Francisco Rodríguez Marín y añade un prólogo de Jesús G. Maestro. Su lectura del Quijote como núcleo de la literatura moderna orienta la entrada al volumen.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura, con 896 páginas y cantos tintados, está orientada a la conservación en biblioteca y al regalo. Kindle permite distribuir la lectura en sesiones desde un dispositivo electrónico sin transportar el volumen físico. El audiolibro ofrece una alternativa para seguir la narración mediante la escucha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha (Clásicos ilustrados) y Don Quijote de la Mancha (cómic) (Austral Cómic) comparten la autoría de Miguel de Cervantes y ofrecen propuestas de lectura vinculadas a la ilustración y la narrativa gráfica, respectivamente. Esta edición se distingue por conservar íntegro el texto original e incorporar un prólogo de análisis literario.",
+      "texto": "A diferencia de Don Quijote de la Mancha, aquí no manda la viñeta sino el texto íntegro anotado. Con QUIJOTE Liberado comparte la relectura contemporánea, pero conserva la novela completa como eje.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752385",
-        "isbn-9788408270881",
         "isbn-9788466242851",
-        "isbn-9788468025384"
+        "isbn-9788419654328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4809c0b8f0357dd0",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c8df4f47cf2ece17",
+  "origen": "gemini-web"
 }

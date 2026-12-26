@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rachel Reid continúa Game Changers con Un mismo objetivo (Game Changers 4): Common Goal (Lo más visto). El número 4 del título marca su posición para quien lea la serie en orden.",
+      "texto": "La cuarta entrega de Game Changers interesa a quienes disfrutan del romance que nace de un acuerdo inicialmente informal. La relación entre Eric Bennett y Kyle Swift permite explorar el paso de la complicidad física a unas expectativas sentimentales que ninguno había previsto.",
       "evidencias": [
-        "autores",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "384 páginas en tapa blanda es la edición de Montena para Un mismo objetivo (Game Changers 4): Common Goal (Lo más visto). Está en castellano y no aparece tapa dura entre los formatos disponibles. Tampoco constan Kindle ni audiolibro para este cuarto volumen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 16 años se sitúa la edad recomendada para esta novela de contenido sentimental y sexual. Entre los aspectos que conviene tener presentes figuran la diferencia de edad entre los protagonistas y la exploración de nuevas experiencias íntimas durante la madurez.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nueva York proporciona el escenario para una etapa de cambio en la que Eric Bennett debe redefinir su identidad fuera del deporte. El descubrimiento de nuevas posibilidades personales coincide con las reservas afectivas de Kyle Swift, todavía marcado por una experiencia amorosa anterior.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El precio a pagar (Game Changers 3): Tough guy (Lo más visto) precede a Un mismo objetivo (Game Changers 4): Common Goal (Lo más visto) en la numeración de Rachel Reid. La diferencia visible está en ese orden y en el subtítulo en inglés de cada volumen.",
+      "texto": "El precio a pagar pertenece al mismo recorrido sentimental por el hockey profesional y ocupa una posición anterior dentro de Game Changers. Un mismo objetivo desarrolla una perspectiva particular sobre ese entorno deportivo al centrarse en la transición hacia la retirada y el descubrimiento íntimo durante la madurez.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387972578"
@@ -36,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2db33904799056ce",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eff64f362b05e426",
+  "origen": "chatgpt-web"
 }

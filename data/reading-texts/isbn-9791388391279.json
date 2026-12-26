@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Marchena González presenta Breve diario, comentado, de un imbécil como diario comentado, situado en humor y ensayo. Son 200 páginas con esa voz de diario y el imbécil del título como centro.",
+      "texto": "El humor autocrítico de Breve diario, comentado, de un imbécil interesa a lectores desde los 16 años que disfrutan de las digresiones cotidianas. Carlos Marchena González utiliza una voz irónica que conversa directamente con quien lee. Las canciones antiguas, las agendas olvidadas y los cambios del cuerpo sirven para reflexionar sobre el tiempo sin adoptar el tono de un tratado filosófico.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Cuadranta publica Breve diario, comentado, de un imbécil en tapa blanda, con 200 páginas en castellano. Carlos Marchena González no figura en Kindle ni en audiolibro entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las pequeñas situaciones domésticas desencadenan reflexiones sobre la memoria y el envejecimiento. El narrador observa fechas repetidas, objetos olvidados y señales físicas del paso de los años, pero interrumpe cualquier solemnidad mediante bromas sobre sí mismo. La estructura digresiva y el diálogo con el lector convierten esas observaciones en comentarios personales, no en consejos de superación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desastre ilustrado comparte tono de humor con Breve diario, comentado, de un imbécil, pero su título anuncia un desastre ilustrado. Carlos Marchena González organiza el suyo como diario comentado, frente a esa imagen de desastre.",
+      "texto": "Desastre ilustrado también utiliza el humor sin plantearse como una obra de autoayuda. Breve diario, comentado, de un imbécil desarrolla una voz que se burla de sí misma mientras observa el envejecimiento y los recuerdos cotidianos. Ambos se apartan del discurso motivacional, aunque el libro de Carlos Marchena González adopta una estructura de diario comentado y reflexiones digresivas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399222159"
@@ -38,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9c056e2c7c334c1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6bb0268a585487f7",
+  "origen": "copilot-web"
 }

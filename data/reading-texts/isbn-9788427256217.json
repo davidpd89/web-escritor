@@ -4,40 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido al público juvenil interesado en personajes históricos contados mediante historietas. Por su combinación de historia y cómic, encaja menos con quien busca una biografía extensa en prosa o un estudio histórico especializado.",
+      "texto": "A partir de 14 años, segunda entrega en cómic de Pedro Cifuentes, profesor de historia, sobre protagonistas universales. Homero, Cleopatra VII, Galileo, Darwin y Mary Shelley comparten páginas con Egeria, Ibn Battuta y Vera Rubin.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje de Historietas de la historia 2 - Grandes personajes de la historia (No ficción crossover) son las figuras destacadas del pasado. Pedro Cifuentes aborda esta materia desde el formato de historieta, dentro de una colección de no ficción que combina historia y narrativa gráfica.",
+      "texto": "Exploradoras como Jeanne Baré, Zheng He, Enheduanna y Vyasa amplían el canon junto a artistas anónimos de cuevas. Grandes y pequeñas gestas tejen ideas, aventuras, aciertos y errores que transformaron su tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 144 páginas en castellano publicadas por Molino. Este formato permite conservar el volumen en una estantería y consultarlo de nuevo, especialmente por su contenido de historietas históricas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historietas de la historia 1 - Historias de España (No ficción crossover) comparte autoría con Historietas de la historia 2 - Grandes personajes de la historia (No ficción crossover). Ambos títulos de Pedro Cifuentes presentan la historia mediante historietas, aunque el primero delimita su contenido por territorio y el segundo por personajes históricos.",
+      "texto": "Historietas de la historia 1 se queda en España, de Colón a la Pasionaria y Numancia. Esta segunda parte salta a personajes del mundo entero, frente a Lenin y su cambio global narrado en una sola biografía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427253001"
@@ -46,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd44f2f63557815e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ac40735977715ede",
+  "origen": "meta-web"
 }

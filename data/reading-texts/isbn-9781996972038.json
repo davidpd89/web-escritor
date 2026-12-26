@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pawa Seyni cuenta en 32 páginas un cuento fulani de comunidad y pertenencia para público infantil. Nuestro hijo pone el vínculo con la comunidad en el centro, en una edición de Pawa Press en castellano.",
+      "texto": "De 3 a 6 años, atrae a familias y aulas que buscan cuentos sobre cooperación vecinal y memoria oral africana. Pawa Seyni sigue a Kabir y a tres aldeas del Futa Toro tras un resbalón en el río.",
       "evidencias": [
-        "titulo",
         "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado de 3 a 6 años, suma 32 páginas cuadradas de 21.59 × 21.59 cm y 113 g, en tapa blanda y Kindle por Pawa Press. Publicado en diciembre de 2026, ofrece un recorrido breve de lectura directa.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yama y Luna: Un safari estelar, de Pawa Seyni, traslada la aventura a un safari estelar con Yama y Luna. Nuestro hijo, en cambio, se define por la comunidad y la pertenencia fulani.",
+      "texto": "Se acerca a Yama y Luna: Un safari estelar por el vínculo con la naturaleza y el imaginario de Pawa Seyni, pero aquí el centro es la cadena humana y el pulaaku de tres pueblos ribereños.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -28,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "360f9bf6000cb359",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2554dc2666f18bef",
+  "origen": "gemini-web"
 }

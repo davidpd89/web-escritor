@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinosaurios (\"Arcolores\") está destinado al público infantil interesado en los dinosaurios y en los libros de actividades. La obra de Varios autores pertenece a Arcolores y combina esa temática prehistórica con su clasificación en ocio y aficiones, dentro de la oferta infantil de Gato de Hojalata.",
+      "texto": "El lector recomendado tiene de 3 a 4 años y colorea dinosaurios. El set incluye libro para colorear de 32 páginas, 20 lápices de colores, 20 gomas de borrar, sacapuntas y stickers para horas de creatividad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gato de Hojalata presenta Dinosaurios (\"Arcolores\") con encuadernación en espiral y 32 páginas en castellano. La edición figura también entre los formatos disponibles como tapa blanda y tiene fecha de publicación 2026-11-12. La encuadernación en espiral es la característica física específica de esta presentación.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se usa coloreando ilustraciones divertidas con los 20 lápices incluidos y pegando stickers. Gomas y sacapuntas vienen en el set, así que no hace falta reunir material aparte para empezar a pintar dinosaurios.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "32 páginas en tapa blanda para 3 a 4 años, con caja de 14 por 15,3 por 14 centímetros y 150 gramos. El formato set manda sobre la lectura: lápices, gomas, sacapuntas y stickers acompañan al libro.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados) permite comparar dos propuestas infantiles vinculadas al ocio y las actividades. Dinosaurios (\"Arcolores\") toma como tema los dinosaurios, mientras que el otro título plantea una colección de acertijos ambientada alrededor de una isla misteriosa.",
+      "texto": "Mimos y meriendas propone dibujos para colorear llenos de ternura en clave cozy. Dinosaurios cambia ternura por dinosaurios y suma material completo: 20 lápices, 20 gomas, sacapuntas y stickers.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420440095"
+        "isbn-9788408306955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "435a4f432b6b2c10",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "56645ce25a552e49",
+  "origen": "meta-web"
 }

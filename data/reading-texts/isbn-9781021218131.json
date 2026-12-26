@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Gran Comedia El Pintor De Su Deshonra, de Pedro Calderón de la Barca, es una obra teatral presentada expresamente como comedia. El título vincula la figura de un pintor con la deshonra, dos elementos que definen el asunto anunciado de esta pieza dramática.",
+      "texto": "Recomendado para lectores de teatro clásico español en edición breve de 30 páginas. Pedro Calderón de la Barca sigue a un pintor entre deshonra, desamor, pasión y traición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 30 páginas de La Gran Comedia El Pintor De Su Deshonra corresponden a una edición en tapa blanda de Legare Street Press. El texto está publicado en castellano, lleva el ISBN 9781021218131 y tiene fecha editorial del 18 de julio de 2023.",
+      "modulo": "encaje_documentado",
+      "texto": "Lenguaje poético y trama compleja sostienen una reflexión sobre amor, pasión, traición y deshonra del pintor. En 30 páginas, Pedro Calderón de la Barca condensa desamor y honor herido en clásico de literatura española y universal.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El divino cazador cambia comedia de deshonra por auto sacramental de Calderón. La cena del rey Baltasar también es auto sacramental del Siglo de Oro, sin pintor ni desamor central.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370844165",
+        "isbn-9788498164589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13116f6d0253a665",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6f640b0feb31ee98",
+  "origen": "meta-web"
 }

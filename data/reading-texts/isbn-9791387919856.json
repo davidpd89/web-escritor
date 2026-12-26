@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles aficionados al manga de misterio y familiarizados con la colección de Gosho Aoyama. El título lo identifica como el n.º 52 de la nueva edición, por lo que responde menos a la búsqueda de un volumen introductorio o de una novela en prosa.",
+      "texto": "Para lectores a partir de 8 años que siguen la nueva edición de Conan por el número 52. Hay amenaza de bomba en el hotel de Sera y Mary, playa con los Detectives infantiles y Kaito Kid disfrazado de Azusa Enomoto.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 360 páginas de manga en castellano. La cubierta flexible permite incorporar el volumen a una colección física y reduce la rigidez de la encuadernación durante las sesiones de lectura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 8 años, aunque aparece una amenaza de bomba en un hotel y tensión entre Subaru Okiya y Rumi Wakasa. Conan busca al responsable con la abogada Kisaki y pide ayuda a Tooru Amuro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen alterna hotel, playa y disfraz para distinguir a la auténtica Azusa. Cada caso mueve a un grupo distinto: Kisaki, Detectives infantiles, Subaru, Rumi y Amuro.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y colección con Detective conan (Nueva edición) n? 53 (Manga Shonen), cuya numeración es posterior. También comparte autor con Detective Conan: The Complete Color Works (30.º Aniversario) (Manga Shonen), aunque este último reúne ilustraciones en lugar de presentarse como una entrega numerada del manga.",
+      "texto": "Detective conan (Nueva edición) n? 53 pone el peligro en el shinkansen y suma un asesinato en la montaña. Detective Conan nº 21 es un tomo anterior de casos shônen, sin esta amenaza de bomba en el hotel de Sera y Mary.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101229",
+        "isbn-9788468478258",
         "isbn-9791388103247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2ebe76af54bec96",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5836dd889c367017",
+  "origen": "meta-web"
 }

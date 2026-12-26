@@ -4,27 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ella Berthoud y Susan Elderkin proponen curarnos con libros en Manual de remedios literarios. Funciona como guía de remedios literarios, no como una novela ni como un ensayo sobre un solo autor.",
+      "texto": "Interesa a lectores que buscan novela remedio para mal de amores, insomnio, resaca o celos. Ella Berthoud y Susan Elderkin prescriben Brontë para corazón roto y Hemingway para días de resaca.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela edita Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo) en tapa blanda. El volumen tiene 430 páginas en castellano y no figura en Kindle ni audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "GuíaBurros: Literatura en lengua inglesa III recorre escritores desde Tolkien hasta J. K. Rowling. Manual de remedios literarios ordena por males, de anginas a claustrofobia, y receta lecturas de la A a la Z.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388175718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea1dece87292ee20",
+  "encargo": 2,
+  "fuente_hash": "05a8dad5172889a9",
   "origen": "meta-web"
 }

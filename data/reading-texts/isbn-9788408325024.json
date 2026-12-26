@@ -4,33 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Códigos, acertijos y un robo de arte en preparación atraen a lectores de 9 a 12 años aficionados a la intriga. Quien prefiera historia seguida sin pausas para resolver encontrará minicapítulos con enigmas.",
+      "texto": "De 9 a 12 años, se recomienda a lectores aficionados a los misterios y los mensajes cifrados. La investigación de un posible robo artístico alterna episodios narrativos con desafíos de ingenio que permiten participar activamente en el desarrollo de la historia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Resolver acertijos en minicapítulos mientras crece el suspense es el uso central del libro. Conviene tener lápiz cerca para descifrar códigos y anotar soluciones sin perder el hilo.",
+      "texto": "Los capítulos narrativos se alternan con acertijos que el lector debe resolver durante la investigación. Cada interrupción permite dedicar unos minutos a descifrar códigos y buscar soluciones antes de retomar la historia del posible robo artístico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "De 9 a 12 años y 224 páginas en rústica sin solapas de Planeta Junior dan una lectura infantil extensa, con minicapítulos y acertijos. La extensión permite alternar misterio sobre Silas Ridley y resolución de códigos en varias sesiones.",
+      "texto": "Las 224 páginas están destinadas a lectores de entre 9 y 12 años. La división en capítulos cortos y actividades intermedias permite distribuir la lectura en varias sesiones, tanto en la edición de tapa blanda como en la versión Kindle.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa blanda facilitan anotar, volver atrás y resolver acertijos con lápiz junto al libro. Kindle lleva el misterio en pantalla para viajes, aunque descifrar códigos y revisar minicapítulos resulta más cómodo en papel.",
-      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -38,19 +29,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detectograms: El loro que sabía demasiado: Más de 45 enigmas para resolver el misterio (Varios), de Tim Collins, comparte serie, autor y enigmas. Traidores en el espacio: ¡Escoge tu propia aventura! (Infantil), de Tim Collins, cambia el misterio por elección de aventura según su título.",
+      "texto": "Detectograms: El loro que sabía demasiado plantea otra investigación mediante más de 45 enigmas. Ambas propuestas convierten la resolución de problemas en parte de la experiencia lectora, aunque El topo que se infiltró vincula sus acertijos con la amenaza de un robo artístico.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408316091",
-        "isbn-9788411327909"
+        "isbn-9788408316091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b51d85f041306955",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d53d160354ecc70",
+  "origen": "chatgpt-web"
 }

@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inteligencia artificial para mayores, de Dolores Trujillo, nombra a las personas mayores como destinatarias de un manual de 154 páginas. Quien empieza con la inteligencia artificial desde ese perfil encuentra el tema acotado a su edad, sin el enfoque familiar de otros títulos de la autora. Ra-ma S.a. Editorial y Publicaciones lo edita en castellano.",
+      "texto": "Personas mayores sin experiencia con inteligencia artificial aprenden paso a paso con Dolores Trujillo. Mensajes, documentos complejos, trámites, planes de ocio e ideas para aficiones son los usos de partida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Pedir bien, mejorar respuestas y comprobar información se practica con ejemplos cercanos. Incluye 100 prompts cotidianos gratis en la web, listos para copiar y adaptar, y pautas contra engaños.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "154 páginas en tapa blanda recogen el manual Inteligencia artificial para mayores de Dolores Trujillo. Ra-ma S.a. consta en la edición, fechada el 2026-11-05. No aparece Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "edicion",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "IA para familias con TEA. Herramientas para la comunicación y el apoyo diario (Autismo, Familia, Salud y bienestar), de Dolores Trujillo, aplica la IA a familias con TEA. Aquí el destinatario nombrado son las personas mayores.",
+      "texto": "IA para familias con TEA aplica inteligencia artificial a comunicación y apoyo diario de un hijo. Inteligencia artificial para mayores la aplica a trámites, ocio y aficiones de quien empieza sin experiencia.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388334238"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21d52d24df68ed28",
+  "encargo": 2,
+  "fuente_hash": "0e4fd9287e376b81",
   "origen": "meta-web"
 }

@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marx y la teoría del dinero, puestos en relación con la actualidad, ocupan las 472 páginas de E. Andrés. Quien sigue economía desde Marx encuentra ese cruce ya formulado por Editorial Progreso.",
+      "texto": "Conviene a lectores de economía política familiarizados con fórmulas, tablas y discusiones sobre moneda y crisis. E. Andrés desarrolla una monografía de 472 páginas pensada para el público exterior, con un contraste interno poco habitual. No es una introducción ligera para quien empieza de cero en finanzas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edita en tapa blanda de Editorial Progreso la monografía de 1988 traducida por Manuel Nebreda, con prefacio de V. Rysin. Incorpora la introducción crítica de Dmitry Chasovennikov y notas a pie donde el editor objeta tesis del propio autor.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Analiza el dinero desde la mercancía y sus funciones clásicas hasta la inflación, las crisis monetarias y el papel financiero en el socialismo. Su rasgo distintivo es el contrapunto crítico en notas al pie dentro del propio volumen.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compendio de economía política: Con una introducción crítica, de L. Leóntiev, abarca la economía política en compendio, no solo la teoría del dinero de Marx. De Keynes a la síntesis neoclásica: Análisis crítico. Con una introducción crítica parte de Keynes.",
+      "texto": "Se acerca a Compendio de economía política en su base teórica marxista, pero este volumen acota el recorrido al dinero, la inflación y la fricción interna en notas. Frente a De Keynes a la síntesis neoclásica, no compara escuelas macroeconómicas occidentales sino que discute el aparato monetario desde dentro.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9785010151355",
@@ -28,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd53f677ac6562b9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c19595b3a0c58481",
+  "origen": "gemini-web"
 }

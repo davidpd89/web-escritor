@@ -1,47 +1,49 @@
 {
   "id": "isbn-9788410552531",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sylvie Baussier dirige Descubre los dinosaurios a lectores infantiles que buscan una primera toma de contacto con estos animales. Sus 36 páginas en castellano ofrecen un recorrido breve centrado en la edición de Ediciones SM.",
+      "texto": "De 3 a 5 años, peques que nombran dinosaurios y quieren levantar 30 solapas y abrir pop-ups con un adulto. Sylvie Baussier responde cuándo vivieron, cómo cazaban y se defendían, cómo se organizaban y por qué se extinguieron.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura · Ediciones SM es la única presentación registrada para Descubre los dinosaurios de Sylvie Baussier, sin variantes en tapa blanda, Kindle ni audiolibro. Reúne 36 páginas en castellano, con fecha de publicación 2026-10-15 y el ISBN 9788410552531.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se explora por solapas y pop-ups, se vuelve al índice para buscar un tema y se ordena el tiempo con la tabla cronológica. Al final, una prueba comprueba conocimientos sobre caza, defensa, organización y extinción sin convertirlo en cuento seguido.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura de 36 páginas, 23.5 × 2 × 23.7 cm, indicada de 3 a 5 años pese a llevar mucha información. Las 30 solapas y los pop-ups piden manos cuidadosas y lectura compartida; el índice y la prueba alargan el uso cuando ya reconoce especies.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Busca dinosaurios (Mezcla y encuentra), de Susaeta Ediciones, no se define por una mecánica de búsqueda visual en el título. Con Construye y descubre dinosaurios y reptiles voladores (Actividades y destrezas), de David Comerón, Laura Pablo, Michael Benton, comparte el interés por los reptiles prehistóricos sin prometer montaje.",
+      "texto": "Descubre el cuerpo humano usa también 30 solapas y pop-ups para sistemas digestivo, respiratorio y circulatorio. Descubre los dinosaurios cambia órganos por caza, defensa, organización y extinción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342364",
-        "isbn-9788428569545"
+        "isbn-9788410552548",
+        "isbn-9791370346195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9d1ad07a8897b8d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9414a09190180f73",
+  "origen": "meta-web"
 }

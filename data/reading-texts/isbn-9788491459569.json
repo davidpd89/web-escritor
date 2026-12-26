@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que están familiarizándose con la lectura y disfrutan escuchando cuentos mientras observan las ilustraciones. El encuentro con el lobo introduce momentos de tensión, mientras que las consecuencias de confiar en desconocidos ofrecen materia de conversación en familia.",
+      "texto": "Entre los 3 y los 8 años, Caperucita roja ofrece una lectura acompañada que también puede escucharse mediante un botón. El encuentro con el lobo convierte una visita familiar en una situación de peligro. El desenlace de rescate permite conversar sobre la confianza, las distracciones y las consecuencias de abandonar el camino previsto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 24 páginas en tapa dura permiten completar el cuento en una sesión breve de lectura familiar. El audio incorporado mediante un botón facilita que el niño vuelva a escuchar la narración y relacione lo que oye con las imágenes sin depender constantemente de un adulto.",
+      "modulo": "edad_y_formato",
+      "texto": "Caperucita roja combina 24 páginas ilustradas con una grabación que se activa mediante un botón. La edad recomendada es de 3 a 8 años, con posibilidad de alternar lectura y escucha. La presencia del lobo y el peligro que afronta la protagonista pueden generar inquietud, aunque el relato termina con un rescate.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuentacuentos: Blancanieves: Cuentos para leer y escuchar (ÁLBUMES ILUSTRADOS) pertenece a la misma propuesta de cuentos tradicionales de Francesca Rossi que combinan lectura y escucha. Frente al componente fantástico anunciado en Blancanieves, este volumen centra su conflicto en el peligro de confiar demasiado y desviarse del camino.",
+      "texto": "El cuentacuentos: Blancanieves utiliza el mismo sistema de lectura ilustrada y narración sonora. En Caperucita roja, el conflicto surge del encuentro con el lobo durante una visita a la abuela; en Blancanieves, la amenaza procede de una reina y su manzana envenenada. Ambos recuperan cuentos tradicionales ambientados en el bosque.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491459552"
@@ -35,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51d01641d2667f51",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "05a1041b89050dde",
+  "origen": "copilot-web"
 }

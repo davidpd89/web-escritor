@@ -4,51 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susanna Clarke firma Piranesi con un cruce de fantasía, misterio y thriller que conecta con quienes buscan intriga fuera de los códigos convencionales. La ficha de Salamandra también sitúa el volumen en aventuras y narrativa contemporánea, con una extensión contenida de 272 páginas. Publicado el 2026-10-22 en castellano, encaja con lectores atraídos por enigmas de atmósfera cerrada.",
+      "texto": "La casa monumental de Piranesi, con miles de estatuas y un océano dentro, atrae a lectores de fantasía extraña. Susanna Clarke lo sitúa explorando ese laberinto con El Otro en busca del Gran Conocimiento Secreto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mareas que inundan aposentos y pasillos interminables convierten el escenario en el misterio central. Piranesi no teme al mar: entiende sus embestidas y el patrón del laberinto mientras avanza en una investigación científica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra respalda Piranesi en Tapa dura, Tapa blanda, Kindle y Audiolibro, partiendo de una edición de referencia en tapa dura de 272 páginas. Quien busque el soporte físico anunciado en la ficha de 2026-10-22 tiene la encuadernación rígida como base, mientras que el catálogo abre alternativas en rústica, lectura digital y audio.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El detective que tenía mariposas en el estómago (Midian), de Alfredo Álamo Marzo, Piranesi comparte el peso del enigma pero se apoya en el sello Salamandra y en una extensión cerrada de 272 páginas. Con Ilusiones que matan, de Tiffany Calligaris, el punto de contacto pasa por el suspenso, aunque esta obra suma el registro de fantasía y aventuras de su edición en castellano.",
+      "texto": "Cosamala, de Alana S. Portero, es gótica y lorquiana y parte de un crimen real de la guerra civil convertido en historia de brujas. Piranesi, en cambio, encierra su enigma en una casa oceánica y en la relación con El Otro.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494756542",
-        "isbn-9791387749149"
+        "isbn-9788432251436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "597ee1d2afebc6d0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "747355d2ebc3cfe9",
+  "origen": "meta-web"
 }

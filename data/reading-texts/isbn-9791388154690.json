@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Virgilio en una edición en castellano de 400 páginas, entre clásicos, aventuras y poesía. Quien busque narrativa contemporánea breve encontrará una lectura clásica y extensa.",
+      "texto": "ENEIDA Liberada interesa a lectores de poesía épica latina que desean acercarse a Virgilio mediante una versión ilustrada. Miguel Temprano traduce al castellano la versión inglesa de Dick Caldwell, en lugar de partir directamente del original latino. Las ilustraciones de Calpurnio y Miguel B. Nuñez aportan otra vía de lectura del clásico.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura da más resistencia a un volumen de 400 páginas pensado para conservarse y releerse. Es el único formato disponible, sin opción para leer en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "La Eneida pertenece a la tradición épica latina y ocupa un lugar central en la recepción posterior de Virgilio. Esta versión propone acercarse al poema mediante una traducción castellana realizada a partir del trabajo inglés de Dick Caldwell. La intervención de dos ilustradores añade una interpretación visual a un texto cuya influencia alcanza la Comedia de Dante Alighieri.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Miguel Temprano parte de la versión inglesa de Dick Caldwell, una particularidad decisiva de ENEIDA Liberada. Calpurnio y Miguel B. Nuñez firman las ilustraciones que acompañan el poema. El volumen reúne 400 páginas en tapa dura y combina esa mediación lingüística con una presentación gráfica del clásico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "numero_paginas",
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bucólicas - Geórgicas - Apéndice Virgiliano comparte la autoría de Virgilio, pero reúne otras obras frente a ENEIDA Liberada. La Odisea (edición coleccionista) (Inolvidables), de Homero, ofrece otro clásico antiguo con autor distinto.",
+      "texto": "ENEIDA Liberada comparte con La Eneyda de Publio Virgilio Maron el propósito de ofrecer la épica de Virgilio en castellano. La Eneyda de Publio Virgilio Maron utiliza la traducción en verso de Gregorio Hernández de Velasco. ENEIDA Liberada recurre a la versión inglesa de Dick Caldwell como intermediaria y añade ilustraciones de Calpurnio y Miguel B. Nuñez.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "otros_papeles",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387896331",
-        "isbn-9789361905452",
-        "isbn-9788427255982"
+        "isbn-9781021226372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c13f682b82f04a30",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6c0368e8a9231a52",
+  "origen": "copilot-web"
 }

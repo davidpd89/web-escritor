@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer relatos de Natsume Soseki en castellano y prefiere una edición breve de 118 páginas; Los recovecos del corazón: Y otros relatos: 214 (CENTELLAS) reúne textos cortos y se termina en una sentada. No encaja si buscas una novela larga del mismo autor o una lectura para público infantil.",
+      "texto": "Interesa a lectores de Natsume Soseki en relato corto, con historias sencillas de vida cotidiana en 118 páginas. Sentimientos, relaciones personales y gestos comunes se vuelven poesía con mirada sutil y elegante. El volumen invita a rincones íntimos del corazón humano.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 118 páginas que lo hacen ligero para llevar y subrayar. La edición de Olañeta Ediciones en tapa blanda facilita la lectura seguida y el guardado en estanterías con poco fondo.",
+      "modulo": "encaje_documentado",
+      "texto": "Pequeños acontecimientos ordinarios cargan sensibilidad y profundidad sin grandes tramas. Relaciones personales y sentimientos se extraen de gestos comunes convertidos en piezas literarias. Lo íntimo del corazón se explora relato a relato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Sanshiro (N.Ed.) (Los Aerolitos) y Soy un gato, ambos de Natsume Soseki, por lo que mantiene la misma firma en el catálogo. Se diferencia porque Los recovecos del corazón: Y otros relatos: 214 (CENTELLAS) es una colección de relatos de 118 páginas, mientras los otros dos son novelas más extensas del mismo autor.",
+      "texto": "Noticias de Londres envía a un profesor japonés a Londres al arrancar el siglo xx para ampliar formación. Sanshiro retrata juventud y modernidad en el Japón de albores del siglo xx. Aquí Soseki condensa lo cotidiano en relatos cortos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387641511",
-        "isbn-9791399290844"
+        "isbn-9788410404298",
+        "isbn-9791387641511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51ba3d80e94429f6",
+  "encargo": 2,
+  "fuente_hash": "0867473898278bba",
   "origen": "meta-web"
 }

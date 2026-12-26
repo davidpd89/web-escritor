@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sara y Clara, dos hermanas en una isla, protagonizan un cuento infantil de 40 páginas sobre discusiones y reconciliación. Babidi-bú lo incluye en desarrollo y cuestiones personales y sociales.",
+      "texto": "De 6 a 9 años, resulta adecuado para lectores iniciales que se reconocen en disputas entre hermanos y en la reparación tras un enfado. Ana Pérez Salvatierra sitúa el conflicto en una isla partida en dos tras una carrera y un bizcocho.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon",
-        "editorial"
+        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Tras discutir por competir y por bizcocho, Sara queda separada de Clara por una grieta en su isla. La narración avanza hacia pedir perdón, bajar el orgullo y restablecer la convivencia.",
+      "texto": "Funciona como apoyo para conversar en casa o en aula sobre celos, turnos y disculpas a partir de las escenas de Sara y Clara. Las ilustraciones de Adriana Camargo ayudan a detenerse en la grieta que separa ambos lados de la isla.",
       "evidencias": [
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Lucas y la puerta escondida: 0 (Triceratops) también introduce un elemento mágico, una puerta a un bosque con Junior. En Las hermanas de la Isla mágica: 0 (WOOOBOOKS) la magia divide la isla tras el enfado entre hermanas.",
+      "modulo": "edad_y_formato",
+      "texto": "Cubre de 6 a 9 años en tapa dura de 40 páginas y 21 × 27 cm, con un planteamiento breve para una o dos sesiones. Es un álbum corto pensado para primeras lecturas autónomas o guiadas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Lucas y la puerta escondida en el umbral fantástico ligado al juego, pero aquí el motor no es un hallazgo exterior sino una pelea doméstica. A diferencia de El jardín de los balones perdidos, ancla la fantasía en la reconciliación familiar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388150449"
+        "isbn-9791388150449",
+        "isbn-9788414072738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d18bcdeac9e53d8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a031390e037f7f33",
+  "origen": "gemini-web"
 }

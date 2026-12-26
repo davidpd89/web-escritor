@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ehrengard interesa a lectores adultos de novelas cortas donde el romance se mezcla con las intrigas de una corte europea imaginaria. La protagonista debe desenvolverse entre obligaciones personales y maniobras sociales y políticas. El relato, publicado póstumamente en 1962, examina el amor, la lealtad y las convenciones cortesanas.",
+      "texto": "A partir de 14 años, quienes busquen prosa clásica con intriga cortesana tienen aquí una novela corta. Karen Blixen firma este relato póstumo traducido por Javier Marías Franco en 120 páginas. Edita Nórdica Libros.",
       "evidencias": [
         "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada a partir de 14 años por sus maniobras palaciegas, ambigüedades morales y tono irónico. No exige un recorrido largo para entrar en su juego de apariencias y deber. Publica Nórdica Libros en tapa blanda.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La elegancia de una corte ficticia sirve de tablero para medir lealtad, amor y cálculo social. El conflicto nace de situar a Ehrengard en el centro de intrigas refinadas. Reúne 120 páginas.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Años de vida y Ehrengard comparten conflictos relacionados con el amor, la lealtad y las obligaciones personales. Marta Borraz sitúa las relaciones familiares en el contexto de la Guerra Civil, mientras Ehrengard transcurre en una corte europea ficticia. La diferencia principal está entre las consecuencias familiares de una guerra y las maniobras sociales de un entorno aristocrático.",
+      "texto": "A diferencia de Años de vida, prescinde del drama familiar de posguerra para instalarse en una intriga cortesana estilizada. Con El martirio de san Sebastián comparte gusto por la prosa de época y el deseo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416461837"
+        "isbn-9788416461837",
+        "isbn-9791399248128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "446f3b4bc988f6df",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "acaf9e14f146c8ad",
+  "origen": "gemini-web"
 }

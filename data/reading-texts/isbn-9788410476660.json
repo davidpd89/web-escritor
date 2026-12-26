@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Teatro y de Arte y diseño que buscan un texto breve en castellano de Ernesto Is. No encaja con quien quiere novela larga o ensayo académico extenso, pues consta de 144 páginas en tapa blanda.",
+      "texto": "Para lectores de teatro que cruzan cine western y memoria democrática. Ernesto Is parte de rodaje de Sergio Leone en 1966 en San Pedro de Arlanza, Santo Domingo de Silos, Covarrubias y Carazo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cementerio icónico construido por ejército franquista sobre país de fosas comunes crea ironía oscura. Asociación Cultural Sad Hill lo reconstruyó, mientras cunetas guardan desaparecidos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 144 páginas de la edición de Pepitas de calabaza se manejan bien en sala y en ensayo. En Kindle, el mismo texto de 144 páginas cabe en el móvil para consulta rápida fuera de casa.",
+      "modulo": "lecturas_afines",
+      "texto": "La piedra oscura. Ushuaia. En mitad de tanto fuego reúne teatro de Alberto Conejero ligado a Cannes. La fiera, el rayo y la piedra vuelve a Calderón; Río rojo une Clint Eastwood y fosas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498164244",
+        "isbn-9788437650098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbb64b87aabc33fe",
+  "encargo": 2,
+  "fuente_hash": "4f8611ddec15292d",
   "origen": "meta-web"
 }

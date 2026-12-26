@@ -4,46 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sexta facción 1 - La sexta facción (Veronica Roth) se dirige a lectores juveniles interesados en la ciencia ficción con elementos románticos. Sus 608 páginas la sitúan entre las lecturas extensas, por lo que encaja menos con quienes buscan novelas cortas. Tampoco responde a la búsqueda de un romance exclusivamente realista, ya que combina ese género con la ciencia ficción.",
+      "texto": "Primer volumen de dos para lectores juveniles que quieren volver a las cinco facciones con una decisión distinta de Beatrice Prior. Dejar Abnegación por Osadía la pone en el punto de mira de una rebelión clandestina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La Ceremonia de Elección marcada por la tragedia y un chico de nombre numérico con secretos peligrosos marcan el tono. La edad recomendada es a partir de 14 años, con 608 páginas de distopía juvenil.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cinco facciones, cinco futuros y una elección arriesgada que rompe familia y planes sostienen la premisa. El conflicto crece hacia rebelión clandestina y secretos compartidos con ese chico conocido por un número.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La sexta facción 1 - La sexta facción (Veronica Roth) puede elegirse en tapa blanda o Kindle. La edición impresa de Molino tiene 608 páginas y permite conservar el volumen físico en la estantería o prestarlo. Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro de papel, una diferencia práctica en una obra de esta extensión.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Molino con traducción de Pilar Ramírez Tello y Manuel de los Reyes García Campos. También existe en tapa dura, Kindle y audiolibro, así que esta es la opción blanda de 608 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "edicion",
-        "formatos_disponibles"
+        "traduccion",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sexta facción 1 - La sexta facción (Veronica Roth) comparte autora y orientación juvenil de ciencia ficción con Divergente 1 - Divergente (edición especial con cantos pintados) (Veronica Roth). La diferencia editorial está en los formatos: La sexta facción 1 - La sexta facción (Veronica Roth) tiene 608 páginas y se ofrece en tapa blanda y Kindle, mientras que la edición citada de Divergente se presenta en tapa dura con cantos pintados. Ambos títulos se identifican como el n.º 1 de sus respectivas series.",
+      "texto": "Divergente 3 - Leal cierra el arco conocido con la elección que puede transformarte como lema. La sexta facción 1 reabre en cambio el punto de partida de Beatrice y anuncia una saga nueva de dos volúmenes.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791388147999",
-        "isbn-9788427257757",
-        "isbn-9791388147920"
+        "isbn-9791388147951",
+        "isbn-9791388147999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f327c66210087c9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f8aeaa9052df49ea",
+  "origen": "meta-web"
 }

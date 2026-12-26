@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, Grid protagoniza Overgeared nº 01: 1 (Manhwa), de Planeta Cómic, como jugador de bajo nivel en «Satisfy». Shin Yeong-u pasa de una vida desafortunada a herrero con un título legendario poco común.",
+      "texto": "Lectores juveniles de manhwa de progresión tienen aquí el arranque de Overgeared. Grid, jugador flojo en Satisfy, obtiene el título Heredero de Pagma y pasa a forjar armas únicas para buscar fama y fortuna.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
         "sinopsis_editorial",
-        "titulo",
-        "editorial"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de los 12 años. Hay combates, rivales y desafíos constantes dentro de Satisfy, además de la presión de una reputación que empieza a causar problemas en el juego.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Fantasía épica, MMORPG y progresión se combinan cuando Shin Yeong-u obtiene el título «Heredero de Pagma» y se vuelve herrero capaz de forjar armas únicas. Rivales, alianzas inesperadas y secretos ocultos mueven su ascenso dentro de Satisfy.",
+      "texto": "Satisfy funciona como mundo de realidad virtual donde un objeto cambia el estatus de Grid. La lectura combina forja, equipamiento poderoso, alianzas inesperadas y secretos que crecen con su influencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Solo leveling 01 novela: 1 comparte numeración inicial y mundo de juego con Overgeared nº 01: 1 (Manhwa), pero se presenta como novela. Aquí Grid progresa como herrero en Satisfy tras hallar un objeto legendario, en formato manhwa de 288 páginas.",
+      "texto": "Solo leveling 01 novela también parte de un jugador débil que recibe una oportunidad misteriosa, pero allí es novela y cazador. Overgeared es manhwa y pone el avance en la herrería de Grid dentro de Satisfy.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467958881"
@@ -34,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d9a5efedc005015",
+  "encargo": 2,
+  "fuente_hash": "c166b661e466779d",
   "origen": "meta-web"
 }

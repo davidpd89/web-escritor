@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y narrativa contemporánea que buscan una obra en castellano de 336 páginas. Es de Adolfo García Ortega y está editada por Galaxia Gutenberg. No encaja con quien busque poesía o ensayo breve.",
+      "texto": "Humberto, Fernando y Jorge cruzando a Biarritz el 24 de marzo de 1973 interesa a quien lee novela sobre hechos reales sin resolver. Fueron confundidos con miembros de ETA, secuestrados y asesinados, y sus cuerpos nunca aparecieron.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y Kindle, con 336 páginas en castellano. La tapa dura resiste mejor la relectura y el préstamo; el Kindle permite llevarla en el móvil y ajustar letra. Ambas opciones están listadas.",
+      "modulo": "encaje_documentado",
+      "texto": "La verosimilitud manda: se reconstruyen vidas truncadas y verdugos en el sur de Francia bajo la sombra del franquismo. El relato busca una posible verdad sobre aquella noche en una discoteca y el destino de los tres jóvenes.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La belleza de lo literario: 35 comparte autoría con este título, Adolfo García Ortega, pero es un texto de ensayo, mientras que Una tumba en el aire (Narrativa) es narrativa. Frente a Los falsarios (IMPEDIMENTA), también de Adolfo García Ortega, cambia la propuesta narrativa manteniendo la misma autoría.",
+      "texto": "Lobo también parte de una muerte con identidad en enigma, pero en una estación de metro de Madrid en los años ochenta y con la policía tras un bibliófilo o falsificador. Los falsarios se aleja a la Luna imaginada antes de que el hombre la pisara, sin Biarritz, sin 1973 y sin los tres jóvenes desaparecidos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387753825",
         "isbn-9791387641764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ceef650a3ed74fac",
+  "encargo": 2,
+  "fuente_hash": "f8838e9d8ab9e393",
   "origen": "meta-web"
 }

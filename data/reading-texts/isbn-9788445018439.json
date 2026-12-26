@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Guerra de los Rohirrim funciona como álbum oficial de la película, según anuncia su propio título, dentro de la Biblioteca Tolkien. Minotauro lo publicó el 2024-11-13 con 94 páginas, un tamaño de álbum breve frente a los volúmenes narrativos de Tolkien. Quien busca imágenes y material de esa película tiene ahí su objeto, distinto de leer un relato.",
+      "texto": "Encaja con seguidores de El Señor de los Anillos que quieren guía ilustrada de la película precuela. Personajes, criaturas y lugares se presentan 183 años antes de la trilogía original.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "94 páginas en tapa blanda componen el álbum que Minotauro sacó el 2024-11-13 en castellano. La Guerra de los Rohirrim se presenta así como álbum oficial, sin una edición en tapa dura recogida al lado. Su extensión breve lo separa de los tomos de cientos de páginas de la Biblioteca Tolkien.",
+      "modulo": "esta_edicion",
+      "texto": "Álbum oficial ilustrado con imágenes de la película, en 94 páginas en tapa blanda, funciona como introducción visual. Escenarios conocidos y nuevos se revisitan junto a héroes, villanos y criaturas.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Casa de Helm, venganza de Wulf por su padre, resistencia en Cuernavilla y liderazgo de Héra ordenan el álbum. El enfoque es presentar destino de Rohan y enemigo dunlendino antes del abismo de Helm.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El peso visual lo acerca a un cuaderno de bocetos de la misma biblioteca, pero este álbum se centra en Rohirrim. La comparación directa es con El Hobbit Cuaderno de bocetos (Biblioteca J. R. R. Tolkien)",
+      "texto": "Pinturas y dibujos de J. R .R. Tolkien compendia arte del profesor, no imágenes de película. La Guerra de los Rohirrim guía por Helm, Héra, Wulf y Cuernavilla con ilustración cinematográfica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445008997"
+        "isbn-9788445016060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c119093a451a7972",
+  "encargo": 2,
+  "fuente_hash": "b32f194594122634",
   "origen": "meta-web"
 }

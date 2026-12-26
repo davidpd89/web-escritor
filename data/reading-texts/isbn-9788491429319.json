@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Superpegote: nace Un Superheroe! (Calcetín), de Andrés Guerrero, pertenece al cómic infantil de temática fantástica. El título presenta el nacimiento de un superhéroe llamado Superpegote, dentro de una obra publicada en la colección Calcetín y orientada al público infantil.",
+      "texto": "Para niños lectores a partir de 10 años, Andrés Guerrero convierte a Lolo en Superpegote con zapatillas verdes. Fan de cómics y experto en líos, halla guarida secreta bajo el pozo de su jardín.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 120 páginas ilustradas por Martín Rodríguez en tapa blanda encaja de 9 a 12 años. Corre más, salta más y lanza pegotes inmovilizadores, sin salvarse de mates, ridículo ni Vera.",
+      "evidencias": [
+        "numero_paginas",
+        "otros_papeles",
+        "formatos_disponibles",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Superpegote: nace Un Superheroe! (Calcetín) se publica en tapa blanda, con 120 páginas en castellano. Algar Editorial presenta esta edición de Andrés Guerrero dentro de Calcetín, identificada con el ISBN 9788491429319.",
+      "modulo": "lecturas_afines",
+      "texto": "Enola y los animales extraordinarios nº 01 ofrece cómic de aventuras y fantasía para todos los públicos. Superpegote narra en cambio poder pegajoso y zapatillas verdes, frente a Bruma 2 y grimorio de la bruja Naia.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491749172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "967fe68e88a34650",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d421e6018e629b9b",
+  "origen": "meta-web"
 }

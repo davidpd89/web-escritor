@@ -4,52 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Johann Wolfgang von Goethe, Mary Shelley, Edgar Allan Poe, Emily Brontë, Charles Dickens y Bram Stoker figuran entre los autores. Público juvenil que lee cuentos góticos de terror encuentra una antología ilustrada de 187 páginas.",
+      "texto": "Desde los 14 años, Cuentos góticos interesa a lectores que quieren conocer el terror clásico mediante relatos, poemas e ilustraciones históricas. La selección incluye textos de Mary Shelley, Edgar Allan Poe y Bram Stoker. Frances Hardinge contextualiza la evolución del género entre finales del siglo XVIII y comienzos del XX.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 14 años, Cuentos góticos reúne historias y poemas centrados en el miedo, la locura y los fenómenos sobrenaturales. Obras como El cuervo y El invitado de Drácula introducen amenazas, muerte y ambientes perturbadores. La antología está orientada a lectores juveniles capaces de afrontar el tono sombrío característico del terror clásico.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Álbumes ilustrados enmarca estos cuentos góticos de varios autores, clasificados en Terror, Juvenil y Relatos. Jane Austin, Washington Irving, Gustavo Adolfo Bécquer y Guy de Maupassant amplían la nómina.",
+      "texto": "El recorrido de Cuentos góticos permite observar cómo evolucionaron los motivos del horror literario durante más de un siglo. La antología combina narraciones sobrenaturales y poesía de autores como Goethe, Bécquer y Christina Rossetti. Las obras exploran maldiciones, apariciones y perturbaciones psicológicas desde distintas tradiciones del género.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos góticos (Álbumes ilustrados) queda registrado solo en tapa dura de Editorial Luis Vives, con 187 páginas e ISBN 9788414073575. Johann Wolfgang von Goethe, Mary Shelley, Edgar Allan Poe, Emily Brontë, Charles Dickens y Bram Stoker figuran entre sus autores sin alternativa Kindle consignada. Terror, Juvenil y Relatos son las clasificaciones, con fecha editorial 2026-10-15. Audiolibro tampoco aparece entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "autores",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de terror concentra la autoría en Edgar Allan Poe, frente a la antología de Johann Wolfgang von Goethe a Bram Stoker. La máscara de la muerte roja y otros cuentos góticos también es solo de Edgar Allan Poe.",
+      "texto": "La máscara de la muerte roja y otros cuentos góticos y Cuentos góticos comparten relatos de terror vinculados a Edgar Allan Poe. La primera concentra su selección en ese autor, mientras la segunda amplía el recorrido a Mary Shelley, Charles Dickens y Bram Stoker. La antología incorpora además poemas e ilustraciones procedentes de publicaciones históricas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083927",
         "isbn-9788491057659"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a5ed570fc0674a5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "17978bd153233d14",
+  "origen": "copilot-web"
 }

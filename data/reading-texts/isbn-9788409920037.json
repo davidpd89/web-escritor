@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kilyan Kil aparece entre paréntesis en La presa (Kilyan Kil), de Josu Puente Molledo, incluida en misterio. Sus 370 páginas en castellano la sitúan como novela extensa de Misterio y thriller.",
+      "texto": "Lectores de thriller policíaco que siguen a Kilyan Kil en su segundo caso. Cinco años después de la condena de Frank Patterson, un asesinato repite el patrón del estrangulador de Willow Rock.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "370 páginas en castellano y tapa blanda, con alternativa en Kindle, forman la oferta de Josu Puente Molledo desde el 2026-11-19. La presa (Kilyan Kil) no consta en audiolibro ni tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Kilyan investiga a una mujer asesinada como las víctimas de Frank Patterson, condenado a muerte cinco años antes. En paralelo, Rebecka Pennino busca al culpable de apuñalar a una chica mientras sus padres estaban de viaje.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caso: El novato también parte de un cadáver y de un inspector en serie, con una universitaria hallada en Cartagena. Dama Blanca se presenta desde su autora de thriller, sin el crimen imitador que mueve este caso.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388273025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0039b20ec37ceb97",
+  "fuente_hash": "5a5186cd8f42e772",
   "origen": "meta-web"
 }

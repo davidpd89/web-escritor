@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La narrativa breve clásica de Franz Kafka constituye el centro de La Metamorfosis. Y otros relatos. El volumen de Editorial Edaf reúne 160 páginas para quienes buscan conocer al autor a través de sus relatos.",
+      "texto": "Tres relatos breves sirven a lectores que quieren lo kafkiano sin afrontar El proceso o El castillo. Gregorio Samsa despierta insecto, La condena despliega la culpa y La muralla china deja impotencia ante el Tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Insecto en la cama, culpa trágica y angustia ante Destino y Muerte forman el trío. Cada relato condensa obsesiones y fantasmas del autor en pocas páginas intensas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La metamorfosis y otros cuentos: Ediciones icónicas comparte la obra central y la estructura de recopilación de La Metamorfosis. Y otros relatos. Ambas publicaciones permiten acercarse a la narrativa breve de Franz Kafka, aunque la primera pertenece a Ediciones icónicas y la segunda corresponde a Editorial Edaf.",
+      "texto": "La metamorfosis y otros cuentos: Ediciones icónicas sustituye La muralla china por El fogonero. La Metamorfosis. Y otros relatos conserva en cambio el relato de la muralla y su angustia ante el Tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491058168"
@@ -29,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04aaebcf05ad4e12",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "71ce5e6c0b9e802c",
+  "origen": "meta-web"
 }

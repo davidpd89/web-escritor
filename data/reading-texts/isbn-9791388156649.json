@@ -1,34 +1,38 @@
 {
   "id": "isbn-9791388156649",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lobos y leviatanes, firmado por Santiago Pitarch, apunta a lectores interesados en reflexiones filosóficas de extensión media. Con 210 páginas publicadas por Maledictio el 2026-10-20, encaja con quien busca un volumen breve dentro de la tradición del ensayo.",
+      "texto": "Lectores de filosofía política revisan la pregunta de Albert Einstein a Sigmund Freud en 1932 sobre librar a la humanidad de la guerra. Santiago Pitarch cuestiona la pulsión agresiva y la sombra de Hobbes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lobos y leviatanes figura en el catálogo con una única opción, Tapa blanda, identificada por el ISBN 9791388156649. Maledictio publica esta edición en castellano con 210 páginas y fecha editorial del 2026-10-20, sin variantes de tapa dura, e-book o audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Orígenes de violencia y cooperación humanas se examinan desde la historia contra el animal violento bajo la civilización. Instituciones e ideologías levantadas sobre esa premisa quedan en entredicho.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "isbn13",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Ilíada o el poema de la fuerza reúne ensayos de Simone Weil sobre política basada en la fuerza. Entre la violencia y la ley pregunta si la conciencia vence a la violencia, frente a lobos que quizá nunca fuimos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908772",
+        "isbn-9791399203035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b508547ac969f16",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "877bd814337eb68c",
+  "origen": "meta-web"
 }

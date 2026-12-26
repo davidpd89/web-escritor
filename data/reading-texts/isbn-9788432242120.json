@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mala costumbre (Biblioteca Breve), de Alana S. Portero, encaja con lectores adultos interesados en la narrativa contemporánea en castellano. No encaja con quien busque un libro infantil, una guía práctica o una novela de género con trama policial.",
+      "texto": "La mala costumbre interesa a lectores de narrativa social en primera persona sobre identidad de género y exclusión. Alana S. Portero sitúa la infancia de su protagonista en el barrio madrileño de San Blas durante los años ochenta. Su recorrido hacia el centro de Madrid en los noventa muestra la violencia sufrida y el apoyo encontrado entre otras mujeres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La voz en primera persona de La mala costumbre permite seguir el conflicto entre la identidad de una niña y las expectativas sociales sobre su cuerpo. El relato atraviesa un entorno obrero marcado por la heroína y espacios nocturnos de Madrid. La protagonista encuentra referencias personales entre mujeres que la ayudan a afrontar el rechazo y comprenderse.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, Kindle y audiolibro, con 256 páginas en la edición de Seix Barral. La tapa blanda sirve para la lectura en papel, el Kindle para llevarla en el móvil y el audiolibro para escucharla en desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cosamala, también de Alana S. Portero, esta novela se inscribe en la narrativa contemporánea, mientras Cosamala se presenta como una novela gótica y lorquiana sobre un crimen real de la guerra civil convertido en historia de brujas. Comparten autora, pero difieren en tema, época y tono.",
+      "texto": "La habitación de las ahogadas y La mala costumbre exploran la identidad femenina desde formas literarias diferentes. El poemario utiliza referencias a Safo, Ofelia y Gorgona para construir una memoria simbólica. La novela desarrolla una experiencia individual situada en el Madrid de los años ochenta y noventa, con mayor presencia de conflictos sociales concretos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251436"
+        "isbn-9788433929457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eebb46d47604b558",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "14abf2006e87a3e0",
+  "origen": "copilot-web"
 }

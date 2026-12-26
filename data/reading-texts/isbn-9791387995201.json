@@ -4,42 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Bastien Vives y buscan una entrega breve de Luna de miel. El secrreto de coatlicue. No encaja con quien espera una novela solo en texto o una lectura larga, porque tiene 48 páginas.",
+      "texto": "La continuación de Luna de miel atraerá a lectores de aventuras gráficas con situaciones disparatadas. Quentin y Sophie ven frustradas sus vacaciones centroamericanas por un aterrizaje inesperado que los conduce hasta escenarios relacionados con divinidades aztecas, traficantes y templos perdidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Luna de miel. El secrreto de coatlicue solo consta en tapa dura de Diabolo Ediciones, así que la lectura es en papel y no en móvil. Sus 48 páginas forman un cómic breve que la cubierta rígida protege al guardarlo junto a otros títulos de Bastien Vives, prestarlo o entregarlo como regalo. Quien prefiera leer en pantalla tendrá que asumir ese formato físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Un contratiempo meteorológico desencadena una sucesión de peligros en plena selva tropical. La convivencia matrimonial aporta el componente humorístico a una aventura donde las amenazas mitológicas, las inundaciones y los problemas digestivos alteran cualquier expectativa de descanso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Luna de miel. Muerte entre viñetas ( Libro 03 de 03), también de Bastien Vives, porque ambos títulos comparten Luna de miel. Frente a Amistad estrecha (Sin coleccion), del mismo autor, este se distingue por llevar Luna de miel en el título.",
+      "texto": "Luna de miel. Muerte entre viñetas continúa el recorrido narrativo de la misma serie y constituye su desenlace. Este episodio anterior propone una aventura matrimonial en América Central, con peligros naturales y referencias mitológicas que forman parte de las peripecias de Quentin y Sophie.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387995409",
-        "isbn-9788493793364"
+        "isbn-9791387995409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75ddf802a217bdc7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "301f6176790cd988",
+  "origen": "chatgpt-web"
 }

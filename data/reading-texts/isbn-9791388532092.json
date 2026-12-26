@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia ficción breve es la propuesta de Cóndor, obra de Alejandro González Serrano publicada el 2026-11-18 por Editorial Autografía. Con 108 páginas, se dirige a lectores que prefieren desarrollos contenidos dentro del género especulativo.",
+      "texto": "Atrae a lectores de ciencia ficción clásica interesados en expediciones breves y hostiles. Alejandro González Serrano sitúa en 1970 la llegada de la nave Cóndor a Hieróforos-11, donde la bióloga Bliuma Polozhi investiga la desaparición de cuatro tripulantes. Sus 108 páginas sostienen el pulso sin rodeos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda identifica la edición en castellano de Cóndor, de 108 páginas. Editorial Autografía lo registra bajo el ISBN 9791388532092 sin alternativas digitales ni de tapa dura en el catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un relato de supervivencia en el que una calma aparente se quiebra tras la primera tormenta. El conflicto enfrenta a la investigadora con un entorno que borra a su equipo sin dejar rastro. La acción se concentra en 108 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La estación deshabitada comparte el recelo ante mundos colonizados que ocultan lo que habita en ellos. Cambia la urgencia del desastre inmediato por una presencia prolongada en el asentamiento. Con Al despertar, rompe el cascarón contrasta la tensión solitaria de Hieróforos-11.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781989196342",
+        "isbn-9791370093488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfef045c424418a6",
+  "encargo": 2,
+  "fuente_hash": "9d90a9ef29ef892a",
   "origen": "gemini-web"
 }

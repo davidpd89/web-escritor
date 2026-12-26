@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectoras y lectores de misterio e intriga histórica encuentran en este pack de Jacqueline Winspear una recopilación extensa de 1072 páginas. La ficha editorial sitúa la obra dentro del misterio, agrupada en un único volumen.",
+      "texto": "Amantes de misterio histórico cozy descubrirán a Maisie Dobbs, psicóloga y detective en Londres de 1929. Abre oficina como investigadora privada entre primeras mujeres psicólogas y detectives de época, en pack de 1072 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hija desaparecida de hombre adinerado, amiga muerta sospechosamente, asesinato atribuido a campesina y soldado perdido en Gran Guerra se cruzan. Métodos empáticos e intuitivos distinguen investigación de Maisie frente a Scotland Yard.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maeva Ediciones presenta este título únicamente en tapa blanda, con una extensión de 1072 páginas en castellano. El formato físico reúne el contenido completo del pack en un solo tomo.",
+      "modulo": "lecturas_afines",
+      "texto": "Luna roja sigue a reportera en Madrid de años cincuenta. Pack Una detective con intuición se queda en Londres 1929, Maisie psicóloga, Gran Guerra y casos simultáneos con Scotland Yard.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387652104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35ba7e99576099df",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b79cd2dbf0eadbf9",
+  "origen": "meta-web"
 }

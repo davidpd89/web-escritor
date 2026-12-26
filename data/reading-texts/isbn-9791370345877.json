@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragones ocupan el centro de Susaeta - Dragones (En busca de...), incluido en infantil por Susaeta Ediciones. En busca de... anuncia una búsqueda como eje del título. Su publicación editorial es del 9 de septiembre de 2026 y está en castellano.",
+      "texto": "Dragones propone desde los 6 años una exploración de la naturaleza planteada como búsqueda de criaturas fantásticas. Interesa a niños que disfrutan observando rastros de animales, fósiles y entornos poco conocidos. El recorrido incluye árboles, costas rocosas y cuevas, donde las señales de vida se relacionan con la posibilidad de encontrar algo extraordinario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa blanda forman la edición de Susaeta - Dragones (En busca de...). Susaeta Ediciones la publica en castellano con ISBN 9791370345877. No constan tapa dura, Kindle ni audiolibro en los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 6 años y el libro contiene 72 páginas. Su formato de 16 × 23,5 cm reúne una propuesta de exploración que relaciona la búsqueda de dragones con rastros en árboles, fósiles costeros y animales de cuevas. La extensión permite desarrollar varios escenarios naturales dentro de un mismo recorrido.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "editorial",
-        "isbn13",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Busca dinosaurios (Mezcla y encuentra) también gira en torno a buscar, pero con dinosaurios frente a los dragones de Susaeta - Dragones (En busca de...). Susaeta - Dinosaurios (Busca, encuentra y escucha) añade escucha a la búsqueda de dinosaurios.",
+      "texto": "Susaeta - 20.000 leguas de juegos submarinos comparte con Dragones la exploración de entornos naturales mediante una búsqueda. El primero sitúa acertijos y pruebas visuales en el fondo del océano; Dragones propone observar señales de vida, fósiles y cuevas mientras se persiguen indicios de criaturas fantásticas. El espacio utiliza otra ambientación de exploración, centrada en el entorno espacial.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370340841",
-        "isbn-9791370342364"
+        "isbn-9791370346225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "821d33a680b1c2e9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b2c50cad260ab651",
+  "origen": "copilot-web"
 }

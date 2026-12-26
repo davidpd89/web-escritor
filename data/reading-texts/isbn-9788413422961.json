@@ -4,27 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en la ciencia ficción y las aventuras. Quien busque una novela sin viñetas o una lectura infantil breve encontrará aquí un formato distinto.",
+      "texto": "El comienzo de The High Republic interesa a lectores que desean explorar una etapa anterior a la saga del Imperio. La aventura sigue a una aprendiz jedi cuya formación queda condicionada por una decisión que enfrenta sus aspiraciones personales con la protección de otras vidas.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, adecuada para conservar el tomo y releerlo. Sus 136 páginas se manejan como un volumen único de cómic.",
+      "modulo": "encaje_documentado",
+      "texto": "La expansión territorial de la República coincide con la preparación del Faro Starlight y la aparición de nuevas amenazas. Keeve Trennis debe elegir entre culminar su formación como jedi o intervenir para proteger a personas en peligro, mientras surgen dudas sobre la fiabilidad de sus aliados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Star Wars. The High Republic nº 02: 2 (Star Wars: Cómics Tomo Marvel) por compartir autor, Cavan Scott, y serie. Se diferencia porque el título lo identifica como el n.º 01 frente al n.º 02 del otro tomo.",
+      "texto": "Star Wars. The High Republic nº 02 prolonga la etapa galáctica presentada en este primer volumen. La lectura inicial establece el contexto de expansión de la República, introduce sus amenazas y sitúa la formación de Keeve Trennis entre los conflictos centrales de la aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788411121354",
@@ -34,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "feda49e0f24c6f04",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5abfd22b10cab2e0",
+  "origen": "chatgpt-web"
 }

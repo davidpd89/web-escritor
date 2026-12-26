@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue cómic y novela gráfica shôjo de romance y ya conoce a Mika Satonaka en Pink & Habanero 2 (Shôjo). No encaja con quien busca prosa sin imágenes o ensayo, porque la edición de Distrito Manga es en tapa blanda con 176 páginas de manga.",
+      "texto": "14 años y segundo tomo shôjo para quien ya conoce el secreto laboral de Kei Kurose. Mugi sabe que por las tardes agasaja clientas en una cafetería de caballeros y Kei vigila su silencio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pink & Habanero 2 (Shôjo) se ofrece en Tapa blanda, con 176 páginas, pensado para leer viñeta a viñeta y conservar en estantería. Ese formato respeta el dibujo de Distrito Manga. Al aparecer solo Tapa blanda entre los formatos disponibles, no hay opción en Kindle o audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "14 años encaja con romance escolar, un mensaje amenazante y un chico deslenguado que se enfurece. El trabajo en cafetería de caballeros es el secreto delicado que sostiene el enredo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kei trata bien a Mugi y no le quita el ojo de encima, hasta que alguien le escribe que no se acerque a Kurose. La amenaza convierte el tira y afloja en defensa posesiva y cómica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 2 y enlaza directo con Pink & Habanero 1 (Shôjo), de Mika Satonaka, que aporta el arranque de la misma serie con la misma autoría. Frente a Pink & Habanero 3 (Shôjo), de Mika Satonaka continúa el mismo romance shôjo pero este tomo mantiene 176 páginas y la numeración intermedia.",
+      "texto": "Pink & Habanero 1 presenta a Mugi sin experiencia amorosa al empezar bachillerato. Honey lemon soda 1 abre otro shôjo de enamoramiento; aquí el motor es un secreto laboral ya descubierto.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387962180",
-        "isbn-9791387962562"
+        "isbn-9791387962203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc822c1d758e78a6",
+  "encargo": 2,
+  "fuente_hash": "ce97632fb3e6be68",
   "origen": "meta-web"
 }

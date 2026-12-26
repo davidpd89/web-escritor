@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la combinación de fantasía y romance dentro de una historia repartida en varios libros. El título lo identifica como el n.º 2 de la Bilogía Insomnes, una característica que encaja menos con quienes buscan comenzar una historia independiente.",
+      "texto": "El cierre de la bilogía Insomnes está destinado a lectores juveniles que ya conocen la relación entre Elver, Lucian y Artair. La aparición de nuevas divinidades y la proximidad de una guerra amplían el conflicto sentimental de los protagonistas hasta convertir sus lealtades en una cuestión decisiva.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 304 páginas en castellano para quienes prefieren conservar físicamente los volúmenes de la bilogía. El formato Kindle permite continuar la lectura desde un dispositivo compatible, ajustar el tamaño de letra y transportar el libro sin añadir peso al equipaje.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 12 años. La ambientación oscura, la amenaza de una guerra y la atracción obsesiva de Elver hacia Lucian introducen situaciones de intensidad emocional que pueden resultar delicadas para lectores sensibles a las relaciones conflictivas y los escenarios amenazantes.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La convivencia de Lucian y Artair dentro de un único cuerpo convierte el triángulo sentimental en un conflicto de identidades y deseos enfrentados. La hostilidad de las nuevas divinidades y la posibilidad de una traición obligan a Elver a reconsiderar sus alianzas personales ante una guerra inminente.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es con Los insomnes: Bilogía Insomnes 1 (Fantasía), también de Jen Williams, por compartir autoría, género y bilogía. Los títulos identifican el orden de lectura: aquel figura como el n.º 1 y Los empíreos: Bilogía Insomnes 2 (Fantasía) como el n.º 2.",
+      "texto": "Los insomnes constituye el punto de partida del triángulo amoroso que continúa en Los empíreos. Como segunda y última entrega, esta novela desarrolla las consecuencias de los vínculos entre sus protagonistas y desplaza el conflicto hacia la amenaza divina, la guerra y la elección de alianzas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419831484"
@@ -36,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac3defa075d64690",
+  "encargo": 2,
+  "fuente_hash": "f66297a748c59ed6",
   "origen": "chatgpt-web"
 }

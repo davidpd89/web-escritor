@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adolfo Bioy Casares reúne aquí La otra aventura y otros escritos, en la colección Contemporánea | Narrativa de Penguin Bolsillo. Quien busca crítica literaria y textos breves de un mismo autor, más que una sola novela, encuentra esa combinación en 376 páginas.",
+      "texto": "La otra aventura y otros escritos interesa a lectores que quieren conocer la faceta ensayística y autobiográfica de Adolfo Bioy Casares. El volumen reúne cinco obras publicadas entre 1968 y 1999, desde comentarios sobre La Celestina hasta un diario de viaje por Brasil. También incluye recuerdos de Borges y observaciones satíricas sobre el lenguaje argentino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La otra aventura y otros escritos reúne en un solo volumen de bolsillo cinco obras de no ficción de Adolfo Bioy Casares. La selección abarca textos fechados entre 1968 y 1999 e incluye artículos, un diccionario satírico, memorias y un diario de viaje. Sus 376 páginas permiten consultar materiales de distintas etapas de su trayectoria.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La literatura, la identidad argentina y la observación de las costumbres aparecen en registros diferentes. Bioy Casares examina la originalidad de La Celestina, recuerda su relación con Borges y utiliza el humor para cuestionar ciertos usos del lenguaje. Los textos sobre la pampa y el viaje a Brasil incorporan experiencias personales a esa reflexión cultural.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diario de la Guerra del Cerdo (Contemporánea | Narrativa), también de Adolfo Bioy Casares, este volumen se presenta como varios escritos y no con un único título narrativo. La invención de Morel (Contemporánea | Narrativa) comparte colección y autor, mientras que La otra aventura y otros escritos anuncia desde la portada una lectura por piezas.",
+      "texto": "La invención de Morel y La otra aventura y otros escritos muestran dos facetas de Adolfo Bioy Casares. La primera desarrolla una ficción cuya construcción argumental recibió la atención de Borges; la segunda reúne ensayos, recuerdos y observaciones literarias, incluida una nota sobre su amistad. El contraste permite pasar de la invención narrativa a la reflexión del autor sobre la literatura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466360296",
         "isbn-9788466360272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31ef16a8420c605e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df6de7ab5031eea6",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en diarios y memorias de May Sarton, con una extensión de 352 páginas. No encaja igual con quien busque una novela de ficción o una lectura breve para público infantil.",
+      "texto": "Un diario a los setenta y nueve años conviene a quien lee vejez sin edulcorar, entre hacer la cama y cuidar la salud. Sarton persevera en trabajo, amistades y amor por la naturaleza mientras ordena desayunos y baños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita llevar las 352 páginas y leer en papel con menos peso que una edición rígida. El Kindle conviene para leer en el móvil o guardar el diario junto a otros libros digitales.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La energía escasa se reparte entre rutinas domésticas, alegrías que se desmayan sin agua y lucha por la salud. El enfoque convierte lo cotidiano en exploración de nuevos paisajes en el país de la vejez, sin abandonar el trabajo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Autorretrato: 111 (Narrativas) por compartir autora, May Sarton, y serie Narrativas. Se diferencia de La educación de Harriet Hatfield, también de May Sarton, porque Final de partida: Diario a los setenta y nueve: 108 (Narrativas) se presenta como diario.",
+      "texto": "Autorretrato condensa a Sarton en documental de 1979, poemas y reflexiones desde Maine, más breve que este diario. La educación de Harriet Hatfield imagina empezar de nuevo tras morir Vicky, en ficción y no en registro diario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419168993",
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5a9aad67782cdf4",
+  "encargo": 2,
+  "fuente_hash": "7a33630b5de0d192",
   "origen": "meta-web"
 }

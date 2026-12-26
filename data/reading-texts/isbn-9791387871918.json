@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 4 de la serie de Doctora Kay Scarpetta firmada por Patricia Cornwell. Responde a quienes buscan un título de ficción en castellano vinculado al misterio y al terror desde 2026-03-26.",
+      "texto": "Cuarto título de Kay Scarpetta para lectores que siguen sus primeros casos en orden. Ronnie JoeWaddell va a ser ejecutado y Scarpetta espera inquieta para practicar la autopsia, dudando ya de su culpabilidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato recogido para esta entrega de 384 páginas de Penguin Bolsillo. La ficha lo identifica como Libro de bolsillo · Penguin Bolsillo con ISBN 9791387871918.",
+      "modulo": "encaje_documentado",
+      "texto": "Horas tras la ejecución aparece una adolescente con heridas parecidas a las de la supuesta víctima de Waddell. Un tercer crimen y el sabotaje desde pasillos del poder obligan a Scarpetta a investigar contra corriente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La granja de cuerpos (Doctora Kay Scarpetta 5) (Best Seller | Ficción), de Patricia Cornwell continúa la numeración justo después de este título dentro del mismo catálogo. En cambio, La marca de la sangre (Doctora Kay Scarpetta 22) (Best Seller | Ficción), de Patricia Cornwell se sitúa en el tramo avanzado de la serie.",
+      "texto": "La granja de cuerpos sigue como quinta novela, con una muchacha muerta en Black Mountain. Punto de partida, novena, vuelve a Carrie Grethen; Cruel y extraño se centra en un condenado posiblemente inocente.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388147586",
-        "isbn-9791388147159"
+        "isbn-9791388147678"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae582b56b95d3663",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5167cbc8c638d8a5",
+  "origen": "meta-web"
 }

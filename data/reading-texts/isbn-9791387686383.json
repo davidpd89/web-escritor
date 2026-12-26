@@ -4,48 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a pequeños lectores que disfrutan explorando libros de cartón y participando en lecturas compartidas. Sus 22 páginas encajan mejor con sesiones breves que con la búsqueda de una narración infantil extensa.",
+      "texto": "De 0 a 6 años, pequeños buscarán animalitos camuflados mientras camaleón cuenta 1,2,3 y falla con larga lengua. Saltamontes verde, mariposa amarilla, tortuga y mariquita roja se esconden entre flores.",
       "evidencias": [
-        "categorias",
-        "edicion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro permite plantear una actividad de lectura compartida a partir del desafío que anuncia su título. El adulto puede leer en voz alta y formular preguntas mientras el pequeño sostiene el libro y pasa sus 22 páginas de cartón.",
+      "texto": "Troqueles permiten descubrir buscando colores luminosos y anticipar si camaleón atrapará mariquita, saltamontes u oruga. Juego vuelve a empezar tras cada fallo y aviso de tortuga o mariquita.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura presenta 22 páginas en formato de libro de cartón. Esta construcción facilita el paso de las páginas por manos pequeñas y ofrece mayor resistencia durante las sesiones de lectura repetida.",
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 6 años, 22 páginas en tapa dura ilustradas por Hector Dexet y traducidas por Esther Rubio Muñoz funcionan para señalar colores y buscar camuflados. Camaleón cuenta 1,2,3, falla ante saltamontes verde, mariposa amarilla y mariquita roja, y troqueles sostienen repetición del juego.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con El Papá Noel de los animales (Hector Dexet) y Una piedrecita (Hector Dexet). El primero presenta una temática navideña y el segundo sitúa una pequeña piedra en el centro de su propuesta, frente al desafío de persecución que anuncia el título de este libro.",
+      "texto": "Una piedrecita transforma meteorito en roca volcánica, canto rodado, herramienta y piedra preciosa. ¡A que no nos atrapas! esconde saltamontes, mariposa y mariquita de colores ante lengua de camaleón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387686482",
         "isbn-9791387686406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f8ccd99fbfe618d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2f965f125631250c",
+  "origen": "meta-web"
 }

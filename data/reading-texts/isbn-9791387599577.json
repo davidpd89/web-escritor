@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y de Manuel Chaves Nogales que buscan la historia de Juan Martínez. No encaja con quien prefiera un volumen breve o una edición flexible para llevar a diario.",
+      "texto": "Desde los 12 años, El maestro Juan Martínez que estaba allí interesa a lectores de historia narrada mediante testimonios personales. Manuel Chaves Nogales reconstruye las experiencias del bailaor Juan Martínez y Sole durante la Revolución rusa. La pareja presencia una violencia extrema mientras intenta sobrevivir y escapar del conflicto.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, con 320 páginas, un formato pensado para conservar la edición y releerla en casa. La cubierta rígida protege mejor un volumen de esa extensión en la estantería.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La Revolución rusa aparece en El maestro Juan Martínez que estaba allí mediante asesinatos indiscriminados, canibalismo y situaciones de terror. Aunque la recomendación comienza a los 12 años, el contenido incluye violencia extrema contra civiles. La experiencia de Juan Martínez y Sole permite conocer el conflicto desde la vulnerabilidad de quienes intentan sobrevivir.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La trayectoria de Juan Martínez y Sole comienza con un desplazamiento por Europa antes de la Primera Guerra Mundial. Su llegada a Rusia en 1916 los sitúa ante los acontecimientos revolucionarios. Manuel Chaves Nogales transforma el testimonio que conoció en París en una narración sobre supervivencia, azar y recursos personales frente al caos político.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El maestro Juan Martínez que estaba allí, de Manuel Chaves Nogales, porque comparte título principal y autor. Se diferencia de A sangre y fuego, de Manuel Chaves Nogales, centrado en el enfrentamiento.",
+      "texto": "A sangre y fuego y El maestro Juan Martínez que estaba allí utilizan experiencias humanas para narrar periodos de violencia histórica. El primero reúne relatos relacionados con la Guerra Civil española. El segundo sigue el testimonio de una pareja de artistas que presencia la Revolución rusa, con una estructura centrada en su recorrido y supervivencia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331810",
-        "isbn-9788466390736",
-        "isbn-9781291817645"
+        "isbn-9788466394147",
+        "isbn-9791387752590",
+        "isbn-9788466390736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39234da5a6ff59d1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a4af0ced89051005",
+  "origen": "copilot-web"
 }

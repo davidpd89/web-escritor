@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Zuazo reúne en Diccionario político de inteligencia artificial una consulta breve de 192 páginas publicada por Ediciones Godot. Sirve a lectores que buscan definiciones vinculadas a política y actualidad con una estructura de diccionario.",
+      "texto": "Interesa a lectores desde 15 años que quieren IA más allá de técnica, en 192 páginas en tapa blanda o Kindle. Natalia Zuazo aborda historia, ética, empleo, regulación, extractivismo y soberanía desde Sur Global.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Godot publica este título en tapa blanda de 192 páginas y también en Kindle. La edición impresa en castellano lleva fecha del 2026-11-01, mientras que el formato digital ofrece el mismo texto en archivo electrónico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Agua y energía de centros de datos, carrera militar y alucinaciones algorítmicas desmontan inevitabilidad tecno-optimista. Extractivismo digital se devuelve a política, economía y ciudadanía.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo construir la soberanía digital europea plantea decidir futuro propio o dejarlo a otros. Ciencia, tecnología y política en la era de la posnormalidad pregunta por hechos inciertos y valores en conflicto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410677555",
+        "isbn-9788433951670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af6b906e73e02fd0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "548fb9808a338204",
+  "origen": "meta-web"
 }

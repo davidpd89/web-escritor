@@ -4,48 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes y adultos que disfrutan de las expediciones fantásticas, los mapas misteriosos y las criaturas legendarias. Se aleja de las preferencias de quienes buscan historias realistas o conflictos centrados en las relaciones sentimentales.",
+      "texto": "Interesa a lectores que entran en la Tierra Media por Bilbo Bolsón, hobbit pacífico de la Comarca. Gandalf y trece enanos lo arrastran hacia la Montaña Solitaria y Smaug el Dorado.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Comer bien, pasear y charlar frente a mapa misterioso, tesoro custodiado y habilidad como ladrón marcan el cambio de Bilbo. Su reticencia inicial hace de la aventura un aprendizaje de temeridad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición especial en castellano, con 448 páginas y encuadernación en tapa blanda. Los cantos decorados constituyen su principal elemento distintivo y añaden un acabado ornamental al volumen.",
+      "texto": "Cantos decorados y tapa blanda de Booket, con traducción de Manuel Figueroa y 448 páginas, distinguen esta edición especial. No se anuncian ilustraciones del autor en este volumen.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 448 páginas en un volumen flexible para la lectura habitual. Los cantos decorados aportan un componente ornamental que también puede interesar a quienes buscan una edición física para regalar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El hobbit. Edición ilustrada por el autor (cantos tintados) (Biblioteca J. R. R. Tolkien), esta versión ofrece la misma aventura en tapa blanda con cantos decorados; la otra incorpora ilustraciones del escritor",
+      "texto": "La Comunidad del Anillo. Ilustrado por Alan Lee abre la aventura épica mayor con ilustraciones señaladas. El hobbit es puerta previa, con Bilbo, enanos y dragón, en edición de cantos decorados.",
       "evidencias": [
-        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445017210"
+        "isbn-9788445017319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03d979d02680a29d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "80f985105db46a42",
+  "origen": "meta-web"
 }

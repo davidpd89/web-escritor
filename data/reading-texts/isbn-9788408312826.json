@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles interesados en Dora y en los libros que incorporan sonidos. Dora. Somos un equipo. Libro con 10 sonidos, de Dora, reúne 10 páginas y 10 sonidos; por su extensión y planteamiento, se aleja de los libros de capítulos y de las historias largas.",
+      "texto": "Para niños desde los 3 años, la aventura combina una historia de colaboración con el descubrimiento de sonidos. Dora y Botas necesitan llegar a la Montaña de los Girasoles para entregar un regalo de cumpleaños, mientras los pequeños pueden escuchar la voz de la protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza recorriendo las páginas y activando los 10 sonidos que anuncia el título. Dora. Somos un equipo. Libro con 10 sonidos tiene 10 páginas, de modo que la lectura y la interacción sonora pueden alternarse en un recorrido corto y repetirse después.",
+      "texto": "Los 10 botones permiten incorporar la voz de Dora a la lectura del recorrido que realiza junto a Botas. La actividad puede alternar la narración compartida con momentos de escucha y preguntas sobre cómo ayudar a los protagonistas a completar su misión.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, publicada por Planeta Junior y con 10 páginas. Este soporte físico permite utilizar el libro mientras se interactúa con sus 10 sonidos, tanto en lecturas compartidas como en sesiones individuales.",
+      "modulo": "edad_y_formato",
+      "texto": "El mecanismo sonoro acompaña una historia de 10 páginas encuadernadas en tapa dura. Con una edad recomendada desde los 3 años, el volumen permite dedicar sesiones cortas a escuchar las intervenciones de Dora y seguir los acontecimientos relacionados con la celebración del cumpleaños.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dora. Vamos a explorar. Libro con solapas comparte autoría con este libro y ofrece una actividad interactiva. La diferencia está en la forma de participar: levantar solapas frente a escuchar los 10 sonidos.",
+      "texto": "Dora. Vamos a explorar. Libro con solapas ofrece otra aventura en la que el pequeño participa durante la lectura. Allí la interacción consiste en descubrir sorpresas ocultas, mientras Dora. Somos un equipo. Libro con 10 sonidos incorpora botones que reproducen la voz de la protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408312796"
@@ -45,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16e62dba555477c0",
+  "encargo": 2,
+  "fuente_hash": "2ca0efee849f4b1a",
   "origen": "chatgpt-web"
 }

@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Alexandre Dumas que buscan una novela histórica de extensión media. Sus 404 páginas permiten una lectura seguida sin el compromiso de sus novelas más extensas. No encaja con quien busque un ensayo histórico ni un libro de aventuras juvenil.",
+      "texto": "La aristocracia francesa del siglo XVIII constituye el principal atractivo para lectores de ficción histórica cortesana. Alexandre Dumas sitúa a sus personajes en un entorno donde los peligros, las intrigas y los acontecimientos inesperados condicionan sus experiencias.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 404 páginas se llevan bien para leer en casa o en viaje. En Kindle se lleva entero en el móvil y facilita retomar la lectura en cualquier momento. La elección depende de si se prefiere el ejemplar físico o la portabilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Los conflictos de la corte proporcionan el marco narrativo para explorar las dificultades que afrontan los personajes aristocráticos. La combinación de ambientación histórica y cambios inesperados en la trama orienta la lectura hacia la incertidumbre propia de las intrigas palaciegas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El Conde de Montecristo, de Alexandre Dumas, pero El Horóscopo: Novela Histórica... se presenta como novela histórica de extensión media. El afín ofrece una trama de aventuras mucho más extensa, mientras este mantiene un formato más manejable. Quien quiera a Dumas en formato histórico encontrará aquí la opción más corta.",
+      "texto": "El tulipán negro sitúa sus acontecimientos en la Holanda de 1672, durante una etapa de agitación política y entusiasmo por los tulipanes. El Horóscopo traslada la aventura histórica a la aristocracia francesa del siglo siguiente, con especial atención a los peligros de la corte.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418395574",
-        "isbn-9788417928926"
+        "isbn-9788417951689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3600a8e3f20346e8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3ffa231aee18d3c3",
+  "origen": "chatgpt-web"
 }

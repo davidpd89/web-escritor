@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Immanuel Kant y sus 1022 páginas marcan una lectura adulta de filosofía en letra grande. Muze Publishing la presenta en castellano para quien busca Crítica de la razón pura en una edición extensa y legible.",
+      "texto": "Estudiantes de filosofía y lectores de fundamentos del conocimiento dispuestos a un desafío sostenido. Immanuel Kant pregunta desde 1781 qué hace posible entender y dónde termina la autoridad de la razón. Esta edición en letra grande suma 1022 páginas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Muze Publishing sitúa la obra en filosofía y ensayo, con el entendimiento humano como eje nombrado por Immanuel Kant. Son 1022 páginas en castellano, una extensión que corresponde a un tratado completo y no a una selección breve.",
-      "evidencias": [
-        "editorial",
         "sinopsis_editorial",
         "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Espacio, tiempo y causalidad se examinan como formas y conceptos que la mente aporta a la experiencia. Kant distingue apariencias de cosas en sí mismas y revisa alma, universo y Dios cuando la razón pasa de la experiencia posible. Las antinomias muestran conclusiones opuestas sobre el universo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Tratado de la naturaleza humana: Una exploración profunda de la psicología, las emociones y la comprensión humanas (Edición en letra grande para una lectura fácil), de David Hume, comparte formato en letra grande y asunto del entendimiento. Hacia la paz perpetua: «Hacia la paz perpetua»: el ensayo de Kant sobre la paz, el derecho internacional y la razón. (No ficción) cambia el foco hacia la paz y el derecho internacional.",
+      "texto": "Hacia la paz perpetua comparte autoría con Kant, pero se ocupa de paz, derecho internacional y razón aplicada a la convivencia política. Tratado de la naturaleza humana, de David Hume, pregunta por creencia y sentimientos. Aquí el lector sigue espacio, tiempo, causalidad y límites de conocer.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388115066",
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be7826041dd05697",
+  "encargo": 2,
+  "fuente_hash": "db32f518a56e006b",
   "origen": "meta-web"
 }

@@ -4,34 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares), de W. Scott Poole, relaciona la figura de Lovecraft con el imaginario de Cthulhu. Su clasificación combina ensayo y biografías y memorias, mientras que el título plantea una conexión entre ese universo literario y el presente. Pertenece a la colección libros singulares.",
+      "texto": "A partir de los 16 años, esta biografía interesa a aficionados al terror literario y estudiosos de la cultura popular. Sus 448 páginas examinan la trayectoria de Lovecraft, revisan la participación de las mujeres de su familia en la construcción de su legado e incluyen orientaciones para conocer su producción literaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares) cuenta con 448 páginas en tapa blanda. Aristas Martínez publica esta obra de W. Scott Poole en castellano, con fecha editorial de 2026-09-30. El ejemplar lleva el ISBN 9788419550378.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La repercusión cultural de Lovecraft se estudia a través de ámbitos como la narrativa de Stephen King, los cómics de Alan Moore y el cine de Guillermo del Toro. El enfoque biográfico incorpora una revisión del entorno familiar del escritor y un repertorio de publicaciones inspiradas en su Necronomicón ficticio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escribir contra los hombres. Cartas de H. P. Lovecraft, Vol. I: 4 (Centellas) comparte con La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares) la atención a Lovecraft. La primera obra reúne correspondencia identificada como cartas, mientras que W. Scott Poole plantea una lectura de su influencia mediante la referencia a Cthulhu y al presente. La diferencia está entre el material epistolar y el enfoque ensayístico.",
+      "texto": "Escribir contra los hombres permite aproximarse a Lovecraft mediante su extensa producción epistolar y sus propias palabras. La sombra de Lovecraft adopta una perspectiva biográfica externa que incorpora investigaciones sobre su familia y examina la repercusión posterior de su obra en distintos medios culturales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -41,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "238471666c220a0d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6eca3f726721d94e",
+  "origen": "chatgpt-web"
 }

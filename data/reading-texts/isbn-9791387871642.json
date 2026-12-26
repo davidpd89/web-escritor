@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Juvenil, Aventuras y Ciencia ficción que sigan Los Juegos del Hambre 5 - Amanecer en la cosecha (edición película) (Best Seller | Ficción) de Suzanne Collins. Con 496 páginas, es entrega larga de saga y pide haber seguido la serie. No encaja con quien busque ensayo o poesía breve.",
+      "texto": "Quinto libro para seguidores de Haymitch Abernathy en los Quincuagésimos Juegos del Hambre. Suzanne Collins lo separa de familia y chica para enviarlo al Capitolio con tres tributos del Distrito 12.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, Kindle y Audiolibro. La edición en libro de bolsillo de Penguin Bolsillo con 496 páginas se lleva para lectura seguida en papel. En Kindle se lleva entera en el móvil y en audiolibro se escucha sin pasar páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 16 años, por unos Juegos con doble de tributos por Vasallaje de los Veinticinco. Miedo en los distritos, sueños rotos y un Capitolio que quiere su fracaso sostienen la tensión.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Amiga casi hermana pequeña, chico obsesionado con apuestas y chica estirada acompañan a Haymitch. Luchar pese a que le roban lo amado plantea si queda algo por lo que seguir.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche Los Juegos del Hambre (5 títulos): Contiene: Los Juegos del Hambre | En llamas | Sinsajo | Balada de pájaros cantores y serpientes | Amanecer en la cosecha (Best Seller | Ficción), de Suzanne Collins, este título es solo el quinto volumen con 496 páginas, mientras el estuche reúne las cinco novelas. Con Los Juegos del Hambre 5 - Amanecer en la cosecha (edición especial), de Suzanne Collins, comparte autora y título base, pero una es edición película en libro de bolsillo y la otra es edición especial en tapa dura.",
+      "texto": "Los Juegos del Hambre 4 - Balada de pájaros cantores y serpientes pone la ambición como motor del mentor. Amanecer en la cosecha cambia ambición por pérdida: Haymitch entra con doble de tributos y deseo de luchar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147579",
-        "isbn-9788427257702"
+        "isbn-9791387871635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53ca7390453d88bc",
+  "encargo": 2,
+  "fuente_hash": "72912a58db5bbc76",
   "origen": "meta-web"
 }

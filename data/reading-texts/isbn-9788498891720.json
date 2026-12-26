@@ -1,48 +1,40 @@
 {
   "id": "isbn-9788498891720",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flux Rabiata: 131, de Alberto Moreno Pérez, pertenece a la ciencia ficción y se presenta como una lectura de narrativa especulativa para adultos. Su título incorpora el número 131, que permite identificar esta obra dentro del catálogo de Alamut.",
+      "texto": "Lectores de ciencia ficción de rituales y secretos tienen colonia sin memoria en 192 páginas en tapa dura. Alberto Moreno Pérez contrapone abajo que permanece y arriba donde búsqueda llega a fin.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alamut publica Flux Rabiata: 131 en tapa dura, con una extensión de 192 páginas. La edición en castellano lleva el ISBN 9788498891720 y corresponde al volumen de ciencia ficción de Alberto Moreno Pérez publicado el 24 de septiembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Historia convertida en ritos y ritos en olvido ocultan secretos dentro de secretos para implicados. Último profundista descubre engaño humano para engañar a dioses y momento de despertar.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "autores",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bosa, 3036: Cuentos de ciencia ficción comunitaria comparte con Flux Rabiata: 131 su pertenencia a la ciencia ficción. La primera obra identifica expresamente una estructura de cuentos y un enfoque comunitario, mientras que el libro de Alberto Moreno Pérez se presenta como un volumen de ciencia ficción bajo el título Flux Rabiata: 131.",
+      "texto": "El legado de Ilión se sitúa en momento crucial de guerra de Troya, conflicto bélico reconocible frente a colonia sin memoria ni pasado. El secreto de la diosa y las estrellas oscuras sigue a Martina, abogada tímida ante mundo competitivo y secretos personales, sin ritos ancestrales ni profundista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786289757903"
+        "isbn-9791388391378",
+        "isbn-9791387805951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa2bac5338e966e9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "fad70b3ae5924d3c",
+  "origen": "meta-web"
 }

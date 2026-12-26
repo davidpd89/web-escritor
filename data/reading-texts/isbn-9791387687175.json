@@ -1,45 +1,37 @@
 {
   "id": "isbn-9791387687175",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Florence Nightingale firma Casandra, publicado por Barlin Libros como ensayo en castellano. Su brevedad, 96 páginas, lo deja como lectura concentrada en un solo título y una sola autora. Quien busque a Florence Nightingale fuera de un volumen extenso encuentra aquí esa pieza corta.",
+      "texto": "Quien lee feminismo histórico en textos breves tiene a Florence Nightingale contra la Inglaterra victoriana. En 96 páginas describe a mujeres de clase alta recluidas por familia y convenciones sociales.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "idioma",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Barlin Libros edita Casandra en tapa blanda. La extensión queda en 96 páginas, sin Kindle ni audiolibro registrados.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La pobre Casandra, como se llamaba en cartas y diarios, denuncia una muerte en vida doméstica. Sin voto ni educación libre, el trabajo quedaba para solteras pobres: institutrices, modistas, obreras o sirvientas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dueña de mi amor: Mujeres contra la gran estafa romántica: 794 (Mayor) centra su título en mujeres y estafa romántica. Casandra, de Florence Nightingale, se presenta con un solo nombre propio como título.",
+      "texto": "Literatas reúne a Gertrudis Gómez de Avellaneda, Emilia Pardo Bazán y Rosalía de Castro frente a la Academia. Casandra es una sola voz inglesa de mediados del siglo XIX, centrada en intelecto y relaciones impedidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413520513"
+        "isbn-9791399016130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ca6cd79f4583592",
+  "encargo": 2,
+  "fuente_hash": "0cf2c464b955d5ad",
   "origen": "meta-web"
 }

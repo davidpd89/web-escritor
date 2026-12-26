@@ -1,36 +1,38 @@
 {
   "id": "isbn-9786078688999",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enoc es el nombre que centra estas 212 páginas que Aroha publicó el 2025-08-15 dentro de religión y espiritualidad. Anónimo figura como autor, sin un autor moderno que firme un ensayo sobre el tema. Su ubicación en Historia y ensayo > Religión lo sitúa junto a textos religiosos, no junto a narrativa contemporánea.",
+      "texto": "Interesados en cosmología apócrifa y visiones proféticas seguirán ascensión de Enoc al cielo. Doscientas doce páginas describen jerarquía celestial, ángeles rebeldes y juicio final.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "genero_amazon",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Revelaciones celestiales, ascensión al cielo y encuentros angelicales se ordenan fuera de canon bíblico. Jerarquía celestial, llegada de Mesías, ángeles rebeldes y juicio final conectan espiritualidad con eventos apocalípticos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo reúne textos atribuidos a Santiago, San Pedro, San Juan y San Judas Tadeo, frente al nombre único de Enoc. Curso Superior De Religion plantea un curso de religión, mientras El libro de Enoc se presenta como libro singular de 212 páginas.",
+      "texto": "Los libros de Enoc pregunta por origen humano vinculado a razas cósmicas y juicio divino. Dhammapada ofrece canon budista y ética universal en edición bilingüe, sin ascensión de patriarca ni ángeles rebeldes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021250063",
-        "isbn-9781021293022"
+        "isbn-9788411723695",
+        "isbn-9788491050711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3c70fde11075cf3",
+  "encargo": 2,
+  "fuente_hash": "e56536417e86b834",
   "origen": "meta-web"
 }

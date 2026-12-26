@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viento Tingitano encaja con lectores interesados en la literatura de viajes y las memorias. Su orientación narrativa responde mejor a esos intereses que a la búsqueda de instrucciones turísticas o información práctica para organizar desplazamientos.",
+      "texto": "Lectores de ficción sobre Ceuta leen novela escrita en 2021 por Rufino Sanz Peinado, conocedor de la ciudad. Adelanta hechos que, según su presentación, cuajaron en verano de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 282 páginas que permite marcar pasajes y conservar el ejemplar. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra en dispositivos compatibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo que va a pasar en Ceuta se cuenta como ficción cumplida posteriormente en invasión de verano de 2026. Esa anticipación entre escritura y hecho marca lectura de 282 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viento Tingitano y El viaje, de Eloy Moreno, permiten comparar distintas aproximaciones literarias al viaje. La obra de Rufino SANZ PEINADO se vincula con las memorias y la literatura viajera, mientras que El viaje se presenta como una novela.",
+      "texto": "El imposible retorno mezcla humor, nostalgia y fantasmas en Japón de infancia de Amélie Nothomb. El viaje oculta descripción por silencio; Viento Tingitano anuncia Ceuta y cumplimiento posterior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466685382"
+        "isbn-9788466685382",
+        "isbn-9788433952271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebf01211b50847d8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0631b1fec044ed9f",
+  "origen": "meta-web"
 }

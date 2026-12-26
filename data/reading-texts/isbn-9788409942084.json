@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El velo, de Sadira Oren, pertenece a la ciencia ficción juvenil. Su clasificación combina narrativa juvenil y ciencia ficción, por lo que la lectura se sitúa en ese ámbito narrativo y no en el ensayo filosófico, aunque la editorial también lo relaciona con la filosofía.",
+      "texto": "Ciencia ficción juvenil con dilema metafísico: Sadira Oren enfrenta la convalecencia de Bibiana con la asistencia de la androide Áurea. Conviene a lectores interesados en robótica, cuerpo y espiritualidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El velo se ofrece en tapa blanda y Kindle. La edición impresa de Aida Sos Ramos tiene 316 páginas en castellano y está firmada por Sadira Oren; Kindle constituye la alternativa digital del mismo título.",
+      "modulo": "encaje_documentado",
+      "texto": "Una experiencia tras muerte clínica y un kenoma experimental estrechan un vínculo que diluye el límite entre conciencia y máquina. El conflicto gira en torno a deudas médicas y pertenencia.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "86 -eighty six- Vol. 2 aborda la supervivencia bajo presión bélica, mientras El velo concentra el choque en la intimidad asistencial. El heredero de cenizas abre un cosmos épico ajeno al laboratorio doméstico.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409939855",
+        "isbn-9791399264593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e729bd7688fba27",
-  "origen": "copilot-web"
+  "fuente_hash": "20c3c8d2aba2200b",
+  "origen": "gemini-web"
 }

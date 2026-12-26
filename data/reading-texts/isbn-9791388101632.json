@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga y ciencia ficción que aceptan un volumen extenso de 536 páginas. El título lo identifica como el n.º 04, así que no encaja igual si se busca empezar desde el principio.",
+      "texto": "El cuarto tomo de Patlabor interesa a lectores de manga que disfrutan de investigaciones policiales vinculadas a tecnología robótica. La identificación de un sospechoso y los movimientos internos de Schaft Enterprise sitúan al Griffon en el centro de una disputa por su control.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Patlabor nº 04: 4 (Manga Shonen) está en tapa blanda, el acabado habitual para leer manga abriendo bien las páginas. El matiz importante es el grosor: 536 páginas hacen que no sea un tomo ligero de bolsillo y que se lea mejor apoyado. Quien lo quiera para trayectos cortos debe contar con ese peso; quien lo coleccione en serie encontrará continuidad de formato.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Destinado a lectores desde los 12 años, el argumento incorpora enfrentamientos relacionados con maquinaria robótica y operaciones policiales. Las heridas sufridas por Asuma durante el pilotaje y la persecución de un sospechoso introducen situaciones de peligro físico y tensión.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La identificación de Utsumi a partir de un retrato policial desencadena movimientos contrapuestos dentro de Schaft Enterprise. El conflicto combina la investigación de los agentes, los intereses de la dirección empresarial y las maniobras de Utsumi para conservar el control del Griffon.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Patlabor nº 02: 2 (Manga Shonen), de Masami Yuuki, del mismo autor y la misma serie. Se diferencia por el número que indica cada título dentro de la colección.",
+      "texto": "Patlabor nº 02 presenta un enfrentamiento policial contra el Brocken, desarrollado por Schaft Enterprise. Patlabor nº 04 recupera los conflictos vinculados a esa empresa, pero desplaza la atención hacia la identificación de Utsumi y las operaciones relacionadas con el Griffon.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387919085"
@@ -35,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44b229d0c0f8918a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b0eeecb141cba8fe",
+  "origen": "chatgpt-web"
 }

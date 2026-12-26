@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía y la psicología que busquen un texto breve de Michel Foucault para leer con calma. No encaja con quien busque una guía práctica de salud mental ni una introducción divulgativa extensa.",
+      "texto": "Enfermedad mental y psicología interesa a lectores que estudien los orígenes del pensamiento de Michel Foucault sobre la locura. El texto procede de un trabajo publicado en 1954 y revisado posteriormente tras sus investigaciones históricas. Su lectura permite observar cómo cambió su interpretación de la psicología y de las instituciones que definen la enfermedad mental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar sus 128 páginas en el bolso y subrayar durante la lectura. Esa extensión lo hace manejable para una primera aproximación a Michel Foucault sin cargar con un volumen pesado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre psicología y control social constituye una cuestión central en Enfermedad mental y psicología. Foucault revisa sus primeras ideas después de investigar la historia de la locura y cuestiona las condiciones que hicieron posible estudiar científicamente la enfermedad mental. El enfoque combina reflexión filosófica e historia de los saberes psicológicos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El orden del discurso (Contemporánea), de Michel Foucault, comparte autor y enfoque filosófico, aunque se centra en el discurso y no en la enfermedad mental. Los hermafroditas, de Michel Foucault, también parte del mismo autor, aborda un tema histórico concreto ligado a la sexualidad.",
+      "texto": "El orden del discurso y Enfermedad mental y psicología examinan cómo se establecen los límites del conocimiento legítimo. El primero estudia las restricciones sobre quién puede hablar y qué discursos se aceptan; el segundo aborda la formación histórica de la psicología en relación con la locura. Ambos vinculan saber y poder desde problemas diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490665947",
-        "isbn-9788433951069"
+        "isbn-9788490665947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49b3249bbed10135",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "be1c34487e3ed2f6",
+  "origen": "copilot-web"
 }

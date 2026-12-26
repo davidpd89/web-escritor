@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lazarillo De Tormes protagoniza esta novela de Anónimo sobre sus fortunas y adversidades, en 122 páginas. Quien busca un clásico breve en castellano tiene aquí el relato de su vida, clasificado también entre clásicos.",
+      "texto": "Lázaro, joven astuto en la España del siglo XVI, sigue siendo la puerta a la novela picaresca. Sus desventuras para sobrevivir en un mundo hostil se cuentan con humor mordaz y retrato realista de la sociedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada amo y cada apuro ponen a prueba el ingenio de Lázaro frente a la injusticia cotidiana. La lectura avanza por episodios de supervivencia donde la prosa y la ironía sostienen la crítica social.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Mil Y Un Dias: Cuentos Persas, Indios, Turcos Y Chinos. Ed., Ilustrada... agrupa cuentos de varias procedencias, frente a la vida seguida de Lazarillo De Tormes. Ambos son títulos antiguos de Anónimo, pero uno multiplica historias y el otro mantiene a un mismo protagonista.",
+      "texto": "El Sistema explora duelo, migración, identidad y precariedad con humor agridulce en clave actual. El Lazarillo traslada esa lucha por salir adelante a la España del siglo XVI y a la mirada picaresca de Lázaro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021230836"
+        "isbn-9788418690846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd985a4e9e779d8b",
+  "encargo": 2,
+  "fuente_hash": "86f5689a9db0b9d1",
   "origen": "meta-web"
 }

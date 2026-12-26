@@ -4,51 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patricia Cornwell abre el recorrido de la doctora Kay Scarpetta con Post Mortem (edición limitada · Black Friday) (Doctora Kay Scarpetta 1) (Campaña | Black Friday). El título lo identifica como el n.º 1 de la serie en una entrega de 368 páginas.",
+      "texto": "Primer caso de la doctora Kay Scarpetta para lectores que empiezan la serie por su origen. En Richmond, Virginia, tres mujeres aparecen asesinadas en sus dormitorios y una cuarta víctima activa la llamada nocturna.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El asesino actúa sábados de madrugada y deja pocas pistas, así que Scarpetta recurre a avances científicos desde Medicina Legal. Al mismo tiempo debe defenderse de quienes sabotean su trabajo y su reputación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta tirada de 368 páginas bajo la etiqueta de edición limitada · Black Friday y Campaña | Black Friday. Se presenta como Libro de bolsillo · Penguin Bolsillo en castellano con fecha 2026-10-01.",
+      "texto": "Penguin Bolsillo lo reedita en bolsillo con traducción de María Antonia Menini Pagès y 368 páginas. Fue el primer título de Patricia Cornwell con Kay Scarpetta y recibió el Premio Sherlock en 1999.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "titulo",
         "edicion",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 368 páginas de esta edición de Penguin Bolsillo identificada como Libro de bolsillo · Penguin Bolsillo. No figuran variantes en tapa dura, Kindle ni audiolibro en la ficha.",
-      "evidencias": [
-        "formatos_disponibles",
+        "traduccion",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cruel y extraño (Doctora Kay Scarpetta 4) (Best Seller | Ficción), de Patricia Cornwell, mantiene el mismo caso forense que Post Mortem (edición limitada · Black Friday) (Doctora Kay Scarpetta 1) (Campaña | Black Friday), aunque el título lo identifica como el n.º 4 y no como el inicio. Frente a El libro de los muertos (Doctora Kay Scarpetta 15) (Best Seller | Ficción), de Patricia Cornwell, cambia el tramo de la serie y la campaña editorial.",
+      "texto": "Causa de muerte es séptima entrega y parte de un periodista muerto bajo el agua en Norfolk. El libro de los muertos lleva a Scarpetta a Charleston e Italia; Post Mortem presenta su método en Richmond.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387871918",
-        "isbn-9791388147142"
+        "isbn-9791388147142",
+        "isbn-9791387871925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d5e7bbd5f427caf",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d851170af6a54e8a",
+  "origen": "meta-web"
 }

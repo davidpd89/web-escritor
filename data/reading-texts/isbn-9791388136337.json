@@ -4,30 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack la manga roja reúne en formato pack una obra de cómic y novela gráfica de Varios autores. Ediciones Maeva lo presenta como conjunto, no como número suelto.",
+      "texto": "Para lectores de webtoon coreano que quieren la historia completa en un pack de 3 libros. Deokim, calígrafa prestigiosa en la corte de los reyes de Joseon, busca escribir su propio destino. La libertad es el mayor peligro en esa corte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "768 páginas alcanza Pack la manga roja en tapa blanda. Maeva Ediciones lo publica en ese formato, con la extensión propia de un pack.",
+      "modulo": "encaje_documentado",
+      "texto": "El segundo volumen acerca a la calígrafa al príncipe, pese a su desconfianza, y alimenta sus celos. El tercero la prepara para la ceremonia de ascenso a dama de la corte oficial. Romance y jerarquía palaciega avanzan tomo a tomo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte el terreno manga con Pack la manga roja. La diferencia está en la presentación: número 01 de Disney Manga frente a pack de 768 páginas.",
+      "texto": "As Old as Time nº 01 pregunta qué habría pasado si la madre de Bella hubiera maldecido a la Bestia. La manga roja sitúa el conflicto en la corte de Joseon, entre caligrafía, príncipe y ascenso oficial. Uno reescribe un cuento; el otro sigue una carrera palaciega.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d632e61afff3104",
+  "encargo": 2,
+  "fuente_hash": "716b65ae2c95d158",
   "origen": "meta-web"
 }

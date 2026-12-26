@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El señor del mundo se dirige a lectores de ciencia ficción interesados también en cuestiones religiosas y espirituales. Encaja menos con quienes prefieren obras centradas exclusivamente en la tecnología o buscan un texto religioso ajeno a la ficción.",
+      "texto": "Lectores de distopía católica seguirán a un líder carismático que despierta esperanza de paz universal en una humanidad unida por la técnica. Robert Hugh Benson pone en juego libertad de conciencia y fidelidad de quienes no renuncian a su fe.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 370 páginas en castellano. Esta encuadernación reduce el peso respecto a una edición equivalente en tapa dura y permite repartir una lectura de cierta extensión en distintas sesiones.",
+      "modulo": "encaje_documentado",
+      "texto": "Propaganda, utopía y entusiasmo colectivo empujan a una sociedad que quiere salvarse por sus propias fuerzas. Frente a ella queda una Iglesia reducida a pequeño resto, entre duda, sacrificio y esperanza apocalíptica.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Carlos M. Larroque traduce directamente del inglés al castellano moderno para Editorial Stauros, con nota editorial. Son 370 páginas en tapa blanda de un clásico de anticipación sobre apostasía y resistencia interior.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la relación entre ficción y religión con Jerusalén. Caballo de Troya 1 (Edición especial ilustrada): Con ilustraciones de Raúl Allén (Biblioteca J. J. Benítez). La diferencia editorial reside en que este último incorpora ilustraciones, mientras la edición de Robert Benson se presenta en tapa blanda y comprende 370 páginas.",
+      "texto": "Jerusalén. Caballo de Troya 1, de J. J. Benítez, se ofrece en edición especial ilustrada por Raúl Allén como fenómeno editorial. El señor del mundo imagina el futuro político y religioso: paz universal contra conciencia libre.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408328605"
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ade7c520d96d1202",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e44fea44c9554771",
+  "origen": "meta-web"
 }

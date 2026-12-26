@@ -1,29 +1,35 @@
 {
   "id": "isbn-9788409955060",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aquellas navidades imperfectas encaja con lectores de romance que buscan una lectura vinculada a las fiestas navideñas. Sus 208 páginas ofrecen una extensión contenida para quienes prefieren dedicar parte de las vacaciones a la narrativa sentimental en lugar de comenzar una obra extensa.",
+      "texto": "Clarisa, veterinaria en Londres, vuelve a casa por Navidad y se reencuentra con Jorge. La novela interesa a quien busca nostalgia familiar y segundas oportunidades entre recuerdos de infancia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 208 páginas en castellano, una extensión manejable para llevar durante los desplazamientos navideños. También permite regalar un ejemplar físico de temática vinculada a esas fechas sin recurrir a un formato digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Una caja guardada devuelve a Clarisa a fiestas pasadas y a personas que echa de menos. El conflicto es íntimo: decidir si queda sitio para algo que creía haber dejado atrás.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medidas Desesperadas también usa una cuenta atrás navideña y promesas hechas sin pensar. Aquellas navidades imperfectas se apoya más en reuniones familiares, memoria infantil y el reencuentro con Jorge.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05bae52c2ec28e57",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0c409edca7fd0fae",
+  "origen": "meta-web"
 }

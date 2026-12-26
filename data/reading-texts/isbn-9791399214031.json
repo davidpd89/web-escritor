@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan humor y aventuras en cómic de 48 páginas firmado por René Goscinny y protagonizado por Lucky luke. No encaja con quien espera novela larga o cómic para adultos, porque Lucky luke 1 Jesse James: Jesse James está incluido en cómic y novela gráfica, infantil.",
+      "texto": "De 6 a 12 años, los pequeños lectores interesados en vaqueros y forajidos tienen una aventura protagonizada por Lucky Luke. El enfrentamiento con Jesse James combina situaciones humorísticas con un conflicto colectivo: conseguir que los habitantes de un pueblo dejen de someterse a los delincuentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa dura con 48 páginas. La tapa dura protege mejor el uso infantil y el préstamo, y el número de páginas permite una lectura completa en una sentada.",
+      "modulo": "edad_y_formato",
+      "texto": "La aventura se desarrolla en un álbum de 48 páginas recomendado para edades comprendidas entre los 6 y los 12 años. Cuenta con traducción de Juan Carlos Chandro y combina acción y humor alrededor de las fechorías de una banda de forajidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astérix y los normandos comparte con Jesse James el tratamiento humorístico del miedo. Los normandos desean experimentar una emoción que desconocen, mientras Lucky Luke debe ayudar a una población intimidada por los delincuentes a recuperar su capacidad de resistencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416086276",
+        "isbn-9788469646472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6450d64e418208a4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e7cf1b63da4d8bfa",
+  "origen": "chatgpt-web"
 }

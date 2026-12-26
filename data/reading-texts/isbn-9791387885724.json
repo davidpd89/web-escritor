@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que ya siguen la serie y quieren continuar la historia de Diario de guerra: Saga of Tanya the evil núm. 22, de Carlo Zen. No encaja con quien empiece desde cero, porque el título lo identifica como el n.º 22.",
+      "texto": "Como entrega número 22 de una serie de 24 tomos, requiere conocer la evolución previa de la guerra. Está orientada a seguidores del manga interesados en las discrepancias entre mandos militares y en las operaciones de rescate que protagoniza Degurechaff en territorio desértico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 160 páginas y seguir la colección sin cargar peso. Quien prefiera tapa dura, Kindle o audiolibro no tiene aquí otra opción de formato.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 16 años. El argumento incluye discusiones sobre operaciones ofensivas y una misión de rescate en el desierto que expone a los personajes a situaciones de peligro, dentro de un contexto de enfrentamiento militar.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las diferencias estratégicas dentro del mando imperial sitúan la reorganización de sus efectivos frente a la posibilidad de atacar Albion. Paralelamente, Degurechaff y el general Romel afrontan una operación destinada a recuperar una unidad de reconocimiento que ha quedado atrás en el desierto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diario de Guerra Saga of Tanya the Evil 21, de Carlo Zen, este volumen continúa la misma serie un número después, por lo que conviene leerlos en orden. Frente a Diario de guerra - Saga of Tanya the evil núm. 01 (Segunda edición), de Carlo Zen, la diferencia es el punto de entrada: el primer número abre la historia y este la continúa.",
+      "texto": "Diario de Guerra Saga of Tanya the Evil 21 proporciona el antecedente inmediato de las operaciones en el continente meridional. Tras la retirada republicana y la reorganización de sus supervivientes, el tomo 22 desplaza la atención hacia las discrepancias estratégicas del Imperio y una misión de rescate.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387885304",
         "isbn-9791370520472",
-        "isbn-9788419760098",
-        "isbn-9788417549176"
+        "isbn-9788419549051",
+        "isbn-9788419733603",
+        "isbn-9788419811837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5530724d38f0d3b2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b83482dceca8fe1",
+  "origen": "chatgpt-web"
 }

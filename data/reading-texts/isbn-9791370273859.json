@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recepción del material vegetal es el contenido de la unidad AGA_A_3051_02, firmada por José Luis Sánchez Jiménez. Forma parte del código AGA_C_001_3B, el mismo marco formativo del vivero. Sus 118 páginas acotan el tema a esa recepción del material.",
+      "texto": "Dirigido a alumnado agrícola que recepciona semillas y plantas de cultivos principales. Clasificación, descarga, acondicionamiento, conservación y seguridad con maquinaria forman el núcleo formativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "118 páginas se ofrecen en tapa blanda y en Kindle por IC Editorial para Recepción del material vegetal. La edición es en castellano y pertenece a AGA_C_001_3B. La alternativa queda entre papel blando y lectura digital.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda y Kindle de IC Editorial recogen 118 páginas fechadas el 1 de septiembre de 2026. Objetivos y contenidos se separan en material vegetal, almacenamiento y herramientas con prevención.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo",
-        "idioma"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Sirve para preparar implantación: identificar material, propagarlo, descargarlo y conservarlo hasta siembra. Cierra con mantenimiento de útiles, riesgos de máquinas y normas laborales y ambientales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AGA_A_3053_02. Instalación de infraestructuras básicas de un vivero. AGA_C_001_3B comparte el código AGA_C_001_3B. AGA_A_3051_02. Recepción del material vegetal. AGA_C_001_3B se limita a la recepción del material vegetal.",
+      "texto": "AGA_A_3053_02 trata instalación de infraestructuras básicas de un vivero y protección de cultivos. Este módulo se detiene antes, en recepción, manipulación y almacenamiento del material vegetal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370273347"
@@ -36,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2d1795f285a99a3",
+  "encargo": 2,
+  "fuente_hash": "849bd07755afbf38",
   "origen": "meta-web"
 }

@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias de amor: 1 (Biblioteca clásica siglo XXI) encaja con lectores interesados en estudiar el amor desde el pensamiento filosófico y psicológico. Se dirige a quienes buscan una lectura de reflexión antes que una historia romántica de ficción.",
+      "texto": "Interesa a lectores de ensayo que cruzan psicoanálisis, literatura y teología para pensar el amor. Julia Kristeva va del Eros platónico y el Cantar de los Cantares a Don Juan y el Stabat Mater en 352 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite abordar sus 352 páginas mediante sesiones de lectura repartidas. El formato físico facilita el subrayado, las anotaciones y la recuperación de pasajes para posteriores consultas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) comparte autora y temática amorosa, con un enfoque expresamente vinculado al psicoanálisis y la fe. Elogio de la renuncia: Un ensayo sobre lo que dejamos ir para vivir ofrece otra aproximación ensayística a la experiencia emocional, centrada en la renuncia.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Deseo, pasión y heridas afectivas se analizan a través del lenguaje amoroso y su papel en la identidad occidental. La palabra amorosa aparece como vínculo con los demás y como protección frente al vacío emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al comienzo era el amor cruza psicoanálisis y fe en un texto breve sobre vínculo y promesa. Historias de amor amplía el recorrido a mitos y textos de varias épocas, con Don Juan y el Stabat Mater como estaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425454462",
-        "isbn-9788410358409"
+        "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d750068017735fe",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "992cf3686f0c1ab4",
+  "origen": "meta-web"
 }

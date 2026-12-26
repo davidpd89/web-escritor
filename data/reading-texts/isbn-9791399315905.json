@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conceptos cotidianos de gestión pública estructuran Gestión pública para todos: Conceptos para el día a día, de Hugo Gabriel Amarillo Cordero. Publicado por Ediciones 1968 en octubre de 2026, reúne nociones vinculadas a la economía y el poder estatal.",
+      "texto": "Estudiantes, servidores públicos y ciudadanos sin base técnica pueden entrar aquí en cómo funciona el Estado. Catorce capítulos explican decisiones, recursos y servicios con lenguaje sencillo y ejemplos cercanos a la vida diaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones 1968 ofrece Gestión pública para todos: Conceptos para el día a día en tapa blanda, con 97 páginas, y también en Kindle. La edición impresa fija el recorrido de 97 páginas en castellano, mientras que Kindle aporta la versión digital del mismo título.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Organización estatal, planeamiento, presupuesto, inversión, contrataciones y evaluación de resultados se tratan como piezas de un mismo sistema. El enfoque conecta cada concepto con la calidad de los servicios que reciben los ciudadanos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La evaluación de las políticas públicas se centra en juzgar efectos y no intenciones. Este manual es más amplio y previo: presenta primero Estado, políticas, presupuesto y contrataciones antes de llegar a evaluar resultados.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387666279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a43fad77783be0a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4cb63c7fef42dfd1",
+  "origen": "meta-web"
 }

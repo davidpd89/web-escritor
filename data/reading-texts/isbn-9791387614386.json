@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con el título Juego de canastas #1, La jugada de Bea (Juego de canastas #1) de Andrea Rovira y Bea Gregores apunta a lectores infantiles que buscan una historia vinculada al baloncesto. Sus 160 páginas en castellano sitúan la propuesta dentro de la franja infantil que marca Editorial Flamboyant.",
+      "texto": "A partir de 8 años, esta primera entrega de Juego de canastas interesa a niños aficionados al baloncesto y las aventuras escolares. Los problemas de Bea para completar su equipo introducen una historia sobre la colaboración entre amigos y la ayuda inesperada dentro de la familia.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego gira en torno a la lectura seguida de la edición de 160 páginas firmada por Andrea Rovira y Bea Gregores. Al ser un volumen impreso en tapa blanda publicado el 2026-10-15, funciona como lectura compartida o autónoma sin piezas sueltas añadidas en la ficha.",
+      "texto": "La historia puede leerse de manera autónoma o servir como punto de partida para conversaciones sobre el deporte colectivo. La lesión de una integrante del equipo plantea una situación que permite imaginar alternativas, discutir cómo repartir responsabilidades y valorar la incorporación de nuevos compañeros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única presentación registrada para La jugada de Bea (Juego de canastas #1) en este catálogo. Reúne 160 páginas bajo el sello de Editorial Flamboyant, S.l. con fecha de publicación del 2026-10-15.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 160 páginas, acompañadas por el trabajo gráfico de Beatriz Gregores, ofrecen una narración de extensión mayor que la de un álbum infantil breve. La recomendación desde los 8 años permite plantear una lectura autónoma por sesiones, siguiendo las dificultades de Bea para reunir a sus jugadores.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de los balones de piedra y La jugada de Bea utilizan los equipos deportivos para desarrollar aventuras infantiles vinculadas al compañerismo. El primero pertenece a una colección de fútbol protagonizada por un equipo monstruoso, mientras Bea afronta dificultades escolares y familiares para formar un conjunto de baloncesto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410252745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df37a8846bd5442e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "53db9ec1f0d7b567",
+  "origen": "chatgpt-web"
 }

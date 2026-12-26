@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Articulado en 96 páginas de viñetas en mayúscula, Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney) figura en Infantil y juvenil > Edad sin indicar > Cómic y novela gráfica. Cliper Plus lo publicó en tapa dura el 28 de mayo de 2026 vinculado a Toy Story 5.",
+      "texto": "Primeros lectores desde los 7 años leen en cómic cuatro historias inéditas de Toy Story en mayúscula. Woody, Buzz y sus amigos combinan acción, humor y trabajo en equipo en episodios breves.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 96 páginas se dividen en historias breves con texto e imagen, un apoyo para comprender sin perderse. La letra MAYÚSCULA y los personajes conocidos refuerzan la autonomía de lectores de 7 años.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la colección Aprendo con Disney y el recurso de letra mayúscula con Aprendo a leer con cómics Disney - Ice Age: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), pero traslada la acción a Toy Story 5. Frente a Toy Story 5. La novela gráfica, mantiene la viñeta adaptada a la iniciación lectora en mayúsculas.",
+      "texto": "Spider-Man. Equipos titánicos reúne seis aventuras para lectores de 6 a 7 años que empiezan solos. Este volumen sube a 96 páginas y cambia supervillanos por humor y equipo entre Woody y Buzz.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788419487889",
-        "isbn-9791387902285"
+        "isbn-9788410362550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2bd4ed6d9585345",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4211cf585bf2bee5",
+  "origen": "meta-web"
 }

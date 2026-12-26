@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laura Thalassa continúa Hechizada con el Libro Dos, según el título, en 528 páginas de fantasía y romance. Quien empiece sin el anterior o evite el romance en la fantasía no encaja igual.",
+      "texto": "Seguidores de Hechizada que esperen el segundo libro retomarán a Selene Bowers tras el baile de Samhain. Memnón la acusa de asesinato, la encierra en una celda y la coacciona a un pacto matrimonial irrompible.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Embrujada: Hechizada Libro Dos (Romantasy) suma 528 páginas en tapa dura de Tubolsillo, un formato que se conserva mejor junto al resto de la serie. Es el único formato disponible, así que ese grosor se lee sobre todo en casa, apoyado en mesa o sillón. Para regalar o coleccionar la serie, la tapa dura da más presencia que un volumen flexible.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuando Selene recupera la memoria, Memnón se horroriza de sus actos y le ofrece control total sobre su voluntad. El vínculo se romperá si ella se enamora, mientras enemigos acechan el Aquelarre del Beleño Negro.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Endemoniada, de Laura Thalassa, continúa la misma serie Hechizada tras Embrujada: Hechizada Libro Dos (Romantasy). La comparación es de continuidad, no solo de tono fantástico y romántico.",
+      "texto": "Endemoniada es la tercera y última parte, ya con juramento y demonios. Embrujada se detiene en la celda de Samhain, la memoria recuperada y un vínculo de control que depende de no enamorarse.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388108303"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4be780f5b5a5d540",
+  "encargo": 2,
+  "fuente_hash": "e8301b5747c9c788",
   "origen": "meta-web"
 }

@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los cómics de espionaje y aventura con dibujo clásico. Quien busque una novela extensa o un cómic infantil encontrará otra cosa en Pack - agente secreto x-9, de Al Williamson y Archie Goodwin.",
+      "texto": "La etapa de X-9 realizada por Archie Goodwin y Al Williamson interesa a lectores del cómic clásico de espionaje. El volumen recupera el trabajo que ambos desarrollaron a finales de los años sesenta, cuando la influencia de James Bond marcaba las historias de agentes secretos. Sus 320 páginas permiten acercarse a una colaboración creativa situada en ese contexto cultural.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 320 páginas y se presta a la lectura en casa y a la relectura. El tamaño del volumen invita a hojearlo con calma en lugar de llevarlo de un lado a otro.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Black candy (Comics autores españoles), de Alejandro Cruz Santana y Antonio Sachs, porque ambos se leen como cómic. El primero es Pack - agente secreto x-9, firmado por Al Williamson y Archie Goodwin, mientras el segundo reúne a otros autores y otro título.",
+      "modulo": "encaje_documentado",
+      "texto": "X-9 representa una forma de narración gráfica vinculada al auge del espionaje popular de finales de los sesenta. La colaboración de Goodwin y Williamson se desarrolló bajo la influencia cultural de James Bond, referente de las aventuras de agentes secretos de aquella época. El interés del volumen reside en recuperar esa etapa creativa y observar su relación con las convenciones del género.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca marvel 148. El invencible iron man 12 también recupera cómics de una etapa concreta y permite leer material asociado a Archie Goodwin, aunque se centra en las aventuras de un superhéroe. Batman: Cronología vol. 8 comparte el interés por reunir historias de personajes establecidos. Pack - agente secreto x-9 se distingue por su contexto de espionaje y la colaboración de Goodwin con Al Williamson.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419949332"
+        "isbn-9791370584146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfa48ada3073a185",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "52238e653cd3d0aa",
+  "origen": "copilot-web"
 }

@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee cómic y novela gráfica de misterio y aventuras, con Enrique Carlos Martín como autor. El título lo identifica como el n.º 3 y el caso es el pastel infinito, en 128 páginas. Conviene conocer los anteriores y no es para quien busque solo texto.",
+      "texto": "De 7 a 9 años, para niños lectores de Los Cazatesoros en su tercera entrega. Chicha y Tifón buscan con la capitana Barbayaya y Remo el Pastel Infinito, un dulce mágico que nunca se acaba.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Montena de Cazatesoros 3 - El pastel infinito tiene 128 páginas de Enrique Carlos Martín que se hojean bien en papel para seguir las viñetas de cómic y novela gráfica de misterio y aventuras. En Kindle se lee en pantalla, mejor si es grande, y se lleva sin cargar el ejemplar en la mochila. Para público infantil que comparte la lectura y vuelve atrás en las imágenes, el papel resulta más manejable que el móvil.",
+      "modulo": "como_se_utiliza",
+      "texto": "Para avanzar hay que seguir el mapa y decidir el orden correcto de los capítulos. Incluye pasatiempos, retos y un glosario, y la misión exige enfrentarse a los trikingos, construir una barca y cruzar enormes cuevas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 128 páginas ilustradas y edad de 7 a 9 años, el formato dinámico reparte historia, juegos y desafíos. Está en tapa blanda y Kindle, aunque el mapa y los retos se siguen mejor manipulando el libro.",
+      "evidencias": [
         "numero_paginas",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cazatesoros 1 - El cromo de oro, de Enrique Carlos Martín, y con Cazatesoros 2 - El patinete alado, de Enrique Carlos Martín, por ser la misma serie. Aquí el caso es el pastel infinito.",
+      "texto": "Cazatesoros 1 - El cromo de oro empieza la serie con el tesoro más buscado de los mares. Esta tercera misión cambia el botín por el Pastel Infinito en Isla Ballena, mientras Brigada Felina 1 se presenta como primer cómic para primeros lectores.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387809126",
-        "isbn-9791387809133"
+        "isbn-9788448873226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e38a18d7f715b3b6",
+  "encargo": 2,
+  "fuente_hash": "ede7007afdcbc01d",
   "origen": "meta-web"
 }

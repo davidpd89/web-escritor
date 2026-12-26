@@ -1,40 +1,19 @@
 {
   "id": "isbn-9788417350987",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno arte abstracto, de Varios autores, se relaciona con el interés por la abstracción artística dentro del ocio. Boncahier lo incluye entre sus cuadernos de temática artística, y su título utiliza el concepto general de arte abstracto como elemento diferenciador.",
+      "texto": "Las páginas en blanco dejan el uso abierto: agenda diaria, apuntes, diario o cuaderno de bocetos. El arte abstracto aporta el envoltorio para quien prefiere decidir sobre la marcha qué anota y no seguir una plantilla cerrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 144 páginas de Cuaderno arte abstracto se presentan en una edición de tapa blanda publicada por Boncahier. El cuaderno está en castellano, figura bajo la autoría de Varios autores y lleva fecha 2026-10-01. Es la presentación impresa correspondiente a este título de ocio y aficiones.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuaderno surrealismo y Cuaderno arte abstracto comparten la presentación como cuadernos de temática artística dentro de la oferta de Boncahier. La diferencia está en el alcance del concepto anunciado: Cuaderno surrealismo remite a un movimiento artístico específico, mientras que Cuaderno arte abstracto utiliza una denominación más amplia.",
+      "texto": "Cuaderno surrealismo comparte el formato de agenda artística para escribir o dibujar. Cambia la corriente que inspira el diseño, del surrealismo a la abstracción, y aquí se subraya más la libertad de las páginas en blanco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -44,6 +23,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a6180a41340befa",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d25f60962a68c738",
+  "origen": "meta-web"
 }

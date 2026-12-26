@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isabel Gómez-Acebo sitúa Los recuerdos de Mary Ward: 47 (Litteraria) en el catálogo de Ediciones Mensajero con 256 páginas. Atrae a lectores interesados en la memoria de Mary Ward dentro de la colección Litteraria.",
+      "texto": "La lucha por la autonomía de las mujeres religiosas interesará a aficionados a la narrativa histórica de temática cristiana. Mary Ward reconstruye su trayectoria desde 1645 y recuerda los obstáculos que afrontó para establecer una comunidad femenina independiente de la clausura.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Mensajero edita este volumen en tapa blanda con 256 páginas y fecha del 2026-11-01. La ficha recoge únicamente esa encuadernación en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La vocación de Mary Ward entra en conflicto tanto con la persecución del catolicismo en Inglaterra como con las limitaciones eclesiásticas impuestas a las mujeres. Sus desplazamientos por el continente y su regreso clandestino articulan una historia de resistencia religiosa e independencia personal.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Doña Gracia: La mujer que le recordó el camino a su pueblo comparte el trasfondo de persecución motivada por las creencias religiosas. Allí el conflicto se sitúa durante la Inquisición y las conversiones forzadas, mientras Los recuerdos de Mary Ward aborda la resistencia católica en la Inglaterra protestante.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789659335961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d7eb2d9212093e5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1897ad741c49a6e8",
+  "origen": "chatgpt-web"
 }

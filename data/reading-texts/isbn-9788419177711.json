@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hisoka returns! 2 se dirige al público juvenil aficionado al cómic de fantasía y a la lectura de obras organizadas en volúmenes numerados. Encaja menos con quienes buscan una novela convencional en prosa o prefieren comenzar por el volumen identificado con el número inicial.",
+      "texto": "Segundo tomo para quien ya vio a Hisoka morir como héroe y renacer como estudiante. Continúa en cuerpo ajeno, rodeado de secretos, con alguien que lo necesita y peligro cerca.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 178 páginas en tapa blanda permiten leer la narración gráfica en soporte físico y detenerse en los detalles de las viñetas. La encuadernación resulta manejable para la lectura fuera de casa y para guardar el volumen en una colección de cómics.",
+      "modulo": "encaje_documentado",
+      "texto": "La vida no pedida sigue siendo el motor: aprender a ser estudiante mientras el regreso muestra su motivo. Humor, acción y giros sostienen una continuación de 178 páginas, no un inicio independiente.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hisoka returns! 1 comparte con Hisoka returns! 2 la autoría de Ken Yagami y el nombre principal de la obra. Los títulos distinguen el n.º 1 del n.º 2, una referencia que permite al lector ordenar los ejemplares y localizar el volumen anterior.",
+      "texto": "Damn Them All viene del dibujante de Walking Dead y se mueve en terror adulto. Hisoka returns! mantiene reencarnación juvenil, instituto y comedia de acción frente a ese tono oscuro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419177704"
+        "isbn-9788411615556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de7a94735032cce9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b25d6f9d34596c4c",
+  "origen": "meta-web"
 }

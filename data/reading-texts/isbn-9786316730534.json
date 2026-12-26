@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "350 páginas forman el Tomo II de historias de animalitos para pequeños lectores, firmado por Rubin Editorial. Meteorito lo incluye en infantil y lo publica en castellano el 10 de diciembre de 2026. Es la segunda entrega nombrada de la serie.",
+      "texto": "De 6 a 12 años, conviene a quienes ya terminaron el primer volumen o prefieren cuentos sueltos con animales como eje. Rubin Editorial cierra aquí el conjunto de 136 relatos concebido para acercar el respeto por los seres vivos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo",
         "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se aprovecha como lectura de sobremesa o banco de textos en clase, eligiendo relatos según el escenario —jardín, mar o fantasía—. La estructura fragmentaria facilita saltar entre historias sin orden rígido.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Abarca de 6 a 12 años en 350 páginas de tapa blanda, 680 g y 19.99 × 19.99 cm, disponible desde el 10 de diciembre de 2026 junto a Kindle. Es un tomo voluminoso para uso prolongado.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historias de animalitos para pequeños lectores - Tomo I precede a este volumen de Rubin Editorial en la misma serie. La diferencia visible es el orden y la extensión, con 350 páginas en este Tomo II. Meteorito mantiene ambos dentro de infantil en castellano.",
+      "texto": "Dialoga directamente con Historias de animalitos para pequeños lectores - Tomo I en tono, extensión y enfoque de antología. A diferencia de El miedo también juega, deja a un lado los recelos de la infancia para centrarse en la compañía.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786316730510"
+        "isbn-9786316730510",
+        "isbn-9786316730657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b5c22be55fc6490",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "331e7a8e00e4040c",
+  "origen": "gemini-web"
 }

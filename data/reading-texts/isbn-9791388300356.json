@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "576 páginas de Ignacio Méndez-Trelles Díaz en Editorial Masonica.es forman este Atlas Masónico Universal: Una cartografía histórica y simbólica: 4 (LIBROS PRÁCTICOS). Amazon lo coloca en Historia y ensayo, dentro de Sociedad y cultura y de Sociología.",
+      "texto": "El lector recomendado estudia masonería y quiere un volumen de consulta amplio. Ignacio Méndez-Trelles Díaz reúne en 576 páginas historia, expansión, corrientes rituales, símbolos, instituciones y vida de las logias con imágenes y documentos.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "titulo",
-        "genero_amazon",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre ritos, sistemas de grados, formas de organización y tradiciones no siempre conocidas fuera de cada ámbito. Examina fundamentos comunes de la Orden y particularidades de sus tradiciones con cuadros y referencias.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enciclopedia de los ritos masónicos: Historia, estructura y simbolismo de 162 sistemas rituales: 4 (LIBROS PRÁCTICOS), del mismo Ignacio Méndez-Trelles Díaz, se centra en ritos, grados y tradiciones ceremoniales de más de tres siglos. Tres golpes distintos: Traducción anotada de la séptima edición londinense: 3 (TEXTOS HISTÓRICOS Y CLÁSICOS) es en cambio un documento de Londres de 1760, no un atlas de 576 páginas.",
+      "texto": "Enciclopedia de los ritos masónicos se concentra en historia, estructura y simbolismo de 162 sistemas rituales. Atlas Masónico Universal amplía el mapa a expansión, instituciones, símbolos y vida masónica en un solo volumen.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388300387",
-        "isbn-9791388300400"
+        "isbn-9791388300387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b10e6d0fd89a62d0",
+  "encargo": 2,
+  "fuente_hash": "d5ecebd30ba519e2",
   "origen": "meta-web"
 }

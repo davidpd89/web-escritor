@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio asociado al verano de Tom Harvey corresponde a una lectura de intriga vinculada a la investigación privada. Su planteamiento temático interesa a quienes buscan novelas criminales de Mikel Santiago dentro de esa vertiente del género.",
+      "texto": "Lectores de quién-lo-hizo mediterráneo siguen al narrador hasta Tremonte tras la caída de Bob desde su balcón. Bob le había llamado minutos antes, y la duda entre accidente y empujón pone en marcha las preguntas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un lugar bañado por luz mediterránea reúne personajes estrafalarios, carismáticos y sospechosos. Todos pueden ser culpables hasta que se desvele la verdad, con ritmo de thriller y una mansión como centro del enigma.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La campaña Verano distingue esta edición especial limitada publicada por Penguin Bolsillo el 4 de junio de 2026. El volumen reúne 504 páginas en una presentación de bolsillo con cubierta flexible.",
+      "texto": "Penguin Bolsillo lo ofrece en bolsillo con 504 páginas, en tapa blanda y audiolibro. La presentación lo vincula al autor de la trilogía de Illumbe, aunque esta historia se aparta a Tremonte y al Mediterráneo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
         "edicion",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las madres (Inspectora Elena Blanco 4) (edición especial limitada Verano) (Campaña | Ahora por menos) comparte con esta novela el interés por la investigación criminal. La diferencia está en el enfoque: la obra de Carmen Mola pertenece a una serie identificada con una inspectora, mientras que la de Mikel Santiago se sitúa en la vertiente de los investigadores privados.",
+      "texto": "Entre los muertos cierra Illumbe con Nerea Arruti, mansión ante el Cantábrico y el Cuervo. El mentiroso inicia esa trilogía; Tom Harvey se mueve en cambio entre sospechosos mediterráneos y una caída dudosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466382687"
+        "isbn-9788410381544",
+        "isbn-9791387871079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e8f4da905cfe6d3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2dc202bbb8f5693e",
+  "origen": "meta-web"
 }

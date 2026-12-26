@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 208 páginas dentro de la ficción literaria y la fantasía de Disney, Pesadilla antes de Navidad. El diario de Sally encaja con lectores infantiles que prefieren una extensión media frente al cuento breve. La edición de Libros Disney salió el 2026-09-30 bajo el sello de Disney.",
+      "texto": "Niños desde los 8 años exploradores de Tierras Remotas tienen aquí el diario de Sally. Prepara visitas a la ciudad de Halloween y otras ciudades de vacaciones con guía de brebajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 8 años, 208 páginas en tapa dura dan un diario extenso para consultar antes de viajar. Sally, creadora de pociones, incluye brebajes y consejos sobre monstruos amigos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Pesadilla antes de Navidad. Cine en casa: Cuento y proyector, Pesadilla antes de Navidad. El diario de Sally amplía el espacio hasta 208 páginas sin depender de proyector. Con Gravity Falls. Diario 3 (Disney. Gravity Falls) comparte el formato de diario en el catálogo de Disney, aunque se centra en Sally.",
+      "texto": "Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo resume a Jack descubriendo la Navidad. El diario de Sally amplía el mundo a Tierras Remotas, pociones y ciudades de vacaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417529468",
-        "isbn-9791387526986"
+        "isbn-9791387901806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7a2057e4682a81c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "13e11f4cb211a5a0",
+  "origen": "meta-web"
 }

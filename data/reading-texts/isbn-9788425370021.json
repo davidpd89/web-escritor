@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan una aproximación poética a la espiritualidad y al crecimiento personal. Su propuesta se distingue de la narrativa centrada en una trama de acción y de los manuales prácticos de desarrollo personal.",
+      "texto": "Para quien busca una fábula espiritual ilustrada para leer por temas, no una novela seguida. Almustafá reparte veintiséis lecciones sobre amor, trabajo, belleza, libertad, dolor, razón y muerte en 128 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La incorporación de ilustraciones distingue esta edición de la obra de Khalil Gibran. Grijalbo presenta el texto en castellano, con encuadernación rígida y una extensión de 128 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "formato_edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne el contenido poético y las ilustraciones en un volumen de 128 páginas. Su extensión permite realizar lecturas breves y volver sobre distintos pasajes, mientras que la encuadernación protege el ejemplar durante las consultas sucesivas.",
+      "modulo": "encaje_documentado",
+      "texto": "Lectura de pausa y relectura: cada lección de Almustafá se sostiene sola sobre pasión, dolor o muerte. El hilo es su voz de profeta, no una trama con desenlace, y el tono busca paz y sentido.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición ilustrada en tapa dura de Grijalbo, de 128 páginas, pensada como objeto de regalo o mesilla. Frente a ediciones de bolsillo, el peso cae en acompañar con imágenes las veintiséis lecciones de Almustafá.",
+      "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gitánjali (ofrenda de poemas): 45 (Litteraria) comparte con la obra de Khalil Gibran el componente poético. La diferencia reside en la autoría y en la presentación: el volumen de Rabindranath Tagore se identifica como una ofrenda de poemas, mientras que esta edición incorpora ilustraciones y se vincula al crecimiento personal.",
+      "texto": "Gitánjali reúne 103 poemas de Tagore como conversación íntima con Dios entre naturaleza, infancia y pérdida. El profeta ordena en cambio veintiséis lecciones de Almustafá sobre amor, trabajo y libertad, en prosa poética ilustrada.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427152090"
@@ -48,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a43f6d482cbd8315",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1544fab07f1a5651",
+  "origen": "meta-web"
 }

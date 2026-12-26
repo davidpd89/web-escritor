@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que practican o quieren acercarse al mindfulness desde la tradición de Thich Nhat Hanh, con textos breves y aplicables. Quien busque una novela, un tratado académico de filosofía o un programa de ejercicios físicos no encontrará aquí ese enfoque.",
+      "texto": "Principiantes en mindfulness encuentran el clásico de Thich Nhat Hanh medio siglo después de su primera publicación. En 176 páginas, lavar los platos, responder al teléfono o pelar una naranja se vuelven práctica de atención.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ejercicios prácticos y relatos cotidianos enseñan a detenerse, respirar y volver a lo esencial. Cada gesto ordinario sirve para conocerse con mayor profundidad sin salir de la vida diaria.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se leen en sesiones cortas y se consultan con facilidad. En Kindle se lleva entero en el móvil, y el audiolibro permite escuchar las prácticas con los ojos cerrados.",
+      "modulo": "lecturas_afines",
+      "texto": "Un guijarro en el bolsillo adapta historias y prácticas para niños y adultos juntos. El milagro de mindfulness se dirige a lectores adultos con gestos diarios, mientras El monje cuenta la compasión de Kinh Tam.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410427433",
+        "isbn-9788410427471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b5521761229e730",
+  "encargo": 2,
+  "fuente_hash": "4930df8f90acbd37",
   "origen": "meta-web"
 }

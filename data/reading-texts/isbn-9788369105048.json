@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "George Vale publica 326 páginas que Vale Books incluye en misterio, aventuras y religión y espiritualidad. Granos de sal cruza esos tres territorios en una misma novela, sin quedarse solo en el misterio.",
+      "texto": "Lectores de suspense rural que toleran atmósferas opresivas y ritos antiguos. George Vale encierra a Dan y Emma Hartman en Solværd, un pueblo noruego de sal, antes de una fiesta centenaria.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un terror folk donde las grietas del terreno y la escuela en la montaña anuncian una amenaza sobre los niños. El corte de carreteras transforma un desvío turístico en encierro moral.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cáliz y las sombras, de Andrés Hernández Martínez, comparte un imaginario religioso sugerido por el cáliz. Granos de sal, de George Vale, suma aventuras a misterio y religión y espiritualidad en su clasificación editorial.",
+      "texto": "Con Pochabamba: La Montaña comparte el cruce entre enigmas de fe y parajes remotos, pero aquí el peligro es geológico y ritual en una aldea. Frente a Cónclave, sustituye la intriga vaticana por el aislamiento en las alturas de Noruega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399064179"
+        "isbn-9781971710983",
+        "isbn-9788466388641"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3acf4e15fe2bbbbf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d77f42c82bab0cc",
+  "origen": "gemini-web"
 }

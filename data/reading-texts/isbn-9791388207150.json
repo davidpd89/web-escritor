@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudios académicos en homenaje al catedrático de Filología Inglesa Santiago González Fernández-Corugedo articulan ‘Ich am eldre than ich wes' Estudios en homenaje al profesor Santiago González Fernández-Corugedo, editado por Daniel García Velasco y Paula Rodríguez Puente. Encaja con investigadores y lectores especializados en Filología Inglesa interesados en tributos colectivos.",
+      "texto": "Pensado para investigadores y estudiantes universitarios vinculados a la filología inglesa y la lingüística. El volumen reúne estudios dedicados al catedrático Santiago González Fernández-Corugedo, dentro de una publicación académica concebida como homenaje a su trayectoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 404 páginas encuadernadas en cartoné, el volumen de ‘Ich am eldre than ich wes' Estudios en homenaje al profesor Santiago González Fernández-Corugedo llega en tapa dura bajo el sello de la Universidad de Oviedo. El catálogo solo contempla esta edición física para el homenaje.",
+      "modulo": "lecturas_afines",
+      "texto": "Los estudios postseculares ofrece otra aproximación colectiva a la investigación humanística, articulada alrededor de la historia, la filosofía y la literatura. El homenaje a Santiago González Fernández-Corugedo se orienta hacia un público académico relacionado con la tradición filológica inglesa.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791370381790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01dd7e8b89d362ac",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "48f50ce57c6ff723",
+  "origen": "chatgpt-web"
 }

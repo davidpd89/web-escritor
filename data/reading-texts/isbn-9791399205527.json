@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro negro de los colores (Infantil), de Menena Cottin, es una obra breve de 36 páginas pensada para el público infantil. Su planteamiento gira en torno a los colores desde una propuesta compacta editada por Libros del Zorro Rojo.",
+      "texto": "Desde los 3 años, los niños que empiezan a reconocer los colores pueden explorarlos mediante el tacto y otros sentidos. Menena Cottin presenta la percepción de Tomás, que relaciona cada color con sabores, olores y sensaciones. El braille y las ilustraciones en relieve permiten compartir la experiencia entre lectores con distintas capacidades visuales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros del Zorro Rojo edita El libro negro de los colores (Infantil) únicamente en tapa dura, con 36 páginas. No contempla alternativa en Kindle ni en tapa blanda dentro de los formatos disponibles de la ficha.",
+      "modulo": "edad_y_formato",
+      "texto": "El libro negro de los colores está recomendado desde los 3 años y tiene 36 páginas completamente negras. Incluye texto en braille e ilustraciones táctiles de Rosana Faría, por lo que la exploración física forma parte de la lectura. Su formato permite relacionar las descripciones de Tomás con experiencias sensoriales propias.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Colores, de Ediciones Susaeta, por centrarse en la noción cromática dirigida a lectores pequeños. A diferencia de Agua (Todo lo que me rodea), de Cécile Roumiguière, el eje aquí no es un elemento natural concreto sino el propio concepto de color.",
+      "texto": "Atlas de la noche también propone una experiencia visual relacionada con la oscuridad, pero utiliza un póster luminoso para explorar constelaciones. El libro negro de los colores sustituye la observación por el tacto, el braille y las asociaciones sensoriales. Su objetivo es experimentar cómo pueden percibirse los colores sin recurrir a la vista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399153347",
-        "isbn-9791370342043"
+        "isbn-9788410318823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7485e3feb7228ea0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ef6d1083096b2eb8",
+  "origen": "copilot-web"
 }

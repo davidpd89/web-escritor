@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sato Hirohisa combina misterio, thriller y cómic en Mother Parasite núm. 07: 7, con etiqueta juvenil en el catálogo. El título lo identifica como el n.º 7, por lo que presupone familiaridad con el conflicto previo de la serie.",
+      "texto": "Séptimo de ocho, a partir de 16 años, para lectores de thriller familiar retorcido. Sato Hirohisa muestra a Ryôta regodeándose mientras familia Kasai se desintegra según su infiltración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mother Parasite núm. 07: 7 aparece como Tapa blanda · Devir, con 144 páginas en castellano y fecha 2026-09-30. No hay variante en tapa dura ni e-book listada en este catálogo, por lo que la decisión queda acotada a Tapa blanda. El ISBN 9791387885991 identifica la referencia impresa de la ficha.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, carta de arrepentimiento de Kaoru empeora relación con su madre y desintegra familia Kasai. Exmadre Sanae Miki despierta de coma, Ryôta observa regodeándose y pregunta por verdadera madre adecuada resulta inquietante.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plan de Ryôta para infiltrarse en familia Kasai avanza tal como desea mientras Kaoru se disculpa con efecto contrario. Giro llega cuando Sanae Miki sale de coma y amenaza identidad materna que Ryôta estaba construyendo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mother Parasite Núm. 08: 8, de Sato Hirohisa, es la continuación directa en la misma línea de intriga con Ryôta y Rika Kasai. Kakegurui Jugadores dementes núm. 09: 9, de Homura Kawamoto, coincide en la tensión de cómic seriado, pero desplaza el foco hacia otro tipo de apuestas y personajes.",
+      "texto": "Mother Parasite Núm. 08 anuncia que Sanae quiere a Ryôta como hijo de Rika Kasai. Animales humanos nº 03 lleva thriller a granja cruda; este séptimo se centra en carta, coma y madre verdadera.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370520502",
-        "isbn-9791387885403"
+        "isbn-9791388103537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38934e98cd0bde79",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6734c6dce66eeb96",
+  "origen": "meta-web"
 }

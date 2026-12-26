@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan de los cuentos fantásticos antes de acostarse y a familias que practican la lectura compartida. Sus 28 páginas y la presencia de un troll y un gato responden a un tipo de lectura breve, distinto de las novelas de aventuras para lectores más avanzados.",
+      "texto": "Adecuado de 2 a 4 años para niños que disfrutan buscando tesoros naturales y necesitan afianzar sus hábitos nocturnos. El encuentro de Rosa con un troll adormilado combina una aventura entre minerales y piedras brillantes con el aprendizaje de volver a casa para descansar.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar este cuento de 28 páginas a la rutina nocturna y compartir su lectura entre adultos y niños. Kindle resulta práctico para mantener esa costumbre fuera de casa sin transportar el ejemplar físico.",
+      "modulo": "como_se_utiliza",
+      "texto": "Buscar al troll Pol entre las piedras y reproducir su postura acurrucada convierte la historia en un juego de observación e imitación. La nana incluida en el relato puede cantarse con una melodía improvisada para acompañar el momento de acostarse.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las ilustraciones del bosque rocoso y la cueva de minerales permiten detenerse a observar formas, colores y cristales. El cuento presenta estas escenas en 28 páginas impresas en color, con hojas de papel y encuadernación flexible para una lectura breve junto a un adulto.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, la dragona Ramona y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 11 comparte autor, personajes recurrentes y propósito de lectura nocturna con este cuento. La diferencia está en la criatura fantástica que presenta cada título: una dragona frente al troll Pol.",
+      "texto": "Rosa, el unicornio Arconio y el gato Rosalino comparte la finalidad de acompañar el momento de irse a dormir. Rosa, el troll Pol y el gato Rosalino incorpora además un acercamiento a la geología mediante el descubrimiento de cuarzos, geodas, piedras preciosas y fósiles.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399320022"
+        "isbn-9791399320039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "197646d4c7ee0f95",
+  "encargo": 2,
+  "fuente_hash": "f2e1e3a574e3c658",
   "origen": "chatgpt-web"
 }

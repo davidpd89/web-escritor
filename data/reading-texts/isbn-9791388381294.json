@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El humor de Borges es el asunto de El humor de Borges: 103 (Los Cuatro Vientos), de Roberto Alifano. La obra se orienta a lectores adultos interesados en la dimensión humorística de una figura literaria, desde un enfoque vinculado a las biografías, las memorias y el ensayo.",
+      "texto": "La faceta humorística de Jorge Luis Borges centra esta monografía para lectores interesados en su personalidad y su trayectoria literaria. Roberto Alifano recurre a anécdotas procedentes de su amistad, sus viajes y su colaboración con el escritor para mostrar la presencia de la ironía en su vida cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El humor de Borges: 103 (Los Cuatro Vientos) se presenta en tapa blanda, con 236 páginas en castellano. Editorial Renacimiento publica esta edición de Roberto Alifano, identificada con el ISBN 9791388381294 y perteneciente a Los Cuatro Vientos.",
+      "modulo": "esta_edicion",
+      "texto": "Luis Alberto de Cuenca firma el prólogo de esta publicación de Editorial Renacimiento. El volumen recupera una monografía que había circulado anteriormente en diferentes países y que fue ampliándose con nuevas aportaciones sobre el sentido del humor de Borges.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los recuerdos de Alifano durante la última década de vida de Borges sirven para examinar la relación entre su personalidad y su escritura. El enfoque anecdótico concede protagonismo a la ironía y a las situaciones compartidas durante sus viajes, por encima del análisis académico de sus textos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No me da la vida: Crónica de un arquitecto en prácticas, de Danicollaterale, comparte con El humor de Borges: 103 (Los Cuatro Vientos) el interés por relacionar el humor con experiencias personales o profesionales. La primera adopta la forma de crónica sobre un arquitecto en prácticas; Roberto Alifano centra su obra en el humor de Borges desde una perspectiva biográfica y ensayística.",
+      "texto": "Mamá necesita un minuto recurre a anécdotas reconocibles y al humor para abordar experiencias relacionadas con la crianza. El humor de Borges emplea igualmente situaciones cotidianas como materia narrativa, aunque las utiliza para reconstruir el carácter de un escritor y su particular manera de entender la ironía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419981059"
+        "isbn-9791387849078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee0461deb5142b08",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6ae1c14d5e8e630d",
+  "origen": "chatgpt-web"
 }

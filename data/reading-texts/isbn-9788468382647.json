@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abandonada por quien la cosió durante meses, la criatura de Frankenstein busca compañía pese a su aspecto de gigante remendado. Marco Barretta lo cuenta en 96 páginas y añade al final curiosidades sobre Mary Shelley.",
+      "texto": "A partir de 8 años, encaja con quien prefiere un monstruo de remiendos buscando compañía antes que el susto puro. Marco Barretta acompaña la viñeta con notas sobre Mary Shelley.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Su extensión de 96 páginas en tapa blanda (230 g) concentra el relato gráfico en un volumen breve. A partir de 8 años suma un apéndice sobre el origen de la novela junto a la historia de la criatura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Drácula: ¡De miedo! Los clásicos a nuestra manera (Cómic. Clásicos de miedo), de Marco Barretta, adapta otro clásico con niebla y murciélagos. Este Frankenstein cambia el castillo por un laboratorio y pone el peso en una criatura con tuercas que quiere un amigo.",
+      "texto": "Respecto a Catninja 7, aquí no hay misión de superhéroes urbanos sino el desconcierto de un gigante cosido. Con Drácula comparte la parodia accesible, pero gira hacia la soledad afectiva.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468382630"
+        "isbn-9788410559424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fd600077b351cf4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "16774179f484ae23",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "William Shakespeare reúne aquí sus Tragedias (Clásicos de la literatura) en un volumen de 944 páginas. Quien busca teatro clásico en castellano tiene varias obras en un solo tomo, no una pieza suelta.",
+      "texto": "Cinco tragedias de William Shakespeare reunidas en un volumen interesan a lectores y estudiosos del teatro clásico. La selección incluye Romeo y Julieta, Othello, Timón de Atenas, El rey Lear y Antonio y Cleopatra. Los textos anotados y la traducción de José María Valverde Pacheco permiten trabajar distintas formas del conflicto trágico dentro de una misma recopilación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "RBA Libros ofrece Tragedias (Clásicos de la literatura) en tapa dura y en Kindle. El impreso suma 944 páginas; la opción Kindle es la alternativa digital de esta misma edición en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Tragedias reúne cinco obras dramáticas de Shakespeare en lugar de presentar una narración continua. La selección permite recorrer conflictos amorosos, familiares y políticos a través de personajes sometidos a decisiones irreversibles. Su estructura de recopilación facilita la lectura independiente de cada pieza y la comparación de sus diferentes planteamientos trágicos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tragedias reúne en tapa dura cinco obras de William Shakespeare traducidas por José María Valverde Pacheco y acompañadas de anotaciones. La recopilación incluye Romeo y Julieta, Othello, Timón de Atenas, El rey Lear y Antonio y Cleopatra. Su principal particularidad es ofrecer estos textos dramáticos conjuntamente, con una traducción común que facilita su lectura comparada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hamlet, de William Shakespeare, concentra la comparación en una sola tragedia frente al conjunto reunido en Tragedias (Clásicos de la literatura). Macbeth (Clásicos de la literatura) comparte colección y autor, pero también se presenta como título individual.",
+      "texto": "Colección de William Shakespeare reúne una selección amplia de obras célebres del dramaturgo, mientras Tragedias concentra cinco piezas de desenlace trágico. La segunda incorpora las versiones castellanas de José María Valverde Pacheco y anotaciones. Su alcance es más delimitado y permite estudiar conjuntamente Romeo y Julieta, Othello, Timón de Atenas, El rey Lear y Antonio y Cleopatra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788491057987",
-        "isbn-9788410989634"
+        "isbn-9789361909184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccd6e67c67d3251e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "991a8b78e091da18",
+  "origen": "copilot-web"
 }

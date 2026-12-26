@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manga en formato de revista, con el título lo identifica como el n.º 05, para lectores juveniles de cómic. No sirve a quien busca una historia cerrada en prosa o un volumen único extenso.",
+      "texto": "Desde 12 años, para lectores de manga en español que siguen series por entregas. El número 5 estrena AWAKEN, de Andrea Dalia, y trae capítulo doble de ATEN, de Drawill. Amor en Píxels y Pigüi continúan dentro de la misma revista.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Revista antológica donde una ciudad iluminada resiste tras desaparecer el Sol. Arthemus y los Guerreros Elementales sostienen el nuevo shonen, mientras otras series avanzan en paralelo. La lectura es fragmentada: descubrimiento, continuación y espera del siguiente número.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa blanda resultan manejables para leer de una sentada y guardar junto a otros números. Sin edición digital en la lista, no se puede llevar en el móvil.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Belles Ruelles nº 01 (Manga Josei) comparte el formato manga numerado, aunque suma nombres propios en la autoría. Este volumen, de Varios autores, se presenta bajo otra cabecera y con numeración distinta.",
+      "texto": "Planeta Manga nº 06 estrena Gray Paradigma, de Suneia y Ricardo Vilbor. Este número 5 presenta AWAKEN y duplica ATEN, además de seguir Amor en Píxels y Pigüi. Ambos funcionan como escaparate seriado, pero cambia la serie que se descubre.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387919627"
+        "isbn-9791388100048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03f9252480bb4799",
+  "encargo": 2,
+  "fuente_hash": "8393cb89029b4f61",
   "origen": "meta-web"
 }

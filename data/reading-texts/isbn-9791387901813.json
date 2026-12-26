@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Disney. Alas de ensueño se dirige a lectores interesados en los mundos de hadas, los poderes sobrenaturales y la fantasía romántica. Su conflicto gira alrededor de una magia desaparecida, por lo que se aparta de las historias amorosas desarrolladas en ambientes realistas.",
+      "texto": "Juveniles desde 14 años que disfrutan del romantasy encuentran aquí 408 páginas ligadas al mundo de hadas de Anna Bright y Disney. La historia sigue a Periwinkle cuando roza el límite entre Primavera y el Bosque del Invierno.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "genero_amazon",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La lectura está recomendada a partir de los 14 años. Aunque sus personajes son hadas, plantea situaciones de peligro relacionadas con el incumplimiento de prohibiciones y una fuerza mágica capaz de alterar la realidad.",
+      "texto": "Orientado a partir de 14 años, el relato gira en torno a un reino sin sueños y al cruce de una frontera prohibida entre Primavera y el Bosque del Invierno. La amenaza de deshilachar la realidad y el componente romántico articulan el conflicto.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,37 +23,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de fantasía romántica ambientada en un reino de hadas que carece de sueños. El conflicto sobrenatural surge cuando un hada de la escarcha se aproxima a una frontera prohibida y encuentra una manifestación de magia olvidada.",
+      "texto": "El desencadenante llega cuando un hada de la escarcha roza la frontera vetada y topa con un hilo mágico olvidado. La tensión nace de cómo esa incursión puede deshilachar la realidad del reino.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 408 páginas de la edición en tapa blanda con solapas permiten disfrutar de la novela en papel y conservarla junto a otros libros del mismo universo. Kindle permite distribuir la lectura en sesiones breves desde un dispositivo electrónico sin transportar el ejemplar físico.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Disney. Alas de estrella comparte universo fantástico con Disney. Alas de ensueño. La primera novela aborda el conflicto entre los sentimientos y las obligaciones de un hada, mientras que la segunda gira alrededor del descubrimiento de una magia perdida cerca de una frontera prohibida.",
+      "texto": "Se enlaza con Disney. Alas de estrella por compartir universo feérico y con Princesas. Obras maestras en su imaginario de cuentos. Cambia el planteamiento: aquí el eje es un romantasy centrado en el riesgo fronterizo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387526320"
+        "isbn-9791387526320",
+        "isbn-9791387526382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6df470a1a9deafa",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "959746d007008c51",
+  "origen": "gemini-web"
 }

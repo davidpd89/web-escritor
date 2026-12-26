@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dormida: 372, de Honor Jones, pertenece a la narrativa contemporánea para adultos. La obra se presenta dentro del catálogo de ficción literaria de Libros del Asteroide, con una extensión de 312 páginas.",
+      "texto": "La infancia y la maternidad de Margaret interesan a lectores de novelas familiares construidas en dos tiempos. Honor Jones alterna un verano de su niñez en Nueva Jersey con el regreso a casa de sus padres veinticinco años después. Los secretos familiares condicionan sus relaciones adultas y su experiencia como madre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Dormida: 372 puede adquirirse en tapa blanda o Kindle. La edición impresa de Libros del Asteroide contiene 312 páginas en castellano; Kindle ofrece la alternativa digital de la novela de Honor Jones.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El retiro: 370, de Charlotte Wood, comparte con Dormida: 372, de Honor Jones, su vinculación con la narrativa contemporánea y la numeración editorial de Libros del Asteroide. Los títulos identifican asuntos distintos: El retiro remite a un apartamiento, mientras que Dormida toma como referencia el estado de sueño.",
+      "modulo": "encaje_documentado",
+      "texto": "Margaret recuerda un verano a los diez años marcado por la autoridad materna y las conductas de los hombres de su familia. Veinticinco años después, regresa divorciada para celebrar el cumpleaños de su hija. La novela conecta ambos momentos para mostrar cómo los conflictos infantiles reaparecen en las relaciones adultas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de horchata también utiliza una crisis familiar para explorar relaciones y conflictos domésticos, aunque incorpora un tratamiento de comedia. Dormida alterna la infancia y la maternidad de Margaret para examinar secretos persistentes. El pecado comparte el peso de la autoridad paterna, pero lo concentra en la búsqueda de aprobación de un hijo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388056161"
+        "isbn-9788420464015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9de44b93a2f58b9b",
+  "encargo": 2,
+  "fuente_hash": "ea7978d13e259498",
   "origen": "copilot-web"
 }

@@ -4,43 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica en castellano que buscan ciencia ficción en tapa dura. Si no lees viñetas o no te interesa el trabajo de Kevin O'neill, Pat Mills y colaboradores, no es tu libro.",
+      "texto": "En el siglo XXIII, sin casi animales, la Corporación Trans-Time caza dinosaurios para vender carne real. Lectores de cómic británico encuentran historias de Pat Mills nacidas en 2000 AD en febrero de 1977.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura de Albion con 264 páginas, un formato que protege mejor las páginas ilustradas y aguanta el paso por varias manos. No consta en Kindle ni en tapa blanda para este ISBN.",
+      "modulo": "encaje_documentado",
+      "texto": "Earl Reagan, vaquero y ranger, viaja al pasado para reunir criaturas y enviarlas al futuro. La gracia y el peligro están en que la cena a veces se defiende, entre comida sintética y ansia de carne.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Abc warriors vol. 2, de Pat Mills, Tony Skinner y con Sláine: El asesino del tiempo, de Pat Mills, ambos de ciencia ficción en viñetas. Frente a ellos, Flesh reúne a Kevin O'neill, Pat Mills, Felix Carrión, Ken Armstrong y Studio Giolitti en un volumen de 264 páginas en castellano.",
+      "texto": "Sláine: El asesino del tiempo, de Pat Mills, enfrenta a los Cythrones contra los Eternos en Dinas Emrys. Flesh cambia la fantasía por ciencia ficción alimentaria, con dinosaurios transportados al siglo XXIII.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388441059",
         "isbn-9791388441035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ea62e6f7f4912ff",
+  "encargo": 2,
+  "fuente_hash": "1bb5f17d5f281a5c",
   "origen": "meta-web"
 }

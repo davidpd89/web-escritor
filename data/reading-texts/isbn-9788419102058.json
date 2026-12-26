@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fin de los tiempos: 406 (Gran Angular), de César Mallorquí, se orienta a lectores juveniles interesados en aventuras relacionadas con el fin de los tiempos. La obra combina aventuras y narrativa contemporánea, y pertenece a Gran Angular, con el número 406 incorporado al título.",
+      "texto": "Juvenil desde los 12 años para quien busca supervivencia tras un colapso total. La Muerte Blanca arrasa la Tierra, la economía se hunde y el ejército abandona poblaciones. Álex, Tomás y Sara huyen sin saber bien adónde.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de El fin de los tiempos: 406 (Gran Angular) se presentan en tapa blanda, en una edición de Ediciones SM. Publicado en castellano en 2023, el volumen pertenece a Gran Angular y está clasificado como narrativa juvenil de aventuras. El número 406 identifica esta publicación dentro de la colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Distopía de camino donde huir y construir un mundo nuevo son la misma tarea. La miseria posterior al virus cambia también a los tres jóvenes que emprenden la marcha. No hay regreso a lo anterior: queda decidir cómo seguir.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El visitante prodigioso hace caer la nave de Ónix en la Tierra durante una persecución a Borbak. El fin de los tiempos parte de un virus que ya arrasó el planeta y obliga a huir. Llegada extraterrestre frente a sociedad humana deshecha.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468361758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4f59fef8c68aa66",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6f4a5baa2a0d90a6",
+  "origen": "meta-web"
 }

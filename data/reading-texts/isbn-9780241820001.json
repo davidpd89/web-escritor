@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinientas cuarenta y cuatro páginas reúne esta guía de DK para quienes planifican un itinerario por China apoyándose en mapas, esquemas y referencias visuales. Quien busque crónicas literarias o rutas de mochilero sin predominio gráfico encontrará otro planteamiento.",
+      "texto": "Gran Muralla, Guerreros de Terracota y Zhangjiajie para lectores que viajan por China. Pato laqueado, mapas, rutas e itinerarios ordenan un país extenso. Son 544 páginas en tapa blanda.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Guía completamente actualizada con diseño actual y contenido inspiracional nuevo. Ilustraciones en 3D recorren barrios e interiores de edificios emblemáticos. Fotografías ocupan prácticamente todas las páginas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Experiencias, comida, compras y alojamiento se combinan con consejos de desplazamiento y seguridad. La selección visual prioriza lugares destacados y rutas claras. El formato se presenta como ligero para llevar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Portugal (Guías Visuales): Inspírate, planifica, descubre, explora (Guías de viaje), de DK mantiene el mismo sistema de consulta visual de la colección, pero traslada la escala de un país asiático a un destino europeo cercano. En contraste con Edimburgo (Guías Visuales TOP 10): La guía que descubre lo mejor de cada ciudad (Guías de viaje), de DK, aquí se abarca un territorio nacional completo en 544 páginas en lugar de un compendio urbano breve.",
+      "texto": "Portugal recorre Lisboa, Oporto, arte y playa en guía visual de país. China amplía escala y páginas con muralla, terracota y Zhangjiajie. Edimburgo reduce a Top 10 urbano de bolsillo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9780241806821",
@@ -30,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddb4c1f6c3232979",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "bf66c3c3b3f7a4ba",
+  "origen": "meta-web"
 }

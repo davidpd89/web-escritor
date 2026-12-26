@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensada para niños interesados en conocer Francia o familiarizarse con el país antes de unas vacaciones familiares. Su carácter introductorio e infantil responde a necesidades distintas de las de un adulto que busca una guía turística especializada.",
+      "texto": "Pensada para pequeños exploradores desde los 8 años que sientan curiosidad por Francia y sus monumentos. Las propuestas incluyen contemplar París desde las alturas, recorrer castillos y navegar por ríos, acompañadas de explicaciones sobre las tradiciones y la historia del país.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 142 páginas y puede acompañar al lector durante los desplazamientos familiares. El formato permite marcar lugares de interés y compartir la consulta del libro entre niños y adultos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los itinerarios y consejos familiares sirven para preparar visitas en las que los niños puedan elegir sus propios descubrimientos. Las actividades, leyendas y curiosidades permiten complementar los recorridos por castillos, museos y poblaciones medievales con propuestas de aprendizaje participativo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 8 años, las 142 páginas en tapa blanda ofrecen una introducción ilustrada a los destinos franceses. El contenido puede consultarse por separado según los lugares que se quieran conocer, combinando información cultural, sugerencias de excursiones y desafíos infantiles.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección, público infantil y enfoque introductorio con Mi primera guía de España (Lonely Planet Junior) y Mi primera guía de Italia (Lonely Planet Junior), ambas de Alexa Ward. La diferencia principal reside en el destino geográfico: Paige Towler dedica su guía a Francia.",
+      "texto": "Mi diario de viajes permite conservar las experiencias de una escapada mediante dibujos, juegos y anotaciones personales. Mi primera guía de Francia complementa esa participación infantil desde la preparación y el descubrimiento del destino, aportando propuestas para visitar monumentos, museos y localidades históricas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408312628",
-        "isbn-9788408312635"
+        "isbn-9788408319337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c7554975d2e5c3a",
+  "encargo": 2,
+  "fuente_hash": "2bf0567c22dd15e2",
   "origen": "chatgpt-web"
 }

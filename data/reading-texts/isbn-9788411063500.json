@@ -1,30 +1,36 @@
 {
   "id": "isbn-9788411063500",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Varios autores firman un tratado dedicado a la cirugía ortopédica y traumatológica. Su uso es el de una obra médica de referencia sobre esa especialidad, con Panamericana como editorial.",
+      "texto": "Especialistas en cirugía del aparato locomotor consultan principios generales, traumatología y áreas anatómicas específicas. Tres bloques transversales tratan patología tumoral, ortopedia infantil e innovación e investigación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Cirugía digital en 3D, robótica, tratamientos biológicos e impresión de tejidos se abordan con evidencia reciente. Cada capítulo, de especialistas en la materia, sirve de consulta detallada y actualizada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de cirugía ginecológica coincide en el terreno quirúrgico, aunque cambia la especialidad a la ginecología. Tratado de cirugia ortopedica y traumatologica se limita a ortopedia y traumatología, y se presenta como tratado frente al atlas.",
+      "texto": "#Sistema fiscal español I_2026 es un manual universitario sobre tributos y conceptos impositivos. Este tratado se queda en medicina y en el aparato locomotor: traumatología, patología tumoral, ortopedia infantil, cirugía digital en 3D, robótica, tratamientos biológicos e impresión de tejidos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788471012098"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b171eb1f5cebd676",
+  "encargo": 2,
+  "fuente_hash": "aa70cecb9b64be30",
   "origen": "meta-web"
 }

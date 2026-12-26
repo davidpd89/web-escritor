@@ -1,39 +1,37 @@
 {
   "id": "isbn-9791387752262",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de misterio que disfrutan de las convenciones del cozy mystery y admiten elementos fantásticos en sus lecturas. Por su combinación de géneros, se distancia de las preferencias de quienes buscan ficción policial estrictamente realista.",
+      "texto": "Segunda entrega de Cozy Mystery en Shady Hollow, con Vera Vulpes investigando unos huesos entre manzanos. Conviene a quien disfruta misterios de pueblo pequeño donde Joe, un alce, carga con las sospechas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece un volumen de 256 páginas manejable durante las sesiones de lectura fuera de casa. Su encuadernación flexible facilita sostener el ejemplar y transportarlo entre desplazamientos cotidianos.",
+      "modulo": "encaje_documentado",
+      "texto": "La cosecha otoñal se rompe al aparecer huesos enterrados en los vergeles. Vera defiende a Joe explorando conflictos antiguos, relaciones olvidadas y secretos guardados durante años.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mirror Lake (Cozy Mystery): 3 comparte con este libro la autoría de Juneau Black y el género cozy mystery. La numeración distingue ambos volúmenes: el título lo identifica como el n.º 2, mientras que el otro lleva el número 3.",
+      "texto": "El enigma de la bola de cristal pone a Flavia de Luce a investigar un ataque en Buckshaw. Cold Clay comparte investigación local, pero su reportera Vera Vulpes defiende a Joe el alce en Shady Hollow.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752941"
+        "isbn-9788410206687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9eca27119b63f2e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2a9684f4ecb4726d",
+  "origen": "meta-web"
 }

@@ -4,46 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anabel Caride titula su novela Soñaré con galápagos, con los galápagos como imagen central. Tiene 218 páginas y Platero CoolBooks la incluye en narrativa contemporánea y novela juvenil.",
+      "texto": "Desde los 16 años, lectores de sátira coral urbana seguirán a un exalcalde que reconsidera años de decir sí. Sevilla, sus barrios y la presión turística sostienen humor, ternura y segundas oportunidades.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Soñaré con galápagos, de Anabel Caride, lleva ISBN 9791388290749 y fecha editorial 2026-10-13. Platero CoolBooks lo publica en tapa blanda de 218 páginas, sin Kindle ni audiolibro. La novela juvenil queda en esa sola edición impresa en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial marca 16 años como punto de partida. Poder municipal, lealtades frágiles e imposturas urbanas aparecen tratados con humor y ternura en una sátira coral sobre segundas oportunidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "isbn13",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sátira coral contemporánea sobre abandonar un cargo y revisar una vida trazada por inercias. El conflicto enfrenta salvarse, claudicar o perderlo todo en una ciudad convertida en mito.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo acabará en viernes: 48, de Manuel Moyano, comparte el tono de título llamativo y cerrado en una frase. Soñaré con galápagos, de Anabel Caride, se anuncia además como novela juvenil de 218 páginas.",
+      "texto": "La violencia y la burla sitúa su sátira bajo un tirano grotesco en Oriente Próximo; aquí el poder es municipal y sevillano. De camino a Maynooth satiriza el medio rural irlandés del siglo XIX, lejos del turismo actual.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419964380"
+        "isbn-9788419689504",
+        "isbn-9791399184518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4f61166cff0426d",
+  "encargo": 2,
+  "fuente_hash": "e881969a26ff7d1c",
   "origen": "meta-web"
 }

@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del romance en formato cómic y de historias centradas en la convivencia entre dos vecinos. Quien busque una novela en prosa o un relato cerrado en un solo tomo encontrará aquí el primer número de una serie.",
+      "texto": "El inicio de El ángel de al lado me mima demasiado presenta un romance juvenil para lectores desde los 12 años. La relación entre Amane Fujimiya y Mahiru Shiina comienza con un gesto de ayuda bajo la lluvia. El desarrollo sentimental se apoya en la convivencia entre vecinos y en el descubrimiento de aspectos personales que no muestran en el instituto.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 194 páginas y leer el cómic en cualquier parte. Su encuadernación blanda también lo hace cómodo para seguir la colección número a número.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Amane y Mahiru son estudiantes de instituto y su historia está recomendada desde los 12 años. El contenido aborda el afecto naciente, las dificultades para expresar sentimientos y la preocupación por el bienestar de otra persona. La premisa no describe violencia ni sexualidad explícita; la tensión procede de la cercanía emocional y las apariencias.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El préstamo de un paraguas inicia una relación entre dos vecinos con formas de vida diferentes. Mahiru intenta ayudar a Amane a organizar su apartamento, mientras él empieza a conocer aspectos de ella que permanecen ocultos tras su imagen escolar. El conflicto sentimental surge de una amistad que avanza pese a que ambos niegan sentir atracción.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ángel de al lado me mima demasiado núm. 02: 2 continúa la misma historia de Historia original: Saekisan y Guión: Suzu Yuki, con Amane y Mahiru más cerca, mientras el número 01 presenta el punto de partida. Quien ya conozca a los protagonistas seguirá aquí la misma relación; quien empiece por este tomo encontrará el orden natural de lectura.",
+      "texto": "El ángel de al lado me mima demasiado núm. 02 continúa la relación mediante encuentros domésticos y comidas compartidas, mientras el primer volumen establece el vínculo inicial. El ángel de al lado me mima demasiado Núm. 03 desarrolla después la cercanía durante las fiestas navideñas. Esta entrega permite conocer el origen de la relación entre Amane y Mahiru.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387885908"
+        "isbn-9791387885908",
+        "isbn-9791370520229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed8aa48678de17c1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bf551d6621baadc6",
+  "origen": "copilot-web"
 }

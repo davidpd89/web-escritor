@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo de Mario Vargas Llosa en un volumen amplio, de 464 páginas. No encaja con quien prefiera una novela del autor o una lectura breve para terminar en pocas sesiones.",
+      "texto": "Los comentarios sobre Lolita, Muerte en Venecia y Manhattan Transfer interesan a lectores de crítica literaria. Mario Vargas Llosa examina novelas del siglo XX desde su propia experiencia de lectura, ofreciendo claves interpretativas para profundizar en obras de distintas tradiciones narrativas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La verdad de las mentiras (Hispánica), de Mario Vargas Llosa, está en tapa blanda de Alfaguara y en Kindle. Con 464 páginas de ensayo, el papel facilita subrayar, doblar una esquina y comparar pasajes, pero resulta pesado para llevarlo a diario; el Kindle lo concentra en el móvil y agiliza buscar un nombre o retomar la lectura donde se dejó. Para estudio en casa manda la tapa blanda, y para lectura fragmentada fuera de casa manda el Kindle.",
+      "modulo": "esta_edicion",
+      "texto": "El prólogo y el epílogo enmarcan la colección de ensayos literarios en el volumen de Alfaguara. El primero desarrolla una reflexión general sobre la ficción y el segundo amplía la discusión hacia la función de la literatura y las perspectivas de futuro del libro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La capacidad de las novelas para ampliar los límites de la experiencia personal constituye el fundamento de estos análisis. A través de obras como Trópico de Cáncer y El tambor de hojalata, el autor reflexiona sobre las posibilidades vitales que abre la imaginación literaria.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La verdad de las mentiras (Hispánica), Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) incorpora también a Gabriel García Márquez y se plantea como diálogo. La llamada de la tribu (Hispánica), de Mario Vargas Llosa, comparte autoría, pero su título apunta a otro asunto.",
+      "texto": "Dos soledades comparte con La verdad de las mentiras la reflexión sobre la creación novelística. Su estructura reproduce una conversación entre escritores acerca de la narrativa latinoamericana, mientras que La verdad de las mentiras reúne interpretaciones individuales de novelas del siglo XX y reflexiones sobre su lectura.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420454160",
-        "isbn-9788420431994"
+        "isbn-9788420454160"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9c0212c79688435",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a01d4c055c837309",
+  "origen": "chatgpt-web"
 }

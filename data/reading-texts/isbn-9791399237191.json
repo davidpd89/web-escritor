@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ricardo Aguirre Fernández elige un título sobre el amor formulado sin rodeos: El amor es una mierda. Tierra de Nadie Editores lo cataloga en narrativa contemporánea. Son 482 páginas en castellano.",
+      "texto": "Drama urbano sobre una acusación que quiebra la rutina: Ricardo Aguirre Fernández sigue a Teo tras una citación policial y un juicio aplazado. Atrae a lectores de ficción adulta centrada en la duda íntima y el desgaste.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "482 páginas alcanza la salida en tapa blanda de Tierra de Nadie Editores. No hay Kindle registrado para El amor es una mierda. La referencia lleva ISBN 9791399237191 y fecha 2026-11-23.",
+      "modulo": "encaje_documentado",
+      "texto": "Una llamada de la Ertzaintza obliga a revisar una relación pasada mientras la espera se alarga sin fecha. El conflicto nace de contrastar el recuerdo propio con el giro legal.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La malcasada examina fracturas conyugales desde el matrimonio impuesto, mientras El amor es una mierda centra el choque en la resaca de una denuncia reciente. Ella es don Quijote desplaza la incomprensión hacia el deterioro cognitivo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388574177",
+        "isbn-9791399165517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5adadebda857ab47",
-  "origen": "meta-web"
+  "fuente_hash": "93c17a9205b3f74d",
+  "origen": "gemini-web"
 }

@@ -4,16 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los bosques encantados de los hermanos Grimm se presentan con grandes ilustraciones a todo color. Son 160 páginas de cuentos para todas las edades, en la colección Cuentos fantásticos.",
+      "texto": "Desde los 8 años, esta recopilación acerca los cuentos de los hermanos Grimm mediante grandes ilustraciones a color. Magela Ronda presenta historias tradicionales ambientadas en escenarios mágicos, con imágenes de Valeria Vento. Interesa a niños que empiezan a leer recopilaciones extensas y disfrutan de los relatos de bosques encantados.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 8 años, Cuentos de Grimm reúne 160 páginas en tapa dura y un formato amplio de 24 × 29 cm. Las ilustraciones a todo color de Valeria Vento acompañan los relatos de los hermanos Grimm. Su extensión permite repartir la lectura entre varias sesiones, mientras el tamaño favorece la observación de las imágenes.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Andersen (Cuentos fantásticos), también de Magela Ronda, comparte formato ilustrado y bosques encantados. La diferencia está en la autoría de los cuentos: Hans Christian Andersen frente a los hermanos Grimm.",
+      "texto": "Cuentos de Andersen comparte con Cuentos de Grimm el formato de recopilación ilustrada de relatos clásicos y la ambientación fantástica. La diferencia principal está en la procedencia de las historias: uno reúne cuentos de Hans Christian Andersen y el otro de los hermanos Grimm. Ambos presentan la tradición narrativa mediante ilustraciones a color.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79ab4634d5cd3a57",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1c6a9fc0d835319f",
+  "origen": "copilot-web"
 }

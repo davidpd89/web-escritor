@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "192 páginas de Lev Tolstói en un solo volumen breve forman La sonata a Kreutzer. Quien busque el tríptico Infancia, Adolescencia y Juventud encontrará aquí un título único y más corto.",
+      "texto": "Quien busque un Tolstói breve y radical seguirá una confesión durante un viaje en tren en 192 páginas. Celos, deseo y convivencia asfixiante llevan un matrimonio a la tragedia.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas flexibles se llevan para lectura seguida y se anotan sin el peso de un tomo mayor de Lev Tolstói. La tapa blanda es el único formato disponible, sin alternativa en pantalla. Quien prefiera papel para marcar pasajes tiene aquí esa única vía.",
+      "modulo": "encaje_documentado",
+      "texto": "Un hombre cuenta en un tren cómo su matrimonio se fue cerrando hasta la tragedia. La mirada sobre pareja, sexualidad y moral fue prohibida por la censura y discutida en toda Europa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Aurora Baldrich Sanmartín firma la traducción de esta entrega con notas y prólogo. Esos apoyos dan claves para una novela breve que en su tiempo chocó con la censura.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La muerte de Iván Ilich comparte autoría de Lev Tolstói con La sonata a Kreutzer. Este volumen consta de 192 páginas en tapa blanda, como lectura breve frente a otros títulos del mismo autor.",
+      "texto": "La felicidad conyugal observa amor, ilusiones del matrimonio y paso del tiempo con un tono más íntimo. Anna Karénina amplía el adulterio a la alta sociedad, frente a esta confesión concentrada en un tren.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491056218"
+        "isbn-9788410907904",
+        "isbn-9788491058397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfa6cdf8b687ac6a",
+  "encargo": 2,
+  "fuente_hash": "c4768640fb8d59c4",
   "origen": "meta-web"
 }

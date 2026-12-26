@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen el manganime y quieren un volumen sobre Ghost in the shell dentro de la Colección Mundo Manganime. Quien busque un ensayo académico o una novela larga no encontrará ese planteamiento en estas 144 páginas.",
+      "texto": "Los seguidores de Ghost in the Shell tienen aquí una guía para profundizar en el universo de Shirow Masamune. El recorrido relaciona el manga con sus adaptaciones audiovisuales y examina tanto a Motoko Kusanagi como las ideas filosóficas presentes en sus investigaciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en edición de RBA Coleccionables de 144 páginas. Esa encuadernación protege el volumen en la estantería y lo hace más adecuado para conservar la colección que para llevarlo doblado en la bolsa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La posibilidad de sustituir el cuerpo y transmitir la conciencia como información plantea el problema de la identidad individual. El análisis vincula estas cuestiones con las investigaciones de la Sección 9 y con las implicaciones del control tecnológico sobre las personas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección Mundo Manganime: Akira y Colección Mundo Manganime: Neon Genesis Evangelion permiten continuar el recorrido cultural por otras series japonesas mediante volúmenes independientes. El dedicado a Ghost in the Shell singulariza su análisis mediante cuestiones relacionadas con la conciencia digital y el cibercrimen.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791370078188",
+        "isbn-9791370078195",
+        "isbn-9791370078171",
+        "isbn-9791370482145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67c8eead93b0222d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ee6563af67e33e7a",
+  "origen": "chatgpt-web"
 }

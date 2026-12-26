@@ -1,31 +1,36 @@
 {
   "id": "isbn-9791370483425",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chainsaw man | Colección Manganime: XXII interesa a lectores de cómic y aventuras que buscan una obra dedicada a Chainsaw man. RBA Coleccionables España firma este volumen de Colección Manganime. El título lo identifica como el n.º XXII de la colección.",
+      "texto": "Interesa a aficionados al shōnen que desean comprender las decisiones narrativas de Tatsuki Fujimoto. El análisis de Chainsaw Man toma como punto de partida la lucha de Denji por sobrevivir y la convivencia del horror sobrenatural con las necesidades emocionales del protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Chainsaw man | Colección Manganime: XXII cuenta con 144 páginas en tapa dura. La edición de RBA Coleccionables está publicada en castellano y tiene fecha editorial de 2026-08-14. El volumen conserva la identificación XXII dentro de Colección Manganime.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El deseo de mejorar las propias condiciones de vida permite interpretar los conflictos personales de Denji. El volumen estudia cómo la manipulación, la violencia y las carencias afectivas se integran en una narración que utiliza el humor negro junto a elementos propios del terror.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ranma 1/2 | Colección Manganime: XVII examina el humor y las relaciones personales como elementos de renovación del manga. El estudio de Chainsaw Man comparte la atención a las posibilidades narrativas de la comedia, aunque se centra en su vertiente más oscura y su convivencia con el horror.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370482190"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45727414b80336d3",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "caa5396099b2d1a1",
+  "origen": "chatgpt-web"
 }

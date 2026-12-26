@@ -4,39 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nelson Pompeyo Martínez Rodríguez enseña herramientas de análisis coste/beneficio aplicadas a la eficiencia energética. El código ENAC0019 identifica el manual y lo distingue de otros del mismo autor. Tiene 308 páginas.",
+      "texto": "El análisis coste-beneficio de las mejoras energéticas es el eje de este manual para profesionales técnicos y responsables de instalaciones. Examina cómo valorar inversiones destinadas a reducir consumos mediante auditorías, certificaciones y sistemas de gestión ISO 50001. Incluye aplicaciones en edificios, industria y transporte, junto con tecnologías de recuperación de calor y monitorización.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ra-ma S.a. Editorial y Publicaciones saca las 308 páginas en tapa blanda, con fecha 2026-10-19. El código del título es ENAC0019. No constan tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(ENAC001PO) Eficiencia energética, del mismo Nelson Pompeyo Martínez Rodríguez, trata la eficiencia energética con otro código. Este volumen se diferencia porque nombra el análisis coste/beneficio en su título.",
+      "texto": "Eficiencia Energética. Gestión, tecnología y estrategias comparte con Herramientas de análisis coste/beneficio aplicadas a la eficiencia energética el estudio de medidas para reducir consumos y emisiones. Ambos incluyen auditorías, tecnologías eficientes y criterios económicos de inversión. El segundo identifica expresamente la evaluación de costes y beneficios como asunto principal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388334559"
+        "isbn-9791388334559",
+        "isbn-9791388334535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa839c73e51f3c39",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9decd73df236742a",
+  "origen": "copilot-web"
 }

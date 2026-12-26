@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Saber leer en el desierto es una obra de Narrativa contemporánea escrita por Sonia Fides y editada por Villa de Indianos. El volumen reúne 286 páginas en castellano y se apoya en el contraste que sugiere su título. Encaja con quienes leen ficción actual de extensión media sin apoyarse en datos ajenos a la obra.",
+      "texto": "Lectores de novela sobre memoria y abuso siguen a Berta tras las denuncias contra Sadrac, director de cine. Sonia Fides la pone a buscar en el cuaderno morado de su hermana Cyra si también fue víctima.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Villa de Indianos publica esta novela en Tapa blanda con 286 páginas, como única opción. La edición figura fechada el 2026-10-22 en castellano bajo el sello Tapa blanda · Villa de Indianos.",
+      "modulo": "encaje_documentado",
+      "texto": "Cyra solo está a ratos en el mundo real y se pierde en una niebla sin recuerdos ni fechas. Preguntarle no sirve; el cuaderno del rodaje, yermo y solitario, guarda la posible verdad.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inverness, California sigue a un director escurridizo en Estados Unidos en los años setenta. Bat Eater pone a Cora Zeng a limpiar escenas del crimen; aquí Berta lee un cuaderno para saber qué pasó a Cyra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078672",
+        "isbn-9788445023556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32466b9269de10b0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "8466fdaea6900f0e",
+  "origen": "meta-web"
 }

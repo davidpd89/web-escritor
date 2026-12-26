@@ -4,18 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien siga la trayectoria de Liz Tomforde en el romance deportivo hallará en Cardinal rule (Wilder Woods 1) (Lo más visto) el arranque de una nueva serie con lanzamiento simultáneo. La ficha de Montena la ubica en el tramo juvenil desde 12 años y en narrativa contemporánea.",
+      "texto": "Cardinal rule inaugura WILDER WOODS y está recomendado a partir de los 16 años. Interesa a lectores de romance deportivo que disfrutan de la tensión sentimental y los conflictos alrededor de normas que los personajes desafían. Es el primer volumen de la serie de Liz Tomforde.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 16 años, Cardinal rule plantea una relación romántica marcada por la tensión y la transgresión de reglas. Su extensión de 552 páginas corresponde a una novela larga. La presentación editorial destaca el componente sentimental y deportivo, pero no describe situaciones concretas de violencia o sexualidad.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El deporte y las normas que se ponen a prueba sostienen el conflicto romántico de Cardinal rule. Liz Tomforde abre WILDER WOODS con una propuesta centrada en la tensión entre atracción y límites personales. La información editorial permite identificar ese planteamiento, aunque no desarrolla todavía los acontecimientos concretos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jugando fuerte y Perdiendo el control comparten con Cardinal rule la orientación hacia el romance deportivo de Liz Tomforde. La diferencia documentada es su pertenencia a distintas series: los dos primeros títulos citados forman parte de Windy City, mientras Cardinal rule abre WILDER WOODS.",
+      "evidencias": [
+        "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388417764",
+        "isbn-9791388222856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd16abfa8984b7ad",
-  "origen": "gemini-web"
+  "fuente_hash": "794bc5e748f03c7c",
+  "origen": "copilot-web",
+  "encargo": 2
 }

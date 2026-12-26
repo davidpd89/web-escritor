@@ -4,54 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de clásicos románticos y a quienes desean conservar una edición especial de la novela de Emily Brontë. La encuadernación en tapa dura responde mejor a ese interés que a la búsqueda de un ejemplar ligero para transportar habitualmente.",
+      "texto": "Quien prefiere un clásico en tapa dura conmemorativa tiene la novela de 1847 de Emily Brontë. Catherine y Heathcliff, el pequeño salvaje llevado a la casa solariega, protagonizan un amor trágico e imposible.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El carácter conmemorativo y la encuadernación en tapa dura distinguen esta edición de Penguin Clásicos. El volumen contiene 416 páginas en castellano y presenta una cubierta rígida que favorece la conservación del ejemplar y su uso como libro de regalo.",
+      "texto": "Penguin Clásicos firma una edición especial conmemorativa en tapa dura, con traducción revisada. Sus 416 páginas recogen la única obra de Emily Brontë sin cambiar la historia de Catherine y Heathcliff.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar, regalar o releer esta novela de 416 páginas. Kindle responde a un uso diferente: permite llevar la obra en un dispositivo electrónico y adaptar el tamaño del texto durante la lectura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres borrascosas (Clásicos románticos) y Cumbres borrascosas (Penguin Clásicos) son otras presentaciones de la misma novela de Emily Brontë. La particularidad de esta edición es su carácter conmemorativo y su encuadernación en tapa dura, aspectos relevantes para quien busca conservar un ejemplar físico.",
+      "texto": "Estuche Hermanas Brontë junta dos novelas de Emily y Charlotte Brontë en un solo estuche. La noche me envuelve con su oscuridad reúne poemas bilingües, frente a la prosa conmemorativa de Cumbres borrascosas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399060812",
-        "isbn-9791370311360",
-        "isbn-9788491057819",
-        "isbn-9788466391139",
-        "isbn-9788491055280"
+        "isbn-9788491058403",
+        "isbn-9788466246217",
+        "isbn-9791387922412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "794d27aab3bc3e9f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "4247c214d7a65b26",
+  "origen": "meta-web"
 }

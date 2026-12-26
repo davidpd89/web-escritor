@@ -1,35 +1,28 @@
 {
   "id": "isbn-9788417659479",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Franco!, ¿dónde estás? - El día que Pacheco se perdió en el súper (TEATRO), de José María García Páez, se presenta expresamente como una obra teatral. Su título reúne una pregunta dirigida a Franco y una situación protagonizada por Pacheco en un supermercado, por lo que se orienta a lectores interesados en textos dramáticos construidos alrededor de situaciones concretas.",
+      "texto": "Grupos de teatro aficionado tienen dos primeras obras de José María García Páez, cortas, de una hora aproximada cada una. Comedia sobre desaparición del cuerpo de Franco y drama de Pacheco perdido en el súper se reparten el volumen.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Franco!, ¿dónde estás? - El día que Pacheco se perdió en el súper (TEATRO) se publica en tapa blanda y tiene 134 páginas. Eride Ediciones firma esta edición en castellano de la obra de José María García Páez, fechada en octubre de 2019.",
+      "modulo": "encaje_documentado",
+      "texto": "Sorpresas y supuestos hasta el final sostienen la comedia desenfadada de la sepultura vacía. El día que Pacheco se perdió en el súper cambia a drama actual sobre sociedad y personas de la tercera edad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sainetes para un mundo WOKE es la comparación más directa con ¡Franco!, ¿dónde estás? - El día que Pacheco se perdió en el súper (TEATRO), porque ambos títulos remiten a formas de escritura dramática. José María García Páez firma las dos obras, pero Sainetes para un mundo WOKE identifica expresamente piezas breves y una temática contemporánea, mientras que ¡Franco!, ¿dónde estás? - El día que Pacheco se perdió en el súper (TEATRO) presenta una situación concreta mediante una pregunta y un episodio cotidiano.",
+      "texto": "Sainetes para un mundo WOKE reparte sátira en doce sainetes de Arniches y hermanos Quintero contra ideología WOKE. Aquí hay dos obras de una hora: Franco desaparecido y Pacheco entre pasillos del súper.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387643362"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd8f10fa14bf9691",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bfa4d259e8ec8ad5",
+  "origen": "meta-web"
 }

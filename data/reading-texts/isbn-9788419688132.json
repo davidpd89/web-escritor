@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, Jane Eyre figura entre las novelas románticas juveniles y la ficción literaria. Charlotte Brontë es la autora de esta obra, que Alfaguara publica en castellano con 632 páginas. Su clasificación permite situarla entre los clásicos literarios que también se presentan al público juvenil.",
+      "texto": "Desde los 12 años, los lectores de romance clásico pueden conocer a Jane Eyre mediante una edición íntegra e ilustrada. La protagonista abandona el orfanato para trabajar como institutriz de Adèle en Thornfield Hall. Su relación con Edward Rochester combina atracción sentimental y un secreto que amenaza la confianza entre ambos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "genero_amazon",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos comparte con Jane Eyre, de Alfaguara, la misma novela de Charlotte Brontë, cuyo conflicto gira en torno al amor, la independencia y la superación. La versión de Alfaguara se distingue por sus 632 páginas y por aparecer clasificada también como ficción romántica juvenil desde los 12 años.",
+      "modulo": "encaje_documentado",
+      "texto": "Jane Eyre intenta construir una vida independiente después de crecer sin familia. Su empleo en Thornfield Hall la acerca a Edward Rochester, cuyo interés por ella aumenta durante la convivencia. El conflicto romántico se desarrolla bajo la amenaza de un secreto oculto en la mansión, que introduce incertidumbre en la relación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de Laura Agustí acompañan el texto íntegro de Jane Eyre en esta edición de Alfaguara Clásicos. El volumen tiene 632 páginas y se presenta en tapa dura. La combinación de narración completa e imágenes permite seguir la historia de Jane y Rochester sin recurrir a una versión abreviada.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "genero_amazon",
-        "afines_catalogo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jane Eyre, de Club Victoria, también recorre la infancia difícil de la protagonista y su relación con Rochester. La edición de Alfaguara Clásicos incorpora ilustraciones de Laura Agustí y conserva el texto íntegro. El Estuche Hermanas Brontë reúne Jane Eyre con Cumbres borrascosas, permitiendo leer dos historias donde las relaciones amorosas se enfrentan a restricciones sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399083491",
-        "isbn-9791370483005"
+        "isbn-9788491058403",
+        "isbn-9791370311360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2772ed447ea913f",
+  "encargo": 2,
+  "fuente_hash": "1c7292f054a5249b",
   "origen": "copilot-web"
 }

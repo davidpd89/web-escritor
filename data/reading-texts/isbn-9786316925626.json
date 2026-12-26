@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cristina, hija de Lavrans: II. La esposa: 2 encaja con lectores de novela histórica que buscan continuar una lectura iniciada en otro volumen. El título lo identifica como el n.º 2 y sus 542 páginas se alejan de las preferencias de quienes buscan una narración breve e independiente.",
+      "texto": "Segundo tramo de una trilogía ambientada en la Noruega medieval, pensado para quienes siguen sagas históricas centradas en el matrimonio y la hacienda. Tras la boda con Erlend, Cristina asume en Husaby el gobierno de tierras y familia.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 542 páginas permiten incorporar este volumen a una colección física y conservarlo junto a la entrega anterior. Kindle resulta más práctico para transportar una novela de esta extensión, ajustar la tipografía y recuperar el punto de lectura entre sesiones.",
+      "modulo": "encaje_documentado",
+      "texto": "El paso del cortejo a la administración doméstica tensa el vínculo entre los esposos mientras pesan los errores pasados. El conflicto nace del choque entre el carácter despreocupado de Erlend y el orden que reclama Cristina.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Stauros publica este segundo volumen en tapa blanda vertido al español desde el original noruego por Carlos M. Larroque a partir de la tirada de 1921. Incorpora nota editorial, presentación de la autora y notas aclaratorias.",
+      "evidencias": [
+        "traduccion",
+        "editorial",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Cristina, hija de Lavrans: I. La corona (Colección de Literatura Clásica), también de Sigrid Undset. Ambos títulos comparten protagonista nominal y autoría, pero su numeración distingue el orden de lectura: el primero precede al volumen identificado como el n.º 2.",
+      "texto": "Cristina, hija de Lavrans: I. La corona abre el arco amoroso de la pareja, mientras este tomo mide el desgaste cotidiano en Husaby. Con Cristina, hija de Lavrans: III. La cruz difiere en el desenlace: allí la peste y el claustro desplazan el centro familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786316925633",
         "isbn-9786316925572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "905f4366095acb5a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d584425c52b3af4d",
+  "origen": "gemini-web"
 }

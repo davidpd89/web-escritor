@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren el formato del relato a la novela extensa. Sus 208 páginas permiten distribuir la lectura en distintas sesiones, frente a quienes buscan desarrollar una única trama a lo largo de todo un libro.",
+      "texto": "Conecta con quien busca piezas cortas entre memoria y desparpajo: Amandititita y Amanda Lalena Escalante mezclan vivencia y ficción sin ajustarse a un molde. El libro rebaja el escaparate de celebridad para mostrar un pulso más áspero.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura permite conservar el volumen para futuras relecturas o regalarlo. Con 208 páginas, tiene una extensión moderada para quienes alternan la lectura en casa con los desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Avanza por estampas y apuntes donde la ironía convive con el roce de la vida diaria. No sigue una confesión cronológica, sino piezas breves que alternan fabulación y vivencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Un día contaré esta historia comparte voz y trayectoria de la autora, pero aquí predomina el collage de relatos y fabulación. Frente a Cuentos completos, de registro más clásico y fantástico, el volumen apuesta por una cercanía coloquial y punzante.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073855754",
+        "isbn-9791387624606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d9bc7915ec1e935",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ccb8983ad946452a",
+  "origen": "gemini-web"
 }

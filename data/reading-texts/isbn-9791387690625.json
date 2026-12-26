@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jay Kristoff firma El imperio del amanecer, título que lo identifica como el n.º 56 de Noches Negras. Sus 980 páginas y su clasificación en aventuras, fantasía y terror marcan una lectura extensa dentro de esa colección.",
+      "texto": "Quien sigue la trilogía de El imperio del vampiro llega aquí a su tercer tomo, de 980 páginas. Gabriel de León, ya sin esperanza de acabar con la noche eterna, busca venganza contra el Rey Eterno.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gabriel y sus hermanos leales entran en un imperio asolado por la guerra mientras avanzan las legiones de la noche. La traición y la pérdida de confianza sostienen el acto final del último santo de plata.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nocturna Ediciones publica El imperio del amanecer en tapa blanda y en castellano. El dato decisivo es su volumen: 980 páginas en un solo tomo, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "GonzaloM.Art ilustra este cierre de trilogía publicado por Nocturna Ediciones en tapa blanda. Su extensión, cercana a mil páginas, marca una lectura de final de saga y no un volumen independiente.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rey Dolor: 53 (Noches Negras), de Joe Hill, comparte colección con El imperio del amanecer: 56 (Noches Negras). La cercanía es de serie editorial y de tono oscuro sugerido por ambos títulos, con autores distintos, Jay Kristoff frente a Joe Hill.",
+      "texto": "Cosamala (Novela Gótica) / Wicked Thing (a Gothic Novel) convierte un crimen real de la guerra civil en historia de brujas. Frente a ese anclaje histórico, este cierre despliega una guerra fantástica contra el Rey Eterno y las legiones de la noche.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387690595"
+        "isbn-9786073948531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e14fe69fe22bbf1",
+  "encargo": 2,
+  "fuente_hash": "326b506b07ef9f64",
   "origen": "meta-web"
 }

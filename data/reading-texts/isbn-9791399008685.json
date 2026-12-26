@@ -1,48 +1,41 @@
 {
   "id": "isbn-9791399008685",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Progenie, de Jack Ketchum, se cataloga en terror para adultos y suma 256 páginas. La edición en castellano es de La biblioteca de Carfax, con fecha 2026-11-09. El título, sin subtítulo, no anuncia lugar ni protagonista.",
+      "texto": "Seguidores de Temporada baja regresan diez años después a Dead River caníbal reconstruido. Jack Ketchum acosa matrimonio con bebé mediante clan de la Mujer superviviente. María Pérez de San Román traduce 256 páginas ilustradas por Rafael Martín Coronel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "traduccion",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda reúne Progenie en La biblioteca de Carfax. La edición citada es en castellano y su fecha es 2026-11-09. No figura Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Clan busca criatura para imbuirse espíritu y recuperar fuerza tras masacre anterior. Amiga que huye de marido llega con hijo pequeño a vivienda acosada. Calma aparente esconde reconstrucción caníbal preparada.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Temporada baja: 36 es el afín más cercano por autor, Jack Ketchum, y por editorial. Progenie se distingue porque su título no lleva numeración añadida.",
+      "texto": "Temporada baja cierra verano en Dead River, pueblecito costero de Maine tranquilo. Rituales de un culto desaparecido acepta trato de admirador poderoso sobre obra. Progenie vuelve diez años después por bebé matrimonial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412822137"
+        "isbn-9788412822137",
+        "isbn-9791399183153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "990f091d89791226",
+  "encargo": 2,
+  "fuente_hash": "3881c876181b2d1b",
   "origen": "meta-web"
 }

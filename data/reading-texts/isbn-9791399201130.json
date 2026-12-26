@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791399201130",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro Serrano firma este poemario brevísimo identificado como el n.º 46 en su título. Encaja con lectores habituales de poesía contemporánea en castellano que buscan piezas concisas.",
+      "texto": "Lectores de poesía crítica miran cultura digital y redes afectando belleza y poesía. Pedro Serrano usa lenguaje directo, emocional y crudo en 86 páginas de crisis. Destrucción y esperanza contrastan con fragilidad y belleza.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Poesía actúa heroica y ética como resistencia social frente a nihilismo y fascismo. Posverdad, crisis ecológica y mundo superficial tecnológico se denuncian. Autenticidad y sensibilidad valen frente a vulnerabilidad estética humana.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ochenta y seis páginas forman el ejemplar de Chamán Ediciones en tapa blanda, único formato registrado en el catálogo. Su publicación del 2026-11-09 fija una edición impresa compacta en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del nombre indaga palabra y silencio entre íntimo y colectivo. 365 cartas de amor funde poesía y prosa entre enero y junio. Idolatría ataca redes, posverdad y superficialidad cibernética.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399291933",
+        "isbn-9791388290008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab6edaea30ebd5cc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5fce2d7d1c166409",
+  "origen": "meta-web"
 }

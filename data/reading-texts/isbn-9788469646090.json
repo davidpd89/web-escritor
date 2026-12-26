@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mar Benegas firma el número 5 de Único y Cencerro, El castillo encantado, pensado a partir de 3 años dentro de libros didácticos. Sus 48 páginas y el humor con animales lo sitúan en lectura infantil breve de fantasía.",
+      "texto": "Desde los 3 años, el quinto libro de Único y Cencerro sirve a quienes empiezan a reconocer palabras y disfrutar de historias rimadas. El unicornio y su amigo perro exploran un castillo aparentemente vacío donde escuchan un ruido inesperado. El misterio se presenta con humor, ilustraciones y dos tipos de letra que facilitan el acercamiento a la lectura.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El castillo encantado tiene 48 páginas y está recomendado desde los 3 años. Combina mayúsculas y letra ligada con versos rimados, lo que permite reconocer distintas formas de escritura durante la lectura acompañada. Las ilustraciones a todo color de Marisa Morea ayudan a seguir la exploración del castillo y el misterio que encuentran Único y Cencerro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "titulo",
-        "genero_amazon",
-        "numero_paginas"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Único y Cencerro, 3. El Gran Mago (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Único y Cencerro) comparte serie, edad y extensión breve, con un mago en vez de un castillo encantado. Abril Abremundos 1 - El bosque susurrador es middle grade de magia y aventuras, para lectores mayores que los de 3 años.",
+      "texto": "Único y Cencerro, 4. Lili no puede dormir comparte con El castillo encantado los protagonistas, las rimas y el aprendizaje mediante mayúsculas y letra ligada. En la cuarta entrega, el unicornio ayuda a un hada que ha dejado de soñar; en la quinta, los dos amigos investigan un ruido dentro de un castillo aparentemente abandonado. El humor y la magia acompañan ambas lecturas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788469646076",
-        "isbn-9791387972936"
+        "isbn-9788469646083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98cdfdc827ff719e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2894608781603371",
+  "origen": "copilot-web"
 }

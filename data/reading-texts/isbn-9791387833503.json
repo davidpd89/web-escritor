@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Epistolar es la pista de clasificación para Carta de una desconocida (Clásicos), de Stefan Zweig, en 96 páginas. Arpa Editores la coloca entre clásicos y narrativa contemporánea, con la carta como forma central.",
+      "texto": "La confesión epistolar de Carta de una desconocida interesa a lectores de ficción psicológica sobre amores obsesivos. Una mujer reconstruye mediante una carta su dedicación vital a un escritor que apenas conserva recuerdos de ella. El relato examina la desigualdad entre quien convierte una relación en el centro de su existencia y quien ni siquiera la reconoce.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un escritor recibe el día de su cumpleaños una carta de una mujer que afirma haberlo amado durante años sin obtener reconocimiento. La narración reconstruye ese vínculo unilateral desde la adolescencia hasta la madurez. El contraste entre la memoria obsesiva de ella y el olvido de él convierte el relato en una exploración de la dependencia sentimental.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Carta de una desconocida se publica en una nueva traducción del alemán de Luis Fernando Moreno Claros, que incorpora notas explicativas. Marta Sanz firma el posfacio de esta edición de Arpa Editores. El volumen tiene 96 páginas y recupera el relato publicado originalmente en 1922.",
+      "evidencias": [
         "sinopsis_editorial",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amok (Clásicos) comparte colección Clásicos y autor, pero no la forma de carta de una desconocida. Novela de ajedrez (Clásicos) también es de Stefan Zweig en Arpa Editores y traslada el centro al ajedrez.",
+      "texto": "Carta de una desconocida aparece también dentro de Novela de ajedrez- 24 horas en la vida de una mujer- carta de una desconocida/ momentos estelares de la humanidad, junto a otras obras de Stefan Zweig. La edición independiente permite concentrarse en la confesión de una mujer ignorada por el hombre al que ama. Su estructura epistolar sostiene una tensión íntima distinta del duelo ajedrecístico incluido en la recopilación.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387833510",
+        "isbn-9788497947411",
         "isbn-9788495359476",
         "isbn-9791387833527"
       ]
@@ -30,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e53675b2f9349d76",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7f7f4d4ff7a9b8b5",
+  "origen": "copilot-web"
 }

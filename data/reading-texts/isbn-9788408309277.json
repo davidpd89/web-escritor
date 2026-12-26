@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Empresa y Talento enmarca Emprende en positivo (Empresa y Talento), volumen de 256 páginas escrito por Natalia de Santiago. Booket lo edita en castellano desde el 2025-10-22 para lectores interesados en economía aplicada y emprendimiento.",
+      "texto": "Emprende en positivo explica cómo gestionar las finanzas de un negocio propio y afrontar sus obligaciones económicas. Está pensado para autónomos, pequeños empresarios y trabajadores que preparan su primera actividad independiente. Natalia de Santiago aborda las cuentas, las decisiones de rentabilidad y los trámites que suelen complicar el comienzo de un proyecto.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las relaciones con Hacienda, la Seguridad Social y las entidades bancarias ocupan un lugar importante en Emprende en positivo. Natalia de Santiago parte de los problemas administrativos y financieros que encuentra quien pone en marcha un negocio. Su enfoque desmonta las expectativas de enriquecimiento fácil y enseña a interpretar las cuentas para decidir con mayor criterio.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de bolsillo · Booket concentra las 256 páginas de Emprende en positivo (Empresa y Talento) en tapa blanda. No figuran ediciones digitales ni en tapa dura en el catálogo.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "titulo",
-        "formato_edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Invierte en ti: Edición limitada a precio especial (Colección Especial), de Natalia de Santiago mantiene la voz de la autora pero gira hacia el ahorro y la inversión personal. Los trucos de los ricos: 92 trucos para multiplicar tu dinero, proteger tu patrimonio y reducir tus impuestos legalmente (Empresa y Talento), de Juan Haro conserva el marco temático y recurre a pautas numeradas.",
+      "texto": "Invierte en ti y Emprende en positivo comparten una aproximación accesible a las decisiones financieras. El primero explica cómo administrar el presupuesto personal, elegir banco y preparar inversiones; el segundo traslada esa preocupación a la actividad empresarial. La diferencia está en que Emprende en positivo incorpora obligaciones fiscales, trámites y rentabilidad del negocio.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326809",
-        "isbn-9788423439218"
+        "isbn-9788408326809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "841f4b39e9b53702",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "abaa56a8162d6522",
+  "origen": "copilot-web"
 }

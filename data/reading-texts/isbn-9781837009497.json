@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angela Henry firma una novela de 324 páginas que la editorial sitúa en misterio y también en familia y crianza. Esa doble adscripción orienta la búsqueda hacia un conflicto doméstico dentro del thriller psicológico que anuncia La otra mujer.",
+      "texto": "A lectoras y lectores de thriller doméstico sobre infidelidad y desaparición. Angela Henry enfrenta a Paige Nichols con Cara Morton, colega de su marido Aaron en la facultad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una acusación de Cara amenaza la carrera universitaria de Aaron y un matrimonio recompuesto a duras penas. Cuando Cara desaparece, Paige duda entre secretos propios, mentiras del marido y juego peligroso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de la esposa perfecta: Su vida es perfecta. Su vida es una mentira. (SUSPENSE / THRILLER), de Liane Child, comparte el terreno del matrimonio y la apariencia engañosa. Frente a esa esposa perfecta, La otra mujer pone el acento en la figura de la otra dentro de un thriller psicológico de Angela Henry.",
+      "texto": "La asistenta de Freida McFadden comparte suspense psicológico doméstico y giros constantes. La traición pone a una abogada a defender su inocencia tras el engaño del marido, en la serie Olivia Sinclair.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410644687"
+        "isbn-9788466390729",
+        "isbn-9788410646971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5a016edcadcaf0d",
+  "encargo": 2,
+  "fuente_hash": "b00d9853bafffc36",
   "origen": "meta-web"
 }

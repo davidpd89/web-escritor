@@ -1,35 +1,39 @@
 {
   "id": "isbn-9791387504243",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Séneca es el autor de El libro de oro, clasificado en filosofía y publicado por Cypress en castellano. Sus 102 páginas lo sitúan como lectura breve frente a ediciones más extensas del mismo autor. Quien quiera acercarse a Séneca sin afrontar un volumen largo tiene aquí esa medida concreta.",
+      "texto": "Conviene a quien prefiere sentencias breves a un tratado seguido para acercarse a Séneca. Reúne casi 700 en 102 páginas, aunque la colección no procede de una selección hecha por el propio filósofo cordobés.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cypress fecha El libro de oro el 15 de marzo de 2026 y lo presenta en tapa blanda, con 102 páginas en castellano. Es el único formato recogido: no aparecen Kindle ni audiolibro. La elección, por tanto, no es entre soportes, sino si esa edición breve de Séneca encaja por extensión.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Filosofía senequiana en forma de sentencias: cada unidad se lee por separado y permite saltar entre asuntos sin seguir un argumento continuo. Esa fragmentación es también su límite, porque el contexto de cada frase queda fuera del volumen.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a Lucilio: 89 transmite principios estoicos en cartas dirigidas a un amigo concreto. El libro de oro cambia el destinatario y la continuidad epistolar por casi 700 sentencias independientes para consultar por piezas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399285024",
+        "isbn-9791388182495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a8d88b33a90e620",
+  "encargo": 2,
+  "fuente_hash": "de93d83582fde930",
   "origen": "meta-web"
 }

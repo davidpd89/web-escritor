@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a la lectura infantil compartida, Stitch. Cine en casa: Cuento y proyector acompaña a Lilo, Stitch y la familia Pelekai en situaciones como un concurso canino o una competición de surf. La edición de Libros Disney suma 30 páginas en tapa dura y un proyector de diapositivas con 20 imágenes.",
+      "texto": "Niños desde los 3 años fans de Lilo y Stitch tienen aquí cuento interactivo con proyector de diapositivas y 20 imágenes. Compiten en concurso canino, celebran el Día de las Mascotas en la escuela y surfean en playas hawaianas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 3 años, 30 páginas en tapa dura y 772 g piden lectura acompañada para manejar el proyector. Las 20 imágenes de la ‘ohana se proyectan mientras la familia Pelekai pasa del concurso canino a las olas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Stitch. Mi libro para llevar, de Disney por centrarse en el personaje en formatos pensados para acompañarlo, pero añade proyección de diapositivas sobre la lectura. A diferencia de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, articula 30 páginas en torno a un dispositivo óptico con 20 imágenes.",
+      "texto": "Pesadilla antes de Navidad. Cine en casa: Cuento y proyector revive a Jack Skelleton, Rey Calabaza cansado de Halloween. Stitch. Cine en casa proyecta a la familia Pelekai entre surf y concurso canino.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901998",
-        "isbn-9791387901516"
+        "isbn-9791387526986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8822224c784de0fe",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "699544cedfff69be",
+  "origen": "meta-web"
 }

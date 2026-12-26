@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "384 páginas de cuentos de Edgar Allan Poe forman una colección amplia para leer relatos de terror por separado. Cuentos de terror no se presenta como una novela ni como un único caso continuado.",
+      "texto": "Para lectores de Poe que quieren catorce relatos en un volumen. Incluye Usher, el crimen de la calle Morgue y la carta robada, en traducción de Gabriela Bustelo y 384 páginas de tapa blanda. Sirve también a aspirantes a narrativa breve, por prosa modelo e huella detectivesca y de terror.",
       "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas",
-        "autores",
-        "titulo",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos de terror, de Edgar Allan Poe, consta únicamente en tapa blanda con Austral Editorial y suma 384 páginas en castellano. Al no figurar Kindle ni audiolibro, la decisión se reduce a aceptar ese volumen impreso, fechado el 2026-10-07, o buscar otra recopilación del autor.",
+      "modulo": "encaje_documentado",
+      "texto": "Terror y detectivesco conviven en prosa modelo para aspirantes a narrativa breve. Huella en Baudelaire, Dostoievski, Cortázar y Stephen King, además de pintores y cine, enmarca piezas maestras universales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Narraciones extraordinarias ofrece otra recopilación de Edgar Allan Poe con un título menos centrado en el terror. La máscara de la muerte roja y otros cuentos góticos destaca un relato concreto en su título, frente al planteamiento general de Cuentos de terror.",
+      "texto": "Drácula concentra gótico en un mito vampírico novelado de Bram Stoker. Cuentos góticos reparte miedo entre Shelley, Brontë, Bécquer y Poe; Cuentos de terror se queda con catorce piezas de un solo autor.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057659",
-        "isbn-9788441444805",
+        "isbn-9788408326816",
         "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f97611d9b74995a7",
+  "encargo": 2,
+  "fuente_hash": "6b99f8db93bd59b2",
   "origen": "meta-web"
 }

@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Proyecto Filo-Sofía, de Juan López Márquez, se sitúa entre la ciencia ficción y las aventuras. Su clasificación combina la ficción especulativa con una orientación aventurera, dentro de una obra publicada por Ediquid. El título identifica un proyecto denominado Filo-Sofía como referencia central.",
+      "texto": "Se lo recomendaría a lectores de ciencia ficción sobre máquinas que piensan. Juan López Márquez plantea en 354 páginas qué significa ser libre cuando inteligencia artificial aprende por sí misma.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Proyecto Filo-Sofía puede elegirse en tapa blanda o Kindle. La edición impresa de Ediquid tiene 354 páginas y lleva el ISBN 9789564242019. Ambos formatos corresponden a la obra en castellano de Juan López Márquez, clasificada entre ciencia ficción y aventuras.",
+      "modulo": "encaje_documentado",
+      "texto": "Premisa distópica de androides e inteligencias artificiales reducida a una pregunta: libertad humana frente a máquina autónoma. Aventura y reflexión filosófica se anuncian ya en título Proyecto Filo-Sofía.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "isbn13",
-        "idioma",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horus 9 se presenta como novela de aventuras de ciencia ficción; este pone centro en máquina que aprende a pensar y en libertad humana. Sombras de los Andes sugiere escenario andino en título, frente a conflicto de inteligencia autónoma.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786125214171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4fd9ded14bccbe1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1486e34a908cea9e",
+  "origen": "meta-web"
 }

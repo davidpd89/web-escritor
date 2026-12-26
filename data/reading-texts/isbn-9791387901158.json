@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequecuentos de Zootrópolis 2 ofrece una historia breve de aventuras de Disney pensada para público infantil. Con 28 páginas publicadas por Libros Disney en castellano, se adapta a las primeras lecturas o a la lectura compartida.",
+      "texto": "Niños de 3 años que coleccionan sus primeros clásicos Disney tienen aquí Zootrópolis 2 en formato pequeño. Es un pequecuento de cartón y color, pensado para manos pequeñas y lecturas repetidas con un adulto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "saga_amazon",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Su encuadernación en libro de cartón permite manipular las 28 páginas de forma resistente durante la lectura. Al tratarse de un pequescuento de Disney en castellano, se lee de principio a fin como un relato corto de aventuras.",
+      "texto": "El cartón colorido permite hojear, señalar imágenes y volver a la historia sin cuidar páginas frágiles. Su tamaño pequeño lo hace manejable para la primera colección de clásicos de Disney en casa.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 28 páginas y la indicación de 3 años encajan con una lectura breve compartida. Pequecuentos Disney apuesta por historias grandes en formato pequeño, más de mirar y escuchar que de leer en solitario.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Rey León. Pequeños tesoros Disney comparte el enfoque de cuento infantil breve de la misma editorial, pero cambia el universo de Zootrópolis 2 por el de El Rey León. Por su parte, Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney) adopta el formato cómic con mayúsculas en vez de un libro de cartón.",
+      "texto": "7 cuentos de Lilo & Stitch reúne siete historias traviesas en un recopilatorio. Zootrópolis 2 concentra una sola historia en cartón para niños de 3 años, con un manejo más sencillo y resistente.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "edicion",
-        "titulo"
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788419487704",
-        "isbn-9791387901905"
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b1d1df5e5ffa860",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "082124cd44091697",
+  "origen": "meta-web"
 }

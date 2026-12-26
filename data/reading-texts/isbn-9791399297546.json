@@ -1,36 +1,28 @@
 {
   "id": "isbn-9791399297546",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marc Sans firma La chica del puente en Ápeiron Ediciones, con 148 páginas. Quien busca misterio en una novela corta, por extensión, tiene aquí ese dato frente a volúmenes más largos del mismo sello.",
+      "texto": "La chica del puente interesa a lectores de intriga policial protagonizada por investigadores con conflictos personales. El sargento Joan Par, de la Comisaría General de Investigación Criminal, recibe un caso mientras afronta la muerte reciente de su novio por sobredosis. La premisa combina el trabajo policial con las consecuencias emocionales de una pérdida traumática.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "148 páginas suma Ápeiron Ediciones en tapa blanda para La chica del puente. No consta Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El estado emocional del sargento Joan Par introduce una dificultad personal en el inicio de La chica del puente. Su incorporación a un nuevo caso coincide con el duelo por la muerte de su pareja. La narración plantea así una investigación criminal desde la perspectiva de un agente afectado por un acontecimiento reciente que condiciona sus circunstancias.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lengua de oro, de Luis Carlos Hernández, comparte sello Ápeiron Ediciones y misterio como marco. Se separa por autor y por el objeto del título, lengua de oro frente a chica del puente de Marc Sans.",
+      "texto": "La lengua de oro y La chica del puente presentan personajes vinculados profesionalmente a la investigación. En la primera, Karen Fulwider ha trabajado en la policía de Nueva York y ejerce como investigadora privada. Marc Sans sitúa a Joan Par dentro de una unidad policial y añade el trauma causado por la muerte de su novio como conflicto personal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791399297553"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37e4eb23aa9a9a91",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a5ef9335259725ef",
+  "origen": "copilot-web"
 }

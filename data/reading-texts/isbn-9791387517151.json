@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marie Baviera escribe para público juvenil una historia de romance ligada a la nieve, según su título. Sus 352 páginas dan extensión de novela juvenil completa, no de relato breve.",
+      "texto": "Desde los 12 años, la historia de Sofie combina duelo familiar, primer amor y Navidad en White Falls. Interesa a lectores juveniles de romances emotivos donde los recuerdos condicionan las relaciones presentes. El diario de su madre y el reencuentro con Josh impulsan una búsqueda personal mientras su futuro universitario permanece incierto.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Roca Infantil edita Todos los te quiero que escribimos en la nieve en tapa blanda de 352 páginas y en Kindle. Esas son las dos presentaciones indicadas para Marie Baviera.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años marcan la edad recomendada para esta novela navideña. La muerte de la madre de Sofie, el distanciamiento con su padre y la incertidumbre sobre su ingreso universitario aportan los conflictos más delicados. El romance con Josh incluye atracción y acercamientos sentimentales, sin que la historia se presente como una relación adulta.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sofie llega a White Falls con una relación difícil con la Navidad, marcada por la ausencia de su madre. El hallazgo de un diario familiar la lleva a investigar el pasado materno y a recuperar el contacto con Josh, a quien conocía desde pequeña. La narración entrelaza el duelo, los secretos familiares y una segunda oportunidad sentimental durante las fiestas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de ghosting para principiantes (Ficción crossover), de Clara Duarte, pone el foco en el ghosting. Todos los te quiero que escribimos en la nieve, de Marie Baviera, lo pone en unos te quiero escritos en la nieve.",
+      "texto": "En un mar de recuerdos también relaciona el primer amor con el duelo y los vínculos familiares, pero se presenta como un romance sin escenas sexuales explícitas. Todos los te quiero que escribimos en la nieve sitúa esos conflictos durante la Navidad y utiliza el diario de una madre fallecida para impulsar la historia. Cambio de planes comparte la atención a una protagonista que debe reconsiderar su situación personal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427255692"
+        "isbn-9791399115529",
+        "isbn-9788468383095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17feec219be6cbf6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e89af44058126934",
+  "origen": "copilot-web"
 }

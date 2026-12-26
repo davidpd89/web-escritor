@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 10 de Roboco y yo, manga de comedia de Shuuhei Miyazaki. Motsuo afronta agradecer chocolates de San Valentín mientras Roboco busca seguidores en redes sociales.",
+      "texto": "A partir de 9 años, lectores de comedia absurda llegan al nº 10 con Motsuo agradeciendo chocolates de San Valentín a todas las chicas. Roboco, sirvienta robótica parodiada, batalla por conseguir más seguidores en redes sociales.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada desde 9 años para parodia de sirvientas robóticas con giro absurdo. Chocolates de San Valentín y búsqueda de seguidores en redes son conflictos ligeros de Motsuo y Roboco.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Roboco, sirvienta mecánica, convierte la parodia en el motor cómico del tomo. Motsuo debe corresponder los chocolates recibidos por San Valentín mientras ella persigue audiencia en redes sociales.",
+      "texto": "Agradecer regalos amorosos y ganar seguidores convierten retos cotidianos en batallas cómicas paralelas. Motsuo y Roboco compiten en frentes sociales distintos dentro de parodia robótica.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo publica en rústica sin solapas con s/cub., con 184 páginas, y también en Kindle. No figura tapa dura ni audiolibro.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Gintama nº 11/26 sitúa su comedia irreverente en Edo, con Hideaki Sorachi como autor. Roboco y yo nº 10 centra el humor en una sirvienta robótica, Motsuo y los chocolates de San Valentín.",
+      "texto": "Gintama nº 11/26 trae caos irreverente de nuevo a Edo en comedia. Roboco y yo nº 10 concentra absurdo en sirvienta robótica, chocolates de San Valentín para Motsuo y seguidores buscados por Roboco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -43,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e995fb2a38a12ba",
+  "encargo": 2,
+  "fuente_hash": "ba0d15e8e6de8bbb",
   "origen": "meta-web"
 }

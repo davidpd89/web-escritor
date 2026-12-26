@@ -4,37 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras y ciencia ficción en un volumen breve de 96 páginas. Quien busque una novela larga para adultos o un cómic encontrará aquí otra propuesta.",
+      "texto": "Esta primera aventura espacial puede atraer a lectores infantiles interesados en misiones de rescate y protagonistas jóvenes. Milo y Lina Graf deben atravesar territorios peligrosos para recuperar a sus padres, capturados por las fuerzas imperiales, en una narración de 96 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Sus 96 páginas hacen que el volumen resulte manejable para lectores infantiles.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Star Wars. The High Republic: Tormenta Creciente (novela) (Star Wars: Novelas) en compartir autor, Cavan Scott, y universo. Se diferencia porque este título se presenta como Narrativa 1 y tiene 96 páginas.",
+      "texto": "Transformers / regreso al futuro: 1 comparte con Star Wars. Aventuras en el espacio salvaje. La huida la presencia de peligros vinculados a fuerzas enemigas. El primero introduce una máquina temporal que despierta el interés de los Decepticons, mientras el segundo desarrolla una misión espacial de rescate familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411121156"
+        "isbn-9788467948011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b6e0c066f3b70c1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "19ab79e406827d24",
+  "origen": "chatgpt-web"
 }

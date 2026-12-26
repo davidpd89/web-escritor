@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recorridos por la historia acoge El arcón del diablo, de Santiago Blasco, y el título lo identifica como el n.º 2. Novela histórica y misterio se cruzan en una extensión de 538 páginas.",
+      "texto": "El arcón del diablo interesa a lectores de misterio histórico que buscan una investigación conectada con leyendas medievales. Santiago Blasco alterna el Toledo del siglo XV con una sucesión de asesinatos contemporáneos. El origen de un arcón decorado con figuras extrañas relaciona ambos periodos mediante una amenaza persistente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "538 páginas en tapa blanda publica Tinta y Seda S.l. para El arcón del diablo: 2 (Recorridos por la historia). Esa es la única encuadernación registrada para Santiago Blasco en este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Un encargo secreto realizado a un tallista de Toledo a finales del siglo XV desencadena un misterio que reaparece siglos después. La adquisición del arcón precede a varias muertes ejecutadas mediante técnicas de tortura medieval. La investigación enfrenta explicaciones históricas con la posibilidad de una influencia sobrenatural.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El arcón del diablo recupera La caja almoneda, publicada originalmente en 2009, mediante una revisión que amplía el texto. El nuevo título mantiene el misterio del arcón negro y su relación con las leyendas de Toledo. La edición de 2026 permite leer esta versión revisada de la historia de Santiago Blasco.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tabla de Flandes también relaciona un enigma antiguo con una investigación contemporánea, aunque desarrolla su misterio como un juego de trampas. El arcón del diablo incorpora asesinatos inspirados en torturas medievales y leyendas de Toledo. La puerta del infierno comparte el interés por los escenarios históricos inquietantes, con una ambientación minera en Mazarrón.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409909933",
+        "isbn-9788466357869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cda27a40170a51cc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "466fbb52c749196d",
+  "origen": "copilot-web"
 }

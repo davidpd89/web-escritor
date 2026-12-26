@@ -1,45 +1,37 @@
 {
   "id": "isbn-9791388036484",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apapachar, de Andrea Bravo Camacho, es un poemario en castellano de 60 páginas publicado por Cuatro Hojas. Su extensión lo sitúa entre los libros de poesía que se leen por piezas sueltas, sin seguir una trama de principio a fin. El título, un solo verbo, marca el tono íntimo que cabe esperar frente a un poemario narrativo o histórico.",
+      "texto": "Quien sale de años de silencio y busca refugio en pensamientos rescatados encuentra a Andrea Bravo Camacho. Su primer manuscrito guardado bajo llave se abre en un viaje donde escribir sostiene en días grises.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Entre paredes de hospital aparece un don que convierte vulnerabilidad en fortaleza. La historia se desnuda como superación: alzarse sigue siendo posible incluso cuando el día pesa.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Apapachar se vende en tapa blanda de Cuatro Hojas, con 60 páginas e ISBN 9791388036484. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. Con 60 páginas, es la edición completa en papel que hay que valorar, no una versión recortada de otra mayor.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "isbn13",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez, comparte con Apapachar el formato de poemario breve en Cuatro Hojas. La diferencia visible está en el título: Apapachar nombra un gesto, mientras Calma desinquieta opone calma y desasosiego.",
+      "texto": "Cuando dejó de llover, de Yago Gómez Duro, recorre las ruinas del desamor en un poemario íntimo. Apapachar pone el centro en el silencio roto y en la escritura descubierta en el hospital.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388036637"
+        "isbn-9791388007248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a12640d2757aa6fc",
+  "encargo": 2,
+  "fuente_hash": "fc0db3d8d78d3a25",
   "origen": "meta-web"
 }

@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hideaki Sorachi coloca este Gintama nº 10/26 (Manga Shonen) entre Gintama nº 09/26: 9 (Manga Shonen) y Gintama nº 11/26. Planeta Cómic lo fechó el 2026-07-15, antes de la entrega que devuelve el caos a Edo.",
+      "texto": "Lectores de Gintama abren el nº 10/26 con Tosshy, personalidad otaku de Hijikata, por espada encantada. Hideaki Sorachi lo enfrenta a la guardia de Tsû Terakado por el club de fans oficial.",
       "evidencias": [
-        "autores",
         "titulo",
-        "afines_catalogo",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "560 páginas en tapa blanda forman la edición de Planeta Cómic, también en Kindle. No hay audiolibro ni tapa dura entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "12 años marca la recomendación para el nº 10/26, shōnen juvenil de 560 páginas en tapa blanda o Kindle. Hay maldición de espada encantada, enfrentamiento con guardia personal, quejas en puesto ambulante y propagación de un virus nuevo, todo en tono loco y divertido de Hideaki Sorachi.",
       "evidencias": [
+        "edad_recomendada",
+        "titulo",
+        "genero_amazon",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tosshy, personalidad otaku de Hijikata, reaparece por una espada encantada y disputa ser club de fans oficial de la idol frente a su guardia personal. El volumen suma quejas por doquier en un puesto ambulante y un virus nuevo que se propaga, episodios cotidianos llevados al disparate.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gintama nº 11/26 lleva el caos de nuevo a Edo en clave de comedia irreverente. Este nº 10/26 (Manga Shonen) comparte autor, Hideaki Sorachi, y lugar en la misma secuencia numerada.",
+      "texto": "Gintama nº 11/26 vuelve al caos de Edo y al declive samurái tras los amanto. Gintama nº 09/26 se presenta como serie popular en Japón; este 10 se queda con Tosshy, espada encantada y club de fans de una idol.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791387919177",
         "isbn-9791388100383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e32a71d16c85c03b",
+  "encargo": 2,
+  "fuente_hash": "f90319ae1a6505fc",
   "origen": "meta-web"
 }

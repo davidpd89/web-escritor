@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras e historia que quieren leer a Alexandre Dumas en una novela de 512 páginas. No encaja con quien busque una lectura breve o un texto de pocas páginas.",
+      "texto": "Quienes disfrutan de los clásicos de capa y espada encontrarán una narración construida alrededor de continuas peripecias. Los duelos, las amenazas palaciegas y los desplazamientos por Francia acompañan una historia donde la amistad y la lealtad determinan las decisiones de los protagonistas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 512 páginas de Alexandre Dumas en un volumen más ligero que una edición rígida para leer fuera de casa. A cambio, la cubierta flexible se marca antes en mochila y exige cuidado al abrirlo del todo. Al no constar en Kindle, quien quiera evitar el grosor en papel no tiene alternativa digital en esta ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "La acción alterna enfrentamientos en caminos y posadas con conspiraciones en los corredores del Louvre. La tradición folletinesca permite combinar episodios de peligro, relaciones sentimentales y momentos de melancolía sin abandonar el impulso aventurero.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El conde de Montecristo (Clásicos ilustrados) por autoría y por el terreno de la aventura histórica. Se diferencia de Historia de un cascanueces, cuyo arranque navideño apunta a un relato distinto.",
+      "texto": "El conde de Montecristo comparte la estructura folletinesca y el protagonismo de los cambios inesperados. Frente a la complejidad argumental de aquella novela, Los tres mosqueteros concede especial importancia a la camaradería, los combates y las aventuras compartidas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418395574",
-        "isbn-9788413626703",
-        "isbn-9788412882773"
+        "isbn-9788413626703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5aa3b9f3959e3b34",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "60ca5fcc9504f93e",
+  "origen": "chatgpt-web"
 }

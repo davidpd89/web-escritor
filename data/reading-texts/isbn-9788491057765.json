@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y de relatos que quieren casos de Sherlock Holmes en una edición de 368 páginas. No encaja con quien busca una sola novela larga y continua, porque la ficha lo sitúa también entre los relatos.",
+      "texto": "Primeros relatos de Holmes para quien quiere cuentos de misterio con pistas mínimas. Una mujer moribunda y un silbido nocturno en La aventura de la banda de lunares, y conspiración transatlántica en Las cinco pepitas de naranja.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Casos cortos donde una carta o unas últimas palabras bastan para abrir asesinatos y conspiraciones. El placer está en ver cómo Holmes convierte indicios escasos en explicación completa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial conmemorativa de Penguin Clásicos, en tapa dura y en castellano, con fecha de publicación del 2026-03-17. Se distingue por esa presentación conmemorativa y por reunir el contenido en 368 páginas.",
+      "texto": "Conmemora 125 años de la primera publicación con ilustraciones originales de Sidney Paget, como en la revista Strand. Traducción de Esther Tusquets Guillén en tapa dura de 368 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, así que la elección es esa edición de Penguin Clásicos de 368 páginas. La tapa dura conviene si se va a releer o regalar; para leer en el móvil no consta aquí una opción en pantalla.",
+      "modulo": "lecturas_afines",
+      "texto": "Las memorias de Sherlock Holmes sigue con Watson y Moriarty en edición ilustrada especial. Escándalo en Bohemia se ciñe a un visitante enmascarado en Baker Street; Las aventuras ofrece el primer conjunto amplio.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491056850",
+        "isbn-9791370310066",
+        "isbn-9788491055143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7ad8b69f5ac6761",
+  "encargo": 2,
+  "fuente_hash": "f3bd66df4644c1b9",
   "origen": "meta-web"
 }

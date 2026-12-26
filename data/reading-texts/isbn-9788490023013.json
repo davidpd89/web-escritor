@@ -1,45 +1,46 @@
 {
   "id": "isbn-9788490023013",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esto es todo, de Juan Cobos Wilkins, es el poemario que Hiperión incluye en poesía, con fecha editorial 2026-11-16. Son 80 páginas en castellano, una extensión corta para leer poesía sin enfrentarse a un volumen extenso. El título, Esto es todo, no anuncia tema ni protagonista, así que la decisión pasa por autor y género. Quien busque narrativa o ensayo tiene aquí otra cosa: poesía firmada por Juan Cobos Wilkins.",
+      "texto": "Lectores de poesía confesional actual encontrarán a Juan Cobos Wilkins entre cultura pop y conceptos clásicos. Alegría de recuerdos felices y tristeza profunda se alternan en 80 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hiperión lo publica en tapa blanda con 80 páginas. No consta otra presentación entre los formatos disponibles para esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Sorpresa, ingenio y hallazgos sostienen poemas de asuntos vigentes según el jurado citado. La trayectoria previa, de Biografía impura a Los no amados, sitúa este libro tras novelas y relatos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Hiperión publica el poemario premiado por unanimidad, con esa mezcla pop y clásica como seña. No es antología de su obra: es un libro nuevo de un autor traducido y antologado.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Bajo la condición de forajido, de Francisco Castaño, comparte vecindad en el catálogo poético. Frente a Esmaltes y camafeos, de Théophile Gautier, Esto es todo se presenta con autor contemporáneo y extensión de 80 páginas.",
+      "texto": "Poliquetos, de Jorge Ortega Marcos, llega como accésit del Premio Adonáis 2025. Semiótica nuclear presenta a Ben Clark, poeta y traductor de Ibiza, otro tono generacional frente a Cobos Wilkins.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490022818",
-        "isbn-9788490022979"
+        "isbn-9788432173387",
+        "isbn-9791387745394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88c4a75182b11d5b",
+  "encargo": 2,
+  "fuente_hash": "d051cb16dc8f88cb",
   "origen": "meta-web"
 }

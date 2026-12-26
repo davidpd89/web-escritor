@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Millanes Rivas entrega en 144 páginas una pieza breve de narrativa contemporánea vinculada a Episodios nacionales por su propio título. Resulta adecuada para quien prefiere lecturas cortas de Lengua de Trapo publicadas el 2026-10-14.",
+      "texto": "Interesados en viralidad y arte contemporáneo viajarán a Borja quince años después de una restauración. Autor y pareja experta en arte investigan meme, propiedad y disputas legales en 144 páginas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lengua de Trapo reúne sus 144 páginas en Tapa blanda como único formato disponible en el catálogo. La edición registrada lleva el código ISBN 9788483813263 y no contempla Kindle, tapa dura ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Road novel que cruza origen de pintura, ópera en Las Vegas y fenómeno planetario. El conflicto pregunta quién rentabilizó la risa mundial y a quién pertenece el patrimonio cultural.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La necesidad de amar sigue a Martí Rocamora en Roma en 1987 escribiendo sobre Beatrice Cenci. El manantial de la alegría viaja a Borja para diseccionar restauración, meme y viralidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408322665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "095f27f949ef0811",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6b7fe359d93ad137",
+  "origen": "meta-web"
 }

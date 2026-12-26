@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que disfrutan de los cuentos de siempre contados después del colorín colorado y de abrir cartas de verdad. No encaja con quien busca una novela juvenil extensa, porque El cartero simpático de Janet Ahlberg y Allan Ahlberg reparte misivas a los tres osos, Cenicienta y la bruja malvada en 72 páginas.",
+      "texto": "Para lectores a partir de 5 años que disfrutan manipulando libros y reconociendo personajes de cuentos tradicionales. Las entregas del cartero permiten descubrir nuevas situaciones relacionadas con Cenicienta, los tres osos y otras figuras conocidas a través de su correspondencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 72 páginas en edición de Destino Infantil & Juvenil, con estructura de libro móvil que incluye cartas de verdad. La cubierta rígida soporta mejor la apertura repetida de sobres y la lectura compartida en casa o en el aula.",
+      "modulo": "edad_y_formato",
+      "texto": "El volumen de 72 páginas en tapa dura incorpora cartas que forman parte de la experiencia narrativa. Este componente manipulable favorece la lectura compartida desde los 5 años, cuando reconocer destinatarios y descubrir mensajes puede convertirse en parte del juego.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con El cartero simpático en Navidad (Baobab), de Allan Ahlberg, Janet Ahlberg en autoría, formato de cartas y protagonistas, pero El cartero simpático (Baobab) es el título original que reparte el correo de los cuentos clásicos. Frente a Noche de golpes (Clásicos contemporáneos), de Allan Ahlberg, comparten autor y sello infantil, aunque uno es libro juego interactivo y el otro pertenece a Clásicos contemporáneos.",
+      "texto": "El cartero simpático en Navidad recupera al mismo repartidor y su relación con los habitantes de los cuentos tradicionales. Ambos títulos permiten imaginar nuevas situaciones para personajes conocidos, aunque la aventura navideña introduce un contexto festivo específico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413433752",
         "isbn-9788408261544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37ae2b5bb818b4b2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "74175ea584e0e96d",
+  "origen": "chatgpt-web"
 }

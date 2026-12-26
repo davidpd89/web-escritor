@@ -4,29 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores juveniles que quieren practicar el dibujo de anime con un cuaderno breve de Varios autores. Quien busque una historia para leer, y no un manual para dibujar, no encontrará aquí una narración, sino 96 páginas centradas en esa tarea.",
+      "texto": "Quien empieza a dibujar anime y quiere construir personajes desde la figura humana encuentra aquí una guía de iniciación. El recorrido sigue pasos claros para entender cómo se levanta un cuerpo antes de darle rasgos propios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en la edición de Planeta Cómic. Sus 96 páginas se pueden apoyar sobre la mesa mientras se dibuja y se transportan con facilidad en una carpeta o mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "La figura humana ordena todo el aprendizaje, como base previa a cualquier personaje de anime. La lectura es práctica y progresiva, centrada en comprender proporciones y construcción corporal con explicaciones sencillas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título más cercano es Cómo dibujar manga nº 02: 2 (Manga Shonen), también de Varios autores, porque ambos enseñan a dibujar dentro de la misma colección Manga Shonen. La diferencia está en el enfoque que anuncia cada título: anime en Cómo dibujar anime nº 02: 2 (Manga Shonen) y manga en el otro.",
+      "texto": "Cómo dibujar manga trabaja también la figura humana para crear personajes, con un enfoque paso a paso muy cercano. La diferencia está en el término de partida, anime frente a manga, y en que aquel volumen insiste más en trucos y creatividad.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "488856e4274a7b4c",
+  "encargo": 2,
+  "fuente_hash": "440079c62ee21df6",
   "origen": "meta-web"
 }

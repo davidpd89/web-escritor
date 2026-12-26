@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francesco Carletti y su vuelta al mundo, reescrita en español moderno por Hélène Garnier, ocupan 346 páginas. Quien busca relatos de viaje históricos en la colección Europa Perdida tiene aquí esa versión integral.",
+      "texto": "El viaje de Francesco Carletti entre 1591 y 1606 interesa a lectores de historia comercial y exploraciones marítimas. El mercader florentino recorrió rutas que conectaban Perú, Filipinas, Japón y China, registrando precios y mercancías. Su testimonio también documenta la compraventa de esclavos y el ataque de corsarios holandeses que acabó con su fortuna.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Hélène Garnier presenta una reescritura íntegra en español actual del relato de Francesco Carletti. La edición incorpora veinte ilustraciones originales, nueve mapas redibujados y fragmentos del texto primitivo. Un glosario, una cronología, un índice y materiales editoriales ayudan a seguir las rutas comerciales y comprender el contexto histórico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Ragionamenti del mio viaggio intorno al mondo es el texto de partida de Francesco Carletti. La 1ª reescritura integral en español moderno define el enfoque: acercar ese relato sin reducirlo a extractos.",
+      "texto": "La ruta de Carletti conecta Sevilla, Perú, Filipinas, Japón y China mediante una mirada centrada en el comercio. El relato registra monedas, mercancías y diferencias de precios, además de documentar su participación en la esclavitud. El ataque sufrido cerca de Santa Elena muestra cómo la expansión mercantil también dependía de la violencia marítima.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "80°48N, Once días atrapados en el hielo: Reescritura integral en español moderno del diario de a bordo: \"A Voyage towards the North Pole (1773)\" de Constantine John Phipps. (Gran Norte), de Hélène Garnier y Constantine John Phipps, comparte reescritura integral en español moderno. Francesco Carletti recorre el mundo; Phipps permanece once días atrapado en el hielo.",
+      "texto": "80°48N, Once días atrapados en el hielo y La vuelta al mundo de Francesco Carletti recuperan testimonios de navegación mediante reescrituras en español moderno. El primero relata una expedición polar de 1773; Carletti documenta los intercambios comerciales entre Perú, Filipinas y China desde 1591. Ambos incorporan mapas y materiales que permiten reconstruir sus itinerarios históricos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9782388051058"
@@ -35,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c5d041caff8780b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "352b207260add16d",
+  "origen": "copilot-web"
 }

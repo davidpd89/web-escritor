@@ -4,39 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un palacio de hielo da escenario a la fantasía infantil de Ana Punset. Unicornia 7 - Un palacio de hielo: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) suma aventuras en Universo Unicornia.",
+      "texto": "El Palacio de Hielo de Unicornia es el escenario de una excursión que acaba con los protagonistas perdidos. Es la séptima entrega de una serie de 19 libros, dirigida a primeros lectores que disfrutan de los misterios sencillos. Los pingüinos, los renos y los unicornios forman parte del entorno que deben recorrer.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen 7 salió con Montena el 2023-11-23 en tapa blanda y 128 páginas. La purpurina en la cubierta forma parte del título y el ISBN es 9788419650733, sin otros formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Unicornia 5 - Un campamento en las nubes: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte purpurina y Universo Unicornia. Se diferencia por el campamento en las nubes frente al palacio de hielo.",
+      "texto": "Unicornia 5 - Un campamento en las nubes también lleva la aventura fuera del entorno escolar y plantea pruebas en un escenario mágico. Unicornia 9 - Una piscina arcoíris sitúa el reto bajo el agua. Un palacio de hielo cambia esos espacios por un edificio helado donde el problema principal es encontrar la salida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419421418"
+        "isbn-9788419421418",
+        "isbn-9788419848918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea6c79df37f6d9f1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b7faf74cb0553ade",
+  "origen": "copilot-web"
 }

@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cillas Abadía Escario sitúa Veredicto Anticipado en el terreno de Misterio y thriller con una extensión de 308 páginas. Publicado en castellano el 2026-11-18 por Ediciones Sumario, encaja con lectores atraídos por tramas de intriga.",
+      "texto": "Thriller judicial y policial de 308 páginas, recomendable para seguidores de casos cerrados que se reabren bajo presión mediática. El inspector De la Hoya investiga en Zaragoza el apuñalamiento de un bodeguero tras una condena previa.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición impresa de Veredicto Anticipado, registrada como Tapa blanda · Ediciones Sumario, concentra sus 308 páginas en castellano bajo el sello de Ediciones Sumario. En el catálogo aparece vinculada al ISBN 9788409911455 y a la fecha de publicación 2026-11-18, con Tapa blanda como única presentación listada por el editor.",
+      "modulo": "encaje_documentado",
+      "texto": "Una grabación oculta deshace el veredicto popular sobre el almuerzo familiar en la plaza del Pilar, donde todos tienen coartada. El conflicto enfrenta la pesquisa del inspector a un montaje que ya dictó sentencia en prensa y redes.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Aguas muertas en el peso del entorno cerrado y la pesquisa metódica, pero aquí el foco se desplaza a la sala y el plató. Frente a Causa de muerte, prescinde del laboratorio forense para centrarse en la manipulación del caso.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410424524",
+        "isbn-9791387871925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3744ef56bd751709",
+  "encargo": 2,
+  "fuente_hash": "9bfdf807c8fd3fa3",
   "origen": "gemini-web"
 }

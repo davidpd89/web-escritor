@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una recopilación de 2304 páginas permite abordar la producción narrativa de Jane Austen con mayor amplitud que mediante una novela individual. El conjunto publicado por Newton Compton Editores interesa especialmente a lectores adultos que desean reunir varios clásicos de la autora en castellano.",
+      "texto": "Las seis novelas reunidas de Jane Austen interesan a lectores que desean recorrer sus distintas formas de tratar el amor y las convenciones sociales. El estuche incluye Orgullo y prejuicio, La abadía de Northanger, Mansfield Park, Emma, Persuasión y Sentido y sensibilidad. Sus protagonistas afrontan conflictos entre sentimientos, posición económica y expectativas familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las obras maestras de Jane Austen reúne historias que examinan el matrimonio desde situaciones sociales diferentes. Elizabeth Bennet cuestiona sus prejuicios, Catherine Morland confunde imaginación y realidad, y Anne Elliot afronta las consecuencias de una renuncia sentimental. El conjunto permite comparar protagonistas que negocian su autonomía dentro de normas restrictivas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sanditon: Nueva traducción al español: 84 (Clasicos en espanol) ofrece una aproximación específica a la narrativa de Jane Austen mediante un fragmento novelístico acompañado de un prólogo. Lady Susan (Clásicos ilustrados) permite explorar otro título individual de su producción con una presentación ilustrada, a diferencia del planteamiento recopilatorio de Las obras maestras de Jane Austen (Cofanetto).",
+      "texto": "Persuasión comparte con Las obras maestras de Jane Austen el conflicto de Anne Elliot ante el regreso de un amor rechazado años atrás. La edición independiente permite concentrarse en esa segunda oportunidad, mientras el estuche la sitúa junto a otras cinco novelas. Lady Susan amplía el recorrido por la autora con una protagonista que utiliza el matrimonio como estrategia social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781836472674",
         "isbn-9791387752132",
-        "isbn-9781836472704"
+        "isbn-9791370094447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a5fd503495e670b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "890c3eb7c581fd6b",
+  "origen": "copilot-web"
 }

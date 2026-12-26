@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras de Robert E. Howard en torno a Conan El Cimmerio. El título lo identifica como el n.º 01/06, así que quien quiera empezar por otro punto de la serie debe tenerlo en cuenta.",
+      "texto": "Primeros siete relatos de Conan para lectores que prefieren el orden en que Howard los escribió. El bárbaro cimmerio recorre la Edad Hiboria contra hechiceros, criaturas mortíferas y ejércitos de ladrones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato manejable para un volumen de 352 páginas. Resulta práctico para leer en casa o llevarlo sin el peso añadido de una cubierta rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "Hechiceros poderosos, criaturas mortíferas y ladrones ponen la espada de Conan como respuesta constante. La fantasía heroica inventada por Robert E. Howard se presenta aquí en sus versiones originales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Mark Schultz ilustra profusamente un volumen que añade material inédito. Entre ese material figuran la primera versión de El fénix en la espada y los mapas dibujados por el autor para la Edad Hiboria.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conan: Las Crónicas Nemedias I: Nacerá una bruja y otros relatos ordena las historias según la biografía del personaje. Conan El Cimmerio ordena los siete primeros por escritura e incorpora ilustraciones de Mark Schultz y mapas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418878022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8097012f1f07c34",
+  "encargo": 2,
+  "fuente_hash": "de5fa7c2f02c0fe1",
   "origen": "meta-web"
 }

@@ -1,45 +1,52 @@
 {
   "id": "isbn-9791043306815",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gate of nightmares 2 (Shônen - Gate of nightmares) es cómic de fantasía de Yoshinorin Matsuoka y Hiro Mashima. El título lo identifica como el n.º 2, así que el orden de lectura importa antes de empezar.",
+      "texto": "Interesa a lectores de manga shōnen desde 10 años que ya empezaron Gate of nightmares y quieren cerrarla. Es el segundo y último volumen de Emma y Azel, con desapariciones por resolver y pesadillas convertidas en monstruos reales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9791043306815 identifica la edición en castellano que Pika Ediciones fecha el 2026-09-10 para Yoshinorin Matsuoka y Hiro Mashima. Son 192 páginas en tapa blanda de cómic y fantasía, sin opción registrada en Kindle, tapa dura o audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 10 años, el contenido delicado está en los monstruos nacidos de pesadillas y en las misteriosas desapariciones que investigan Emma y Azel. Son 192 páginas en tapa blanda y, al ser el tomo final de dos, no exige seguir una serie larga de Hiro Mashima.",
       "evidencias": [
-        "isbn13",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa mezcla sueños y realidad hasta que una pesadilla deja de ser solo nocturna y se presenta como monstruo. Emma y Azel investigan desapariciones en ese mundo inestable, y este segundo volumen lleva el caso a su desenlace en lugar de abrir otra etapa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gate of nightmares 1 (Shônen - Gate of nightmares) es el paso previo directo, con Yoshinorin Matsuoka y Hiro Mashima. Dead rock 06: 6, de Hiro Mashima, comparte autor pero cambia de serie y de numeración.",
+      "texto": "Dead rock 06 pone a la clase F en el torneo Dead or Alive y enfrenta a muerte a Frey con el hombre lobo Eiji, un combate mucho más extremo. Gate of nightmares 2 mantiene el peligro en monstruos de pesadilla y desapariciones, con Emma y Azel cerrando la historia en dos tomos.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791043306808",
         "isbn-9788467984910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47109ead2bcacf46",
+  "encargo": 2,
+  "fuente_hash": "04a05c667837be8f",
   "origen": "meta-web"
 }

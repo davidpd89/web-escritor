@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Mi primera guía de España (Lonely Planet Junior), de Alexa Ward, para iniciarse en viajes por España con lenguaje accesible. Su encuadre en Infantil y juvenil y sus 144 páginas lo alejan del lector que busca una guía adulta detallada.",
+      "texto": "Para niños desde los 8 años que quieran participar en la organización de excursiones por España. Las propuestas abarcan desde descubrir huellas de dinosaurios en Asturias hasta recorrer vías verdes o visitar la casa del Ratón Pérez en Madrid, combinando curiosidades culturales y actividades familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, formato ligero para llevar de ruta y manejar con una mano. Con 144 páginas, se guarda fácil en mochila y aguanta el uso escolar sin el peso de la tapa dura.",
+      "modulo": "como_se_utiliza",
+      "texto": "Antes de una escapada, los pequeños pueden consultar las propuestas de visita y elegir actividades junto a sus familiares. Durante el viaje, los desafíos relacionados con estatuas, ilusiones ópticas y misterios sirven para explorar los destinos de una manera participativa.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La guía de 144 páginas en tapa blanda está dirigida a lectores a partir de 8 años. Su combinación de ilustraciones, explicaciones culturales y juegos permite alternar la consulta de destinos con actividades infantiles, desde visitas a museos hasta excursiones por espacios naturales.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primera guía de Italia (Lonely Planet Junior), de Alexa Ward, comparte autora y planteamiento de la colección, pero cambia de país. Mi primera guía de Francia (Lonely Planet Junior), de Paige Towler, mantiene la misma serie para primeros viajes, con otra autoría y otro destino.",
+      "texto": "Mi primera guía de Italia y Mi primera guía de Francia mantienen el planteamiento participativo de descubrimiento turístico para niños. La dedicada a España orienta esa exploración hacia experiencias como recorrer antiguas vías ferroviarias reconvertidas, conocer yacimientos de dinosaurios o visitar acuarios.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408312635",
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "476d6c3115bcf9ee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6c9dc40eeba0eaee",
+  "origen": "chatgpt-web"
 }

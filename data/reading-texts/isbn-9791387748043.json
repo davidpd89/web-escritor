@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos e infantil que ya conocen La casa de los ratones, volumen 2: El teatro. Nueva edición. de Karina Schaapman. Con 72 páginas en tapa dura, no encaja con quien busca novela larga, porque su extensión y formato apuntan a lectura ilustrada corta.",
+      "texto": "Desde los 5 años, los niños que disfrutan observando escenarios en miniatura pueden acompañar a Sam y Julia en otra historia. El segundo volumen de La casa de los ratones combina un concierto, un encuentro artístico y una primera experiencia de duelo. La amistad permite abordar la pérdida de un ser querido desde una perspectiva infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura Tapa dura. Para La casa de los ratones, volumen 2: El teatro. Nueva edición. ese acabado protege las 72 páginas de Blackie Little en manos pequeñas y funciona bien como regalo visible en estantería.",
+      "modulo": "como_se_utiliza",
+      "texto": "La casa construida por Karina Schaapman permite detenerse en los escenarios mientras se sigue el relato. Sus habitaciones y pasillos están hechos con materiales como cartón, telas y objetos reutilizados. La lectura puede alternarse con la observación de detalles y conversaciones sobre los acontecimientos que viven Sam y Julia.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El teatro reúne 72 páginas en un álbum infantil recomendado desde los 5 años. Su formato de tapa dura y sus escenarios construidos artesanalmente permiten combinar lectura acompañada y exploración visual. La muerte de una persona querida introduce una cuestión emocional que puede requerir conversación con un adulto.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Si ya tienes La casa de los ratones, volumen 5: El circo. Nueva edición., aquí sigues con el mismo universo de Karina Schaapman pero en el escenario del teatro en lugar del circo. Con La casa de los ratones. De pícnic (nueva edición) comparte autora y serie, cambiando el pícnic por la función teatral.",
+      "texto": "La casa de los ratones, volumen 5: El circo también utiliza la amistad entre Sam y Julia para explorar experiencias emocionales, pero desarrolla una separación temporal durante las vacaciones. El teatro aborda la muerte de un ser querido y el apoyo mutuo ante una pérdida definitiva. Ambos comparten los escenarios en miniatura creados por Karina Schaapman.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791387748050",
-        "isbn-9791388154959"
+        "isbn-9791387748050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "428cc5f152fa871b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2c4790ab37575952",
+  "origen": "copilot-web"
 }

@@ -4,51 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ryan Shay e Indy Ivers protagonizan el volumen identificado como Windy City 2, una historia de romance deportivo situada en Chicago. La clasificación juvenil desde 12 años acompaña una trama de convivencia forzada y noviazgo fingido entre el capitán de los Devils y la mejor amiga de su hermana.",
+      "texto": "El segundo libro de Mile High interesa desde los 16 años a lectores de romance deportivo con relaciones fingidas. Ryan Shay, capitán de los Devils de Chicago, acuerda simular un noviazgo con Indy Ivers, su compañera de piso. La convivencia complica el pacto cuando ambos empiezan a reclamar algo que no estaba previsto.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La relación fingida permite a Ryan Shay intentar mejorar la opinión que tiene de él el director de los Devils tras su ascenso a capitán. Indy Ivers acepta el acuerdo porque necesita acompañante para una boda a la que asistirá su exnovio. La convivencia introduce un conflicto adicional: los sentimientos empiezan a interferir en un pacto que ambos habían planteado como una representación.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, Jugando fuerte presenta una relación adulta con atracción sexual, convivencia y situaciones de intimidad. Ryan e Indy comparten apartamento y utilizan una relación ficticia para resolver problemas personales. También aparecen la presión profesional sobre la imagen pública del deportista y las dificultades para confiar afectivamente.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Las 464 páginas de esta edición especial de Montena recogen la historia de Ryan Shay e Indy Ivers en castellano. Publicada el 26 de noviembre de 2026 en tapa dura, corresponde al libro identificado como Windy City 2 y mantiene como eje el acuerdo de pareja fingida entre el capitán de los Devils y su compañera de piso.",
+      "modulo": "encaje_documentado",
+      "texto": "Ryan Shay necesita modificar la imagen de hombre solitario que perjudica su posición como capitán de los Devils. Indy Ivers acepta representar a su pareja y obtiene a cambio compañía para una boda donde estará su exnovio. La historia construye el conflicto romántico sobre un acuerdo útil para ambos que termina poniendo a prueba sus límites emocionales.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Jugando fuerte se presenta en una edición especial de tapa dura, correspondiente al segundo volumen de Mile High. La traducción está a cargo de Dolores Ábalos Vázquez. Esta entrega desarrolla la relación entre Ryan Shay e Indy Ivers, marcada por la convivencia y un noviazgo fingido en el entorno del baloncesto profesional de Chicago.",
+      "evidencias": [
         "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "titulo",
+        "traduccion",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rozando el cielo (edición especial) (Windy City 1) comparte con Jugando fuerte la serie Windy City y el romance deportivo de Liz Tomforde. Mientras el primero desarrolla una relación vinculada al hockey de Chicago, Jugando fuerte sitúa su conflicto en la NBA y utiliza un noviazgo fingido para enfrentar las necesidades profesionales de Ryan Shay con los intereses personales de Indy Ivers.",
+      "texto": "Rozando el cielo comparte con Jugando fuerte el romance ambientado en el deporte profesional de Chicago, aunque utiliza el hockey como escenario. En Jugando fuerte, el baloncesto y la responsabilidad de Ryan como capitán motivan un noviazgo fingido. Perdiendo el control continúa la serie con un conflicto familiar relacionado con la crianza.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791388417757"
+        "isbn-9791388222856",
+        "isbn-9791388417757",
+        "isbn-9788419848260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c4b0c8be48c9f8a",
+  "encargo": 2,
+  "fuente_hash": "7990ac4ce8509301",
   "origen": "copilot-web"
 }

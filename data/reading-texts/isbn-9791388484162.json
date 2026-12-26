@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen las aventuras y la ciencia ficción en cómic y novela gráfica. No encaja con quien busque una novela de texto corrido, porque la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Seguidores de Teenage Mutant Ninja Turtles reciben una miniserie nueva protagonizada por Casey Jones. Alex Paknadel y Amancay Nahuelpan lo traen desde el relanzamiento de la franquicia en 168 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer las 168 páginas de Teenage Mutant Ninja Turtles: Casey Jones en casa o fuera. La edición es de Moztros Producciones en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Casey Jones concentra el atractivo: un personaje legendario pasa al centro tras surgir de la serie principal. La lectura funciona como pieza propia dentro de ese relanzamiento, sin tortugas como único foco.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Patrulla-x especial. centinelas, de Alex Paknadel, aunque cambia de universo y de protagonistas. Frente a Creepshow: ¡¡¡Narraciones escalofriantes y perturbadoras!!!, de Jeremy Adams, Rachel Pinnelas, Alex Paknadel, se mantiene en la aventura juvenil en lugar del relato de terror.",
+      "texto": "Patrulla-X Especial: Mística también lleva firma de Alex Paknadel, pero cambia de franquicia y protagonista. DC contra vampiros amplía a saga vampírica coral; aquí manda Casey Jones en miniserie.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410519466",
         "isbn-9791370130190",
-        "isbn-9791387953362"
+        "isbn-9788419811011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "635710d4c70c41e9",
+  "encargo": 2,
+  "fuente_hash": "a2f9726108b70a5d",
   "origen": "meta-web"
 }

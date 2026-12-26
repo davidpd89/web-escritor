@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sierra del cuervo, de Juan Gil Palao, se inscribe en la narrativa contemporánea con un desarrollo de 350 páginas. El enfoque privilegia el pulso de prosa actual sobre el esquema de género cerrado. Resulta coherente para lectores atentos a historias extensas en castellano.",
+      "texto": "La sierra del cuervo interesa a lectores de conflictos rurales donde la defensa de la naturaleza tiene consecuencias personales. A finales de los años ochenta, Raúl intenta dejar atrás las drogas trabajando como guarda forestal en la Serranía de Cuenca. La caza furtiva, el exterminio de especies protegidas y la hostilidad de los vecinos convierten su búsqueda de tranquilidad en un enfrentamiento moral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trescientas cincuenta páginas componen la edición de La Rosa de Papel en tapa blanda, fechada el 2026-10-01. En este catálogo figura únicamente ese formato disponible para el ISBN 9788418611315. La ficha identifica el ejemplar como Tapa blanda · La Rosa de Papel.",
+      "modulo": "encaje_documentado",
+      "texto": "El pasado de Raúl y su compromiso con el bosque sostienen una novela de redención enfrentada a la violencia ambiental. En la aldea de El Cuervo, las prácticas furtivas y el silencio de quienes las toleran ponen a prueba su trabajo como guarda forestal. La llegada de Beatriz introduce un vínculo afectivo que cuestiona su aislamiento, mientras crece el peligro de sus enfrentamientos.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "isbn13",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Después de treinta inviernos también presenta a un hombre condicionado por una tragedia anterior y por su relación con un entorno rural. El iglú comparte la pregunta sobre cómo un pasado oculto transforma el presente. La sierra del cuervo añade un conflicto ambiental concreto: Raúl debe enfrentarse a la caza ilegal y a las complicidades de una comunidad de la Serranía de Cuenca.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418347986",
+        "isbn-9791388155512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "153e03a73c5d0779",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "6af8ff7e9c2ca7c1",
+  "origen": "copilot-web"
 }

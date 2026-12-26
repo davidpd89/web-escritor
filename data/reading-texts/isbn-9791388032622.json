@@ -1,46 +1,41 @@
 {
   "id": "isbn-9791388032622",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shibu es así: 55 pertenece al ámbito de la lectura infantil y tiene 48 páginas. Tess Thomas y Kamwei Fong firman esta obra publicada por Ediciones Siruela, cuya extensión permite abordarla en sesiones breves. Por su clasificación editorial, no está orientada a quien busque narrativa adulta o un ensayo extenso.",
+      "texto": "Desde los 4 años, Shibu es así interesa a pequeños lectores que están aprendiendo a expresar sus emociones y aceptar diferencias. Shibu es un gato cuya cola revela lo que siente, algo que provoca las críticas de otros gatos. El cuento plantea el conflicto entre mostrarse tal como uno es y cambiar para obtener la aprobación del grupo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Shibu es así: 55 se presenta en tapa dura, con 48 páginas y edición de Ediciones Siruela. Este formato proporciona una cubierta rígida para conservar el libro y manipularlo durante las lecturas infantiles. También permite regalar un ejemplar físico sin depender de un dispositivo electrónico.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 4 años, las 48 páginas de Shibu es así permiten compartir una historia breve sobre emociones y aceptación. La edición en tapa dura presenta el conflicto de un gato cuya cola expresa sentimientos que otros prefieren ocultar. Su planteamiento facilita conversar durante la lectura sobre las diferencias personales y las críticas de los demás.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 cuentos cortos y Shibu es así: 55 pertenecen al ámbito de los libros infantiles. El primero reúne cuentos y cuenta con varios autores, mientras Shibu es así: 55 está firmado por Tess Thomas y Kamwei Fong y tiene 48 páginas. La comparación distingue una recopilación de relatos de una obra infantil presentada como título individual.",
+      "texto": "Aletas, patas y garras también acerca los animales a los pequeños lectores, pero utiliza texturas para reconocer distintas especies. Colores de la granja propone un aprendizaje visual mediante cintas de colores. Shibu es así emplea un personaje felino para tratar una cuestión emocional: cómo afrontar las críticas por expresar sentimientos de manera diferente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370343132"
+        "isbn-9791370343859",
+        "isbn-9791370342890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "747c7b07ef4e2448",
+  "encargo": 2,
+  "fuente_hash": "ea51d10fbfdaa81d",
   "origen": "copilot-web"
 }

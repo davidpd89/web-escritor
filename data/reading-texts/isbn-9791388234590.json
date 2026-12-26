@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mario, administrativo ególatra y antisocial, acude a un curso y queda encerrado en un edificio desconocido. Quien sigue un misterio de encierro con soledad, miedo y angustia tiene en Santiago Monferrer Badal esa situación en 178 páginas.",
+      "texto": "A partir de 18 años, El edificio convoca a quienes buscan relatos de encierro psicológico sobre un burócrata solitario. Mario queda atrapado en un inmueble desconocido durante un curso laboral. Condensa la confrontación interna en 178 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Rutina burocrática y un curso habitual se tuercen cuando Mario no puede salir del edificio. Escapar de sus muros y enfrentarse a sí mismo forman los dos desafíos que ordenan la lectura de misterio.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja desde 18 años acompaña un relato centrado en angustia, desesperación y aislamiento extremo. El conflicto gira en torno a la culpa y el desgaste mental de su protagonista. Pide tolerancia ante el claustro simbólico.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra transforma una jornada de oficina en un recinto cerrado donde los muros obligan a revisar el egoísmo. Enfrenta la autosuficiencia de Mario a un enigma sin salida evidente. Propone una parábola moral de cerco.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble, de Fiódor Dostoyevski, comparte un funcionario solitario marcado por inseguridad y desconfianza, Yákov Petróvich Goliadkin en San Petersburgo. Santiago Monferrer Badal encierra a Mario, administrativo actual, en un edificio de cursos; Fiódor Dostoyevski lo sitúa en 1846.",
+      "texto": "Frente a El doble, el desdoblamiento no ocurre mediante un sosias social, sino a través de un encierro arquitectónico que desnuda la soledad. Comparten el retrato de funcionarios aislados. Con Retribución cambia la escala hacia consecuencias familiares de la maldad.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388472152"
+        "isbn-9791388472152",
+        "isbn-9781971954974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3993df98db8d0ae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b592974c2474c6ee",
+  "origen": "gemini-web"
 }

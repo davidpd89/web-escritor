@@ -4,35 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en teatro y en James Joyce, en una edición de 208 páginas. Quien busque relatos o una novela debe saber que la clasificación principal aquí es teatro.",
+      "texto": "Exiliados interesa a lectores de teatro psicológico donde los conflictos amorosos avanzan mediante silencios y sobreentendidos. James Joyce presenta a Richard Rowan y Bertha, una pareja que regresa a Dublín y se reencuentra con antiguos enamorados. La obra examina los celos, la fidelidad y las contradicciones entre el deseo personal y los compromisos afectivos.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Exiliados (Contemporánea | Narrativa), de James Joyce, consta en tapa blanda como libro de bolsillo de Penguin Bolsillo, con 208 páginas en castellano. Ese formato está pensado para llevarlo fuera de casa, leerlo en trayectos y guardarlo sin ocupar el espacio de una edición rígida. Para una lectura teatral que se consulte por escenas, el papel permite volver atrás y marcar páginas con facilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Richard Rowan y Bertha a Dublín desencadena un conflicto entre ambiciones intelectuales y vínculos sentimentales anteriores. Joyce utiliza la tensión de los diálogos y aquello que los personajes callan para explorar la confianza dentro de la pareja. La pieza concentra su interés en la incertidumbre afectiva y en los límites de la fidelidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Dublineses, de James Joyce, porque ambos comparten autor. La diferencia para quien lee está en la forma: Exiliados (Contemporánea | Narrativa) está clasificado como teatro.",
+      "texto": "Ulises también profundiza en la experiencia interior de los personajes, pero utiliza una novela experimental centrada en el lenguaje y la conciencia. Dublineses presenta relaciones humanas mediante quince relatos vinculados a la ciudad. Exiliados desarrolla esas tensiones en una única pieza teatral donde el deseo y los celos se expresan a través del diálogo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408309475"
@@ -41,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b2ae3493132e940",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "26bad0fcda2ef0d5",
+  "origen": "copilot-web"
 }

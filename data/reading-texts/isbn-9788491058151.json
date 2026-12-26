@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ray Bradbury firma Fahrenheit 451 en esta edición de Penguin Clásicos dentro de ediciones icónicas. Quien busca ese título concreto de ciencia ficción en una edición breve puede identificarlo por esa colección.",
+      "texto": "La rebelión de Montag contra la quema de libros interesa a lectores de distopías sobre censura y control social. Ray Bradbury construye el conflicto alrededor de un bombero que descubre las consecuencias de prohibir la lectura. Su decisión de desobedecer enfrenta la seguridad de pertenecer al sistema con la libertad de pensar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Clásicos edita Fahrenheit 451 en libro de bolsillo, con 192 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Los bomberos provocan incendios para destruir libros en una sociedad que considera peligroso el pensamiento independiente. Montag comienza a cuestionar su trabajo cuando entra en contacto con una organización clandestina que conserva obras mediante la memoria. La historia examina cómo la obediencia colectiva permite sostener la censura.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Fahrenheit 451 incorpora una nueva traducción al español que busca trasladar la fuerza expresiva del original de Ray Bradbury. Esta versión de Penguin Clásicos recupera la distopía sobre la censura y el conformismo mediante una revisión de su lenguaje. El texto mantiene como eje el conflicto de Montag entre obedecer las normas y cuestionar la prohibición de leer.",
+      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un mundo feliz: Ediciones icónicas comparte la línea de ediciones icónicas, pero es de Aldous Huxley. Otras crónicas marcianas mantiene a Ray Bradbury como autor, aunque cambia el título y el mundo anunciado por Fahrenheit 451.",
+      "texto": "Otras crónicas marcianas comparte con Fahrenheit 451 la ciencia ficción de Ray Bradbury, aunque sustituye la distopía política por cuentos sobre la colonización de Marte. Fahrenheit 451, en su versión de novela gráfica, conserva el conflicto de Montag y lo desarrolla mediante imágenes, con una experiencia de lectura distinta de la novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399205572",
-        "isbn-9788491057260"
+        "isbn-9788411404273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc3bf7ed17aed57f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "31371cbc11faedb6",
+  "origen": "copilot-web"
 }

@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "T. J. Payne publica Interceptores (Éxitos) en Plaza & Janés, dentro de ciencia ficción, misterio y aventuras. Sus 304 páginas sitúan la novela en una extensión media para ese tipo de relato.",
+      "texto": "Interesa a lectores de terror psicológico con experimento gubernamental que se vuelve contra creador. T. J. Payne pone a Joe Gerhard dirigiendo Antenas humanas por privación sensorial extrema.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cobayas sometidas a privación sensorial extrema se convierten en un arma capaz de interceptar información, pero también en seres violentos e impredecibles. Cuando una rompe el control, Riley sufre visiones aterradoras y el gobierno decide eliminar cualquier rastro del proyecto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "304 páginas en tapa blanda publica Plaza & Janés para Interceptores (Éxitos), de T. J. Payne. Esta novela en castellano, incluida en ciencia ficción, misterio y aventuras, se ofrece solo en ese formato impreso, sin Kindle ni audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "Colección Maestros del Fantástico IX: La isla del Doctor Moreau experimenta con animales para convertirlos en humanos en Pacífico. Interceptores tortura humanos para interceptar información y amenaza a familia de Joe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413937281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cfbcd3f75bc5a99",
+  "encargo": 2,
+  "fuente_hash": "96e56e6eb5ce15be",
   "origen": "meta-web"
 }

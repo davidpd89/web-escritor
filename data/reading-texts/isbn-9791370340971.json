@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grandes máquinas con Libro linterna es el tema infantil de Susaeta Ediciones en este caso. Son 12 páginas en libro de cartón.",
+      "texto": "Grandes máquinas se recomienda desde los 6 años a niños interesados en observar maquinaria mediante juegos visuales. La linterna de cartón incluida permite examinar ilustraciones y revelar elementos que permanecen ocultos en las zonas oscuras. La actividad se centra en buscar detalles mientras se recorren las imágenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Alumbrar una parte de la escena, encontrar la máquina y nombrarla antes de seguir es la secuencia del Libro linterna. El adulto puede pedir una máquina distinta en cada relectura de la misma página. Las 12 hojas de cartón repiten ese alumbrar, señalar y nombrar.",
+      "texto": "Las ilustraciones de grandes máquinas se exploran desplazando la linterna de cartón por sus zonas oscuras. El accesorio permite revelar partes de las imágenes que no se distinguen inicialmente. El niño puede recorrer cada escena por secciones y detenerse en los elementos que van apareciendo durante la búsqueda.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "12 páginas, libro de cartón y tapa dura componen la única edición de Susaeta - Grandes máquinas (Libro linterna). No figura otro formato.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 6 años marcan la edad recomendada para este libro de 12 páginas ilustradas por Francisca Valiente. Su formato de 24 × 27,6 cm ofrece espacio para examinar las escenas con la linterna de cartón. La extensión concentra la actividad en la exploración de maquinaria y el reconocimiento de detalles ocultos.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "titulo"
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Aviones y aeropuertos (Libro linterna) comparte el alumbrado de escenas, pero busca aviones en aeropuertos. Susaeta - Trenes y estaciones (Libro linterna) busca trenes en estaciones. Aquí el vocabulario que se localiza es el de las grandes máquinas.",
+      "texto": "Susaeta - Aviones y aeropuertos comparte con Grandes máquinas el uso de una linterna de cartón para revelar elementos ocultos. En el primero se recorren imágenes de aeronaves e instalaciones aeroportuarias; en el segundo, ilustraciones de maquinaria de gran tamaño. Susaeta - Trenes y estaciones aplica el mismo mecanismo a escenas ferroviarias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370340964",
@@ -46,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e0b9f65b20cae75",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "43e2cdc70a0de1de",
+  "origen": "copilot-web"
 }
