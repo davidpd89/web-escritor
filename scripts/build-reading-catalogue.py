@@ -7680,11 +7680,8 @@ def author_card(r, lazy=True):
     isbns = ' '.join(b['isbn13'] for b in bs if b.get('isbn13'))
     born = a.get('nacimiento', '')[:4]
     bio = a.get('biografia_breve')
-    if bio:
-        description = first_sentence(bio)
-    else:
-        names = [g['nombre'].lower() for g in r['genres'][:2]]
-        description = (a['nombre'] + (' escribió sobre todo ' if a.get('fallecimiento') else ' escribe sobre todo ') + ' y '.join(names) + '.') if names else ''
+    # Sin biografía, sus libros, como en la tarjeta de sello: «escribe sobre todo sociedad» repetía la etiqueta (26/12).
+    description = first_sentence(bio) if bio else ', '.join(display_title(b['titulo']) for b in bs[:2]) + ('…' if len(bs) > 2 else '')
     life = life_line(a)
     lines = [(f'<p class="catalogue-author-life">{esc(life)}</p>' if life else ''),
              f'<p class="author-book-count"><strong>{len(bs)}</strong> {"libro" if len(bs) == 1 else "libros"} en el catálogo</p>',

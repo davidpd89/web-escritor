@@ -283,6 +283,8 @@ html.v1 .catalogue-author-life{margin:0 0 .3rem;color:var(--catalogue-deep);font
 html.v1 .catalogue-author-count{color:var(--catalogue-deep);font:600 .78rem/1.4 var(--font-ui);}
 /* Autores y sellos usan la tarjeta de libro (26/12): solo cambian el retrato redondo y el alto estimado. */
 html.v1 [data-catalogue-hub] .catalogue-card[data-card="libro"]{contain-intrinsic-size:auto 560px;}
+html.v1 [data-catalogue-hub] .catalogue-card[data-card="libro"] .catalogue-card__actions{grid-template-columns:minmax(0,1fr);}
+html.v1 .catalogue-authors-hub .catalogue-card__cover img.catalogue-author-photo{width:100%;max-width:200px;object-fit:cover;}
 html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{aspect-ratio:1;max-height:200px;}
 @media(max-width:450px){html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{max-height:140px;}}
 /* Ficha de autor: retrato a la izquierda, datos a la derecha; en móvil, apilado. */
