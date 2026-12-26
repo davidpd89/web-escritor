@@ -98,7 +98,21 @@ jobs:
     timeout-minutes: 55
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v7
+      # 26/12: `git checkout` se quedaba colgado al pedir los ficheros que faltan (runs 51961497412, 51969031717 y
+      # 51979858288); el reintento de actions/checkout solo cubre la primera descarga. Límite y segundo intento.
+      - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
+        uses: actions/checkout@v7
         with:
           sparse-checkout: scripts
           filter: blob:none
@@ -137,7 +151,24 @@ jobs:
       # dejar que GitHub cancele el job a mitad de una espera. Minutos = timeout-minutes - 10.
       - name: Límite del job para el publicador
         run: echo "PUBLICAR_HASTA=$(( $(date +%s) + 230 * 60 ))" >> "$GITHUB_ENV"
-      - uses: actions/checkout@v7
+      - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
+        uses: actions/checkout@v7
         with:
           filter: blob:none
           sparse-checkout-cone-mode: false

@@ -80,7 +80,24 @@ jobs:
       matrix:
         grupo: ${{ fromJSON(needs.plan.outputs.grupos || '["catalogo", "paginas", "general"]') }}
     steps:
-      - uses: actions/checkout@v7
+      # 26/12: `git checkout` se quedaba colgado al pedir los ficheros que faltan (runs 51961497412, 51969031717 y
+      # 51979858288); el reintento de actions/checkout solo cubre la primera descarga. Límite y segundo intento.
+      - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
+        uses: actions/checkout@v7
         with:
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -334,7 +351,22 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v7
+      - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
+        uses: actions/checkout@v7
         with:
           filter: blob:none
           sparse-checkout-cone-mode: false
