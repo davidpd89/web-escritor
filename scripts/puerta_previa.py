@@ -109,7 +109,9 @@ UMBRAL_MINIMO = 10
 DURACIONES = RAIZ / '.local' / 'puerta_duraciones.json'
 # ANTES DE CADA PUSH (norma-corta): vigilantes rápidos que siempre se corren, también con la selección delegada.
 ANTES_DE_PUSH = ('tests/test_reparar_en_origen.py', 'tests/test_check_reading_data_cobertura.py',
-                 'tests/test_gh_listas.py', 'tests/test_git_rutas_nul.py')
+                 'tests/test_gh_listas.py', 'tests/test_git_rutas_nul.py',
+                 # 26/12: registros que se miran enteros en 5 s; los dos llegaron rojos a main con su PR en verde.
+                 'tests/test_salida_qa_js.py', 'tests/test_gpt_modo.py')
 GANCHO = r"""#!/bin/sh
 # Instalado por scripts/puerta_previa.py --instalar. Corre en TODOS los worktrees del clon al hacer push.
 # Se salta en ramas de automatizacion y en main. Para saltarlo a mano: SKIP_PREPUSH=1 git push

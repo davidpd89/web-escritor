@@ -11,6 +11,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const require = createRequire(pathToFileURL(process.cwd() + '/').href);
 const { chromium, devices } = require('playwright');
@@ -128,7 +129,7 @@ try {
     const x = JSON.stringify(a[paso]), y = JSON.stringify(b[paso]);
     if (x === y) { console.log(`OK ${paso}: ${a[paso].recuento} · ${a[paso].tarjetas.length} tarjetas · ${a[paso].grupos.reduce((n, g) => n + g.opciones.length, 0)} opciones`); continue; }
     fallos++;
-    if (process.env.PARIDAD_VOLCADO) writeFileSync(`${process.env.PARIDAD_VOLCADO}-${paso}.json`, JSON.stringify({ base: a[paso], nuevo: b[paso] }, null, 1));
+    if (process.env.PARIDAD_VOLCADO) writeFileSync(rutaInforme(`${process.env.PARIDAD_VOLCADO}-${paso}.json`), JSON.stringify({ base: a[paso], nuevo: b[paso] }, null, 1));
     for (const k of Object.keys(a[paso])) if (JSON.stringify(a[paso][k]) !== JSON.stringify(b[paso][k])) console.log(`DIFERENTE ${paso}.${k}:\n  base  ${JSON.stringify(a[paso][k]).slice(0, 600)}\n  nuevo ${JSON.stringify(b[paso][k]).slice(0, 600)}`);
   }
   if (a.errores.length || b.errores.length) { fallos++; console.log('errores de página', a.errores, b.errores); }
