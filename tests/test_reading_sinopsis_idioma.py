@@ -113,6 +113,18 @@ class EdicionEnOtraLengua(unittest.TestCase):
         self.assertEqual(idioma.lengua_del_titulo('Doraemon 05/15 (Catala) (Manga Kodomo)'), 'ca')
         self.assertEqual(idioma.lengua_del_titulo('Italica (Versión en inglés) (Arte y patrimonio)'), 'en')
 
+    def test_la_misma_sinopsis_en_varias_lenguas_separadas_por_rayas(self):
+        es = ('"Berthe Morisot fue la primera representante femenina del Impresionismo. Al principio todavía trabajaba muy '
+              'influida por el estilo de Manet, pero pronto desarrolló una escritura propia y única que la distinguió."')
+        de = ('Berthe Morisot war die erste weibliche Vertreterin des Impressionismus. Zunächst arbeitete sie noch stark von '
+              'Manets Stil beeinflusst, doch schon bald entwickelte sie ihre eigene und einzigartige Handschrift.')
+        libro = {'titulo': 'Berthe Morisot', 'sinopsis_completa': f'{es} --- {de} --- {de}'}
+        self.assertIn('traducción', idioma.detecta_sinopsis_idioma(libro))
+        idioma.repara_sinopsis_idioma(libro)
+        self.assertEqual(libro['sinopsis_completa'], es)
+        self.assertIsNone(idioma.detecta_sinopsis_idioma(libro))
+        self.assertIsNone(idioma.cola_traducida(f'{es} --- {es}'), 'dos partes en castellano no se cortan')
+
     def test_la_ficha_desmiente_la_lengua_de_amazon(self):
         """26/12: Amazon da una sola lengua y con ella la carga iba a retirar 17 libros en castellano de Könemann."""
         castellana = ('La obra de este pintor no puede adscribirse claramente a un movimiento, porque en ella se unen las '

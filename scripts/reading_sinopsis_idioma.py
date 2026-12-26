@@ -78,19 +78,30 @@ TRANSLATION_INLINE = re.compile(
     r'\b', re.I)
 
 
+# Las editoriales de arte pegan la misma sinopsis en varias lenguas separadas por una raya («…pintora. " --- Berthe Morisot
+# war die erste…»): 14 libros el 26/12, con el alemán y el inglés a la vista en la ficha.
+SEPARADOR_DE_LENGUAS = re.compile(r'\s(?:-{3,}|\*{3,}|_{3,})\s')
+
+
 def cola_traducida(texto):
-    """Posición donde empieza la cabecera de la traducción en el texto; None si no la tiene."""
+    """Posición donde empieza la traducción pegada detrás del texto (con su cabecera o tras una raya); None si no la hay."""
     if not isinstance(texto, str):
         return None
     cabecera = TRANSLATION_INLINE.search(texto)
-    return cabecera.start() if cabecera else None
+    if cabecera:
+        return cabecera.start()
+    rayas = list(SEPARADOR_DE_LENGUAS.finditer(texto))
+    for raya, fin in zip(rayas, [r.start() for r in rayas[1:]] + [len(texto)]):
+        if idioma_de(texto[raya.end():fin]) and not idioma_de(texto[:raya.start()]):
+            return raya.start()
+    return None
 
 
 def detecta_sinopsis_idioma(book):
     """Motivo si alguna sinopsis del libro está en otro idioma o lleva detrás su traducción; None si cumple."""
     for campo in CAMPOS:
         if cola_traducida(book.get(campo)) is not None:
-            return f'{campo} con la traducción inglesa detrás'
+            return f'{campo} con una traducción detrás'
     for campo in CAMPOS:
         idioma = idioma_de(book.get(campo))
         if idioma:
