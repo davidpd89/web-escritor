@@ -40,7 +40,7 @@ from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, 
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
+from reading_titles import (MOJIBAKE_TROZO, articulo_delante, basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
                             sin_traduccion_inglesa, traduccion_inglesa, campana_en_titulo, sin_campana_en_titulo,
@@ -279,8 +279,10 @@ MOJIBAKE = re.compile('�|Ã[\u0080-¿]|â€')
 
 
 def detecta_mojibake(book):
-    for clave in ('titulo', 'descripcion_breve', 'sinopsis_breve'):
-        if isinstance(book.get(clave), str) and MOJIBAKE.search(book[clave]):
+    # sinopsis_completa entra el 26/12: cinco de Amazon salieron rotas a main porque nadie la miraba al publicar.
+    for clave in ('titulo', 'descripcion_breve', 'sinopsis_breve', 'sinopsis_completa'):
+        texto = book.get(clave)
+        if isinstance(texto, str) and (MOJIBAKE.search(texto) or MOJIBAKE_TROZO.search(texto)):
             return f'mojibake en {clave}'
     if any(isinstance(a, str) and MOJIBAKE.search(a) for a in book.get('autores') or ()):
         return 'mojibake en autores'
@@ -651,7 +653,8 @@ REGLAS = {
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
-    'mojibake': Regla('mojibake', detecta_mojibake, _repara_con(reading_normalizar.normalizar_titulo)),
+    'mojibake': Regla('mojibake', detecta_mojibake,
+                      lambda b, ctx: reading_normalizar.normalizar_titulo(b) + reading_normalizar.normalizar_sinopsis(b)),
     'titulo_largo': Regla('titulo_largo', _detecta_con(reading_normalizar.normalizar_titulo),
                           _repara_con(reading_normalizar.normalizar_titulo)),
     'autores': Regla('autores', _detecta_con(reading_normalizar.normalizar_autores),

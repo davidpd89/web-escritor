@@ -221,6 +221,19 @@ class CatalogoValidadoAntesDeLaPR(unittest.TestCase):
         self.assertEqual(len(avisos), 1)
         self.assertIn(main['libros'][3]['id'], avisos[0])
 
+    def test_una_sinopsis_rota_no_llega_a_la_pr(self):
+        """26/12: cinco sinopsis con la codificación rota salieron a main en #3148 y sus contratos quedaron en rojo."""
+        main = marshal.loads(marshal.dumps(self.main))
+        nuevo = marshal.loads(marshal.dumps(self.main))
+        nuevo['libros'][4]['sinopsis_completa'] = 'Una mujer vuelve a su pueblo. Bront\ufffd no la espera.'
+        limpio, avisos = audit.catalogo_validado(nuevo, main, ROOT)
+        self.assertEqual(limpio['libros'][4], main['libros'][4])
+        self.assertIn('mojibake en sinopsis_completa', avisos[0])
+        # Si ya estaba así en main, la publicación no lo arregla ni lo empeora: el resto de lo leído sale.
+        main['libros'][4]['sinopsis_completa'] = nuevo['libros'][4]['sinopsis_completa']
+        nuevo['libros'][4]['fecha_actualizacion'] = '2026-12-26'
+        self.assertEqual(audit.catalogo_validado(nuevo, main, ROOT)[1], [])
+
     def test_sin_fallos_no_hay_avisos(self):
         self.assertEqual(audit.catalogo_validado(marshal.loads(marshal.dumps(self.main)), self.main, ROOT)[1], [])
 

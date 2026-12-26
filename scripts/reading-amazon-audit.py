@@ -1139,7 +1139,14 @@ def catalogo_validado(data, previo, raiz):
     (reading_quarantine.isolate): un libro ya publicado que falla vuelve a su versión de main (`previo`) y uno nuevo
     sale. Una regla rota o demasiados apartados lanzan ValidationError: la publicación para con el motivo."""
     import reading_quarantine
-    limpio, apartados = reading_quarantine.isolate(data, raiz, previo)
+    # Y las reglas por libro de la carga (reparar_en_origen): solo lo que esta publicación empeora, no lo que ya estaba.
+    antes = {b['id']: b for b in (previo or {}).get('libros', [])}
+    tocados = [b for b in data['libros'] if b != antes.get(b['id'])]
+    peor = reading_quarantine.preflagged(tocados, previo)
+    if peor:
+        ya = reading_quarantine.preflagged([antes[i] for i in peor if i in antes], previo)
+        peor = {i: motivo for i, motivo in peor.items() if i not in ya}
+    limpio, apartados = reading_quarantine.isolate(data, raiz, previo, por_libro=peor)
     return limpio, [f'libro {h["libro"].get("id")}: {h["motivo"]}; vuelve a su versión de main o sale' for h in apartados]
 
 
