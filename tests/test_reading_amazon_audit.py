@@ -473,6 +473,37 @@ class PublishOnlyData(unittest.TestCase):
         publisher.run.assert_called_once()
 
 
+    def test_main_que_avanza_durante_la_ci_se_reintenta_sin_constar_como_fallo(self):
+        # 26/12 (avisos 1055): «main avanzó durante la CI de #3186» dejaba la publicación en failure y el pulso avisaba.
+        class StaleMerge(RuntimeError):
+            pass
+
+        resultados = iter([StaleMerge('main avanzó'), True])
+
+        def publicar():
+            r = next(resultados)
+            if isinstance(r, Exception):
+                raise r
+            return r
+
+        self.assertTrue(audit.publicar_con_reintentos(publicar))
+
+        def siempre_viejo():
+            raise StaleMerge('main avanzó otra vez')
+
+        with self.assertRaises(StaleMerge):  # tres seguidos ya no es una carrera: fallo de verdad
+            audit.publicar_con_reintentos(siempre_viejo, intentos=3)
+
+        llamadas = []
+
+        def otro_fallo():
+            llamadas.append(1)
+            raise RuntimeError('regeneración en failure')
+
+        with self.assertRaises(RuntimeError):  # otro fallo no se repite
+            audit.publicar_con_reintentos(otro_fallo)
+        self.assertEqual(llamadas, [1])
+
     def test_la_publicacion_espera_a_la_carga_y_no_para_siempre(self):
         respuestas, siestas = iter(['[{"databaseId": 1}]', '[{"databaseId": 1}]', '[]']), []
         self.assertTrue(audit.esperar_a_la_carga(lambda *a: next(respuestas), dormir=siestas.append))

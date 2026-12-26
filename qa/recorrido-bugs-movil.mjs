@@ -400,7 +400,10 @@ async function recorrer(nombreDisp) {
       // título. Hasta el 23/12 el recorrido tocaba la casilla oculta y daba 15 falsos «no se marca» por dispositivo.
       const plegada = caja2.locator('xpath=ancestor::details[not(@open)][1]/summary');
       if (await plegada.count()) { await plegada.tap().catch(() => null); await pausa(400); }
-      await caja2.evaluate((x) => x.scrollIntoView({ block: 'center' }));
+      // 26/12 (avisos 1055): la casilla también puede irse al abrir su sección; evaluate sin plazo agotaba 30 s y
+      // abortaba todo el recorrido del Pixel 7 («recorrido-roto») por la misma casilla que en el iPhone salía propia.
+      const visible = await caja2.evaluate((x) => x.scrollIntoView({ block: 'center' }), null, { timeout: 5000 }).then(() => true, () => false);
+      if (!visible) { bug(`casilla-desaparece-${g.v}`, 'baja', `la casilla ${F}=${g.v} ya no está en el panel al ir a tocarla`, `${LISTADO}, Filtrar, recorrer ${F} en ${nombreDisp}`); continue; }
       await caja2.locator('xpath=ancestor::label').tap().catch(() => null);
       await pausa(900);
       await esperar();
