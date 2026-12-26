@@ -41,7 +41,8 @@ class Detector(unittest.TestCase):
     def test_plataformas_de_autopublicacion(self):
         for sello in ('Independently Published', 'Sello: Independently Published', 'Lulu.com', 'Lulu Press, Inc.',
                       'Createspace Independent Publishing Platform', 'Amazon KDP', 'Self Publisher', 'Autoeditado',
-                      'Grupo Editorial Círculo Rojo', 'Bubok Publishing', 'Palibrio'):
+                      'Grupo Editorial Círculo Rojo', 'Bubok Publishing', 'Palibrio',
+                      'PublishDrive', 'Bookmundo', 'Lucid Page Media', 'tiptop', 'Luprion', 'EduMaterial'):
             self.assertTrue(auto.motivo(libro(editorial=sello)), sello)
 
     def test_isbn_de_autor_editor_y_asin_sin_isbn(self):
