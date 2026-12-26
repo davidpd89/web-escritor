@@ -1939,12 +1939,15 @@ def ficha_carruseles(raw,crumbs):
 def precio_mas_reciente(option,asin,cents,visto):
     """¿El precio que Amazon enseñó el día `visto` sustituye al de la web? 25/12/2026: solo se rellenaban huecos, el barrido
     de la API no llegaba a todos y 21.613 formatos llevaban 12 días sin comprobar; pasados OFFER_MAX_DAYS la web los calla.
-    Mismo ASIN y fecha posterior. En papel, más del doble es de otro vendedor. En audiolibro puede ser el de socio."""
-    if option['formato']=='audiolibro' or not asin or asin!=asin_from_url(option.get('fuente_url') or option.get('url')):
+    Mismo ASIN y fecha posterior. En papel, más del doble es de otro vendedor. El de audiolibro solo llega de su propia
+    ficha, que da el público: además corrige, sin mirar la fecha, el de socio que dejó el listado hasta el 26/12."""
+    if not asin or asin!=asin_from_url(option.get('fuente_url') or option.get('url')):
         return False
+    if precio_de_socio_audible(option['formato'],option['precio_centimos'],cents):
+        return True
     if visto<=str(option.get('fecha_verificacion') or ''):
         return False
-    return option['formato']=='ebook' or cents<=2*option['precio_centimos']
+    return option['formato'] in DIGITAL_FORMATS or cents<=2*option['precio_centimos']
 
 
 def apply_audit(book,record,tag):
