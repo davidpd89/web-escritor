@@ -42,9 +42,10 @@ De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados
 
 1. Lo que sale de hoy a 7 días; después, semana a semana.
 2. Lo ya salido, lo más reciente primero.
-3. El fondo, autor por autor y todos sus libros seguidos: primero los autores con un libro más cercano a hoy y, dentro de la misma semana, los más leídos (número de opiniones).
+3. Del fondo, los más leídos de Amazon (50 opiniones o más, `MUY_LEIDO`), de más a menos opiniones: son los que la gente busca.
+4. El resto del fondo, autor por autor y todos sus libros seguidos: primero los autores con un libro más cercano a hoy y, dentro de la misma semana, los más leídos (número de opiniones).
 
-Del fondo solo se leen libros en español, con portada y precio, de autores que ya están en la web o con 50 opiniones o más (`MUY_LEIDO`), que van en el mismo orden: por autor y los más leídos antes. Sin esto no entraban nunca «Patria» ni otros 7.358 (medido el 26/12). No se abre más fondo mientras haya 3.000 libros leídos esperando a la carga (`LISTOS_MAX`).
+Del fondo solo se leen libros en español, con portada y precio, de autores que ya están en la web o con 50 opiniones o más (`MUY_LEIDO`). Sin esto no entraban nunca «Patria» ni otros 7.358 (medido el 26/12). No se abre más fondo mientras haya 6.000 libros leídos esperando a la carga (`LISTOS_MAX`), y la carga se los lleva todos en una tanda (`altas` en `data/reading-intake-config.json`).
 
 ## Fase 1. Listado diario
 
