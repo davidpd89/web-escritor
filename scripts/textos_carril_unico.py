@@ -65,6 +65,12 @@ CLASIF_CADA_S = 3600
 CLASIF_MIN = 15
 CLASIF_MEMORIA_MB = 1800  # la franja carga el catálogo entero (~850 MB) y los demás carriles necesitan sus 900
 CLASIF_PLAZO_S = (CLASIF_MIN + 15) * 60  # la franja no empieza lotes pasado CLASIF_MIN; el último acaba en 10 min como mucho
+# 26/12/2026: sinopsis documentada de los libros ya publicados que ninguna fuente tiene (scripts/sinopsis_documentada.py).
+# Misma idea que la clasificación: una franja tras un turno de ChatGPT, con su conductor y su Edge, nunca otro. Un lote
+# de 8 libros tarda ~3,5 min (medido el 26/12): ~4 lotes y ~30 libros por franja.
+SINOPSIS_CADA_S = 3600
+SINOPSIS_MIN = 15
+SINOPSIS_PLAZO_S = (SINOPSIS_MIN + 12) * 60  # no empieza lotes pasado SINOPSIS_MIN; uno tarda ~3,5 min y como mucho 2 x 10
 
 
 @dataclass(frozen=True)
@@ -329,8 +335,10 @@ class Clasificacion:
     """Una franja de veredictos de clasificación entre dos turnos de fichas, con el mismo Edge y conductor (9240). Su
     estado sigue en .local/clasificacion-veredictos/ y lo publica la publicación de las 21 h como antes. Un fallo aquí
     nunca para las fichas: lo recoge servir() y el turno siguiente es de fichas."""
+    ACCION, CADA_S, PLAZO_S, MEMORIA_MB = 'clasificar', CLASIF_CADA_S, CLASIF_PLAZO_S, CLASIF_MEMORIA_MB
 
-    def __init__(self, ruta, lanzar=lanzar_clasificacion, reloj=time.time, memoria=memoria_libre_mb):
+    def __init__(self, ruta, lanzar=None, reloj=time.time, memoria=memoria_libre_mb):
+        lanzar = lanzar or type(self).lanzar_por_defecto
         self.ruta, self.lanzar, self.reloj, self.memoria = Path(ruta), lanzar, reloj, memoria
         try:
             self.ultima = json.loads(self.ruta.read_text(encoding='utf-8')).get('ultima')
@@ -340,18 +348,49 @@ class Clasificacion:
     def paso(self, quedan):
         """Hace la franja que toca; devuelve [('clasificar', código)] o [] si no toca."""
         ahora = self.reloj()
-        if (self.ultima is not None and ahora - self.ultima < CLASIF_CADA_S) or quedan < CLASIF_PLAZO_S:
+        if (self.ultima is not None and ahora - self.ultima < self.CADA_S) or quedan < self.PLAZO_S:
             return []
-        if (libre := self.memoria()) is not None and libre < CLASIF_MEMORIA_MB:
+        if (libre := self.memoria()) is not None and libre < self.MEMORIA_MB:
             return []  # sin gastar la franja: se vuelve a mirar tras el turno siguiente
         self.ultima = ahora  # antes de lanzar: una franja que cae no se repite en bucle tras cada turno
         atomic_json(self.ruta, {'ultima': self.ultima})
-        return [('clasificar', self.lanzar(CLASIF_PLAZO_S))]
+        return [(self.ACCION, self.lanzar(self.PLAZO_S))]
+
+    @staticmethod
+    def lanzar_por_defecto(plazo_s):
+        return lanzar_clasificacion(plazo_s)
+
+
+def orden_sinopsis():
+    return [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(ROOT / 'scripts/sinopsis_documentada.py'),
+            '--carril', f'--minutos={SINOPSIS_MIN}']
+
+
+def lanzar_sinopsis(plazo_s):
+    hijo = subprocess.Popen(orden_sinopsis(), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr,
+                            env={**os.environ, 'PYTHONIOENCODING': 'utf-8'},
+                            creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    try:
+        return esperar_hijo(hijo, plazo_s)
+    finally:
+        if hijo.poll() is None:
+            subprocess.run(['taskkill', '/PID', str(hijo.pid), '/T', '/F'], capture_output=True, timeout=30)
+
+
+class Sinopsis(Clasificacion):
+    """Una franja de sinopsis documentada (scripts/sinopsis_documentada.py --carril) entre dos turnos de fichas: mismo
+    Edge y conductor, misma regla de memoria (carga el catálogo entero). Escribe en catalogo-estado; un fallo nunca
+    para las fichas."""
+    ACCION, CADA_S, PLAZO_S, MEMORIA_MB = 'sinopsis', SINOPSIS_CADA_S, SINOPSIS_PLAZO_S, CLASIF_MEMORIA_MB
+
+    @staticmethod
+    def lanzar_por_defecto(plazo_s):
+        return lanzar_sinopsis(plazo_s)
 
 
 # ---------------------------------------------------------------- bucle
 
-def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resenas=None, clasificacion=None,
+def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resenas=None, clasificacion=None, sinopsis=None,
            memoria=memoria_libre_mb):
     fin = reloj() + args.hasta * 3600
     ruta = LOCAL / ('carril-pausas.json' if len(ias) > 1 else f'carril-pausas-{ias[0].nombre}.json')
@@ -361,7 +400,7 @@ def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resen
     except (OSError, ValueError):
         pausas = {}
     while (quedan := fin - reloj()) > 600:
-        for nombre, extra in (('reseñas', resenas), ('clasificación', clasificacion)):
+        for nombre, extra in (('reseñas', resenas), ('clasificación', clasificacion), ('sinopsis', sinopsis)):
             if extra is None:
                 continue
             try:
@@ -407,7 +446,7 @@ def carril(ia, args):
     try:
         with file_lock(LOCAL / f'carril-{ia.nombre}.lock', blocking=False):
             # Las reseñas escriben con ChatGPT: van en su carril, entre turno y turno, y no abren otro a la vez.
-            resenas = clasificacion = None
+            resenas = clasificacion = sinopsis = None
             if ia.nombre == 'chatgpt':
                 resenas = Resenas(LOCAL / 'carril-resenas.json')
                 if resenas.ultima is None:
@@ -416,7 +455,11 @@ def carril(ia, args):
                 clasificacion = Clasificacion(LOCAL / 'carril-clasificacion.json')
                 if clasificacion.ultima is None:
                     clasificacion.ultima = time.time()
-            return servir(args, ias=(ia,), resenas=resenas, clasificacion=clasificacion)
+                # Y la sinopsis documentada (libros ya publicados sin sinopsis en ninguna fuente): media hora después.
+                sinopsis = Sinopsis(LOCAL / 'carril-sinopsis.json')
+                if sinopsis.ultima is None:
+                    sinopsis.ultima = time.time() - SINOPSIS_CADA_S / 2
+            return servir(args, ias=(ia,), resenas=resenas, clasificacion=clasificacion, sinopsis=sinopsis)
     except BlockingIOError:
         aviso(f'ya hay un carril de {ia.nombre} en marcha')
         return 0

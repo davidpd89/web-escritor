@@ -443,7 +443,7 @@ def fill_full_synopses(catalogue, providers, http, max_books=6):
     for book in catalogue['libros']:
         if changed >= max_books or http.requests >= http.budget:
             break
-        if book.get('sinopsis_completa') or book.get('sinopsis_tipo') == 'resumen_propio':
+        if book.get('sinopsis_completa') or book.get('sinopsis_tipo') in ('resumen_propio', 'resumen_documentado'):
             continue
         url = book.get('fuente_bibliografica_url', '')
         source = provider_of(url, providers)
@@ -945,7 +945,7 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                         *categories,
                     ]))
                     categories = [c for c in categories if c not in old_book.get('categorias_excluidas', [])]
-                    if old_book.get('sinopsis_tipo') == 'resumen_propio':
+                    if old_book.get('sinopsis_tipo') in ('resumen_propio', 'resumen_documentado'):
                         for field in ('sinopsis_breve', 'sinopsis_fuente_url', 'sinopsis_tipo', 'sinopsis_completa'):
                             if field in old_book:
                                 book[field] = old_book[field]

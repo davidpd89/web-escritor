@@ -51,7 +51,7 @@ def fill_book(catalogue, book, record, url, today):
         book.update(pvp_centimos=record['pvp_centimos'], pvp_fecha_verificacion=today)
         changes['pvp'] = record['pvp_centimos']
     # Una ficha sin sinopsis completa recibe la oficial y su fuente; una ya escrita o un resumen propio no se tocan.
-    if not book.get('sinopsis_completa') and book.get('sinopsis_tipo') != 'resumen_propio' and record.get('sinopsis_completa'):
+    if not book.get('sinopsis_completa') and book.get('sinopsis_tipo') not in ('resumen_propio', 'resumen_documentado') and record.get('sinopsis_completa'):
         book.update(sinopsis_completa=record['sinopsis_completa'], sinopsis_fuente_url=url)
         changes['sinopsis'] = len(record['sinopsis_completa'])
     added = add_categories(catalogue, book, record)

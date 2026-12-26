@@ -50,7 +50,7 @@ FASES = ('r2', 'r3')
 LOTE = 50
 MAX_EMOCIONES = 3
 MAX_SINOPSIS = 700
-TIPOS_REALES = {'extracto_editorial', 'resumen_propio'}
+TIPOS_REALES = {'extracto_editorial', 'resumen_propio', 'resumen_documentado'}
 PUBLICO_TXT = {'i': 'infantil', 'j': 'juvenil', 'a': 'adultos', None: 'desconocido'}
 
 

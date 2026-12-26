@@ -409,3 +409,36 @@ def test_la_orden_de_clasificacion_la_entiende_el_revisor(monkeypatch):
     va.main(cmd[3:])
     assert visto['args'].carril and visto['args'].minutos == cu.CLASIF_MIN
     assert not any('9262' in x for x in cmd)  # ni el Edge 9262 ni ningún otro: el del carril
+
+
+# ---------------------------------------------------------------- sinopsis documentada en el carril (26/12/2026)
+
+def test_sinopsis_una_franja_por_hora_con_su_plazo(tmp_path):
+    ahora, plazos = [1000.0], []
+    s = cu.Sinopsis(tmp_path / 's.json', lanzar=lambda plazo: plazos.append(plazo) or 0, reloj=lambda: ahora[0],
+                    memoria=lambda: None)
+    assert s.paso(99999) == [('sinopsis', 0)] and plazos == [cu.SINOPSIS_PLAZO_S]
+    ahora[0] += 600
+    assert s.paso(99999) == []
+    ahora[0] += cu.SINOPSIS_CADA_S
+    assert s.paso(cu.SINOPSIS_PLAZO_S - 1) == []  # no cabe antes del fin del carril
+    assert cu.Sinopsis(tmp_path / 'm.json', lanzar=lambda p: 0, reloj=lambda: ahora[0],
+                       memoria=lambda: cu.CLASIF_MEMORIA_MB - 1).paso(99999) == []  # sin memoria, no carga el catálogo
+    assert cu.SINOPSIS_PLAZO_S > cu.SINOPSIS_MIN * 60
+    assert cu.Clasificacion.ACCION == 'clasificar'  # la clasificación sigue igual
+
+
+def test_la_orden_de_sinopsis_la_entiende_su_script(monkeypatch):
+    cmd = cu.orden_sinopsis()
+    assert cmd[2].endswith('sinopsis_documentada.py') and not any('92' in x for x in cmd)  # ningún Edge propio
+    sd = cargar('sd_orden_carril', 'scripts/sinopsis_documentada.py')
+    visto = {}
+    monkeypatch.setattr(sd, 'documentar', lambda *a, **k: visto.update(k) or ({}, {}))
+    monkeypatch.setattr(sd.sa, 'abrir', lambda: {})
+    monkeypatch.setattr(sd, 'ROOT', Path(__file__).resolve().parents[1])
+    import reading_catalogue_store
+    from ci import proceso
+    monkeypatch.setattr(reading_catalogue_store, 'from_git', lambda *a: {'libros': []})
+    monkeypatch.setattr(proceso, 'red', lambda *a, **k: None)
+    assert sd.main(cmd[3:]) == 0
+    assert visto['enviar'] is sd.enviar_carril and visto['segundos'] == cu.SINOPSIS_MIN * 60
