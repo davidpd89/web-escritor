@@ -127,9 +127,23 @@ class FichaRenderizada(unittest.TestCase):
             self.assertEqual(pregunta, '¿En qué orden se lee la saga «Serie»?')
             self.assertEqual(respuesta, 'Tomo 2 es el libro 2 de la saga «Serie». Orden de lectura: 1. Tomo 1; 2. Tomo 2; 3. Tomo 3.')
             m.saga_of = lambda data, b: ('Serie', [(3, [libros[1]]), (4, [libros[2]])], 0)
-            self.assertNotIn('Orden de lectura', m.saga_faq(libros[1], self.data)[1])
+            self.assertEqual(m.saga_faq(libros[1], self.data), ('¿Qué número de la saga «Serie» es Tomo 2?',
+                                                               'Tomo 2 es el libro 3 de la saga «Serie». Después, Tomo 3 (libro 4).'))
         finally:
             m.saga_of = antes
+
+    def test_empieza_aqui_en_la_cabecera_del_autor(self):
+        libro = {**self.original, 'titulo': 'Marfil (Enfrentados 1)', 'fecha_publicacion': '2020-01-01'}
+        own = {'por_donde_empezar': [{'titulo': 'Marfil', 'motivo': 'Abre la saga. Luego viene Ébano.'}]}
+        anchor = m.data_anchor(m.published_books(self.data))
+        card = m.author_start_card(own, [libro], anchor)
+        self.assertIn('Empieza aquí', card)
+        self.assertIn('<p>Abre la saga.</p>', card)
+        self.assertIn('rel="sponsored nofollow noopener noreferrer"', card)
+        self.assertIn('href="#empezar"', card)
+        self.assertEqual(m.author_start_card(own, [{**libro, 'fecha_publicacion': '2999-01-01'}], anchor), '')
+        self.assertEqual(m.author_start_card(own, [{**libro, 'titulo': 'Otro'}], anchor), '')
+        self.assertEqual(m.author_start_card(None, [libro], anchor), '')
 
     def test_puesto_en_mas_vendidos_solo_si_es_bueno(self):
         def ranks(*xs):

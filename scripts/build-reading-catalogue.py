@@ -2772,11 +2772,16 @@ def saga_faq(b, data):
         return None
     hoy = data_anchor(published_books(data))
     answer = f'{faq_title(b)} es el libro {entregas[mio][0]} de la saga «{nombre}».'
+    titulo = lambda i: faq_title(b if i == mio else _entrega(entregas[i], hoy))
     # Solo se llama orden de lectura a una lista sin huecos: con el 3 y el 4 a secas parecería que se empieza por el 3.
     if len(entregas) <= SAGA_FAQ_MAX and [str(n) for n, _ in entregas] == [str(i) for i in range(1, len(entregas) + 1)]:
-        answer += ' Orden de lectura: ' + '; '.join(f'{n}. {faq_title(b if i == mio else _entrega((n, ediciones), hoy))}'
-                                                    for i, (n, ediciones) in enumerate(entregas)) + '.'
-    return f'¿En qué orden se lee la saga «{nombre}»?', answer
+        return (f'¿En qué orden se lee la saga «{nombre}»?',
+                answer + ' Orden de lectura: ' + '; '.join(f'{e[0]}. {titulo(i)}' for i, e in enumerate(entregas)) + '.')
+    if mio and entregas[mio - 1][0]:
+        answer += f' Antes va {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
+    if mio + 1 < len(entregas) and entregas[mio + 1][0]:
+        answer += f' Después, {titulo(mio + 1)} (libro {entregas[mio + 1][0]}).'
+    return f'¿Qué número de la saga «{nombre}» es {faq_title(b)}?', answer
 
 
 def book_faq(b, data=None):
