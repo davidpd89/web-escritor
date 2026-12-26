@@ -213,6 +213,17 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertEqual([x['numero'] for x in sagas['oscuridad']['entregas']], [1, 2, 3])
 
 
+    def test_un_solo_tomo_de_amazon_y_los_demas_por_titulo_hacen_saga(self):
+        """«Blue Exorcist»: Amazon numeraba el 1 y seis tomos más solo por el título (26/12/2026)."""
+        def suelto(titulo, autores=('Autora Sintética',)):
+            b = self.book(titulo, 'x', 0, authors=autores)
+            b.pop('saga_amazon')
+            return b
+        books = [self.book('Exorcista 1', 'Exorcista', 1), suelto('Exorcista 2'), suelto('Exorcista 3'),
+                 self.book('Otra 1', 'Otra', 1), suelto('Otra 2', ('Alguien Más',)), suelto('Otra 3', ('Alguien Más',))]
+        self.assertEqual([(s['slug'], [x['numero'] for x in s['entregas']]) for s in builder.build_amazon_sagas(books, '2026-12-26')],
+                         [('exorcista', [1, 2, 3])])
+
     def test_la_ficha_de_un_tomo_que_entra_por_titulo_se_pinta(self):
         """25/12: 17 fichas sin `saga_amazon` entraron en su saga por el título y el despliegue cayó con KeyError."""
         tomo = self.book('Diario 2: días de perros', 'x', 0)

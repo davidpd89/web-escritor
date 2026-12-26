@@ -6183,10 +6183,11 @@ def render_feed(title, link, description, selected, anchor, self_path):
 # Páginas de saga (plan D4 de posicionamiento, tarea 6; tests/test_paginas_saga.py). Salen de `saga_amazon`, la serie
 # y el número que Amazon declara en la ficha del libro o en la página del autor (ADR 0011, fases 2 y 4), nunca de una
 # deducción por el título. Una URL por saga con SAGA_MIN_ENTRIES o más entregas en castellano publicadas; con menos
-# no hay página (ni sitemap ni enlace). Una vez la saga tiene página por Amazon, un libro del mismo autor cuyo título
-# dice la serie y un número que Amazon no tiene («Diario de Greg 4: días de perros») ocupa ese hueco (25/12/2026); el
-# título nunca crea una saga ni cambia un número de Amazon. La numeración es la de Amazon: si faltan números se dice cuáles, y nunca se
-# afirma que la saga esté completa (el «total» de Amazon cambia cuando sale otro tomo y no se pinta).
+# no hay página (ni sitemap ni enlace). Basta con que Amazon declare un tomo: los del mismo autor cuyo título dice la
+# serie y un número libre («Diario de Greg 4: días de perros») completan la saga y cuentan para el mínimo (26/12/2026:
+# 27 sagas más, «Ciudad Medialuna», «Divergente»…). Solo con títulos no se crea ninguna. Si el título y Amazon dicen
+# números distintos de la misma serie manda el título, corregido en el dato (orden_sagas.saga_corregida). Si faltan
+# números se dice cuáles, y nunca se afirma que la saga esté completa (el «total» de Amazon cambia y no se pinta).
 SAGAS_BASE = '/recomendaciones/sagas/'
 SAGA_MIN_ENTRIES = 3
 
@@ -6245,14 +6246,14 @@ def build_amazon_sagas(books, anchor):
             by_number = {}
             for b in comp:
                 by_number.setdefault(b['saga_amazon']['numero'], []).append(b)
-            if len(by_number) < SAGA_MIN_ENTRIES:
-                continue
             people = {a for b in comp for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
             gaps = {}
             for number, b in by_title.get(key, ()):
                 if number not in by_number and people & set(b['autores']):
                     gaps.setdefault(number, []).append(b)
             by_number.update(gaps)  # nombre y autoría de la página siguen saliendo solo de Amazon
+            if len(by_number) < SAGA_MIN_ENTRIES:  # con los del título: Amazon solo numeraba un tomo de «Blue Exorcist»
+                continue
             entries = []
             for number in sorted(by_number):
                 released = sorted((b for b in by_number[number] if is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '', b['id']), reverse=True)
@@ -6343,14 +6344,14 @@ def render_saga(saga, data, template):
     heading = 'Saga ' + name + ': orden de lectura'
     title = name + ': orden de lectura de la saga'
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
-               'por el número que les da Amazon, con edición, fecha y precio de cada uno.')
+               'por su número de tomo, con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
     missing = saga_missing_numbers(saga)
     notes = {x['libro']['id']: 'Libro ' + str(x['numero']) + ' de la saga'
              + (' · ' + str(len(x['ediciones'])) + ' ediciones en el catálogo' if len(x['ediciones']) > 1 else '') for x in saga['entregas']}
     author_html = _spanish_list(['<a href="' + author_url(profiles[a]) + '">' + esc(a) + '</a>' if a in profiles else esc(a) for a in authors]) if authors else ''
     # Un autor abreviado («Mar M. G.») ya acaba en punto: no se duplica (QA de muestra 25/12).
-    facts = '<p>Saga' + ((' de ' + author_html) if author_html else '') + ('' if authors and authors[-1].endswith('.') else '.') + ' La numeración es la de Amazon.'
+    facts = '<p>Saga' + ((' de ' + author_html) if author_html else '') + ('' if authors and authors[-1].endswith('.') else '.') + ' La numeración es la que lleva el título y, si no la dice, la de Amazon.'
     if missing:
         facts += ' No están en el catálogo los libros ' + esc(_spanish_list(missing)) + ' de esa numeración.'
     facts += '</p>'
