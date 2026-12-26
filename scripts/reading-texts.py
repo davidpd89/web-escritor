@@ -2905,13 +2905,19 @@ def _escribir_relevo(out, carpeta, codigo, de_main, horizonte, fichas):
         for b in cola:
             if clave_autor(b) not in claves:
                 continue
-            p = payload(data, b)
+            p, ruta = payload(data, b), out / (b['id'] + '.json')
+            # Los carriles siguen escribiendo los minutos que dura esto. El sello se lee antes de juzgar y lo ya completo no
+            # entra: con el sello de después, 122 fichas hechas el 26/12 quedaron en cabeza como «pendientes sin cambios».
+            sello = _sello(ruta)
+            hecha = saved_summary(ruta, lambda p=p: p, source_hash(p)) if sello else None
+            if vigente(hecha, source_hash(p)) and hecha['encargo'] >= ENCARGO:
+                continue
             escribir(b['id'], p)
             entradas.append({'id': b['id'], 'autores': b.get('autores', []), 'saga': b.get('saga'),
                              'coleccion': b.get('coleccion'), 'fecha_publicacion': b.get('fecha_publicacion'),
                              'sinopsis_real': catalogue.has_real_synopsis(b), 'h': source_hash(p),
                              'solo_encargo': bool(b.get('solo_encargo')),
-                             'stale': estado.get(b['id'], {}).get('errores', []), 'stamp': _sello(out / (b['id'] + '.json'))})
+                             'stale': estado.get(b['id'], {}).get('errores', []), 'stamp': sello})
         fases['payloads'], t = time.time() - t, time.time()
         anterior = Relevo(out, codigo)
         if not anterior.mirar() or anterior.seen != seen:
@@ -3214,7 +3220,7 @@ class Lotes:
             self.pedir_relevo(esperar=True)
             if r.actual is None:
                 return None
-        for _ in range(3):
+        while True:
             if self.cola_de != r.seen or not self.cola or time.time() - self.cola_hora > COLA_VALE_S:
                 self.cola, self.cola_de, self.cola_hora = self.cola_del_relevo(), r.seen, time.time()
             disponibles = r.con_payload(self.cola)
@@ -3230,9 +3236,13 @@ class Lotes:
             if quedan := [b for b in books if self.sigue_pendiente(b, payloads[b['id']])]:
                 return books, cabe_en_el_chat([payloads[b['id']] for b in quedan], self.state,
                                               getattr(getattr(args, 'send', None), 'max_chars', None)), renovar
-            self.cola = []
+            # Ya estaban hechos: fuera de la cola y a por los siguientes. Vaciarla y volver a mirar daba los mismos, y a la
+            # tercera el carril se quedaba sin libros con 1.700 libres detrás (26/12, las cuatro IA 35 min).
+            hechos = {b['id'] for b in books}
+            self.cola = [b for b in self.cola if b['id'] not in hechos]
             self.liberar_lote(books, renovar)
-        return None
+            if not self.cola:
+                return None
 
     def cola_del_relevo(self):
         """pending() sin catálogo: orden, hash y motivos del relevo; fuera lo que este carril ya agotó (MAX_ATTEMPTS) y lo

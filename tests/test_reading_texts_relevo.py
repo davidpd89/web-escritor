@@ -128,6 +128,43 @@ class Relevo(unittest.TestCase):
         self.assertNotIn(primero['id'], [x['id'] for x in payloads])
         self.assertNotIn(primero['id'], [b['id'] for b in lotes.cola])
 
+    def completa(self, out, libro):
+        p = payload_falso(self.data, libro)
+        rt.write_json(out / (libro['id'] + '.json'), {'id': libro['id'], 'bloques': [], 'descartados': [], 'version': rt.VERSION,
+                                                    'encargo': rt.ENCARGO, 'fuente_hash': rt.source_hash(p)})
+
+    def test_lo_escrito_mientras_se_prepara_no_entra_en_el_relevo(self):
+        """26/12: el sello se leía al final y las fichas hechas en esos minutos quedaban en cabeza como pendientes."""
+        lotes = self.lotes('durante')
+        hechas, pending = self.libros[:5], rt.pending
+
+        def escribe_luego(*args, **kwargs):
+            cola = pending(*args, **kwargs)
+            for libro in hechas:
+                self.completa(lotes.out, libro)
+            return cola
+        with mock.patch.object(rt, 'pending', side_effect=escribe_luego):
+            self.preparar(lotes.out)
+        lotes.relevo.mirar()
+        ids = {e['id'] for e in lotes.relevo.cola}
+        self.assertTrue(ids)
+        self.assertFalse(ids & {b['id'] for b in hechas})
+
+    def test_una_cabeza_ya_hecha_no_deja_al_carril_sin_libros(self):
+        lotes = self.lotes('cabeza')
+        self.preparar(lotes.out)
+        lotes.relevo.mirar()
+        cola = lotes.relevo.cola
+        por_id = {b['id']: b for b in self.libros}
+        for e in cola[:-2]:  # hechas, pero con el sello de después: el relevo las da por pendientes sin cambios
+            self.completa(lotes.out, por_id[e['id']])
+            e['stamp'] = rt._sello(lotes.out / (e['id'] + '.json'))
+        tomado = lotes.tomar()
+        self.assertIsNotNone(tomado)
+        books, payloads, renovar = tomado
+        lotes.liberar_lote(books, renovar)
+        self.assertLessEqual({p['id'] for p in payloads}, {e['id'] for e in cola[-2:]})
+
     def test_si_el_preparador_muere_a_medias_el_carril_sigue_con_el_relevo_que_tenia(self):
         lotes = self.lotes('muere')
         self.preparar(lotes.out)
