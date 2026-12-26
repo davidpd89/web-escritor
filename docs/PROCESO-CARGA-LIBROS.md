@@ -73,13 +73,13 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 
 | Dato de la página | Dónde se ve en la web |
 |---|---|
-| Título, autores, traductor e ilustrador | Tarjeta, ficha y «Datos de la edición» |
+| Título, autores, traductor e ilustrador | Tarjeta, ficha y «Ficha técnica» |
 | Sinopsis | Ficha, tal cual la da la editorial. Si falta, la busca aparte el trabajo «Sinopsis pendientes» (ver abajo) |
 | Editorial, fecha y páginas | Ficha |
-| Idioma e ISBN | «Datos de la edición» |
-| Peso y medidas | «Datos de la edición» |
+| Idioma e ISBN | «Ficha técnica» |
+| Peso y medidas | «Ficha técnica» |
 | Categorías | Género, subgénero y público |
-| Puestos en más vendidos | «Datos de la edición»; el mejor, si está entre los 50 primeros, también en la cabecera |
+| Puestos en más vendidos | «Ficha técnica»; el mejor, si está entre los 50 primeros, también en la cabecera |
 | Saga y número (también si Amazon la pone como «Parte de») | Orden de lectura y «Siguiente». Si el título nombra la misma serie con otro número, manda el del título. Hay página de saga con 3 tomos, contando los que solo numera el título |
 | Edad de lectura | Infantil y juvenil |
 | Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |
@@ -92,6 +92,8 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 | La misma obra en otros idiomas | Banderas en la portada (3 como mucho y «+N»), filtro «Traducido a» y ediciones dentro de la ficha. Orden: catalán, gallego, euskera, inglés, francés, italiano y el resto (`scripts/idiomas_libro.py`) |
 | Imágenes interiores, láminas de la editorial y vídeos | No se enseñan: pesan y no ayudan a posicionar. El texto de las láminas sirve a la IA |
 | Otros libros del autor | Carrusel en la ficha y lista en la página del autor |
+
+**Orden de la ficha en la web (David, 26/12):** portada, título, autor, nota y etiquetas; caja de formatos y precios con el botón de Amazon y los de Kindle Unlimited y Audible; sinopsis con «Leer más»; tira de datos (páginas, edad, idioma…); pestañas; la saga en orden; comparador de ediciones; ficha técnica con el ISBN; reseña; «Quien miró este libro también vio»; Telegram; otros libros del autor; sobre el autor; «También te puede interesar»; los más vendidos de su categoría; y preguntas frecuentes, donde va plegado nuestro texto y la nota de afiliación. En móvil, al pasar de largo el botón de compra aparece una barra fija con él. Un carrusel de Amazon o de más vendidos sale con cinco libros o más, y ningún libro se repite entre ellos. Diseño en `assets/ficha-libro.css`; contrato en `tests/test_ficha_por_bloques.py`.
 
 **Ritmo:** 3 de cada 4 turnos del lector son para los libros que faltan, 16 por turno; el resto, para listados, autores y actualizaciones.
 

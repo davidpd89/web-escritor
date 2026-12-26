@@ -263,6 +263,9 @@
     if (!main || root.dataset.lrbHome === 'true' || main.querySelector('.sibling-pager')) return;
     const here = currentPath;
     if (!/^\/(editoriales|recomendaciones|herramientas|cuaderno|atlas-literario)\/./.test(here)) return;
+    /* La ficha de un libro ya enseña la saga en orden y varios carruseles: el anterior y el siguiente por orden
+       alfabético no le decían nada a nadie (David, 26/12). */
+    if (here.startsWith('/recomendaciones/libros/')) return;
     const render = () => {
       const part = window.DP_PAGE_ORDER_PART;
       const entry = part && part.e && part.e[here];

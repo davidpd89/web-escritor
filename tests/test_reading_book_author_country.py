@@ -1,5 +1,5 @@
 """P10-16 paso 2: el país del autor (P27 de Wikidata, guardado en la ficha del autor por el paso 1) llega a la ficha
-del libro como fila de «Datos de la edición» y como nacionalidad de la Person del JSON-LD. Sin país, nada."""
+del libro como fila de la ficha técnica y como nacionalidad de la Person del JSON-LD. Sin país, nada."""
 import importlib.util
 import unittest
 from pathlib import Path
@@ -28,8 +28,9 @@ class AuthorCountryTest(unittest.TestCase):
     def test_book_page_shows_the_row_and_the_nationality(self):
         source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
         render = source[source.index('def render_book('):source.index('AUDIENCES=')]
-        self.assertIn("'País del autor'", render)
-        self.assertIn("countries=author_countries(b)", render)
+        rows = source[source.index('def technical_rows('):source.index('def data_strip(')]
+        self.assertIn("'País del autor'", rows)
+        self.assertIn("author_countries(b)", rows)
         self.assertIn("'nationality':{'@type':'Country','name':a['pais']}", render)
 
 

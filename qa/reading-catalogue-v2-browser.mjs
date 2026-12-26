@@ -231,9 +231,9 @@ try {
     await page.screenshot({path:`${out}/hub-${width}.png`,fullPage:true});
     await page.goto(base+'/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/',{waitUntil:'networkidle'});
     assert.equal(await page.locator('audio,.catalogue-fragment,[data-catalogue-speak]').count(),0);
-    assert(await page.locator('.catalogue-book-layout > div > a.catalogue-buy-link').isVisible());
+    assert(await page.locator('.bk-compra > a.catalogue-buy-link').isVisible());
     // «Comprar» en la primera pantalla, sin scroll (D2, ficha tipo Penguin): el botón entero dentro del alto visible.
-    const buyBottom=await page.locator('.catalogue-book-layout > div > a.catalogue-buy-link').evaluate(e=>({bottom:e.getBoundingClientRect().bottom,vh:innerHeight}));
+    const buyBottom=await page.locator('.bk-compra > a.catalogue-buy-link').evaluate(e=>({bottom:e.getBoundingClientRect().bottom,vh:innerHeight}));
     // A 320 px depende de cuántas líneas ocupe el título (905 px con este libro, 24/12): se exige desde 390 px.
     if(width>=390)assert(buyBottom.bottom<=buyBottom.vh,`Comprar fuera de la primera pantalla a ${width}px: ${Math.round(buyBottom.bottom)} > ${buyBottom.vh}`);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));

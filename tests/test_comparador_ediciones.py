@@ -122,7 +122,7 @@ class ComparadorEdicionesTest(unittest.TestCase):
     def test_isbn_solo_en_el_json_ld(self):
         eds = [edition(1, year=2024), edition(2, year=2018), edition(3, year=2010)]
         html = render(eds)
-        shown = visible(section(html, 'catalogue-editions') + section(html, 'catalogue-editions-faq'))
+        shown = visible(section(html, 'catalogue-editions'))
         page = visible(html)
         for e in eds:
             self.assertNotIn(e['isbn13'], shown)
@@ -152,10 +152,12 @@ class ComparadorEdicionesTest(unittest.TestCase):
         eds = [edition(1, fmt='tapa-dura', year=2024, price=2500, traductores=['Ana Traductora']),
                edition(2, year=2019, price=990, traductores=['Bea Traductora']), edition(3, year=2012, price=1290)]
         html = render(eds)
-        faq_html = section(html, 'catalogue-editions-faq')
+        faq_html = html[html.index('id="book-faq"'):html.index('</main>')]
         shown = [(visible(q).strip(), visible(a).strip()) for q, a in
                  re.findall(r'<details[^>]*><summary>([\s\S]*?)</summary><p>([\s\S]*?)</p></details>', faq_html)]
-        self.assertEqual([q for q, _ in shown], ['¿Qué edición es más barata?', '¿Cuál tiene tapa dura?', '¿Quién traduce cada edición?'])
+        de_ediciones = ['¿Qué edición es más barata?', '¿Cuál tiene tapa dura?', '¿Quién traduce cada edición?']
+        shown = [x for x in shown if x[0] in de_ediciones]
+        self.assertEqual([q for q, _ in shown], de_ediciones)
         faq = [n for n in graph(html) if n.get('@type') == 'FAQPage']
         self.assertEqual(len(faq), 1)
         self.assertTrue(faq[0]['@id'].endswith('#preguntas-ediciones'))
@@ -169,7 +171,7 @@ class ComparadorEdicionesTest(unittest.TestCase):
     def test_pregunta_sin_dato_no_sale(self):
         eds = [edition(1, year=2024, price=None), edition(2, year=2019, price=None)]
         html = render(eds)
-        self.assertNotIn('catalogue-editions-faq', html)
+        self.assertNotIn('¿Qué edición es más barata?', html)
         self.assertFalse([n for n in graph(html) if n.get('@type') == 'FAQPage'])
         table = section(html, 'catalogue-editions')
         for row in ('Precio', 'Traducción', 'Extras'):

@@ -718,6 +718,7 @@ document.addEventListener("click", (event) => {
 // botón) o ficha. Sirve para decidir con datos si el título debe llevar a la
 // ficha propia o a Amazon; null fuera del catálogo.
 function _catalogueClickPosition(link) {
+  if (link.closest(".bk-fija")) return "ficha-barra"; // barra de compra de la ficha en el movil, fuera de <main>
   if (!link.closest("[data-reading-catalogue]")) return null;
   const card = link.closest(".catalogue-card");
   const where = card ? "tarjeta" : "ficha";

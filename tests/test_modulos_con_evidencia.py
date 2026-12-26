@@ -130,8 +130,8 @@ class ModulosConEvidenciaTest(unittest.TestCase):
 
     def test_los_bloques_con_evidencia_se_quedan(self):
         f = self.despues[self.mixta]
-        self.assertIn('<h3>Para quién es</h3>', f['ficha'])
-        self.assertIn('<h3>Edad recomendada y contenido</h3>', f['ficha'])
+        self.assertIn('<summary>¿Para quién es', f['ficha'])
+        self.assertIn('<summary>¿Qué contenido tiene y para qué edad?', f['ficha'])
         self.assertIn('para quién es y edad recomendada y contenido', f['meta'])
         self.assertEqual(f['llms'], CON_SINOPSIS['texto'])
 
@@ -145,13 +145,13 @@ class ModulosConEvidenciaTest(unittest.TestCase):
         self.assertIn(self.vacia, builder.RETIRADOS)  # y fuera del piloto de datos por ISBN
         for bid, f in self.despues.items():
             if f['ficha']:
-                self.assertRegex(f['ficha'], r'^<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2><h3>')
+                self.assertRegex(f['ficha'], r'^<div class="catalogue-own-text"><details class="catalogue-details"><summary>')
                 rotulo = ('Sinopsis de la editorial' if builder.has_real_synopsis(self.fichas[bid])
                           else 'Descripción de la edición')  # t22: sin sinopsis no se promete una
-                self.assertTrue(f['ficha'].endswith('</section>'))
-                self.assertIn(f'<h2 class="catalogue-synopsis-heading">{rotulo}</h2>', builder.synopsis_section(self.fichas[bid]))
-                self.assertNotIn('<h3></h3>', f['ficha'])
-                self.assertNotRegex(f['ficha'], r'</h3>(?!<p>)')
+                self.assertTrue(f['ficha'].endswith('</details></div>'))
+                self.assertIn(f'<h2 class="catalogue-synopsis-heading sr-only">{rotulo}</h2>', builder.synopsis_section(self.fichas[bid]))
+                self.assertNotIn('<summary></summary>', f['ficha'])
+                self.assertNotRegex(f['ficha'], r'</summary>(?!<p>)')
             if f['meta']:
                 self.assertNotIn('Antes de elegirlo: .', f['meta'])
 

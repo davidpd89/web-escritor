@@ -3,7 +3,7 @@ import { auditBookPageHtml } from './book-page-audit-rules.js';
 const STATUS_LABEL = { ok: 'OK', review: 'Revisar', info: 'Info', optional: 'Opcional' };
 const GROUPS = [
   ['core', 'Lo esencial para el lector'],
-  ['metadata', 'Datos de la edición'],
+  ['metadata', 'Ficha técnica'],
   ['enriched', 'Contenido que puede ayudar'],
   ['structured', 'Datos estructurados'],
   ['consistency', 'Inconsistencias'],

@@ -34,11 +34,11 @@ class CardContractTest(unittest.TestCase):
         self.assertEqual(m.badge({'fecha_publicacion': '2026-10-03'}, anchor), '')
         self.assertEqual(m.badge({}, anchor), '')
 
-    def test_tags_two_on_card_eight_on_detail(self):
+    def test_tags_two_on_card_five_on_detail(self):
         cats = [CAT(t, i) for t in ('genero', 'tematica', 'epoca', 'edad') for i in range(4)]
         count = lambda html: html.count('<li>')
         self.assertEqual(count(m.tags(cats, compact=True)), m.CARD_TAGS)
-        self.assertEqual(count(m.tags(cats, limit=m.DETAIL_TAGS)), m.DETAIL_TAGS)
+        self.assertEqual(count(m.tags(cats, limit=m.HEAD_TAGS)), m.HEAD_TAGS)
         # Autores y editoriales: sin tope, pero solo tipos de fuente fiable (sin temática ni época propias).
         self.assertEqual(count(m.tags(cats)), len(m.public(cats)))
         self.assertNotIn('tematica-0', m.tags(cats))

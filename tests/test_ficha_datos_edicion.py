@@ -55,7 +55,7 @@ class FilasDatosEdicion(unittest.TestCase):
         self.assertEqual(m.edition_data_section({'id': 'y', 'autores': ['A']}), '')
 
     def test_sin_coletilla_de_fuente(self):
-        self.assertIn('<h2 id="datos-edicion">Datos de la edición</h2>', m.edition_data_section(FULL))
+        self.assertIn('<h2 id="ficha-tecnica">Ficha técnica</h2>', m.edition_data_section(FULL))
         self.assertNotIn('según', m.edition_data_section(FULL))
 
     def test_papeles_no_se_repiten_en_mas_datos(self):
@@ -85,12 +85,12 @@ class FichaRenderizada(unittest.TestCase):
         book = {k: v for k, v in self.original.items() if k not in ('traductores', 'otros_papeles', 'fragmento_url')}
         return m.render_book(self.data, {**book, **extra}, self.template)
 
-    def test_isbn_no_visible_y_si_en_jsonld_y_meta(self):
+    def test_isbn_en_la_ficha_tecnica_en_jsonld_y_meta(self):
         page = self.render()
         isbn = self.original['isbn13']
-        # La nota de metodología nombra el ISBN-13 como dato de origen; lo que no se ve es el número.
-        self.assertNotIn(isbn, visible_text(page).replace(' ', '').replace('-', ''))
-        self.assertNotIn('<dt>ISBN-13</dt>', page)
+        # A la vista desde el 26/12 (David): hay quien busca el libro por su ISBN.
+        self.assertIn(f'<div><dt>ISBN</dt><dd>{isbn}</dd></div>', page)
+        self.assertEqual(visible_text(page).count(isbn), 1)
         ld = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', page)[1])
         book = next(n for n in ld['@graph'] if n['@type'] == 'Book')
         self.assertEqual(book['isbn'], isbn)
@@ -98,7 +98,7 @@ class FichaRenderizada(unittest.TestCase):
 
     def test_seccion_en_la_ficha_y_filas_vacias_fuera(self):
         page = self.render(traductores=['Luis Traductor'])
-        section = page[page.index('<section class="catalogue-edition-data"'):]
+        section = page[page.index('aria-labelledby="ficha-tecnica"'):]
         section = section[:section.index('</section>')]
         self.assertIn('<dt>Traducción</dt><dd>Luis Traductor</dd>', section)
         self.assertNotIn('Título original', section)
@@ -107,14 +107,14 @@ class FichaRenderizada(unittest.TestCase):
     def test_todos_los_datos_a_la_vista_y_la_sinopsis_primero(self):
         page = self.render(numero_paginas=321, peso_g=450, edad_recomendada='A partir de 12 años', narradores=['Eva Voz'], duracion_audiolibro_min=750)
         self.assertNotIn('Más datos de la edición', page)  # plegado no lo abría nadie (David, 26/12)
-        section = page[page.index('<section class="catalogue-edition-data"'):]
+        section = page[page.index('aria-labelledby="ficha-tecnica"'):]
         section = section[:section.index('</section>')]
         for row in ('<dt>Páginas</dt><dd>321</dd>', '<dt>Peso</dt><dd>450 g</dd>', '<dt>Idioma</dt>', '<dt>Formato</dt>',
                     '<dt>Edad recomendada</dt><dd>A partir de 12 años</dd>', '<dt>Duración del audiolibro</dt><dd>12 h 30 min</dd>'):
             self.assertIn(row, section)
         labels = re.findall('<dt>(.*?)</dt>', section)
         self.assertEqual(len(labels), len(set(labels)), 'una fila repetida')
-        self.assertLess(page.index('catalogue-synopsis-heading'), page.index('datos-edicion'))
+        self.assertLess(page.index('catalogue-synopsis-heading'), page.index('id="ficha-tecnica"'))
         self.assertIn('Lo narra Eva Voz y dura 12 h 30 min.', page)
         self.assertIn('La edad recomendada en Amazon es a partir de 12 años.', page)
 
@@ -144,11 +144,15 @@ class FichaRenderizada(unittest.TestCase):
         self.assertEqual(m.author_start_card(own, [{**libro, 'fecha_publicacion': '2999-01-01'}], anchor), '')
         self.assertEqual(m.author_start_card(own, [{**libro, 'titulo': 'Otro'}], anchor), '')
         self.assertEqual(m.author_start_card(None, [libro], anchor), '')
+        especial = {**libro, 'id': 'especial', 'slug': 'marfil-especial', 'titulo': 'Marfil (edición limitada Black Friday) (Enfrentados 1)'}
+        self.assertEqual(m.edition_key(especial['titulo']), m.edition_key(libro['titulo']))
+        for orden in ([especial, libro], [libro, especial]):
+            self.assertIn(f'href="{m.url(libro)}"', m.author_start_card(own, orden, anchor))
 
     def test_puesto_en_mas_vendidos_solo_si_es_bueno(self):
         def ranks(*xs):
             return {'mas_vendidos_amazon': {'fecha': '2026-12-26', 'puestos': [{'categoria': c, 'puesto': p} for c, p in xs]}}
-        self.assertIn('Nº 3 de los más vendidos en Fantasía en Amazon', m.bestseller_line(ranks(('Libros', 1), ('Terror', 80), ('Fantasía', 3))))
+        self.assertIn('<strong>Nº 3 más vendido</strong> en Fantasía', m.bestseller_line(ranks(('Libros', 1), ('Terror', 80), ('Fantasía', 3))))
         self.assertEqual(m.bestseller_line(ranks(('Terror', 80))), '')
         self.assertEqual(m.bestseller_line({}), '')
 
