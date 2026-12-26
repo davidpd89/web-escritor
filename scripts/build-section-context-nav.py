@@ -138,7 +138,7 @@ CONTEXTS: tuple[Context, ...] = (
     ),
     # `key` es el id del sistema visual (CSS data-editorial-context), no la
     # sección del menú: «Libros recomendados» conserva el de cuaderno y el
-    # directorio editorial/concursos el de herramientas para no perder estilos.
+    # directorio editorial el de herramientas para no perder estilos.
     Context(
         key="cuaderno", label="Libros recomendados", home="/recomendaciones/",
         prefixes=("/recomendaciones/", "/atlas-literario/"), exacts=(),
@@ -147,14 +147,12 @@ CONTEXTS: tuple[Context, ...] = (
             ("/recomendaciones/autores/", "Autores"),
             ("/recomendaciones/editoriales/", "Editoriales"),
             ("/atlas-literario/", "Atlas literario"),
-            ("/convocatorias-escritores/", "Concursos"),
         ),
     ),
     Context(
         key="herramientas", label="Libros recomendados", home="/recomendaciones/",
         prefixes=(
             "/editoriales/",
-            "/convocatorias-escritores/",
         ),
         exacts=(),
         links=(
@@ -162,14 +160,13 @@ CONTEXTS: tuple[Context, ...] = (
             ("/recomendaciones/autores/", "Autores"),
             ("/recomendaciones/editoriales/", "Editoriales"),
             ("/atlas-literario/", "Atlas literario"),
-            ("/convocatorias-escritores/", "Concursos"),
         ),
     ),
     Context(
         key="herramientas", label="Herramientas", home="/herramientas/",
         # Herramientas publicadas fuera de /herramientas/ (enlazadas desde su
         # índice): sin esta entrada se quedaban sin barra de sección.
-        prefixes=("/herramientas/",),
+        prefixes=("/herramientas/", "/convocatorias-escritores/"),
         exacts=("/clubes-de-lectura/preparar-sesion/", "/recursos/ficha-historia-objeto-heredado/"),
         links=(
             ("/herramientas/", "Todas las herramientas"),
@@ -177,6 +174,7 @@ CONTEXTS: tuple[Context, ...] = (
             ("/herramientas/dialogo/", "Diálogo"),
             ("/herramientas/repeticiones/", "Repeticiones"),
             ("/herramientas/metadatos-libro/", "Publicar y promocionar"),
+            ("/convocatorias-escritores/", "Concursos"),
         ),
     ),
     # La metodología no está en los menús: solo se enlaza desde su propia página y el pie.

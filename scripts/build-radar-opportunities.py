@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import html
 import json
 import math
 import re
@@ -160,13 +159,14 @@ SIN_FAMILIA = ("otros", "Otros géneros")
 PREMIOS = (("premio-10000", "10.000 € o más", 10000), ("premio-3000", "De 3.000 a 9.999 €", 3000), ("premio-1000", "De 1.000 a 2.999 €", 1000), ("premio-menos-1000", "Menos de 1.000 €", 1))
 PARTICIPA = (("cualquier-pais", "De cualquier país"), ("residentes", "Solo residentes de un lugar"), ("menores", "Admite menores de 18"), ("sin-requisitos", "Requisitos en las bases"))
 ENVIO = (("email", "Por correo electrónico"), ("web", "Formulario o sede electrónica"), ("papel", "En papel"), ("sin-envio", "Según las bases"))
-IMPORTE = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?\s*(?:€|euros?\b|USD\b|dólares)", re.I)
+_CIFRA = r"(\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?"
+IMPORTE = re.compile(rf"(?<![\d.,]){_CIFRA}\s*(?:€|euros?\b|USD\b|dólares)|(?:€|\bUSD|\bUS\$)\s*{_CIFRA}", re.I)
 RESIDENTES = re.compile(r"\bresident\w* en|\bresidencia en (?!cualquier)|\boriund|\bempadronad|nacionalidad española|\bcarné de", re.I)
 CUALQUIER_PAIS = re.compile(r"cualquier (?:edad,? (?:y |o )?|persona, sin l[ií]mite de edad, )?(?:nacionalidad|pa[ií]s|residencia)|\binternacional|sin (?:l[ií]mite|restricci[oó]n|limitaci[oó]n) de [^.;]*(?:nacionalidad|residencia|procedencia)|nacionales y extranjeros", re.I)
 MENORES = re.compile(r"cualquier edad|sin l[ií]mite de edad|(?:mayores de|desde|a partir de|de) (?:\d|1[0-7]) (?:años|a \d+ años)|categor[ií]as? infantil|\binfantil, juvenil|menores con autorizaci", re.I)
 # Lo que las bases descartan («No se envía por correo electrónico») no cuenta como vía de envío.
 NO_ENVIO = re.compile(r"no se env[ií]a por correo electr[oó]nico|no es una convocatoria por email|sin adjuntos", re.I)
-VIAS = (("email", re.compile(r"correo electr[oó]nico|\be-?mail\b|\w@\w", re.I)),
+VIAS = (("email", re.compile(r"correos? electr[oó]nicos?|correos? oficial(?:es)?|cuerpo del correo|correo indicado|env[ií]o (?:digital|electr[oó]nico)|\be-?mail\b|\w@\w", re.I)),
         ("web", re.compile(r"formulario|\bonline\b|en l[ií]nea|sede electr|electr[oó]nica|telem[aá]tic|portal|plataforma|p[aá]gina web", re.I)),
         ("papel", re.compile(r"\bpapel\b|postal|impres|triplicado|cuadruplicado|\bcopias\b|\bejemplares\b|registro general|certificado|presencial|en mano|encuadernad", re.I)))
 
@@ -178,7 +178,7 @@ def fecha_larga(value):
 
 def importe(item):
     """El mayor importe que dicen las bases, en euros (o dólares): «2.000 € y 500 €» son 2.000."""
-    return max((int(n.replace(".", "")) for n in IMPORTE.findall(item.get("prize") or "")), default=0)
+    return max((int((a or b).replace(".", "")) for a, b in IMPORTE.findall(item.get("prize") or "")), default=0)
 
 
 def premio_facetas(item):
@@ -208,6 +208,19 @@ def facetas(item):
     return {"genero": genero_facetas(item), "premio": premio_facetas(item), "participa": participa_facetas(item), "envio": envio_facetas(item), "modalidad": ["tipo-" + item["type"]]}
 
 
+NOTA_AUTOMATICA = re.compile(r"Alta automática: .*?\) el (?P<dia>[^.]+)\. Descubierta en (?P<fuente>.+?)\. Lee las bases completas[^.]*\.\s*")
+
+
+def notas(item):
+    """La nota para quien lee. La del alta automática se queda en la fecha de comprobación y en la fuente; Convoca (CC BY 4.0) obliga a citarla."""
+    nota = item.get("editorial_note") or ""
+    m = NOTA_AUTOMATICA.search(nota)
+    if not m:
+        return [("Nota", nota)]
+    fuente = m["fuente"].replace("convocaliteraria.com, ", "")
+    return [("Nota", NOTA_AUTOMATICA.sub("", nota).strip()), ("Comprobado", f"el {m['dia']}. Fuente: {fuente}")]
+
+
 def frase(texto):
     texto = str(texto or "").strip()
     return texto if not texto or texto[-1] in ".!?…»" else texto + "."
@@ -230,11 +243,13 @@ def card(item, expired=False, watch=False):
     bases = f'href="{esc(item["source_url"])}" target="_blank" rel="noopener noreferrer"'
     if watch:
         estado, cuando = WATCH_LABEL[item.get("watch_kind", "announced")], esc(item.get("expected_window") or "Fecha aún no publicada")
+        corta = "Por anunciar"
         hoja = '<span class="concurso-hoja concurso-hoja--sin-fecha" aria-hidden="true"><small>Plazo</small><b>?</b><small>por anunciar</small></span>'
     else:
         day = iso_date(deadline, "deadline")
         estado = "Cerrado" if expired else "Abierto"
         cuando = f'{"Cerró" if expired else "Cierra"} el <time datetime="{esc(deadline)}">{fecha_larga(deadline)}</time>'
+        corta = f'{"Cerró" if expired else "Cierra"} {day.day} {MESES[day.month - 1][:3]}'
         hoja = f'<span class="concurso-hoja" aria-hidden="true"><small>{MESES[day.month - 1]}</small><b>{day.day}</b><small>{day.year}</small></span>'
     attrs = {"book-id": item["id"], "title": item["title"], "publisher": item["organizer"], "sort-name": item["title"].casefold(),
              "search": " ".join(filter(None, (item["title"], item["organizer"], item["type"], *item["genres"], item.get("prize"), item.get("eligibility"), item.get("submission_mode")))),
@@ -243,12 +258,12 @@ def card(item, expired=False, watch=False):
     data = "".join(f' data-{k}="{esc(v)}"' for k, v in attrs.items() if v != "" or k == "cierre")
     lineas = [("Premio", item.get("prize"))] if item.get("prize") else []
     detalle = [("Situación", item.get("status_note")), ("Quién puede participar", item.get("eligibility")), ("Cómo presentarse", item.get("submission_mode")),
-               ("Nota", item.get("editorial_note")), ("Referencia", item.get("reference_note"))]
-    premio = "".join(f'<p class="concurso-premio"><span>{t}</span> {esc(v)}</p>' for t, v in lineas)
+               *notas(item), ("Referencia", item.get("reference_note"))]
+    premio = "".join(f'<p class="concurso-premio">{"" if v.lower().startswith("premio") else f"<span>{t}:</span> "}{esc(v)}</p>' for t, v in lineas)
     texto = " ".join(f"<strong>{t}:</strong> {esc(frase(v))}" for t, v in detalle if v)
     return (f'<li class="catalogue-card radar-card{" radar-card--" + clase if clase else ""}" data-catalogue-book data-radar-item{f""" data-radar-kind="{clase}" """.rstrip() if clase else ""}{data} data-card="libro">'
             f'<a class="catalogue-card__cover" {bases} aria-label="Bases de {name} (otra pestaña)">{hoja}</a><div>'
-            f'<p class="eyebrow catalogue-when"><span class="catalogue-date" data-radar-fecha>{cuando}</span><span class="concurso-estado" data-radar-status>{esc(estado)}</span></p>'
+            f'<p class="eyebrow catalogue-when"><span class="catalogue-date" data-radar-fecha data-corta="{corta}">{cuando}</span><span class="concurso-estado" data-radar-status>{esc(estado)}</span></p>'
             f'<h3><a {bases}>{name}</a></h3><p class="catalogue-author">{esc(item["organizer"])}</p>{premio}'
             f'<ul class="catalogue-tags catalogue-tags--compact">{etiquetas(item)}</ul>'
             + (f'<details class="concurso-detalle"><summary aria-label="Requisitos y envío de {name}"><span class="catalogue-card__description">{texto}</span></summary></details>' if texto
@@ -314,7 +329,7 @@ def filtros(items):
                     counts[faceta, v] = counts.get((faceta, v), 0) + 1
     grupo = lambda key, label, options, opened=False: facet_group(key, label, [(v, t) for v, t in options if (key, v) in usados], opened, counts) if any((key, v) in usados for v, _t in options) else ""
     familias = [(f["id"], f["label"]) for f in FAMILIES] + [SIN_FAMILIA]
-    panel = (grupo("genero", "Género", familias) + grupo("premio", "Premio", [(v, t) for v, t, _n in PREMIOS] + [("publicacion", "Incluye publicación"), ("sin-importe", "Sin importe indicado")])
+    panel = (grupo("genero", "Género", familias) + grupo("premio", "Premio", [(v, t) for v, t, _n in PREMIOS] + [("publicacion", "Incluye publicación"), ("sin-importe", "Sin importe en las bases")])
              + grupo("participa", "Quién puede participar", PARTICIPA) + grupo("envio", "Cómo se envía", ENVIO)
              + grupo("modalidad", "Tipo de convocatoria", [("tipo-" + t, t.capitalize()) for t in sorted(ALLOWED_TYPES)]))
     vivos = sorted(((v, t) for v, t in familias if counts.get(("genero", v), 0)), key=lambda x: (-counts["genero", x[0]], normalize(x[1])))
@@ -370,7 +385,7 @@ def render_page_body(items, today, watchlist=None):
 <html lang="es" class="v1" data-radar-page>
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="index,follow,max-image-preview:large">
   <title>{TITLE}</title>
@@ -439,7 +454,7 @@ def render_page_body(items, today, watchlist=None):
         <div class="catalogue-empty" data-catalogue-empty data-radar-filter-empty{'' if not total else ' hidden'}><h2>No hay concursos con estos filtros</h2><p>Prueba con otros filtros o elimina los que tienes puestos.</p></div>
         <noscript><p>La lista completa y sus bases siguen visibles. Los filtros y la búsqueda necesitan JavaScript.</p></noscript>
       </div></div></section>
-    <p class="catalogue-intro">Concursos literarios, premios, becas y envíos de manuscritos con el plazo abierto, comprobados con sus bases oficiales. Confirma siempre las condiciones en la fuente antes de enviar tu obra.</p>
+    <p class="catalogue-intro">Concursos literarios, premios, becas y envíos de manuscritos con el plazo abierto, comprobados con sus bases oficiales. Confirma siempre las condiciones en la fuente antes de enviar tu obra. Parte de los datos viene de <a href="https://convocaliteraria.com/" target="_blank" rel="noopener noreferrer">Convoca Literaria</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, y de la Base de Datos Nacional de Subvenciones; aquí se resumen y se ordenan.</p>
     <p><a class="text-action" data-radar-calendar href="/convocatorias-escritores/deadlines.ics" download="convocatorias-escritores.ics">Añadir las fechas a mi calendario</a> · <a class="text-action" href="/herramientas/">Herramientas para escritores</a></p>
     <section class="catalogue-faq" aria-label="Preguntas frecuentes"><h2>Preguntas frecuentes</h2>{preguntas}</section>
     <nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/herramientas/">Escritores</a></li><li aria-current="page">Concursos</li></ol></nav>
