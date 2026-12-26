@@ -53,13 +53,14 @@ def main(argv=None):
     ap.add_argument('--carpeta', default=r'C:/GIT/wt-textos-bucle/.local/reading-texts/rechazos')
     ap.add_argument('--dias', type=int, default=1)
     ap.add_argument('--muestra', type=int, default=4)
-    ap.add_argument('--con-afines', action='store_true', help='también los bloques de lecturas afines: buscarlos cuesta cerca de un minuto por libro')
+    ap.add_argument('--con-afines', action='store_true', help='también los bloques de lecturas afines')
     args = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding='utf-8')
     spec = importlib.util.spec_from_file_location('reading_texts', ROOT / 'scripts/reading-texts.py')
     textos = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(textos)
     data = textos.catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+    textos.catalogue.index_categories(data)  # sin él, los afines de cada libro rehacen el índice entero (un minuto por libro)
     libros, guardados = {b['id']: b for b in data['libros']}, {}
 
     def payload_de(ident, afines):  # buscar los afines es el 97 % del coste y solo cuentan en su módulo
