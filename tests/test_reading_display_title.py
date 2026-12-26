@@ -27,6 +27,30 @@ class DisplayTitleTest(unittest.TestCase):
             with self.subTest(original=original):
                 self.assertEqual(display_title(original), esperado)
 
+    def test_titulo_que_amazon_corta_por_el_medio_se_queda_en_el_ultimo_tramo_entero(self):
+        # 26/12: 175 publicados enseñaban el corte de Amazon en la tarjeta y en el <h1>.
+        casos = {
+            'La «Ley Beckham»: el régimen fiscal de impatriados en el IRPF. Paso a paso: Claves sobre el funcionamiento de este '
+            'régimen y sus particularidades para ... y profesionales puedan aplicarlo con éxito':
+                'La «Ley Beckham»: el régimen fiscal de impatriados en el IRPF. Paso a paso',
+            'Valentina. El unicornio mágico: Divertidos cuentos ilustrados para niños y niñas de 4 a 7 años | Libros que '
+            'fomentan los valores de la igualdad y el ... diversidad (Valentina. La princesa caballera)':
+                'Valentina. El unicornio mágico: Divertidos cuentos ilustrados para niños y niñas de 4 a 7 años',
+            'Cartas de S. Francisco Xavier, Apostol de las Indias: En que Se Dexa Ver un Vivo Retrato de su Espiritu ... La Virtud':
+                'Cartas de S. Francisco Xavier, Apostol de las Indias',
+            'Diccionario Curioso y Divertido, Revista de Chistes, Cuentos, Anécdotas, Sucesos Raros y Poco Conocidos de La ... Y '
+            'Virtudes': 'Diccionario Curioso y Divertido, Revista de Chistes, Cuentos, Anécdotas',
+            'Errores Médico-legales Cometidos Por: Los Médicos Forenses de la Ciudad y sus Alrededores en el Año de ... Primera':
+                'Errores Médico-legales Cometidos',
+        }
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                self.assertEqual(display_title(original), esperado)
+                self.assertTrue(original.startswith(display_title(original)))
+        for intacto in ('Mientras tanto... aquí estoy contigo: Poemas para recordar quién eres y descubrir todo lo que puedes llegar a ser',
+                        '¡Entendámonos! ... ¡Divagando!'):
+            self.assertEqual(display_title(intacto), intacto)
+
     def test_quita_grupos_anidados_y_edad_lectora(self):
         # 08/12: el paréntesis anidado y la cifra de la edad dejaban la coletilla de categoría en el H1.
         casos = {

@@ -95,6 +95,33 @@ NUMERO_REPETIDO = re.compile(r'(\d{1,4})\s*:\s*(\d{1,4})$')
 NUMERO_DE_COLECCION_SUELTO = re.compile(r'(?<=\w)\s*:\s+(?!(?:19|20)\d\d$)\d{3,4}$')
 
 
+# Amazon corta los títulos de unos 200 caracteres por el medio, con « ... » entre espacios: «Claves sobre este régimen
+# para ... y profesionales puedan aplicarlo con éxito» (26/12/2026: 175 publicados se veían así). Se muestra hasta el
+# último tramo entero. «Mientras tanto... aquí» lo escribe el autor: sin espacio delante.
+CORTE_DE_AMAZON = re.compile(r'\s\.\.\.\s')
+CORTE_DESDE = 90  # letras: por debajo Amazon no corta
+FIN_DE_TRAMO = (re.compile(r'\s*(?::\s|\s[|¦/]\s|\s[-–—]\s|(?<=[^\W\d_]{4})\.\s|(?<=[?!»])\s|\s\()'), re.compile(r',\s'))
+
+FINAL_SUELTO = re.compile(r'(?:\s+(?:por|de|del|para|con|y|en|a|que|el|la|los|las|contiene))+$', re.I)
+
+
+def sin_corte_de_amazon(titulo):
+    """El título hasta el último tramo entero antes del corte de Amazon; igual si no está cortado."""
+    corte = CORTE_DE_AMAZON.search(titulo) if len(titulo) >= CORTE_DESDE else None
+    if not corte:
+        return titulo
+    cabeza = titulo[:corte.start()].rstrip()
+
+    def limpio(tramo):
+        return FINAL_SUELTO.sub('', tramo.rstrip(' -–—:.,;|¦/')).rstrip(' -–—:.,;|¦/')
+    for fin in FIN_DE_TRAMO:
+        for m in reversed(list(fin.finditer(cabeza))):
+            tramo = limpio(cabeza[:m.start()])
+            if sum(c.isalpha() for c in tramo) >= 8 and tramo.count('(') == tramo.count(')'):
+                return tramo
+    return limpio(cabeza) or titulo
+
+
 def _nombra(grupo, titulo):
     propias = {w for w in key(grupo).split() if len(w) >= 4 and not w.isdigit()}
     return bool(propias & set(key(titulo).split()))
@@ -107,7 +134,7 @@ def display_title(title):
     tarjetas ni relacionados. Solo al mostrar: el dato conserva el paréntesis, que la taxonomía y los textos usan
     como señal. Se conserva el grupo con número de serie («(Pecados placenteros 2)»), salvo que lleve « | » (campaña),
     y el que continúa el título («(y otros relatos)»). Nunca deja el título vacío y siempre es un prefijo del original."""
-    out = title.strip()
+    out = sin_corte_de_amazon(title.strip())
     sin_isbn = ISBN_FINAL.sub('', out)
     if sum(c.isalpha() for c in sin_isbn) >= 2:
         out = sin_isbn
@@ -315,6 +342,7 @@ def tidy_title(title, proper=None):
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
     title = articulo_delante(title, proper)
+    title = PUNTO_PEGADO.sub('. ', SIGLA_DC.sub('DC', title))
     title = enlaces_en_minuscula(mayuscula_tras_punto(SUBTITULO_NULO.sub('', title).rstrip() or title))
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
 
@@ -341,7 +369,14 @@ def articulo_delante(titulo, proper=()):
 # y ante otra de 2+ letras en minúscula.
 ABREVIATURAS = frozenset('vol vols ediz núm num cap caps pág pag págs pags trad ilus ilustr coord coords aprox etc dir '
                          'col ref sra srta ver vid fig figs art arts ant lib tom tomo cía cia'.split())
-TRAS_PUNTO = re.compile(r'(?<!\w)(\d{2,}|[^\W\d_]{3,})\. ([a-záéíóúñü])(?=[a-záéíóúñü])')
+TRAS_PUNTO = re.compile(r'(?<!\w)(\d{2,}|[^\W\d_]{3,}|DC)\. ([a-záéíóúñü])(?=[a-záéíóúñü])')
+
+
+# «Dc premiere. Amanecer de dc. titanes»: la editorial es DC (26/12/2026, 23 publicados; ningún «dc» era otra cosa). Tras un
+# número o un siglo puede ser «después de Cristo» y se deja.
+SIGLA_DC = re.compile(r'(?<![\w.])(?<!\d )(?<![IVXLC] )[Dd]c(?![\w])')
+# «Marvel premiere.el asombroso spiderman 06.lengua muerta»: falta el espacio tras el punto.
+PUNTO_PEGADO = re.compile(r'(?:(?<=[^\W\d_]{4})\.(?=(?:el|la|los|las|un|una)\s)|(?<=\s\d\d)\.(?=[^\W\d_]{4}))')
 
 
 def mayuscula_tras_punto(titulo):
