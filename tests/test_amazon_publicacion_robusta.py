@@ -225,13 +225,14 @@ class CatalogoValidadoAntesDeLaPR(unittest.TestCase):
         """26/12: cinco sinopsis con la codificación rota salieron a main en #3148 y sus contratos quedaron en rojo."""
         main = marshal.loads(marshal.dumps(self.main))
         nuevo = marshal.loads(marshal.dumps(self.main))
-        nuevo['libros'][4]['sinopsis_completa'] = 'Una mujer vuelve a su pueblo. Bront\ufffd no la espera.'
+        n = next(i for i, b in enumerate(main['libros']) if b.get('sinopsis_completa'))
+        nuevo['libros'][n]['sinopsis_completa'] += ' Una mujer vuelve a su pueblo. Bront\ufffd no la espera.'
         limpio, avisos = audit.catalogo_validado(nuevo, main, ROOT)
-        self.assertEqual(limpio['libros'][4], main['libros'][4])
+        self.assertEqual(limpio['libros'][n], main['libros'][n])
         self.assertIn('mojibake en sinopsis_completa', avisos[0])
         # Si ya estaba así en main, la publicación no lo arregla ni lo empeora: el resto de lo leído sale.
-        main['libros'][4]['sinopsis_completa'] = nuevo['libros'][4]['sinopsis_completa']
-        nuevo['libros'][4]['fecha_actualizacion'] = '2026-12-26'
+        main['libros'][n]['sinopsis_completa'] = nuevo['libros'][n]['sinopsis_completa']
+        nuevo['libros'][n]['fecha_actualizacion'] = '2026-12-26'
         self.assertEqual(audit.catalogo_validado(nuevo, main, ROOT)[1], [])
 
     def test_sin_fallos_no_hay_avisos(self):
