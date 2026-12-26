@@ -93,6 +93,22 @@ class GeminiWebTests(unittest.TestCase):
             with self.assertRaises(TimeoutError):
                 gemini_web.esperar(page, 0, 15, Pause(), clock=lambda: page.second)
 
+    def test_generation_that_dies_without_text_is_not_waited_until_the_deadline(self):
+        """26/12: Gemini se quedó en «Buscando en la Web», sin botón de detener, y el carril esperó 20 minutos."""
+        page = Page()
+        page.stopping_until = 30
+        with patch.object(gemini_web, 'respuesta', return_value={'n': 1, 'text': ''}):
+            with self.assertRaisesRegex(TimeoutError, 'dejó de generar'):
+                gemini_web.esperar(page, 0, 1200, Pause(), clock=lambda: page.second)
+        self.assertLess(page.second, 130)
+
+    def test_search_longer_than_the_stop_limit_is_still_waited(self):
+        page = Page()
+        page.stopping_until = 300
+        with patch.object(gemini_web, 'respuesta',
+                          side_effect=lambda p: {'n': 1, 'text': 'lista' if page.second >= 320 else ''}):
+            self.assertEqual(gemini_web.esperar(page, 0, 1200, Pause(), clock=lambda: page.second), 'lista')
+
     def test_service_pause_stops_without_another_request(self):
         control = Pause()
         control.remaining = lambda: 125

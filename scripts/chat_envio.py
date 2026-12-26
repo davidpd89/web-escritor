@@ -110,9 +110,15 @@ def ultima_respuesta(page, selector):
     return page.locator(selector).evaluate_all(RESPUESTAS_JS)
 
 
+# 26/12: Gemini dejó de generar en «Buscando en la Web», sin texto ni botón de detener, y el carril esperó el plazo entero.
+PARADA_SIN_TEXTO_S = 90
+
+
 def esperar_respuesta(page, leer, stop, previous, deadline, comprobar, nombre, clock=time.monotonic):
-    """Texto de la respuesta nueva cuando deja de crecer 6 s y ya no está el botón de detener."""
-    text, stable_since = '', clock()
+    """Texto de la respuesta nueva cuando deja de crecer 6 s y ya no está el botón de detener.
+
+    Si se la vio generar y lleva PARADA_SIN_TEXTO_S sin botón de detener y sin texto, está muerta: no se espera más."""
+    text, stable_since, generando = '', clock(), None
     while clock() < deadline:
         comprobar()
         current = leer(page)
@@ -121,6 +127,10 @@ def esperar_respuesta(page, leer, stop, previous, deadline, comprobar, nombre, c
                 text, stable_since = current['text'], clock()
             if clock() - stable_since >= 6 and not page.locator(stop).count():
                 return text
+        elif page.locator(stop).count():
+            generando = clock()
+        elif generando is not None and clock() - generando >= PARADA_SIN_TEXTO_S:
+            raise TimeoutError(f'{nombre} dejó de generar sin dar respuesta')
         page.wait_for_timeout(1000)
     raise TimeoutError(f'{nombre} no terminó la respuesta en el plazo del turno')
 
