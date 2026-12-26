@@ -54,7 +54,9 @@ jobs:
           echo "::add-mask::$GSC_TOKEN"
           export GSC_TOKEN
           if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi
-          python3 scripts/gsc_rendimiento.py --salida gsc-rendimiento.json || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
+          altas="$RUNNER_TEMP/altas.json"  # el checkout solo trae scripts/: se lee de git
+          timeout 120 git show HEAD:data/reading-intake-state.json > "$altas" 2>/dev/null || { rm -f "$altas"; echo "::warning::sin registro de altas"; }
+          python3 scripts/gsc_rendimiento.py --altas "$altas" --salida gsc-rendimiento.json || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
 
       - name: Grupos de medición SEO (D4)
         # GSC clásico y generativeAi por grupo de tratamiento/control (scripts/seo_grupos.py). Solo hace falta el
