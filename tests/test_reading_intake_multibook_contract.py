@@ -72,7 +72,8 @@ class MultiBookContractTests(unittest.TestCase):
                 ],
             })
             for optional in ("audio_descripcion", "audio_voz", "resenas",
-                             "fragmento_url", "edad_recomendada", "fuente_edad_url"):
+                             "fragmento_url", "edad_recomendada", "fuente_edad_url",
+                             "portadas_formato"):  # sus ficheros no existen en la carpeta de la prueba (26/12)
                 b.pop(optional, None)
             Image.new("RGB", (120, 180), (40 + i * 50, 80, 120)).save(
                 self.root / b["portada_local"].lstrip("/"))
