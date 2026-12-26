@@ -110,8 +110,15 @@ class FormatPagesTest(unittest.TestCase):
             box = builder.format_box(book, compact=compact)
             self.assertIn('<li data-cell-format="ebook">', box)
             self.assertIn('<li data-cell-format="audiolibro">', box)
-            self.assertIn('data-buy-href="https://www.amazon.es/dp/B0AAAAAAAA?tag=davidporto-21', box)
-            self.assertIn('data-buy-price="12,99', box)
+            audio = re.search(r'<li data-cell-format="audiolibro">.*?</li>', box, re.S)[0]
+            self.assertIn('12,99', audio)
+            if compact:  # la casilla abre la prueba de Audible y guarda la compra para la vista Audiolibros
+                self.assertIn('data-buy-href="https://www.amazon.es/dp/B0AAAAAAAA?tag=davidporto-21', audio)
+                self.assertIn('data-buy-price="12,99', audio)
+            else:  # en la ficha la casilla compra y la prueba tiene su propio botón (26/12)
+                self.assertIn('href="https://www.amazon.es/dp/B0AAAAAAAA?tag=davidporto-21', audio)
+                self.assertNotIn('/hz/audible/', audio)
+                self.assertIn('data-gc="audible-prueba-casilla-ficha"', box)
         self.assertIn('id="formatos"', builder.format_box(book))
 
     def test_views_are_linked_from_llms_map_and_publish_lists(self):

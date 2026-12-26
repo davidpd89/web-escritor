@@ -151,7 +151,7 @@ def pending(data, books, publishers, state=None, out=OUT, today=None):
             continue
         h = source_hash(payload(p, data, books))
         saved = read_json(out / (p['slug'] + '.json'))
-        if saved and saved.get('fuente_hash') == h:
+        if saved and saved.get('fuente_hash') == h and not au.rt.tildes.unaccented_prose(f"{saved.get('intro')} {saved.get('historia')}"):
             revised = saved.get('fecha_revision', '')[:10]
             if revised and (today - datetime.fromisoformat(revised).date()) < timedelta(days=REFRESH_DAYS):
                 continue
