@@ -126,14 +126,14 @@ class VisibleAmazonRating(unittest.TestCase):
         self.assertIn('#customerReviews', line)
         self.assertNotIn('style=', line)  # CSP sin 'unsafe-inline'
         self.assertLess(html.index('<p class="catalogue-author">'), html.index('catalogue-rating-line'))
-        self.assertLess(html.index('catalogue-rating-line'), html.index('<p class="catalogue-byline"'))
+        self.assertLess(html.index('catalogue-rating-line'), html.index('class="catalogue-synopsis"'))
         self.assertNotIn('data-rating-book', html)  # la caja que el navegador rellenaba con Goodreads
 
     def test_faq_at_the_end_with_number_and_date(self):
         html = self.render(book())
         self.assertIn('<details class="catalogue-details"><summary>¿Qué opinan los lectores de Libro sintético visible?</summary>'
                       '<p>Tiene una nota media de 4,3 sobre 5 en Amazon, con 98.765 valoraciones (dato del 20/12/2026).</p></details>', html)
-        self.assertLess(html.index('Datos de la edición'), html.index('Qué opinan los lectores'))
+        self.assertLess(html.index('id="ficha-tecnica"'), html.index('Qué opinan los lectores'))
 
     def test_no_amazon_figure_in_jsonld(self):
         blocks = [json.loads(raw) for raw in LD.findall(self.render(book()))]

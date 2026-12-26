@@ -66,10 +66,10 @@
       ruta: /^\/recomendaciones\/libros\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-book-heading', 'La ficha del libro', 'Lo esencial de un vistazo: quién lo escribe, cuándo sale y qué nota le dan los lectores.'],
-        ['.catalogue-formats', 'Formatos y precios', 'Tapa dura, bolsillo, ebook o audiolibro: compara precios antes de elegir.'],
+        ['.catalogue-formats', 'Formatos y precios', 'Tapa dura, bolsillo, Kindle o audiolibro: compara precios antes de elegir.'],
         ['.catalogue-buy-link', 'Dónde comprarlo', 'Te lleva a la tienda. Si lo compras, esta web gana una pequeña comisión y a ti te cuesta lo mismo.'],
         ['.catalogue-synopsis', 'Sinopsis', 'De qué va, contado por la editorial. Léela para saber si es para ti.'],
-        ['#related-books', 'Libros parecidos', '¿Te ha gustado? Aquí tienes otros libros parecidos, y en cada uno te decimos en qué se parecen.'],
+        ['#related-books', 'Libros parecidos', '¿Te ha gustado? Desliza para ver otros libros parecidos, con su nota y su precio.'],
       ],
     },
     {

@@ -26,7 +26,7 @@ class CarruselDelAutor(unittest.TestCase):
     def test_kindle_unlimited_solo_si_se_vio_hace_poco(self):
         oferta = {'ebook': {'formato': 'ebook', 'precio_centimos': 499, 'url': 'https://www.amazon.es/dp/B0DP5K257N?tag=prueba-21'}}
         with mock.patch.object(builder, 'HOY', HOY):
-            for seen, texto in (('2026-12-10', 'Léelo gratis con la prueba de Kindle Unlimited'), ('2026-10-01', 'Prueba Kindle Unlimited gratis'), (None, 'Prueba Kindle Unlimited gratis')):
+            for seen, texto in (('2026-12-10', '</strong> Incluido: léelo con la prueba gratis'), ('2026-10-01', '<strong>Kindle Unlimited</strong> Prueba gratis'), (None, '<strong>Kindle Unlimited</strong> Prueba gratis')):
                 b = ficha(1, 'Este', **({'formatos_en_suscripcion': {'ebook': seen}} if seen else {}))
                 self.assertIn(texto, builder.trial_links(b, oferta))
 

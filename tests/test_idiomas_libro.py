@@ -41,8 +41,8 @@ class Banderas(unittest.TestCase):
         codigo = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
         caja = codigo[codigo.index('def format_box('):codigo.index('def languages_box(')]
         self.assertNotIn('idiomas_libro.en_ficha', caja)
-        compra = next(l for l in codigo.splitlines() if l.strip().startswith('buy=format_box('))
-        self.assertLess(compra.index('catalogue-buy-link'), compra.index('languages_box(b)'))
+        compra = next(l for l in codigo.splitlines() if l.strip().startswith('buy=') and 'languages_box(b)' in l)
+        self.assertLess(compra.index('+button+'), compra.index('languages_box(b)'))
 
     def test_toda_lengua_que_acepta_el_lector_tiene_nombre(self):
         self.assertEqual(set(campos_ficha_amazon.LENGUAS.values()) - {'es'} - set(idiomas_libro.IDIOMAS), set())

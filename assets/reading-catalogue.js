@@ -34,6 +34,23 @@
   }
 })();
 
+// Ficha de libro en el móvil: al pasar de largo el botón de compra, una barra abajo lo deja a mano (26/12). La oculta el
+// CSS en escritorio, donde la compra está siempre arriba a la derecha.
+(() => {
+  const compra = document.querySelector('.bk-compra > a.catalogue-buy-link'), titulo = document.querySelector('.bk h1');
+  if (!compra || !titulo || typeof IntersectionObserver !== 'function') return;
+  const barra = document.createElement('aside'), nombre = document.createElement('span');
+  barra.className = 'bk-fija';
+  barra.hidden = true;
+  barra.setAttribute('aria-label', 'Comprar este libro');
+  nombre.textContent = titulo.textContent;
+  barra.append(nombre, compra.cloneNode(true));
+  document.querySelector('main').after(barra);
+  new IntersectionObserver(([entrada]) => {
+    barra.hidden = entrada.isIntersecting || entrada.boundingClientRect.top > 0;
+  }).observe(compra);
+})();
+
 (() => {
   for (const layout of document.querySelectorAll('.catalogue-layout')) {
     let panel = layout.querySelector('[data-catalogue-refine]');

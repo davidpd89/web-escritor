@@ -52,7 +52,7 @@ class PorDondeEmpezarTest(unittest.TestCase):
     def test_amazon_saga_points_to_book_one(self):
         books = [ficha(1, 'El faro 1', saga=('El faro', 1)), ficha(2, 'El faro 2', saga=('El faro', 2)), ficha(3, 'El faro 3', saga=('El faro', 3))]
         html = self.block(books, books[2])
-        self.assertIn('<h2 id="por-donde-empezar">Por dónde empezar</h2>', html)
+        self.assertIn('<summary>¿Por dónde empezar?</summary>', html)
         self.assertIn('href="' + builder.url(books[0]) + '"', html)
         self.assertIn('Es el libro 1 de la saga «El faro»; este es el libro 3.', html)
         self.assertIn('puedes empezar por aquí', self.block(books, books[0]))
@@ -66,7 +66,7 @@ class PorDondeEmpezarTest(unittest.TestCase):
         self.assertEqual(self.block([b], b, {b['id']: (4.8, 900)}), '')
         data = {'libros': [b], 'libro_categorias': [], 'categorias': []}
         with mock.patch.object(builder, 'HOY', HOY), mock.patch.object(builder, 'author_records', lambda: []):
-            self.assertNotIn('por-donde-empezar', builder.render_book(data, b, TEMPLATE))
+            self.assertNotIn('¿Por dónde empezar?', builder.render_book(data, b, TEMPLATE))
 
     def test_author_best_rated_with_enough_votes(self):
         books = [ficha(1, 'Primera novela'), ficha(2, 'Segunda novela'), ficha(3, 'Tercera novela')]
@@ -107,16 +107,15 @@ class PorDondeEmpezarTest(unittest.TestCase):
         disagree = ficha(4, 'La orilla', saga=('Trilogía del río', 3))
         self.assertEqual(self.block([rio, disagree], disagree), '')
 
-    def test_block_in_book_page_before_related(self):
+    def test_block_in_the_questions_at_the_end(self):
         books = [ficha(1, 'El faro 1', saga=('El faro', 1)), ficha(2, 'El faro 2', saga=('El faro', 2)), ficha(3, 'El faro 3', saga=('El faro', 3))]
         data = {'libros': books, 'libro_categorias': [], 'categorias': []}
         with mock.patch.object(builder, 'HOY', HOY), mock.patch.object(builder, 'author_records', lambda: []), \
                 mock.patch.object(builder, 'audit_ratings', lambda root=None: {}):
             html = builder.render_book(data, books[1], TEMPLATE)
-        self.assertEqual(html.count('class="catalogue-book-start"'), 1)
+        self.assertEqual(html.count('¿Por dónde empezar?</summary>'), 1)
         self.assertIn('<ol class="catalogue-author-start">', html)
-        related = html.find('class="catalogue-related"')
-        self.assertTrue(related == -1 or html.find('catalogue-book-start') < related)
+        self.assertLess(html.index('id="book-faq"'), html.index('¿Por dónde empezar?</summary>'))
 
     def test_real_audit_file_is_read(self):
         ratings = builder.audit_ratings()
