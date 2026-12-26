@@ -17,7 +17,7 @@ if str(ROOT / 'scripts') not in sys.path:
     sys.path.insert(0, str(ROOT / 'scripts'))
 WF = ROOT / '.github' / 'workflows' / 'content-index-check.yml'
 # Preparación que necesitan todos los grupos; cualquier otro paso es un chequeo y va en un único grupo.
-COMUNES = {'actions/checkout@v7', 'actions/setup-python@v7', 'Install shared Python dependencies',
+COMUNES = {'Checkout', 'actions/setup-python@v7', 'Install shared Python dependencies',
            'Materializar generados', 'Lanzar chequeos en paralelo'}
 # El grupo va primero; después puede haber condiciones extra (p. ej. «&& github.event_name != 'pull_request'»).
 SI_GRUPO = re.compile(r"^matrix\.grupo == '([a-z]+)'(?: && .+)?$")
@@ -63,7 +63,8 @@ class Grupos(unittest.TestCase):
                 continue
             m = SI_GRUPO.match(str(paso.get('if', '')))
             if not m:
-                sin_grupo.append(nombre)
+                if nombre != 'Checkout (segundo intento)':  # solo corre si el primero falla; vale para todos los grupos
+                    sin_grupo.append(nombre)
             elif m.group(1) not in self.grupos:
                 desconocido.append(f'{nombre} -> {m.group(1)}')
         self.assertEqual(sin_grupo, [], "añadir if: matrix.grupo == '<grupo>' (catalogo, paginas o general)")

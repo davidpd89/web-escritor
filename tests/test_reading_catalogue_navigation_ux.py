@@ -85,8 +85,6 @@ class CatalogueNavigationUX(unittest.TestCase):
             self.assertEqual(actual.group(1) if actual else '', expected, b['id'])
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class CatalogueDealsAndFilters(unittest.TestCase):
@@ -230,3 +228,7 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         self.assertNotIn('estrellas</option>', html)
         self.assertIn('type="checkbox" name="descuento" value="1"', html)
         self.assertIn('Solo con descuento', html)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -528,8 +528,6 @@ class CoverResolverTests(unittest.TestCase):
                 reading_telegram_worker.cycle(Path(tmp), live=True, scheduled=False)
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 def test_publisher_crons_are_utc_and_cover_both_dst_offsets():
@@ -557,3 +555,7 @@ def test_seconds_until_send():
     assert reading_telegram_worker.seconds_until_send(datetime(2026, 11, 14, 11, 0, tzinfo=tz)) == 1800
     assert reading_telegram_worker.seconds_until_send(datetime(2026, 11, 14, 12, 0, tzinfo=tz)) == 0
     assert reading_telegram_worker.seconds_until_send(datetime(2026, 11, 14, 5, 0, tzinfo=tz)) == 0
+
+
+if __name__ == "__main__":
+    unittest.main()
