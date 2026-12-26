@@ -213,10 +213,10 @@ def es_trozo_de_libros(ruta: str) -> bool:
 
 
 def _unir_lista(base, main, rama):
-    """Tres bandas de una lista: la de main, sin lo que quitó la rama y con lo que añadió. Las filas con `formato` (dónde
-    se compra) son la misma si coinciden formato y enlace, y de las dos lecturas vale la más reciente."""
+    """Tres bandas de una lista: la de main, sin lo que quitó la rama y con lo que añadió. De las filas con
+    `formato` (dónde se compra) solo cabe una por formato: vale la lectura más reciente, aunque cambie el enlace."""
     def clave(x):
-        return (x.get('formato'), x.get('url')) if isinstance(x, dict) and 'formato' in x else json.dumps(x, sort_keys=True, ensure_ascii=False)
+        return x['formato'] if isinstance(x, dict) and 'formato' in x else json.dumps(x, sort_keys=True, ensure_ascii=False)
 
     b, m, r = ({clave(x): x for x in lado or []} for lado in (base, main, rama))
     out = []

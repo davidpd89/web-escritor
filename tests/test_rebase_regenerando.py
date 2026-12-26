@@ -348,6 +348,13 @@ class UnirLibrosTest(unittest.TestCase):
                                [{'id': 'a', 'formatos_compra': [oferta(f'2026-12-{rama}', 2)]}])
             self.assertEqual([x['precio_centimos'] for x in salida[0]['formatos_compra']], [queda])
 
+    def test_un_libro_no_acaba_con_el_mismo_formato_dos_veces(self):
+        def oferta(formato, url, dia):
+            return {'formato': formato, 'url': url, 'fecha_verificacion': f'2026-12-{dia}'}
+        salida = self.unir([{'id': 'a'}], [{'id': 'a', 'formatos_compra': [oferta('kindle', 'm', 25)]}],
+                           [{'id': 'a', 'formatos_compra': [oferta('kindle', 'r', 26), oferta('bolsillo', 'b', 26)]}])
+        self.assertEqual([(x['formato'], x['url']) for x in salida[0]['formatos_compra']], [('kindle', 'r'), ('bolsillo', 'b')])
+
     def test_baja_en_un_lado_se_respeta_si_el_otro_no_lo_toco(self):
         b = [{'id': 'a'}, {'id': 'z', 'n': 1}]
         self.assertEqual(self.unir(b, [{'id': 'a'}], b), [{'id': 'a'}])
