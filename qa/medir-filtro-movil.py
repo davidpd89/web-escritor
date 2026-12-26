@@ -48,6 +48,7 @@ with sync_playwright() as p:
         page.on('pageerror', lambda e: errors.append(str(e)))
         if mode == 'legacy':
             page.route('**/indice-catalogo.json*', lambda r: r.abort())
+            page.route('**/indice-catalogo-*.json*', lambda r: r.abort())  # vista y resto (26/12)
         page.goto(f'http://127.0.0.1:{port}/recomendaciones/', wait_until='load')
         page.wait_for_timeout(2500)
         before = sum(sizes.values())

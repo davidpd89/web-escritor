@@ -78,7 +78,8 @@ try {
     const page = await context.newPage();
     let fetched = 0;
     // Este escenario prueba la ruta de respaldo (páginas HTML); con el índice no se descarga la página 2 al filtrar.
-    await page.route('**/recomendaciones/indice-catalogo.json*', route => route.abort());
+    // Con su vista y su resto (índice partido, 26/12): si no, el JS nuevo pinta con la vista y no prueba el respaldo.
+    await page.route(/\/recomendaciones\/indice-catalogo(?:-vista|-resto)?\.json/, route => route.abort());
     await page.route('**/recomendaciones/pagina/2/', async route => {
       if (route.request().resourceType() === 'document') return route.continue();
       fetched++;

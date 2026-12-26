@@ -104,7 +104,7 @@ CONTENT_GLOBS = (
     'recomendaciones/llms/*.txt',
     'recomendaciones/ofertas.json',
     'recomendaciones/ofertas-estado.json',
-    'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-textos.json',
+    'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-catalogo-vista.json', 'recomendaciones/indice-catalogo-resto.json', 'recomendaciones/indice-textos.json',
     'recomendaciones/bot-books.json',
     'recomendaciones/bot-books/*.json',
     'editoriales/*/index.html',

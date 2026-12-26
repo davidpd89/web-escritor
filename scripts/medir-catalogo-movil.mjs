@@ -14,7 +14,7 @@ try {
   const page = await ctx.newPage();
   const errores = [];
   page.on('pageerror', (e) => errores.push(String(e).slice(0, 160)));
-  if (sinIndice) await page.route('**/recomendaciones/indice-catalogo.json*', (r) => r.abort());
+  if (sinIndice) await page.route(/\/recomendaciones\/indice-catalogo(?:-vista|-resto)?\.json/, (r) => r.abort());
   const cdp = await ctx.newCDPSession(page);
   await cdp.send('Network.enable');
   let bytes = 0, peticiones = 0, paginasHtml = 0;

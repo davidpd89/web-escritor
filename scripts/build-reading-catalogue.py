@@ -4078,6 +4078,14 @@ CATALOGUE_INDEX_COLS = ('book-id', 'group', 'categories', 'title', 'author', 'pu
 # 10 s con móvil lento) y para filtrar por género, formato o fecha no se usan.
 CATALOGUE_TEXTS_PATH = 'recomendaciones/indice-textos.json'
 CATALOGUE_TEXT_COLS = ('title', 'author', 'publisher')
+# El de filtrar, partido en dos (26/12, qa/medir-pestanas-movil.mjs): al tocar una pestaña en el móvil se bajaba entero
+# (532 KB con zstd, ~3 s con 4G lento) solo para saber qué libros van en ella, en qué orden y cuántos son. La «vista» lleva
+# lo justo para eso en cualquier pestaña y ruta de formato (identidad, fechas, portada provisional y formatos: 158 KB) y el
+# «resto» (casillas, rutas, precios, páginas, sagas) se pide detrás de las tarjetas, antes de los recuentos del panel.
+# `indice-catalogo.json` sigue entero: lo lee el JS que el navegador o el service worker tengan de antes.
+CATALOGUE_VIEW_PATH = 'recomendaciones/indice-catalogo-vista.json'
+CATALOGUE_REST_PATH = 'recomendaciones/indice-catalogo-resto.json'
+CATALOGUE_VIEW_COLS = ('book-id', 'isbn', 'formats', 'published', 'no-cover', 'published-month', 'year')
 
 
 def catalogue_index_rows(data, ctx):
@@ -4093,13 +4101,17 @@ def catalogue_index_rows(data, ctx):
 
 
 def catalogue_index_files(data, ctx):
-    """Los dos ficheros del índice: el de filtrar y el de buscar (CATALOGUE_TEXT_COLS), con las filas en el mismo orden."""
+    """Los ficheros del índice, con las filas en el mismo orden: el de filtrar entero, sus dos mitades (vista y resto) y el
+    de buscar (CATALOGUE_TEXT_COLS). La vista dice qué columnas faltan (`rest`) para que el JS sepa qué esperar."""
     rows, files = catalogue_index_rows(data, ctx), {}
     filters = tuple(c for c in CATALOGUE_INDEX_COLS if c not in CATALOGUE_TEXT_COLS)
-    for path, cols in ((CATALOGUE_INDEX_PATH, filters), (CATALOGUE_TEXTS_PATH, CATALOGUE_TEXT_COLS)):
+    # Como en el de buscar, las filas casan por posición; versión y total comprueban que son del mismo catálogo.
+    rest =tuple(c for c in filters if c not in CATALOGUE_VIEW_COLS)
+    for path, cols, extra in ((CATALOGUE_INDEX_PATH, filters, {}), (CATALOGUE_VIEW_PATH, CATALOGUE_VIEW_COLS, {'rest': list(rest)}),
+                              (CATALOGUE_REST_PATH, rest, {}), (CATALOGUE_TEXTS_PATH, CATALOGUE_TEXT_COLS, {})):
         at = [CATALOGUE_INDEX_COLS.index(c) for c in cols]
         packed = encode_catalogue_index([[row[i] for i in at] for row in rows], ctx['version'], cols)
-        files[path] = json.dumps(packed, ensure_ascii=False, separators=(',', ':')) + '\n'
+        files[path] = json.dumps({**packed, **extra}, ensure_ascii=False, separators=(',', ':')) + '\n'
     return files
 
 
