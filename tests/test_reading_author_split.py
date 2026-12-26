@@ -115,6 +115,32 @@ class AuthorVariantsTest(unittest.TestCase):
                       "Luis Sanz": 9, "L. Sanz": 1})
         self.assertEqual(mapping, {"Ana María Gil": "Ana Gil", "Luis Sanz": "L. Sanz"})
         self.assertEqual(avisos, ["wikidata Q2: Kishimoto / Masashi Kishimoto"])
+        # 26/12: «Haizea López» y «Haizea López Martínez» son la misma; una firma conjunta no es su primera persona.
+        fold = lambda *n: [module._name_words(x) for x in n]  # noqa: E731
+        self.assertTrue(module.misma_persona(fold("Haizea López", "Haizea López Martínez")))
+        self.assertFalse(module.misma_persona(fold("Sonia Calaza López", "Sonia Calaza Lopez E Ixusko Ordeñana Gez")))
+        self.assertFalse(module.misma_persona(fold("F. Gómez", "F. Simón")))
+
+    def test_la_ficha_mal_escrita_se_corrige_con_sus_libros(self):
+        """26/12: la ficha «Lope De Vega» ganaba a la grafía de la tabla en los 24 libros suyos."""
+        import importlib.util
+        from reading_intake_core import grafia_de_ficha
+        spec = importlib.util.spec_from_file_location("normalize_authors_grafia", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        casos = {"Lope De Vega": "Lope de Vega", "Manuel Fernández Y González": "Manuel Fernández y González",
+                 "Ángel Del Río López": "Ángel del Río López", "Julia De la Fuente": "Julia de la Fuente",
+                 "Daniel De Leo": "Daniel De Leo", "Walter De la Mare": "Walter De la Mare", "Dick Van Dyke": "Dick Van Dyke",
+                 "Lana Del Rey": "Lana Del Rey"}
+        for mala, buena in casos.items():
+            self.assertEqual(grafia_de_ficha(mala), buena)
+            self.assertEqual(grafia_de_ficha(buena), buena)
+        authors = {"autores": [{"nombre": "Lope De Vega", "slug": "lope-de-vega", "descripcion": "Libros de Lope De Vega."}]}
+        catalogue = {"libros": [{"id": "x", "autores": ["Lope De Vega"]}]}
+        changed, fichas = module.corregir_grafia_de_fichas(catalogue, authors)
+        self.assertEqual(changed, [("x", ["Lope De Vega"], ["Lope de Vega"])])
+        self.assertEqual(authors["autores"][0], {"nombre": "Lope de Vega", "slug": "lope-de-vega", "descripcion": "Libros de Lope de Vega."})
+        self.assertEqual(module.corregir_grafia_de_fichas(catalogue, authors), ([], {}))
 
     def test_published_catalogue_has_one_spelling_per_person(self):
         """Contrato de datos: salvo dos ediciones que quedarían con título y autores idénticos (las reúne la carga)."""
