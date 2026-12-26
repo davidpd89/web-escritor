@@ -14,7 +14,8 @@
 // Métricas (ms desde la acción):
 //   activa_ms   frame en que la vista pedida está aplicada y pintada (sin aviso de carga ni tarjetas a medias)
 //   lista_ms    además el panel tiene sus recuentos (lo que espera el recorrido, LISTO)
-//   red_ms      fin de la última respuesta CRÍTICA: índice del catálogo y HTML de /pagina/N/ de las tarjetas a pintar
+//   red_ms      fin de la última respuesta CRÍTICA: índice del catálogo (entero, o su vista si está partido; el resto va
+//               detrás de las tarjetas y no cuenta) y HTML de /pagina/N/ de las tarjetas a pintar
 //   json_ms     análisis del índice: response.json() desde que llegó el último byte (sin la espera de red)
 //   js_ms       suma de tareas largas (>50 ms) entre la acción y activa_ms
 //   tras_red_ms activa_ms - red_ms: lo que tarda en verse una vez llegó todo lo necesario (JS, espera y pintado)
@@ -56,8 +57,10 @@ async function once(browser, tab) {
   // índice de 495 KB «llegaba» en 66 ms con 1,6 Mbit/s). El SW solo los pasa a la red, así que no cambia lo medido.
   const context = await browser.newContext({ ...devices[DEVICE], serviceWorkers: 'block' });
   if (code) await context.route(/\/assets\/reading-catalogue\.js(\?.*)?$/, route => route.fulfill({ status: 200, contentType: 'application/javascript; charset=utf-8', body: code }));
-  await context.addInitScript(([want]) => {
+  await context.addInitScript(([want, capturas]) => {
     try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ }
+    // Con capturas, sin la guía de la web: su aviso y su botón salen por temporizador y no son del catálogo.
+    if (capturas) try { localStorage.setItem('dp-guia-web-v1', JSON.stringify({ todo: 'no' })); } catch { /* sin storage */ }
     const T = window.__pest = { t0: null, active: null, listo: null, long: [], json: [] };
     new PerformanceObserver(list => { for (const e of list.getEntries()) T.long.push({ start: e.startTime, duration: e.duration }); }).observe({ type: 'longtask', buffered: true });
     const json = Response.prototype.json;
@@ -79,7 +82,7 @@ async function once(browser, tab) {
       if (ok && T.listo == null && !r.dataset.facetsPending) T.listo = now;
       if (T.listo == null) requestAnimationFrame(T.check);
     };
-  }, [tab]);
+  }, [tab, Boolean(CAPTURAS)]);
   const page = await context.newPage();
   const cdp = await context.newCDPSession(page);
   if (CPU > 1) await cdp.send('Emulation.setCPUThrottlingRate', { rate: CPU });
@@ -98,8 +101,10 @@ async function once(browser, tab) {
     const box = await page.locator('[data-catalogue-toggle]').boundingBox();
     await page.evaluate(() => { window.__pest.t0 = performance.now(); requestAnimationFrame(window.__pest.check); });
     const x = box.x + box.width / 2, y = box.y + box.height / 2;
-    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
-    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    if (devices[DEVICE].hasTouch) {
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    } else await page.mouse.click(x, y); // ordenador (--device "Desktop Chrome"): sin pantalla táctil
   } else {
     await page.evaluate(v => { window.__pest.t0 = performance.now(); requestAnimationFrame(window.__pest.check); location.hash = 'estado=' + v; }, tab);
   }
@@ -110,6 +115,9 @@ async function once(browser, tab) {
     await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => null);
     // Solo las imágenes a la vista: las diferidas (loading=lazy) de más abajo no se cargan nunca y la espera no acabaría.
     await page.evaluate(async () => {
+      // Todas las fuentes declaradas, no solo las ya pedidas: la del menú de secciones llegaba a veces tarde y «Concursos»
+      // pasaba a otra línea en una de las dos capturas (26/12).
+      await Promise.all([...document.fonts].map(f => f.load().catch(() => null)));
       await document.fonts.ready;
       const vista = [...document.images].filter(i => !i.complete && i.getBoundingClientRect().top < innerHeight && i.getBoundingClientRect().bottom > 0);
       await Promise.race([Promise.all(vista.map(i => new Promise(ok => { i.addEventListener('load', ok); i.addEventListener('error', ok); }))), new Promise(ok => setTimeout(ok, 15000))]);
@@ -125,12 +133,12 @@ async function once(browser, tab) {
     const html = res.filter(e => /\/recomendaciones\/pagina\/\d+\//.test(e.name));
     return {
       t0: T.t0, active: T.active, listo: T.listo,
-      redFin: Math.max(...res.filter(e => /indice-catalogo|\/recomendaciones\/pagina\/\d+\//.test(e.name)).map(e => e.responseEnd)),
+      redFin: Math.max(...res.filter(e => /indice-catalogo(?:-vista)?\.json|\/recomendaciones\/pagina\/\d+\//.test(e.name)).map(e => e.responseEnd)),
       kb: Math.round(res.reduce((s, e) => s + (e.transferSize || 0), 0) / 1024),
       peticiones: res.length, paginas: html.length, paginas_kb: Math.round(html.reduce((s, e) => s + (e.transferSize || 0), 0) / 1024),
       indice: res.filter(e => /indice-/.test(e.name)).map(e => `${e.name.replace(/^.*\//, '').replace(/\?.*/, '')} ${Math.round(e.transferSize / 1024)} KB ${Math.round(e.startTime - T.t0)}-${Math.round(e.responseEnd - T.t0)}`),
-      json: T.json.filter(j => j.start >= T.t0 - 1 && j.start <= end && /indice-catalogo/.test(j.url)).reduce((s, j) => {
-        const idx = res.find(e => /indice-catalogo/.test(e.name));
+      json: T.json.filter(j => j.start >= T.t0 - 1 && j.start <= end && /indice-catalogo(?:-vista)?\.json/.test(j.url)).reduce((s, j) => {
+        const idx = res.find(e => /indice-catalogo(?:-vista)?\.json/.test(e.name));
         return s + (j.end - Math.max(j.start, idx ? idx.responseEnd : j.start));
       }, 0),
       js: T.long.filter(l => l.start + l.duration >= T.t0 && l.start <= end).reduce((s, l) => s + l.duration, 0),
@@ -148,7 +156,7 @@ async function once(browser, tab) {
   const sel = [...reqs.values()].filter(q => !/goatcounter|data:/.test(q.url));
   const pag = sel.filter(q => /\/recomendaciones\/pagina\/\d+\//.test(q.url));
   r.kb_total = Math.round(sel.reduce((s, q) => s + q.bytes, 0) / 1024); r.peticiones = sel.length;
-  r.kb = Math.round(sel.filter(q => /indice-catalogo|\/recomendaciones\/pagina\/\d+\//.test(q.url)).reduce((s, q) => s + q.bytes, 0) / 1024);
+  r.kb = Math.round(sel.filter(q => /indice-catalogo(?:-vista)?\.json|\/recomendaciones\/pagina\/\d+\//.test(q.url)).reduce((s, q) => s + q.bytes, 0) / 1024);
   r.paginas = pag.length; r.paginas_kb = Math.round(pag.reduce((s, q) => s + q.bytes, 0) / 1024);
   r.indice = sel.filter(q => /indice-/.test(q.url)).map(q => `${q.url.replace(/^.*\//, '').replace(/\?.*/, '')} ${Math.round(q.bytes / 1024)} KB`).concat(r.indice.map(t => t.replace(/ 0 KB/, '')));
   await context.close();

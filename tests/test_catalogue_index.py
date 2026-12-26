@@ -122,6 +122,38 @@ class CatalogueIndexTest(unittest.TestCase):
         js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
         self.assertIn("/recomendaciones/indice-textos.json", js)
 
+    def test_view_and_rest_split_the_filter_index_without_losing_anything(self):
+        """26/12: al tocar una pestaña se bajaba el índice entero (532 KB con zstd, ~3 s con 4G lento) solo para saber qué
+        libros van en ella. La vista lleva identidad, fechas, portada provisional y formatos; el resto, lo demás, en el
+        mismo orden de filas. El índice entero se sigue escribiendo para el JS viejo (caché o service worker)."""
+        base = self.base
+        view = json.loads(self.files[builder.CATALOGUE_VIEW_PATH])
+        rest = json.loads(self.files[builder.CATALOGUE_REST_PATH])
+        self.assertEqual(builder.CATALOGUE_VIEW_PATH, 'recomendaciones/indice-catalogo-vista.json')
+        self.assertEqual(builder.CATALOGUE_REST_PATH, 'recomendaciones/indice-catalogo-resto.json')
+        self.assertEqual(view['cols'], ['book-id', 'isbn', 'formats', 'published', 'no-cover', 'published-month', 'year'])
+        self.assertEqual(view['rest'], rest['cols'], 'la vista dice qué columnas faltan y el resto trae exactamente esas')
+        self.assertFalse(set(view['cols']) & set(rest['cols']))
+        self.assertEqual(set(view['cols']) | set(rest['cols']), set(base['cols']), 'vista y resto son el índice de filtrar entero')
+        for part in (view, rest):
+            self.assertEqual((part['schema_version'], part['version'], part['total'], part['page_size']),
+                             (2, base['version'], base['total'], base['page_size']))
+        # Fila a fila, vista + resto dan lo mismo que el índice entero (que sigue escribiéndose igual).
+        full = [dict(zip(base['cols'], row)) for row in builder.decode_catalogue_index(base)]
+        joined = [{**dict(zip(view['cols'], a)), **dict(zip(rest['cols'], b))}
+                  for a, b in zip(builder.decode_catalogue_index(view), builder.decode_catalogue_index(rest))]
+        self.assertEqual(joined, full)
+        # La vista es la parte pequeña: con el catálogo real, 158 KB de 532 (zstd).
+        self.assertLess(len(self.files[builder.CATALOGUE_VIEW_PATH]), 0.6 * len(self.raw))
+
+    def test_script_paints_from_the_view_and_falls_back_to_the_whole_index(self):
+        js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
+        self.assertIn("readIndex(beforeParse, '/recomendaciones/indice-catalogo-vista.json')", js)
+        self.assertIn("if (!data) { try { data = await readIndex(beforeParse); } catch { data = null; } }", js,
+                      'sin vista (despliegue viejo, caché) se lee el índice entero')
+        self.assertIn("fetchIndex('/recomendaciones/indice-catalogo-resto.json')", js)
+        self.assertIn('if (restCols && needsRest(v))', js, 'un filtro que necesita el resto lo espera')
+
     def test_size_scales_with_the_number_of_books(self):
         raw = self.raw.encode('utf-8')
         total = self.packed['total']
@@ -181,6 +213,12 @@ class CatalogueIndexTest(unittest.TestCase):
         self.assertIn(builder.CATALOGUE_INDEX_PATH, materializar)
         self.assertIn('/' + builder.CATALOGUE_TEXTS_PATH, ignore)
         self.assertIn(builder.CATALOGUE_TEXTS_PATH, materializar)
+        publicar = (ROOT / 'scripts/publish-reading-refresh.py').read_text(encoding='utf-8')
+        carril = (ROOT / 'scripts/ci_content_lane.py').read_text(encoding='utf-8')
+        for path in (builder.CATALOGUE_VIEW_PATH, builder.CATALOGUE_REST_PATH):
+            self.assertIn('/' + path, ignore)
+            for script in (materializar, publicar, carril):
+                self.assertIn(path, script)
 
 
 if __name__ == '__main__':

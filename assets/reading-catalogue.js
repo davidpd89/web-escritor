@@ -295,7 +295,7 @@ const readingOffers = (() => {
       if (row[0] === 0 && isbn >= 0) row[0] = 'isbn-' + row[isbn];
       rows[i] = row;
     }
-    return {schema_version: 1, version: data.version, total, page_size: data.page_size, cols, rows};
+    return {schema_version: 1, version: data.version, total, page_size: data.page_size, cols, rows, rest: data.rest};
   };
   // Índice compacto (recomendaciones/indice-catalogo.json): atributos de todas las tarjetas.
   const fetchIndex = path => {
@@ -308,8 +308,8 @@ const readingOffers = (() => {
       return response;
     });
   };
-  const readIndex = async (beforeParse = () => Promise.resolve()) => {
-    const response = await fetchIndex('/recomendaciones/indice-catalogo.json');
+  const readIndex = async (beforeParse = () => Promise.resolve(), path = '/recomendaciones/indice-catalogo.json') => {
+    const response = await fetchIndex(path);
     // Leer el JSON (4 MB) y deshacer sus columnas son dos tareas largas: entre ellas se cede el hilo para que un toque
     // o un frame no esperen a las dos seguidas.
     await beforeParse();
@@ -339,6 +339,35 @@ const readingOffers = (() => {
     });
     textsMissing = false;
   };
+  // Índice en dos (26/12): la «vista» (indice-catalogo-vista.json) trae lo justo para saber qué libros van en cualquier
+  // pestaña, en qué orden y cuántos son; el «resto» (casillas, rutas, precios, páginas, sagas: `restCols`) llega detrás de
+  // las tarjetas. Lo que lo necesita (un filtro, un orden o los recuentos del panel) lo espera con el aviso de carga.
+  let restCols = null, restJob = null, restAdd = null;
+  const readRest = () => restJob || (restJob = (async () => {
+    const response = await fetchIndex('/recomendaciones/indice-catalogo-resto.json').catch(() => fetchIndex('/recomendaciones/indice-catalogo-resto.json'));
+    const data = decodeIndex(await response.json());
+    if (!data || !Array.isArray(data.rows) || data.cols.join(' ') !== restCols.join(' ')) throw new Error('Invalid catalogue rest');
+    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
+    return data;
+  })().catch(error => { restJob = null; throw error; }));
+  const addRest = () => !restCols ? Promise.resolve() : restAdd || (restAdd = (async () => {
+    const {cols, rows} = await readRest();
+    // Lo memorizado que sale de estas columnas se olvida; fechas y vista (de la vista) siguen valiendo.
+    const keys = cols.map(camel), fromRest = ['cats', 'groups', 'routes', 'groupSet', 'catSet', ...ROUTE_KEYS.map(k => 'route_' + k)];
+    await inSlices(fullCards, card => {
+      if (card.row < 0) return;
+      const row = rows[card.row], m = card.memo;
+      for (let c = 0; c < keys.length; c++) { if (row[c] === '') continue; card.dataset[keys[c]] = String(row[c]); if (card.el) card.el.setAttribute('data-' + cols[c], row[c]); }
+      if (m) for (const k of fromRest) if (m[k] !== undefined) m[k] = undefined;
+    });
+    restCols = null; facetCache = null;
+    hasDiscounts = hasDiscounts || cards.some(card => card.dataset.formatDiscounts);
+    renderMarket();
+  })().catch(error => { restAdd = null; throw error; }));
+  // Lo que la vista no trae: cualquier casilla o campo marcado salvo estado, texto, fechas y formato, y los órdenes que no
+  // sean por fecha o por el mercado (ventas, valoración).
+  const VIEW_KEYS = new Set(['estado', 'q', 'desde', 'hasta', 'formato']), VIEW_ORDERS = new Set(['', 'editorial', 'fecha_desc', 'fecha_asc', 'ventas', 'valoracion_desc']);
+  const needsRest = v => Object.entries(v).some(([k, x]) => k === 'orden' ? !VIEW_ORDERS.has(x || '') : !VIEW_KEYS.has(k) && pick(x).length > 0);
   // Cada libro es un registro; el <li> solo se crea para los de la página visible.
   const camel = name => name.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
   class Card {
@@ -388,13 +417,18 @@ const readingOffers = (() => {
 
     try {
       let parts = null, data = null;
-      if (root.dataset.catalogueIndex) { try { data = await readIndex(beforeParse); } catch { data = null; } }
+      if (root.dataset.catalogueIndex) {
+        // Sin la vista (o con una que no se entiende) se lee el índice entero, como antes.
+        try { data = await readIndex(beforeParse, '/recomendaciones/indice-catalogo-vista.json'); if (!Array.isArray(data.rest) || !data.rest.length || !data.rest.every(col => /^[a-z][a-z-]*$/.test(col) && !data.cols.includes(col))) data = null; } catch { data = null; }
+        if (!data) { try { data = await readIndex(beforeParse); } catch { data = null; } }
+      }
       // Un índice de otra versión o total no se usa: se lee de las páginas.
       if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && cards.length !== Math.min(data.page_size, data.rows.length)))) data = null;
       if (data) {
         await yieldTask();
         parts = await cardsFromIndex(data, formatPage ? 0 : data.page_size);
         textsMissing = !data.cols.includes('title');
+        restCols = data.rest || null;
       } else {
         const pages = await Promise.all(continuation.map(link => readPage(link)));
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
@@ -1075,9 +1109,10 @@ const readingOffers = (() => {
     }
 
     // Solo miran ofertas las tarjetas que tienen alguna (antes se creaban 26.000 listas vacías en cada refresco).
+    // Sin el resto del índice no se sabe el mayor descuento: las opciones siguen como estaban hasta que llega (addRest).
     let best = 0;
-    for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
-    for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
+    if (!restCols) for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
+    if (!restCols) for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
     // «Mejor valorados» ordena por la nota de Amazon de los últimos 30 días (compareRatings): sin ninguna, no se ofrece.
     const valid = {offers: validOffer, ratings: r => validRating(r) && r.fuente === 'amazon' && fresh(r, 720), sales_ranks: validRank};
     for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled; }
@@ -1196,10 +1231,27 @@ const readingOffers = (() => {
     const settle = () => areas.reduce((worst, area, i) => { const move = gap(area) - before[i]; if (Math.abs(move) > 1) area.scrollTop += move; return Math.max(worst, before[i] - gap(area)); }, 0);
     if (settle() > 1) { for (const [l, height] of lists) l.style.minHeight = height + 'px'; settle(); }
   };
-  let shownState = null, filterMoved = false;
+  let shownState = null, filterMoved = false, firstFacets = null;
+  // Con el índice entero, los recuentos de la pestaña tocada acaban mientras llega el HTML de su página, así que el panel
+  // se pinta con ella aunque enseguida se marque otra cosa; el orden de las casillas es el de su primera pintura
+  // (data-base) y el «Ver todas» se crea entonces. Con el índice partido esos recuentos esperan al resto: si al llegar ya se
+  // ha pedido otro estado (un filtro que esperaba al resto), el panel se pinta antes con el de la pestaña, como pasaba, y
+  // luego con el nuevo. Devuelve la clave de lo pintado.
+  const firstFacetsFor = v => (async () => {
+    await paintDone.catch(() => {}); await addRest();
+    const t = facetTally(v), key = facetKey(v);
+    await inSlices(cards, t.add, () => false, yieldBehindPaint);
+    facetCache = {key, counts: t.done()};
+    holdInPlace(() => renderFacets(v, facetCache.counts));
+    return key;
+  })().finally(() => { firstFacets = null; });
   async function renderFacetsLater(v, job) {
     if (!form) return true;
+    // Sin el resto del índice no hay recuentos que enseñar: se pide cuando las tarjetas ya están pintadas (no les quita red).
+    let shown = null;
+    if (restCols || firstFacets) { shown = await (firstFacets || (firstFacets = firstFacetsFor(v))); if (job !== facetJob) return false; }
     const key = facetKey(v);
+    if (shown === key) { if (filterMoved) { filterMoved = false; showResultsTop(); } return true; }
     if (facetCache?.key !== key) {
       const t = facetTally(v);
       if (!await inSlices(cards, t.add, () => job !== facetJob, yieldBehindPaint) || job !== facetJob) return false;
@@ -1326,7 +1378,8 @@ const readingOffers = (() => {
     renderCascade();
     fitGrandRow();
   }
-  let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0;
+  let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0, restWait = false;
+  const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
   function apply(save = true) {
     const v = values(), wait = ++textWait;
     if (v.q && textsMissing) {
@@ -1335,6 +1388,21 @@ const readingOffers = (() => {
       warmSearch().then(ok => { if (ok === false || wait !== textWait) return; pushNext = push; apply(save); pushNext = false; });
       return;
     }
+    // Un filtro o un orden que necesita el resto del índice espera a él con el mismo aviso que al cargar el índice: sin
+    // él los recuentos y la lista saldrían de datos a medias.
+    const loading = on => { const grid = root.querySelector('.catalogue-grid'); root.classList.toggle('catalogue-is-loading', on); if (on) grid?.setAttribute('aria-busy', 'true'); else grid?.removeAttribute('aria-busy'); };
+    if (restCols && needsRest(v)) {
+      // La dirección (y el paso del historial) se guarda ya, como sin esperar: «Atrás» durante la espera vuelve a donde volvía.
+      if (save) saveUrl(v, pushNext);
+      root.querySelector('[data-catalogue-count]').textContent = 'Preparando la búsqueda en todo el catálogo…';
+      restWait = true; loading(true);
+      addRest().then(() => { if (wait !== textWait) return; restWait = false; loading(false); apply(save); }, () => {
+        if (wait !== textWait) return; restWait = false; loading(false);
+        root.querySelector('[data-catalogue-count]').textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
+      });
+      return;
+    }
+    if (restWait) { restWait = false; loading(false); }
     syncShowOnly(); previewCascade(v);
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
     const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
@@ -1428,7 +1496,7 @@ const readingOffers = (() => {
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
       const state = JSON.stringify(v); if (save && ready && shownState !== null && shownState !== state) { filterMoved = true; showResultsTop(); } shownState = state;
-      if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
+      if (save) saveUrl(v, pushNext);
       else if (!held && location.hash === restoredHash) {
 
 
@@ -1936,7 +2004,8 @@ const readingOffers = (() => {
   if (quizBox?.open) quizBox.dispatchEvent(new Event('toggle'));
   ready = true; markReady();
   // Con el primer resultado ya pintado se traen los textos: al ir a buscar suelen estar. Con ahorro de datos, solo si se busca.
-  if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addTexts().catch(() => {}), 300));
+  // El resto del índice (si falta) va antes: lo esperan los recuentos del panel.
+  if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addRest().catch(() => {}).then(() => addTexts()).catch(() => {}), 300));
 })();
 
 // Compartir ficha: hoja nativa del móvil o, sin ella, copia el enlace (delegado).

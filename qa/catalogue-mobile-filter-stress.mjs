@@ -140,7 +140,7 @@ try {
     const page = await ctx.newPage();
     let loads = 0; page.on('load', () => loads++);
     if (process.env.QA_JS_OVERRIDE) await page.route(/\/assets\/reading-catalogue\.js/, r => r.fulfill({path: process.env.QA_JS_OVERRIDE, contentType: 'text/javascript'}));
-    await page.route(/indice-catalogo\.json/, r => r.fulfill({status: 500, body: 'x'}));
+    await page.route(/indice-catalogo(?:-vista|-resto)?\.json/, r => r.fulfill({status: 500, body: 'x'}));
     await page.route(/\/recomendaciones\/pagina\/\d+\/$/, async r => { const res = await r.fetch(); r.fulfill({response: res, body: (await res.text()).replace(/data-catalogue-version="[^"]*"/, 'data-catalogue-version="deadbeef"')}); });
     await page.addInitScript(() => { try { sessionStorage.removeItem('catalogue-reload'); } catch {} });
     await page.goto(BASE + '/recomendaciones/', {waitUntil: 'load'});

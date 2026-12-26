@@ -92,7 +92,7 @@ const renderFacetsLaterWith = (cards, root, facetTally) => {
   const behind = /\n {2}const yieldBehindPaint = /.test(src) ? line('yieldBehindPaint') : '';
   return new Function('root', 'cards', 'facetTally', `${line('yieldTask')}\n${behind}\n${line('SLICE_MS')}\n${block('inSlices')}
     const form = {}, facetKey = () => 'clave', holdInPlace = paint => paint(), renderFacets = () => {}, showResultsTop = () => {};
-    let facetCache = null, filterMoved = false, facetJob = 1;
+    let facetCache = null, filterMoved = false, facetJob = 1, restCols = null, firstFacets = null;
     ${def}
     return v => renderFacetsLater(v, facetJob);`)(root, cards, facetTally);
 };
@@ -117,4 +117,84 @@ test('con tarjetas pintándose, los recuentos del panel dejan pasar la respuesta
 
 test('sin pintura pendiente, los recuentos siguen cediendo con scheduler.yield (el panel no se retrasa)', async () => {
   assert.equal(await tallyRun(false), false, 'con scheduler.yield la continuación va antes que el temporizador');
+});
+
+// Índice partido (26/12): al tocar una pestaña se baja solo la vista (indice-catalogo-vista.json: identidad, fechas,
+// portada provisional y formatos) y el resto llega detrás de las tarjetas. Lo que necesita el resto lo espera.
+const viewRules = () => new Function(`${line('pick')}\n${line('VIEW_KEYS')}\n${line('needsRest')}\nreturn {needsRest};`)();
+
+test('las pestañas, el texto, las fechas, el formato y los órdenes por fecha o mercado no esperan al resto del índice', () => {
+  const {needsRest} = viewRules();
+  const empty = {q: '', estado: '', orden: '', paginas: '', desde: '', hasta: '', precio_min: '', precio_max: '', precio_formato: '', descuento: '', grupo: [], formato: [], tipo: [], gen: [], sub: [], grande: [], saga: [], idioma: []};
+  for (const v of [{}, {estado: 'todos'}, {estado: 'proximos'}, {estado: 'novedades', orden: 'editorial'}, {orden: 'fecha_asc'}, {orden: 'ventas'}, {orden: 'valoracion_desc'},
+    {q: 'amor'}, {desde: '2026-01-01', hasta: '2026-12-31'}, {formato: ['ebook']}, {formato: 'audiolibro', estado: 'todos'}]) assert.equal(needsRest({...empty, ...v}), false, JSON.stringify(v));
+  for (const v of [{grupo: ['cocina']}, {tipo: 'novela'}, {saga: ['x']}, {idioma: ['idioma-en']}, {paginas: 'breve'}, {precio_min: '5'}, {precio_formato: 'ebook'}, {descuento: '20'},
+    {orden: 'precio_ebook'}, {orden: 'paginas_desc'}]) assert.equal(needsRest({...empty, ...v}), true, JSON.stringify(v));
+});
+
+const addRestWith = ({fullCards, cols, rows}) => {
+  const def = /\n {2}const addRest = [\s\S]*?\n {2}\}\)\(\)\.catch\(error => \{ restAdd = null; throw error; \}\)\);/.exec(src)?.[0];
+  assert.ok(def, 'no se encontró addRest');
+  const state = {reads: 0, markets: 0};
+  const env = new Function('state', 'fullCards', `${line('yieldTask')}\n${line('SLICE_MS')}\n${block('inSlices')}\n${line('camel')}
+    const ROUTE_KEYS = ['tipo', 'gen', 'sub', 'grande'], cards = fullCards, renderMarket = () => { state.markets++; };
+    let restCols = ${JSON.stringify(cols)}, restAdd = null, facetCache = {key: 'viejo'}, hasDiscounts = false;
+    const readRest = async () => { state.reads++; return {cols: ${JSON.stringify(cols)}, rows: ${JSON.stringify(rows)}}; };
+    ${def}
+    return {addRest, get restCols() { return restCols; }, get facetCache() { return facetCache; }, get hasDiscounts() { return hasDiscounts; }};`)(state, fullCards);
+  return {env, state};
+};
+
+test('al llegar el resto, cada tarjeta del índice queda como con el índice entero y se olvida lo calculado con él', async () => {
+  const attrs = [];
+  const el = {setAttribute: (name, value) => attrs.push([name, value])};
+  const dom = {dataset: {bookId: 'dom', group: 'propio'}, row: -1, memo: null};
+  const a = {dataset: {bookId: 'a', published: '2026-01-01'}, row: 0, memo: {dates: ['2026-01-01'], cats: ['vieja'], route_gen: new Set(['x'])}, el};
+  const b = {dataset: {bookId: 'b'}, row: 1, memo: null};
+  const {env, state} = addRestWith({fullCards: [dom, a, b], cols: ['group', 'format-discounts', 'pages'], rows: [['novela', 'ebook:20:2026-12-26', '320'], ['', '', '']]});
+  await Promise.all([env.addRest(), env.addRest()]);
+  assert.equal(state.reads, 1, 'dos esperas, una sola descarga y una sola fusión');
+  assert.equal(state.markets, 1, 'el mercado se repinta una vez (el mayor descuento sale del resto)');
+  assert.deepEqual(a.dataset, {bookId: 'a', published: '2026-01-01', group: 'novela', formatDiscounts: 'ebook:20:2026-12-26', pages: '320'});
+  assert.deepEqual(b.dataset, {bookId: 'b'}, 'lo vacío no se pone, como en cardsFromIndex');
+  assert.deepEqual(dom.dataset, {bookId: 'dom', group: 'propio'}, 'las tarjetas del HTML ya lo traían');
+  assert.deepEqual(attrs, [['data-group', 'novela'], ['data-format-discounts', 'ebook:20:2026-12-26'], ['data-pages', '320']]);
+  assert.deepEqual(a.memo.dates, ['2026-01-01'], 'las fechas salen de la vista: siguen valiendo');
+  assert.equal(a.memo.cats, undefined); assert.equal(a.memo.route_gen, undefined);
+  assert.equal(env.restCols, null); assert.equal(env.facetCache, null); assert.equal(env.hasDiscounts, true);
+});
+
+test('si al llegar el resto ya se pidió otro estado, el panel se pinta antes con el de la pestaña (su orden es el de la primera pintura)', async () => {
+  const def = /\n {2}const firstFacetsFor = [\s\S]*?\n {2}\}\)\(\)\.finally\(\(\) => \{ firstFacets = null; \}\);\n {2}async function renderFacetsLater\(v, job\) \{[\s\S]*?\n {2}\}\n/.exec(src)?.[0];
+  assert.ok(def, 'no se encontró firstFacetsFor + renderFacetsLater');
+  const run = new Function(`${line('yieldTask')}\n${line('SLICE_MS')}\n${block('inSlices')}
+    const form = {}, cards = [1, 2, 3], painted = [], showResultsTop = () => {}, holdInPlace = paint => paint(), yieldBehindPaint = yieldTask;
+    const facetKey = v => v.estado + '|' + (v.grupo || '');
+    const facetTally = v => { let n = 0; return {add: () => { n++; }, done: () => ({v, n})}; };
+    const renderFacets = (v, counts) => painted.push([facetKey(v), counts.n]);
+    let facetCache = null, filterMoved = false, facetJob = 1, restCols = ['group'], firstFacets = null, arrive;
+    const paintDone = Promise.resolve(), rest = new Promise(done => { arrive = done; });
+    const addRest = () => rest.then(() => { restCols = null; });
+    ${def}
+    return {renderFacetsLater, painted, next: () => ++facetJob, arrive: () => arrive()};`)();
+  const tab = run.renderFacetsLater({estado: 'todos'}, 1);
+  // Un género marcado antes de que llegue el resto (su apply esperaba al resto y crea su trabajo al llegar).
+  const later = Promise.resolve().then(() => { run.next(); return run.renderFacetsLater({estado: 'todos', grupo: 'cocina'}, 2); });
+  run.arrive();
+  assert.deepEqual(await Promise.all([tab, later]), [false, true]);
+  assert.deepEqual(run.painted, [['todos|', 3], ['todos|cocina', 3]]);
+});
+
+test('sin otro estado pedido, los recuentos de la pestaña se pintan una sola vez al llegar el resto', async () => {
+  const def = /\n {2}const firstFacetsFor = [\s\S]*?\n {2}\}\)\(\)\.finally\(\(\) => \{ firstFacets = null; \}\);\n {2}async function renderFacetsLater\(v, job\) \{[\s\S]*?\n {2}\}\n/.exec(src)?.[0];
+  assert.ok(def, 'no se encontró firstFacetsFor + renderFacetsLater');
+  const run = new Function(`${line('yieldTask')}\n${line('SLICE_MS')}\n${block('inSlices')}
+    const form = {}, cards = [1, 2], painted = [], showResultsTop = () => {}, holdInPlace = paint => paint(), yieldBehindPaint = yieldTask;
+    const facetKey = v => v.estado, facetTally = () => ({add: () => {}, done: () => ({})}), renderFacets = v => painted.push(v.estado);
+    let facetCache = null, filterMoved = false, facetJob = 1, restCols = ['group'], firstFacets = null;
+    const paintDone = Promise.resolve(), addRest = async () => { restCols = null; };
+    ${def}
+    return {renderFacetsLater, painted};`)();
+  assert.equal(await run.renderFacetsLater({estado: 'proximos'}, 1), true);
+  assert.deepEqual(run.painted, ['proximos']);
 });
