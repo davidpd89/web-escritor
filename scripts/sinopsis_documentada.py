@@ -19,7 +19,7 @@ otra vez tras salir (`sinopsis_almacen.para_ia`) entra aquí. Por cada lote:
 Todo va al mismo almacén (`sinopsis.json` de catalogo-estado) y lo coloca la publicación con `sinopsis_almacen.aplicar`.
 
     python scripts/sinopsis_documentada.py --carril --minutos 15     # franja del carril (Edge del carril, 9240)
-    GPT_PUERTO=9263 python scripts/sinopsis_documentada.py --libros 30 --sin-guardar --informe x.json   # prueba
+    GPT_PUERTO=9263 python scripts/sinopsis_documentada.py --libros 30 --sin-guardar --informe   # prueba
 """
 from __future__ import annotations
 
@@ -45,6 +45,7 @@ import sinopsis_google_books as respaldo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 REVISION = 'sinopsis-revision.json'
+INFORME = ROOT / '.local/sinopsis-documentada.json'
 LOTE = 8
 MAX_PAGINAS = 5
 EXTRACTO = 2500        # caracteres de cada página que se le dan a ChatGPT para redactar
@@ -339,7 +340,7 @@ def main(argv=None):
     parser.add_argument('--minutos', type=float, default=15)
     parser.add_argument('--libros', type=int, default=0)
     parser.add_argument('--sin-guardar', action='store_true', help='prueba: no escribe en catalogo-estado')
-    parser.add_argument('--informe', help='JSON con cada resultado (prueba)')
+    parser.add_argument('--informe', action='store_true', help=f'deja cada resultado en {INFORME.name} (prueba)')
     args = parser.parse_args(argv)
     import reading_catalogue_store as store
     from ci import proceso
@@ -361,7 +362,8 @@ def main(argv=None):
                                     guardar=guardar)
     print(f'Sinopsis documentadas: {json.dumps(cuenta)}', flush=True)
     if args.informe:
-        Path(args.informe).write_text(json.dumps(resultados, ensure_ascii=False, indent=1), encoding='utf-8')
+        INFORME.parent.mkdir(exist_ok=True)
+        INFORME.write_text(json.dumps(resultados, ensure_ascii=False, indent=1), encoding='utf-8')
     return 0
 
 

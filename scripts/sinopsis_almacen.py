@@ -59,7 +59,7 @@ FUENTES = (TTL, *LIBRERIAS)
 TIPO_DOCUMENTADO = 'resumen_documentado'
 UA = 'DavidPortoReadingCatalogue/1.0 (davidportodiaz.com)'
 SIN_IA = re.compile(r'^\s*content-signal:[^\n]*ai-input\s*=\s*no', re.I | re.M)
-JSONLD = re.compile(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', re.S | re.I)
+GUION = re.compile(r'<script\b([^>]*)>(.*?)</script>', re.S | re.I)
 
 
 def abrir(leer=catalogo_estado.leer):
@@ -302,7 +302,9 @@ def pedidor(pausas=None, timeout=20, dormir=time.sleep, reloj=time.monotonic, ab
 
 def libros_ld(pagina):
     """Objetos Book/Product del JSON-LD de la página (sueltos, en lista, en @graph o en workExample)."""
-    for bloque in JSONLD.findall(pagina or ''):
+    for atributos, bloque in GUION.findall(pagina or ''):
+        if 'application/ld+json' not in atributos.lower():
+            continue
         try:
             datos = json.loads(bloque, strict=False)
         except ValueError:
