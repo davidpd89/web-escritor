@@ -53,6 +53,7 @@ from reading_amazon_market import (AMAZON_COVER_BASIS, FORMAT_ORDER, AccessDenie
                                    amazon_dict, amazon_list, api_cover_url, fetch_amazon_image,
                                    select_offers, store_prices)
 from reading_amazon_radar import BOOKS_NODE, SPANISH  # noqa: E402
+from fecha_cercana import lejana  # noqa: E402
 from reading_ratings_refresh import isbn13, key  # noqa: E402
 from reading_taxonomy import department_genre, node_audience, node_root, non_reading_reason  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
@@ -1761,6 +1762,8 @@ def to_record(entry, day, proper=None):
         raise Rejected('sin fecha de publicación')
     if not dia_valido(published):
         raise Rejected('fecha de publicación imposible: ' + published[:10])
+    if lejana(published[:10], date.fromisoformat(day)):  # 26/12: 2030-01-01, 2078-12-31 y 2079-01-02 son de relleno
+        raise Rejected('sale a más de un año: ' + published[:10])
     pages = amazon_dict(content.get('pagesCount')).get('displayValue')
     nodes = subjects(item, entry.get('ruta'))
     # Un producto para rellenar, colorear o estudiar idiomas no es un libro de lectura aunque Amazon lo venda como

@@ -234,9 +234,9 @@ class Transformar(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             ca.WORK = Path(tmp)
             (Path(tmp) / 'raw').mkdir()
-            (Path(tmp) / 'raw' / 'd.jsonl').write_text(
+            (Path(tmp) / 'raw' / '2026-11-06.jsonl').write_text(
                 ''.join(json.dumps({'nodo': '1', 'ruta': [], 'item': r}) + '\n' for r in rows), encoding='utf-8')
-            out = ca.transformar('d', {'libros': [{'isbn13': known, 'titulo': 'Nada', 'autores': ['X']}]})
+            out = ca.transformar('2026-11-06', {'libros': [{'isbn13': known, 'titulo': 'Nada', 'autores': ['X']}]})
         self.assertEqual(out['leidos'], 4)
         self.assertEqual(out['candidatos'], 1)
         motives = sorted(f['motivo'] for f in out['fallos'])
@@ -522,6 +522,12 @@ class Sellos(unittest.TestCase):
 
 
 class Priorizar(unittest.TestCase):
+    def test_una_fecha_de_relleno_no_se_publica(self):
+        for relleno in ('2079-01-02', '2030-01-01'):
+            with self.assertRaisesRegex(ca.Rejected, 'más de un año'):
+                ca.to_record({'item': item(date=relleno)}, '2026-11-06')
+        self.assertEqual(ca.to_record({'item': item(date='2027-11-06')}, '2026-11-06')['fecha_publicacion_edicion'], '2027-11-06')
+
     def test_una_fecha_imposible_no_tumba_el_lote(self):
         """R4-02 GPT: 2026-11-31 tiene la forma AAAA-MM-DD y no existe; ordenar por cercanía lanzaba ValueError."""
         for malo in ('2026-11-31', '2027-02-29', '2026-13-01'):

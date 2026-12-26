@@ -29,7 +29,7 @@ from urllib.error import HTTPError
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from author_names import author_key, may_have_card  # noqa: E402
-from fecha_cercana import cercania  # noqa: E402
+from fecha_cercana import cercania, lejana  # noqa: E402
 from reading_amazon_market import edge_extract, isbn10, page_ficha, page_is_captcha, page_synopsis  # noqa: E402
 from reading_autopublicado import motivo as autopublicado  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua  # noqa: E402
@@ -156,7 +156,8 @@ def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha):
             continue
         if fecha >= desde:
-            cerca.append((isbn, fila))
+            if not lejana(fecha, hoy):
+                cerca.append((isbn, fila))
         elif autores and (suyo := del_fondo(isbn, fila, autores)):
             viejos.append((suyo, isbn, fila))
     leidos = Counter()  # opiniones de los libros de cada autor
