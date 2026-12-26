@@ -44,6 +44,15 @@ class MayusculaTrasPunto(unittest.TestCase):
     def test_la_entrada_ya_la_corrige(self):
         self.assertEqual(tidy_title('Solo. pisar sin levantar polvo'), 'Solo. Pisar sin levantar polvo')
 
+    def test_dc_es_la_editorial_y_el_punto_lleva_espacio(self):
+        for titulo, limpio in (
+                ('Dc premiere. Amanecer de dc. titanes 04. Resentimientos', 'DC premiere. Amanecer de DC. Titanes 04. Resentimientos'),
+                ('Marvel premiere.el asombroso spiderman 06.lengua muerta', 'Marvel premiere. El asombroso spiderman 06. Lengua muerta'),
+                ('Hispania en el siglo II dc', 'Hispania en el siglo II dc'),
+                ('El libro de sinAzucar.org', 'El libro de sinAzucar.org')):
+            self.assertEqual(tidy_title(titulo), limpio)
+            self.assertEqual(tidy_title(limpio), limpio, 'idempotente')
+
     def test_el_reparador_la_corrige_con_su_descripcion(self):
         libro = {'id': 'x', 'titulo': CASOS[1][0], 'descripcion_breve': CASOS[1][0] + ', de Alguien.'}
         self.assertIn('minúscula', origen.REGLAS['mayuscula_tras_punto'].detecta(libro))

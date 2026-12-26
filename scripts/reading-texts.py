@@ -139,9 +139,17 @@ NOMBRA_LECTOR = re.compile(r'lector|quien|niñ|famil|aficionad|seguidor|estudi|p
                            # aquí», «Conviene a…». La lista sola devolvía los textos más concretos (16 de 92 de Meta, 25/12).
                            # «Para salvar a su hermana» y «Para Laura» son trama.
                            r'conviene|recom[ie]+nd|orienta a|chaval|infantil(?:es)?\b|juvenil(?:es)?\b|corresponde al?\b|(?:encontrar[áa]n?|encuentran?|tienen?) aqu[ií]|'
-                           r'(?:[uú]til|pensad[oa]s?|dirigid[oa]s?|orientad[oa]s?|indicad[oa]s?) (?:para|al?)\b|'
+                           r'(?:[uú]til|pensad[oa]s?|destinad[oa]s?|dirigid[oa]s?|orientad[oa]s?|indicad[oa]s?) (?:para|al?)\b|'
                            # «Empresarios y autónomos que deciden…», «Mujeres que atraviesan…», «A partir de 8 años, este cómic…»
                            r'^\W*\w+s(?: [yo] \w+s)? que\b|\ba[ñn]os, est[ea]\b|'
+                           # 26/12: «Juristas de derecho…», «Mujeres en menopausia…», «para emprendedores y vendedores», «A partir de 6
+                           # años, abre…». El oficio solo cuenta al abrir o tras «para» o «a»: en medio de la frase es trama.
+                           # «Desde los 12 años, Grid pasa…» sigue fuera: parece la edad de Grid.
+                           r'^\W*(?:a partir de|mayores de) (?:los )?\d+ a[ñn]os|'
+                           r'(?:^\W*|\b(?:para|a) )(?:l[oa]s )?(?:abogad|jurist|mujer|hombr|m[eé]dic|enfermer|emprendedor|vendedor|empresari|'
+                           r'ingenier|arquitect|t[eé]cnic|terapeut|psic[oó]log|maestr|educador|formador|l[ií]der|trabajador|aut[oó]nom|'
+                           r'institucion|organizacion|empres|aprendic|deportist|entrenador|m[uú]sic|dibujant|programador|gestor|responsabl|'
+                           r'ganader|agricultor|asesor|administrativ|escolar|jugador|expert|coleccionist|sanitari|cuidador|matrimoni|parej)(?:[oae]?s|es)\b|'
                            r'^\W*(?-i:Para (?!que\b|\w+[aei]r(?:se|l[aeo]s?|me|te|nos)?\b)[a-záéíóúñ])', re.I)
 NUMERAL = re.compile(r'^\d|cient|ient[oa]s$|veinti|dieci|enta$|inta$|einte|^(?:mil|un[oa]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)$')
 # 25/12: el tono y los temas que da la IA al leer la sinopsis. No se muestran: sirven para juntar libros parecidos.

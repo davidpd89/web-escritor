@@ -87,11 +87,17 @@ class ReencoladoTest(unittest.TestCase):
                      'Dibujantes que trabajan la figura humana encontrarán aquí ese método con una sola modelo.',
                      'Alumnado del CFGM de Peluquería tiene aquí el módulo de cosmética ordenado por usos.',
                      'Conviene a juristas que litigan sobre patentes.', 'Se recomienda a abogados especializados en patentes.',
-                     'Reúne a holmesianos y especialistas en Conan Doyle.', 'Plantea otra pregunta a comités de dirección.'):
+                     'Reúne a holmesianos y especialistas en Conan Doyle.', 'Plantea otra pregunta a comités de dirección.',
+                     # 26/12: devueltos por la regla en una noche, 60 de 234 textos distintos.
+                     'Juristas de derecho internacional tienen aquí 518 páginas.', 'Mujeres en menopausia preocupadas por hueso y músculo.',
+                     'Obra de consulta para abogados, técnicos y responsables de cumplimiento ambiental.',
+                     'A partir de 6 años, abre Detectives del recreo con misterio y portales en el patio.',
+                     'Memento Cierre Fiscal está destinado a asesores fiscales.'):
             self.assertTrue(rt.NOMBRA_LECTOR.search(bien), bien)
         for trama in ('De 9 a 12 años, Laura Moreno pasa de fan a protagonista.', 'Para salvar a su hermana, Marta cruza el bosque.',
                       'Para Laura, volver al pueblo es una derrota.', 'Para vengarse de Drago, Ana entra en palacio.',
-                      'Una casa vacía guarda el secreto de tres generaciones.'):
+                      'Una casa vacía guarda el secreto de tres generaciones.', 'Desde los 12 años, Grid pasa de novato a heredero.',
+                      'Dos médicos y un abogado encubren un crimen.'):
             self.assertIsNone(rt.NOMBRA_LECTOR.search(trama), trama)
 
 
