@@ -322,7 +322,9 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                         con_id = {author_key(a['nombre']) for a in json.loads(en_main)['autores'] if a.get('amazon_autor_id')}
                         autores.poner_busquedas(data.get('libros') or [], con_id, now.date().isoformat())
                 if lotes is not None:
-                    lotes.poner_cola(data.get('libros') or [], now.date().isoformat())
+                    import amazon_lotes
+                    fuera = [] if altas_en_pausa() else amazon_lotes.de_la_carga({b.get('isbn13') for b in data.get('libros') or []})
+                    lotes.poner_cola(data.get('libros') or [], now.date().isoformat(), fuera)
                 if sueltos is not None:  # libros publicados sin ruta de Amazon
                     sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(),
                                        amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records))

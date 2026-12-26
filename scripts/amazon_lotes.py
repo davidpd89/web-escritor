@@ -8,9 +8,13 @@ ya no trae el precio de los formatos que no son el suyo. Todo el catálogo son u
 Cada tarjeta se guarda como una fila más de los listados (amazon_listados.FONDO) y se publica por su mismo camino
 (amazon_listados_aplicar). Solo cuenta la tarjeta del libro pedido: por ISBN, por el ASIN que ya tiene en el catálogo o,
 en las tapas con ASIN B0…, por su título si no hay otro igual en el lote.
+
+Detrás de los publicados van los que la carga aparcó (`aparcados`): su tarjeta los mete en el fondo y desde ahí el lector
+de fichas los trata como a cualquiera (amazon_fichas_completas.cola_de).
 """
 import json
 import random
+import subprocess
 import time
 from datetime import date, timedelta
 from urllib.parse import quote
@@ -21,9 +25,34 @@ from reading_amazon_market import asin_from_url, key
 
 LOTE = 16        # las tarjetas de una página: con más ISBN, Amazon devuelve 16 igual
 CADA_DIAS = 2    # la web enseña un precio tres días: con dos siempre queda uno de margen
+APARCADOS_DIAS = 30  # un aparcado visto o no encontrado no se vuelve a preguntar hasta entonces
 CERCA = 60       # días de alrededor de hoy que van primero
 PAGINAS_PESTANA = 100
 HECHOS = amazon_listados.LOCAL / 'lotes.json'  # {isbn13: último día en que se preguntó y Amazon no lo enseñó}
+
+
+def aparcados(pendientes, descartados, en_catalogo):
+    """Libros que la carga dejó fuera por algo que su ficha sí dice y que nadie iba a abrir: la API no daba su materia, su
+    autor o su fecha. El 26/12/2026 había 1.235 de editoriales españolas sin estar ni en el fondo de los listados.
+    `pendientes` es {ASIN: {isbn13…}} y `descartados`, las líneas de descartados.jsonl (catalogo-estado)."""
+    salida = {}
+    for asin, dato in [*((d.get('asin'), d) for d in descartados), *pendientes.items()]:
+        isbn = (dato or {}).get('isbn13') or amazon_listados.isbn_de_asin(asin)
+        if isbn and isbn.startswith(('97884', '97913')) and isbn not in en_catalogo:
+            salida[isbn] = {'isbn13': isbn, 'formatos_compra': [{'url': f'https://www.amazon.es/dp/{asin}'}]}
+    return list(salida.values())
+
+
+def de_la_carga(en_catalogo):
+    """`aparcados` de la rama catalogo-estado; [] si no se puede leer (otra vuelta será)."""
+    import catalogo_estado
+    try:
+        pendientes = json.loads(catalogo_estado.leer('pendientes.json') or b'{}')
+        lineas = (catalogo_estado.leer('descartados.jsonl') or b'').decode('utf-8').splitlines()
+        return aparcados(pendientes, [json.loads(x) for x in lineas if x.strip()], en_catalogo)
+    except (OSError, ValueError, subprocess.CalledProcessError) as exc:
+        print(f'Aparcados de la carga sin leer: {exc}', flush=True)
+        return []
 
 
 def url(isbns):
@@ -98,10 +127,12 @@ class Lotes:
         self.hechos = amazon_listados._leer(HECHOS, {})
         self.vistos, self.conocidos, self.cola, self.paginas = {}, set(), [], 0
 
-    def poner_cola(self, libros, hoy):
-        """Los publicados sin tarjeta de los últimos CADA_DIAS, los de fecha más cercana a hoy delante; devuelve cuántos."""
+    def poner_cola(self, libros, hoy, aparcados=()):
+        """Los publicados sin tarjeta de los últimos CADA_DIAS, los de fecha más cercana a hoy delante, y detrás los
+        `aparcados` por la carga; devuelve cuántos."""
         publicados = {b['isbn13']: b for b in libros if b.get('estado') == 'publicado' and b.get('isbn13')}
-        if (nuevos := set(publicados) - self.conocidos):
+        fuera = {b['isbn13']: b for b in aparcados if b['isbn13'] not in publicados}
+        if (nuevos := (set(publicados) | set(fuera)) - self.conocidos):
             self.vistos.update(vistos_en_fondo(nuevos))
             self.conocidos |= nuevos
         dia = date.fromisoformat(hoy)
@@ -115,7 +146,11 @@ class Lotes:
             visto = self.ultimo(isbn)
             return (0, lejos) if lejos <= CERCA else (1, visto, lejos)
         self.cola = [publicados[i] for i in sorted((i for i in publicados if self.ultimo(i) <= corte), key=orden)]
-        print(f'Precios y formatos: {len(self.cola)} libros publicados por preguntar, de {LOTE} en {LOTE}', flush=True)
+        hace = (dia - timedelta(days=APARCADOS_DIAS)).isoformat()
+        por_ver = [b for i, b in fuera.items() if self.ultimo(i) <= hace]
+        print(f'Precios y formatos: {len(self.cola)} libros publicados y {len(por_ver)} aparcados por la carga por preguntar, '
+              f'de {LOTE} en {LOTE}', flush=True)
+        self.cola += por_ver
         return len(self.cola)
 
     def ultimo(self, isbn):
