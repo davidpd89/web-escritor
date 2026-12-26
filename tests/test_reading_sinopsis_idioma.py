@@ -113,6 +113,33 @@ class EdicionEnOtraLengua(unittest.TestCase):
         self.assertEqual(idioma.lengua_del_titulo('Doraemon 05/15 (Catala) (Manga Kodomo)'), 'ca')
         self.assertEqual(idioma.lengua_del_titulo('Italica (Versión en inglés) (Arte y patrimonio)'), 'en')
 
+    def test_la_misma_sinopsis_en_varias_lenguas_separadas_por_rayas(self):
+        es = ('"Berthe Morisot fue la primera representante femenina del Impresionismo. Al principio todavía trabajaba muy '
+              'influida por el estilo de Manet, pero pronto desarrolló una escritura propia y única que la distinguió."')
+        de = ('Berthe Morisot war die erste weibliche Vertreterin des Impressionismus. Zunächst arbeitete sie noch stark von '
+              'Manets Stil beeinflusst, doch schon bald entwickelte sie ihre eigene und einzigartige Handschrift.')
+        libro = {'titulo': 'Berthe Morisot', 'sinopsis_completa': f'{es} --- {de} --- {de}'}
+        self.assertIn('traducción', idioma.detecta_sinopsis_idioma(libro))
+        idioma.repara_sinopsis_idioma(libro)
+        self.assertEqual(libro['sinopsis_completa'], es)
+        self.assertIsNone(idioma.detecta_sinopsis_idioma(libro))
+        self.assertIsNone(idioma.cola_traducida(f'{es} --- {es}'), 'dos partes en castellano no se cortan')
+
+    def test_la_ficha_desmiente_la_lengua_de_amazon(self):
+        """26/12: Amazon da una sola lengua y con ella la carga iba a retirar 17 libros en castellano de Könemann."""
+        castellana = ('La obra de este pintor no puede adscribirse claramente a un movimiento, porque en ella se unen las '
+                      'influencias de los maestros holandeses y la luz de los impresionistas que conoció en París.')
+
+        def desmiente(titulo, lengua, editorial='X', sinopsis=None):
+            return idioma.contradice_castellano({'titulo': titulo, 'editorial': editorial, 'sinopsis_completa': sinopsis}, lengua)
+        self.assertTrue(desmiente('Max Liebermann (LOS GRANDES MAESTROS DEL ARTE)', 'de', 'Otra', castellana))
+        self.assertTrue(desmiente('Baroque (ARTE)', 'de', 'Könemann'), 'sin sinopsis: decide la editorial')
+        self.assertTrue(desmiente("La legislació d'urgència i el seu control - La legislación de urgencia y su control", 'ca'))
+        self.assertTrue(desmiente('Montserrat, Mare I Terra: madre y tierra / mother & land', 'ca'))
+        self.assertFalse(desmiente('A Study in Scarlet: 1 (Universales)', 'en'))
+        self.assertFalse(desmiente('The Transformative Power of EU Law', 'en', sinopsis=castellana), 'el título está en inglés')
+        self.assertFalse(desmiente('Elles juguen fort', 'ca', sinopsis=castellana), 'un libro catalán con sinopsis castellana')
+
     def test_titulo_que_confirma_la_lengua_de_la_sinopsis(self):
         self.assertEqual(idioma.lengua_del_titulo("Diari d'una apàtrida", 'ca'), 'ca')
         self.assertEqual(idioma.lengua_del_titulo('Panerai - Leggende del tempo collection - Orologi di lusso', 'it'), 'it')

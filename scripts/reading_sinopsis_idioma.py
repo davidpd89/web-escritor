@@ -78,19 +78,30 @@ TRANSLATION_INLINE = re.compile(
     r'\b', re.I)
 
 
+# Las editoriales de arte pegan la misma sinopsis en varias lenguas separadas por una raya («…pintora. " --- Berthe Morisot
+# war die erste…»): 14 libros el 26/12, con el alemán y el inglés a la vista en la ficha.
+SEPARADOR_DE_LENGUAS = re.compile(r'\s(?:-{3,}|\*{3,}|_{3,})\s')
+
+
 def cola_traducida(texto):
-    """Posición donde empieza la cabecera de la traducción en el texto; None si no la tiene."""
+    """Posición donde empieza la traducción pegada detrás del texto (con su cabecera o tras una raya); None si no la hay."""
     if not isinstance(texto, str):
         return None
     cabecera = TRANSLATION_INLINE.search(texto)
-    return cabecera.start() if cabecera else None
+    if cabecera:
+        return cabecera.start()
+    rayas = list(SEPARADOR_DE_LENGUAS.finditer(texto))
+    for raya, fin in zip(rayas, [r.start() for r in rayas[1:]] + [len(texto)]):
+        if idioma_de(texto[raya.end():fin]) and not idioma_de(texto[:raya.start()]):
+            return raya.start()
+    return None
 
 
 def detecta_sinopsis_idioma(book):
     """Motivo si alguna sinopsis del libro está en otro idioma o lleva detrás su traducción; None si cumple."""
     for campo in CAMPOS:
         if cola_traducida(book.get(campo)) is not None:
-            return f'{campo} con la traducción inglesa detrás'
+            return f'{campo} con una traducción detrás'
     for campo in CAMPOS:
         idioma = idioma_de(book.get(campo))
         if idioma:
@@ -195,6 +206,29 @@ def titulo_en_castellano(titulo, lengua):
     palabras = set(PALABRAS.findall(re.sub(r'\([^)]*\)', ' ', titulo or '').casefold()))
     otras = VACIAS.get(lengua, frozenset())
     return bool(palabras & (set(VACIAS['es']) - set(otras))) and not palabras & (set(otras) - set(VACIAS['es']))
+
+
+# (editorial, lengua de Amazon) cuyos libros llevan el texto en castellano aunque el título no lo diga (26/12/2026):
+# Könemann, título en inglés y edición castellana (6 de 7 mirados en todostuslibros); Ultramarinos, poesía bilingüe
+# catalán-castellano; La Fábrica, «Forcano. A pie de calle» (castellano en todostuslibros).
+EDITORIALES_CON_CASTELLANO = {('konemann', 'de'), ('ultramarinoseditorial', 'ca'), ('lafabricaeditorial', 'ca')}
+PARTES_DE_TITULO = re.compile(r'\s[/·-]\s|:\s')
+
+
+def contradice_castellano(book, lengua):
+    """True si la propia ficha desmiente que la edición esté solo en `lengua`, la que dice Amazon (que solo da una).
+
+    26/12/2026: con el dato de Amazon a secas, la carga iba a retirar 17 libros de arte de Könemann, y ya había retirado
+    «Steve McQueen. 66-76-26» y la obra de Mozart editada y traducida por Hiperión. Lo desmienten: el título en
+    castellano, entero o en una de sus partes («El cor no en té mai prou · El corazón no tiene nunca suficiente»); una
+    sinopsis castellana, salvo en las otras lenguas de España, cuyos libros la llevan a menudo; y la editorial."""
+    titulo = str(book.get('titulo') or '')
+    if any(titulo_en_castellano(parte, lengua) for parte in (titulo, *PARTES_DE_TITULO.split(titulo))):
+        return True
+    editorial = ''.join(c for c in unicodedata.normalize('NFKD', str(book.get('editorial') or '').casefold()) if c.isalpha())
+    if (editorial, lengua) in EDITORIALES_CON_CASTELLANO:
+        return True
+    return lengua not in ('ca', 'eu', 'gl') and texto_castellano(book) and not lengua_del_titulo(titulo, lengua)
 
 
 def marca_lengua(book):
