@@ -2620,6 +2620,7 @@ EDITION_BADGE = edicion_especial.TITULO_EDICION
 
 
 SPECIAL_EDITION = 'edicion-especial'
+EDITION_KINDS = {edicion_especial.ESPECIAL: 'edicion-solo-especial', **{t: 'edicion-' + k for k, t in edicion_especial.ETIQUETAS.items()}}
 
 
 def special_edition(b):
@@ -2628,9 +2629,11 @@ def special_edition(b):
 
 
 def edition_tokens(b):
-    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): edición especial.
+    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): el de todas y el de la suya,
+    la misma que dice su banda (David, 26/12: quien busca una edición coleccionista no tiene que ver las demás).
     Los autopublicados no tienen casilla (David, 23/12): no salen en la web (portada_provisional.en_la_web)."""
-    return [SPECIAL_EDITION] if special_edition(b) else []
+    label = edicion_especial.etiqueta(b)
+    return [SPECIAL_EDITION, EDITION_KINDS[label]] if label else []
 
 
 KINDLE_UNLIMITED = 'kindle-unlimited'
@@ -3783,7 +3786,7 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
-        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Todas las ediciones especiales'), *((v, t) for t, v in EDITION_KINDS.items())], counts=counts)
     if (counts or {}).get(('saga', DE_SAGA), 0):
         facets += facet_group('saga', 'Sagas', [(DE_SAGA, 'Libros de una saga, en orden')], counts=counts)
     if counts is None or counts.get(('suscripcion', KINDLE_UNLIMITED), 0):
@@ -4110,6 +4113,38 @@ def catalogue_index_rows(data, ctx):
     return rows
 
 
+CATALOGUE_CARDS_DIR = 'recomendaciones/tarjetas'
+CATALOGUE_CARDS_SIZE = 12
+_CARD_START = '<li class="catalogue-card" data-catalogue-book'
+
+
+def catalogue_card_files(ctx, hubs):
+    """Tarjetas en ficheros de CATALOGUE_CARDS_SIZE, juntas por categoría (tipo, género y grupo de su primera ruta).
+
+    Al filtrar, el JS sacaba cada tarjeta de su página estática: los 48 de «Acción y aventura» están en 27 páginas (1 MB,
+    8 s con móvil lento, 26/12). Aquí caben en unos pocos ficheros de ~8 KB. El número de fichero no se publica: el JS
+    lo calcula con el índice (`shards`), así que la cuenta de las dos partes tiene que ser la misma."""
+    routes = (amazon_routes() or {}).get('routes') or []
+    cards = {}
+    for page in hubs:
+        start = page.index('<ul class="catalogue-grid">')
+        end = page.rindex('</ul>', start, page.index('data-catalogue-static-pagination', start)) if 'data-catalogue-static-pagination' in page[start:] else page.index('</section>', start)
+        for piece in page[start:end].split(_CARD_START)[1:]:
+            attrs, inner = piece.split('>', 1)
+            cards[html.unescape(re.search(r' data-book-id="([^"]*)"', attrs)[1])] = inner[:inner.rindex('</li>')]
+    groups, files, total = {}, {}, 0
+    for b in ctx['books']:
+        own = book_routes(b)
+        parts = routes[own[0]].split('|') if own else ['', '', '', '']
+        group = groups.setdefault((parts[0], parts[1], parts[3]), [0, 0])
+        if group[0] % CATALOGUE_CARDS_SIZE == 0:
+            group[1], total = total, total + 1
+        group[0] += 1
+        files.setdefault(group[1], {})[b['id']] = cards[b['id']]
+    return {f'{CATALOGUE_CARDS_DIR}/{n}.json': json.dumps({'version': ctx['version'], 'tarjetas': own}, ensure_ascii=False, separators=(',', ':')) + '\n'
+            for n, own in files.items()}
+
+
 def catalogue_index_files(data, ctx):
     """Los ficheros del índice, con las filas en el mismo orden: el de filtrar entero, sus dos mitades (vista y resto) y el
     de buscar (CATALOGUE_TEXT_COLS). La vista dice qué columnas faltan (`rest`) para que el JS sepa qué esperar."""
@@ -4305,7 +4340,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     if ctx['discounts']:
         mode += ' data-catalogue-discounts'
     routes_attr = esc(format_routes())
-    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
+    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-tarjetas="{CATALOGUE_CARDS_SIZE}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
     if books:
@@ -7661,7 +7696,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
-    outputs = {'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx)}
+    outputs = {'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs)}
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')
@@ -7825,6 +7860,11 @@ def _construir_y_comparar(args, root):
             if not args.check:
                 target.parent.mkdir(parents=True, exist_ok=True)
                 (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
+    # Un trozo de tarjetas de más no es una página retirada: sobra porque hoy hay menos trozos, y se borra sin más.
+    if not args.check:
+        for target in (root / CATALOGUE_CARDS_DIR).glob('*.json'):
+            if target.relative_to(root).as_posix() not in outputs:
+                target.unlink()
     comparar.marca(f'{len(outputs)} archivos')
     comparar.cierra()
     require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))

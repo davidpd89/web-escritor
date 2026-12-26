@@ -14,6 +14,7 @@ import assert from 'node:assert/strict';
 import {fillSearch, setOrden} from './lib/catalogue-panel.mjs';
 import {fichasDelIndice} from './lib/catalogo-indice.mjs';
 import {reglas} from './lib/reglas-catalogo.mjs';
+import {listaCambiada} from './lib/catalogo-listo.mjs';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const browser = await chromium.launch({headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? {executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH} : {})});
@@ -31,7 +32,7 @@ const extract = cards => cards.map(card => ({
   d: {...card.dataset}, id: card.dataset.bookId, hasDates: card.dataset.dates !== undefined,
   dates: card.dataset.dates === undefined ? [card.dataset.published || ''] : card.dataset.dates.split(/\s+/).filter(Boolean),
   published: card.dataset.published || '', month: card.dataset.publishedMonth || '', year: card.dataset.year || ''}));
-const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract);
+const visible = async page => (await listaCambiada(page), page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract));
 // Todo el catálogo sale del índice: en el DOM solo está la página visible (#2383).
 const allCards = async page => extract(await fichasDelIndice(page));
 // Vista efectiva: la del select oculto (vacío = publicados, o todos si hay búsqueda).

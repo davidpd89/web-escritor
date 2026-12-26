@@ -64,6 +64,8 @@ MAX_REGLAS_DINAMICAS = 100   # ídem, con comodín o marcador (`*`, `:slug`)
 # - El JS que se pide con `?v=huella` y no importa a otros, igual que los estilos (JS_CON_VERSION, 26/12: cada página
 #   preguntaba por una decena). Los módulos NO entran: se importan sin versión y mezclar uno nuevo con otro guardado los rompe.
 # - Imágenes: un día. La portada que cambia trae otro nombre (`-v<huella>`).
+# - Las tarjetas del catálogo por género (/recomendaciones/tarjetas/N.json) también se piden con la versión del catálogo, y
+#   el JS comprueba la de dentro: una guardada de otro despliegue se descarta y la tarjeta sale de su página.
 # - `Speculation-Rules`: el navegador pide la página de un enlace al ir a tocarlo (Chrome y Edge; los demás lo ignoran).
 #   Por cabecera vale para todo el sitio sin tocar el HTML ni la CSP. Servir assets no gasta cupo.
 # - `/*` va la última y una sola vez: `repartir` le añade noindex, y un segundo bloque `/*` borra el primero (wrangler dev, 25/12).
@@ -86,6 +88,9 @@ CABECERAS_SITIO = ''.join(f'''
 
 /assets/fonts/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/recomendaciones/tarjetas/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /*.txt
   Content-Type: text/plain; charset=utf-8

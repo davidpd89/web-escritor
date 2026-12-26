@@ -5,6 +5,7 @@ import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {enteroEs} from './lib/numero-es.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+import {listaCambiada} from './lib/catalogo-listo.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
@@ -14,6 +15,7 @@ const results = [];
 const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Madrid'}).format(new Date());  // el «hoy» de la página
 
 async function visible(page) {
+  await listaCambiada(page);
   return page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', cards => cards.map(card => ({
     id: card.dataset.bookId, published: card.dataset.published || card.dataset.publishedMonth || card.dataset.year || ''})));
 }
@@ -34,7 +36,10 @@ try {
     await page.evaluate(() => { location.hash = 'estado=proximos'; });
     await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '1'
       // El paginador provisional ya dice «1» mientras se prepara la búsqueda: manda el recuento.
-      && /^\s*\d/.test(document.querySelector('[data-catalogue-count]')?.innerText || ''), null, {timeout: 60000});
+      && /^\s*\d/.test(document.querySelector('[data-catalogue-count]')?.innerText || '')
+      // La lista anterior se queda atenuada hasta que la nueva está lista: se mide hasta que se ve la nueva.
+      && document.querySelector('[data-reading-catalogue]').dataset.catalogueReady
+      && !document.querySelector('[data-reading-catalogue]').dataset.cataloguePainting, null, {timeout: 60000});
     const elapsed = Date.now() - started;
     const first = await visible(page);
     const label = await countText(page);

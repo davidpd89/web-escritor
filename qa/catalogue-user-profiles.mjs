@@ -11,7 +11,7 @@
 // --dispositivo parte cada sección en sus dos mitades (mismas comprobaciones) para repartirlas en jobs distintos, y
 // cada cabecera lleva los segundos transcurridos y cada espera del catálogo que vence se anota, para ver dónde se va.
 import { chromium } from 'playwright';
-import { catalogoListo, casillaAplicada } from './lib/catalogo-listo.mjs';
+import { catalogoListo, casillaAplicada, despertarCatalogo } from './lib/catalogo-listo.mjs';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const CHANNEL = process.env.QA_BROWSER_CHANNEL || undefined;
 const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
@@ -34,7 +34,7 @@ async function open(mobile, url, { listo = true } = {}) {
   await page.goto(ORIGIN + url, { waitUntil: 'load' });
   await page.waitForTimeout(1200);
   // st0 de «estable» se lee antes de `ready` a propósito (HTML estático frente a vista cargada): ahí no se espera.
-  if (listo) await ready(page);
+  if (listo) await despertarCatalogo(page);
   return { browser, page };
 }
 const tap = async (page, loc) => {
@@ -116,8 +116,9 @@ for (const mobile of [false, true]) {
     const st1 = await snap(page); await ready(page); const st2 = await snap(page);
     console.log(`\n${tagv} ${p}  estático ${st0.count} · cargado ${st2.count}`);
     ok(st0.count === st2.count, 'recuento igual antes y después de cargar', `${st0.count} → ${st2.count}`);
-    ok(st0.genero.join() === st2.genero.join(), 'lista de géneros no cambia al cargar', st0.genero.slice(0, 4).join(' ') + ' → ' + st2.genero.slice(0, 4).join(' '));
-    ok(st0.grupo.join() === st2.grupo.join(), 'tipo de libro no cambia al cargar');
+    // Las casillas de tipo y género nacen con el primer toque: lo que se ve al abrir el grupo es lo que queda al cargar.
+    ok(st1.genero.length > 0 && st1.genero.join() === st2.genero.join(), 'lista de géneros no cambia al cargar', st1.genero.slice(0, 4).join(' ') + ' → ' + st2.genero.slice(0, 4).join(' '));
+    ok(st1.grupo.length > 0 && st1.grupo.join() === st2.grupo.join(), 'tipo de libro no cambia al cargar');
     ok(st0.formato.join() === st2.formato.join(), 'formato no cambia al cargar', st0.formato.join(' ') + ' → ' + st2.formato.join(' '));
     ok(st0.ids === st2.ids, 'las primeras tarjetas no cambian al cargar');
     ok(!st2.enabledZero.length, 'ninguna casilla activa con (0)', st2.enabledZero.join(' '));
