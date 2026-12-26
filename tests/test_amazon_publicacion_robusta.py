@@ -19,6 +19,8 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+# El estado local de verdad (AppData) no se toca desde una prueba.
+os.environ['AUTOREPAIR_ESTADO_DIR'] = tempfile.mkdtemp(prefix='amazon-publicacion-test-')
 import estado_local  # noqa: E402
 from cerrojo_build_pesado import pid_vivo  # noqa: E402
 
