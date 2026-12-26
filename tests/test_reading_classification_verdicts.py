@@ -210,7 +210,7 @@ class Parada(unittest.TestCase):
 class Carril(unittest.TestCase):
     """26/12/2026: la clasificación corre en el carril de ChatGPT (Edge 9240, su conductor) por franjas de minutos."""
 
-    def correr(self, responder, minutos=0, estado=None, n=90, reloj=None):
+    def correr(self, responder, minutos=0, estado=None, n=90, reloj=None, en_main=None):
         import argparse
         from unittest.mock import patch
         data = catalogo(*[libro(f'isbn-{k:03d}') for k in range(n)], rels=[(f'isbn-{k:03d}', 'fantasia') for k in range(n)])
@@ -222,7 +222,8 @@ class Carril(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp, \
                 patch.object(va, 'ESTADO', Path(tmp) / 'estado.json'), patch.object(va, 'METRICAS', Path(tmp) / 'm.jsonl'), \
-                patch.object(va, 'catalogo_main', return_value=data), patch.object(va, 'veredictos_main', return_value={}), \
+                patch.object(va, 'catalogo_main', return_value=data), \
+                patch.object(va, 'veredictos_main', return_value=en_main or {}), \
                 patch.object(va, 'edge_vivo', side_effect=AssertionError('en el carril no se abre ningún Edge')), \
                 patch.object(va, 'preguntar', side_effect=AssertionError('en el carril no se usa gpt-consulta')), \
                 patch.object(va, 'preguntar_carril', side_effect=falso), \
@@ -242,6 +243,12 @@ class Carril(unittest.TestCase):
         rc, llamadas, estado = self.correr(self.todos_fantasia)
         self.assertEqual((rc, len(llamadas)), (0, 3))
         self.assertTrue(all(e['aceptado']['m'] == 'r2' for e in estado.values()))
+
+    def test_no_relee_los_que_ya_tienen_veredicto_aunque_este_caducado(self):
+        en_main = {f'isbn-{k:03d}': {'gen': ['fantasia'], 'pub': 'a', 'h': 'vieja'} for k in range(60)}
+        rc, llamadas, estado = self.correr(self.todos_fantasia, en_main=en_main)
+        self.assertEqual((rc, len(llamadas)), (0, 1))  # 30 sin veredicto = un lote; los 60 caducados no gastan consultas
+        self.assertEqual(set(estado), {f'isbn-{k:03d}' for k in range(60, 90)})
 
     def test_no_empieza_lotes_pasada_la_franja(self):
         t = [0.0]

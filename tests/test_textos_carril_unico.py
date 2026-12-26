@@ -335,15 +335,24 @@ def test_clasificacion_una_franja_por_hora_que_sobrevive_al_reinicio_y_solo_si_c
     def lanzar(plazo):
         plazos.append(plazo)
         return 0
-    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: ahora[0])
+    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: ahora[0], memoria=lambda: None)
     assert c.paso(99999) == [('clasificar', 0)]
     assert plazos == [cu.CLASIF_PLAZO_S]
     ahora[0] += 600
     assert c.paso(99999) == []  # aún no ha pasado una hora
-    assert cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: ahora[0]).paso(99999) == []  # ni tras reiniciar
+    assert cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: ahora[0], memoria=lambda: None).paso(99999) == []  # ni tras reiniciar
     ahora[0] += 3600
-    assert cu.Clasificacion(tmp_path / 'x.json', lanzar=lanzar, reloj=lambda: ahora[0]).paso(cu.CLASIF_PLAZO_S - 1) == []
+    assert cu.Clasificacion(tmp_path / 'x.json', lanzar=lanzar, reloj=lambda: ahora[0], memoria=lambda: None).paso(cu.CLASIF_PLAZO_S - 1) == []
     assert cu.CLASIF_PLAZO_S > cu.CLASIF_MIN * 60  # el último lote de la franja cabe en el plazo
+
+
+def test_clasificacion_espera_a_tener_memoria_sin_gastar_la_franja(tmp_path):
+    libre, lanzadas = [cu.CLASIF_MEMORIA_MB - 1], []
+    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lambda plazo: lanzadas.append(plazo) or 0,
+                         reloj=lambda: 1000.0, memoria=lambda: libre[0])
+    assert c.paso(99999) == [] and not lanzadas
+    libre[0] = cu.CLASIF_MEMORIA_MB
+    assert c.paso(99999) == [('clasificar', 0)]
 
 
 @pytest.mark.parametrize('falla', ['excepcion', 'codigo', 'sin_cupo'])
@@ -364,7 +373,7 @@ def test_un_fallo_de_la_clasificacion_no_para_los_textos(tmp_path, monkeypatch, 
         if falla == 'excepcion':
             raise OSError('no arranca')
         return 1 if falla == 'codigo' else 76
-    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: reloj[0])
+    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: reloj[0], memoria=lambda: None)
     cu.servir(types.SimpleNamespace(hasta=3, out=tmp_path), ias=(cu.IAS[2],), turno=turno, reloj=lambda: reloj[0],
               dormir=lambda s: None, clasificacion=c)
     assert visto == ['clasificacion', 'chatgpt'] * 3  # cada hora su turno de fichas, aunque la franja caiga
@@ -387,7 +396,7 @@ def test_la_franja_y_las_fichas_nunca_a_la_vez(tmp_path, monkeypatch):
         solapes.append(list(abierto))
         return 0
     cu.servir(types.SimpleNamespace(hasta=3, out=tmp_path), ias=(cu.IAS[2],), turno=turno, reloj=lambda: reloj[0],
-              dormir=lambda s: None, clasificacion=cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: reloj[0]))
+              dormir=lambda s: None, clasificacion=cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: reloj[0], memoria=lambda: None))
     assert solapes and all(s == [] for s in solapes)
 
 

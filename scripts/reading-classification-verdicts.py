@@ -457,6 +457,8 @@ def _run(args) -> int:
     estado = read_json(ESTADO, {})
     en_main = veredictos_main()
     cola = pendientes(data, {**en_main, **aceptados(estado)}, estado)
+    if carril:  # solo los que no tienen ninguno: releer los 14.943 caducados daba lo mismo en el 85 % de los casos
+        cola = [i for i in cola if i not in en_main]
     cola = prioridad(cola, libros, date.today(), en_main)
     if args.max_libros:
         cola = cola[:args.max_libros]

@@ -62,6 +62,7 @@ RESENAS_PUBLICAR = 20  # una PR al día desde esta hora: antes que la de las fic
 # (~120 veredictos) a cambio de ~45 fichas de ChatGPT por hora (de ~150-200/h); las otras tres IA no se tocan.
 CLASIF_CADA_S = 3600
 CLASIF_MIN = 15
+CLASIF_MEMORIA_MB = 1800  # la franja carga el catálogo entero (~850 MB) y los demás carriles necesitan sus 900
 CLASIF_PLAZO_S = (CLASIF_MIN + 15) * 60  # la franja no empieza lotes pasado CLASIF_MIN; el último acaba en 10 min como mucho
 
 
@@ -327,8 +328,8 @@ class Clasificacion:
     estado sigue en .local/clasificacion-veredictos/ y lo publica la publicación de las 21 h como antes. Un fallo aquí
     nunca para las fichas: lo recoge servir() y el turno siguiente es de fichas."""
 
-    def __init__(self, ruta, lanzar=lanzar_clasificacion, reloj=time.time):
-        self.ruta, self.lanzar, self.reloj = Path(ruta), lanzar, reloj
+    def __init__(self, ruta, lanzar=lanzar_clasificacion, reloj=time.time, memoria=memoria_libre_mb):
+        self.ruta, self.lanzar, self.reloj, self.memoria = Path(ruta), lanzar, reloj, memoria
         try:
             self.ultima = json.loads(self.ruta.read_text(encoding='utf-8')).get('ultima')
         except (OSError, ValueError, AttributeError):
@@ -339,6 +340,8 @@ class Clasificacion:
         ahora = self.reloj()
         if (self.ultima is not None and ahora - self.ultima < CLASIF_CADA_S) or quedan < CLASIF_PLAZO_S:
             return []
+        if (libre := self.memoria()) is not None and libre < CLASIF_MEMORIA_MB:
+            return []  # sin gastar la franja: se vuelve a mirar tras el turno siguiente
         self.ultima = ahora  # antes de lanzar: una franja que cae no se repite en bucle tras cada turno
         atomic_json(self.ruta, {'ultima': self.ultima})
         return [('clasificar', self.lanzar(CLASIF_PLAZO_S))]
