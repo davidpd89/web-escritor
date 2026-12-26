@@ -56,6 +56,7 @@ class PlanoTest(unittest.TestCase):
 
 
 class LigeroTest(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('node') and amazon_plano.carpeta_modulos(), 'sin node o cheerio')
     def test_da_el_mismo_bloque_que_la_peticion_normal_y_reabre_tras_un_fallo(self):
         import amazon_edge
         lector = amazon_edge.LectorLigero()
