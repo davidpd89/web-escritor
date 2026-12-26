@@ -70,7 +70,25 @@ jobs:
             exit 1
           fi
 
+      # 26/12: `git checkout` se quedaba colgado al pedir los ficheros que faltan (runs 51961497412, 51969031717 y
+      # 51979858288); el reintento de actions/checkout solo cubre la primera descarga. Límite y segundo intento.
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          # El commit de fusión y su primer padre: el diff de la PR sin descargar la historia (toca_catalogo.py).
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -169,6 +187,21 @@ jobs:
     timeout-minutes: 130
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -226,6 +259,21 @@ jobs:
     timeout-minutes: 130
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -281,6 +329,21 @@ jobs:
     timeout-minutes: 130
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -339,6 +402,21 @@ jobs:
     timeout-minutes: 190
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -475,6 +553,21 @@ jobs:
     timeout-minutes: 60
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -534,6 +627,21 @@ jobs:
       checks: read
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -609,6 +717,21 @@ jobs:
       contents: read
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -662,6 +785,20 @@ jobs:
         run: test "$TOCADOS" = success || test "$TOCADOS" = skipped
 
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -742,6 +879,20 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
         uses: actions/checkout@v7
         with:
           filter: blob:none

@@ -57,7 +57,25 @@ jobs:
           - bash scripts/run-python-contracts.sh todos 2/2
           - bash scripts/run-node-contracts.sh
     steps:
-      - uses: actions/checkout@v7
+      # 26/12: `git checkout` se quedaba colgado al pedir los ficheros que faltan (runs 51961497412, 51969031717 y
+      # 51979858288); el reintento de actions/checkout solo cubre la primera descarga. Límite y segundo intento.
+      - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
+        uses: actions/checkout@v7
         with:
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -102,7 +120,19 @@ jobs:
       group: reintento-main-verde
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v7
+      - name: Checkout
+        id: descarga
+        timeout-minutes: 4
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+
+      - name: Checkout (segundo intento)
+        if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
+        timeout-minutes: 8
+        uses: actions/checkout@v7
         with:
           sparse-checkout: scripts
           filter: blob:none
