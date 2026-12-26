@@ -148,6 +148,43 @@ if __name__ == '__main__':
     unittest.main()
 
 
+class SoloDatosTest(_RepoGit):
+    """26/12: dos publicaciones seguidas chocaban en el mapa del sitio y cada una construía la web entera 25 min."""
+    MAPA, REGISTRO = 'mapa-del-sitio/index.html', 'data/content-registry.json'
+
+    def preparar(self, rama, extra=None):
+        self.write(self.MAPA, 'base'); self.write(self.REGISTRO, '{}'); self.write('data/reading-texts/a.json', '{}')
+        self.commit('datos')
+        self.git('switch', '-qc', rama)
+        self.write('data/reading-texts/a.json', '{"n": 1}'); self.write('assets/reading-covers/isbn-9788400000000.webp', 'x')
+        self.write(self.MAPA, 'rama')
+        if extra:
+            self.write(extra, 'rama')
+        self.commit('publicación')
+        self.git('switch', '-q', 'main'); self.write(self.MAPA, 'main'); self.commit('otra publicación')
+        self.git('switch', '-q', rama)
+
+    def correr(self):
+        with patch.object(rr, 'regenerar') as regenerar, patch.object(rr.materializar, 'versionado', return_value=False), \
+             patch.object(rr.sys, 'argv', ['rebase-regenerando', '--sin-fetch', '--onto', 'main']):
+            self.assertEqual(rr.main(), 0)
+        self.assertEqual(self.git('status', '--porcelain'), '')
+        return regenerar.called
+
+    def test_la_rama_del_bot_se_une_a_main_sin_construir_y_no_lleva_el_mapa(self):
+        self.preparar('automation/reading-catalogue-textos-2026-12-26-084829')
+        self.assertFalse(self.correr())
+        self.assertEqual(self.git('diff', '--name-only', 'main', 'HEAD').split(),
+                         ['assets/reading-covers/isbn-9788400000000.webp', 'data/reading-texts/a.json'])
+
+    def test_con_codigo_o_en_la_rama_de_una_persona_se_construye(self):
+        for rama, extra in (('automation/reading-catalogue-x', 'scripts/build-x.py'), ('fix/datos', None)):
+            with self.subTest(rama=rama):
+                self.preparar(rama, extra)
+                self.assertTrue(self.correr())
+                self.git('switch', '-q', 'main')
+
+
 class SoloVersionesTest(_RepoGit):
     """06/12 (#1844): subir ?v= en miles de páginas chocaba con el atlas que main reescribe; no es conflicto real.
 

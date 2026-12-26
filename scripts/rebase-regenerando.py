@@ -484,6 +484,28 @@ POSTERIORES = (
 )
 
 
+# Lo que publican los bots de textos y de Amazon: datos de lectura y sus portadas.
+DATOS_DE_LECTURA = re.compile(r'data/reading-[^/]+(?:/.*)?|assets/reading-(?:covers|audio)/.+|assets/reading-market\.json')
+RAMA_DE_DATOS = 'automation/reading-catalogue-'
+
+
+def solo_datos(onto: str) -> bool:
+    """La rama del bot solo trae datos de lectura y lo generado no está en git: construir la web no aporta nada.
+
+    26/12 (#3186, #3188): regenerar tardaba 18-25 min y del resultado solo se subían el registro de contenido y el mapa
+    del sitio, que la CI y el despliegue vuelven a construir. Y al ir en cada PR, dos publicaciones seguidas chocaban
+    siempre en esa línea del mapa y la segunda tenía que regenerarse otra vez."""
+    if not rama_actual().startswith(RAMA_DE_DATOS) or materializar.versionado(ROOT):
+        return False
+    rutas = [r for r in git('diff', '--name-only', '-z', onto, 'HEAD').stdout.split('\0') if r]
+    return all(DATOS_DE_LECTURA.fullmatch(r) or r in materializar.REGENERADOS_VERSIONADOS for r in rutas)
+
+
+def dejar_como_en_main(onto: str) -> None:
+    """Los versionados que rehace la construcción, con el contenido de main: así no chocan con la siguiente PR."""
+    git_paths(['restore', f'--source={onto}', '--staged', '--worktree'], list(materializar.REGENERADOS_VERSIONADOS))
+
+
 def regenerar() -> None:
     # Páginas escritas a mano que ningún builder reescribe y que una subida de versión desde worktree ligero
     # dejó en el ?v= anterior (#1859): se llevan a la versión declarada antes de construir, porque Pagefind
@@ -537,8 +559,12 @@ def main() -> int:
     integrar(a.onto,frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
     if a.rederivar_catalogo:
         print('Catálogo rederivado' if rederivar_catalogo() else 'Catálogo ya derivado')
-    print('Regenerando artefactos')
-    regenerar()
+    if solo_datos(a.onto):
+        print('Solo datos de lectura: la CI y el despliegue construyen la web; aquí no se regenera')
+        dejar_como_en_main(a.onto)
+    else:
+        print('Regenerando artefactos')
+        regenerar()
     cambios, sueltos = clasificar(git_estado.entradas(ROOT))
     fuera = [p for p in cambios if not generado(p) and not p.startswith(('data/', 'assets/'))]
     if fuera:
