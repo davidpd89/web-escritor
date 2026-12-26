@@ -43,8 +43,9 @@ MUY_LEIDO = 50
 ATRAS = 7               # días hacia atrás que se leen antes que el fondo
 TANDA = 16              # fichas por petición con el lector ligero
 # Libros leídos que esperan a la carga: con estos no se abre más fondo, y no se suben más. Son unos 4 KB cada uno y la
-# rama pública los guarda en un solo fichero; una noche publica entre 1.000 y 3.000.
-LISTOS_MAX = 3000
+# rama pública los guarda en un solo fichero (6.000 son unos 25 MB; GitHub rechaza los de 100). Hasta el 26/12 eran 3.000:
+# el lector se paraba con 32.000 libros en cola porque la carga aún no se había llevado los leídos.
+LISTOS_MAX = 6000
 # Días que espera un leído a la carga. Después no ocupa sitio de otro y su ficha se vuelve a leer: a las preventas les
 # falta la encuadernación o llevan una categoría provisional («Libros de texto»). 26/12: 52 de 207 rechazados, por eso.
 CADUCA_LISTO = 7
@@ -148,7 +149,8 @@ def faltan(fondo, en_web, hoy, atras=ATRAS):
 
 
 def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
-    """[(isbn, fila)] sin publicar, en su orden de lectura: `faltan` y, detrás, el fondo de `autores` (`del_fondo`)."""
+    """[(isbn, fila)] sin publicar, en su orden de lectura: `faltan` y, detrás, el fondo (`del_fondo`): los MUY_LEIDO
+    y luego autor por autor."""
     desde = (hoy - timedelta(days=atras)).isoformat()
     cerca, viejos = [], []
     for isbn in fondo:  # una sola vuelta: son más de 800.000 filas guardadas como texto
@@ -175,6 +177,8 @@ def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
         return (dias // 7 if tramo < 2 else 9999, -leidos[autor], autor)
     viejos.sort(key=lambda x: str(x[2].get('fecha') or ''), reverse=True)  # dentro de cada autor, lo último primero
     viejos.sort(key=lambda x: turno(x[0]))
+    # Lo primero, los más leídos de todo el fondo (David, 26/12): son los que la gente busca. Detrás, autor por autor.
+    viejos.sort(key=lambda x: -opiniones(x[2]) if opiniones(x[2]) >= MUY_LEIDO else 0)
     return sorted(cerca, key=lambda x: orden(*x, hoy)) + [(i, f) for _, i, f in viejos]
 
 

@@ -262,8 +262,8 @@
     "enabled": true,
     "altas_de_fichas": true,
     "peticiones": 600,
-    "altas": 1000,
-    "notes": "Fuente de altas nocturnas: scripts/catalogo_amazon.py (semillas ISBN del sitemap de todostuslibros y novedades por sello en Creators API). Estado entre noches en la rama catalogo-estado (scripts/catalogo_estado.py), guardado solo tras poner los libros a salvo en una rama de datos. altas acota cada PR (1000: aplicar cuesta ~0,7 s por libro y el resto de la tanda, build, QA y precios, es fijo; con 200 la noche se iba en tandas casi vacías); la cadena nocturna lanza otro lote mientras entren libros. Sustituye a la ingesta editorial y al radar.",
+    "altas": 6000,
+    "notes": "Fuente de altas nocturnas: scripts/catalogo_amazon.py (semillas ISBN del sitemap de todostuslibros y novedades por sello en Creators API). Estado entre noches en la rama catalogo-estado (scripts/catalogo_estado.py), guardado solo tras poner los libros a salvo en una rama de datos. altas acota cada PR (6000 = todo lo que el lector deja listo, LISTOS_MAX: aplicar cuesta ~0,7 s por libro y el resto de la tanda, build, QA y PR, es fijo; con 1000 la noche se iba en repetir lo fijo); la cadena nocturna lanza otro lote mientras entren libros. Sustituye a la ingesta editorial y al radar.",
     "semillas_fechas": {
       "peticiones": 1500,
       "adelante": 183,

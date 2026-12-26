@@ -67,8 +67,11 @@ class Cola(unittest.TestCase):
         self.assertEqual(orden, ['10', '03', '04', '02', '01'])
         # Dos autores de la misma semana: antes el más leído, con todos sus libros seguidos.
         parejos = {'anaruiz': (1, 9), 'leomar': (1, 8)}
-        fondo['9788400000002']['opiniones'] = 50
+        fondo['9788400000002']['opiniones'] = 49
         self.assertEqual([i[-2:] for i, _ in fc.cola_de(fondo, set(), hoy, parejos)], ['10', '04', '02', '03'])
+        # Un muy leído va delante de todos los autores, y solo él (David, 26/12: primero los más vendidos).
+        fondo['9788400000003']['opiniones'] = 50
+        self.assertEqual([i[-2:] for i, _ in fc.cola_de(fondo, set(), hoy, parejos)], ['10', '03', '04', '02'])
 
     def test_del_fondo_tambien_los_muy_leidos_de_autores_que_no_estan(self):
         def libro(autor, op, fecha='2016-09-06'):
@@ -77,8 +80,8 @@ class Cola(unittest.TestCase):
                  '9788400000003': libro('Ana Ruiz', 3), '9788400000004': libro('Marcos Chicot', 11200, None),
                  '9788400000005': libro('Eva Poco', 2, None), '9788400000006': libro('Leo Mar', 400)}
         autores = {fc.author_key('Ana Ruiz'): (1, 3), fc.author_key('Leo Mar'): (3, 900)}
-        # Primero quien publica pronto; después todos por lo leídos que son, estén o no en la web.
-        self.assertEqual([i[-1] for i, _ in fc.cola_de(fondo, set(), date(2026, 12, 26), autores)], ['3', '2', '4', '6'])
+        # Primero todos los muy leídos, estén o no sus autores en la web; después, autor por autor.
+        self.assertEqual([i[-1] for i, _ in fc.cola_de(fondo, set(), date(2026, 12, 26), autores)], ['2', '4', '6', '3'])
         self.assertEqual(fc.cola_de(fondo, set(), date(2026, 12, 26), {}), [])  # con bastantes leídos no se abre fondo
 
     def test_solo_lo_que_sale_en_seis_meses(self):
