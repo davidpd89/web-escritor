@@ -255,6 +255,7 @@ NON_READING_TITLE = (
     (r'\bpara colorear\b|\blibro de colorear\b|^colorea\b|\bpinta y pega\b', 'para colorear'),
     (r'\bpegatinas\b|\bstickers?\b', 'pegatinas'),
     (r'\bcalendario de adviento\b', 'calendario de Adviento'),
+    (r'\b\w*kalender\b', 'calendario'),  # 26/12: 352 en los listados («Terra Kalender 2028»), ninguno en español
     (r'\bagenda (?:anual|semanal|escolar|perpetua|\d{4})\b', 'agenda'),
     (r'(?:^|: )libretas?\b|\blibretas artisticas\b', 'libreta'),
     (r'\bcuadernos? (?:creativos?|de actividades|de pasatiempos|de invierno|de verano|de vacaciones|del detective'

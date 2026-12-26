@@ -8,7 +8,9 @@ from __future__ import annotations
 from calendar import monthrange
 from datetime import date, timedelta
 
-LEJOS = 365  # días: más allá, la fecha de Amazon suele ser de relleno (2030-01-01, 2078-12-31, 2079-01-02)
+# David, 26/12: solo se publica lo que sale en los próximos 6 meses. Más allá no interesa y la fecha de Amazon suele
+# ser de relleno (2030-01-01, 2078-12-31, 2079-01-02).
+LEJOS = 183
 
 
 def periodo(fecha):
@@ -45,7 +47,7 @@ def cercania(fecha, hoy):
 
 
 def lejana(fecha, hoy):
-    """¿Sale a más de LEJOS días? No se da por próxima aparición: entra cuando se acerque o Amazon la corrija."""
+    """¿Sale a más de LEJOS días? No entra hasta que se acerque o Amazon la corrija."""
     tramo = periodo(fecha)
     return bool(tramo) and tramo[0] > hoy + timedelta(days=LEJOS)
 

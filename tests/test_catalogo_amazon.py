@@ -129,10 +129,10 @@ class ToRecord(unittest.TestCase):
         entry = {'item': item(nodes=nodes)}
         info = entry['item']['itemInfo']
         del info['contentInfo']['publicationDate']
-        info['productInfo'] = {'releaseDate': {'displayValue': '2027-08-31T00:00:01Z'}}
+        info['productInfo'] = {'releaseDate': {'displayValue': '2027-03-31T00:00:01Z'}}
         record = ca.to_record(entry, '2026-11-06')
         self.assertEqual(record['materias'], ['Romance', 'Novela juvenil'])
-        self.assertEqual(record['fecha_publicacion_edicion'], '2027-08-31')
+        self.assertEqual(record['fecha_publicacion_edicion'], '2027-03-31')
 
     def test_all_caps_title_and_author_get_spanish_casing(self):
         proper = ca.proper_words({'libros': [{'titulo': 'Poemas del amor oscuro', 'autores': ['Federico García Lorca']},
@@ -522,11 +522,11 @@ class Sellos(unittest.TestCase):
 
 
 class Priorizar(unittest.TestCase):
-    def test_una_fecha_de_relleno_no_se_publica(self):
-        for relleno in ('2079-01-02', '2030-01-01'):
-            with self.assertRaisesRegex(ca.Rejected, 'más de un año'):
+    def test_lo_que_sale_a_mas_de_seis_meses_no_se_publica(self):
+        for relleno in ('2079-01-02', '2027-05-09'):
+            with self.assertRaisesRegex(ca.Rejected, 'más de seis meses'):
                 ca.to_record({'item': item(date=relleno)}, '2026-11-06')
-        self.assertEqual(ca.to_record({'item': item(date='2027-11-06')}, '2026-11-06')['fecha_publicacion_edicion'], '2027-11-06')
+        self.assertEqual(ca.to_record({'item': item(date='2027-05-08')}, '2026-11-06')['fecha_publicacion_edicion'], '2027-05-08')
 
     def test_una_fecha_imposible_no_tumba_el_lote(self):
         """R4-02 GPT: 2026-11-31 tiene la forma AAAA-MM-DD y no existe; ordenar por cercanía lanzaba ValueError."""

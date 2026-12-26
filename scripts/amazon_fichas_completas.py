@@ -51,7 +51,7 @@ FONDO_DIAS = 60
 RELEER_SIN_EDITORIAL = 7  # una preventa la recibe más tarde; si nunca llega, suele ser autopublicado
 SIN_EDITORIAL = 'sin editorial'
 ENTRAN = ('leido', 'sin_portada')  # ya o en cuanto tengan cubierta
-REGLAS_V = 5            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
+REGLAS_V = 6            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
 # Lo que solo pinta el navegador: una lectura sin él no borra lo que ya se tenía.
 SOLO_NAVEGADOR = ('formatos', 'carruseles', 'videos')
 
