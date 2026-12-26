@@ -46,7 +46,7 @@ EXTRACTO = {
     'carruseles': [
         {'titulo': 'Los clientes que compraron este producto también compraron', 'asins': ['8466379541', '846637955X']},
         {'titulo': 'Los clientes que vieron este producto también vieron', 'asins': ['8419835730']},
-        {'titulo': 'Libros relacionados', 'asins': ['B0FNSSSTH4']},
+        {'titulo': 'Libros relacionados', 'nombre': 'mbv-carousel', 'asins': ['B0FNSSSTH4']},  # anuncio (Sponsored Brands)
         {'titulo': 'Más vendidos en esta categoría', 'asins': ['B0FGDJCKXS']},
         {'titulo': 'Productos patrocinados relacionados con este artículo', 'asins': ['B0SPONSOR1']},
         {'titulo': 'Un carrusel que Amazon estrena mañana', 'asins': ['B0NUEVO001']},
@@ -100,7 +100,7 @@ class PageFichaCompleta(unittest.TestCase):
         f = self.ficha
         self.assertEqual(f['tambien_compraron'], ['8466379541', '846637955X'])
         self.assertEqual(f['tambien_vieron'], ['8419835730'])
-        self.assertEqual(f['relacionados'], ['B0FNSSSTH4'])
+        self.assertNotIn('B0FNSSSTH4', str(f), 'la publicidad no dice nada del libro')
         self.assertEqual(f['mas_vendidos_en'], [{'categoria': 'Contemporánea', 'asins': ['B0FGDJCKXS']}])
         nuevos = f['campos_nuevos']
         self.assertTrue(any('Amazon estrena' in n for n in nuevos))
@@ -126,7 +126,7 @@ class ApplyFichaCompleta(unittest.TestCase):
         self.assertEqual(b['dimensiones_cm'], [12.6, 2.0, 18.9])
         self.assertEqual(b['peso_g'], 242)
         self.assertEqual(b['tambien_compraron'], ['otro-1', 'otro-2'])
-        self.assertEqual(b['tambien_vieron'], ['otro-3', 'otro-4'])
+        self.assertEqual(b['tambien_vieron'], ['otro-3'])
         self.assertEqual(b['saga_amazon'], {'nombre': 'La asistenta'})
         self.assertEqual(b['fecha_publicacion'], '2027-01-07')
         self.assertIn('tambien_compraron', puestos)

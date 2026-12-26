@@ -17,7 +17,7 @@ CAMPOS_LIBRO_FICHA = (
     'dimensiones_cm',       # [ancho, grosor, alto] de esta edición (solo si la ficha es la del mismo ISBN)
     'peso_g',               # gramos de esta edición (idem)
     'tambien_compraron',    # [id de libro del catálogo]: carrusel «Los clientes que compraron este producto también»
-    'tambien_vieron',       # [id de libro del catálogo]: «… vieron este producto también» y «Libros relacionados»
+    'tambien_vieron',       # [id de libro del catálogo]: «… vieron este producto también»
     'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro («Más datos de la edición»)
     'duracion_audiolibro_min',  # minutos de la ficha del audiolibro (idem)
     'otros_idiomas',        # [{idioma, asin}]: la misma obra traducida (selector «Idioma» de la ficha), sin el castellano

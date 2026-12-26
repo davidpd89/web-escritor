@@ -1753,7 +1753,6 @@ CAMPOS_FICHA={
     'del_autor':'registro: «Títulos populares de este autor»; los que no están en el catálogo son candidatos a alta',
     'tambien_compraron':'libro.tambien_compraron (ids del catálogo) → primeros de «También te puede interesar»',
     'tambien_vieron':'libro.tambien_vieron (ids del catálogo) → relleno de «También te puede interesar»',
-    'relacionados':'libro.tambien_vieron, tras los vistos («Libros relacionados» de Amazon)',
     'mas_vendidos_en':'registro: ASIN de la lista de más vendidos de la categoría; los que no están en el catálogo '
                       'son candidatos a alta (pendiente: semillas de la carga)',
     'disponibilidad_formatos':'libro.formatos_solo_terceros (apply_ficha): los formatos que solo venden otros vendedores no '
@@ -1775,13 +1774,15 @@ DETALLES_CONOCIDOS=(r'Editorial',r'Fecha de publicación',r'Edición',r'Idioma',
 PREVENTA=re.compile(r'saldrá a la venta|preventa|reserva',re.I)
 # Carruseles de la ficha: título → clave. Los personales (historial del navegador) y los patrocinados no dicen nada
 # del libro y se descartan; un título que no casa con ninguno sale en campos_nuevos.
-CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también|compran los clientes tras ver|han leído este libro también',re.I),'tambien_compraron'),
+CARRUSELES=((re.compile(r'compraron (este producto|este artículo|esto) también|compran los clientes tras ver|han leído este libro también',re.I),'tambien_compraron'),
             (re.compile(r'^Títulos populares de este autor',re.I),'del_autor'),
-            (re.compile(r'vieron este producto también',re.I),'tambien_vieron'),
-            (re.compile(r'^Libros relacionados',re.I),'relacionados'),
+            (re.compile(r'vieron (?:este producto|esto) también',re.I),'tambien_vieron'),
             (re.compile(r'^Más vendidos en (.+)$',re.I),'mas_vendidos_en'))
 CARRUSELES_DESCARTADOS=re.compile(r'historial|inspirad|patrocinad|relacionados con este|han visto productos que aparecen'
-                                  r'|recomendados para ti|tu navegaci|más artículos|marcas similares',re.I)
+                                  r'|recomendados para ti|tu navegaci|más artículos|marcas similares|^solo en audible',re.I)
+# «Libros relacionados» y «Marcas similares» son el mismo anuncio (Sponsored Brands): 154 cubiertas en 2.212 fichas, y un
+# autopublicado salía como «También lo vieron» en ~400 libros nuestros (26/12/2026). Se reconoce por el widget, no por el título.
+CARRUSEL_ANUNCIO=re.compile(r'^mbv-|sponsored|sp_detail',re.I)
 # Amazon junta los papeles de una persona: «Autor Ilustrador», «Autor Narrador», «Autor Dibujos Escritor».
 PAPEL_AUTOR=re.compile(r'^(autora?|autores|escritora?|creadora?)\b',re.I)
 # Sin ningún autor, el libro lo firma quien lo coordina («Redactor» es su traducción de «editor») o lo dibuja. 26/12/2026:
@@ -1920,7 +1921,7 @@ def ficha_carruseles(raw,crumbs):
     categoría) y los títulos que aún no tienen destino.'''
     out,nuevos={},[]
     for c in raw or []:
-        if not isinstance(c,dict) or not isinstance(c.get('titulo'),str):
+        if not isinstance(c,dict) or not isinstance(c.get('titulo'),str) or CARRUSEL_ANUNCIO.search(str(c.get('nombre') or '')):
             continue
         titulo=c['titulo'].strip()
         asins=[a for a in c.get('asins') or [] if isinstance(a,str) and re.fullmatch(r'[A-Z0-9]{10}',a)]
