@@ -323,7 +323,7 @@ RECORD_LEFT = re.compile(r'\beste registro\b(?! de)|\b(?:en|para) el registro\b(
 # Lo que no puede quedar: restos de marcado o claves internas que no se saben reescribir.
 INTERNAL_LEFT = re.compile(
     r'[-【】〖〗¦]|oaicite|contentReference|canonical_name|utm_source=chatgpt|```|\*\*(?=[^\s*])[^*\n]+\*\*|'
-    r'\bturn\d+(?:search|view|news|fetch|file)\d+|\b(?:formatos_disponibles|sinopsis_editorial|afines_catalogo|'
+    r'\bturn\d+(?:search|view|news|fetch|file)\d+|\b(?:formatos_disponibles|sinopsis_editorial|afines_catalogo|textos_afines|'
     r'numero_paginas|edad_recomendada|formato_edicion|fecha_publicacion|avisos_contenido|clasificacion_actual|'
     r'modulos_permitidos|para_quien|edad_y_sensibilidad|encaje_documentado|esta_edicion|temas_y_enfoque|'
     r'contenido_y_uso|como_se_utiliza|edad_y_formato|que_formato_elegir|lecturas_afines|genero_gpt|publico_gpt|'
