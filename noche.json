@@ -1,77 +1,17 @@
 {
- "dia": "2026-12-25",
+ "dia": "2026-12-26",
  "intentos": [
   {
-   "run": 51680446463,
+   "run": 51870081469,
    "intento": 1,
-   "sha": "97907506201e63d9e33a5909ce9ac3f6b6411120",
-   "motivo": "cadena",
-   "inicio": "2026-12-25T01:48:30Z",
-   "fin": "2026-12-25T03:13:19Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: contratos sin libro",
-   "codigo": "0f8b9d597aaa3a77f982bb4a70e24a5d71d9adc7"
-  },
-  {
-   "run": 51693133195,
-   "intento": 1,
-   "sha": "55072cbb0745e2b20789b278e93857c47e25a0f8",
+   "sha": "a856ebcc95df0dc089e1c3ddb30cc5599cd8e6b2",
    "motivo": "respaldo",
-   "inicio": "2026-12-25T03:13:59Z",
-   "fin": "2026-12-25T06:12:50Z",
-   "resultado": "publicado",
+   "inicio": "2026-12-26T00:23:38Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "4d503189e2f87efe665fb7f4761246e99573947d"
-  },
-  {
-   "run": 51759032633,
-   "intento": 1,
-   "sha": "270c6c5491809de61ec50733e45f27261ae0ab33",
-   "motivo": "manual",
-   "inicio": "2026-12-25T09:14:00Z",
-   "fin": "2026-12-25T11:44:56Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: contratos sin resolver",
-   "codigo": "a19ba7615c8c8b00b55d75e7ee074494858fc850"
-  },
-  {
-   "run": 51782841457,
-   "intento": 1,
-   "sha": "77c9c220479657b632df32120a5119c48afc0f03",
-   "motivo": "manual",
-   "inicio": "2026-12-25T12:34:10Z",
-   "fin": "2026-12-25T15:54:24Z",
-   "resultado": "cancelado",
-   "clase": null,
-   "firma": null,
-   "codigo": "66768269f2943c0661e6d926e70c4f80d628f09d"
-  },
-  {
-   "run": 51810439755,
-   "intento": 1,
-   "sha": "fbcf29dfb384d1643b68b5771e73323cd0e5f133",
-   "motivo": "manual",
-   "inicio": "2026-12-25T16:16:15Z",
-   "fin": "2026-12-25T19:12:48Z",
-   "resultado": "cancelado",
-   "clase": null,
-   "firma": null,
-   "codigo": "e663a9959aac32245a387c8b3a7df09aa2ae1f67"
-  },
-  {
-   "run": 51823511051,
-   "intento": 1,
-   "sha": "275fb8ec5a0a6f9d8f4fc2d9b198f9c1001c5cf2",
-   "motivo": "mediodia",
-   "inicio": "2026-12-25T19:29:50Z",
-   "fin": "2026-12-25T21:48:37Z",
-   "resultado": "fallido",
-   "clase": null,
-   "firma": null,
-   "codigo": "6da6185b309a87d21401aab915097f814b9220bf"
+   "codigo": "a9bfa08e5f13aa15b54ffd40b16e4f60a1ef3e5f"
   }
  ]
 }
